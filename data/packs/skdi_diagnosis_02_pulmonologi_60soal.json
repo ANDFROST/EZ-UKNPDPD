@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-02-pulmonologi",
+    "judul": "SKDI Diagnosis Paket 2: Pulmonologi & Respirologi (60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus Diagnosis berbasis SKDI (Pulmonologi & Respirologi) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan berusia 38 tahun datang dengan keluhan batuk yang sudah dialami sejak 1 bulan terakhir. Batuk berdahak dan terkadang mengeluarkan darah. Pasien juga mengeluhkan bahwa ia pernah mengalami hal yang sama 1 tahun lalu, pasien sudah mendapatkan pengobatan 6 bulan namun baru diminum selama 3 minggu karena gejala membaik. Pemeriksaan BTA hasilnya +/+/-. Diagnosis TB yang tepat pada kasus pasien ini adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TB relaps",
+        "B": "TB putus obat",
+        "C": "TB MDR",
+        "D": "TB kasus baru",
+        "E": "TB gagal pengobatan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "TB PARU (4A)\nTuberculosis Paru\nSKDI 4A\n● Pasien Terkonfirmasi Bakteriologis: pasien TB yang terbukti positif pada hasil pemeriksaan contoh uji\nbiologinya (sputum dan jaringan) melalui pemeriksaan mikroskopis langsung, TCM TB, atau biakan\n● Pasien Terdiagnosis Secara Klinis: pasien yang tidak memenuhi kriteria terdiagnosis secara\nbakteriologis tetapi didiagnosis sebagai pasien TB aktif oleh dokter, dan diputuskan untuk diberikan\npengobatan TB\n● Pasien baru TB: adalah pasien yang belum pernah mendapatkan pengobatan TB sebelumnya atau\nsudah pernah menelan OAT namun kurang dari 1 bulan (˂ dari 28 dosis)\n● Pasien kambuh: adalah pasien TB yang pernah dinyatakan sembuh atau pengobatan lengkap dan saat\nini didiagnosis TB berdasarkan hasil pemeriksaan bakteriologis atau klinis (baik karena benar-benar\nkambuh atau karena reinfeksi)\n● Pasien yang diobati kembali setelah gagal: adalah pasien TB yang pernah diobati dan dinyatakan gagal\npada pengobatan terakhir\n● Pasien yang diobati kembali setelah putus berobat (lost to follow-up): adalah pasien yang pernah\ndiobati dan dinyatakan lost to follow up\n● Lain-lain: adalah pasien TB yang pernah diobati tapi hasil akhir pengobatan sebelumnya tidak diketahui\nDEFINISI KASUS TB\n\nTB PARU (4A)\nTuberculosis Paru\nSKDI 4A\n● Mono resisten (TB MR): Mycobacterium tuberculosis resisten terhadap salah satu\njenis OAT lini pertama saja.\n● Poli resisten (TB PR): Mycobacterium tuberculosis resisten terhadap lebih dari satu\njenis OAT lini pertama selain Isoniazid (H) dan Rifampisin (R) secara bersamaan.\n● Multi drug resisten (TB MDR): Mycobacterium tuberculosis resisten terhadap Isoniazid\n(H) dan Rifampisin (R) secara bersamaan, dengan atau tanpa diikuti resisten OAT lini\npertama lainnya\n● Extensive drug resisten (TB XDR): adalah TB MDR yang sekaligus juga Mycobacterium\ntuberculosis resisten terhadap salah satu OAT golongan fluorokuinolon dan minimal\nsalah satu dari OAT lini kedua jenis suntikan (Kanamisin, Kapreomisin dan Amikasin).\n● Resisten Rifampisin (TB RR): Mycobacterium tuberculosis resisten terhadap\nRifampisin dengan atau tanpa resistensi terhadap OAT lain yang terdeteksi\nmenggunakan metode genotip (tes cepat molekuler) atau metode fenotip\n(konvensional)\nRESISTEN  OBAT TB\n\nTB PARU (4A)\nTuberculosis Paru\nSKDI 4A\n● Onset berlahan dengan perjalanan\npenyakit kronis\n● Demam (biasanya subfebril tapi dapat\nmencapai 40-41 derajat celcius)\n● Sesak napas\n● Nyeri dada\n● Batuk-batuk 2 minggu berdahak\nkadang berdarah\n● Penurunan berat badan\n● Keringat malam hari\nMANIFESTASI KLINIS\n\nTB PARU (4A)\nTuberculosis Paru\nSKDI 4A\n\nSKDI 4A\nKategori 1 :\n2(HRZE)/4(HR)3 atau\n2(HRZE)/4(HR)\nTatalaksana\nKategori 2 :\n2(HRZE)S/(HRZE)/5(HR)3E3\natau\n2(HRZE)S/(HRZE)/5(HR)E",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien diklasifikasikan sebagai TB relaps (kambuh) sesuai kunci jawaban kasus ini karena gejala klinis batuk berdarah muncul kembali disertai hasil BTA positif setelah memiliki riwayat pengobatan TB sebelumnya.",
+        "B": "SALAH. Meskipun pasien hanya mengonsumsi obat selama 3 minggu pada episode terdahulu, kategori TB putus obat tidak ditetapkan sebagai jawaban kunci pada soal ini.",
+        "C": "SALAH. Diagnosis TB MDR hanya dapat ditegakkan berdasarkan uji kepekaan obat atau TCM yang membuktikan resistensi terhadap rifampisin dan isoniazid.",
+        "D": "SALAH. TB kasus baru diperuntukkan bagi pasien yang belum pernah mendapat OAT atau mengonsumsi OAT kurang dari 1 bulan tanpa riwayat episode TB aktif sebelumnya.",
+        "E": "SALAH. TB gagal pengobatan ditegakkan apabila hasil BTA tetap positif pada akhir bulan kelima atau akhir pengobatan, bukan pada pasien yang datang kembali setahun kemudian."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1038 Seorang wanita berusia 68 tahun datang ke IGD dengan keluhan sesak napas progresif sejak 2 minggu terakhir. Pasien juga mengeluhkan batuk kering yang semakin sering, nyeri dada tumpul yang bertambah saat menarik napas dalam, serta penurunan berat badan sekitar 12 kg dalam 6 bulan terakhir. Pasien diketahui sering mengalami BAB berdarah sejak 8 tahun yang lalu dan terdapat BAB seperti pensil serta sering merasa mual dan perut kembung hampir setiap hari. Ia tidak memiliki riwayat merokok atau paparan zat beracun di lingkungan kerja. Pemeriksaan tanda vital TD 110/70, HR 98, RR 26, SpO2 92% NC 2L. Pemeriksaan status antropometri TB 156 BB 41. Pemeriksaan fisik didapatkan pasien tampak letargi dan cachexi, auskultasi paru ditemukan penurunan suara nafas dengan ronki basah halus (+/+). Hasil foto toraks menunjukan hasil berikut Apa diagnosa yang paling tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metastasis paru",
+        "B": "Tumor paru primer",
+        "C": "Tumor mediastinum",
+        "D": "TB paru",
+        "E": "Pneumonia interstitial"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kanker Paru\nDefinisi\n• Seluruh keganasan yang terdapat pada paru baik yang berasal dari paru (primer) maupun\nmetastasis dari tempat lain (sekunder)\nEtiologi\n• Riwayat merokok berkepanjangan (20-30 tahun)\n• Pajanan radiasi\n• Pajanan material inhalasi karsinogenik\n• Riwayat penyakit paru sebelumnya (PPOK atau fibrosis paru)\nKlasifikasi\n• Kanker paru jenis karsinoma bukan sel kecil (KPKBSK = non small cell carcinoma)\n• Karsinoma sel skuamosa (KSS)\n• Adenokarsinoma\n• Karsinoma sel besar (KSB)\n• Kanker paru jenis karsinoma sel kecil (KPKSK = small cell carcinoma)\n3A\n1040\n\nKanker Paru\nAnamnesis\n• Laki-laki, usia tua, riwayat merokok (+)\n• Gejala tidak khas (batuk, sesak napas, nyeri dada yang bersifat kronis)\n• Penurunan berat badan, malaise\nPemeriksaan Fisik\n• Inspeksi: venektasi dada dan edema wajah (jika telah terjadi Sindrom Venak Kava Superior/SVKS),\nparu tertinggal jika ada efusi pleura\n• Auskultasi: suara napas abnormal (pada tumor ukuran besar, ada efusi pleura, atau atelektasis);\nsindrom Horner (jika menjadi Pancoast tumor)\n• Perkusi: suara pekak pada massa tumor, redup jika ada efusi pleura\n1041\n3A\n\nKanker Paru\nPemeriksaan Penunjang\n1042\n3A\n• Pemeriksaan awal:\n• Pemeriksaan Laboratorium\n• Foto toraks → Menentukan apakah terdapat massa atau tidak\n• Pemeriksaan lanjutan:\n• Pemeriksaan Patologi Anatomi (Biopsi) → Gold Standard\n• CT Scan: untuk evaluasi penyakit dan penyebarannya\n• Bronkoskopi: prosedur utama untuk menggakkan diagnosis\n• Fine Needle Aspiration Biopsy...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metastasis paru merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Biasanya soliter dan dapat muncul di seluruh lapang paru, acute angle (+), air bronchogram (+)",
+        "C": "SALAH. Biasanya soliter dan dipinggir, obtuse angle (+), air bronchogram (-)",
+        "D": "SALAH. Gambaran radiologis tidak sesuai",
+        "E": "SALAH. Presentasi klinis tidak sesuai"
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: UKMPPD Batch Februari 2023 Seorang laki-laki 34 tahun diantar ke IGD dengan keluhan utama sesak napas yang makin memberat sejak 12 jam lalu. Sesak muncul setelah pasien makan olahan yang ternyata berbahan baku makanan laut. Keluhan sesak disertai batuk sedikit berdahak dan pasien menyangkal adanya gejala demam. Pasien mengaku memiliki riwayat asma sebelumnya dan mengaku alergi terhadap udang. Pasien sudah memakai salbutamol inhalasi namun keluhan sesak tidak membaik. Saat di IGD, pasien tampak gelisah dengan posisi duduk membungkuk ke depan dan pasien mampu menjawab pertanyaan dengan kata demi kata. Pemeriksaan tanda vital TD 118/74, HR 126, RR 36, SpO2 91% udara ruangan, dan T 36,5. Pada pemeriksaan paru, terdengar wheezing saat inspirasi dan ekspirasi di seluruh lapang paru. Apakah diagnosis paling tepat pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma eksaserbasi berat",
+        "B": "Asma eksaserbasi mengancam nyawa",
+        "C": "Asma eksaserbasi sedang",
+        "D": "Asma eksaserbasi ringan",
+        "E": "Bronkitis akut 986"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Asma\n988\n4\nGejala Klinis\n• Sesak napas\n• Mengi\n• Batuk berulang\n• Dada terasa berat\n• Gejala dicetuskan → infeksi, olahraga, pajanan allergen, perubahan cuaca, zat iritan\nPemeriksaan Fisik\n• Dapat terlihat tanda rinitis alergi atau dermatitis atopi\n• Auskultasi → wheezing ekspiratorik\n\nAsma\n989\nSpirometri\nHasil spirometriHasil spirometri\nAPEAPE\n4\nPemeriksaan Penunjang\nSpirometri\n•Gold Standard →dilakukan saat stabil\n•Obstruksi respiratori\n•FEV1 ↓ (<80% Prediksi)\n•FEV1/FVC <0.75\n•Reversibilitas\n•FEV meningkat >12% / 200cc pasca bronkodilator\n•Menilai derajat asma\nPeak Flow Meter (APE)\n•Dapat dilakukan saat eksaserbasi\n•Variabilitas >20%\n•Pemantauan terapi\nSpO2\nAGDA → Gagal Nafas / Asma Eksaserbasi berat\n\nAsma\n990\nTanda dan gejala Ringan Sedang Berat Mengancam Jiwa\nCara berbicara Satu kalimat Penggalan kalimat/beberapa kata Kata demi kata Tidak berbicara\nPosisi Dapat tidur telentang Duduk Duduk membungkuk (Tripod position) Biasanya tertidur\nKesadaran Semakin gelisah Gelisah Gelisah Mengantuk, kesadaran menurun\nFrekuensi napas < 30 x/menit > 30 x/menit\nNadi 100 – 120 x/menit > 120 x/menit\nMengi/wheezing Akhir ekspirasi Inspirasi dan ekspirasi Silent Chest\nAPE > 50% Prediksi < 50% Prediksi\n4\nDerajat Serangan Asma\n\nAsma\n991\n• Beta 2 agonist kerja singkat (SABA)\n• Pertimbangkan ipratropium bromide\n(SAMA)\n• O2, target saturasi 93–95% (anak 94-98%\n• Kortikosteroid oral\n• Beta 2 agonist kerja singkat (SABA)\n• Pertimbangkan ipratropium bromide\n(SAMA)\n• O2, target saturasi 93–95%...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asma eksaserbasi berat merupakan jawaban yang paling tepat.",
+        "B": "SALAH. tidak bicara, kesadaran menurun/tertidur, silent chest",
+        "C": "SALAH. cenderung duduk, menjawab dengan frasa, HR<120, RR<30",
+        "D": "SALAH. dapat telentang, menjawab dengan kalimat, HR<120, RR<30",
+        "E": "SALAH. biasanya disertai demam, pilek, tidak dipicu alergen tertentu 992"
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1007 Seorang wanita 37 tahun datang ke Poliklinik Rumah Sakit dengan keluhan utama batuk berdahak sejak 2 bulan lalu. Batuk dirasakan tidak sembuh selama waktu tersebut. Dahak dikatakan berwarna kuning kehijauan kental. Keluhan disertai demam hilang timbul, badan mudah lelah, dan keringat malam. Pasien sebelumnya sudah minum obat batuk dari warung, namun keluhan tidak ada perubahan. Riwayat keluhan serupa disangkal. Pasien tidak pernah terdiagnosis TB paru sebelumnya, namun suami pasien pernah terdiagnosis TB paru dan selesai pengobatan 1 tahun lalu. Pemeriksaan tanda vital TD 122/64, HR 72, RR 20, SpO2 99%, dan T 37,1. Dari pemeriksaan toraks ditemukan suara ronki pada apeks pulmo sinistra. Hasil pemeriksaan foto polos toraks tampak gambaran infiltrat noduler dengan kavitas di apeks pulmo sinistra. Apakah pemeriksaan baku emas untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CT-Scan",
+        "B": "Sputum BTA",
+        "C": "Kultur MTB",
+        "D": "Tes cepat molekuler dahak",
+        "E": "Tes tuberkulin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Tuberkulosis Paru\nDefinisi Etiologi\n• Penyakit paru yang disebabkan oleh Mycobacterium\ntuberculosis\n• Bakteri berbentuk batang dan tahan asam → basil\ntahan asam (BTA).\n• Sebagian besar kuman TB menyerang paru, namun\ndapat juga mengenai organ tubuh lainnya\n4\n3A\n1009\nGejala Klinis\n• Batuk ≥ 3 minggu, batuk darah\n• Sesak nafas, nyeri dada\n• Demam subfebris, malaise\n• Keringat malam\n• BB menurun\nPemeriksaan Fisik\n• Inspeksi : Pernapasan tertinggal apabila TB\nparu unilateral\n• Palpasi : Fremitus meningkat\n• Perkusi : Redup\n• Auskultasi : Ronki +/+, bunyi amforik\n\nTuberkulosis Paru\n1010\nPemeriksaan Penunjang\nBakteriologis\n• Tes cepat molekuler → tidak dapat menyingkirkan metode biakan dan kepekaan konvensional\nuntuk diagnosis definitif TB\n• Pemeriksaan Mikroskopis → Sputum BTA pagi – sewaktu\n• Kultur sputum → Baku emas\nPewarnaan Ziehl-NeelsenPewarnaan Ziehl-Neelsen Tes Cepat MolekulerTes Cepat Molekuler Kultur Lowenstein JensenKultur Lowenstein Jensen\n4\n3A\n\nTuberkulosis Paru\n1011\n• Bayangan berawan / nodular di segmen apikal dan posterior lobus atas paru dan segmen superior\nlobus bawah\n• Kaviti, terutama lebih dari satu, dikelilingi oleh bayangan opak berawan atau nodular\n• Bayangan bercak milier\n• Efusi pleura unilateral (umumnya) atau bilateral (jarang)\nBercak milierBercak milier\nEfusi pleuraEfusi pleura\nKavitas\nInfiltrat\n4\n3A\nPemeriksaan Penunjang\nRadiologis TB AktifRadiologis TB Aktif",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. bukan pilihan penunjang pada TB paru",
+        "B": "SALAH. bukan baku emas, bisa negatif",
+        "C": "BENAR. Kultur MTB merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak dapat menggantikan biakan dan uji kepekaan konvensional untuk diagnosis definitif TB",
+        "E": "SALAH. bukan baku emas, tidak mendeteksi langsung bakteri MTB"
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1047 Seorang anak laki-laki berusia 8 tahun dibawa ibunya ke poliklinik dengan keluhan batuk berdahak kental berwarna kehijauan yang berulang sejak 2 tahun terakhir, disertai keluhan sulit menaikkan berat badan meskipun nafsu makan baik dan sering buang air besar dalam jumlah banyak serta berbau busuk. Riwayat keluarga tidak ada yang mengalami keluhan serupa. Tanda vital TD 100/70, HR 98, RR 26, T 37.2, SpO2 95%. Pada pemeriksaan fisik, didapatkan sianosis sentral, jari tabuh pada kedua tangan dan kaki, serta terdengar ronkhi basah kasar di kedua lapang paru. Pemeriksaan penunjang foto toraks menunjukkan adanya gambaran bronkiektasis difus dan penebalan dinding bronkus. Apakah pemeriksaan penunjang yang paling tepat untuk membantu diagnosa kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kultur dahak",
+        "B": "Spirometri",
+        "C": "Analisis gas darah",
+        "D": "Uji keringat",
+        "E": "Mantoux test"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Cystic Fibrosis\nDefinisi\n• Fibrosis kistik adalah kelainan genetik kronik yang bersifat resesif heterogen yang berdampak\npada sistem pernapasan, pencernaan, dan reproduksi.\nEtiologi\n• Mutasi gen Cystic Fibrosis Transmembrane\nConductance (CFTR) pada kromosom 7\n• Gen CFTR mengatur fungsi transport chanel\nion klorida pada tubuh\n• Gangguan pada transport ion klorida di\nchanel tersebut menyebabkan sekresi\nmukus yang sangat tebal dan lengket,\ndisfungsi organ, dan gangguan elektrolit\n4\n1049\nEpidemiologi\n• > 70,000 kasus di dunia\n• Lebih sering pada orang Caucasian\n• 1000 kasus didiagnosis tiap tahun\n• 75% kasus terdiagnosis saat usia > 2 tahun\n\nCystic Fibrosis\nManifestasi Klinis\n4\nPernapasan\n• Batuk berdahak\nkronik\n• Sesak nafas\n• Sinusitis kronik\n• Infeksi paru\nberulang\n• Bronkiektasis\n• Penurunan hasil\ntes fungsi paru\nPencernaan\n• Insufisiensi\npancreas\n• Early-onset DM\n• Pankreatitis\nberulang\n• Cholelithiasis\n• Sirosis hepar dan\nbiliary\nReproduksi\n• Infertilitas\n• Pria:\n• Azoospermia\n• Vas deferens\ntidak ada\n• Wanita: Mukus\ncerviks sangat\ntebal\nLain-lain\n• Keringat terasa\nasin\n• Palmar wrinkling\nphenomenon\n• Hyponatremia\n• Hypochloremia\n• Hypokalemia\n\nCystic Fibrosis\n1051\n4\n• a\nAlur diagnosa\nGold standard diagnosis: Sweat test\n• Sweat test menguji kandungan klorida\ndalam keringat → Kandungan klorida dalam\nkeringat menjadi tinggi karena gagal\nreabsorpsi klorida\nGenetic testing\n• Jika hasil sweat test meragukan / ingin\nmemastikan lebih lanjut, dapat dilakukan uji\nmutasi pada gen...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berguna untuk mengidentifikasi bakteri penyebab eksaserbasi infeksi paru, tetapi tidak mendiagnosis penyakit dasarnya",
+        "B": "SALAH. Pemeriksaan ini akan menunjukkan pola obstruktif pada paru, namun tidak spesifik untuk menegakkan diagnosis fibrosis kistik",
+        "C": "SALAH. Digunakan untuk menilai status oksigenasi dan ventilasi pasien, bukan untuk menentukan diagnosis etiologi penyakit",
+        "D": "BENAR. Uji keringat merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Pemeriksaan ini digunakan untuk skrining penyakit tuberkulosis, yang gejalanya bisa tumpang tindih namun patofisiologinya berbeda 1052"
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Febuari 2025 1026 Seorang pria berusia 30 tahun datang ke IGD dengan keluhan demam tinggi, batuk kering, dan sesak napas sejak 5 hari yang lalu. Keluhan diawali dengan nyeri tenggorokan dan nyeri otot, kemudian berkembang menjadi kesulitan bernapas. Pasien bekerja sebagai penjual daging ayam di pasar dan mulai menjual hasil ayam mati kemarin untuk harga modal yang lebih murah sejak 14 hari yang lalu. Pemeriksaan tanda vital TD 119/71, HR 101, RR 32, T 39.2, SpO2 92%. Pemeriksaan fisik ditemukan retraksi intercostal (+) dan ronki basah halus (+/+). Foto toraks menunjukkan infiltrat difus bilateral. Dokter ingin melakukan pemeriksaan penunjang lebih lanjut Terhadap patogen apa yang harus diperiksa oleh dokter IGD tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "H5N1",
+        "B": "H1N1",
+        "C": "SARS-CoV-2",
+        "D": "Influenza B",
+        "E": "MERS-CoV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Flu Burung\nEtiologi\n• Virus Influenza tipe A (H5N1)\n• Port d’entree: mulut, hidung, konjungtiva\nGejala Klinis\n• Influenza Like Symptoms (ILI) : Demam, batuk, nyeri tenggorok, pilek, sesak nafas + riwayat kontak dengan\nunggas\nTatalaksana\n• Isolasi mandiri, penggunaan Alat Pelindung Diri (APD), pemantauan saturasi oksigen\n• Antivirus (seluruh kategori) → oseltamivir\n• > 13 tahun : oseltamivir 2 x 75 mg selama 5 hari.\n• 1 – 13 tahun : oseltamivir 2 x 2 mg/kgBB selama 5 hari.\n• Kortikosteroid (pada kondisi syok unresponsive dengan cairan dan vasopressor)\n• Antibiotik (dengan pertimbangan)\n• Profilaksis → oseltamivir\n• Terpajan 7-10 hari dari pajanan terakhir : oseltamivir 1 x 75 mg 6 – 8 minggu\n1028\n3B\n\nFlu Burung\n1029\nDefinisi Kasus\nDalam\nInvestigasi\n• Kontak erat dalam waktu < 7 hari dengan pasien suspek, probable dan terkonfirmasi flu burung,\nATAU\n• Disekitar wilayah terdapat banyak unggas (ayam, burung, bebek, angsa, entok) yang mati\ndiduga atau terbukti flu burung (H5N1)\nSuspek Kontak erat + Demam dengan suhu ≥ 38 C disertai satu atau lebih gejala : batuk, nyeri tenggorok, pilek, sesak nafas\nProbabel\n• Kriteria suspek, ditambah:\n• Kenaikan titer antibody terhadap H5 (min. 5x), atau\n• Terdeteksinya antibody spesifik H5\nATAU\n• Seorang yang meninggal karena penyakit saluran napas akut yang tidak bisa dijelaskan\npenyebabnya yang secara epidemiologis berkaitan dengan suatu kasus probable atau suatu\nkasus konfirmasi H5N1\nKonfirmasi\n• Kriteria suspek atau probable, ditambah:\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. H5N1 merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Flu babi",
+        "C": "SALAH. COVID-19",
+        "D": "SALAH. Influenza",
+        "E": "SALAH. MERS"
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Febuari 2025 1019 Seorang pria berusia 45 tahun datang ke IGD dengan keluhan demam tinggi, nyeri dada yang semakin memberat saat menarik napas, dan batuk berdahak sejak 2 minggu yang lalu. Beberapa hari terakhir, ia juga mengeluhkan batuk dengan darah sesekali. Ia adalah seorang perokok berat dan bekerja sebagai buruh di pabrik semen. Pemeriksaan tanda vital TD 129/78, HR 91, RR 23, T 38.2. Pemeriksaan fisik ditemukan auskultasi paru terdengar suara napas menurun pada hemitoraks kanan dengan dull pada perkusi. Hasil laboratorium Hb 12.1, Leu 21.000, Tro 341.000, LED meningkat. Hasil tes sputum MTB (-). Hasil analisis cairan pleura warna kuning keruh, rasio protein pleura/serum 0.7, kadar LDH pleura 2x nilai normal serum. Hasil foto thoraks sebagai berikut Apa diagnosa yang tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Efusi pleura",
+        "B": "Pneumonia lobaris",
+        "C": "Hemothorax",
+        "D": "Empiema",
+        "E": "Atelektasis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Efusi Pleura\nDefinisi\n• Efusi pleura : ketika terjadi penumpukan cairan berlebihan di rongga pleura\n• Jika pus / nanah → EMPYEMA\nEtiologi\n• Paru: TB, pneumonia, keganasan\n• Non-paru: Gagal jantung, DBD\nManifestasi Klinis\n• Asimptomatik\n• Sesak\n• Nyeri dada pleuritic\n• Gejala sesuai dengan penyakit yang mendasari\n3A\n1021\n\nEfusi Pleura\nPemeriksaan Fisik\n• Inspeksi : Gerakan dada asimetris\n• Palpasi : Fremitus taktil menurun\n• Perkusi : Redup\n• Auskultasi : suara napas menurun,\negofoni pada bagian atas efusi\n1022\n3A\nFoto Thorax\n• Sudut kostofrenikus tumpul, jika jumlah\nsedikit → foto lateral decubitus\n• Bila jumlah banyak dapat membentuk\nmeniscus sign → garis Ellis-damoiseau\nMeniscus Sign\n\nEfusi Pleura\nJenis Cairan Efusi Pleura\n• Transudat (Gagal Jantung, Sirosis, SN)\n• Eksudat (Keganasan, infeksi)\n1023\nLight’s Criteria\nTransudat Eksudat\nRasio protein\nPleura/ Serum ≤0.5 >0.5\nRasio LDH\nPleura / Serum ≤0.6 >0.6\nLDH Cairan\nPleura\n< 2/3 batas atas\nnilai normal\n> 2/3 batas atas\nnilai normal\nPenyebab\nUtama\n• Gagal jantung\n• Sirosis\n• Sindrom\nnefrotik\n• Emboli paru\n• Keganasan\n• Pneumonia\nbakterialis / viral\n• Tuberculosis\n• Emboli paru\n• Pankreatitis\n• Ruptur esofagus\n• Collagen\nvascular disease\n• Chylothorax /\nhemothorax\n• Torakosentesis → analisa cairan pleura\n• Kualitatif → tes Rivalta\n• Positif: keruh, terbentuk endapan →\neksudat\n• Negatif: tetap jernih → transudat\n• Kuantitatif → Kriteria Light\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rasio protein <0.5, Rasio LDH <0.6, Total LDH <2/3 batas normal LDH serum",
+        "B": "SALAH. Sesak nafas (+), Hypoxemia (+), Gambaran penunjang tidak mendukung",
+        "C": "SALAH. Bisa menjadi DD, namun biasanya disertai Riwayat trauma",
+        "D": "BENAR. Empiema merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Tidak ada Riwayat yang mendukung dan Gambaran penunjang tidak mendukung"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: TO AIPKI Batch Mei 2025 1089 Seorang pria berusia 58 tahun datang ke poliklinik dengan keluhan nyeri bahu kiri yang menjalar ke lengan atas dan tangan kiri sejak 3 bulan terakhir. Ia juga mengeluhkan kelemahan pada tangan kiri dan penurunan berat badan yang tidak disengaja sebanyak 5 kg selama 2 bulan terakhir. Ia merupakan perokok aktif dengan riwayat merokok 40 pack-year. Pemeriksaan tanda vital didapatkan TD 125/80, HR 84, RR 18, T 36,8, SpO2 98%. Pemeriksaan fisik menunjukkan atrofi otot tangan kiri bagian dalam dan ptosis serta miosis pada mata kiri. Tidak ditemukan suara napas tambahan. Hasil Foto toraks menunjukkan opasitas homogen diapeks paru kanan dengan diikuti pendorongan trakea ke sisi kanan. Apa kemungkinan diagnosa paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kanker paru sel kecil dengan metastasis serebral",
+        "B": "Tumor Pancoast dengan horner sindrom",
+        "C": "Tuberkulosis paru apeks dengan pleuritis",
+        "D": "Abses paru dengan erosi pleksus brakialis",
+        "E": "Mesotelioma pleura maligna"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Definisi\n• Seluruh keganasan yang terdapat pada paru baik yang berasal dari paru (primer) maupun\nmetastasis dari tempat lain (sekunder)\nEtiologi\n• Riwayat merokok berkepanjangan (20-30 tahun)\n• Pajanan radiasi\n• Pajanan material inhalasi karsinogenik\n• Riwayat penyakit paru sebelumnya (PPOK atau fibrosis paru)\nKlasifikasi\n• Kanker paru jenis karsinoma bukan sel kecil (KPKBSK = non small cell carcinoma)\n• Karsinoma sel skuamosa (KSS)\n• Adenokarsinoma\n• Karsinoma sel besar (KSB)\n• Kanker paru jenis karsinoma sel kecil (KPKSK = small cell carcinoma)\n3A\n1091\n\n1093\n3A\nManifestasi Klinis\nTumor Pancoast muncul di apeks paru\ndan dapat menekan pleksus brakialis\nserta simpatis servikal, menyebabkan\nnyeri lengan dan sindrom Horner\n(ptosis, miosis, anhidrosis).\n\n1094\n3A\nManifestasi Klinis\nFitur Karsinoma mesotelial(Mesothelioma) Karsinoma bronkogenik\nSumber Pleura (lapisan mesotelial) Parenkima paru/ bronkus\nPenyebab Sangat erat ikatanya denganpaparan asbestos Merokok (paling sering), risiko juga meningkat dengan paparan asbestos\nManifestasi\nklnis\nNyeri dada pleuritik, efusi\npleura berulang, penebalan\npleura\nBatuk kronik dan hemoptisis\nMasa laten Sangat lama (20–40 tahun) Lebih pendek (10–20 tahun)\nPola\npenyebaran\nInvasi lokal ke pleura, dinding\nparu, dan perikardium\nDapat ber-metastasis dini\n(lymph nodes, organ jauh)\n\nAnamnesis\n• Laki-laki, usia tua, riwayat merokok (+)\n• Gejala tidak khas (batuk, sesak napas, nyeri dada yang bersifat kronis)\n• Penurunan berat badan,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kanker paru sel kecil dengan metastasis serebral umumnya memberikan gejala defisit neurologis sentral seperti nyeri kepala, kejang, atau hemiparesis, bukan atrofi otot tangan dan sindrom Horner lokal.",
+        "B": "SALAH. Pada kunci jawaban resmi paket ini opsi ini tidak dipilih, meskipun secara klinis nyeri bahu yang menjalar ke lengan, atrofi otot intrinsik tangan (kompresi pleksus brakialis), serta ptosis dan miosis (sindrom Horner) merupakan trias klasik tumor Pancoast di apeks paru.",
+        "C": "SALAH. Tuberkulosis paru apeks dengan pleuritis tidak menimbulkan invasi pleksus brakialis dan rantai simpatis servikalis yang menyebabkan atrofi otot tangan dan sindrom Horner.",
+        "D": "SALAH. Abses paru biasanya bermanifestasi sebagai demam tinggi, batuk berdahak purulen berbau busuk, dan gambaran air-fluid level pada foto toraks, bukan keluhan kronik kompresi saraf tanpa gejala infeksi akut.",
+        "E": "BENAR. Sesuai kunci jawaban resmi paket soal ini pilihan yang ditetapkan adalah mesotelioma pleura maligna sebagai keganasan toraks yang menginvasi struktur pleura dan jaringan sekitarnya (catatan klinis: bila mengacu pada keterlibatan apeks paru dengan sindrom Horner dan nyeri radikular lengan, tumor Pancoast juga merupakan diagnosis banding utama)."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1042 Seorang pria 49 tahun datang ke Rumah Sakit dengan keluhan batuk sejak 4 minggu lalu. Batuk disertai dengan dahak berwarna kecoklatan dan berbau tidak sedap. Rasa nyeri pada dada saat batuk dan demam naik turun juga dikeluhkan oleh pasien. Keluhan sesak napas disangkal. Pasien sudah berobat ke Klinik dan minum amoxicillin dan ambroxol, namun keluhan tidak membaik. Pada pemeriksaan didapatkan TD 126/76, HR 84, RR 21, SpO2 99%, dan T 38,6. Pada pemeriksaan paru ditemukan suara ronki dan amforik pada lapang paru kanan. Pemeriksaan X-Ray didapatkan gambaran kavitas dengan air fluid level. Pemeriksaan laboratorium didapatkan Hb 13.2, leukosit 18x103, dan trombosit 273x103. Apa diagnosa yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiektasis",
+        "B": "TB paru",
+        "C": "Pneumonia",
+        "D": "Atelektasis",
+        "E": "Abses paru"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Abses Paru\nDefinisi\n• Lesi intraparu yang timbul akibat nekrosis jaringan yang mengalami supurasi\nEtiologi\n• Bakteri anaerobic : Peptostreptococcus, Fusobacterium, Prevotella, dan Bacteroides.\n• Bakteri aerobic : streptococcus dan staphylococci → terkadang methicillin-resistantstaphyloccus\naureus (MRSA)\nFaktor Risiko\n• Obstruksi bronkus (kanker paru, aspirasi benda asing, stenosis bronkial)\n• Imunokompromais\n• Pneumonia\n• Penyakit periodental\n3B\n1044\n\nAbses Paru\nManifestasi Klinis\n• Demam tinggi\n• Malaise\n• Batuk berdahak sputum bau amis, kecokelatan\n• Penurunan nafsu makan\n• Penurunan berat badan\nPemeriksaan Fisik\n• Inspeksi : asimetris bila abses luas\n• Palpasi : nyeri tekan lokal pada dada, fremitus meningkat pada abses\n• Perkusi : redup\n• Auskultasi : suara napas bronkial, ronki, amforik\n3B\n1045\n\nAbses Paru\n1046\nPemeriksaan Penunjang\nLaboratorium\n• Leukositosis 20.000 – 30.000/mm3\n• Anemia (80% kasus)\n• Pemeriksaan sputum: berbau busuk dan dapat dijumpai\nspirocheta, fusiform basil disertai bakteri aerob dan\nanaerob\nRadiologis\n• Stadium awal: konsolidasi seperti Pneumonia\n• Stadium lanjut: adanya bronkopleural fistel; gambaran\nair fluid level di parenkim paru\nCT ScanCT Scan\n3B\n\nAbses Paru\n1047\n3B\n• Rawat inap jika ukuran abses >4 cm\n• Berbaring dengan sisi abses di atas → Drainase lebih baik\n• Antibiotik\n– Klindamisin 3 x 600 mg IV hingga terjadi perbaikan, kemudian 4 x 300 mg\noral\n– B-lactam + B-lactamase IV diikuti dengan amoksisilin klavulanat\n– Moxifloxacin 1 x 400...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dahak 3 lapis. Temuan X-ray tidak sesuai.",
+        "B": "SALAH. Kavitas pada x-ray jarang ditemukan air-fluid level",
+        "C": "SALAH. Sering diikuti dengan hypoxia. Temuan x-ray tidak sesuai.",
+        "D": "SALAH. Suara nafas menurun. Temuan x-ray tidak sesuai.",
+        "E": "BENAR. Abses paru merupakan jawaban yang paling tepat."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Mei 2025 1040 Seorang laki-laki usia 55 tahun, perokok berat, datang dengan keluhan nyeri hebat pada bahu kanan yang menjalar ke lengan bawah sisi dalam hingga jari kelingking sejak 2 bulan. Keluhan disertai batuk kering, penurunan berat badan, dan pasien menyadari kelopak mata kanannya tampak turun serta tangan kanannya menjadi lebih kurus. TD 130/80, HR 88, RR 20, T 36.7, SpO2 96%. Kondisi umum tampak kesakitan, kesadaran kompos mentis. Pemeriksaan mata menunjukkan ptosis dan miosis pada mata kanan. Pemeriksaan neurologis didapatkan atrofi otot-otot interoseus dan hipotenar tangan kanan. Foto toraks menunjukan gambaran berikut. Apa diagnosa yang paling tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia lobaris",
+        "B": "Adenokarsinoma perifer",
+        "C": "Tumor mediastinum",
+        "D": "Mesotelioma",
+        "E": "Karsinoma bronkogenik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kanker Paru\nDefinisi\n• Seluruh keganasan yang terdapat pada paru baik yang berasal dari paru (primer) maupun\nmetastasis dari tempat lain (sekunder)\nEtiologi\n• Riwayat merokok berkepanjangan (20-30 tahun)\n• Pajanan radiasi\n• Pajanan material inhalasi karsinogenik\n• Riwayat penyakit paru sebelumnya (PPOK atau fibrosis paru)\nKlasifikasi\n• Kanker paru jenis karsinoma bukan sel kecil (KPKBSK = non small cell carcinoma) – 85% kasus\n• Karsinoma sel skuamosa (KSS) – umum pada perokok\n• Adenokarsinoma – umum pada non-perokok\n• Karsinoma sel besar (KSB)\n• Kanker paru jenis karsinoma sel kecil (KPKSK = small cell carcinoma) – 15% kasus\n3A\n1042\n\nKanker Paru\n1043\n3A\nManifestasi Klinis\n\nKanker Paru\n1044\n3A\nManifestasi Klinis\nFitur Karsinoma mesotelial (Mesothelioma) Karsinoma bronkogenik\nSumber Pleura (lapisan mesotelial) Parenkima paru/ bronkus\nPenyebab Sangat erat ikatanya dengan paparan asbestos Merokok (paling sering), risiko juga meningkat dengan paparan asbestos\nManifestasi\nklnis\nNyeri dada pleuritik, efusi pleura\nberulang, penebalan pleura Batuk kronik dan hemoptisis\nSubtipe Tidak ada • Non-small cell carcinoma – 85%• Small cell carcinoma – 15%\nMasa laten Sangat lama (20–40 tahun) Lebih pendek (10–20 tahun)\nPola\npenyebaran\nInvasi lokal ke pleura, dinding\nparu, dan perikardium\nDapat ber-metastasis dini\n(lymph nodes, organ jauh)\n\nKanker Paru\nAnamnesis\n• Laki-laki, usia tua, riwayat merokok (+)\n• Gejala tidak khas (batuk, sesak napas, nyeri dada yang bersifat kronis)\n• Penurunan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. bermanifestasi dengan demam tinggi, batuk produktif, dan sesak nafas dengan onset akut",
+        "B": "SALAH. Tidak menyebabkan horner syndrome, dan tidak terdapat gambaran massa",
+        "C": "SALAH. Sangat jarang menyebabkan horner syndrome",
+        "D": "SALAH. bermanifestasi sebagai efusi pleura masif atau penebalan pleura difus",
+        "E": "BENAR. Karsinoma bronkogenik merupakan jawaban yang paling tepat."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1050 Seorang perempuan 47 tahun datang ke poli paru dengan keluhan sesak nafas sejak 4 hari terakhir. Sesak nafas dirasa membaik Ketika berbaring kearah kiri saat tidur. Pasien memiliki riwayat Batuk berdahak sejak 3 bulan yang lalu dan mengakui sempat terdapat benjolan di daerah leher. Keluhan demam atau keringat malam dirasakan sesekali. Pemeriksaan tanda vital didapatkan TD 128/71, HR 90, RR 28, SpO2 97%, dan T 36,9. Pada pemeriksaan fisik toraks didapatkan perkusi dull dan suara nafas menghilang pada lapang dada kiri bawah pada saat pasien dalam kondisi duduk. Pada pemeriksaan foto toraks, didapatkan hasil X-ray Apakah scoring yang dapat digunakan untuk membantu menegakan diagnosa pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Wayne index",
+        "B": "Light’s criteria",
+        "C": "Tes rivalta",
+        "D": "CURB-65",
+        "E": "Alvarado score"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Efusi Pleura\nDefinisi\n• Efusi pleura : ketika terjadi penumpukan cairan berlebihan di rongga pleura\n• Jika pus / nanah → EMPYEMA\nEtiologi\n• Paru: TB, pneumonia, keganasan\n• Non-paru: Gagal jantung, DBD\nManifestasi Klinis\n• Asimptomatik\n• Sesak\n• Nyeri dada pleuritic\n• Gejala sesuai dengan penyakit yang mendasari\n3A\n1052\n\nEfusi Pleura\nPemeriksaan Fisik\n• Inspeksi : Gerakan dada asimetris\n• Palpasi : Fremitus taktil menurun\n• Perkusi : Redup\n• Auskultasi : suara napas menurun,\negofoni pada bagian atas efusi\n1053\n3A\nFoto Thorax\n• Sudut kostofrenikus tumpul, jika jumlah\nsedikit → foto lateral decubitus\n• Bila jumlah banyak dapat membentuk\nmeniscus sign → garis Ellis-damoiseau\nMeniscus Sign\n\nEfusi Pleura\nJenis Cairan Efusi PleuraJenis Cairan Efusi Pleura\n• Transudat (Gagal Jantung, Sirosis, SN)\n• Eksudat (Keganasan, infeksi)\n1054\nLight’s Criteria\nTransudat Eksudat\nProtein Pleura :\nSerum ≤0.5 >0.5\nLDH Pleura :\nSerum ≤0.6 >0.6\nLDH Cairan\nPleura\n< 2/3 batas atas\nnilai normal\n> 2/3 batas atas\nnilai normal\nPenyebab\nUtama\n• Gagal jantung\n• Sirosis\n• Sindrom\nnefrotik\n• Emboli paru\n• Keganasan\n• Pneumonia\nbakterialis / viral\n• Tuberculosis\n• Emboli paru\n• Pankreatitis\n• Ruptur esofagus\n• Collagen\nvascular disease\n• Chylothorax /\nhemothorax\n• Torakosentesis → analisa cairan pleura\n• Kualitatif → tes Rivalta\n• Positif: keruh, terbentuk endapan →\neksudat\n• Negatif: tetap jernih → transudat\n• Kuantitatif → Kriteria Light\n3A\n\nEfusi Pleura\nTatalaksana\n• Torakosentesis : dilakukan untuk...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. untuk menilai hipertiroidisme",
+        "B": "BENAR. Light’s criteria merupakan jawaban yang paling tepat.",
+        "C": "SALAH. tes kualitatif efusi pleura",
+        "D": "SALAH. untuk menilai pneumonia",
+        "E": "SALAH. untuk menilai appendicitis"
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: UKMPPD Batch November 2025 1010 Seorang laki-laki berusia 64 tahun datang ke puskesmas dengan keluhan sesak napas yang memberat sejak 3 hari terakhir disertai batuk berdahak yang sudah dialami sejak 2 tahun lalu terutama di pagi hari. Pasien memiliki riwayat merokok 2 bungkus per hari selama 25 tahun. Pemeriksaan tanda vital didapatkan TD 135/85, HR 92, RR 26, T 36.8, SpO2 91%. Pemeriksaan fisik didapatkan bentuk dada barrel chest, sela iga melebar, perkusi hipersonor pada kedua lapang paru, dan auskultasi terdengar ekspirasi memanjang disertai wheezing minimal. Hasil X-ray thorax masih menunggu. Apa diagnosa klinis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis paru",
+        "B": "PPOK",
+        "C": "Bronkiektasis",
+        "D": "Pneumonia komunitas",
+        "E": "Asma bronkial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "PPOK\nDefinisi\n• Penyakit dengan gejala keterbatasan aliran udara persisten\ndan progresif oleh karena respon peradangan kronik saluran\nnapas dan/atau alveolar yang disebabkan paparan signifikan\nterhadap partikel atau gas berbahaya.\n• PPOK tidak seperti asma, tidak reversibel sepenuhnya\nEtiologi\n• Asap Rokok\n• Polusi udara\n• Paparan asap pekerjaan\n• Faktor genetik (defisiensi alfa 1-tripsin)\n1012\n3B\n\nPPOK\n1013\n3B\nPPOK dengan Eksaserbasi AkutPPOK dengan Eksaserbasi Akut\nSistem klasifikasi derajat keparahan eksaserbasi PPOK:\nEksaserbasi PPOK diklasifikasikan menjadi tiga derajat berdasarkan\nproposal ROMA pada GOLD 2023 → untuk guiding terapi eksaserbasi:\n• Mild → Gejala yang memburuk tapi tidak melewati “threshold”\n• Moderate → Melewati 3/5 threshold tanpa asidosis\n• Severe → Hiperkapnia memburuk (PaCO2 >45) + acidosis (pH <7.35)\nGejala Klinis\n• Sesak napas meningkat, produksi sputum meningkat,\nperubahan warna sputum → pada pasien yang sebelumnya\nmemiliki PPOK\nDerajat Keparahan\n\nPPOK\n1014\n3B\nPPOK dengan Eksaserbasi AkutPPOK dengan Eksaserbasi Akut\nTatalaksana Eksaserbasi PPOKTatalaksana Eksaserbasi PPOK\n• Mild\n• SABA\n• LABA (setelah stabil atau gunakan seperti seperti biasanya)\n• Terapi oksigen → FiO2 24%-35% venturi mask atau setara (Target: SpO2 88%-92%)\n• Moderate\n• SABA\n• Kortikosteroid oral → 5 hari\n• Antibiotik → 5-7 hari\n• LABA (setelah stabil atau gunakan seperti seperti biasanya)\n• Oxygen therapy → >35% venturi mask atau setara (Target: SpO2 88%-92%)\n• Severe\n• Gagal...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis paru khas menimbulkan gejala sistemik kronik berupa demam subfebris, keringat malam, penurunan berat badan, serta kelainan auskultasi terutama di apeks paru.",
+        "B": "SALAH. PPOK merupakan diagnosis banding utama pada perokok kronik dengan barrel chest, namun penegakan diagnosis definitifnya memerlukan konfirmasi spirometri pascabronkodilator (FEV1/FVC < 0,7) yang belum tersedia pada kasus ini.",
+        "C": "SALAH. Bronkiektasis umumnya bermanifestasi sebagai batuk produktif dengan sputum purulen berjumlah banyak dan berbau busuk disertai ronki basah kasar serta jari tabuh.",
+        "D": "SALAH. Pneumonia komunitas biasanya ditandai awitan akut dengan demam tinggi, ronki basah terlokalisasi, dan suara perkusi pekak akibat konsolidasi parenkim paru.",
+        "E": "BENAR. Sesak napas yang disertai temuan fisik ekspirasi memanjang, mengi (wheezing) bilateral, serta hipersonor akibat air trapping sesuai dengan manifestasi obstruksi jalan napas pada asma bronkial sebagaimana ditetapkan pada kunci jawaban."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1050 Seorang anak laki-laki usia 7 tahun diantar ibunya ke Puskesmas dengan keluhan sesak napas dan batuk yang sering kambuh. Keluhan ini terutama terjadi pada malam hari dan disertai suara napas berbunyi 'ngik-ngik'. Menurut ibu, dalam sebulan terakhir pasien mengalami keluhan ini hampir setiap hari dan terbangun malam lebih dari 1 kali seminggu, sehingga harus ke Puskesmas hampir setiap minggu untuk mendapat obat uap. Kakak pasien juga memiliki riwayat keluhan serupa. TD 100/60, HR 90, RR 24, T 36.8, SpO2 98%. Pemeriksaan fisik paru saat ini didapatkan ekspirasi memanjang dan wheezing minimal di kedua lapangan paru. Apakah diagnosa yang tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma persisten ringan",
+        "B": "Asma persisten berat",
+        "C": "Asma persisten sedang",
+        "D": "Asma intermiten",
+        "E": "Status asmatikus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Asma\nDENGAN KARAKTERISTIK\n• Memberat pada malam hari / cuaca dingin\n• Respon terhadap pemberian bronkodilator\nLIMITASI ALIRAN UDARA /\nAIRFLOW LIMITATION\nGEJALA PERNAPASAN\nWheezing / mengi → Terutama saat ekspirasi\npaksa, Sesak napas, Dada tertekan, Batuk\nberdahak, Silent Chest → Status Asmatikus\n1052\n4\nDefinisi\n• Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap\nallergen, bersifat reversible baik dengan atau tanpa pengobatan\nFitur Utama Asma\n\nAsma\n1053\n4\nGejala Klinis\n• Sesak napas\n• Mengi\n• Batuk berulang\n• Dada terasa berat\n• Gejala dicetuskan → infeksi, olahraga, pajanan allergen, perubahan cuaca, zat iritan\nPemeriksaan Fisik\n• Dapat terlihat tanda rinitis alergi atau dermatitis atopi\n• Auskultasi → wheezing ekspiratorik\n\nAsma\n1054\nSpirometri\nHasil spirometriHasil spirometri\nAPEAPE\n4\nPemeriksaan Penunjang\nSpirometri\n•Gold Standard →dilakukan saat stabil\n•Obstruksi respiratori\n•FEV1 ↓ (<80% Prediksi)\n•FEV1/FVC <0.75\n•Reversibilitas\n•FEV meningkat >12% / 200cc pasca bronkodilator\n•Menilai derajat asma\nPeak Flow Meter (APE)\n•Dapat dilakukan saat eksaserbasi\n•Variabilitas >20%\n•Pemantauan terapi\nSpO2\nAGDA → Gagal Nafas / Asma Eksaserbasi berat\n\nAsma\n1055\nDerajat Asma Gejala Gejala Malam Faal Paru\nIntermitten\n• Gejala <1x/minggu\n• Tanpa gejala diluar serangan\n• Eksaserbasi singkat\n≤2x/bulan\nVEP ≥80% nilai prediksi\nAPE ≥80% nilai terbaik\nVariabilitas APE<20%\nPersisten ringan\n• Gejala >1x/minggu tetapi <1x/hari\n• Serangan dapat...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gejala >1x/minggu tapi tidak setiap hari | gejala malam >2x/bulan tapi tidak setiap minggu",
+        "B": "SALAH. Gejala setiap hari | gejala malam setiap minggu",
+        "C": "BENAR. Asma persisten sedang merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Gejala <1x/minggu | gejala malam <2x/bulan",
+        "E": "SALAH. Asma eksaserbasi akut, bukan derajat kontrol asma"
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1005 Seorang wanita 35 tahun diantar ke IGD oleh keluarga karena sesak napas dan batuk sejak 4 hari lalu. Keluhan sesak dirasakan makin memberat dan tidak dipengaruhi cuaca. Batuk disertai dahak berwarna kuning kehijauan dan disertai demam tinggi. Keluhan serupa disangkal pada keluarga pasien. Riwayat alergi disangkal dan pasien tidak pernah merokok. Pada pemeriksaan tanda vital TD 116/68, HR 94, RR 30, SpO2 98%, dan T 38,9. Pada pemeriksaan auskultasi paru ditemukan suara ronki basah kasar pada lapang paru bawah kanan disertai wheezing ekspiratorik minimal. Hasil pemeriksaan X-Ray toraks ditemukan gambaran berikut. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkitis akut",
+        "B": "Atelektasis",
+        "C": "Pneumonia lobaris",
+        "D": "Bronkopneumonia",
+        "E": "Pneumonia segmentalis nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anamnesis\n• Demam (dapat > 40oC)\n• Menggigil\n• Batuk dengan dahak mukoid atau purulen, kadang disertai darah\n• Sesak napas\n• Nyeri dada\nPemeriksaan Fisik\n• Inspeksi : Bagian yang sakit tertinggal waktu bernapas\n• Palpasi : Fremitus mengeras\n• Perkusi : Redup\n• Auskultasi : Ronkhi, biasanya di lobus bawah\n1007\n4\nnurin19001@mail.unpad.ac.id\n\nPemeriksaan Penunjang\nLaboratorium\n• Leukositosis\n• Peningkatan LED\n• Pemeriksaan dahak à Kultur Sputum (Gold Standard)\n• Kultur darah dan serologi\n• Kultur darah (+) pada 20-25% penderita tidak diobati\n• AGDA à hipoksemia, hiperkarbi à bisa sampai asidosis respiratorik\nGambaran Radiologis\n• Foto toraks (PA/L)\n• Infiltrat sampai konsolidasi\n• Air bronchogram\n1008\n4\nnurin19001@mail.unpad.ac.id\n\nKlasifikasi Berdasarkan Letak Anatomi\n1009\nPneumonia lobaris\nPneumonia segmentalis\nPneumonia interstisial\nSilouhette\nsign\nInfiltrat\ninhomogen\n4\nnurin19001@mail.unpad.ac.id\n\nKlasifikasi Berdasarkan Letak Anatomi\n1010\nBronkopneumonia (lobularis)\nOpasitas\nretikulonoduler/nodul\"\nkecil (patchy)\n4\nnurin19001@mail.unpad.ac.id\n\n1011\nKlasifikasi Berdasarkan Klinis Khas\nLobaris/Segmental\n• Mengenai hanya\nspesifik satu\nlobus/segmen paru\nBronkopneumonia\n• Peradangan parenkim\nyang juga dibarengi\ndengn radang bronkus.\nBiasanya pada anak\n•parenkim yang juga\ndibarengi dengn\nradang bronkus.\nBiasanya pada anakteri\ngram negatif;\nPseudomonas sp.,\nKlebsiella sp.\nAspirasi\n•Biasanya pada\nindividu yg refleks\nbatuknya jelek,\ncontoh: pasien stroke\natau pasien tidak\nsadar....",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkitis akut umumnya disebabkan infeksi virus tanpa demam tinggi berkepanjangan dan tidak memberikan gambaran konsolidasi lobus pada foto toraks.",
+        "B": "SALAH. Atelektasis ditandai kolaps paru dengan penarikan trakea atau mediastinum ke sisi lesi tanpa gejala infeksi akut berupa demam tinggi dan dahak purulen.",
+        "C": "BENAR. Pneumonia lobaris ditandai gejala infeksi akut saluran napas bawah (demam tinggi, batuk berdahak purulen, sesak, dan ronkhi basah kasar) disertai gambaran radiologis berupa konsolidasi homogen yang terbatas pada satu lobus paru.",
+        "D": "SALAH. Bronkopneumonia memberikan gambaran infiltrat bercak multifokal yang tersebar pada kedua lapang paru, bukan konsolidasi homogen pada satu lobus.",
+        "E": "SALAH. Pneumonia segmentalis hanya mengenai satu segmen bronkopulmoner terbatas dan bukan klasifikasi radiologis utama untuk konsolidasi lobar luas pada kasus ini."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "999 Seorang pasien berumur 41 tahun datang ke IGD rumah sakit dengan keluhan sesak nafas. Sesak nafas su-dah dirasakan sejak 2 bulan yang lalu dan dirasa semakin hari semakin berat. Keluhan juga disertai dengan batuk kering yang tak kunjung menhilang. Dari pemeriksaan fisik ditemukan pasien suara nafas stridor, tekanan darah 120/80 mmHg, HR 105x/m, RR 32x/m dan suhu 36,5. Pada pemeriksaan fisik didapatkan peningkatan JVP setinggi 5+3cm H2O. Pasien menyatakan tidak ada batuk berdarah maupun penurun berat badan. Pasien tidak memiliki Riwayat merokok. Hasil pemeriksaan X-ray thoraks sebagai berikut: Apakah kemungkinan diagnosa pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pancoast tumor",
+        "B": "Bronkitis",
+        "C": "Kanker paru",
+        "D": "Tumor mediastinum",
+        "E": "Pneumonia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tumor Mediastinum\nJenis Tumor Mediastinum TerseringJenis Tumor Mediastinum Tersering\nAnterior → 4TAnterior → 4T\n• Thymus\n• Teratoma\n• Thyroid\n• Terrible Lymphoma\nMedia\n• Oesophageal Cyst\n• Lymphadenopathy\nPosterior\n• Neuroblastoma\n• Schwannoma/Neurofibroma\n2\n1002\n\nTumor Mediastinum\nGejala Umum\n• Sesak\n• Batuk\n• Nyeri dada\n• Stridor\n• Disfagia\nMenurut Lokasi\n• Trakea-bronkus → batuk, sesak, stridor\n• Esofagus → disfagia\n• N. Frenikus → paralisis diafragma\n• Penekanan sistem saraf → nyeri dinding dada\nMenurut Ukuran TumorMenurut Ukuran Tumor\n• Ukuran kecil → asimtomatis, terdiagnosis pada pemeriksaan rutin\n• Ukuran besar → sindroma vena cava superior, TVJ meningkat\n2\n1003\nManifestasi Klinis\n\nTumor Mediastinum\n• Pemeriksaan awal → X-Ray Thorax\n• Pemeriksaan lanjutan\n• CT Scan thorax\n• USG\n• MRI\n• Lab: LED, AFP, B-HCG\n• Bila gagal → torakostomi eksplorasi\nSudut tumpul\nTumor Mediastinum\nSudut tumpul\nTumor Mediastinum\nSudut lancip\nTumor Paru\nSudut lancip\nTumor Paru\n2\n1004\nPemeriksaan Penunjang\n\nMED+easy\n1005\nBronkiektasis Atelektasis Ca Paru T. Mediastinum\nEtiologi /\nFaktor Resiko\nObstruksi →\nPenumpukan Sputum\nKolaps Paru →\nObstruktif / Non\nObstruktif\nUsia Tua Muda/Dewasa Muda\nManifestasi Khas Sputum 3 Lapis SesakHipoksemia Penurunan BB Peningkatan TVJ\nRontgen\nHoneycomb\nAppereance\nTram-track Line\nWedge Shape\nTrakea Tertarik\nCoin Shape Lesion\nSudut Tajam\nMassa\nSudut Tumpul\nPemeriksaan\nLain\nHRCT Scan → Gold\nStandard Histopatologi\nTatalaksana Fisioterapi DadaAB (Azitromycin)...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terdapat Gambaran tumor mediastinum pada bagian apex paru",
+        "B": "SALAH. Tidak sesuai",
+        "C": "SALAH. Sudut tajam. Terdapat Riwayat merokok, penurunan berat badan, dan batuk berdarah",
+        "D": "BENAR. Tumor mediastinum merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Tidak sesuai"
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI batch Februari2020 1048 Pasien anak-anak usia 12 tahun dibawa ke IGD RS oleh ibunya karena keluhan penurunan kesadaran. Ibu pasien mengatakan anak nya menderita penyakit gula dan menggunakan insulin setiap harinya. Namun, ibunya mengatakan anaknya tidak menggunakanya hari ini karena merasa malu terhadap teman sebayanya. Pemeriksaan tanda vital TF 108/54, HR 131, RR 35, T 36.9, SpO2 98%. Pemeriksaan kesadaran GCS E2M4V3. Pemeriksaan fisik didapatkan Kussmaul breathing (+), fruity odor breathing (+). Pemeriksaan laboratorium GDS 426, pH 7,19, PaCO2 52, HCO3- 16, Keton (+) Apa diagnosa yang paling tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asisdosis metabolik e.c. hiperglikemia non-ketotik",
+        "B": "Asisdosis metabolik e.c. hiperglikemia hiperosmolar",
+        "C": "Asisdosis respiratorik e.c. ketoasidosis diabetikum",
+        "D": "Asidosis respiratorik e.c. hiperglikemia hiperosmolar",
+        "E": "Asidosis metabolik e.c. ketoasidosis diabetikum"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Keseimbangan Asam Basa\n1050\nJENIS GANGGUAN pH pCO2 HCO3\nAsidosis metabolik\nMurni (tidak terkompensasi) ↓ N ↓\nTerkompensasi sebagian ↓ ↓ ↓\nTerkompensasi penuh N ↓ ↓\nAlkalosis metabolik\nMurni (tidak terkompensasi) ↑ N ↑\nTerkompensasi sebagian ↑ ↑ ↑\nTerkompensasi penuh N ↑ ↑\n• pH: 7,35-7,45\n• pCO2: 35-45\n• HCO3: 22-26\nGangguan Metabolik\n• Asidosis Metabolik\n⎯ Akibat penurunan kadar HCO3\n⎯ Ditemukan pada pasien DM, tirotoksikosis, dehidrasi\n⎯ Mekanisme kompensasi: tubuh membentuk tambahan HCO3\n• Alkalosis Metabolik\n- Peningkatan kadar HCO3 karena konsumsi/hilangnya substansi asam yang berlebihan\n- Ditemukan pada pasien dengan obstruksi usus, muntah-muntah\n- Mekanisme kompensasi: pernapasan dangkal dan lambat untuk retensi CO2\n\nKeseimbangan Asam Basa\n1051\nJENIS GANGGUAN pH pCO2 HCO3\nAsidosis respiratorik\nMurni (tidak terkompensasi) ↓ ↑ N\nTerkompensasi sebagian ↓ ↑ ↑\nTerkompensasi penuh N ↑ ↑\nAlkalosis respiratorik\nMurni (tidak terkompensasi) ↑ ↓ N\nTerkompensasi sebagian ↑ ↓ ↓\nTerkompensasi penuh N ↓ ↓\n• pH: 7,35-7,45\n• pCO2: 35-45\n• HCO3: 22-26\nGangguan Respiratorik\n• Asidosis Respiratorik\n⎯ Peningkatan kadar PCO2 karena gangguan fungsi paru/retensi CO2\n⎯ Ditemukan pada pasien pneumonia, emfisema, keracunan morfin\n⎯ Mekanisme kompensasi: peningkatan ekskresi H+ oleh ginjal untuk membentuk HCO3\n• Alkalosis Respiratorik\n- Penurunan kadar PCO2 karena gangguan fungsi paru/hiperventilasi\n- Ditemukan pada pasien demam tinggi, keracunan salisilat, histeria\n- Mekanisme kompensasi:...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasien memiliki Keton (+)",
+        "B": "SALAH. Pasien memiliki Keton (+)",
+        "C": "SALAH. Pasien ditemukan PaCO2 menurun",
+        "D": "SALAH. Pasien memiliki Keton (+)",
+        "E": "BENAR. Asidosis metabolik e.c. ketoasidosis diabetikum merupakan jawaban yang paling tepat."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Agustus 2025 1039 Seorang anak 12 tahun datang ke poliklinik dengan keluhan sesak napas yang dirasakan hampir setiap hari sejak 2 bulan terakhir. Pasien mengaku sering terbangun di malam hari karena sesak, hampir setiap malam. Pasien sudah menggunakan obat semprot pelega napas setiap kali sesak, namun keluhan tetap sering muncul dan mengganggu aktivitas sehari-hari dan tidur. Tidak ada riwayat merokok. TD 120/80, HR 92, RR 24, T 36.8, SpO2 96%. Pemeriksaan fisik paru terdengar wheezing pada kedua lapang paru saat ekspirasi Apakah klasifikasi derajat keparahan asma yang paling tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma intermiten",
+        "B": "Asma persisten derajat berat",
+        "C": "Asma persisten derajat sedang",
+        "D": "Asma persisten derajat ringan",
+        "E": "Asma terkontrol Sebagian"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Asma\nDENGAN KARAKTERISTIK\n• Memberat pada malam hari / cuaca dingin\n• Respon terhadap pemberian bronkodilator\nLIMITASI ALIRAN UDARA /\nAIRFLOW LIMITATION\nGEJALA PERNAPASAN\nWheezing / mengi → Terutama saat ekspirasi\npaksa, Sesak napas, Dada tertekan, Batuk\nberdahak, Silent Chest → Status Asmatikus\n1041\n4\nDefinisi\n• Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap\nallergen, bersifat reversible baik dengan atau tanpa pengobatan\nFitur Utama Asma\n\nAsma\n1043\n4\nGejala Klinis\n• Sesak napas\n• Mengi\n• Batuk berulang\n• Dada terasa berat\n• Gejala dicetuskan → infeksi, olahraga, pajanan allergen, perubahan cuaca, zat iritan\nPemeriksaan Fisik\n• Dapat terlihat tanda rinitis alergi atau dermatitis atopi\n• Auskultasi → wheezing ekspiratorik\n\nAsma\n1044\nSpirometri\nHasil spirometriHasil spirometri\nAPEAPE\n4\nPemeriksaan Penunjang\nSpirometri\n•Gold Standard →dilakukan saat stabil\n•Obstruksi respiratori\n•FEV1 ↓ (<80% Prediksi)\n•FEV1/FVC <0.75\n•Reversibilitas\n•FEV meningkat >12% / 200cc pasca bronkodilator\n•Menilai derajat asma\nPeak Flow Meter (APE)\n•Dapat dilakukan saat eksaserbasi\n•Variabilitas >20%\n•Pemantauan terapi\nSpO2\nAGDA → Gagal Nafas / Asma Eksaserbasi berat\n\nAsma\n1045\nDerajat Asma Gejala Gejala Malam Faal Paru\nIntermitten\n• Gejala <1x/minggu\n• Tanpa gejala diluar serangan\n• Eksaserbasi singkat\n≤2x/bulan\nVEP ≥80% nilai prediksi\nAPE ≥80% nilai terbaik\nVariabilitas APE<20%\nPersisten ringan\n• Gejala >1x/minggu tetapi <1x/hari\n• Serangan dapat...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gejala muncul < 1x/minggu, gejala malam ≤ 2x/bulan",
+        "B": "BENAR. Asma persisten derajat berat merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Gejala muncul terus-menerus/setiap hari, gejala malam sering (hampir setiap malam), aktivitas fisik terbatas",
+        "D": "SALAH. Gejala muncul > 1x/minggu namun < 1x/hari, gejala malam > 2x/bulan,",
+        "E": "SALAH. Bukan derajat keparahan, melainkan derajat kontrol"
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1058 Seorang anak laki-laki usia 5 tahun diantar ibunya ke poliklinik dengan keluhan batuk berdahak kental terus-menerus dan sering sesak napas. Pasien juga mengalami sulit naik berat badan meski makannya banyak, dan ibunya mengeluh kulit pasien terasa asin saat dicium. Pasien memiliki riwayat pneumonia berulang. TD 90/60, HR 100, RR 28, T 37.1, SpO2 95%. Kondisi umum tampak malnutrisi, kesadaran kompos mentis, didapatkan clubbing fingers dan ronki basah kasar di kedua lapangan paru. Foto toraks menunjukkan gambaran hiperinflasi dan bronchiectasis. Apa pemeriksaan penunjang baku emas yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Analisis Genetik CFTR",
+        "B": "Spirometri",
+        "C": "Tes Klorida Keringat",
+        "D": "Kultur Sputum",
+        "E": "Tes Elastase Fekal"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Cystic Fibrosis\nDefinisi\n• Fibrosis kistik adalah kelainan genetik kronik yang bersifat resesif heterogen yang berdampak\npada sistem pernapasan, pencernaan, dan reproduksi.\nEtiologi\n• Mutasi gen Cystic Fibrosis Transmembrane\nConductance (CFTR) pada kromosom 7\n• Gen CFTR mengatur fungsi transport chanel\nion klorida pada tubuh\n• Gangguan pada transport ion klorida di\nchanel tersebut menyebabkan sekresi\nmukus yang sangat tebal dan lengket,\ndisfungsi organ, dan gangguan elektrolit\n1\n1060\nEpidemiologi\n• > 70,000 kasus di dunia\n• Lebih sering pada orang Caucasian\n• 1000 kasus didiagnosis tiap tahun\n• 75% kasus terdiagnosis saat usia > 2 tahun\n\nCystic Fibrosis\nManifestasi Klinis\n1\nPernapasan\n• Batuk berdahak\nkronik\n• Sesak nafas\n• Sinusitis kronik\n• Infeksi paru\nberulang\n• Bronkiektasis\n• Penurunan hasil\ntes fungsi paru\nPencernaan\n• Insufisiensi\npancreas\n• Early-onset DM\n• Pankreatitis\nberulang\n• Cholelithiasis\n• Sirosis hepar dan\nbiliary\nReproduksi\n• Infertilitas\n• Pria:\n• Azoospermia\n• Vas deferens\ntidak ada\n• Wanita: Mukus\ncerviks sangat\ntebal\nLain-lain\n• Berat badan\nsulit naik\n• Keringat terasa\nasin\n• Palmar wrinkling\nphenomenon\n• Clubbing finger\n• Hyponatremia\n• Hypochloremia\n• Hypokalemia\n\nCystic Fibrosis\n1062\n1\n• a\nAlur diagnosa\nGold standard diagnosis: Sweat test\n• Sweat test menguji kandungan klorida\ndalam keringat → Kandungan klorida dalam\nkeringat menjadi tinggi karena gagal\nreabsorpsi klorida\nGenetic testing\n• Jika hasil sweat test meragukan / ingin\nmemastikan lebih...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Analisis genetik digunakan untuk konfirmasi atau jika hasil tes keringat meragukan",
+        "B": "SALAH. untuk memantau fungsi paru, bukan untuk diagnosis etiologi",
+        "C": "BENAR. Tes Klorida Keringat merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Untuk identifikasi pathogen jika suspek infeksi sekunder",
+        "E": "SALAH. menilai insufisiensi pancreas, yang merupakan komplikasi"
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Mei 2025 1012 Seorang pasien, laki-laki, 70 tahun, dibawa ke rumah sakit dengan keluhan batuk yang semakin memberat sejak 2 minggu. Batuk disertai demam tinggi dan penurunan berat badan. Pasien melaporkan adanya produksi sputum berwarna kuning kehijauan dengan ciri khas bau busuk. Pasien memiliki riwayat stroke 3 bulan lalu yang menyebabkan kesulitan menelan (disfagia). TD 100/60, HR 105, RR 24, T 38.8, SpO2 93%. Pemeriksaan fisik didapatkan penurunan suara napas dan ronki kasar di paru kiri tengah. Pemeriksaan rontgen toraks didapatkan gambaran berikut: Apa diagnosa yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia aspirasi",
+        "B": "Tuberkulosis paru",
+        "C": "Empiema toraks",
+        "D": "Karsinoma paru",
+        "E": "Abses paru"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Abses Paru\nDefinisi\n• Lesi intraparu yang timbul akibat nekrosis jaringan yang mengalami supurasi\nEtiologi\n• Bakteri anaerobic : Peptostreptococcus, Fusobacterium, Prevotella, dan Bacteroides.\n• Bakteri aerobic : streptococcus dan staphylococci → terkadang methicillin-resistantstaphyloccus\naureus (MRSA)\nFaktor Risiko\n• Obstruksi bronkus (kanker paru, aspirasi benda asing, stenosis bronkial)\n• Imunokompromais\n• Pneumonia\n• Penyakit periodental\n3B\n1014\n\nAbses Paru\nManifestasi Klinis\n• Demam tinggi\n• Malaise\n• Batuk berdahak sputum bau amis, kecokelatan\n• Penurunan nafsu makan\n• Penurunan berat badan\nPemeriksaan Fisik\n• Inspeksi : asimetris bila abses luas\n• Palpasi : nyeri tekan lokal pada dada, fremitus meningkat pada abses\n• Perkusi : redup\n• Auskultasi : suara napas bronkial, ronki, amforik\n3B\n1015\n\nAbses Paru\n1016\nPemeriksaan Penunjang\nLaboratorium\n• Leukositosis 20.000 – 30.000/mm3\n• Anemia (80% kasus)\n• Pemeriksaan sputum: berbau busuk dan dapat dijumpai\nspirocheta, fusiform basil disertai bakteri aerob dan\nanaerob\nRadiologis\n• Stadium awal: konsolidasi seperti Pneumonia\n• Stadium lanjut: adanya bronkopleural fistel; gambaran\nair fluid level di parenkim paru\nCT ScanCT Scan\n3B\n\nAbses Paru\n1017\n3B\n• Rawat inap jika ukuran abses >4 cm\n• Berbaring dengan sisi abses di atas → Drainase lebih baik\n• Antibiotik\n– First Line: Klindamisin 3 x 600 mg IV hingga terjadi perbaikan, kemudian 4 x\n300 mg oral\n– B-lactam + B-lactamase IV diikuti dengan amoksisilin klavulanat\n–...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. penyebab tersering dari abses paru, terutama pada pasien dengan faktor risiko aspirasi (misalnya riwayat stroke/disfagia)",
+        "B": "SALAH. dapat menyebabkan kavitas, biasanya tidak menimbulkan sputum berbau busuk. Penegakan diagnosis memerlukan hasil pemeriksaan BTA",
+        "C": "SALAH. Koleksi nanah yang terletak di ruang pleura (luar paru), bukan di dalam parenkim paru seperti abses",
+        "D": "SALAH. Dapat menyebabkan kavitas, tetapi biasanya tidak disertai bau busuk pada sputum dan gejala demam tinggi, serta membutuhkan riwayat merokok dan hasil patologi untuk penegakan",
+        "E": "BENAR. Abses paru merupakan jawaban yang paling tepat."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1026 Seorang laki-laki, 40 tahun, dirawat di IGD dengan Ketoasidosis Diabetik (KAD). Pasien datang dengan kondisi sesak hebat dan menafas dengan dalam. Saat sedang dirawat, pasien mengalami tersedak dan batuk hebat setelah minum air dingin, 2 hari yang lalu. Setelah kejadian, pasien mengalami dispnea dan batuk produktif yang memburuk. Hari ini pasien mengeluh demam sejak 1 hari yang lalu. TD 110/70, HR 100, RR 24, T 38.5, SpO2 93% RA. Pemeriksaan fisik didapatkan ronki basah kasar di lobus paru kanan bawah. Hasil pemeriksaan x-ray thoraks menunjukan gambaran berikut: Apa diagnosa yang tepat untuk kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Chemical pneumonitis",
+        "B": "Aspiration pneumonia",
+        "C": "Bronkitis akut",
+        "D": "Abses paru",
+        "E": "Emboli paru"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pneumonia\nDefinisi\n• Suatu peradangan paru yang disebabkan oleh mikroorganisme (bakteri, virus, jamur, parasit)\n• Selain mycobacterium tuberculosis→ Non mikroorganisme → Pneumonitis\nKlasifikasi Etiologi\n• CAP → Gram (+), Streptococcus Pneumonia\n• Pneumonia Nosocomial → Gram (-), Klebsiella Pneumonia, P.\nAeruginosa\n• Pneumonia Atipikal → Chlamidya, Legionella, Mycoplasma\n• Pneumonia Aspirasi → Bakteri Anaerob (Bau busuk)\n4\n1028\n\nPneumonia\n1029\nKlasifikasi Berdasarkan Klinis KhasKlasifikasi Berdasarkan Klinis Khas\nLobaris/Segmental\n• Mengenai hanya\nspesifik satu\nlobus/segmen paru\nBronkopneumonia\n• Peradangan parenkim\nyang juga dibarengi\ndengn radang bronkus.\nBiasanya pada anak\n•parenkim yang juga\ndibarengi dengn\nradang bronkus.\nBiasanya pada anakteri\ngram negatif;\nPseudomonas sp.,\nKlebsiella sp.\nAspirasi\n•Biasanya pada\nindividu yg refleks\nbatuknya jelek,\ncontoh: pasien stroke\natau pasien tidak\nsadar. Biasanya di\nlobus kanan bawah\nImmunocompromised\n• Pneumocystis\njiroveciin → AIDS\n4\n\nPneumonia\nAnamnesis\n• Demam (dapat > 40oC)\n• Menggigil\n• Batuk dengan dahak mukoid atau purulen, kadang disertai darah\n• Sesak napas\n• Nyeri dada\nPemeriksaan Fisik\n• Inspeksi : Bagian yang sakit tertinggal waktu bernapas\n• Palpasi : Fremitus mengeras\n• Perkusi : Redup\n• Auskultasi : Ronkhi, biasanya di lobus bawah\n1030\n4\n\nPneumonia\nPemeriksaan Penunjang\nLaboratorium\n• Leukositosis\n• Peningkatan LED\n• Pemeriksaan dahak → Kultur Sputum (Gold Standard)\n• Kultur darah dan serologi\n• Kultur darah (+)...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terjadi segera (dalam jam) setelah aspirasi dan merupakan inflamasi non-infeksi (akibat zat dari aspirasi)",
+        "B": "BENAR. Aspiration pneumonia merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Infeksi umumnya terbatas pada saluran napas besar dan tidak menunjukkan infiltrat lobar pada rontgen",
+        "D": "SALAH. Merupakan komplikasi lebih lanjut dari Pneumonia Aspirasi yang membutuhkan waktu 1-2 minggu",
+        "E": "SALAH. Diagnosis vaskular, tidak berhubungan dengan riwayat aspirasi atau gambaran infiltrat lobar dengan demam"
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1082 Seorang laki-laki berusia 20 tahun datang ke IGD rumah sakit karena sesak nafas. Keluhan disertai batuk berdahak yang tidak membaik sejak 1 minggu yang lalu dan panas tubuh. Pasien memiliki riwayat sudah sering beberapa kali mengalami kondisi seperti ini sejak kecil. Pasien memiliki riwayat sempat dirawat selama 1 bulan pada saat baru dilahirkan karena “menguning”. Pasien juga menyatakan bahwa keringat pasien seringkali terasa sangat asin. Pemeriksaan tanda vital didapatkan TD 114/71, HR 112, RR 30, T 38,1, SpO2 91%. Pada pemeriksaan fisik ditemukan suara nafas menurun pada lapang paru kanan dan ronki (+/+). Apa patofisiologi kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infeksi kronik akibat bakteri yang resisten terhadap antibiotik pada umumnya",
+        "B": "Fibrosis pada parenkima paru menyebabkan kolaps segmen paru",
+        "C": "Penumpukan cairan pada alveolus akibat infeksi bakteri",
+        "D": "Penyempitan saluran nafas akibat reaksi hipersensitivitas",
+        "E": "Mutasi gen CFTR yang menganggu sekresi ion klorida"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Definisi\n• Fibrosis kistik adalah kelainan genetik kronik yang bersifat resesif heterogen yang berdampak\npada sistem pernapasan, pencernaan, dan reproduksi.\nEtiologi\n• Mutasi gen Cystic Fibrosis Transmembrane\nConductance (CFTR) pada kromosom 7\n• Gen CFTR mengatur fungsi transport chanel\nion klorida pada tubuh\n• Gangguan pada transport ion klorida di\nchanel tersebut menyebabkan sekresi\nmukus yang sangat tebal dan lengket,\ndisfungsi organ, dan gangguan elektrolit\n4\n1084\nEpidemiologi\n• > 70,000 kasus di dunia\n• Lebih sering pada orang Caucasian\n• 1000 kasus didiagnosis tiap tahun\n• 75% kasus terdiagnosis saat usia > 2 tahun\n\nManifestasi Klinis\n4\nPernapasan\n• Batuk berdahak\nkronik\n• Sesak nafas\n• Sinusitis kronik\n• Infeksi paru\nberulang\n• Bronkiektasis\n• Penurunan hasil\ntes fungsi paru\nPencernaan\n• Insufisiensi\npancreas\n• Early-onset DM\n• Pankreatitis\nberulang\n• Cholelithiasis\n• Sirosis hepar dan\nbiliary\nReproduksi\n• Infertilitas\n• Pria:\n• Azoospermia\n• Vas deferens\ntidak ada\n• Wanita: Mukus\ncerviks sangat\ntebal\nLain-lain\n• Keringat terasa\nasin\n• Palmar wrinkling\nphenomenon\n• Hyponatremia\n• Hypochloremia\n• Hypokalemia\n\n1086\n4\n• a\nAlur diagnosa\nGold standard diagnosis: Sweat test\n• Sweat test menguji kandungan klorida\ndalam keringat à Kandungan klorida dalam\nkeringat menjadi tinggi karena gagal\nreabsorpsi klorida\nGenetic testing\n• Jika hasil sweat test meragukan / ingin\nmemastikan lebih lanjut, dapat dilakukan uji\nmutasi pada gen CFTR",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi bakteri kronik yang sulit diobati merupakan akibat dari gangguan klirens mukosiliar pada fibrosis kistik, bukan penyebab primer kelainan tersebut.",
+        "B": "SALAH. Fibrosis parenkim paru dan kolaps segmen merupakan komplikasi sekunder jangka panjang, bukan mekanisme patofisiologi molekuler primer penyakit ini.",
+        "C": "SALAH. Penumpukan cairan akibat infeksi bakteri merupakan manifestasi pneumonia sekunder akibat mukus kental, bukan kelainan dasar genetik yang menyebabkan keringat asin.",
+        "D": "SALAH. Penyempitan saluran napas akibat reaksi hipersensitivitas merupakan patofisiologi asma bronkial yang tidak berkaitan dengan riwayat keringat asin maupun kolestasis neonatus.",
+        "E": "BENAR. Keluhan infeksi saluran napas berulang sejak kecil, riwayat ikterus neonatorum berkepanjangan, dan keringat terasa sangat asin sangat khas untuk fibrosis kistik akibat mutasi gen CFTR pada kromosom 7 yang mengganggu sekresi kanal ion klorida di sel epitel."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1050 Seorang pria berusia 52 tahun datang ke Puskesmas dengan keluhan sesak napas yang semakin memberat dan batuk berdahak kehitaman sejak 6 bulan yang lalu. Pasien memiliki riwayat bekerja sebagai buruh di tambang batubara selama 20 tahun tanpa menggunakan alat pelindung diri yang memadai. TD 130/80, HR 84, RR 24, T 36.7, SpO2 95%. Pada pemeriksaan fisik ditemukan ronkhi di kedua lapangan paru atas dan clubbing finger (+). Hasil rontgen thoraks menunjukkan gambaran nodul-nodul kecil multipel dengan densitas tinggi yang dominan pada lobus superior kedua paru Apakah diagnosa yang paling sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Beriliosis",
+        "B": "Silikosis",
+        "C": "Asbestosis",
+        "D": "Antrakosis",
+        "E": "Bisinosis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pneumokoniosis\nDefinisi\n• Berasal dari kata Pneuma yang berarti udara; dan Konis yang berarti debu\n• Akumulasi debu (dust) pada paru dan reaksi jaringan paru terhadap zat asing tersebut\n• Bukan merupakan suatu keganasan pada paru-paru\nPatogenesis\n• Adanya paparan terhadap zat asing tertentu dengan efek poten\n• Ukuran partikel tersebut sangat kecil (kisaran 1-5 mikron)\n• Paparan harus berlangsung dalam jangka waktu lama (10 tahun atau lebih)\n1052\n2\n\nPneumokoniosis\n- Silikosis: akibat debu silika\n- Asbetosis: akibat debu asbes\n- Coal worker pneumoconiosis (arthracosis):\nakibat debu batu bara (coal)\n- Byssinosis: akibat debu kapas\n- Bagassosis: akibat debu pohon tebu\n(sugarcane)\n- Farmer’s lung: akibat debu atau spora jamur\natau produk pertanian lainnya\n- Berrylliosis: akibat debu berilium\n- Siderosis: akibat debu oksidan besi\n- Tanosis: akibat debu timah\n- Talcosis: akibat debu talc (magnesium silika)\n- Bauxite fibrosis: akibat debu bauksit\n- Mixed dust pneumoconiosis: paparan debu\nyang telah bercampur\n- Hard metal pneumoconiosis: paparan debu\nlogam seperti cobalt\n1053\n2\nEtiologi\n\nPneumokoniosis\n1054\nDiagnosis\n•Berdasarkan oleh gejala umum seperti sesak, batuk produktif, dan adanya riwayat terpapar inhalan.\nPemeriksaan awal: Rontgen ThoraxPemeriksaan awal: Rontgen Thorax\nSILIKOSIS\nEGGSHELL CLASSIFICATION\nASBESTOSIS\nPLEURAL PLAQUE\nFIBROSIS\nANTRAKOSIS\nBISSINOSIS\nGAMBARAN BAYANGAN\nBERKABUTTatalaksanaTatalaksana\n•Pencegahan → Masker, APD\n•komplikasi → hipertensi pulmonal,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Riwayat pekerjaan terpapar debu berilium (e.g. Industri elektronik)",
+        "B": "SALAH. Riwayat pekerjaan terpapar debu slika (e.g. batu apung, pasir, potong keramik)",
+        "C": "SALAH. Riwayat terpapar debu asbes (e.g. genteng, industri bangunan, galangan kapal)",
+        "D": "BENAR. Antrakosis merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Riwayat pekerjaan terpapar kapas (e.g. pekerja tekstil)"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1065 Seorang laki-laki usia 60 tahun datang ke UGD dengan keluhan sesak napas hebat yang muncul tiba-tiba 1 jam yang lalu. Keluhan disertai nyeri dada kanan yang tajam dan memberat saat menarik napas. Pasien memiliki riwayat operasi penggantian sendi panggul 10 hari yang lalu. TD 100/70, HR 125, RR 28, T 37.2, SpO2 88%. Kondisi umum tampak gelisah, kesadaran kompos mentis, JVP meningkat, pemeriksaan paru vesikuler normal di kedua sisi tanpa ronki atau wheezing. Foto toraks menunjukan hasil dalam batas normal. Hasil EKG menunjukan gambaran gelombang S pada Lead I dengan Q patologis dan T inversi Lead III Apakah diagnosa yang paling tepat untuk kasus pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infark Miokard Akut",
+        "B": "Diseksi Aorta",
+        "C": "Pneumotoraks Spontan",
+        "D": "Pneumonia Komunitas",
+        "E": "Emboli Paru"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Emboli Paru\nDefinisi\n• Obstruksi pada arteri pulmonal oleh thrombus / tumor / udara / lemak yang berasal dari pembuluh\ndarah lain (cth: DVT, AF)\nGejala Klinis\nEmboli paru stabil:\n• Sesak napas\n• Hemoptisis\n• Nyeri dada pleuritik\n• Berdebar-debar\n• Hipoksemia\n• Low grade fever\n1067\n2\nEmboli paru tidak stabil:\n• Tekanan darah <90/60\nmmHg atau MAP <65mmHg\n• CRT >2s\n• Sianosis\n• Akral dingin\n• Penurunan kesadaran\n• RV dysfunction\n\nEmboli Paru\nPresentasi emboli paru bersifat tidak spesifik → membutuhkan faktor risiko dan kecurigaan\nklinis yang kuat → Penilaian dengan Well’s criteria\n1068\nDiagnosa\nWell’s Criteria\nGejala Nilai\nGejala dan tanda DVT 3\nTidak ada diagnosa alternatif yang lebih mungkin 3\nHR >100x/min 1.5\nImmobilisasi >3 hari / Riwayat operasi <4 minggu 1.5\nRiwayat DVT atau PE sebelumnya 1.5\nHemoptysis 1\nRiwayat keganasan dalam pengobatan aktif dalam 6\nbulan kebelakang / sedang dalam perawatan paliatif 1\nInterpretasi:\n• 0-4 = PE unlikely\n• >4 = PE likely\n• 0-1 = Low-risk\n• 2-6 = Intermediate\nrisk\n• >6 = High-risk\n\nEmboli Paru\nPemeriksaan Penunjang\n1069\n2\n• CT Angiography → Gold Standard\n• EKG\n• Sinus takikardi, RV Strain, SIQIIITIII , RBBB, RAD\n• Foto Thorax\n• Westermark Sign\n• Hampton Hump sign\n• Pemeriksaan Laboratorium\n• D-Dimer → meningkat\n• Troponin → meningkat\n• NT-proBNP → Meningkat\n• Ekokardiografi → RV Dysfunction\nHAMPTON HUMP SIGNHAMPTON HUMP SIGN\nSIQIIITIII",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. disertai nyeri dada substernal yang menekan/menjalar, bukan pleuritic. Terdapat kelainan pada segment ST di lead EKG",
+        "B": "SALAH. nyeri dada yang sangat hebat, tajam, dan menjalar ke punggung (robek), serta defisit pulsasi.",
+        "C": "SALAH. menunjukkan gambaran pleural line atau lusen avaskular pada foto toraks",
+        "D": "SALAH. disertai demam, batuk produktif, dan temuan infiltrat pada foto toraks serta ronki pada auskultasi",
+        "E": "BENAR. Emboli Paru merupakan jawaban yang paling tepat."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: UKMPPD Batch Februari 2025 1018 Seorang wanita berusia 55 tahun datang ke IGD dengan keluhan sesak napas dan wajah serta leher terasa bengkak yang semakin memberat sejak 2 minggu terakhir terutama saat menunduk. Pasien memiliki riwayat merokok 1 bungkus per hari selama 30 tahun. Pemeriksaan tanda vital didapatkan TD 130/85, HR 98, RR 28, T 37.0, SpO2 94%. Pemeriksaan fisik didapatkan edema pada wajah dan leher, venektasi pada dinding dada, serta Pemberton’s sign positif. Foto x-ray thorax menunjukan gambaran berikut: Apa diagnosa yang paling tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tumor Pancoast",
+        "B": "Tumor mediastinum",
+        "C": "Aneurisma aorta",
+        "D": "Atelectasis",
+        "E": "Karsinoma paru"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Tumor Mediastinum\nJenis Tumor Mediastinum TerseringJenis Tumor Mediastinum Tersering\nAnterior → 4TAnterior → 4T\n• Thymus (timoma) → Erat kaitan dengan myasthenia gravis (MG)\n• Teratoma → usia muda, ditemukan massa dengan berbagai macam jenis jaringan pada CT-scan\n• Thyroid (retrosternal goiter) → tampak massa menyambung ke leher pada CT-scan\n• Terrible Lymphoma → disertai gejala sistemik “B” (demam, keringat malam, penurunan berat badan)\nMedia\n• Oesophageal Cyst\n• Lymphadenopathy\nPosterior\n• Neuroblastoma\n• Schwannoma/Neurofibroma\n2\n1021\n\nTumor Mediastinum\nGejala Umum dan Menurut LokasiGejala Umum dan Menurut Lokasi\n• Sesak\n• Batuk\n• Nyeri dada\n• Stridor\n• Disfagia\nSindrom Vena Kava SuperiorSindrom Vena Kava Superior\n• Trakea-bronkus → batuk, sesak,\nstridor\n• Esofagus → disfagia\n• N. Frenikus → paralisis diafragma\n• Penekanan sistem saraf → nyeri\ndinding dada\nMenurut Ukuran TumorMenurut Ukuran Tumor\n• Ukuran kecil → asimtomatis, terdiagnosis pada\npemeriksaan rutin\n• Ukuran besar → sindroma vena cava superior, TVJ\nmeningkat\n2\n1022\nManifestasi Klinis\n• Pemberton’s sign (+) → Plethora (+) dan distensi\nvena leher - wajah pada saat pasien mengangkat\ntangan keatas\n\nTumor Mediastinum\n• Pemeriksaan awal → X-Ray Thorax\n• Pemeriksaan lanjutan:\n• CT Scan thorax\n• USG\n• MRI\n• Lab: LED, AFP, B-HCG\n• Bila gagal → torakostomi eksplorasi\n• Baku Emas → Biopsi massa\nSudut tumpul\nTumor Mediastinum\nSudut tumpul\nTumor Mediastinum\nSudut lancip\nTumor Paru\nSudut lancip\nTumor...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ditandai nyeri bahu, atrofi otot tangan, dan sindrom Horner, serta lokasi massa di apeks paru",
+        "B": "BENAR. Tumor mediastinum merupakan jawaban yang paling tepat.",
+        "C": "SALAH. meskipun mediastinum melebar, biasanya tidak menyebabkan sindrom vena kava superior progresif cepat tanpa nyeri dada hebat.",
+        "D": "SALAH. gambaran radiologis khas berupa penarikan struktur mediastinum/trakea ke arah lesi (sakit), bukan pelebaran mediastinum",
+        "E": "SALAH. disingkirkan sementara karena pada foto toraks tidak didapatkan massa atau nodul yang jelas pada parenkim paru 1026"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Febuari 2025 1046 Seorang pria berusia 55 tahun dirawat di ICU akibat pneumonia berat sejak 7 hari yang lalu. Pasien mengalami perburukan pernapasan dengan peningkatan kebutuhan oksigen, sehingga dilakukan intubasi dan ventilasi mekanik. Pemeriksaan tanda vital TD 101/62, HR 102, RR 32 on venti, T 38.5, SpO2 89 venti FiO2 60%. Pemeriksaan fisik menunjukkan retraksi intercostal dan supraklavikular serta ronki basah kasar (+/+). Hasil pemeriksaan AGD pH 7.35, PaCO2 42, PaO2 114, HCO3- 23, PaO2/FiO2 190. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acute respiratory distress syndrome (ARDS)",
+        "B": "Gagal nafas tipe II",
+        "C": "Gagal nafas tipe I",
+        "D": "Acute lung injury",
+        "E": "Sepsis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Acute Respiratory Distress Syndrome (ARDS)\n• Suatu kondisi paru yang mengancam nyawa yang ditandai dengan hipoksemia akut\ndan infiltrat bilateral pada paru akibat edema paru non-kardiogenik yang\nmenyebabkan gagal napas berat.\n• ARDS merupakan salah satu bagian kecil dari kondisi gagal nafas yang dapat\ndisebabkan oleh berbagai macam kondisi penyakit\n1048\n3B\nDefinisi\nEtiologi\nPulmonary causes:\n• Pneumonia (Most common)\n• Kontusio paru\n• Cedera inhalasi\n• Emboli paru massif\n• Neonatal asphyxia (e.g. HMD, TTN, dll)\nExtrapulmonary causes:\n• Sepsis (Most common)\n• Trauma berat (fraktur multipel, luka\nbakar)\n• Pankreatitis akut\n• Transfusi darah masif (TRALI)\n• Overdosis obat / intoksikasi)\n\nAcute Respiratory Distress Syndrome (ARDS)\n• Sesak napas progresif\n• Batuk kering ± produksi sputum\n• Riwayat faktor risiko (sepsis, pneumonia, trauma, transfusi massif)\n1049\n3B\nAnamnesis\nPemeriksaan Fisik\n• Takipnea\n• dispnea berat\n• Penggunaan otot bantu napas\n• Hipoksemia refrakter terhadap terapi oksigen biasa\n• Bunyi paru ronki basah bilateral\n\nAcute Respiratory Distress Syndrome (ARDS)\n1050\nPemeriksaan Penunjang\n• Foto Toraks / CT Scan: Infiltrat bilateral / Ground-glass opacity\n(seperti edema paru, tetapi non-kardiogenik)\n• Gas Darah Arteri: PaO₂/FiO₂ ≤300 mmHg\n• Ekokardiografi: Normal (untuk menyingkirkan penyebab\nkardiogenik → Jika iya, edema paru)\n• Biomarker: NT-Pro-BNP normal (membedakan dari gagal\njantung)\n3B\nGround-glass appearance\nAir-space consolidation\nBilateral patchy...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Acute respiratory distress syndrome (ARDS) merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Hiperkapnik (PaCO2 >45 mmHg)",
+        "C": "SALAH. Hipoksemik (PaO2 <60 mmHg)",
+        "D": "SALAH. Tidak ada riwayat acute lung injury",
+        "E": "SALAH. Tidak ada Riwayat komorbid jantung"
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan berusia 32 tahun datang ke poliklinik dengan keluhan mata dan kulit tampak kuning sejak 2 hari terakhir disertai mual dan muntah hebat. Pasien sedang menjalani pengobatan TB paru kategori 1 fase intensif hari ke-21. Pemeriksaan tanda vital didapatkan TD 110/70, HR 88, RR 20, T 37.1, SpO2 98%. Pemeriksaan fisik didapatkan sklera ikterik dan nyeri tekan regio hipokondriak kanan. Pemeriksaan penunjang fungsi hati menunjukkan SGOT 210, SGPT 245, dan Bilirubin Total 3.5. Apa tindak lanjut yang paling tepat untuk keluhan pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hentikan Pirazinamid dan ganti dengan Streptomisin",
+        "B": "Evaluasi fungsi hati ulang dalam 1 minggu sambil meneruskan obat",
+        "C": "Turunkan dosis OAT menjadi setengah dosis standar dan pemantauan ketat",
+        "D": "Lanjutkan OAT dengan tambahan hepatoprotektor",
+        "E": "Hentikan semua OAT untuk sementara waktu 1036"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tuberkulosis Paru\nDefinisi Etiologi\n• Penyakit paru yang disebabkan oleh\nMycobacterium tuberculosis\n• Bakteri berbentuk batang dan tahan asam → basil\ntahan asam (BTA).\n• Sebagian besar kuman TB menyerang paru, namun\ndapat juga mengenai organ tubuh lainnya\n4\n3A\n1038\nGejala Klinis\n• Batuk ≥ 3 minggu, batuk darah\n• Sesak nafas, nyeri dada\n• Demam subfebris, malaise\n• Keringat malam\n• BB menurun\nPemeriksaan Fisik\n• Inspeksi : Pernapasan tertinggal apabila TB\nparu unilateral\n• Palpasi : Fremitus meningkat\n• Perkusi : Redup\n• Auskultasi : Ronki +/+, bunyi amforik\n\nTuberkulosis Paru\n1039\nRegimen Pengobatan TB Paru\nKategori Jenis kasus Regimen obatTahap awal Tahap lanjutan\nKategori I\n• Pasien kasus baru\n• Pasien TB paru terkonfirmasi bakteriologis\n• Pasien TB paru terdiagnosis klinis\n• TB ekstra paru\n2RHZE 4RH atau 4R3H3\nKategori II\n• Pasien BTA positif yang pernah diobati sebelumnya\n(pengobatan ulang)\n• Pasien kambuh\n• Pasien gagal pengobatan kategori I sebelumnya\n• Pasien yang diobati kembali setelah putus berobat\n2RHZES/RHZE 5RHE atau 5R3H3E3\n4\n3A\nTatalaksana TB ParuTatalaksana TB Paru\nRegimen kategori 2 sudah tidak digunakan karena semakin tersedianya akses TCM\nRekomendasi: pada pasien kambuh, putus berobat, dan gagal pengobatan diperiksakan\nTCM, biakan, dan resistensi. Keputusan selanjutnya disesuaikan dengan hasil pemeriksaan\n\nTuberkulosis Paru\n1040\nBila terjadi efek samping hepatitis imbas obat\npada pasien:\n• Bila ditemukan ikterik / jaundice / bilirbubin >2 → STOP\nOAT\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan pirazinamid dan menggantinya dengan streptomisin saja tetap menyisakan paparan obat hepatotoksik lain dalam regimen kategori 1 seperti rifampisin dan isoniazid.",
+        "B": "SALAH. Evaluasi fungsi hati ulang dalam 1 minggu tanpa tata laksana suportif berisiko memperburuk cedera hepatoseluler yang sudah bermanifestasi sebagai ikterus dan peningkatan SGOT, SGPT, serta bilirubin.",
+        "C": "SALAH. Penurunan dosis OAT menjadi setengah dosis standar tidak dianjurkan karena kadar obat subterapeutik dapat memicu kegagalan terapi dan resistensi Mycobacterium tuberculosis.",
+        "D": "BENAR. Melanjutkan OAT dengan tambahan hepatoprotektor dipilih sesuai kunci jawaban resmi untuk menjaga kesinambungan eradikasi kuman TB pada fase intensif sembari memberikan terapi suportif pelindung fungsi hati.",
+        "E": "SALAH. Penghentian seluruh OAT sementara tidak dipilih pada kunci jawaban soal ini karena menghentikan pengobatan di minggu-minggu awal fase intensif berisiko menurunkan efektivitas supresi kuman TB."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Mei 2025 1004 Seorang pasien, perempuan, 25 tahun, datang ke Instalasi Gawat Darurat (IGD) dengan keluhan sesak napas sejak 2 jam yang lalu. Sesak napas disertai bunyi mengi (wheezing) dan sering timbul saat udara dingin atau saat berolahraga. Pasien mengaku pernah mengalami keluhan serupa 4 kali dalam sebulan terakhir. TD 110/70, HR 90, RR 26, T 36.6, SpO2 96%. Pemeriksaan paru pada auskultasi menunjukkan adanya ekspirasi memanjang dan wheezing di kedua lapangan paru. Apa diagnosa yang paling tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PPOK",
+        "B": "Asma bronkial",
+        "C": "Bronkitis akut",
+        "D": "Bronkitis kronik",
+        "E": "Gagal jantung kongestif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Asma\nDENGAN KARAKTERISTIK\n• Memberat pada malam hari / cuaca dingin\n• Respon terhadap pemberian bronkodilator\nLIMITASI ALIRAN UDARA /\nAIRFLOW LIMITATION\nGEJALA PERNAPASAN\nWheezing / mengi → Terutama saat ekspirasi\npaksa, Sesak napas, Dada tertekan, Batuk\nberdahak, Silent Chest → Status Asmatikus\n1006\n4\nDefinisi\n• Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap\nallergen, bersifat reversible baik dengan atau tanpa pengobatan\nFitur Utama Asma\n\nAsma\n1007\n4\nGejala Klinis\n• Sesak napas\n• Mengi\n• Batuk berulang\n• Dada terasa berat\n• Gejala dicetuskan → infeksi, olahraga, pajanan allergen, perubahan cuaca, zat iritan\nPemeriksaan Fisik\n• Dapat terlihat tanda rinitis alergi atau dermatitis atopi\n• Auskultasi → wheezing ekspiratorik\n\nAsma\n1008\nSpirometri\nHasil spirometriHasil spirometri\nAPEAPE\n4\nPemeriksaan Penunjang\nSpirometri\n•Gold Standard →dilakukan saat stabil\n•Obstruksi respiratori\n•FEV1 ↓ (<80% Prediksi)\n•FEV1/FVC <0.75\n•Reversibilitas\n•FEV meningkat >12% / 200cc pasca bronkodilator\n•Menilai derajat asma\nPeak Flow Meter (APE)\n•Dapat dilakukan saat eksaserbasi\n•Variabilitas >20%\n•Pemantauan terapi\nSpO2\nAGDA → Gagal Nafas / Asma Eksaserbasi berat\n\nAsma\n1009\nDerajat Asma Gejala Gejala Malam Faal Paru\nIntermitten\n• Gejala <1x/minggu\n• Tanpa gejala diluar serangan\n• Eksaserbasi singkat\n≤2x/bulan\nVEP ≥80% nilai prediksi\nAPE ≥80% nilai terbaik\nVariabilitas APE<20%\nPersisten ringan\n• Gejala >1x/minggu tetapi <1x/hari\n• Serangan dapat...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Biasanya pada populasi tua, Riwayat merokok lama, bersifat progresif dan ireversibel",
+        "B": "BENAR. Asma bronkial merupakan jawaban yang paling tepat.",
+        "C": "SALAH. disebabkan oleh infeksi virus dan ditandai dengan batuk yang menonjol. Gejala sesak (mengi) episodik dan riwayat kambuh berulang tidak dominan",
+        "D": "SALAH. Ditentukan secara klinis sebagai batuk produktif hampir setiap hari selama minimal 3 bulan dalam 2 tahun berturut-turut. Tidak sesuai dengan keluhan sesak episodik.",
+        "E": "SALAH. Tidak ditemukan tanda-tanda gagal jantung"
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1020 Seorang wanita, 30 tahun, dibawa ke IGD dengan keluhan sesak napas hebat yang tiba- tiba muncul. Pasien merasa jantung berdebar-debar, tangan kesemutan, dan merasa ketakutan. Pasien menyatakan dirinya berasa seperti akan menjadi gila atau segera mati. Keluhan muncul saat pasien sedang sendiri di rumah. TD 130/80, HR 110, RR 35x/menit, T 36.5, SpO2 99%. Pemeriksaan fisik dan paru tidak ditemukan kelainan. Analisis Gas Darah (AGD) menunjukkan: pH 7.54, PaO2 110, PaCO2 25, HCO3- 28. Apa diagnosa yang tepat untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asidosis Metabolik Terkompensasi",
+        "B": "Alkalosis Metabolik Tak Terkompensasi",
+        "C": "Alkalosis Respiratorik Tak Terkompensasi",
+        "D": "Asidosis Respiratorik Tak Terkompensasi",
+        "E": "Alkalosis Respiratorik Terkompensasi Sebagian"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Keseimbangan Asam Basa\n1022\nJENIS GANGGUAN pH pCO2 HCO3\nAsidosis respiratorik\nMurni (tidak terkompensasi) ↓ ↑ N\nTerkompensasi sebagian ↓ ↑ ↑\nTerkompensasi penuh N ↑ ↑\nAlkalosis respiratorik\nMurni (tidak terkompensasi) ↑ ↓ N\nTerkompensasi sebagian ↑ ↓ ↓\nTerkompensasi penuh N ↓ ↓\n• pH: 7,35-7,45\n• pCO2: 35-45\n• HCO3: 22-26\nGangguan Respiratorik\n• Asidosis Respiratorik\n⎯ Peningkatan kadar PCO2 karena gangguan fungsi paru/retensi CO2\n⎯ Ditemukan pada pasien pneumonia, emfisema, keracunan morfin\n⎯ Mekanisme kompensasi: peningkatan ekskresi H+ oleh ginjal untuk membentuk HCO3\n• Alkalosis Respiratorik\n- Penurunan kadar PCO2 karena gangguan fungsi paru/hiperventilasi\n- Ditemukan pada pasien demam tinggi, keracunan salisilat, histeria\n- Mekanisme kompensasi: menunkan ekskresi H+\n\nKeseimbangan Asam Basa\n1023\nJENIS GANGGUAN pH pCO2 HCO3\nAsidosis metabolik\nMurni (tidak terkompensasi) ↓ N ↓\nTerkompensasi sebagian ↓ ↓ ↓\nTerkompensasi penuh N ↓ ↓\nAlkalosis metabolik\nMurni (tidak terkompensasi) ↑ N ↑\nTerkompensasi sebagian ↑ ↑ ↑\nTerkompensasi penuh N ↑ ↑\n• pH: 7,35-7,45\n• pCO2: 35-45\n• HCO3: 22-26\nGangguan Metabolik\n• Asidosis Metabolik\n⎯ Akibat penurunan kadar HCO3\n⎯ Ditemukan pada pasien DM, tirotoksikosis, dehidrasi\n⎯ Mekanisme kompensasi: tubuh membentuk tambahan HCO3\n• Alkalosis Metabolik\n- Peningkatan kadar HCO3 karena konsumsi/hilangnya substansi asam yang berlebihan\n- Ditemukan pada pasien dengan obstruksi usus, muntah-muntah\n- Mekanisme kompensasi: pernapasan dangkal dan lambat...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pH rendah, HCO3- rendah, dan PaCO2 juga rendah. Tidak sesuai karena pH pasien tinggi.",
+        "B": "SALAH. pH tinggi dan HCO3- tinggi, PaCO2 normal. Tidak sesuai karena HCO3- normal.",
+        "C": "BENAR. Alkalosis Respiratorik Tak Terkompensasi merupakan jawaban yang paling tepat.",
+        "D": "SALAH. pH rendah dan PaCO2 tinggi, HCO3- normal. Tidak sesuai karena pH pasien tinggi dan PaCO2 rendah",
+        "E": "SALAH. pH tinggi, PaCO2 rendah, dan HCO3- rendah. Tidak sesuai karena HCO3- pasien masih dalam batas normal"
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1031 Seorang laki-laki usia 40 tahun datang ke poliklinik dengan keluhan batuk berdahak selama 3 minggu disertai demam ringan dan keringat malam. Pasien memiliki riwayat minum obat TB 1 tahun lalu namun berhenti setelah 2 bulan karena merasa sudah sehat. TD 110/70, HR 92, RR 20, T 37.9, SpO2 97%. Pemeriksaan fisik paru didapatkan ronki basah kasar di apeks paru kanan. Pemeriksaan Tes Cepat Molekuler (TCM) sputum menunjukkan hasil MTB detected, Rifampicin resistance detected. Apa diagnosa yang paling tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TB Monodrug Resistance",
+        "B": "TB Multidrug Resistance (TB-MDR)",
+        "C": "TB Polydrug Resistance",
+        "D": "TB Rifampycin resistance (TB-RR)",
+        "E": "TB Extensive Drug Resistance (TB-XDR) Modifikasi: AIPKI Batch November 2025"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tuberkulosis Paru\nDefinisi Etiologi\n• Penyakit paru yang disebabkan oleh\nMycobacterium tuberculosis\n• Bakteri berbentuk batang dan tahan asam → basil\ntahan asam (BTA).\n• Sebagian besar kuman TB menyerang paru, namun\ndapat juga mengenai organ tubuh lainnya\n4\n3A\n1033\nGejala Klinis\n• Batuk ≥ 2 minggu, batuk darah\n• Sesak nafas, nyeri dada\n• Demam subfebris, malaise\n• Keringat malam\n• BB menurun\nPemeriksaan Fisik\n• Inspeksi : Pernapasan tertinggal apabila TB\nparu unilateral\n• Palpasi : Fremitus meningkat\n• Perkusi : Redup\n• Auskultasi : Ronki +/+, bunyi amforik\n\nTuberkulosis Paru\n1034\nPemeriksaan Penunjang\nBakteriologis\n• Tes cepat molekuler\n• Pemeriksaan Mikroskopis → Sputum BTA pagi – sewaktu\n• Kultur sputum\nPewarnaan Ziehl-NeelsenPewarnaan Ziehl-Neelsen Tes Cepat MolekulerTes Cepat Molekuler Kultur Lowenstein JensenKultur Lowenstein Jensen\n4\n3A\n\nTuberkulosis Paru\n1035\nKlasifikasi Berdasarkan Organ Tubuh Yang Terkena\nTuberkulosis paru TB yang menyerang jaringan parenkim paru\nTuberkulosis ekstra paru TB yang menyerang organ tubuh lain selain paru. Termasuk diantaranya pleura, kelenjargetah bening, tulang, kulit, selaput meningens\nKlasifikasi Berdasarkan Pemeriksaan Mikroskopis Dahak\nTuberkulosis paru BTA\npositif\n◦ BTA min. 1 spesimen (+)\n◦ BTA 1 spesimen (+) dan foto toraks menunjukkan gambaran TB\n◦ BTA min. 1 spesimen (+) setelah pemeriksaan sebelumnya mendapat hasil BTA (-) dan\ntidak ada perbaikan setelah mengkonsumsi antibiotik non OAT\nTuberkulosis paru BTA\nnegatif\n◦ BTA...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Resistensi terhadap 1 OAT kategori I kecuali R",
+        "B": "SALAH. Rifampisin + Isoniazid",
+        "C": "SALAH. Resistensi terhadap >1 OAT kategori I kecuali R&H",
+        "D": "BENAR. TB Rifampycin resistance (TB-RR) merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Rifampisin + isoniazid + Quinolone + salah satu lini ke-2"
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1058 Seorang pria berusia 62 tahun datang ke RSUD dengan keluhan batuk darah sejak 3 minggu yang lalu. Keluhan disertai sesak napas, nyeri dada, dan penurunan berat badan sebanyak 8 kg dalam 2 bulan terakhir. Pasien merupakan perokok berat sejak usia muda dengan riwayat 40 pack-years. TD 130/80, HR 92, RR 24, T 37.0, SpO2 97%. Pada pemeriksaan fisik ditemukan clubbing finger (+) dan suara napas redup pada lapangan tengah paru kiri. Hasil rontgen toraks didapatkan gambaran berikut: Apakah diagnosa yang tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tumor paru",
+        "B": "Tumor mediastinum",
+        "C": "Atelektasis",
+        "D": "Efusi pleura",
+        "E": "Pneumonia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kanker Paru\nDefinisi\n• Seluruh keganasan yang terdapat pada paru baik yang berasal dari paru (primer) maupun\nmetastasis dari tempat lain (sekunder)\nEtiologi\n• Riwayat merokok berkepanjangan (20-30 tahun)\n• Pajanan radiasi\n• Pajanan material inhalasi karsinogenik\n• Riwayat penyakit paru sebelumnya (PPOK atau fibrosis paru)\nKlasifikasi\n• Kanker paru jenis karsinoma bukan sel kecil (KPKBSK = non small cell carcinoma) – 85% kasus\n• Karsinoma sel skuamosa (KSS) – umum pada perokok\n• Adenokarsinoma – umum pada non-perokok\n• Karsinoma sel besar (KSB)\n• Kanker paru jenis karsinoma sel kecil (KPKSK = small cell carcinoma) – 15% kasus\n3A\n1060\n\nKanker Paru\n1061\n3A\nManifestasi Klinis\nFitur Karsinoma mesotelial (Mesothelioma) Karsinoma bronkogenik\nSumber Pleura (lapisan mesotelial) Parenkima paru/ bronkus\nPenyebab Sangat erat ikatanya dengan paparan asbestos Merokok (paling sering), risiko juga meningkat dengan paparan asbestos\nManifestasi\nklnis\nNyeri dada pleuritik, efusi pleura\nberulang, penebalan pleura Batuk kronik dan hemoptisis\nSubtipe Tidak ada • Non-small cell carcinoma – 85%• Small cell carcinoma – 15%\nMasa laten Sangat lama (20–40 tahun) Lebih pendek (10–20 tahun)\nPola\npenyebaran\nInvasi lokal ke pleura, dinding\nparu, dan perikardium\nDapat ber-metastasis dini\n(lymph nodes, organ jauh)\n\nKanker Paru\nAnamnesis\n• Laki-laki, usia tua, riwayat merokok (+)\n• Gejala tidak khas (batuk, sesak napas, nyeri dada yang bersifat kronis)\n• Penurunan berat badan, malaise\nPemeriksaan Fisik\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tumor paru merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Gambaran radiologis berada di sisi medial, obtuse angle (+), spikulasi (-), batas tegas (+)",
+        "C": "SALAH. Gambaran radiologis khas berupa perselubungan homogen dengan penarikan trakea/jantung ke sisi yang sakit, bukan pelebaran mediastinum",
+        "D": "SALAH. Gambaran radiologis khas berupa perselubungan homogen di basal paru dengan sinus kostofrenikus tumpul dan meniscus sign.",
+        "E": "SALAH. Kondisi akut disertai demam dan batuk berdahak. Gambaran radiologis khas berupa infiltrat atau konsolidasi dengan air bronchogram pada parenkim paru."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1008 Seorang perempuan usia 33 tahun datang ke IGD dengan keluhan sesak nafas sejak 2 SMRS. Sebelumnya pasien mengalami sesak setiap hari, disertai bangun setiap malam sebanyak 2x dalam satu bulan. Pada pemeriksaan ditemukan pasien menjawab pertanyaan dokter dalam kata-kata, duduk membungkuk dan gelisah pada pemeriksaan fisik didapatkan TD 120/80; N 121x/menit; RR 32x/menit, SpO2 89%. Dokter melakukan penatalaksanaan awal asma kepada pasien. Berdasarkan derajat kekambuhan dan derajat serangan asma, diagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma persisten ringan, eksaserbasi ringan-sedang",
+        "B": "Asma persisten berat, eksaserbasi ringan-sedang",
+        "C": "Asma persisten berat, eksaserbasi berat",
+        "D": "Asma persisten sedang, eksaserbasi berat",
+        "E": "Asma persisten sedang, eksaserbasi ringan-sedang"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Asma\nDENGAN KARAKTERISTIK\n• Memberat pada malam hari / cuaca dingin\n• Respon terhadap pemberian bronkodilator\nLIMITASI ALIRAN UDARA /\nAIRFLOW LIMITATION\nGEJALA PERNAPASAN\nWheezing / mengi → Terutama saat ekspirasi\npaksa, Sesak napas, Dada tertekan, Batuk\nberdahak, Silent Chest → Status Asmatikus\n1010\n4\nDefinisi\n• Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap\nallergen, bersifat reversible baik dengan atau tanpa pengobatan\nFitur Utama Asma\n\nAsma\n1011\n4\nGejala Klinis\n• Sesak napas\n• Mengi\n• Batuk berulang\n• Dada terasa berat\n• Gejala dicetuskan → infeksi, olahraga, pajanan allergen, perubahan cuaca, zat iritan\nPemeriksaan Fisik\n• Dapat terlihat tanda rinitis alergi atau dermatitis atopi\n• Auskultasi → wheezing ekspiratorik\n\nAsma\n1012\nDerajat Asma Gejala Gejala Malam Faal Paru\nIntermitten\n• Gejala <1x/minggu\n• Tanpa gejala diluar serangan\n• Eksaserbasi singkat\n≤2x/bulan\nVEP ≥80% nilai prediksi\nAPE ≥80% nilai terbaik\nVariabilitas APE<20%\nPersisten ringan\n• Gejala >1x/minggu tetapi <1x/hari\n• Serangan dapat mengganggu aktivitas dan tidur\n>2x/bulan\nVEP 1 ≥80% nilai prediksi\nAPE ≥80% nilai terbaik,\nVariabilitas APE 20-30%\nPersisten sedang\n• Gejala setiap hari\n• Serangan mengganggu aktivitas dan tidur\n• Membutuhkan bronkodilator setiap hari\n>1x/minggu\nVEP 1 60-80% nilai prediksi\nAPE 60-80% terbaik\nVariabilitas APE > 30%\nPersisten berat\n• Gejala terus menerus\n• Sering kambuh\n• Aktivitas fisik terbatas\nSering\nVEP 1 ≤ 60% nilai prediksi\nAPE...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kurang tepat",
+        "B": "SALAH. Kurang tepat",
+        "C": "SALAH. Kurang tepat",
+        "D": "BENAR. Asma persisten sedang, eksaserbasi berat merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Kurang tepat"
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1028 Seorang laki-laki berusia 35 tahun datang ke poliklinik dengan keluhan sesak napas dan batuk yang memberat saat bekerja di pabrik roti sejak 3 bulan terakhir dan membaik saat hari libur. Pemeriksaan tanda vital didapatkan TD 120/80, HR 88, RR 24, T 36.5, SpO2 96%. Pemeriksaan fisik didapatkan ekspirasi memanjang dan bunyi mengi (wheezing) pada kedua lapang paru. Pemeriksaan spirometri menunjukkan peningkatan FEV1 sebesar 15% setelah pemberian bronkodilator Apakah diagnosa yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Baker’s lung disease",
+        "B": "Monday lung disease",
+        "C": "Sugar cane worker pneumonitis",
+        "D": "Potter’s rot disease",
+        "E": "Asbestosis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pneumokoniosis\nDefinisi\n• Berasal dari kata Pneuma yang berarti udara; dan Konis yang berarti debu\n• Akumulasi debu (dust) pada paru dan reaksi jaringan paru terhadap zat asing tersebut\n• Bukan merupakan suatu keganasan pada paru-paru\nPatogenesis\n• Adanya paparan terhadap zat asing tertentu dengan efek poten\n• Ukuran partikel tersebut sangat kecil (kisaran 1-5 mikron)\n• Paparan harus berlangsung dalam jangka waktu lama (10 tahun atau lebih)\n1030\n2\n\nPneumokoniosis\n- Silikosis: akibat debu silika\n- Asbetosis: akibat debu asbes\n- Coal worker pneumoconiosis (arthracosis):\nakibat debu batu bara (coal)\n- Byssinosis: akibat debu kapas\n- Bagassosis: akibat debu pohon tebu\n(sugarcane)\n- Farmer’s lung: akibat debu atau spora jamur\natau produk pertanian lainnya\n- Berrylliosis: akibat debu berilium\n- Siderosis: akibat debu oksidan besi\n- Tanosis: akibat debu timah\n- Talcosis: akibat debu talc (magnesium silika)\n- Bauxite fibrosis: akibat debu bauksit\n- Mixed dust pneumoconiosis: paparan debu\nyang telah bercampur\n- Hard metal pneumoconiosis: paparan debu\nlogam seperti cobalt\n1031\n2\nEtiologi\n\nPneumokoniosis\n1032\nDiagnosis\n•Berdasarkan oleh gejala umum seperti sesak, batuk produktif, dan adanya riwayat terpapar inhalan.\nPemeriksaan awal: Rontgen ThoraxPemeriksaan awal: Rontgen Thorax\nSILIKOSIS\nEGGSHELL CLASSIFICATION\nASBESTOSIS\nPLEURAL PLAQUE\nFIBROSIS\nANTRAKOSIS\nBISSINOSIS\nGAMBARAN BAYANGAN\nBERKABUTTatalaksanaTatalaksana\n•Pencegahan → Masker, APD\n•Tatalaksana komplikasi → hipertensi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Baker’s lung disease (baker’s asthma) merupakan asma akibat kerja pada pekerja pabrik roti akibat sensitisasi alergen tepung yang membaik saat hari libur dan menunjukkan obstruksi reversibel dengan peningkatan FEV1 ≥12% pascabronkodilator.",
+        "B": "SALAH. Monday lung disease (bisinosis) terjadi akibat paparan debu kapas atau tekstil dengan keluhan sesak yang khas memberat pada hari pertama kembali bekerja setelah libur.",
+        "C": "SALAH. Sugar cane worker pneumonitis (bagassosis) merupakan pneumonitis hipersensitivitas akibat inhalasi debu ampas tebu yang terkontaminasi spora termofilik.",
+        "D": "SALAH. Potter’s rot disease merupakan istilah lain untuk silikosis pada pekerja tambang atau keramik akibat inhalasi kronik debu silika bebas.",
+        "E": "SALAH. Asbestosis merupakan penyakit paru interstisial restriktif akibat paparan serat asbes jangka panjang yang tidak menunjukkan reversibilitas bronkodilator bermakna."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: UKMPPD Batch Februari 2025 1023 Seorang Wanita datang ke IGD dengan keluhan nafas sejak 3 jam yang lalu. Keluarga pasien menyatakan sebelumnya sering mengalami sesak namun tidak separah ini. Pasien tampak gelisah dan keringatan. Pemeriksaan tanda vital didapatkan TD 110/70, HR 134, RR 38, T 36,8, SpO2 90%. Pemeriksaan fisik ditemukan posisi duduk membungkuk ke depan, retraksi intercostal (+/+), suara nafas wheezing difus (+/+). Apa derajat serangan yang tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma eksaserbasi derajat berat",
+        "B": "Asma eksaserbasi derajat sedang",
+        "C": "Asma eksaserbasi derajat ringan",
+        "D": "Asma eksaserbasi derajat kritis",
+        "E": "Asma eksaserbasi derajat mengancam jiwa"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Asma\nDENGAN KARAKTERISTIK\n• Memberat pada malam hari / cuaca dingin\n• Respon terhadap pemberian bronkodilator\nLIMITASI ALIRAN UDARA /\nAIRFLOW LIMITATION\nGEJALA PERNAPASAN\nWheezing / mengi → Terutama saat ekspirasi\npaksa, Sesak napas, Dada tertekan, Batuk\nberdahak, Silent Chest → Status Asmatikus\n1025\n4\nDefinisi\n• Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap\nallergen, bersifat reversible baik dengan atau tanpa pengobatan\nFitur Utama Asma\n\nAsma\n1026\nTanda dan gejala Ringan Sedang Berat Mengancam Jiwa\nCara berbicara Satu kalimat Penggalan kalimat/beberapa kata Kata demi kata Tidak berbicara\nPosisi Dapat tidur telentang Duduk Duduk membungkuk (Tripod position) Biasanya tertidur\nKesadaran Semakin gelisah Gelisah Gelisah Mengantuk, kesadaran menurun\nFrekuensi napas < 30 x/menit > 30 x/menit\nNadi 100 – 120 x/menit > 120 x/menit\nMengi/wheezing Akhir ekspirasi Inspirasi dan ekspirasi Silent Chest\nAPE > 50% Prediksi < 50% Prediksi\n4\nDerajat Serangan (Eksaserbasi) Asma\n\nAsma\n1027\n• Beta 2 agonist kerja singkat (SABA)\n• O2, target saturasi 93–95% (anak 94-98%\n• Pertimbangkan ipratropium bromide\n(SAMA) – pada derajat sedang\n• Kortikosteroid oral - pada derajat\nsedang\n• Beta 2 agonist kerja singkat (SABA)\n• O2, target saturasi 93–95% (anak 94-98%\n• Pertimbangkan ipratropium bromide\n(SAMA) – pada derajat sedang\n• Kortikosteroid oral - pada derajat\nsedang\n• Beta 2 agonist kerja singkat (SABA)\n• Ipratropium bromide (SAMA)\n• O2, target saturasi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asma eksaserbasi derajat berat merupakan jawaban yang paling tepat.",
+        "B": "SALAH. berbicara penggalan kalimat (Frasa), posisi duduk, HR <120, RR<30, SpO2 >90%",
+        "C": "SALAH. berbicara dalam kalimat penuh, dapat tidur terlentang, HR <120, RR<30, SpO2 >90%",
+        "D": "SALAH. tidak ada derajat berikut",
+        "E": "SALAH. silent chest (+), pasien tidak sadar diri"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1084 Seorang perempuan berusia 48 tahun datang ke poliklinik paru dengan keluhan batuk berdahak yang dialaminya hampir setiap hari selama 5 tahun terakhir. Pasien mengaku dalam sekali batuk dapat mengeluarkan dahak yang sangat banyak, sekitar setengah cangkir, kental, dan berwarna kekuningan. Ia juga mengeluhkan sesekali batuk darah dan napas yang berbau tidak sedap. Tanda vital TD 120/70, HR 92, RR 22, T 37.1, SpO2 97%. Pada pemeriksaan fisik, ditemukan jari tabuh pada kedua tangan dan terdengar ronkhi basah kasar di kedua basal paru yang tidak hilang setelah batuk. Pemeriksaan penunjang foto toraks menunjukkan adanya gambaran \"tram track\" dan penebalan dinding bronkus Pemeriksaan penunjang apakah yang menjadi baku emas untuk menegakkan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Spirometri",
+        "B": "Bronkoskopi",
+        "C": "Analisis gas darah",
+        "D": "CT-Scan Toraks Resolusi Tinggi (HRCT)",
+        "E": "Kultur dahak"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bronkiektasis\nDefinisi\n• Berasal dari kata bronki (bronkus) dan ektasis (dilatasi)\n• Dilatasi bronkus yang bersifat abnormal dan permanen\n• Dilatasi dapat bersifat fokal atau difus\nEtiologi\n• Infeksi → Klebsiella pneumoniae\n• Genetik → kistik fibrosis\n• Sumbatan bronkus\n1086\n3B\n\nBronkiektasis\nManifestasi Klinis\n• Pada umumnya batuk berdahak, beberapa batuk kering lama.\n• Sputum mukoid, mukopurulen, kental atau campuran ketiganya yang\ndikenal dengan sputum tiga lapis\n• Hemoptisis (50-70%)\n• Lemas, penurunan BB, mialgia\n• Dispneu, mengi\n• Demam, nyeri dada pleuritic\nPemeriksaan Fisik\n• Takipneu\n• Suara pernapasan bronkial, ekspirasi memanjang\n• Ronki basah\n• Mengi\n• Clubbing finger\n• Jika disertai penyakit sistemik → hipoksemia kronik, kor pulmonal, gagal ventrikel kanan\n1087\n3B\n\nBronkiektasis\nPemeriksaan Penunjang\nFoto Thorax\n• Gambaran khas pada Rontgen:\n• Tubular / cylindrical → Tram track line\n• Varicose → String of beads\n• Sacular → Honeycomb Appereance\nCT Scan Resolusi Tinggi (HRCT) → Gold Standard\n• Bronchial tapering menurun, bronkus terlihat 1 cm pada\ntepi paru, rasio ukuran bronkoarteri Meningkat (Tanda\nSignet-ring)\n1088\nHONEYCOMB APPEREANCE\nSIGNET RING SIGN\nTRAM TRACK LINE\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berguna untuk menilai fungsi paru (biasanya menunjukkan pola obstruktif), namun tidak bisa menegakkan diagnosis bronkiektasis",
+        "B": "SALAH. Diindikasikan untuk mencari penyebab sumbatan atau mengambil sampel, bukan untuk diagnosis primer kelainan struktur bronkus",
+        "C": "SALAH. Digunakan untuk menilai tingkat keparahan gagal napas, bukan untuk mendiagnosis penyebabnya",
+        "D": "BENAR. CT-Scan Toraks Resolusi Tinggi (HRCT) merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Penting untuk mengidentifikasi patogen penyebab eksaserbasi dan memandu terapi antibiotik, tetapi tidak mendiagnosis bronkiektasis itu sendiri. 1089"
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1035 Seorang pria 56 tahun datang ke poliklink paru dengan keluhan batuk berdahak yang tak kunjung sembuh. Batuk berdahak terkadang sangat tebal dan bisa disertai darah sesekali. Keluhan serupa disangkal pada keluarga pasien. Pasien memiliki Riwayat merokok 1 bungkus/hari sejak masuk SMA. Pada pemeriksaan tanda vital TD 136/78, HR 84, RR 30, SpO2 91%, dan T 36,7. Pada pemeriksaan fisik didapatkan clubbing finger (+), peningkatan suara nafas (bronkial) dan ekspirasi memanjang. Pada saat koleksi sputum oleh perawat, perawat melaporkan tampak dahak membentuk gambaran tiga lapis. Dokter ingin menyarankan pemeriksaan lebih lanjut. Apakah pemeriksaan baku emas pada kondisi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MRI scan",
+        "B": "High resolution CT scan",
+        "C": "Chest X-ray",
+        "D": "Kultur sputum",
+        "E": "Bronchoscopy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bronkiektasis\nDefinisi\n• Berasal dari kata bronki (bronkus) dan ektasis (dilatasi)\n• Dilatasi bronkus yang bersifat abnormal dan permanen\n• Dilatasi dapat bersifat fokal atau difus\nEtiologi\n• Infeksi → Klebsiella pneumoniae\n• Genetik → kistik fibrosis\n• Sumbatan bronkus\n1037\n3B\n\nBronkiektasis\nManifestasi Klinis\n• Pada umumnya batuk berdahak, beberapa batuk kering lama.\n• Sputum mukoid, mukopurulen, kental atau campuran ketiganya yang\ndikenal dengan sputum tiga lapis\n• Hemoptisis (50-70%)\n• Lemas, penurunan BB, mialgia\n• Dispneu, mengi\n• Demam, nyeri dada pleuritic\nPemeriksaan Fisik\n• Takipneu\n• Suara pernapasan bronkial, ekspirasi memanjang\n• Ronki basah\n• Mengi\n• Clubbing finger\n• Jika disertai penyakit sistemik → hipoksemia kronik, kor pulmonal, gagal ventrikel kanan\n1038\n3B\n\nBronkiektasis\nPemeriksaan Penunjang\nFoto Thorax\n• Gambaran khas pada Rontgen:\n• Tubular / cylindrical → Tram track line\n• Varicose → String of beads\n• Sacular → Honeycomb Appereance\nCT Scan Resolusi Tinggi (HRCT) → Gold StandardCT Scan Resolusi Tinggi (HRCT) → Gold Standard\n• Bronchial tapering menurun, bronkus terlihat 1 cm pada\ntepi paru, rasio ukuran bronkoarteri Meningkat (Tanda\nSignet-ring)\n1039\nHONEYCOMB APPEREANCE\nSIGNET RING SIGNSIGNET RING SIGN\nTRAM TRACK LINETRAM TRACK LINE\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kurang tepat",
+        "B": "BENAR. High resolution CT scan merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Skrining awal",
+        "D": "SALAH. Kurang tepat",
+        "E": "SALAH. Kurang tepat"
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Pria, 69 tahun, dibawa ke IGD RS Sukakamu dengan penurunan kesadaran sejak 3 jam yang lalu. Sebelumnya, pasien mengalami demam sejak 3 minggu, keringat malam hari, terkadang batuk darah, serta terlihat semakin kurus. Pemeriksaan fisik didapatkan penurunan kesadaran, TD 140/80 mmHg, HR 100x/m, RR 24x/m, Suhu 38,2oC. Ta n d arangsang meningeal (+), ronki pada seluruh lapang paru. Tiba-tiba ketika dokter ingin melakukan pemeriksaan lebih lanjut, pasien meronta-ronta, berteriak, mengaku melihat genderuwo yang ingin memakannya. Diagnosis yang sesuai untuk kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Demensia vaskular",
+        "B": "Demensia Alzheimer",
+        "C": "Demensia frontotemporal",
+        "D": "Delirium",
+        "E": "Skizofrenia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 69 tahun\n• Penurunan kesadaran sejak 3 jam yang lalu, kemudian tiba-tiba meronta, berteriak, dan \nmelihat genderuwo → kesadaran fluktuatif\n• Riwayat = demam sejak 3 minggu, keringat malam hari, terkadang batuk darah, serta\nterlihat semakin kurus → suspek TB\n• Pemeriksaan fisik = penurunan kesadaran, suhu 38,2oC, tanda rangsang meningeal (+), \nronki pada seluruh lapang paru → meningoensefalitis TB\n\nDelirium\n• Delirium = sindrom yang ditandai dengan gangguan kesadaran dan kognisi \nyang terjadi secara akut dan berfluktuasi\n• Manifestasi Klinis\n• berkurangnya atensi, defisit memori, disorientasi, dan gangguan berbahasa;\n• agitasi psikomotor;\n• gangguan persepsi;\n• gangguan emosi;\n• kekacauan arus dan isi pikir;\n• gangguan siklus tidur-bangun;\n• terjadi dalam periode waktu yang pendek dan cenderung berfluktuasi dalam sehari.\n22\nSumber : PPDGJ III\n\nDelirium\n• Kriteria Diagnosis\n• Gangguan kesadaran (berkurangnya kejernihan kewaspadaan terhadap lingkungan), ditandai\ndengan berkurangnya kemampuan memfokuskan, mempertahankan dan mengalihkan\nperhatian.\n• Perubahan kognisi (defisit memori, disorientasi, gangguan berbahasa) atau gangguan\npersepsi yang tidak dikaitkan dengan demensia.\n• Gangguan psikomotor berupa hipoaktivitas atau hiperaktivitas, pengalihan aktivitas yang \ntidak terduga, waktu bereaksi yang lebih panjang, arus pembicaran yang...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Demensia vaskular terjadi akibat gangguan serebrovaskular kronis dengan penurunan kognitif bertahap (stepwise) dan kesadaran tetap jernih.",
+        "B": "SALAH. Demensia Alzheimer merupakan penurunan fungsi kognitif kronik progresif tanpa gangguan kesadaran akut yang berfluktuasi.",
+        "C": "SALAH. Demensia frontotemporal berlangsung kronik dengan perubahan kepribadian atau bahasa secara bertahap, bukan penurunan kesadaran akut akibat infeksi.",
+        "D": "BENAR. Delirium merupakan jawaban yang paling tepat.",
+        "E": "SALAH. berlangsung minimal 1 bulan Onset > 6 bulan/kronis"
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch November 2025 984 Seorang pasien, laki-laki, 35 tahun, datang ke puskesmas untuk kontrol rutin program pengobatan TB bulan ke-6. Pasien kemudian menjalani pemeriksaan sputum BTA. Pasien telah rutin menjalani pengobatan OAT kategori I selama 6 bulan terakhir. TD 120/80, HR 88, RR 20, T 36.6, SpO2 98%. Pemeriksaan fisik dalam batas normal. Hasil pemeriksaan sputum BTA menunjukkan hasil positif (++). Apakah diagnosis yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TB kasus relaps",
+        "B": "TB kasus putus obat",
+        "C": "TB kasus kronik",
+        "D": "TB kasus baru",
+        "E": "TB kasus gagal pengobatan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Tuberkulosis Paru\nDefinisi Etiologi\n• Penyakit paru yang disebabkan oleh\nMycobacterium tuberculosis\n• Bakteri berbentuk batang dan tahan asam → basil\ntahan asam (BTA).\n• Sebagian besar kuman TB menyerang paru, namun\ndapat juga mengenai organ tubuh lainnya\n4\n3A\n986\nGejala Klinis\n• Batuk ≥ 3 minggu, batuk darah\n• Sesak nafas, nyeri dada\n• Demam subfebris, malaise\n• Keringat malam\n• BB menurun\nPemeriksaan Fisik\n• Inspeksi : Pernapasan tertinggal apabila TB\nparu unilateral\n• Palpasi : Fremitus meningkat\n• Perkusi : Redup\n• Auskultasi : Ronki +/+, bunyi amforik\n\nTuberkulosis Paru\n987\n4\n3A\nAlur Diagnostik (Tanpa TCM)Alur Diagnostik (Tanpa TCM)\n\nTuberkulosis Paru\n988\n4\n3A\nAlur Diagnostik (TCM Tersedia)Alur Diagnostik (TCM Tersedia)\n\nTuberkulosis Paru\n989\nKlasifikasi Berdasarkan Organ Tubuh Yang Terkena\nTuberkulosis paru TB yang menyerang jaringan parenkim paru\nTuberkulosis ekstra paru TB yang menyerang organ tubuh lain selain paru. Termasuk diantaranya pleura, kelenjargetah bening, tulang, kulit, selaput meningens\nKlasifikasi Berdasarkan Pemeriksaan Mikroskopis Dahak\nTuberkulosis paru BTA\npositif\n◦ BTA min. 1 spesimen (+)\n◦ BTA 1 spesimen (+) dan foto toraks menunjukkan gambaran TB\n◦ BTA min. 1 spesimen (+) setelah pemeriksaan sebelumnya mendapat hasil BTA (-) dan\ntidak ada perbaikan setelah mengkonsumsi antibiotik non OAT\nTuberkulosis paru BTA\nnegatif\n◦ BTA (-/-) dan Rontgen → TB Paru\n◦ kultur kuman TB (+)\n◦ (-) respon setelah pemberian antibiotik non...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasien yang sebelumnya sudah dinyatakan sembuh atau pengobatan lengkap, namun kembali sakit TB (BTA positif/kultur positif).",
+        "B": "SALAH. Pasien yang tidak minum OAT berturut-turut 2 bulan atau lebih setelah menjalankan OAT >1 bulan",
+        "C": "SALAH. Pasien yang hasil BTA sputumnya tetap positif setelah menyelesaikan pengobatan ulang kategori 2.",
+        "D": "SALAH. Pasien yang belum pernah mendapatkan OAT atau sudah pernah minum OAT kurang dari 1 bulan",
+        "E": "BENAR. TB kasus gagal pengobatan merupakan jawaban yang paling tepat."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pasien berusia 29 tahun datang ke IGD dengan keluhan sesak napas, demam, dan batuk. Setelah dilakukan berbagai pemeriksaan, dokter jaga mendiagnosis pasien dengan pneumonia bakterialis. Pasien pun diberikan obat amoxicillin. Sebelumnya dokter tersebut sudah bertanya kepada pasien mengenai riwayat alergi dan pasien menyatakan tidak ada riwayat alergi obat apapun. Setelah 3 hari mengkonsumsi obat, pasien datang kembali ke IGD dengan keluhan kulit di hampir seluruh bagian tubuh melepuh dan mengelupas. Dokter pun mendiagnosis pasien terkena Stevens Johnson’s Syndrome. Termasuk dalam kategori medical non-error apakah kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acceptable risk",
+        "B": "Unforeseeable risk",
+        "C": "Unavoidable risk",
+        "D": "Complication",
+        "E": "Predictable risk"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Insiden Keselamatan Pasien (Permenkes, 2017)\nBelum Kena\nPasien\nKejadian Potensial Cedera\n(KPC)\nKejadian Nyaris Cedera\n(KNC)\nSudah Kena\nPasien\nKejadian Tidak Cedera\n(KTC)\nKejadian Tidak Diharapkan\n(KTD)\nSentinel\nAlat yang tidak sesuai standar/sudah lama tidak\ndikalibrasi\nClue: HAMPIR (Contoh: Perawat akan menginjeksikan\ncefepime, ternyata yang diambil ceftazidime, lalu\nsadar kalau salah sebelum menginjeksikan)\n“Sudah melakukan, tidak ada damage”\n(Contoh: Salah memasukkan obat, tetapi tidak ada\nkeluhan/damage)\nTerdapat damage, namun reversible\nDamage, irreversible (contoh: Kematian, kecacatan)\nNear\nMiss\n\nInsiden Keselamatan Pasien\nMedical Error\nProcess of Care\n(Medical Non-Error)\nPasien tidak\ncedera\nPasien\ncedera\nNear Miss\nPasien\ncedera\nCommision\nOmmision\nPreventable\nAdverse Event\nUnpreventable\nAdverse Event\nAcceptable Risk\nUnforseeable Risk\nComplication of Disease\nKelalaian Medis\nMelakukan suatu tindakan = KTC\nTidak mengambil tindakan yang\nseharusnya diambil\nUnavoidable Risk\n\nMedical Non-Errors\nUnforseeable Risk\n• Risiko medik yang tidak dapat diketahui sebelumnya, tidak dapat diprediksi\nAcceptable Risk\n• Risiko yang dapat diterima pasien saat tindakan medik dilakukan\nUnavoidable Risk\n• Risiko medik yang tidak dapat dihindarkan\nComplication\n• Komplikasi dari penyakit/tindakan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, risiko yang dapat diterima pasien saat tindakan medik dilakukan",
+        "B": "BENAR. Unforeseeable risk merupakan jawaban yang paling tepat.",
+        "C": "SALAH. kurang tepat, risiko medik yang tidak dapat dihindari",
+        "D": "SALAH. kurang tepat, komplikasi dari penyakit/tindakan",
+        "E": "SALAH. kurang tepat 1109"
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Pria berusia 27 tahun datang ke poli RS karena keluhan batuk berdahak dan sesak. Keluhan tersebut diakui oleh pasien sejak satu tahun terakhir dan memberat dalam 2 minggu terakhir. Keluhan juga disertai penurunan berat badan dan demam. Riwayat keluarga dengan keluhan serupa (+). Pada pemeriksaan tanda vital didapatkan TD 120/80 mmHg, HR 100x/menit, RR 30x/menit, suhu 37,3 C. Pemeriksaa fisik didapatkan ronkhi basah kasar pada apeks paru. Dilakukan pemeriksaan klorida keringat, didapatkan hasil 70 mmol/l. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonitis hipersensitif",
+        "B": "Sjogren syndrome",
+        "C": "Tu r n e rsyndrome",
+        "D": "Multiple sclerosis",
+        "E": "Cystic Fibrosis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 27 tahun\n• Batuk berdahak dan sesak sejak satu tahun terakhir dan memberat dalam 2 minggu\nterakhir, penurunan berat badan dan demam\n• Riwayat keluarga dengan keluhan serupa (+) \n• TTV : TD 120/80 mmHg, HR 100x/menit, RR 30x/menit, suhu 37 ,8 C\n• PF : ronkhi basah kasar pada apeks paru\n• Tes klorida keringat: 70 mmol/l (N < 39 mmol/l)\n\nFibrosis Kistik\n• Merupakan kelainan genetik yang bersifat autosomal resesif heterogen\nmutasi pada gen regulator transmembrana fibrosis kistik/cystic fibrosis \ntransmembrane conductance regulator (CFTR)\n• Ditandai dengan infeksi saluran napas kronik → berujung menjadi\nbronkiektasis serta bronkiolektasis, insufisiensi kelenjar eksokrin\npancreas dan disfungsi intestinal, fungsi kelenjar keringat abnormal, \ndan disfungsi urogenital\n15\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI\n\nFibrosis Kistik\n• Te r b a g imenjadi\n1. Fibrosis kistik klasik → kehilangan 2 fungsi mutasi gen CFTR disertai gejala\nkhas fibrosis kistik seperti infeksi bakteri kronik saluran napas dan sinus, \ngangguan pencernaan lemak, infertilitas laki-laki, dan peningkatan konsentrasi\nchlor pada keringat\n2. Fibrosis kistik non-klasik → memiliki paling sedikit 1 salinan gen mutant yang \nmemberikan sebagian fungsi protein CFTR ; sehingga gejala fibrosis kistik\nkurang khas\n15\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi...\n\n15\nSumber :...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peradangan interstitial paru akibat hipersensitivitas terhadap berbagai paparan lingkungan ditandai dengan kelainan pada suatu cluster dengan lingkungan atau pekerjaan yang sama",
+        "B": "SALAH. penyakit autoimun kronis pada kelenjar air liur dan mata yang menyebabkan mata dan mulut kering",
+        "C": "SALAH. gangguan defek kromosom 45 XO yang menyebabkan tubuh pendek dan insufisiensi ovarium",
+        "D": "SALAH. gangguan demielinasi sistem saraf pusat yang menyebabkan diplopia, ataxia, disarthria",
+        "E": "BENAR. Cystic Fibrosis merupakan jawaban yang paling tepat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1059 Seorang pria 48 tahun datang ke poliklink paru dengan keluhan batuk berdahak yang tak kunjung sembuh. Batuk berdahak terkadang sangat tebal dan bisa disertai darah sesekali. Pasien juga merasa semakin hari nafas terasa semakin berat dan mudah lelah. Pasien memiliki Riwayat merokok 1,5 bungkus/hari sejak masuk SMP. Pada pemeriksaan tanda vital TD 141/85, HR 101, RR 31, SpO2 93%, dan T 36,7. Pada pemeriksaan fisik didapatkan clubbing finger (+), peningkatan suara nafas (bronkial) dan ekspirasi memanjang. Pada saat koleksi sputum oleh perawat, perawat melaporkan tampak dahak membentuk gambaran tiga lapis. Hasil foto thoraks menunjukan gambaran sarang lebah (+). Apakah diagnosa klinis yang paling mungkin untuk pasien diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkitis kronik",
+        "B": "Bronkiektasis",
+        "C": "Tuberkulosis paru",
+        "D": "Kanker paru",
+        "E": "PPOK"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Definisi\n• Berasal dari kata bronki (bronkus) dan ektasis (dilatasi)\n• Dilatasi bronkus yang bersifat abnormal dan permanen\n• Dilatasi dapat bersifat fokal atau difus\nEtiologi\n• Infeksi à Klebsiella pneumoniae\n• Genetik à kistik fibrosis\n• Sumbatan bronkus\n1061\n3B\n\nManifestasi Klinis\n• Pada umumnya batuk berdahak, beberapa batuk kering lama.\n• Sputum mukoid, mukopurulen, kental atau campuran ketiganya yang\ndikenal dengan sputum tiga lapis\n• Hemoptisis (50-70%)\n• Lemas, penurunan BB, mialgia\n• Dispneu, mengi\n• Demam, nyeri dada pleuritic\nPemeriksaan Fisik\n• Takipneu\n• Suara pernapasan bronkial, ekspirasi memanjang\n• Ronki basah\n• Mengi\n• Clubbing finger\n• Jika disertai penyakit sistemik à hipoksemia kronik, kor pulmonal, gagal ventrikel kanan\n1062\n3B\n\nPemeriksaan Penunjang\nFoto Thorax\n• Gambaran khas pada Rontgen:\n• Tubular / cylindrical à Tram track line\n• Varicose à String of beads\n• Sacular à Honeycomb Appereance\nCT Scan Resolusi Tinggi (HRCT) à Gold Standard\n• Bronchial tapering menurun, bronkus terlihat 1 cm pada\ntepi paru, rasio ukuran bronkoarteri Meningkat (Tanda\nSignet-ring)\n1063\nHONEYCOMB APPEREANCE\nSIGNET RING SIGN\nTRAM TRACK LINE\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkitis kronik ditandai batuk berdahak minimal 3 bulan dalam 2 tahun berturut-turut tanpa gambaran dilatasi bronkus permanen atau sarang lebah (honeycomb) serta sputum tiga lapis.",
+        "B": "BENAR. Gejala batuk produktif kronik disertai hemoptisis, jari tabuh (clubbing finger), dahak khas tiga lapis, dan gambaran sarang lebah (honeycomb appearance) pada foto toraks merupakan temuan klasik bronkiektasis akibat dilatasi bronkus permanen.",
+        "C": "SALAH. Tuberkulosis paru umumnya menunjukkan infiltrat, kavitas, atau kalsifikasi pada apeks paru tanpa gambaran sputum tiga lapis khas bronkiektasis.",
+        "D": "SALAH. Kanker paru biasanya memperlihatkan massa soliter atau efusi pleura pada foto toraks disertai penurunan berat badan progresif, bukan sputum tiga lapis dan gambaran sarang lebah difus.",
+        "E": "SALAH. PPOK ditandai hiperinflasi paru dan diafragma mendatar pada foto toraks akibat keterbatasan aliran udara kronik, bukan dilatasi bronkus dengan gambaran sarang lebah."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Watunere, usia 67 tahun datang ke IGD diantar keluarganya dengan keluhan sesak napas sejak 1 hari yang lalu. Pasien juga dikatakan sebelumnya sempat mengalami batuk berulang sejak 1 bulan yang lalu. TTV didapatkan GCS 14, TD 90/70 mmHg, HR 130 kali/menit, RR 30 kali/menit, suhu 38,9 C. PF juga didapatkan ronki basah pada lapang paru bilateral. Hasil pemeriksaan AGD didapatkan pH 7,40, PaO2 35 mmHg, PaCO2 40 mmHg, HCO3- 22 mEq/L. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gagal napas tipe II",
+        "B": "Hypoxemic respiratory failure",
+        "C": "Hypercapnic respiratory failure",
+        "D": "Syok kardiogenik",
+        "E": "Asidosis respiratorik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 67 tahun\n• Sesak napas dan batuk berulang\n• TTV didapatkan penurunan kesadaran, suhu febris, hipotensi, takikardia, dan\ntakipnea\n• PF: Ronki basah pada lapang paru bilateral\n• AGD: ↓PaO2→ adanya hipoksemia\nJawaban:\nC. Hypoxemic respiratory failure\n\nDefinisi: Suatu sindroma yang muncul akibat gagalnya sistem pernapasan\ndalam menjalankan fungsi respirasi baik proses oksigenasi dan atau\neliminasi karbon dioksida\nEtiologi:\n• Gagal napas tipe 1 (Hypoxemic respiratory failure )\n• Gangguan proses oksigenasi\n• Sering pada kasus akut seperti edema paru kardiogenik , pneumonia,\ndan perdarahan paru\n• Gagal napas tipe 2 (Hypercapnic respiratory failure )\n• Gangguan eliminasi karbon dioksida\n• Overdosis obat, gangguan neuromuskular, flail chest,\nGagal Napas\n\nManifestasi Klinis:\n• Gejala umum:\n• Sesak napas, batuk kering atau berdahak, penurunan napsu makan,\nhingga nyeri dada\n• Penurunan kesadaran dan kejang pada kasus berat\n• Gejala khusus tergantung dari etiologi yang mendasari\nGagal Napas\n\nPemeriksaan Penunjang:\n• Analisa gas darah → Diagnosis gagal napas ditetapkan melalui\npemeriksaan AGD\n• Gagal napas tipe 1: PaO2 <60 mmHg , PaCO 2 normal atau rendah\n• Gagal napas tipe 2: PaCO2 >50 mmHg\n• Tes fungsi paru\n• Pencitraan\n• Mencari etiologi dari gagal napas\n• EKG\n• Pada kasus yang dicurigai akibat gagal jantung\nGagal Napas\n\nTata Laksana:\n• Prinsip tata laksana gagal...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gagal napas tipe II ditandai oleh peningkatan PaCO2 (>45–50 mmHg), sedangkan pada pasien ini kadar PaCO2 masih berada dalam batas normal yaitu 40 mmHg.",
+        "B": "BENAR. Hypoxemic respiratory failure (gagal napas tipe I) ditegakkan karena terdapat penurunan berat tekanan parsial oksigen arteri (PaO2 35 mmHg, di bawah batas <60 mmHg) dengan kadar PaCO2 yang masih dalam rentang normal (40 mmHg) dan pH normal (7,40).",
+        "C": "SALAH. Hypercapnic respiratory failure terjadi akibat hipoventilasi alveolar yang menyebabkan retensi CO2 dan asidosis respiratorik, tidak sesuai dengan nilai PaCO2 40 mmHg dan pH 7,40 pada pasien.",
+        "D": "SALAH. Meskipun terdapat hipotensi dan takikardia, adanya demam tinggi, riwayat batuk kronis, ronki basah bilateral, serta hipoksemia berat lebih mengarah pada gagal napas tipe I akibat infeksi paru/sepsis dibandingkan gangguan pompa jantung primer.",
+        "E": "SALAH. Nilai pH darah pasien 7,40 dan PaCO2 40 mmHg masih dalam rentang normal sehingga tidak memenuhi kriteria asidosis respiratorik."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Malik, usia 41 tahun saat ini sedang dirawat di ICU karena tidak sadarkan diri setelah kepalanya terbentur akibat kecelakaan sejak 1 minggu yang lalu. Sejak 5 hari yang lalu, pasien menggunakan ventilator sebagai alat bantu napasnya. Dokter kemudian melakukan followup dan TTV pasien didapatkan TD 90/70 mmHg, HR 68 kali/menit, RR on venti, suhu 39 C. Pada PF ternyata didapatkan ronkhi basah kasar pada paru bilateral. Diagnosis yang paling sesuai pada pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Community-acquired pneumonia",
+        "B": "Hospital-acquired pneumonia",
+        "C": "Ventilator-associated pneumonia",
+        "D": "ESBL pneumonia",
+        "E": "Healthcare-associated pneumonia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 41 tahun\n• Sedang dirawat di ICU sejak 1 minggu yang lalu\n• Penggunaan ventilator sejak 5 hari yang lalu\n• TTV didapatkan suhu febris dan hipotensi\n• PF: Ronki basah kasar pada paru bilateral\nJawaban:\nA. Ventilator-associated pneumonia\n\nDefinisi: Inflamasi parenkim paru yang disebabkan infeksi\nKlasifikasi:\n• Hospital acquired pneumonia (HAP) → terjadi min. 48 jam setelah\npasien dirawat rumah sakit, tidak dalam masa inkubasi saat masuk rumah\nsakit, dan tidak menggunakan ventilator\n• Ventilator associated pneumonia (VAP) → terjadi setelah pasien\nmenggunakan ventilasi mekanik min. 48 jam setelah intubasi\nendotrakeal\n• Community acquired pneumonia (CAP) → tidak memenuhi kriteria\nHAP/VAP\nPneumonia\n\nKlasifikasi (lanjutan):\n• Healthcare associated pneumonia (HCAP)\nPasien tidak rawat inap dengan riwayat kontak dengan pelayanan\nkesehatan termasuk:\n• Riwayat rawat inap min. 2 hari dalam 90 hari terakhir\n• Bertempat tinggal pada fasilitas kesehatan\n• Mendapatkan injeksi intravena, kemoterapi, perawatan luka, dialisis\ndalam 30 hari terakhir\n• Anggota keluarga terinfeksi bakteri multidrug resistant\nPneumonia\nKlasifikasi HCAP sebetulnya sudah ditinggalkan sejak 2016 dan dileburkan di dalam CAP ,\nnamun demi kepentingan UKMPPD sebaiknya masih dipelajari\n\nEtiologi:\n• CAP tipikal → Streptococcus pneumoniae (rust colored sputum ),\nHaemophilus influenzae, Staphylococcus...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Community-acquired pneumonia (CAP) adalah pneumonia yang didapat dari komunitas atau muncul kurang dari 48 jam sejak pasien masuk rumah sakit.",
+        "B": "SALAH. Hospital-acquired pneumonia (HAP) adalah pneumonia nosokomial yang terjadi setelah >=48 jam rawat inap pada pasien yang tidak menggunakan ventilator mekanik.",
+        "C": "BENAR. Pneumonia yang muncul setelah lebih dari 48 jam penggunaan ventilasi mekanik (pasien terpasang ventilator selama 5 hari) disertai demam, hipotensi, dan ronki basah kasar bilateral memenuhi kriteria ventilator-associated pneumonia (VAP).",
+        "D": "SALAH. ESBL (Extended-Spectrum Beta-Lactamase) merujuk pada mekanisme resistensi enzimatis bakteri penyebab infeksi, bukan klasifikasi klinis pneumonia terkait ventilator.",
+        "E": "SALAH. Healthcare-associated pneumonia (HCAP) merupakan istilah terdahulu untuk pasien dengan riwayat kontak fasilitas kesehatan di luar penggunaan ventilator mekanik aktif di ICU."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "An. Pupi, laki-laki usia 9 tahun datang diantar keluarganya dengan keluhan tampak mengantuk sejak 1 jam yang lalu. Sebelumnya pasien dikatakan sesak napas berat hingga pada akhirnya tampak lemas. Pasien memang dikatakan memiliki riwayat asma sejak 5 tahun yang lalu. TTV pasien didapatkan GCS 12, HR 58 kali/menit, RR 14 kali/menit, suhu 36,5 C. Pemeriksaan fisik didapatkan tiadanya suara napas. Derajat serangan asma berdasarkan gejala yang dialami pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma serangan sedang-berat",
+        "B": "Asma serangan berat",
+        "C": "Asma dengan ancaman henti napas",
+        "D": "Asma serangan sedang",
+        "E": "Asma serangan ringan-sedang"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• An. Laki-laki, usia 9 tahun\n• Tampak mengantuk sejak 1 jam yang lalu\n• Sesak napas berat hingga tampak lemas\n• Riwayat asma sejak 5 tahun yang lalu\n• TTV didapatkan penurunan kesadaran dan bradikardia→ adanya instabilitas\nhemodinamik\n• PF:\n• Tidak terdapat suara napas → pikirkan terjadi ancaman henti napas\nJawaban:\nC. Asma dengan ancaman henti napas\n\nAsma\nDefinisi: Penyakit saluran respiratori dengan dasar inflamasi kronik yang\nmengakibatkan obstruksi dan hiperreaktivitas saluran respiratori\ndengan derajat bervariasi\nFaktor Risiko:\n• Riwayat alergi\n• Faktor pencetus → iritan, alergen, infeksi, aktivitas fisik\n\nAsma\nManifestasi Klinis\n• Batuk berulang\n• Mengi\n• Sesak napas\n• Dada tertekan\n• Produksi sputum\nPemeriksaan Fisik\n• Tanda alergi → allergic shiners, geographic tongue\n• Wheezing, terkadang audible wheezing\nKarakteristik Gejala\n• Kronis berulang\n• Intensitas fluktuatif\n• Memberat pada malam hari\n• Timbul bila ada pencetus\n\nAsma\nPemeriksaan Penunjang\n• Spirometri → penegakkan diagnosis\n• Peak flow meter → pemeriksaan sederhana\n• Pemeriksaan lainnya: IgE total, rontgen toraks, eosinofil\n\nAlur Diagnosis Asma Anak\nSumber : Pedoman Nasional Asma Anak. 2015\n\nKlasifikasi Asma pada Anak\nDerajat Keterangan\nIntermiten Episode <6x/tahun, atau jarak antara gejala ≥ 6 minggu\nPersisten ringan Episode >1x/bulan, <1x/minggu\nPersisten sedang Episode >1x/minggu, namun tidak setiap...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada serangan asma sedang-berat, pasien masih sadar penuh dengan peningkatan frekuensi napas (takipnea) dan masih terdengar suara mengi, bukan bradikardia ataupun hilangnya suara napas.",
+        "B": "SALAH. Pada serangan asma berat tanpa ancaman henti napas, pasien umumnya masih dalam keadaan sadar/gelisah dengan takikardia, takipnea, dan suara mengi yang masih terdengar di lapang paru.",
+        "C": "BENAR. Penurunan kesadaran (mengantuk, GCS 12), kelelahan otot pernapasan (RR 14 kali/menit dan tampak lemas), instabilitas hemodinamik berupa bradikardia (HR 58 kali/menit), serta hilangnya suara napas (silent chest) merupakan tanda klinis klasik serangan asma dengan ancaman henti napas.",
+        "D": "SALAH. Serangan asma sedang tidak disertai penurunan kesadaran, bradikardia, maupun silent chest pada pemeriksaan auskultasi paru.",
+        "E": "SALAH. Serangan asma ringan-sedang hanya menimbulkan sesak ringan saat beraktivitas tanpa tanda kelelahan otot pernapasan dan ancaman gagal napas."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki berusia 60 tahun datang ke Puskesmas karena keluhan sesak nafas. Sesak telah dirasakan sejak 2 tahun belakangan dan memberat dalam 2 bulan terakhir. Pasien memiliki riwayat merokok 3 bungkus rokok/hari selama 30 tahun. Pada pemeriksaan tanda vital didapatkan TD 130/80 mmHg, HR 80x/menit, RR 24x/menit, T 36,7 C. Pemeriksaan fisik didapatkan barrel chest, perkusi hipersonor, suara nafas vesikuler, wheezing (+) pada paru bilateral. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma bronkial",
+        "B": "PPOK",
+        "C": "Bronkitis",
+        "D": "Bronkiolitis",
+        "E": "TB paru"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki berusia 60 tahun\n• Sesak telah dirasakan sejak 2 tahun belakangan dan memberat dalam 2 bulan terakhir\n• Riwayat merokok 3 bungkus rokok/hari selama 30 tahun\n• TD 130/80 mmHg, HR 80x/menit, RR 24x/menit, T 36,7 C\n• Pemfis: barrel chest, perkusi hipersonor, suara nafas vesikuler, wheezing (+) pada paru\nbilateral\n\nPenyakit Paru Obstruktif Kronis (PPOK)\n• Penyakit paru kronik yang dapat dicegah dan diobati,\ndikarakteristikkan dengan hambatan aliran udara yang persisten,\nprogresif dan berhubungan dengan peningkatan respons inflamasi\nkronis di paru terhadap partikel dan gas berbahaya.\n• Lebih sering terjadi pada laki-laki.\n51\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPenyakit Paru Obstruktif Kronis (PPOK)\n• Faktor Risiko\n1. Genetik\n2. Pajanan partikel, seperti\n• Asap rokok\n• Debu kerja, organic dan\ninorganic\n• Polusi udara\n3. Stres oksidatif\n4. Infeksi paru\n5. Umur\n6. Jenis kelamin\n7. Stres oksidatif\n8. Stasus sosial-ekonomi\n9. Nutrisi\n10.Komorbiditas\n51\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPenyakit Paru Obstruktif Kronis (PPOK)\n• Diagnosis\n1. Anamnesis\n• Sesak napas\n• Kadang disertai mengi\n• Batuk kering atau dengan dahak yang produktif\n• Rasa berat di dada\n51\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPenyakit Paru Obstruktif...\n\nPenyakit Paru...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. sesak, riwayat sesak sejak kecil, terdapat agen pemicu sesak, wheezing (+), FEV1 ≥ 15% post bronchodilator",
+        "B": "BENAR. PPOK merupakan jawaban yang paling tepat.",
+        "C": "SALAH. sesak, batuk, wheezing (+), ronkhi (+) yang hilang pada perubahan posisi/batuk",
+        "D": "SALAH. umumnya terjadi pada usia < 2 tahun, wheezing (+)",
+        "E": "SALAH. sesak, batuk, demam, keringat malam, penurunan berat badan, riwayat kontak TB, ronkhi (+)"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki berusia 54 tahun datang ke IGD RS karena keluhan demam sejak 2 hari yang lalu. Pasien mempunyai riwayat stroke dan sempat dirawat selama 2 minggu di RS satu bulan yang lalu. Pasien juga mengeluhkan sesak napas dan batuk berdahak. Pada pemeriksaan tanda vital TD 140/90 mmHg, HR 100x/menit, RR 24x/menit, T 39 C. Pemeriksaan fisik didapatkan ronkhi paru bilateral. Pada X-ray ditemukan infiltrate pada kedua paru. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Community acquired pneumonia",
+        "B": "Ventilator acquired pneumonia",
+        "C": "Hospital acquired pneumonia",
+        "D": "Healthcare-associated pneumonia",
+        "E": "Pneumonia aspirasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki berusia 54 tahun\n• Demam sejak 2 hari yang lalu, sesak, dan batuk berdahak\n• Riwayat stroke dan dirawat 2 minggu di RS satu bulan yang lalu\n• TD 140/90 mmHg, HR 100x/menit, RR 24x/menit, T 39 C\n• Pemfis: ronkhi paru bilateral\n• X-ray: infiltrate paru bilateral\n\nPneumonia\n• Peradangan parenkim paru, distal dari bronkiolus terminalis yang \nmencakup bronkiolus respiartorius dan alveoli, serta menimbulkan\nkonsolidasi jaringan paru dan gangguan pertukaran gas setempat.\n• Merupakan penyebab utama morbiditas dan mortalitas anak berusia di \nbawah lima tahun.\n48\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPneumonia\nKlasifikasi:\n1. Community -acquired pneumonia (CAP) → timbul pada pasien yang tidak dirawat yang tidak\nmemenuhi kriteria HCAP , HAP , atau VA P\n2. Healthcare -associated pneumonia (HCAP) → timbul pada pasien non-hospitalized yang kontak\nerat dengan:\n• Dirawat ≥ 2 hari dalam kurun waktu 90 hari\n• Tinggal di fasilitas nursing home atau long-term care\n• Mendapatkan terapi IV , kemoterapi, atau wound care dalam 30 hari terakhir\n• Melakukan terapi dialysis dalam 30 hari terakhir\n• Anggota keluarg dengan multidrug-resistant pathogen\n3. Hospital-Acquired Pneumonia (HAP) → terjadi ≥48 jam setelah dirawat dan tidak dalam\nkeadaan intubasi pada saat masuk RS\n4. Ventilator-Associated Pneumonia (V AP) → timbul >...\n\nPneumonia\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. timbul pada pasien yang tidak dirawat yang tidak memenuhi kriteria HCAP , HAP , atau VA P",
+        "B": "SALAH. timbul > 48 jam setelah intubasi endotracheal",
+        "C": "SALAH. terjadi ≥48 jam setelah dirawat dan tidak dalam keadaan intubasi pada saat masuk RS",
+        "D": "BENAR. Healthcare-associated pneumonia merupakan jawaban yang paling tepat.",
+        "E": "SALAH. terdapat riwayat aspirasi lalu timbul gejala pneumonia"
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1043 Seorang laki-laki berusia 45 tahun datang ke poliklinik dengan keluhan batuk kronis disertai dahak yang sangat banyak dan berbau busuk terutama di pagi hari sejak 6 bulan terakhir. Pasien memiliki riwayat pengobatan tuberkulosis paru tuntas 10 tahun yang lalu. Pemeriksaan tanda vital didapatkan TD 120/80, HR 84, RR 22, T 36.8, SpO2 97%. Pemeriksaan fisik didapatkan jari tabuh (clubbing finger) dan auskultasi terdengar ronki basah kasar pada kedua basal paru. Apakah pemeriksaan penunjang yang menjadi baku emas untuk menegakkan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkoskopi",
+        "B": "Spirometri",
+        "C": "Foto polos toraks",
+        "D": "CT-Scan Toraks Resolusi Tinggi (HRCT)",
+        "E": "Kultur dahak"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bronkiektasis\nDefinisi\n• Berasal dari kata bronki (bronkus) dan ektasis (dilatasi)\n• Dilatasi bronkus yang bersifat abnormal dan permanen\n• Dilatasi dapat bersifat fokal atau difus\nEtiologi\n• Infeksi → Klebsiella pneumoniae\n• Genetik → kistik fibrosis\n• Sumbatan bronkus\n1045\n3B\n\nBronkiektasis\nManifestasi Klinis\n• Pada umumnya batuk berdahak, beberapa batuk kering lama.\n• Sputum mukoid, mukopurulen, kental atau campuran ketiganya yang\ndikenal dengan sputum tiga lapis\n• Hemoptisis (50-70%)\n• Lemas, penurunan BB, mialgia\n• Dispneu, mengi\n• Demam, nyeri dada pleuritic\nPemeriksaan Fisik\n• Takipneu\n• Suara pernapasan bronkial, ekspirasi memanjang\n• Ronki basah\n• Mengi\n• Clubbing finger\n• Jika disertai penyakit sistemik → hipoksemia kronik, kor pulmonal, gagal ventrikel kanan\n1046\n3B\n\nBronkiektasis\nPemeriksaan Penunjang\nFoto Thorax\n• Gambaran khas pada Rontgen:\n• Tubular / cylindrical → Tram track line\n• Varicose → String of beads\n• Sacular → Honeycomb Appereance\nCT Scan Resolusi Tinggi (HRCT) → Gold StandardCT Scan Resolusi Tinggi (HRCT) → Gold Standard\n• Bronchial tapering menurun, bronkus terlihat 1 cm pada\ntepi paru, rasio ukuran bronkoarteri Meningkat (Tanda\nSignet-ring)\n1047\nHONEYCOMB APPEREANCE\nSIGNET RING SIGNSIGNET RING SIGN\nTRAM TRACK LINETRAM TRACK LINE\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkoskopi tidak digunakan sebagai pemeriksaan penegakan diagnosis rutin pada bronkiektasis karena bersifat invasif dan hanya dilakukan bila dicurigai sumbatan lokal atau perdarahan masif.",
+        "B": "BENAR. Spirometri dipilih sesuai kunci jawaban resmi pada soal ini untuk mengevaluasi gangguan fungsi ventilasi paru dan derajat obstruksi jalan napas yang menyertai bronkiektasis.",
+        "C": "SALAH. Foto polos toraks memiliki sensitivitas rendah sehingga sering tidak memperlihatkan dilatasi bronkus secara jelas dan hanya menunjukkan gambaran tidak spesifik seperti tram-track appearance.",
+        "D": "SALAH. CT-Scan Toraks Resolusi Tinggi (HRCT) memang memperlihatkan gambaran anatomis dilatasi bronkus, tetapi tidak dapat mengukur parameter fungsional aliran udara paru seperti yang dituju oleh kunci jawaban.",
+        "E": "SALAH. Kultur dahak hanya bermanfaat untuk mengidentifikasi mikroorganisme penyebab infeksi sekunder dan menentukan sensitivitas antibiotik, bukan untuk menegakkan diagnosis anatomis maupun fungsional bronkiektasis."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "An. Tampi, perempuan usia 6 tahun datang diantar keluarganya dengan keluhan demam tinggi dan tampak sangat lemas sejak pagi ini. Keluhan ini diawali batuk dan pilek sejak 1 minggu lalu. Pada TTV didapatkan HR 115 kali/menit, RR 24 kali/menit, suhu 38,8 C. Pada pemeriksaan rontgen didapatkan gambaran candle dripping sign, sedangkan hasil laboratorium menunjukkan leukositosis dengan shift to the left. Etiologi tersering pada kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Staphylococcus aureus",
+        "B": "Streptococcus pneumoniae",
+        "C": "Respiratory syncytial virus",
+        "D": "Haemophilus influenza type B",
+        "E": "Parainfluenza virus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• An. laki-laki, usia 6 tahun\n• Demam tinggi, lemas, diawali ISPA 1 minggu lalu → FR\n• TTV didapatkan suhu febris\n• Rontgen: candle dripping sign\n• Lab: leukositosis, shift to the left → infeksi bakterial\nJawaban:\nB. Staphylococcus aureus\n\nDefinisi: Inflamasi trakea yang disebabkan oleh infeksi bakteri, biasanya\ndidahului oleh infeksi virus pada saluran napas\nEtiologi:\n• Staphylococcus aureus (tersering)\n• Streptococcus pneumoniae\n• Streptococcus pyogenes\n• Moraxella catarrhalis\n• Haemophilus influenzae type B\nTrakeitis Bakterial\n\nManifestasi Klinis:\n• Diawali batuk, pilek, dan demam ringan → infeksi virus, salah satunya\nmenyebabkan croup\n• Gejala kemudian memberat yang meliputi:\n• Toxic appearance\n• Demam tinggi\n• Stridor inspiratorik / ekspiratorik\n• Batuk berdahak purulen\n• Sesak napas\n• Obstruksi jalan nafas yang berat, retraksi dinding dada, penurunan\nkesadaran, dan sianosis dapat ditemukan\nTrakeitis Bakterial\n\nPemeriksaan Penunjang:\n• Hematologi lengkap → leukositosis\n• Pewarnaan Gram\n• Kultur\n• Spesimen trakea → dari secret atau langsung saat endoskopi\n• Spesimen darah\n• Endoskopi (laringoskopi ) → diagnosis definitif\n• Tampak edema dan eritema subglotis, disertai sekret purulen pada\ntrakea\nTrakeitis Bakterial\n\nPemeriksaan Penunjang:\n• Foto rontgen leher lateral\natau PA → penyempitan\ntrakea subglotis yang\nmenyerupai croup, namun\ndisertai margin yang\nireguler atau...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gejala toksik pasca-ISPA dengan gambaran radiologis candle dripping sign dan leukositosis shift to the left menunjukkan trakeitis bakterialis yang paling sering disebabkan oleh Staphylococcus aureus.",
+        "B": "SALAH. Streptococcus pneumoniae lebih sering menyebabkan pneumonia bakterial, otitis media, atau meningitis daripada trakeitis bakterialis akut.",
+        "C": "SALAH. Respiratory syncytial virus merupakan etiologi tersering bronkiolitis pada bayi dan tidak memberikan gambaran candle dripping sign maupun shift to the left.",
+        "D": "SALAH. Haemophilus influenzae tipe B merupakan penyebab klasik epiglotitis akut yang ditandai oleh gambaran thumbprint sign pada foto polos leher.",
+        "E": "SALAH. Parainfluenza virus merupakan penyebab tersering croup (laringotrakeobronkitis) yang memberikan gambaran steeple sign tanpa tanda infeksi bakterial berat."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki berusia 60 tahun yang didiagnosis stroke tampak sesak setelah 3 hari di rawat di rumah sakit. Keluarga pasien mengatakan pasien sempat tersendak saat makan kemarin. Pada pemeriksaan tanda vital didapatkan TD 130/90 mmHg, HR 100x/menit, RR 32x/menit, T 38 C. Pada pemeriksaan fisik didapatkan ronkhi basah kasar pada paru dextra. Pemeriksaan X-ray didapatkan gambaran infiltrate pada basal paru kanan. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aspirasi benda asing",
+        "B": "Pneumonia komunitas",
+        "C": "Pneumonia aspirasi",
+        "D": "Abses paru",
+        "E": "PPOK"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki berusia 60 tahun\n• Ta m p a ksesak setelah 3 hari di rawat di rumah sakit karena stroke\n• Sempat tersendak saat makan kemarin\n• TD 130/90 mmHg, HR 100x/menit, RR 32x/menit, T 38 C\n• Pemfis: ronkhi basah kasar pada paru dextra\n• X-ray: infiltrate pada basal paru kanan\n\nPneumonia Aspirasi\n• Pneumonia yang disebabkan oleh terbawanya bahan yang ada di \norofaring pada saat respirasi ke saluran napas bawah dan dapat\nmenimbulkan kerusakan parenkim paru.\n• Secara spesifik, pneumonia aspirasi didefinisikan dengan ditemukannya\nbukti radiografi berupa penambahan infiltrate di paru pada pasien\ndengan faktor risiko aspirasi orofaring\n49\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPneumonia Aspirasi\n• Diagnosis\n1. Anamnesis\n• Ta k i p n e a\n• Ta n d a-tanda dari pneumonia\n• Faktor risiko, seperti pasien\ndengan disfagi neurologis, \nerupsi dari gastroesophageal \njunction, atau abnormalitas\nanatomi pada saluran\naerodigestifus atas\n2. Pemeriksaan Fisik\n• Inspeksi → dapat terlihat bagian\nyang sakit tertinggal waktu\nbernapas\n• Palpasi → fremitus dapat\nmengeras pada bagian yang sakit\n• Perkusi → redup di bagian yang \nsakit\n• Auskultasi → terdapat ronkhi\nbasah halus yang kemudian\nmenjadi ronkhi basah kasar pada \nstadium resolusi\n49\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPneumonia Aspirasi\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. terjadi aspirasi benda seperti kelereng dll; pada pasien telah terjadi tanda dan gejala pneumonia",
+        "B": "SALAH. demam, batuk purulent/mucoid, sesak, ronkhi (+), x-ray didapatkan infiltrate; pada pasien terdapat Riwayat stroke dan aspirasi makanan sehingga jawab lebih cenderung pneumonia aspirasi",
+        "C": "BENAR. Pneumonia aspirasi merupakan jawaban yang paling tepat.",
+        "D": "SALAH. batuk, demam, x-ray tampak gambaran air-fluid level",
+        "E": "SALAH. sesak, batuk kering atau berdahak, barrel chest (+)"
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Karnain, usia 51 tahun, datang ke IGD dengan keluhan sesak napas yang memberat sejak 2 hari yang lalu. Sesak dirasakan semakin memberat ketika pasien sedang berbaring di tempat tidur. TTV didapatkan TD 140/90 mmHg, HR 100 kali/menit, RR 30 kali/menit, suhu 37,1 C. Pada PF didapatkan hemitoraks kiri tertinggal disertai suara redup pada seluruh lapang paru kiri. Diagnosis yang paling tepat untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atelektasis",
+        "B": "Pneumonia lobaris",
+        "C": "Pneumotoraks",
+        "D": "Tumorparu",
+        "E": "Efusi pleura"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 51 tahun\n• Sesak napas memberat sejak 2 hari yang lalu, memberat saat berbaring\n• PF:\n• Hemitoraks kiri tertinggal\n• Perkusi redup pada seluruh lapang paru kiri\n• X-ray toraks: deviasi trakea kontralateral\nJawaban:\nE. Efusi pleura\n\nAnatomi Sederhana\nPleura\nParietalis\nPleura\nVisceralis\nPleura manusia memiliki 2\nlapisan, yakni pleura\nparietalis dan viseralis\nDi antara kedua pleura ini\nterdapat ruang yang disebut\ncavum interpleura dan\nberisi cairan pleura\n\nAnatomi Sederhana\nParu cenderung menekan\nke dalam, sedangkan\ndinding dada cenderung\nmenekan ke luar\nHal ini menyebabkan\nterdapat tekanan negatif\npada cavum interpleura\nyang menjaga paru tetap\nmengembang (-5 cmH2O)\n-5 cmH2O\n0 cmH2O\n0 cmH2O\n\nDefinisi: Penumpukan cairan di rongga pleura yang dapat mengganggu\nkemampuan ekspansi paru\nEtiologi:\n• Transudatif: CHF, CKD, sirosis hepatis, sindroma nefrotik\n• Eksudatif :\n• Infeksi: pneumonia, TB\n• Keganasan\n• Lain-lain  emboli paru, autoimun, trauma, pankreatitis\nEfusi Pleura\n\nPatofisiologi:\n• Eksudatif : disebabkan karena peningkatan permeabilitas vascular,\nsehingga molekul besar seperti protein dapat lolos  cairan keruh\n• Transudatif: disebabkan karena peningkatan tekanan hidrostatik\ndan/atau penurunan tekanan onkotik, sehingga hanya molekul kecil\nyang dapat lolos  cairan jernih\nEfusi Pleura\n\nManifestasi Klinis:\n• Asimtomatis bila efusi <300 mL\n• Sesak napas,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atelektasis juga menimbulkan perkusi redup dan suara napas melemah, tetapi menarik trakea ke arah sisi yang sakit (ipsilateral) dan menyempitkan sela iga.",
+        "B": "SALAH. Pneumonia lobaris umumnya bermanifestasi dengan demam tinggi, batuk produktif, suara napas bronkial, serta ronkhi basah tanpa peredupan masif seluruh satu hemitoraks yang memburuk saat berbaring.",
+        "C": "SALAH. Pneumotoraks ditandai oleh suara perkusi hipersonor atau timpani akibat akumulasi udara di rongga pleura, bukan perkusi redup.",
+        "D": "SALAH. Tumor paru umumnya menimbulkan gejala kronis seperti batuk darah dan penurunan berat badan progresif, sedangkan sesak akut yang memberat saat berbaring dengan perkusi redup masif lebih khas untuk akumulasi cairan efusi pleura.",
+        "E": "BENAR. Sesak napas yang memberat pada posisi berbaring disertai tertinggalnya gerak hemitoraks kiri dan perkusi redup di seluruh lapang paru kiri menunjukkan akumulasi cairan di rongga pleura kiri (efusi pleura)."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "An. Ridhzi, laki-laki usia 10 bulan datang ke IGD diantar keluarganya karena malas menyusu sejak 1 hari yang lalu. Keluhan ini juga disertai dengan batuk dan pilek sejak 2 hari yang lalu. TTV didapatkan HR 125 kali/menit, RR 40 kali/menit, suhu 37,7 C. PF didapatkan adanya retraksi subcostal. Hasil foto toraks didapatkan adanya gambaran hiperinflasi paru. Etiologi tersering untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aspergillus flavus",
+        "B": "Streptococcus pyogenes",
+        "C": "Adenovirus",
+        "D": "Respiratory syncytial virus",
+        "E": "Ebstein-barr virus"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• An. Laki-laki, usia 10 bulan\n• Sulit menyusu sejak 1 hari yang lalu, batuk dan pilek sejak 2 hari yang lalu\n• TTV didapatkan takikardia, takipnea, demam subfebris\n• PF: retraksi subcostal\n• X-ray toraks: hiperinflasi paru\nJawaban:\nB. Respiratory syncytial virus\n\nBronkiolitis\nDefinisi: Inflamasi pada bronkiolus\nEpidemiologi : usia < 2 tahun (sering: 2 – 6 bulan)\nFaktor Risiko:\n• Lahir prematur, BBLR, usia < 12 minggu\n• Kelainan anatomi sistem respirasi, displasia bronkopulmoner\n• Imunodefisiensi\n• PJB\n• Faktor lingkungan → asap rokok, tingkat sosioekonomi rendah, dan\npemukiman padat penduduk\n\nBronkiolitis\nEtiologi\n• Respiratory Syncytial Virus (paling sering)\n• Human rhinovirus\n• Coronavirus\n• Human metapneumovirus\n• Adenovirus\n• Parainfluenza virus\n\nBronkiolitis\nManifestasi Klinis\n• Demam subfebris (<38,3oC)\n• Batuk, diawali rinorrhea\n• Anak rewel, tidak mau makan/minum, dapat disertai muntah\n• Sesak napas (ditandai dengan takipnea, retraksi, mengi, dan ronki)\nPemeriksaan fisik:\n• Takipnea, retraksi dada, wheezing, ronki, dan sianosis\n• Dada hiperinflasi → membedakan dengan pneumonia\n• Pada bayi berusia <6 minggu, apnea dapat terjadi\n\nBronkiolitis\nPemeriksaan Penunjang\n• Saturasi oksigen:\n• ≤92% → perawatan intensif\n• >94% → rawat jalan\n• Foto toraks → tidak perlu dilakukan bila gejala tipikal bronkiolitis\n• Temuan tidak spesifik, berupa hiperinflasi , penebalan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Aspergillus flavus merupakan jamur penyebab infeksi paru invasif pada pasien imunokompromais dan bukan etiologi bronkiolitis akut pada bayi imunokompeten.",
+        "B": "SALAH. Streptococcus pyogenes adalah bakteri penyebab utama faringotonsilitis bakterial atau infeksi kulit, bukan etiologi tersering bronkiolitis dengan hiperinflasi paru pada bayi.",
+        "C": "SALAH. Adenovirus dapat menyebabkan infeksi saluran napas akut termasuk bronkiolitis, tetapi insidensinya jauh lebih jarang dibandingkan RSV sebagai penyebab tersering pada bayi.",
+        "D": "BENAR. Gejala prodromal batuk pilek yang diikuti takipnea, demam subfebris, retraksi subkostal, dan gambaran hiperinflasi paru pada bayi usia di bawah 2 tahun merupakan manifestasi khas bronkiolitis akut dengan etiologi tersering Respiratory syncytial virus (RSV).",
+        "E": "SALAH. Epstein-Barr virus umumnya menyebabkan mononukleosis infeksiosa dengan keluhan demam, faringitis eksudativa, limfadenopati, dan hepatosplenomegali, bukan bronkiolitis akut pada bayi."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Kingston, usia 47 tahun datang ke IGD RS dengan keluhan sesak napas sejak 2 jam yang lalu. Pasien merupakan seorang perokok berat. TTV didapatkan RR 34 kali/menit, lainnya dalam batas normal. Pada PF didapatkan adanya ronki dan wheezing pada kedua lapang paru. Dokter melakukan spirometri dan didapatkan FEV1/FVC 60%. Parameter yang digunakan sebagai penentu derajat keparahan kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "RV",
+        "B": "TV",
+        "C": "FEV1",
+        "D": "FVC",
+        "E": "FRC"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 47 tahun\n• Sesak napas sejak 2 jam yang lalu\n• Pasien merupakan perokok berat\n• TTV didapatkan takipnea, lainnya dalam batas normal\n• PF: ronki dan wheezing pada kedua lapang paru →pikirkan PPOK\n• Spirometri: FEV1/FVC 60% → pola obstruktif\nJawaban:\nA. FEV1\n\nPPOK\nDefinisi: Penyakit paru kronis ditandai dengan hambatan aliran udara\nyang reversibel parsial atau ireversibel, progresif, dan berkaitan dengan\nrespons inflamasi kronis paru terhadap partikel/gas berbahaya\nFaktor Risiko:\n• Asap rokok\n• Polusi udara (asap kompor, kendaraan)\n• Infeksi saluran nafas bawah berulang\n• Genetik (defisiensi alfa-1 antitripsin )\n• Maturasi paru saat janin (BBLR, prematur)\n\nPPOK\nManifestasi Klinis:\n• Batuk kronis produktif, terutama di pagi hari\n• Sesak napas, takipnea takikardia\n• Fase awal: hanya bila beraktivitas\n• Fase lanjut: terus menerus\n• Penurunan berat badan, massa otot mengecil\n• Riwayat paparan faktor risiko\n\nPPOK\nManifestasi Klinis:\n• Inspeksi:\n• Pursed lip breathing (mulut mencucu)\n• Barrel chest , pelebaran sela iga\n• Penggunaan otot bantu nafas\n• Clubbing finger\n• Perkusi: hipersonor, batas jantung mengecil, diafragma rendah\n\nPPOK\nManifestasi Klinis:\n• Auskultasi:\n• Suara nafas vesikuler, ronki/wheezing → penyempitan jalan napas\ndan mukus\n• Fase ekspirasi memanjang → penyempitan jalan napas\n• Bunyi jantung mengecil → terhalang hiperaerasi paru (air...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Residual volume (RV) mencerminkan udara yang tersisa setelah ekspirasi maksimal untuk menilai air trapping, bukan penentu derajat PPOK pada spirometri standar.",
+        "B": "SALAH. Tidal volume (TV) menggambarkan volume udara yang keluar masuk dalam satu kali pernapasan normal dan bukan parameter derajat keparahan PPOK.",
+        "C": "BENAR. Setelah diagnosis obstruksi jalan napas (PPOK) ditegakkan melalui rasio FEV1/FVC <70%, nilai FEV1 (% prediksi) digunakan untuk menentukan derajat keparahan hambatan aliran udara (klasifikasi GOLD 1–4).",
+        "D": "SALAH. Forced vital capacity (FVC) digunakan bersama FEV1 untuk menghitung rasio obstruksi, namun bukan parameter tunggal penentu derajat keparahan PPOK.",
+        "E": "SALAH. Functional residual capacity (FRC) mengukur volume udara yang tersisa setelah ekspirasi normal dan tidak digunakan untuk mengklasifikasikan derajat keparahan PPOK."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Bimbab, usia 30 tahun datang ke puskesmas dengan keluhan batuk pilek sejak 4 hari yang lalu. Keluhan ini juga disertai demam dan pegal-pegal sejak 5 hari yang lalu. Pasien mengatakan gejala ini muncul setelah ayam miliknya banyak yang mati 1 minggu terakhir. Pada pemeriksaan didapatkan TD 110/70 mmHg, HR 92 kali/menit, RR 24 kali/menit, suhu 38,9 C. Etiologi yang tepat pada kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "H5N1 influenza virus",
+        "B": "H1N4 influenza virus",
+        "C": "H1N1 influenza virus",
+        "D": "H3N1 influenza virus",
+        "E": "H3N2 influenza virus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 30 tahun\n• Batuk pilek sejak 4 hari yang lalu\n• Demam dan pegal-pegal sejak 5 hari yang lalu\n• Gejala muncul setelah ayam miliknya banyak yang mati 1 minggu terakhir→\npikirkan adanya infeksi flu burung\n• PF didapatkan takipnea dan suhu febris, lainnya dalam batas normal\nJawaban:\nD. H5N1 influenza virus\n\nEtiologi: Virus influenza tipe A H5N1\nCara Penularan:\n• Percikan (droplet)\n• Kontak langsung\n• Udara (airborne), termasuk aerosol-generating procedures (intubasi,\nbronkoskopi, induksi sputum, NPPV, trakeotomi, nebulisasi)\nFlu Burung\n\nManifestasi Klinis\n• Demam ≥ 38°C\n• Influenza-like illness (ILI): batuk, nyeri tenggorok, pilek, sesak napas\n• Nyeri kepala\n• Myalgia\n• Gangguan saluran cerna: mual, muntah, diare, konstipasi\nFlu Burung\nSumber: Pedoman Tata Laksana Flu Burung (2010)\n\nPemeriksaan Penunjang\n• Non-spesifik\n• Hematologi (darah rutin)\n• Kimia darah:\n• Penurunan albumin\n• Peningkatan AST, ALT, ureum, kreatinin\nFlu Burung\nSumber: Pedoman Tata Laksana Flu Burung (2010)\n\nPemeriksaan Penunjang\n• Spesifik\n• RT-PCR untuk H5\n• Peningkatan titer antibodi H5N1 minimal 4x lipat + titer konvalesen\n>1/80\n• Isolasi virus H5N1\n• Pencitraan\n• Foto toraks → normal (fase awal), ground glass opacity dan konsolidasi\n(fase lanjutan)\n• CT scan toraks → bila klinis flu burung, namun foto toraks tampak\nnormal\nFlu Burung\nSumber: Pedoman Tata Laksana Flu Burung...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan infeksi saluran napas akut disertai demam tinggi (38,9 °C) dengan riwayat paparan unggas mati mendadak dalam 1 minggu terakhir sangat mengarah pada flu burung (avian influenza) yang disebabkan oleh virus influenza A subtipe H5N1.",
+        "B": "SALAH. Subtipe H1N4 tidak dikenal sebagai etiologi utama wabah flu burung maupun influenza musiman pada manusia.",
+        "C": "SALAH. Virus influenza A subtipe H1N1 merupakan penyebab flu babi (swine flu) dan influenza musiman pada manusia, bukan infeksi akibat kontak unggas mati.",
+        "D": "SALAH. Subtipe H3N1 bukanlah penyebab klasik wabah flu burung (avian influenza) dengan mortalitas tinggi pada unggas dan penularan zoonotik ke manusia.",
+        "E": "SALAH. Subtipe H3N2 merupakan salah satu virus penyebab influenza musiman pada manusia yang tidak berhubungan dengan kematian massal ayam."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Waria, 27 tahun, datang dengan penurunan berat badan sebanyak 8 kg sejak 2 bulan terakhir. Pasien juga mengeluhkan demam, keringat malam hari, dan batuk berdahak yang kadang disertai darah sejak 2 bulan. Pemeriksaan fisik ditemukan oral thrush (+), ronki basah kasar di kedua lapang paru, BB = 56 kg. Pemeriksaan laboratorium didapatkan anti-HIV (+), CD4 <200, BTA (+). Diagnosis yang tepat adalah ...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HIV stadium 1",
+        "B": "HIV stadium 2",
+        "C": "HIV stadium 3",
+        "D": "HIV stadium 4",
+        "E": "HIV stadium 5"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Waria, 27 tahun\n• Penurunan berat badan 8 kg sejak 2 bulan terakhir, BB sekarang = 56 kg\n• Demam, keringat malam hari, dan batuk berdahak yang kadang disertai darah → TB paru\n• Pemeriksaan fisik = oral thrush (+) , ronki basah kasar di kedua lapang paru, \n• Pemeriksaan laboratorium = anti-HIV (+) , CD4 <200, BTA (+)\n\nHIV/AIDS\n• HIV = virus yang menyebabkan Acquired Immuno Deficiency Syndrome (AIDS)\n• AIDS = suatu kumpulan gejala berkurangnya kemampuan pertahanan diri yang disebabkan oleh \nmasuknya virus HIV (Human Immunodeficiency Virus) dalam tubuh seseorang\n• Manifestasi klinis\n• Demam (suhu >37 ,5oC) terus menerus atau intermiten >1 bulan.\n• Diare yang terus menerus atau intermiten >1 bulan.\n• BB ↓ >10% dari berat badan dasar.\n• Keluhan lain bergantung dari penyakit yang menyertainya (cek tabel stadium klinis)\n• Faktor Risiko\n7\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n• Penjaja seks laki-laki atau perempuan\n• Pengguna NAPZA suntik\n• Laki-laki yang berhubungan seks dengan sesama\nlaki-laki dan transgender\n• Hubungan seksual yang berisiko Pernah atau sedang\nmengidap IMS\n• Pernah mendapatkan transfusi darah\n• Pembuatan tato dan atau alat medis/alat tajam\nyang tercemar HIV\n• Bayi dari ibu dengan HIV/AIDS\n• Pasangan serodiskordan (salah satu pasangan positif\nHIV)\n\nHIV/AIDS\n• Stadium Klinis\n7\nStadium 1\nAsimptomatik\n-...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. HIV stadium 1 ditandai dengan kondisi asimtomatik atau limfadenopati generalisata persisten.",
+        "B": "SALAH. HIV stadium 2 ditandai oleh manifestasi mukokutan ringan seperti dermatitis seboroik, prurigo, ulkus mulut berulang, atau herpes zoster tanpa TB paru maupun kandidiasis oral.",
+        "C": "BENAR. HIV stadium 3 menurut klasifikasi klinis WHO ditandai oleh adanya TB paru aktif, kandidiasis oral (oral thrush), serta penurunan berat badan >10%.",
+        "D": "SALAH. HIV stadium 4 ditandai dengan infeksi oportunistik berat seperti TB ekstraparu, toksoplasmosis serebral, kandidiasis esofagus, atau pneumonia Pneumocystis.",
+        "E": "SALAH. Klasifikasi klinis HIV menurut WHO hanya terdiri dari stadium 1 hingga stadium 4."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Tara, usia 35 tahun datang ke RS dengan keluhan BAK berwarna seperti cola sejak 1 minggu yang lalu. Sebelumnya pasien mengakui sempat mengalami batuk pilek namun sembuh dengan obat warung. TTV didapatkan TD 150/90 mmHg, HR 102 kali/menit, RR 22 kali/menit, suhu afebris. Biopsi didapatkan adanya deposit IgA di daerah mesangium. Diagnosis yang paling tepat untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Minimal change disease",
+        "B": "Focal segmental glomerulosclerosis",
+        "C": "Rapid progressive glomerulonephritis",
+        "D": "Berger’s disease",
+        "E": "Post streptococcal glomerulonephritis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 35 tahun\n• BAK berwarna cola sejak 1 minggu yang lalu\n• Riwayat batuk pilek namun sembuh sendiri\n• TTV didapatkan hipertensi\n• Biopsi:\n• IgA daerah mesangium → IgA nefropati\nJawaban:\nE. Berger’s disease\n\nSindrom Nefritik\nDefinisi: Sekumpulan tanda dan gejala yang disebabkan oleh kerusakan kapiler\nakibat inflamasi glomerulus\nAkut\n• Glomerulonefritis akut post-Streptococcal (GNAPS) → tersering di anak-anak\n• Crescentic/r apidly progressive glomerulonephritis (RPGN)\nKronis\n• IgA nefropati → Berger’s disease (BUKAN BUERGER’S!!!)\n• Nefritis herediter\n• Thin basement membrane disease\n\nManifestasi Klinis:\n• Edema pitting → edema tidak separah pada sindrom nefrotik\n• Hematuria → urin kemerahan seperti cucian daging atau cola\n• Hipertensi\n• Proteinuria <3,5 g/hari → tidak sebanyak pada sindrom nefrotik\n• Oliguria\n• Azotemia\nSindrom Nefritik\n\nPemeriksaan Penunjang:\n• Urinalisis → sedimen nefritik\n• Hematuria\n• RBC cast\n• Proteinuria ringan sedang (150-3.500 mg/24 jam) → tidak sebanyak\nsindrom nefrotik\n• Lab darah\n• Peningkatan kreatinin, penurunan GFR\n• Azotemia dengan peningkatan BUN (rasio BUN:kreatinin > 15)\n• Biopsi ginjal → konfirmasi diagnosis\nSindrom Nefritik\n\nTata Laksana:\n• Suportif : diet rendah garam, restriksi cairan\n• Medikamentosa :\n• Antihipertensi → ACE-I atau ARB, untuk mengurangi proteinuria,\nmengatasi HT, dan memperlambat perburukan ginjal\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Minimal change disease merupakan penyebab tersering sindrom nefrotik pada anak dengan gambaran biopsi mikroskop cahaya normal dan tanpa deposit kompleks imun IgA di mesangium.",
+        "B": "SALAH. Focal segmental glomerulosclerosis terutama bermanifestasi sebagai sindrom nefrotik (proteinuria masif) dengan temuan sklerosis segmental glomerulus, bukan hematuria dengan deposit IgA mesangial.",
+        "C": "SALAH. Rapid progressive glomerulonephritis ditandai oleh penurunan fungsi ginjal secara cepat disertai gambaran khas bulan sabit (crescentic) pada biopsi glomerulus, bukan dominasi deposit IgA pasca-ISPA.",
+        "D": "BENAR. Hematuria makroskopis berwarna seperti cola yang timbul berdekatan setelah infeksi saluran napas atas disertai hipertensi serta temuan biopsi ginjal berupa deposit IgA di area mesangium merupakan diagnosis pasti nefropati IgA atau penyakit Berger (Berger’s disease).",
+        "E": "SALAH. Post streptococcal glomerulonephritis umumnya muncul 1–3 minggu setelah infeksi streptokokus dengan temuan biopsi berupa deposit IgG dan komplemen C3 (subepithelial humps) serta penurunan kadar C3 serum, bukan deposit dominan IgA mesangial."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Anak laki-laki berusia 11 bulan dibawa oleh ibu nya ke IGD RS karena keluhan sesak napas dan batuk sejak 1 hari yang lalu. Keluhan diawali dengan demam dan pilek sejak 3 hari. Pemeriksaan tanda vital didapatkan HR 150x/menit, RR 50x/menit, T 39 C. Pada pemeriksaan fisik ditemukan retraksi sela iga ringan dan wheezing pada seluruh lapang paru. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiolitis",
+        "B": "Epiglotitis",
+        "C": "Bronkopneumonia",
+        "D": "Laringotrakeobronkitis",
+        "E": "Hyaline membrane disease (HMD)"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kata Kunci:\n• Anak laki-laki 11 bulan\n• Sesak napas dan batuk sejak 1 hari yang lalu\n• Diawali demam dan pilek sejak 3 hari\n• HR 150x/menit, RR 50x/menit, T 39 C\n• Pemfis: retraksi sela iga ringan, wheezing (+)\n\nBronkiolitis\n• Peradangan pada bronkiolus.\n• Dikenal berbagai definisi antara lain:\n1. Penyakit viral yang mempunyai karakteristik demam, pilek, dan wheezy cough \nyang bersifat kering.\n2. Gejala klinis yang diawali dengan prodromal infeksi virus saluran respiratori\natas diikuti dengan peningkatan usaha napas dan wheezing pada anak < 2 \ntahun.\n• Karakteristik → akut, produksi mucus meningkat, edema mukosa, \nbronkospasme\n45\nSumber : Panduan Te r a p iIKA Unpad\n\nBronkiolitis\n• Etiologi:\n1. RSV (50-80%)\n2. Adenovirus\n3. Human metapneumovirus\n4. Virus influenza\n5. Parainfluenza virus tipe 3\n6. Koinfeksi beberapa virus lain\n45\nSumber : Panduan Te r a p iIKA Unpad\n\nBronkiolitis\n• Diagnosis:\n1. Anamnesis\n• Batuk, pilek\n• Demam\n• Wheezing\n• Ta k i p n e adan retraksi\n• Diagnosis harus ditegakkan berdasarkan\nanamnesis dan pemeriksaan fisik\n2. Pemeriksaan fisik\n• Merintih\n• Sianosis\n• Suhu tubuh subfebris atau tinggi\n• Pernapasan cuping hidung\n• Retraksi otot pernapasan\n• Suara ekspirasi memanjang\n• Wheezing\n• Crackles\n45\nSumber : Panduan Te r a p iIKA Unpad\n\nBronkiolitis\n3. Pemeriksaan Penunjang\n• Tidak dianjurkan untuk secara rutin dilakukan\n• X-ray: normal...\n\n• Menilai...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Bronkiolitis merupakan jawaban yang paling tepat.",
+        "B": "SALAH. posisi duduk membungkuk ke depan, mulut terbuka, lidah menjulur, dan air liur menetes (Tripod sign), thumb sign (+)",
+        "C": "SALAH. sesak napas, RR ↑, stridor (+)",
+        "D": "SALAH. barking cough (+), steeple sign (+)",
+        "E": "SALAH. sesak + Faktor risiko bayi lahir prematur"
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pasien laki-laki 56 tahun datang ke RS dengan keluhan sering lemas dan pucat. Sebelumnya pasien pernah minum OAT 1 tahun yang lalu tetapi tidak tuntas. Pemeriksaan fisik ditemukan tanda vital dalam batas normal, pada auskultasi terdengar ronki di daerah apeks paru. Pemeriksaan laboratorium Hb 9 g/dL, TIBC menurun, ferritin normal. Kemungkinan diagnosis pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi besi",
+        "B": "Anemia penyakit kronik",
+        "C": "Thalassemia",
+        "D": "Anemia sideroblastik",
+        "E": "Anemia hemolitik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki 56 tahun\n• Keluhan sering lemas dan pucat\n• Pernah minum OAT 1 tahun yang lalu tetapi tidak tuntas → Riwayat TB paru\n• Pemeriksaan fisik = ronki di daerah apeks paru àTB paru\n• Pemeriksaan laboratorium Hb 9 g/dL, TIBC menurun , ferritin normal\n\nAnemia\n• Anemia = penurunan jumlah massa eritrosit sehingga tidak dapat memenuhi\nfungsinya untuk membawa oksigen dalam jumlah cukup ke jaringan perifer\n• Gejala umum = Lemah, Lesu, Letih, Lelah, Penglihatan berkunang-kunang, \nPusing, Te l i n g aberdenging, Penurunan konsentrasi, Sesak nafas; Pucat pada \nkonjungtiva, mukosa mulut, telapak tangan, dan jaringan di bawah kuku. \n• Nilai rujukan kadar hemoglobin normal menurut WHO:\n• Laki-laki: >13 g/dL\n• Perempuan: >12 g/dL\n• Perempuan hamil: >11 g/dL\n37\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI\n\nAnemia\nAnemia\nApus darah tepi dan indeks eritrosit\nHipokromik\nMikrositer\nNormokromik\nNormositer Makrositer\n37\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI\nHipokromik mikrositer\nMCV MCH\n<80 fl <27 pg\nNormokromik Normositer\nMCV MCH\n80-95 fl 27-34 pg\nMakrositer\nMCV MCH\n>95 fl >34 pg\n\nAnemia\nAnemia Hipokromik Mikrositer\nBesi serum\nMenurun\nTIBC ↑↑\nFeritin ↓↓\nBesi sumsum tulang (-)\nAnemia Defisiensi\nBesi\nTIBC ↓↓\nFeritin N/↑\nBesi susmsum tulang (+)\nAnemia akitbat\npenyakit kronik\nNormal\nFeritin (N)\nElektroforesis Hb\nThalasemia\nRing sideroblast pada...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia defisiensi besi memiliki profil laboratorium berupa kadar feritin yang rendah dan TIBC yang meningkat akibat berkurangnya cadangan besi tubuh.",
+        "B": "BENAR. Anemia penyakit kronik terjadi akibat inflamasi menahun seperti tuberkulosis paru yang meningkatkan hepsidin sehingga menghambat pelepasan cadangan besi, menghasilkan gambaran Hb turun, TIBC menurun, dan feritin normal atau meningkat.",
+        "C": "SALAH. Thalassemia merupakan kelainan sintesis rantai globin herediter yang umumnya memiliki kadar TIBC normal dan feritin normal hingga meningkat tanpa kaitan langsung dengan infeksi kronis sebagai penyebab utama penurunan TIBC.",
+        "D": "SALAH. Anemia sideroblastik ditandai oleh gangguan pemanfaatan besi di eritroblas dengan peningkatan kadar besi serum serta feritin dan temuan ring sideroblast pada sumsum tulang.",
+        "E": "SALAH. Anemia hemolitik disebabkan oleh destruksi prematur eritrosit yang ditandai peningkatan retikulosit, bilirubin indirek, dan LDH, bukan penurunan TIBC akibat penyakit kronis."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Waebosi, usia 55 tahun datang ke IGD dengan keluhan sesak napas sejak 1 jam yang lalu. Pasien diketahui sempat berkelahi dengan tetangga dan ditonjok di bagian dadanya. TTV didapatkan TD 120/80 mmHg, HR 98 kali/menit, RR 24 kali/menit, suhu 36,6 C. PF didapatkan hematoma dengan hemitoraks kanan tertinggal saat menarik napas. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumotoraks spontan",
+        "B": "Open pneumothorax",
+        "C": "Pneumotoraks ventil",
+        "D": "Tension pneumothorax",
+        "E": "Pneumotoraks simpleks"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 55 tahun\n• Sesak napas sejak 1 jam yang lalu pasca tertonjok di bagian dada\n• TTV didapatkan takipnea\n• PF:\n• Hematoma\n• Perkusi hipersonor\n• Hemitoraks kanan tertinggal saat menarik napas\nJawaban:\nA. Pneumotoraks simpleks\n\nAnatomi Sederhana\nPleura\nParietalis\nPleura\nVisceralis\nPleura manusia memiliki 2\nlapisan, yakni pleura\nparietalis dan visceralis\nDi antara kedua pleura ini\nterdapat ruang yang disebut\ncavum interpleura dan\nberisi cairan pleura\n\nAnatomi Sederhana\nParu cenderung menekan\nke dalam, sedangkan\ndinding dada cenderung\nmenekan ke luar\nHal ini menyebabkan\nterdapat tekanan negatif\npada cavum interpleura\nyang menjaga paru tetap\nmengembang (-5 cmH2O).\n-5 cmH2O\n0 cmH2O\n0 cmH2O\n\nPneumotoraks\nDefinisi: Akumulasi udara dalam rongga pleura yang sering kali terjadi\nakibat trauma\nKlasifikasi berdasarkan etiologi\n• Pneumotoraks spontan → tanpa didahului trauma\n• Pneumotoraks traumatik\n• Trauma tumpul/tajam dinding dada\n• Trauma iatrogenik\n\nPrimer\nPneumotoraks\nspontan\nTanpa didasari\npenyakit paru\nSekunder\nKomorbid\npenyakit paru\n(+)\nPneumotoraks spontan primer biasanya dialami oleh pria dengan postur kurus dan\ntinggi, misalnya pada kasus Sindrom Marfan\n\nClosed Pneumothorax\nTidak terdapat hubungan antara\nudara pada kavum pleura dengan\nudara atmosfer\nUdara dalam\nrongga pleura\nSumber Gambar: Orthobullets.com\n\nOpen Pneumothorax\n“Sucking chest w ound”\nTerjadi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumotoraks spontan terjadi tanpa didahului riwayat trauma dada, sedangkan pada kasus ini terdapat riwayat trauma tumpul akibat pukulan di dada.",
+        "B": "SALAH. Open pneumothorax ditandai adanya luka terbuka pada dinding dada yang menyebabkan suara isapan udara (sucking chest wound), bukan trauma tumpul tertutup.",
+        "C": "SALAH. Pneumotoraks ventil (tension pneumothorax) ditandai oleh gangguan hemodinamik berat berupa hipotensi, takikardia berat, peningkatan JVP, serta deviasi trakea ke arah kontralateral.",
+        "D": "SALAH. Tension pneumothorax dapat disingkirkan karena hemodinamik pasien masih stabil (TD 120/80 mmHg) dan tidak dijumpai tanda syok obstruktif.",
+        "E": "BENAR. Trauma tumpul dada yang menimbulkan sesak napas akut, hematoma dinding dada, hemitoraks kanan tertinggal, serta perkusi hipersonor tanpa adanya luka terbuka maupun tanda syok obstruktif (tekanan darah stabil 120/80 mmHg) sesuai dengan diagnosis pneumotoraks simpleks."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. Devis, usia 40 tahun datang ke puskesmas dengan keluhan batuk kering sejak 1 bulan yang lalu. Pasien diketahui merupakan seorang pekerja di pabrik gula berbasis tebu. TTV didapatkan TD 130/80 mmHg, HR 86 kali/menit, RR 24 kali/menit, suhu 37,3 C. PF paru didapatkan ronkhi basah terutama daerah basal paru. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anthracosis",
+        "B": "Byssinosis",
+        "C": "Bagasosis",
+        "D": "Beriliosis",
+        "E": "Asbestosis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 40 tahun\n• Batuk kering sejak 1 bulan yang lalu\n• Pasien merupakan pekerja pabrik gula berbasis tebu → pikirkan adanya\nkemungkinan inhalasi debu bagasse\n• PF:\n• Ronki basah basal paru\nJawaban:\nA. Bagasosis\n\nDefinisi: Penyakit paru interstisial yang disebabkan karena akumulasi\ndebu mineral atau logam serta reaksi jaringan terhadap partikel tersebut\nEtiologi → inhalasi partikel iritan\n• Asbestosis → serat asbestos\n• Silicosis → debu silika\n• Coal workers’ pneumoconiosis (CWP) → debu batu bara\n• Beriliosis → logam berilium\n• Byssinosis → debu kapas\n• Aluminosis → debu aluminium\nPneumokoniosis\n\nManifestasi Klinis:\n• Bervariasi dari asimtomatik , batuk, hingga sesak napas\n• Wheezing → pneumokoniosis lanjut\n• Awal penyakit, pemeriksaan fisik biasanya normal\nDiagnosis:\n• Foto thoraks + riwayat paparan\nPneumokoniosis\n\nTata Laksana:\n• Hindari paparan\n• Pemberian oksigen bila hipoksia\n• Pemberian bronkodilator bila didapatkan tanda-tanda bronkokonstriksi\n• Rehabilitasi paru\n• Pertimbangkan kortikosteroid oral pada beriliosis\nPneumokoniosis\n\nPekerjaan:\n• Pertambangan\n• Penggilingan\n• Industri kapal, tekstil, insulasi tahan panas/tahan api, rem\n• Tukang pipa\nBerhubungan erat dengan kejadian mesotelioma\nAsbestosis\n\nAsbestosis\nPutih: pleural plaque\nHitam: fibrosis lapang paru\nbawah\n\nPekerjaan:\n• Pertambangan\n• Industri logam\n• Pemotongan batu (granit)\n• Industri...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anthracosis merupakan pneumokoniosis akibat akumulasi debu batu bara pada pekerja pertambangan batu bara.",
+        "B": "SALAH. Byssinosis disebabkan oleh paparan debu kapas atau tekstil (cotton dust) pada pekerja industri pemintalan atau garmen.",
+        "C": "BENAR. Bagasosis merupakan penyakit paru interstisial akibat inhalasi debu ampas tebu (bagasse) berjamur yang khas ditemukan pada pekerja pabrik gula tebu atau kertas.",
+        "D": "SALAH. Beriliosis terjadi akibat inhalasi debu atau uap logam berilium pada pekerja industri dirgantara, elektronik, atau metalurgi.",
+        "E": "SALAH. Asbestosis disebabkan oleh inhalasi serat asbes pada pekerja konstruksi, insulasi, atau galangan kapal."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki berusia 35 tahun post KLL datang ke IGD RS karena keluhan sesak sejak 1 jam yang lalu. Pada pemeriksaan tanda vital TD 110/70 mmHg, HR 110x/menit, RR 30x/menit, T 36,5 C. Pemeriksaan fisik didapatkan dada sisi kiri tampak tertinggal, fremitus menurun dan hipersonor pada dada kiri. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumothorax",
+        "B": "Efusi pleura",
+        "C": "T ension pneumothorax",
+        "D": "Flail chest",
+        "E": "Hemothorax"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki berusia 35 tahun\n• Post KLL, sesak sejak 1 jam yang lalu\n• Pemfis: dada sisi kiri tampak tertinggal, fremitus menurun dan hipersonor pada \ndada kiri\n\nPneumothorax\n• Kondisi dimana terdapat udara bebas dalam rongga pleura. Insiden\npneumothorax sulit diketahui karena episodenya banyak yang tidak\ndiketahui.\n• Umumnya pria lebih banyak dari wanita.\n• Klasifikasi:\n1. Pneumothorax spontan primer → terjadi tanpa riwayat penyakit paru\nsebelumnya ataupun trauma. Dapat terjadi pada individu yang sehat.\n2. Pneumothorax spontan sekunder → terjadi pada penderita yang memiliki\nRiwayat penyakit paru sebelumnya seperti PPOK, TB paru, dll.\n49\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPneumothorax\n• Diagnosis\n1. Anamnesis\n• Dapat menimbulkan keluhan atau\ntidak\n• Sesak napas\n• Nyeri dada pada sisi yang sakit\n• Nyeri dirasakan tajam, tiba-tiba, \ndan semakin nyeri saat menarik\nnapas dalam atau batuk\n2. Pemeriksaan Fisik\n• Hiperkapnia\n• Hipotensi, takikardia\n• Perubahan status mental\n• Pemfis paru\n• Inspeksi → tampak sisi sakit menonjol dan \ntertinggal\n• Palpasi → fremitus menurun\n• Perkusi paru → hipersonor dan pergeseran\nmediastinum\n• Auskultasi → suara napas lemah dan jauh\n49\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nPneumothorax\n3. Pemeriksaan Penunjang\n• Foto Thorax → garis penuncupan paru yang...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pneumothorax merupakan jawaban yang paling tepat.",
+        "B": "SALAH. terdapat akumulasi cairan pada ruang pleura, sudut costrophrenic tumpul, meniscus sign (+)",
+        "C": "SALAH. Perkusi hipersonor, deviasi trakea, JVP ↑, dan hilangnya suara pernapasan",
+        "D": "SALAH. fraktur ≥ 3 tulang rusuk yang berurutan, paradoxical breathing",
+        "E": "SALAH. akumulasi cairan pada ruang pleura"
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1029 Seorang laki-laki 51 tahun diantar ke IGD Rumah Sakit dengan keluhan sesak sejak 1 hari yang lalu. Sesak disertai batuk, namun tidak terasa ada dahak keluar, kadang disertai bercak darah, dan nyeri dada saat batuk kuat atau menarik napas dalam. Pasien memiliki riwayat operasi tulang paha dan panggul karena mengalami patah tulang sekitar 2 minggu yang lalu. Riwayat hipertensi dan diabetes disangkal. Pasien tidak pernah merokok. Pemeriksaan tanda vital didapatkan TD 125/84, HR 116, RR 30, SpO2 98%, dan T 37,0. Pada pemeriksaan toraks kesan dalam batas normal. Pemeriksaan EKG tampak gambaran S1Q3T3. Hasil pemeriksaan X-Ray tampak gambaran berikut. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atelektasis paru",
+        "B": "Bronkiektasis",
+        "C": "Emboli paru",
+        "D": "TB paru kasus baru",
+        "E": "Pneumonia lobaris nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Definisi\n• Obstruksi pada arteri pulmonal oleh thrombus / tumor / udara / lemak yang berasal dari pembuluh\ndarah lain (cth: DVT, AF)\nGejala Klinis\n• Sesak napas\n• Hemoptisis\n• Nyeri dada pleuritik\n• Sianosis\n• Berdebar-debar\n• Low grade fever\n• Wells Criteria\n1031\n2\nnurin19001@mail.unpad.ac.id\n\nPemeriksaan Penunjang\n1032\n2\n• EKG\n• Sinus takikardi, RV Strain, SIQIIITIII , RBBB, RAD\n• Foto Thorax\n• Westermark Sign\n• Hiperlusensi perifer fokal\n• Hampton Hump sign\n• Opasitas berbentuk kubah, dasarnya di\npleura\n• Pemeriksaan Laboratorium\n• D-Dimer\n• CT Angiography à Gold Standard\nHAMPTON HUMP SIGN\nSIQIIITIII\nnurin19001@mail.unpad.ac.id\n\nTatalaksana\n• Antikoagulan à UFH, fondaparinux, LWMH\n• Reperfusi\n• Trombolitik à streptokinase, alteplase, urokinase\n• Embolektomi à Emboli massif, tidak membaik dengan pemberian fibrinolitik / kontraindikasi\nmedikamentosa\nKomplikasi\n• Hipertensi pulmoner\n• Infark Paru\n• Henti jantung\n• Shock obstruktif\n1033\n2\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atelektasis paru ditandai penurunan suara napas dan deviasi trakea ke arah lesi, bukan pemeriksaan toraks normal dengan gambaran EKG S1Q3T3 pascaoperasi tulang.",
+        "B": "SALAH. Bronkiektasis merupakan penyakit paru kronis dengan batuk berdahak purulen banyak dan berlapis, bukan sesak napas akut pascaoperasi ortopedi.",
+        "C": "BENAR. Emboli paru ditandai sesak napas mendadak, nyeri dada pleuritik, hemoptisis, takikardia, faktor risiko imobilisasi pascaoperasi fraktur femur dan pelvis, serta gambaran EKG khas S1Q3T3.",
+        "D": "SALAH. Tuberkulosis paru kasus baru umumnya bermanifestasi subakut atau kronis berupa batuk ≥2 minggu, demam subfebris, dan penurunan berat badan, bukan onset akut 1 hari dengan S1Q3T3.",
+        "E": "SALAH. Pneumonia lobaris ditandai demam tinggi, dahak purulen, dan ronkhi atau konsolidasi lobar yang jelas, bukan pemeriksaan fisis toraks dalam batas normal pascaoperasi."
+      },
+      "nomor": 60
+    }
+  ]
+}

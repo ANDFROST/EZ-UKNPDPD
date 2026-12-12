@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-32-pulmonologi",
+    "judul": "SKDI Diagnosis Paket 32: Pulmonologi & Respirologi (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Diagnosis berbasis SKDI (Pulmonologi & Respirologi) tingkat kesulitan UKNPDPD, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Ny. C usia 45 tahun, dirawat di ICU dengan diagnosis sepsis berat dan sesak napas hebat yang semakin memburuk sejak 12 jam terakhir. Pasien saat ini menggunakan ventilator mekanik, namun tampak gelisah dan melawan ventilator (fighting ventilator). Pada pemeriksaan tanda vital didapatkan TD 100/60 mmHg, HR 120 x/menit, RR 35 x/menit, suhu 38,5°C, dan SpO₂ 85%. Pemeriksaan fisik menunjukkan retraksi otot bantu napas serta ronki basah kasar di seluruh lapang paru. Hasil analisis gas darah: pH 7,20; pCO₂ 65 mmHg; pO₂ 55 mmHg; HCO₃⁻ 24 mEq/L; BE -2. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asidosis Respiratorik kompensasi Sebagian",
+        "B": "Alkalosis Respiratorik Tidak kompensasi",
+        "C": "Asidosis respiratorik kompensasi Penuh",
+        "D": "Asidosis Metabolik TidakTerkompensasi",
+        "E": "Asidosis Metabolik kompensasi Sebagian basal paru"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Hasil analisis gas darah menunjukkan asidemia (pH 7,20) disertai hiperkapnia bermakna (PaCO₂ 65 mmHg) dan kadar bikarbonat normal (HCO₃⁻ 24 mEq/L, BE -2), yang menandakan gangguan primer asidosis respiratorik akut akibat gagal napas dan disinkroni ventilator. Karena nilai pH belum kembali ke rentang normal (7,35–7,45), mekanisme kompensasi penuh belum tercapai. Penanganan prioritas meliputi optimalisasi setting ventilator mekanik, sedasi atau kontrol nyeri untuk mengatasi fighting ventilator, serta tata laksana sepsis berat sebagai pencetus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Penurunan pH (7,20) yang disertai peningkatan tajam PaCO₂ (65 mmHg) menunjukkan gangguan primer asidosis respiratorik akibat hipoventilasi/fighting ventilator; di antara pilihan yang tersedia, kondisi pH yang masih belum normal menyingkirkan kompensasi penuh sehingga pilihan ini paling mendekati kondisi asidosis respiratorik tersebut.",
+        "B": "SALAH. Alkalosis ditandai dengan pH > 7,45 dan alkalosis respiratorik memiliki PaCO₂ < 35 mmHg, berlawanan dengan hasil AGD pasien (pH 7,20 dan PaCO₂ 65 mmHg).",
+        "C": "SALAH. Kompensasi penuh hanya terjadi apabila pH darah telah kembali dalam rentang normal (7,35–7,45), sedangkan pH pasien masih asidemia berat (7,20).",
+        "D": "SALAH. Asidosis metabolik ditandai oleh penurunan primer kadar HCO₃⁻ (< 22 mEq/L), sedangkan kadar HCO₃⁻ pasien masih normal (24 mEq/L).",
+        "E": "SALAH. Gangguan primer bukan asidosis metabolik karena kadar HCO₃⁻ (24 mEq/L) dan BE (-2) masih dalam batas normal, sementara penyebab penurunan pH jelas berasal dari retensi CO₂ (PaCO₂ 65 mmHg)."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki berusia 70 tahun datang ke IGD rumah sakit dengan keluhan utama sesak napas sejak 2 hari yang lalu. Sesak napas sudah dirasakan sejak 10 tahun yang lalu, makin lama makin berat. Pasien juga mengeluhkan batuk berdahak sejak 1 bulan yang lalu. Pasien memiliki kebiasaan merokok sejak 50 tahun yang lalu. Dari pemeriksaan fisik ditemukan barrel chest. Pemeriksaan tanda vital ditemukan TD 135/90 mmHg, RR 26x/menit, T 37,5 C. Foto toraks tampak diafragma mendatar dan kedua lapangan paru translusen dan ruang retrosternal melebar. Apakah kemungkinan diagnosis kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma eksaserbasi akut",
+        "B": "Angina pectoris stabil",
+        "C": "Edema paru",
+        "D": "Efusi pleura",
+        "E": "Emfisema paru"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Edema paru). Ringkasan klinis: PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya disebabkan oleh pajanan gas atau partikel berbahaya Gejala ;  Sesak yang progresif dari waktu ke waktu, persisten dan diperberat dengan aktivitas fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asma eksaserbasi akut kurang tepat karena Asma eksaserbasiakut Biasanya pada pemeriksaan fisik ditemukan juga wheezing.",
+        "B": "SALAH. Angina pectoris stabil kurang tepat karena Walaupun bisa juga disertai dengan sesak, namunkeluhan dominan pada kasus ini adalah nyeri dada tipikal.",
+        "C": "BENAR. Edema paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Efusi pleura kurang tepat karena Edema paru Gambaran radiologis adalah batwing appearance.",
+        "E": "SALAH. Emfisema paru kurang tepat karena Efusi pleura Gambaran radiologis terdapat sudut kostofrenikusyang tumpul."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Laki-laki berusia 69 tahun datang ke puskesmas karena keluhan sering merasa gelisah. Pasien juga sering mengalami kebingungan, tidak tau arah jalan ketika mengunjungi rumah anaknya, dan tidak mampu mengingat nama orang. Pasien diketahui sejak 6 bulan ini sering lupa makan dan mandi sehingga harus dibantu oleh asisten rumah tangga. Riwayat HT dan DM disangkal. Pemeriksaan tanda vital didapatkan tekanan darah 130/80 mmHg, HR 80x/menit, RR 18x/menit, dan suhu 36,8 C, MMSE skor 19. Dokter merencanakan pemeriksaan CT-Scan dan didapatkan hasil berikut. Apakah kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alzheimer",
+        "B": "Depresi",
+        "C": "Delirium",
+        "D": "Demensia Vascular",
+        "E": "Mild cognitive impairment"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Alzheimer). Ringkasan klinis: DEMENSIA Pengurus Besar Ikatan Dokter Indonesia. 2017. Panduan Praktik Klinis Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, Edisi I 3A ;  Sindrom akibat penyakit otak yang bersifat kronik progresif, ditandai dengan kemunduran fungsi kognitif multipel, termasuk daya ingat (memori), daya pikir, daya tangkap (komprehensi), kemampuan belajar, orientasi, kalkulasi, visuospasial, bahasa, dan daya nilai. ;  Kriteria diagnosis : 1Penurunan kemampuan sampai menganggu aktivitas sehari- hari;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Alzheimer merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Depresi kurang tepat karena Gangguan mood yang ditandai dengan 3A (anhedonia, anenergi dan afek depresi).",
+        "C": "SALAH. Delirium kurang tepat karena Kondisi penurunan kesadaran yang bersifat akut dan fluktuatif.",
+        "D": "SALAH. Demensia Vascular kurang tepat karena Berhubungan dengan gangguan pada pembuluh darah otak.",
+        "E": "SALAH. Mild cognitive impairment kurang tepat karena Kondisi yang tidak mengganggu secara signifikan dan tidak membuat pasien tergantung kepada orang lain."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang perempuan, berusia 45 tahun, datang ke IGD puskesmas dengan keluhan utama sesak. Sesak dirasakan sejak 2 minggu yang lalu. Pasien sudah mengeluhkan sesak sejak 3 bulan yang lalu, namun memberat sejak 2 minggu terakhir. Pasien juga mengeluhkan batuk kering sejak 1 minggu yang lalu. Dari pemeriksaan CT-scan thorax terdapat gambaran diffuse ground glass pattern. Pada pemeriksaan fisik didapatkan TD 140/90, Nadi 80 x/menit reguler, RR 28x/menit, suhu 37,5 derajat. Dari pemeriksaan CD4 diketahui jumlahnya 176 sel/mm3 Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis paru",
+        "B": "Bronkitis kronis",
+        "C": "Pneumonia nosokomial",
+        "D": "Pneumocystis Pneumonia",
+        "E": "Pneumokoniosis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pneumocystis Pneumonia). Ringkasan klinis: K L A S I F I K A S I Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 PNEUMOCYSTIS PNEUMONIA (PCP) 3B ETIOLOGI MANIFESTASI KLINIS ;  PCP adalah infeksi yang disebabkan oleh jamur Pneumocystis jirovecii. Infeksi ini terutama terjadi pada penderita imunodefisiensi. ;  PCP merupakan infeksi oportunistik tersering yang paling banyak menimbulkan kematian pada pasien HIV di negara berkembang. ;  Demam ;  Batuk tidak produktif ;  Sesak napas pada aktivitas berkembang menjadi sesak napas saat istirahat ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis paru kurang tepat karena Infeksi kronis yang ditandai dengan batuk produktif lebih dari 2 minggu, keringat malam dan penurunan berat badan signifikan.",
+        "B": "SALAH. Bronkitis kronis kurang tepat karena Penyakit paru obstruktif kronis yang ditandai dengan batuk.",
+        "C": "SALAH. Pneumonia nosokomial kurang tepat karena Infeksi pada paru yang terjadi pada individu yang dirawat di rumah sakit dalam waktu yang lama.",
+        "D": "BENAR. Pneumocystis Pneumonia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pneumokoniosis kurang tepat karena Penyakit paru karena inhalasi kronis debu inorganik atau partikel yang berasal dari udara lingkungan atau tempat kerja."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 47 tahun datang ke poliklinik paru dengan keluhan sesak napas dan batuk kering sejak 3 bulan yang lalu. Riwayat sesak kambuh- kambuhan sebelumnya disangkal. Dari anamnesis pasien merupakan pekerja tambang sejak 25 tahun dan jarang memakai masker saat bekerja. Hasil pemeriksaan fisik didapatkan tekanan darah 120/70 mmHg, denyut nadi 87x/menit, laju pernapasan 28x/menit, suhu 36,7oC, pemeriksaan penunjang foto thorax didapatkan gambaran ground glass appearance. Apakah faktor resiko yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Debu silika",
+        "B": "Paparan karbon",
+        "C": "Paparan kapas",
+        "D": "Paparan asbes",
+        "E": "Infeksi bakteri"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Paparan asbes). Ringkasan klinis: B. Paparan asbes Keyword: Keluhan : ;  Sesak napas dan batuk kering sejak 3 bulan yang lalu. ;  Pasien bekerja di suatu perusahaan tambang sejak 25 tahun yang lalu dan jarang memakai masker ;  Pemeriksaan fisik laju pernapasan 28x/menit ;  Pada rontgen thorax tampak gambaran ground glass appearance Apakah faktor resiko yang paling mungkin pada pasien ini? Asbestosis Definisi Merupakan penyakit yang timbul dengan respon paru berupa fibrosis/pneumonitis interstitial sebagai akibat inhalasi debu asbes. Gejala klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Debu silika kurang tepat karena pada silikosis, gambaran egg shell calcification.",
+        "B": "SALAH. Paparan karbon kurang tepat karena tidak tepat.",
+        "C": "SALAH. Paparan kapas kurang tepat karena tidak tepat.",
+        "D": "BENAR. Paparan asbes merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Infeksi bakteri kurang tepat karena tidak tepat."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 46 tahun datang ke poliklinik paru dengan keluhan sesak napas dan batuk kering sejak 3 bulan yang lalu. Riwayat sesak kambuh- kambuhan sebelumnya disangkal. Dari anamnesis pasien merupakan pekerja tambang sejak 20 tahun dan jarang memakai masker saat bekerja. Hasil pemeriksaan fisik didapatkan tekanan darah 120/70 mmHg, denyut nadi 87x/menit, laju pernapasan 25x/menit, suhu 36,7oC, pemeriksaan penunjang foto thorax didapatkan gambaran ground glass appearance. Apakah faktor resiko yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Debu silika",
+        "B": "Paparan kapas",
+        "C": "Paparan asbes",
+        "D": "Infeksi bakteri",
+        "E": "Paparan karbon"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Paparan asbes). Ringkasan klinis: C. Paparan asbes Keyword: Keluhan : ;  Sesak napas dan batuk kering sejak 3 bulan yang lalu. ;  Pasien bekerja di suatu perusahaan tambang sejak 20 tahun yang lalu dan jarang memakai masker ;  Pemeriksaan fisik laju pernapasan 25x/menit ;  Pada rontgen thorax tampak gambaran ground glass appearance Apakah faktor resiko yang paling mungkin pada pasien ini? Asbestosis Definisi Merupakan penyakit yang timbul dengan respon paru berupa fibrosis/pneumonitis interstitial sebagai akibat inhalasi debu asbes. Gejala klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Debu silika kurang tepat karena pada silikosis, gambaran egg shell calcification.",
+        "B": "SALAH. Paparan kapas kurang tepat karena tidak tepat.",
+        "C": "BENAR. Paparan asbes merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Infeksi bakteri kurang tepat karena tidak tepat.",
+        "E": "SALAH. Paparan karbon kurang tepat karena tidak tepat."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun datang ke poliklinik paru dengan keluhan sesak napas yang semakin memberat sejak 3 bulan terakhir. Pasien memiliki riwayat merokok 2 bungkus per hari selama 30 tahun. Keluhan disertai batuk kronik berdahak terutama pada pagi hari. Pada pemeriksaan fisik didapatkan RR 30 kali/menit, penggunaan otot bantu napas (+), diameter anteroposterior dada meningkat, dan suara napas melemah bilateral. Perkusi paru hipersonor. Foto toraks menunjukkan hiperinflasi paru, pelebaran ruang interkostal, dan diafragma mendatar. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumotoraks spontan",
+        "B": "PPOK",
+        "C": "FIbrosis paru",
+        "D": "Bronkitis kronis",
+        "E": "Pneumonia komunitas"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (PPOK). Ringkasan klinis: PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya disebabkan oleh pajanan gas atau partikel berbahaya Gejala ;  Sesak yang progresif dari waktu ke waktu, persisten dan diperberat dengan aktivitas fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumotoraks spontan kurang tepat karena Biasanya muncul mendadak dengan penurunan suara napas unilateral dan gambaran pleural line pada foto toraks.",
+        "B": "BENAR. PPOK merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. FIbrosis paru kurang tepat karena Kurang tepat karena tidak ditemukantanda – tanda atalektasis akibat fibrosis.",
+        "D": "SALAH. Bronkitis kronis kurang tepat karena Kurang tepat karena klinis kurang mendukung.",
+        "E": "SALAH. Pneumonia komunitas kurang tepat karena Kurang tepat karena tidak ditemukannya demam ataupun tanda – tanda infeksi."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun datang ke poliklinik dengan keluhan benjolan pada payudara kiri yang makin membesar. Benjolan pertama kali dirasakan sejak 1 bulan yang lalu. Awalnya benjolan seperti kelereng, namun semakin membesar. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik : benjolan pada payudara kiri dengan ukuran 12x5x5 cm, berbatas tegas, mobile, tidak nyeri, dan tidak ditemukan tanda radang. Pemeriksaan histopatologi didapatkan hasil seperti pada gambar. Apakah gambaran yang ditemukan untuk mendukung diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fibrosis stroma dan epitel",
+        "B": "Leaf-like pattern",
+        "C": "Sel paget",
+        "D": "Palisade",
+        "E": "Pearl horn"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Leaf-like pattern). Ringkasan klinis: TUMOR PHYLOIDES 2 DEFINISI ;  Neoplasma jinak yang berasal dari jaringan penyokong (stroma) non epitel. ;  Bersifat menyusup secara lokal dan mungkin ganas. ;  Pertumbuhan cepat dan ditemukan dalam ukuran besar. ;  Terjadi biasanya pada wanita sekitar usia 30th 🡪 Bila tumor ternyata ganas, dilakukan mastektomi radikal Sumber : Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC TUMOR PHYLOIDES Sumber : Shashi Prakash Mishra. 2013. Phyllodes Tumor of Breast: A Review Article. ISRN Surg. 2 PEMERIKSAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fibrosis stroma dan epitel kurang tepat karena Pada fibroadenoma mammae (FAM).",
+        "B": "BENAR. Leaf-like pattern merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Sel paget kurang tepat karena Pada paget’s disease.",
+        "D": "SALAH. Palisade kurang tepat karena Pada karsinoma sel basal (BCC).",
+        "E": "SALAH. Pearl horn kurang tepat karena Pada karsinoma sel skuamosa (SCC)."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 70 tahun datang ke IGD RS dengan keluhan sesak napas sejak 2 minggu terakhir. Keluhan disertai batuk berdarah darah & demam naik turun selama 1 minggu terakhir. Pasien tidak nafsu makan dan terdapat penurunan berat badan selama 3 bulan terakhir. Diketahui pasien merokok sejak umur 10 tahun. Pada pemeriksaan fisik ditemukan auskultasi suara paru menurun dan perkusi redup. Pemeriksaan suhu tubuh 37 C, tekanan darah 135/90 mmHg, RR 28 kali/menit. Pemeriksaan penunjang awal yang diperlukan untuk menegakkan kondisi pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Foto thorax",
+        "B": "Bronkoskopi",
+        "C": "Spirometri",
+        "D": "USG thorax",
+        "E": "CT-scan thorax"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Foto thorax). Ringkasan klinis: KLASIFIKASI Kanker paru jenis karsinoma sel kecil (KPKSK) / Small- cell lung cancer (SCLC) Kanker paru jenis karsinoma bukan sel kecil (KPKBSK) / Non-small-cell lung cancer (NSCLC) (80%) ;  Prognosis lebih buruk ;  Mudah metastasis / menyebar ;  Adenocarcinoma, squamous cell carcinoma, large cell carcinoma paling banyak KANKER PARU 3A Sumber : Pedoman Nasional Pelayanan Kedokteran : Kanker Paru, 2017 DEFINISI Kanker paru → semua penyakit keganasan di paru, mencakup keganasan yang berasal dari paru sendiri KELOMPOK.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Foto thorax merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Bronkoskopi kurang tepat karena Pemeriksaan yang dilakukan untuk mengevaluasi kelainan pada jalan nafas.",
+        "C": "SALAH. Spirometri kurang tepat karena Pemeriksaan yang dilakukan untuk mengukur fungsi paru.",
+        "D": "SALAH. USG thorax kurang tepat karena Merupakan pemeriksaan yang dilakukan sebagai panduan prosedur Tindakan invasif.",
+        "E": "SALAH. CT-scan thorax kurang tepat karena Merupakan evaluasi yang dilakukan setelah xray thorax."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang wanita berusia 35 tahun datang ke Puskesmas dengan keluhan demam sejak 4 hari. Pasien juga merasa sesak napas dan batuk pilek. Pasien tinggal didaerah peternakan ayam dan terdapat ayam yang mati mendadak dalam 1 minggu terakhir. Pemeriksaan fisik didapatkan hasil TD 100/70 mmHg, Nadi 124 x/menit RR 30 x/menit, dan Suhu 39,2oC. Foto thorax didaparkan hasil infiltrat bilateral. Bagaimana status diagnosa pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suspect Avian Influenza",
+        "B": "Probable Avian Influenza",
+        "C": "Under investigation Avian Influenza",
+        "D": "Possible Avian Influenza",
+        "E": "Confirmed Avian Influenza"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan definisi kasus WHO dan pedoman nasional flu burung, pasien yang memenuhi kriteria suspek (demam tinggi >38°C, gejala ISPA, serta kontak dengan unggas mati mendadak dalam 1 minggu terakhir) naik statusnya menjadi kasus probable apabila ditemukan gambaran pneumonia (infiltrat) pada foto toraks disertai bukti gagal napas seperti takipnea berat (RR 30 x/menit) atau hipoksemia. Status konfirmasi baru dapat ditetapkan setelah hasil uji virologis spesifik H5N1 seperti RT-PCR atau kultur dinyatakan positif. Oleh karena itu, pasien ini diklasifikasikan sebagai probable avian influenza dan memerlukan tatalaksana antivirus oseltamivir serta isolasi segera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klasifikasi suspek berlaku jika pasien memenuhi kriteria gejala ISPA demam >=38 C dan riwayat paparan unggas sakit/mati dalam 7 hari terakhir tanpa bukti pneumonia berat dengan gagal napas atau lab awal yang mengarah ke probable.",
+        "B": "BENAR. Pasien memenuhi kriteria kasus suspek (demam 39,2 C, gejala ISPA, riwayat unggas mati mendadak dalam 7 hari terakhir) ditambah bukti pneumonia infiltrat bilateral pada foto toraks dan tanda gagal napas berupa takipnea berat (RR 30 x/menit) tanpa hasil konfirmasi lab H5N1, sehingga berstatus Probable Avian Influenza.",
+        "C": "SALAH. Kategori dalam investigasi (under investigation) digunakan untuk individu dengan riwayat paparan yang masih dalam pemantauan gejala, bukan pasien yang sudah menunjukkan pneumonia bilateral dan takipnea berat.",
+        "D": "SALAH. Istilah possible tidak termasuk dalam klasifikasi resmi WHO maupun pedoman Kemenkes RI untuk surveilans flu burung.",
+        "E": "SALAH. Kasus terkonfirmasi (confirmed) mensyaratkan hasil positif pemeriksaan laboratorium spesifik virus H5N1 seperti RT-PCR, kultur virus, atau kenaikan titer antibodi netralisasi >=4 kali."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pasien laki – laki berusia 45 tahun datang ke rumah sakit dengan keluhan utama sesak yang dirasakan sejak 3 jam yang lalu. Selain itu pasien juga mengeluhkan nyeri dada. Pasien memiliki Riwayat merokok sejak usia 17 tahun sebanyak 2 pack per hari. Dari inspeksi didapatkan gerakan dada kiri yang tertinggal dan hipersonor pada perkusi. Pemeriksaan fisik TD 120/87 mmHg, nadi 82x/m, RR 30x/m, suhu 38,1. Dari auskultasi ditemukan suara nafas menurun pada dada kiri. Apakah kemungkinan diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Close pneumothorax spontan",
+        "B": "Open pneumothorax primer",
+        "C": "Open pneumothorax sekunder",
+        "D": "Close pneumothorax traumatika",
+        "E": "Tension pneumothorax"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Close pneumothorax spontan). Ringkasan klinis: PNEUMOTORAKS 4 Hubungan dengan dunia luar melalui luka di dinding dada 🡪 sucking chest wound 🡪 plester 3 sisiOpen Closed Tension Pneumothorax Berdasarkan fistula Spontan Traumatika Berdasarkan proses terjadinya Hubungan dengan dunia luar melalui luka di jalan napas/ paru-paru 🡪 Hemodinamik masih stabil 🡪 chest tube Udara bisa masuk tetapi tidak dapat keluar (mekanisme ventil) 🡪 Sesak makin lama makin memberat, Hemodinamik tidak stabil 🡪 needle decompression Spontan Sekunder (penyakit paru) Sumber : Buku Ajar Ilmu P.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Close pneumothorax spontan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Open pneumothorax primer kurang tepat karena Pneumothoraks yang terdapat hubungan antara paru dan dunia luar.",
+        "C": "SALAH. Open pneumothorax sekunder kurang tepat karena Pneumothoraks yang terdapat hubungan antara paru dan dunia luar.",
+        "D": "SALAH. Close pneumothorax traumatika kurang tepat karena Pneumothoraks dengan ditemukan Riwayat trauma.",
+        "E": "SALAH. Tension pneumothorax kurang tepat karena Pneumothoraks dengan gangguan hemodinamik."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 35 tahun datang ke poliklinik paru dengan keluhan sesak napas dan batuk kering sejak 5 bulan yang lalu. Riwayat sesak kambuh- kambuhan sebelumnya disangkal. Dari anamnesis pasien merupakan pekerja tambang sejak 15 tahun dan jarang memakai masker saat bekerja. Hasil pemeriksaan fisik didapatkan tekanan darah 120/70 mmHg, denyut nadi 87x/menit, laju pernapasan 24x/menit, suhu 36,7oC, pemeriksaan penunjang foto thorax didapatkan gambaran ground glass appearance. Apakah diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Silikosis",
+        "B": "Byssinosis",
+        "C": "Black lung",
+        "D": "White lung",
+        "E": "Asbestosis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Asbestosis). Ringkasan klinis: A. Asbestosis Keyword: Keluhan : ;  Sesak napas dan batuk kering sejak 5 bulan yang lalu. ;  Pasien bekerja di suatu perusahaan tambang sejak 15 tahun yang lalu dan jarang memakai masker ;  Pemeriksaan fisik laju pernapasan 24x/menit ;  Pada rontgen thorax tampak gambaran ground glass appearance Diagnosis yang paling mungkin pada pasien ini adalah ... Asbestosis Definisi Merupakan penyakit yang timbul dengan respon paru berupa fibrosis/pneumonitis interstitial sebagai akibat inhalasi debu asbes. Gejala klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Silikosis kurang tepat karena paparan silika.",
+        "B": "SALAH. Byssinosis kurang tepat karena paparan kapas.",
+        "C": "SALAH. Black lung kurang tepat karena paparan batu bara.",
+        "D": "SALAH. White lung kurang tepat karena tidak tepat.",
+        "E": "BENAR. Asbestosis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pasien laki – laki berusia 55 tahun datang ke rumah sakit dengan keluhan utama sesak yang dirasakan sejak 3 jam yang lalu. Selain itu pasien juga mengeluhkan nyeri dada. Pasien memiliki Riwayat merokok sejak usia 17 tahun sebanayk 2 pack per hari. Dari inspeksi didapatkan gerakan dada kiri yang tertinggal dan hipersonor pada perkusi. Pemeriksaan fisik TD 120/87 mmHg, nadi 82x/m, RR 30x/m, suhu 38,1. Dari auskultasi ditemukan suara nafas menurun pada dada kiri. Apakah kemungkinan diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tension pneumothorax",
+        "B": "Open pneumothorax primer",
+        "C": "Open pneumothorax sekunder",
+        "D": "Close pneumothorax traumatika",
+        "E": "Close pneumothorax spontan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Close pneumothorax spontan). Ringkasan klinis: PNEUMOTORAKS 4 Hubungan dengan dunia luar melalui luka di dinding dada → sucking chest wound → plester 3 sisi Open Closed Tension Pneumothorax Berdasarkan fistula Spontan Traumatika Berdasarkan proses terjadinya Hubungan dengan dunia luar melalui luka di jalan napas/ paru-paru → Hemodinamik masih stabil → chest tube Udara bisa masuk tetapi tidak dapat keluar (mekanisme ventil) → Sesak makin lama makin memberat, Hemodinamik tidak stabil → needle decompression Spontan Sekunder (penyakit paru) Sumber : Buku Ajar Ilmu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tension pneumothorax kurang tepat karena Pneumothoraks dengan gangguan hemodinamik.",
+        "B": "SALAH. Open pneumothorax primer kurang tepat karena Pneumothoraks yang terdapat hubungan antara parudan dunia luar.",
+        "C": "SALAH. Open pneumothorax sekunder kurang tepat karena Pneumothoraks yang terdapat hubungan antara parudan dunia luar.",
+        "D": "SALAH. Close pneumothorax traumatika kurang tepat karena Pneumothoraks dengan ditemukan Riwayat trauma.",
+        "E": "BENAR. Close pneumothorax spontan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak perempuan usia 10 bulan datang dibawa ibunya ke poliklinik anak karena tampak sesak sejak 2 hari yang lalu. Ibu mengatakan anak sebelumnya mengalami batuk dan pilek. Anak juga mengalami demam tidak terlalu tinggi dan suhu turun dengan paracetamol. Pada pemeriksaan fisik didapatkan anak tampak sesak, HR 122x/m, RR 58x/m, T 37.9C, napas cuping hidung (+), retraksi dada (+) subcostal. Pada auskultasi paru ditemukan wheezing di kedua lapang paru. Pada pemeriksaan rontgen thorax ditemukan adanya gambaran paru hiperlusen dan hiperekspansi. Apakah mikroorganisme tersering yang menyebabkan keluhan pada pasien kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Paramyxovirus",
+        "B": "Rotavirus",
+        "C": "Parainfluenza",
+        "D": "Adenovirus",
+        "E": "Respiratory syncytial virus"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Respiratory syncytial virus). Ringkasan klinis: K L A S I F I K A S I Bronkiolitis adalah inflamasi bronkioli pada bayi <2 tahun. ;  Penyakit seasonal viral yang ditandai dengan adanya panas, pilek, batuk, dan mengi. ;  Pada pemeriksaan fisik ditemukan inspiratory crackles dan/ atau high pitched expiratory wheeze. Bronkiolitis merupakan penyebab tersering perawatan rumah sakit pada anak usia 2-6 bulan dan sering terjadi misdiagnosis dengan asma.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Paramyxovirus kurang tepat karena Penyebab mumps dan campak.",
+        "B": "SALAH. Rotavirus kurang tepat karena Penyebab diare rotavirus.",
+        "C": "SALAH. Parainfluenza kurang tepat karena Penyebab bronkiolitis, namun bukanyang tersering.",
+        "D": "SALAH. Adenovirus kurang tepat karena Penyebab bronkiolitis, namun bukanyang tersering NAFA0568.",
+        "E": "BENAR. Respiratory syncytial virus merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Anak laki-laki usia 10 tahun, datang dibawa ibunya ke RS karena batuk disertai demam tinggi sejak 5 hari yang lalu. Sejak 3 hari ini, anak mulai batuk disertai dahak, serta napas tampak cepat. Anak tampak sulit bernapas. Pada pemeriksaan fisik didapatkan anak tampak sesak, compos mentis, nadi 130x/menit, RR 30x/menit, suhu 38.3 C, SpO2 94%, napas cuping hidung (+), sianosis (-), retraksi subcostal (+), suara napas terdengar vesikuler (+/+), ronkhi basah halus (+/+). Pemeriksaan X-ray tampak infiltrate pada kedua lapang paru. Apakah diagnosis yang sesuai dengan kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma bronkial",
+        "B": "Bronkiolitis",
+        "C": "Bronkitis kronis",
+        "D": "Tuberkulosis paru",
+        "E": "Pneumonia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Pneumonia). Ringkasan klinis: Pneumonia adalah infeksi akut parenkim paru yang meliputi alveolus dan jaringan interstitial. World Health Organization (WHO) mendefinisikan pneumonia hanya berdasarkan penemuan klinik yang didapat pada pemeriksaan inspeksi dan frekuensi pernapasan Sumber : Pedoman Pelayanan Medik IDAI, 2011 PNEUMONIA 4 ETIOLOGI ;  S. pneumoniae (tersering) ;  Respiratory Syncytial Virus (RSV) tersering pada anak <3 tahun ;  Adenovirus ;  Parainfluenza virus dan influenza virus. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asma bronkial kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Bronkiolitis kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Bronkitis kronis kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Tuberkulosis paru kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Pneumonia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pasien laki – laki berusia 55 tahun datang ke rumah sakit dengan keluhan utama batuk yang dirasakan sejak 3 bulan yang lalu. Batuk disertai dahak yang bewarna kuning kehijauan. Selain itu terkadang pasien merasakan sesak nafas. Pemeriksaan fisik TD 120/87 mmHg, nadi 82x/m, RR 30x/m, suhu 38,1. Dari auskultasi ditemukan suara nafas bronkovesikuler disertai ronkhi dan wheezing. Tampak dada barrel chest. Dari foto toraks ditemukan gambaran emphysematous lung. Apakah kemungkinan diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tumor paru",
+        "B": "Bronkitis akut",
+        "C": "Bronkitis kronis",
+        "D": "Atelektasis paru",
+        "E": "Influenza"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Bronkitis kronis). Ringkasan klinis: Sumber : Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer DEFINISI MANIFESTASI KLINIS Suatu peradangan pada bronkus. ;  Bronkitis akut : gejala batuk kurang dari 3 minggu ;  Bronkitis kronik : gejala batuk produktif berulang minimal 3 bulan per tahun dan paling sedikit dalam 2 tahun berturut-turut ;  Batuk (berdahak maupun tidak berdahak) selama 2-3 minggu ;  Dahak dapat jernih, putih, kekuning- kuningan atau kehijauan ;  Demam (biasanya ringan) ;  Rasa berat dan tidak nyaman di dada ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tumor paru kurang tepat karena Keganasan pada paru yang bisa berasal dari paru sendiri atau ekstraparu.",
+        "B": "SALAH. Bronkitis akut kurang tepat karena Infeksi pada bronkus yang ditandai dengan gejalabatuk dengan durasi <3 minggu.",
+        "C": "BENAR. Bronkitis kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Atelektasis paru kurang tepat karena Kondisi di mana paru susah mengembang.",
+        "E": "SALAH. Influenza kurang tepat karena Infeksi pada paru biasanya diakibatkan oleh virus."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 27 tahun datang ke tempat prakter dokter dengan keluhan parau sejak 3 hari yang lalu, kadang disertai dengan batuk. Pasien menyangkal adanya nyeri telan. Pasien sehari hari bekerja sebagai dubber iklan yang ramai job sejak beberapa bulan kemarin. Riwayat merokok dan konsumsi minuman beralkohol disangkal. Pemeriksaan vital sign tidak ditemukan kelainan. Pada pita suara didapatkan benjolan tidak bertangkai sebesar kedelai warna putih. Diagnosis yang paling mungkin untuk pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Laringitis kronis",
+        "B": "Ca laring",
+        "C": "Vocal nodule",
+        "D": "Tonsilitis kronis",
+        "E": "Polip laring"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Vocal nodule). Ringkasan klinis: E. VOCAL NODULE Keyword: ;  Seorang laki-laki usia 27 tahun datang ke tempat prakter dokter dengan keluhan parau sejak 3 hari yang lalu, kadang disertai dengan batuk. ;  Pasien menyangkal adanya nyeri telan. ;  Pasien sehari hari bekerja sebagai dubber iklan yang ramai job sejak beberapa bulan kemarin. ;  Riwayat merokok dan konsumsi minuman beralkohol disangkal. ;  Pada pita suara didapatkan benjolan tidak bertangkai sebesar kedelai warna putih. Diagnosis yang paling mungkin untuk pasien tersebut adalah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Laringitis kronis kurang tepat karena radang kronis di laring yang ditandai adanya penebalan mukosa laring disertai hiperemi, akibat sinusitis kronis, deviasi septum, polip hidung, bronchitis kronis, atau vocal abuse.",
+        "B": "SALAH. Ca laring kurang tepat karena sering terjadi pada perokok, alkoholisme, dan zat radioaktif, gejala utama serak, penunjang dengan histopatologi.",
+        "C": "BENAR. Vocal nodule merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tonsilitis kronis kurang tepat karena rasa mengganjal di tenggorokan, tonsil membesar, halitosis.",
+        "E": "SALAH. Polip laring kurang tepat karena ditemukan massa bertangkai yang asalnya dari laring."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria usia 20 tahun datang ke IGD dengan keluhan sesak napas sejak 2 jam yang lalu. Sesak napas berbunyi mengi dan dirasakan semakin memberat saat cuaca dingin menjelang pagi hari. Pasien memiliki riwayat sering bersin-bersin di pagi hari dan riwayat tubuh gatal kemerahan pada saat bayi. Pemeriksaan tanda vital didapatkan TD 120/80, HR 100, RR 26, T 36.5, SpO2 94%. Pemeriksaan fisik thoraks didapatkan auskultasi menunjukkan wheezing ekspiratoar pada kedua lapang paru. Apa diagnosa yang tepat untuk kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkitis akut",
+        "B": "Gagal jantung kongestif",
+        "C": "Penyakit paru obstruktif kronik",
+        "D": "Pneumonia",
+        "E": "Asma bronkial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Asma bronkial). Ringkasan klinis: Asma DENGAN KARAKTERISTIK ;  Memberat pada malam hari / cuaca dingin ;  Respon terhadap pemberian bronkodilator LIMITASI ALIRAN UDARA / AIRFLOW LIMITATION GEJALA PERNAPASAN Wheezing / mengi → Terutama saat ekspirasi paksa, Sesak napas, Dada tertekan, Batuk berdahak, Silent Chest → Status Asmatikus ;  Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap allergen, bersifat reversible baik dengan atau tanpa pengobatan Fitur Utama Asma Asma Gejala Klinis ;  Sesak napas ;  Mengi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkitis akut kurang tepat pada kasus ini (keluhan utama batuk akut yang seringkali didahului oleh gejala infeksi saluran pernapasan atas).",
+        "B": "SALAH. Gagal jantung kongestif kurang tepat pada kasus ini (sesak napas yang berhubungan dengan posisi dan aktivitas, disertai tanda overload cairan seperti peningkatan JVP atau edema perifer. 1.001 / 1.090).",
+        "C": "SALAH. Penyakit paru obstruktif kronik kurang tepat pada kasus ini (Umumnya pada dewasa-lansia dengna riwayat merokok lama. Hasil bronkodilator ireversibel).",
+        "D": "SALAH. Pneumonia kurang tepat pada kasus ini (Terdapat gejala klinis infeksi akut (demam, batuk berdahak, sesak dengan ronki)).",
+        "E": "BENAR. Asma bronkial merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang ke IGD rumah sakit dengan keluhan utama sesak napas dan batuk – batuk. Pasien 2 hari yang lalu minum jus sambil tertawa keras sehingga tersedak. Keluhan juga disertai demam sejak 1 hari yang lalu. Sesak semakin berat dan batuk- batuk disertai dahak kehijauan. Pemeriksaan tanda vital diidapatkan tekanan darah 120/80 mmHg, RR 30x/menit dan suhu 37 derajat. Dari pemeriksaan fisik didapatkan KU lemah, tampak sakit, sianosis, retraksi sela iga dan takipneau. Dari foto toraks didapatkan infiltrate luas pada lobus paru kanan. Apakah diagnosis pada pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia aspirasi",
+        "B": "Pneumonia komunitas",
+        "C": "Emboli paru",
+        "D": "Bronkitis kronis",
+        "E": "Bronkitis akut"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Emboli paru). Ringkasan klinis: DEFINISI Pneumonia aspirasi → terinhal→zasinya kolonisasi patogen yang berasa dari sekresi orofaring yang dapat menyebabkan terjadinya proses infeksi di saluran napas bawah dan parenkim paru PNEUMONIA ASPIRASI 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 MANIFESTASI KLINIS GEJALA TANDA ;  Batuk purulen ;  Takipnea ;  Demam ;  Perkusi redup pada daerah lesi ;  Ronki basah kasar ;  Suara napas bronkial FAKTOR PREDISPOSISI ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia aspirasi kurang tepat karena Fraktur segmental Kurang tepat.",
+        "B": "SALAH. Pneumonia komunitas kurang tepat karena Fraktur kominutif Kurang tepat.",
+        "C": "BENAR. Emboli paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Bronkitis kronis kurang tepat karena Fraktur wedge Kurang tepat.",
+        "E": "SALAH. Bronkitis akut kurang tepat karena Fraktur oblique Kurang tepat."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan berusia 24 tahun datang dengan keluhan kedua tungkai bawah lemah dan terasa baal sejak 3 hari yang lalu. Pasien mengatakan awalnya terasa lemah dari tungkai bawah kemudian menyebar ke atas sampai kedua lengan. Dari anamnesis diketahui pasien memiliki riwayat batuk pilek 1 bulan yang lalu. Dari pemeriksaan fisik didapatkan tekanan darah 120/80 mmHg, nadi 88x/menit, suhu 36C, RR 20x/menit, refleks fisiologis menurun dan refleks patologis negatif, kekuatan motorik 3/3. Pemeriksaan penunjang yang tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lumbal pungsi",
+        "B": "Foto femur dan cruris",
+        "C": "CT-Scan kepala",
+        "D": "MRI tulang belakang",
+        "E": "GDP dan HbA1c"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Lumbal pungsi). Ringkasan klinis: E. LUMBAL PUNGSI Keyword: ;  Perempuan, 24 tahun, ;  kedua tungkai bawah lemah dan terasa baal sejak 3 hari yang lalu. ;  Awalnya terasa lemah dari tungkai bawah kemudian menyebar ke atas sampai kedua lengan. ;  Riwayat batuk pilek 1 bulan yang lalu. ;  PF: tekanan darah 120/80 mmHg, nadi 88x/menit, suhu 36C, RR 20x/menit, refleks fisiologis menurun dan refleks patologis negatif, kekuatan motorik ejstremitas bawah 3/3. Pemeriksaan penunjang yang tepat adalah... GUILLAIN BARRE SYNDROME (GBS) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Lumbal pungsi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Foto femur dan cruris kurang tepat karena Pemeriksaan penunjang untuk kecurigaan kelainan pada tulang.",
+        "C": "SALAH. CT-Scan kepala kurang tepat karena Pemeriksaan penunjang untuk kecurigaan kelainan pada otak.",
+        "D": "SALAH. MRI tulang belakang kurang tepat karena Bukan pemeriksaan penunjang utama untuk diagnosis GBS.",
+        "E": "SALAH. GDP dan HbA1c kurang tepat karena Pemeriksaan penunjang untuk diagnosis DM."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun datang ke IGD rumah sakit dengan keluhan utama batuk berdahak dan sesak yang dirasakan sejak 4 minggu yang lalu. Keluhan batuk memberat sejak 1 minggu yang lalu. Terkadang batuk disertai darah. Pasien sebelumnya memiliki Riwayat batuk berulang sejak 2 tahun yang lalu. Batuk tiap pagi hari dan terdiri dari pus, cairan dan busa. Pemeriksaan fisik TD 150/90 mmHg, HR 78 x/menit, RR 30x/menit, T 37,5˚C. Pada pemeriksaan radiologi thoraks didapatkan gambaran seperti di samping. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis eksaserbasi",
+        "B": "Pneumonia aspirasi",
+        "C": "Bronkiektasis derajat berat",
+        "D": "Tumor paru",
+        "E": "Bronkitis kronis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Bronkiektasis derajat berat). Ringkasan klinis: BRONKIEKTASIS DEFINISI Bronkiektasis adalah suatu penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel. Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 3B MANIFESTASI KLINIS KLINIS ;  Batuk produktif kronik ;  Sputum banyak terutama pagi hari (sputum 3 lapis) ;  Hemoptisis ;  Sesak Napas ;  Sianosis ;  Jari Tabuh ;  Ronki basah pada lobus bawah ;  Wheezing PENCITRAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis eksaserbasi kurang tepat karena Infeksi paru yang terjadi secara kronis ditandai denganbatuk >2 minggu, keringat malam, dan penurunanberat badan. Dari foto thorax didapatkan bercak infiltrat.",
+        "B": "SALAH. Pneumonia aspirasi kurang tepat karena Infeksi pada paru yang diakibatkan inhalasi dari benda asing ke paru - paru. Dari foto thorax didapatkan bercak infiltrat.",
+        "C": "BENAR. Bronkiektasis derajat berat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tumor paru kurang tepat karena Massa pada paru, manifestasi klinis bisa bermacam – macam. Dari foto thorax didapatkan gambaran opasitas.",
+        "E": "SALAH. Bronkitis kronis kurang tepat karena Infeksi paru ditandai dengan batuk kronis dengandahak yang berwarna kuning kehijauan."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang perempuan berusia 35 tahun datang ke rumah sakit oleh karena keluhan batuk disertai bercak darah sejak 1 hari yang lalu. Pasien diketahui menderita batuk sejak 2 bulan yang lalu. Terkadang batuk juga disertai nyeri dada. Pasien juga mengeluh berkeringat saat malam, penurunan nafsu makan dan penurunan berat badan 5 kg dalam 2 bulan terakhir. Hasil pemeriksaan fisik terdengar suara tambahan amphorik pada lapangan dada kanan atas. Apakah pemeriksaan penunjang yang paling tepat untuk menegakkan diagnosa?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sputum BTA 2x SP",
+        "B": "Foto toraks",
+        "C": "Tes cepat molekuler",
+        "D": "Spirometri",
+        "E": "Analisa gas darah"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Tes cepat molekuler). Ringkasan klinis: TUBERKULOSIS PARU Sumber : Keputusan Menteri Kesehatan RI Nomor HK.01.07/MENKES/755/2019 Tentang Pedoman Nasional Pelayanan Kedokteran Tata Laksana Tuberkulosis 4 ETIOLOGI MANIFESTASI KLINIS Mycobacterium tuberculosis, berbentuk batang dan bersifat tahan asam sehingga dikenal dengan Basil Tahan Asam (BTA) ;  Batuk > 2 minggu ;  Batuk berdahak ;  Batuk berdahak dapat bercampur darah ;  Dapat disertai nyeri dada ;  Sesak napas ;  Malaise ;  Penurunan berat badan ;  Penurunan nafsu makan ;  Menggigil ;  Demam ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sputum BTA 2x SP kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Foto toraks kurang tepat karena Dapat digunakan sebagai skrining awal.",
+        "C": "BENAR. Tes cepat molekuler merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Spirometri kurang tepat karena Kurang tepat.",
+        "E": "SALAH. Analisa gas darah kurang tepat karena Kurang tepat."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang laki-laki berusia 53 tahun dengan keluhan batuk berdahak sejak 3 bulan yang lalu. Keluhan dahak sulit untuk dikeluarkan. Pasien juma mengeluh sesak napas dan nyeri dada yang semakin memberat. Keluhan disertai penurunan berat badan sebanyak 10 kg dalam 1 bulan terakhir. Pasien memiliki riwayat merokok sejak SMA sebanyak & 20 batang/hari. Pada pemeriksaan rontgen didapatkan gambaran opasitas homogen diapeks paru kanan dengan diikuti pendorongan trakea ke sisi kiri. Diagnosis yang tepat adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tumor paru",
+        "B": "Metastasis paru",
+        "C": "PPOK",
+        "D": "Pneumonia",
+        "E": "TB paru"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pria paruh baya dengan kebiasaan merokok berat menunjukkan gejala konstitusional keganasan berupa penurunan berat badan drastis 10 kg dalam sebulan disertai batuk kronik, sesak, dan nyeri dada. Gambaran radiologis berupa opasitas homogen di apeks paru kanan yang mendorong trakea ke kiri mengonfirmasi adanya efek massa intratorakal (space-occupying lesion) yang khas pada tumor paru primer seperti tumor Pancoast. Diagnosis definitif ditegakkan melalui CT scan toraks dengan kontras dan biopsi jaringan untuk menentukan tipe histopatologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Usia >50 tahun dengan riwayat merokok berat, batuk kronik, nyeri dada, penurunan berat badan drastis 10 kg dalam 1 bulan, serta opasitas homogen di apeks paru yang mendorong trakea ke sisi kontralateral sangat mengarah pada tumor paru (tumor Pancoast).",
+        "B": "SALAH. Metastasis paru umumnya tampak sebagai nodul multipel berbatas tegas (cannonball lesions) pada kedua lapangan paru dan disertai riwayat keganasan primer di organ lain.",
+        "C": "SALAH. PPOK memperlihatkan gambaran hiperinflasi paru, diafragma mendatar, dan corakan bronkovaskular meningkat atau berkurang, bukan opasitas massa homogen yang mendesak trakea.",
+        "D": "SALAH. Pneumonia bermanifestasi akut dengan demam dan konsolidasi yang umumnya tidak mendorong trakea ke sisi kontralateral maupun menyebabkan penurunan berat badan 10 kg dalam sebulan.",
+        "E": "SALAH. TB paru pada apeks paru umumnya membentuk infiltrat atau kavitas dengan fibrosis yang menarik (bukan mendorong) trakea ke sisi lesi dan disertai demam serta keringat malam."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang anak perempuan berusia 18 bulan datang dibawa orang tuanya ke IGD karena anak tampak sesak. Anak tampak tidak aktif berbeda dengan kondisi biasanya. Keluhan lain terdapat demam, batuk dan pilek sejak 3 hari yang lalu. Riwayat keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan HR 140, RR 60, T 38. Pemeriksaan fisik paru didapatkan wheezing (+/+). Pemeriksaan foto toraks didapatkan gambaran air trapping (+) dan hiperaerasi (+). Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma bronkiale",
+        "B": "Bronkiolitis",
+        "C": "Pneumonia",
+        "D": "Laryngomalacia",
+        "E": "TB anak"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien usia 18 bulan mengalami bronkiolitis yang ditandai gejala prodromal ISPA selama 3 hari diikuti sesak napas (takipnea), penurunan keaktifan, wheezing bilateral tanpa riwayat mengi sebelumnya, serta hiperaerasi dan air trapping pada foto toraks. Infeksi virus (terutama Respiratory Syncytial Virus/RSV) menyebabkan edema mukosa, nekrosis epitel, dan sumbatan mukus pada bronkiolus terminalis yang berdiameter kecil sehingga udara terperangkap saat ekspirasi. Tatalaksana utama bersifat suportif meliputi oksigenasi, pembersihan sekret hidung, hidrasi adekuat, serta pemantauan ketat tanda gagal napas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asma bronkiale umumnya disertai riwayat atopi pribadi/keluarga serta episode mengi berulang sebelumnya, bukan episode pertama pascainfeksi saluran napas pada anak <2 tahun.",
+        "B": "BENAR. Bronkiolitis adalah infeksi saluran napas bawah akut (tersering oleh RSV) pada anak usia <2 tahun yang diawali gejala prodromal ISPA (demam, batuk, pilek), diikuti sesak napas, mengi (wheezing) bilateral pada episode pertama, serta gambaran foto toraks berupa hiperaerasi dan air trapping.",
+        "C": "SALAH. Pneumonia biasanya ditandai ronki basah halus dan gambaran infiltrat atau konsolidasi pada foto toraks, bukan dominan wheezing dan air trapping.",
+        "D": "SALAH. Laringomalasia bermanifestasi sebagai stridor inspiratorik kronik sejak minggu-minggu pertama kehidupan tanpa tanda infeksi akut maupun air trapping.",
+        "E": "SALAH. Tuberkulosis anak bersifat kronik (>2 minggu) dengan keluhan berat badan turun atau sulit naik serta gambaran pembesaran kelenjar hilus pada foto toraks."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria berusia 25 tahun dibawa oleh warga setelah rumahnya mengalami kebakaran. Didapatkan pasien datang dengan suara ngorok, batuk dan tidak sadarkan diri. Dari inspeksi didapatkan luka bakar pada sebagian wajah dan bulu hidung yang terbakar. Pasien juga tampak sesak dengan adanya retraksi cuping hidung. Dari pemeriksaan tanda vital didapatkan saat dirangsang nyeri pasien tidak membuka mata maupun bergerak dan hanya mengerang, RR 30x/menit, TD 80/60 mmHg, dan HR 150x/menit. Apakah kemungkinan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gagal nafas tipe 1",
+        "B": "Edema paru",
+        "C": "Trauma inhalasi",
+        "D": "Gagal nafas tipe 2",
+        "E": "Bronkitis akut"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Trauma inhalasi). Ringkasan klinis: ETIOLOGI MANIFESTASI KLINIS LOOK LISTEN Inhalasi dari gas panas dan produk pembakaran dari api dapat menyebabkan trauma terhadap saluran pernapasan. Inhalasi dari produk pembakaran juga dapat menyebabkan efek toksik pada tubuh baik lokal maupun sistemik. ;  Luka bakar pada wajah ;  Bulu hidung tampak terbakar ;  Sputum berjelaga ;  Cuping hidung membesar ;  Sesak napas ;  Retraksi trakea ;  Retraksi supraclavicular ;  Retraksi intercostal ;  Suara serak ;  Batuk kasar ;  Stridor inspiratoir ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gagal nafas tipe 1 kurang tepat karena Pavlik harness Usia <6 bulan.",
+        "B": "SALAH. Edema paru kurang tepat karena Reduksi tertutup Usia 6 bulan-2 tahun.",
+        "C": "BENAR. Trauma inhalasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Gagal nafas tipe 2 kurang tepat karena Bracing Skoliosis.",
+        "E": "SALAH. Bronkitis akut kurang tepat karena Dennis brown splint Clubfoot."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki – laki berusia 54 tahun datang dengan keluhan utama batuk produktif yang sudah dirasakan sejak 3 bulan yang lalu. Pasien mengaku batuk sering berulang dan kambuh dalam rentang waktu 2 tahun berturut – turut. Batuk juga disertai dahak berwarna kuning jernih. Pasien tidak memiliki Riwayat alergi. Pada pemeriksaan fisik TD 130/90 mmHg, nadi 100x/menit, RR 22x/ menit dan suhu 38.2C. Pada auskultasi ditemukan suara wheezing pada seluruh lapang paru. Diagnosis yang tepat pada pada pasien adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia komunitas",
+        "B": "Asma bronkiale",
+        "C": "PPOK eksaserbasi akut",
+        "D": "Bronkitis kronis",
+        "E": "Bronkitis akut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Bronkitis kronis). Ringkasan klinis: Sumber : Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer DEFINISI MANIFESTASI KLINIS Suatu peradangan pada bronkus. ;  Bronkitis akut : gejala batuk kurang dari 3 minggu ;  Bronkitis kronik : gejala batuk produktif berulang minimal 3 bulan per tahun dan paling sedikit dalam 2 tahun berturut-turut ;  Batuk (berdahak maupun tidak berdahak) selama 2-3 minggu ;  Dahak dapat jernih, putih, kekuning- kuningan atau kehijauan ;  Demam (biasanya ringan) ;  Rasa berat dan tidak nyaman di dada ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia komunitas kurang tepat karena Infeksi pada paru yang ditandai dengan batuk, sesak dan demam. Pada auskultasi juga didapatkan suara ronkhi.",
+        "B": "SALAH. Asma bronkiale kurang tepat karena Peradangan kronis pada paru – paru yang biasanya juag ditemukan riwayat atopi.",
+        "C": "SALAH. PPOK eksaserbasi akut kurang tepat karena Kondisi akut dari penyakit paru kronis yang biasanya terdapat riwayat merokok atau inhalasi partikel – partikel iritan untuk saluran nafas.",
+        "D": "BENAR. Bronkitis kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Bronkitis akut kurang tepat karena Peradangan pada bronkus yang terjadi <2 minggu."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang anak berusia 9 tahun dibawa ibunya ke puskesmas karena batuk berdahak sejak 6 bulan lalu. Ibu pasien mengatakan anak sulit sekali naik berat badan dan tampak lemas. Pemeriksaan tanda vital didapatkan Nadi 98 x/menit, RR 28, x/menit SpO2 98%, dan Suhu 37,4oC. Pemeriksaan status antropometri BB/TB -2SD. Pada pemeriksaan fisik ditemukan benjolan dan kemerahan pada leher dan ketiak. Pemeriksaan paru terdapat suara ronki (+/+). Uji tuberkulin memberikan hasil indurasi 10mm. Pada pemeriksaan foto thorax menunjukkan gambar berikut. Apa diagnosa pasien yang paling tepat?",
+      "gambar_soal": "data/images/d_uc_aipki_nov25_p189_172.webp",
+      "opsi": {
+        "A": "Pneumonia",
+        "B": "Bronkitis kronik",
+        "C": "Metastasis paru",
+        "D": "TB anak primer",
+        "E": "TB milier WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak berusia 9 tahun mengalami batuk berdahak kronis 6 bulan, gangguan pertumbuhan (BB/TB -2 SD), subfebris, limfadenitis multipel dengan kemerahan di leher dan ketiak, serta uji tuberkulin positif (indurasi 10 mm), sehingga memenuhi sistem skoring untuk diagnosis TB anak primer. Penyebaran kelenjar limfe regional yang meradang dan kemerahan sering menyertai infeksi primer pada anak. Tatalaksana utama adalah pemberian Obat Anti Tuberkulosis (OAT) kategori anak fase intensif (2RHZ) dan fase lanjutan (4RH).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia umumnya bersifat akut dengan demam tinggi dan sesak yang responsif terhadap antibiotik biasa, bukan batuk kronis 6 bulan disertai limfadenitis leher-ketiak dan tes tuberkulin 10 mm positif.",
+        "B": "SALAH. Bronkitis kronik sangat jarang terjadi pada anak usia 9 tahun dan tidak menjelaskan pembesaran kelenjar getah bening kemerahan maupun hasil uji tuberkulin positif.",
+        "C": "SALAH. Metastasis paru pada anak tidak berkaitan dengan uji tuberkulin positif 10 mm dan keluhan batuk berdahak kronis yang khas infeksi spesifik.",
+        "D": "BENAR. Anak usia 9 tahun dengan batuk kronis 6 bulan, gizi kurang (BB/TB -2 SD), demam subfebris, limfadenitis servikal dan aksila (kemungkinan skrofuloderma), serta uji tuberkulin positif (10 mm) memenuhi skor TB anak untuk diagnosis TB anak primer.",
+        "E": "SALAH. TB milier biasanya bermanifestasi secara lebih akut dan toksik dengan distres napas/hipoksia berat serta sering disertai anergi pada uji tuberkulin, sedangkan kondisi pasien stabil dengan SpO2 98% dan tuberkulin positif."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 32 tahun, datang ke poli paru dengan keluhan batuk berdahak kental sejak 2 minggu yang lalu. Pasien mengatakan keluhan sudah sering berulang sejak 2 tahun terakhir. Batuk biasanya memberat pada pagi hari saat bangun tidur dengan produksi dahak yang banyak dan berlapis. Riwayat merokok disangkal. Hasil pemeriksaan fisisk TD 130/80, N 98x/m, RR 24x/m, T.ax 38° C. terdengar ronki pada basal paru kiri. Apakah pemeriksaan penunjang dan kemungkinan temuannya pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Spirometri, obstruksi reversible",
+        "B": "CT scan thorax, massa berbatas tegas",
+        "C": "TCM, bakteri M.Tuberkulosis",
+        "D": "Spirometri, obstruksi irreversible",
+        "E": "Foto thorax, tram track line"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (TCM, bakteri M.Tuberkulosis). Ringkasan klinis: BRONKIEKTASIS DEFINISI Bronkiektasis adalah suatu penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel. Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 3B MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK ;  Batuk produktif kronik ;  Sputum banyak terutama pagi hari (sputum 3 lapis) ;  Hemoptisis ;  Sesak Napas ;  Demam Berulang ;  Sianosis ;  Jari Tabuh ;  Ronki basah pada lobus bawah ;  Wheezing BRONKIEKTASIS PENCITRAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Spirometri, obstruksi reversible kurang tepat karena Spirometri, obstruksireversible Tidak tepat, pada pasien tidak ditemukan adanyatanda – tanda obstruksi saluran pernafasan.",
+        "B": "SALAH. CT scan thorax, massa berbatas tegas kurang tepat karena Pada pasien tidak ditemukan adanya tanda – tanda keganasan.",
+        "C": "BENAR. TCM, bakteri M.Tuberkulosis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Spirometri, obstruksi irreversible kurang tepat karena TCM, bakteriM.Tuberkulosis Pemeriksaan TCM digunakan untuk mendeteksi kumantuberkulosis.",
+        "E": "SALAH. Foto thorax, tram track line kurang tepat karena Spirometri, obstruksiirreversible Tidak tepat, pada pasien tidak ditemukan adanyatanda – tanda obstruksi saluran pernafasan."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "88 Seorang perempuan usia 40 tahun datang ke puskesmas dengan keluhan batuk sejak 3 minggu yang lalu. Batuk disertai mudah lelah, penurunan berat badan, dan meriang saat malam hari. BMI pasien 17 kg/mm3. Dari hasil pemeriksaan fisik didapatkan TD 130/80 mmHg, RR 24x/menit Nadi 90x/menit suhu 37,1°C. Dari auskuktasi didapatkan suara vesikuler pada kedua paru. Hasil foto thorak didapatkan bercak retikulogranuler yang tersebar difus di kedua lapang paru (snow storm appearance). Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Confirmed Avian Influenza",
+        "B": "Suspek Avian Influenza",
+        "C": "Probable Avian Influenza",
+        "D": "Definite Avian Influenza",
+        "E": "Under-investigation"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien perempuan 40 tahun dengan batuk 3 minggu, berat badan turun (BMI 17), meriang malam hari, dan foto toraks menunjukkan bercak retikulogranuler difus di kedua paru (snow storm appearance) didiagnosis sebagai TB paru milier. Penyebaran kuman M. tuberculosis secara hematogen menimbulkan gambaran milier difus dengan tatalaksana utama OAT kategori I serta evaluasi keterlibatan organ ekstraparu seperti meningitis TB. Opsi A–E seluruhnya mengalami ketidaksesuaian karena berisi status klasifikasi kasus Avian Influenza yang berasal dari soal nomor 195.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Confirmed Avian Influenza membutuhkan pembuktian laboratorium positif virus H5N1 melalui PCR atau kultur virus yang belum dilakukan.",
+        "B": "BENAR. Suspek Avian Influenza adalah klasifikasi awal untuk pasien dengan gejala ISPA berat demam tinggi dan riwayat kontak unggas mati mendadak sebelum pemeriksaan laboratorium dilakukan, dipilih karena seluruh opsi A–E bergeser dari soal Avian Influenza (no. 195).",
+        "C": "SALAH. Probable Avian Influenza memerlukan bukti pemeriksaan serologi terbatas atau bukti klinis pneumonia berat gagal napas yang tidak terbukti penyebab lain selain flu burung.",
+        "D": "SALAH. Istilah Definite Avian Influenza bukan merupakan klasifikasi resmi WHO maupun Kemenkes RI untuk surveilans flu burung.",
+        "E": "SALAH. Under-investigation bukan kategori baku klasifikasi kasus Avian Influenza pada pedoman klinis maupun diagnosis TB milier."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang laki -laki berusia 12 tahun dibawa ke puskesmas karena sering jatuh pingsan. Sebelum pingsan anak mengaku sering melihat pelangi. Pingsan hanya terjadi beberapa detik dan sesaat setelah pingsan pasien segera sadar tetapi tidak mengingat kejadian ter sebut. Menurut keluarganya, pada saat pasien pingsan tubuhnya sangat lemah, namun tidak ada gerakan lain yang terjadi. Keluhan ini lebih sering muncul apabila pasien kelelahan. Apa kemungkinan diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epilepsi absan tipikal",
+        "B": "Epilepsi atonik",
+        "C": "Epilepsi mioklonik",
+        "D": "Epilepsi absan atipikal",
+        "E": "Epilepsi grandmal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak laki-laki mengalami episode jatuh mendadak disertai tubuh yang tiba-tiba lemas tanpa aktivitas motorik kejang, berlangsung hanya beberapa detik, didahului aura visual, dan segera sadar kembali. Manifestasi hilangnya tonus postural secara tiba-tiba tersebut sesuai dengan bangkitan epilepsi atonik (drop attack) yang berisiko tinggi menyebabkan cedera kepala saat jatuh. Pemeriksaan penunjang utama untuk konfirmasi adalah elektroensefalografi (EEG), dengan pilihan terapi antiepilepsi spektrum luas seperti asam valproat serta penggunaan pelindung kepala bila serangan sering terjadi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epilepsi absans tipikal ditandai episode bengong mendadak singkat tanpa kehilangan tonus postural yang menyebabkan pasien jatuh lemas ke lantai.",
+        "B": "BENAR. Serangan kejang berupa hilangnya tonus otot postural secara mendadak (drop attack) yang menyebabkan pasien jatuh lemas selama beberapa detik tanpa gerakan klonik lalu segera sadar merupakan ciri khas epilepsi atonik.",
+        "C": "SALAH. Epilepsi mioklonik ditandai oleh kedutan otot singkat yang cepat dan menyentak, bukan kelemahan atau hilangnya tonus seluruh tubuh.",
+        "D": "SALAH. Epilepsi absans atipikal berupa gangguan kesadaran lebih lama dengan perubahan tonus bertahap dan biasanya berkaitan dengan keterlambatan perkembangan berat, bukan jatuh lemas mendadak yang pulih seketika.",
+        "E": "SALAH. Epilepsi grand mal (tonik-klonik umum) bermanifestasi sebagai kekakuan otot diikuti hentakan klonik seluruh tubuh serta fase pascaiktal berupa kebingungan atau tidur dalam."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki berusia 70 tahun datang ke IGD rumah sakit dengan keluhan utama batuk berdahak dan sesak yang dirasakan sejak 4 minggu yang lalu. Keluhan batuk memberat sejak 3 hari yang lalu. Terkadang batuk disertai darah. Pasien sebelumnya memiliki riwayat batuk berulang sejak 3 bulan terakhir. Batuk tiap pagi hari dan terdiri dari pus, cairan dan busa. Pemeriksaan fisik TD 150/90 mmHg, HR 78 x/menit, RR 30x/menit, T 37,5˚C. Pada pemeriksaan radiologi thoraks didapatkan gambaran seperti di samping. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis milier",
+        "B": "Pneumonia interstisial",
+        "C": "Bronkitis kronis",
+        "D": "Edema paru akut",
+        "E": "Bronkiektasis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Bronkiektasis). Ringkasan klinis: BRONKIEKTASIS DEFINISI Bronkiektasis adalah suatu penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel. Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 3B MANIFESTASI KLINIS KLINIS ;  Batuk produktif kronik ;  Sputum banyak terutama pagi hari (sputum 3 lapis) ;  Hemoptisis ;  Sesak Napas ;  Sianosis ;  Jari Tabuh ;  Ronki basah pada lobus bawah ;  Wheezing PENCITRAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis milier kurang tepat karena Infeksi paru yang terjadi secara kronis ditandai dengan batuk >2 minggu, keringat malam, dan penurunan berat badan. Dari foto thorax didapatkan bercak infiltrat seperti butiran pasir di seluruh lobus paru.",
+        "B": "SALAH. Pneumonia interstisial kurang tepat karena neumonia yang terutama mengenai jaringan interstisial paru, yaitu jaringan penunjang yang berada di sekitar alveolus, bronkiolus, pembuluh darah, dan septa alveolar, bukan terutama mengisi alveolus dengan eksudat seperti pada pneumonia lobaris.",
+        "C": "SALAH. Bronkitis kronis kurang tepat karena Infeksi paru ditandai dengan batuk kronis dengan dahak yang berwarna kuning kehijauan.",
+        "D": "SALAH. Edema paru akut kurang tepat karena Sesak napas dengan gambaran radiologi bat wings dan didapatkan kerly b lines.",
+        "E": "BENAR. Bronkiektasis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang wanita usia 33 tahun datang ke IGD dengan keluhan sesak napas berat sejak 2 hari terakhir. Sebelumnya pasien mengalami batuk dan demam selama 5 hari. Pasien tampak gelisah. TD 95/65 mmHg, HR 110 x/menit, RR 38 x/menit, suhu 37,8°C, SpO₂ 90% RA. Pada pemeriksaan spirometri didapatkan: FEV1: 68% prediksi; FVC: 62% prediksi; FEV1/FVC: 82%. Foto toraks menunjukkan hemitoraks kanan tampak lebih opak, diafragma kanan terangkat, dan hilus tertarik ke arah kanan. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PPOK eksaserbasi akut",
+        "B": "Pneumotoraks kanan",
+        "C": "Efusi pleura kanan",
+        "D": "Pneumonia lobaris",
+        "E": "Atelektasis paru kanan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Atelektasis paru kanan). Ringkasan klinis: DEFINISI Atelektasis adalah pengurangan volume paru yang dapat mengenai semua atau sebagian paru (lobus, segmen, subsegmen) ATELEKTASIS 3A Sumber : Goldman Cecil Medicine, 26th Ed, 2020 MANIFESTASI KLINIS ETIOLOGI MANIFESTASI KLINIS ;  Obstruksi intrinsik jalan napas ;  Kompresi eksternal dari nodus limfoid atau massa ;  Sumbatan oleh benda asing ;  Paralisis gerak pernapasan ;  Asimptomatik ;  Sesak Napas ;  Hipoksemia PENCITRAAN ;  Peningkatan opasitas ;  Pengurangan volume paru ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. PPOK eksaserbasi akut kurang tepat karena Pola spirometri obstruktif (FEV1/FVC <70%), bukan restriktif.",
+        "B": "SALAH. Pneumotoraks kanan kurang tepat karena Seharusnya ditemukan hiperlusen, tidak ada gambaran opak + mediastinum terdorong menjauh (bukan tertarik).",
+        "C": "SALAH. Efusi pleura kanan kurang tepat karena Pada pemeriksaan foto thorax ditemukan gambaran meniscus sign pada daerah yang sakit.",
+        "D": "SALAH. Pneumonia lobaris kurang tepat karena Infiltrat ada, tapi tidak menyebabkan tarikan hilus / volume loss signifikan.",
+        "E": "BENAR. Atelektasis paru kanan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Anak laki-laki usia 5 tahun, datang dibawa ibunya ke UGD karena sesak. Keluhan diawali demam, batuk dan pilek sejak 4 hari. Sesak tidak dipengaruhi cuaca maupun aktivitas, masih mau makan dan minum. Riwayat sesak sebelumnya (+). Ayah pasien memiliki kebiasaan merokok. Pada pemeriksaan fisik didapatkan anak tampak sesak, compos mentis, nadi 130x/menit, RR 45x/menit, suhu 38.3 C, SpO2 93%, napas cuping hidung (+), sianosis (-), retraksi subcostal (+), ronkhi (+/+), jantung dalam batas normal. Apakah diagnosis yang sesuai dengan kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkitis kronis",
+        "B": "Pneumonia",
+        "C": "Bronkiolitis",
+        "D": "Tuberkulosis paru",
+        "E": "Asma bronkial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Bronkiolitis). Ringkasan klinis: Pneumonia adalah infeksi akut parenkim paru yang meliputi alveolus dan jaringan interstitial. World Health Organization (WHO) mendefinisikan pneumonia hanya berdasarkan penemuan klinik yang didapat pada pemeriksaan inspeksi dan frekuensi pernapasan Sumber : Pedoman Pelayanan Medik IDAI, 2011 PNEUMONIA 4 ETIOLOGI ;  S. pneumoniae (tersering) ;  Respiratory Syncytial Virus (RSV) tersering pada anak <3 tahun ;  Adenovirus ;  Parainfluenza virus dan influenza virus. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkitis kronis kurang tepat karena Pada kasus atresia intestinal Kurang tepat.",
+        "B": "SALAH. Pneumonia kurang tepat karena Onset >6 jam Kurang tepat.",
+        "C": "BENAR. Bronkiolitis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tuberkulosis paru kurang tepat karena Pada kasus keganasan Kurang tepat.",
+        "E": "SALAH. Asma bronkial kurang tepat karena Usia <1 bulan Kurang tepat Rigler sign pada foto menandakan double wall sign, salahsatu tanda terjadinya pneumoperitoneum pada foto abdomen yang menjadi pertanda adanya perforasi saluran cerna."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang wanita usia 35 tahun dibawa ke IGD oleh warga setelah mengalami kecelakaan 2 jam lalu. Pasien mengeluhkan nyeri pada dada. Pada pemeriksaan tanda vital TD 80/50 mmHg, Nadi 60 x/menit, RR 28 x/menit, dan Suhu 37oC. Tampak distensi pada vena jugularis. Pemeriksaan thorax inspeksi tampak simetris, perkusi sonor dan auskultasi bunyi napas vesicular, dan suara jantung menjauh. Dilakukan foto thorax didapatkan gambaran berikut. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "data/images/d_uc_aipki_nov25_p197_179.webp",
+      "opsi": {
+        "A": "Tamponade Jantung",
+        "B": "Tension pneumothorax",
+        "C": "Efusi pleura",
+        "D": "Edema paru",
+        "E": "Pericarditis WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trauma tumpul dada pada kecelakaan lalu lintas menyebabkan akumulasi darah di ruang perikardium (hemoperikardium) yang menekan ruang jantung dan menghambat pengisian diastolik ventrikel. Kondisi ini menimbulkan tamponade jantung yang bermanifestasi klasik sebagai Trias Beck berupa hipotensi, distensi vena jugularis, dan suara jantung menjauh, sementara suara napas tetap vesikuler dan perkusi sonor. Tatalaksana kegawatdaruratan definitif segera adalah perikardiosentesis untuk mendekompresi rongga perikardium disertai resusitasi cairan awal sambil mempersiapkan perbaikan bedah bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tamponade jantung ditandai oleh Trias Beck yaitu hipotensi (TD 80/50 mmHg), distensi vena jugularis, dan suara jantung menjauh dengan pemeriksaan paru yang tetap sonor dan vesikuler.",
+        "B": "SALAH. Tension pneumothorax ditandai perkusi hipersonor, hilangnya suara napas vesikuler pada sisi sakit, serta deviasi trakea ke sisi kontralateral.",
+        "C": "SALAH. Efusi pleura menghasilkan perkusi redup dan penurunan suara napas pada area paru yang terisi cairan.",
+        "D": "SALAH. Edema paru akut ditandai sesak berat disertai ronkhi basah halus bilateral pada lapang paru, bukan suara napas vesikuler bersih.",
+        "E": "SALAH. Perikarditis akut umumnya bermanifestasi nyeri dada pleuritik yang membaik saat membungkuk disertai friction rub tanpa syok obstruktif, kecuali telah berlanjut menjadi tamponade."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang perempuan berusia 64 tahun datang dengan keluhan utama batuk produktif yang sudah dirasakan sejak 3 bulan yang lalu. Pasien mengaku batuk sering berulang dan kambuh dalam rentang waktu 2 tahun berturut – turut. Batuk juga disertai dahak berwarna kuning jernih. Pasien tidak memiliki Riwayat alergi. Pada pemeriksaan fisik TD 140/95 mmHg, nadi 90x/menit, RR 22x/ menit dan suhu 37.3C. Pada auskultasi tidak ditemukan adanya suara tambahan. Diagnosis yang tepat pada pada pasien adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia",
+        "B": "Bronkitis kronis",
+        "C": "Emfisema paru",
+        "D": "Bronkitis akut",
+        "E": "Bronkiektasis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Bronkitis kronis). Ringkasan klinis: Sumber : Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer DEFINISI MANIFESTASI KLINIS Suatu peradangan pada bronkus. ;  Bronkitis akut : gejala batuk kurang dari 3 minggu ;  Bronkitis kronik : gejala batuk produktif berulang minimal 3 bulan per tahun dan paling sedikit dalam 2 tahun berturut-turut ;  Batuk (berdahak maupun tidak berdahak) selama 2-3 minggu ;  Dahak dapat jernih, putih, kekuning- kuningan atau kehijauan ;  Demam (biasanya ringan) ;  Rasa berat dan tidak nyaman di dada ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia kurang tepat karena Infeksi pada paru yang ditandai dengan batuk, sesak dan demam. Pada auskultasi juga didapatkan suara ronkhi.",
+        "B": "BENAR. Bronkitis kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Emfisema paru kurang tepat karena Kondisi akut dari penyakit paru kronis yang biasanya terdapat riwayat merokok atau inhalasi partikel – partikel iritan untuk saluran nafas.",
+        "D": "SALAH. Bronkitis akut kurang tepat karena Peradangan pada bronkus yang terjadi <2 minggu.",
+        "E": "SALAH. Bronkiektasis kurang tepat karena pelebaran permanen bronkus menyebabkan penumpukan lendir, infeksi berulang, batuk berdahak kronis, dan sesak napas.."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria usia 51 tahun datang ke klinik dengan keluhan batuk berdahak berwarna hijau dan berbau sejak 1 bulan yang lalu. Keluhan disertai sesak napas, nyeri dada yang terasa tajam dan demam. Tidak ada riwayat merokok dan keluhan sama pada orang sekitar. Pada pemeriksaan didapatkan TD 110/80 mmHg, nadi 86 x/m, RR : 24 x/m dan suhu 37,9OC. Pemeriksaan paru ditemukan ronki di lapang paru kiri. Rontgen toraks menunjukkan adanya gambaran honey comb appearance. Diagnosis yang tepat adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PPOK",
+        "B": "Bronkiektasis",
+        "C": "Pneumonia",
+        "D": "Abses paru",
+        "E": "Asma"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Bronkiektasis). Ringkasan klinis: BRONKIEKTASIS DEFINISI Bronkiektasis adalah suatu penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel. Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 3B MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK ;  Batuk produktif kronik ;  Sputum banyak terutama pagi hari (sputum 3 lapis) ;  Hemoptisis ;  Sesak Napas ;  Demam Berulang ;  Sianosis ;  Jari Tabuh ;  Ronki basah pada lobus bawah ;  Wheezing BRONKIEKTASIS PENCITRAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. PPOK kurang tepat karena Fraktur segmental Kurang tepat.",
+        "B": "BENAR. Bronkiektasis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pneumonia kurang tepat karena Fraktur oblique Kurang tepat.",
+        "D": "SALAH. Abses paru kurang tepat karena Fraktur wedge Kurang tepat.",
+        "E": "SALAH. Asma kurang tepat karena Fraktur kominutif Kurang tepat."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "26 Anak perempuan usia 9 tahun datang dibawa ayahnya untuk berobat karena demam, batuk, pilek, dan sesak yang memberat sejak kemarin. Riwayat sering sesak dan suara napas berbunyi ngik-ngik sejak usia 3 tahun. Tiga bulan terkahir seangan asma 6 kali karena sesak dengan wheezing. Sekarang pasien nampak tenang saat diperiksa, nadi 98x/menit, RR 22x/menit, suhu 36.8C, retraksi otot bantu nafas minimal, suara nafas vesikuler, Wheezing +/+. Diagnosis yang paling sesuai pada anak ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nebulisasi Ventolin +ipratropium bromide",
+        "B": "Segera intubasi + ADS +eritromisin",
+        "C": "Observasi sampai usia 2 tahun, biasanya stridor menghilang dengan sendirinya",
+        "D": "Diberikan antibiotic, pasien rawat inap, oksigen NK 2 lpm",
+        "E": "ADS + eritromisin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anak perempuan 9 tahun dengan riwayat mengi berulang sejak usia 3 tahun, frekuensi serangan 6 kali dalam 3 bulan terakhir, dan saat ini tampak tenang dengan wheezing (+/+) serta retraksi minimal mengalami asma persisten dengan serangan derajat ringan–sedang. Meskipun pertanyaan menanyakan diagnosis, pilihan jawaban A–E berupa tindakan tatalaksana dan nebulisasi salbutamol ditambah ipratropium bromida adalah terapi pelega bronkokonstriksi yang tepat. Setelah serangan teratasi, pasien memerlukan evaluasi terapi pengontrol jangka panjang seperti kortikosteroid inhalasi (ICS).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nebulisasi kombinasi beta-2 agonis kerja singkat (Ventolin/salbutamol) dan antikolinergik (ipratropium bromida) adalah terapi lini pertama untuk meredakan bronkokonstriksi pada serangan asma akut anak.",
+        "B": "SALAH. Intubasi segera disertai ADS dan eritromisin ditujukan untuk difteri dengan sumbatan jalan napas berat, sedangkan pasien ini dalam kondisi tenang dengan retraksi minimal.",
+        "C": "SALAH. Observasi hingga usia 2 tahun untuk stridor inspiratoris adalah tata laksana laringomalasia, tidak sesuai dengan anak usia 9 tahun dengan asma.",
+        "D": "SALAH. Pemberian antibiotik dan rawat inap saja tanpa bronkodilator tidak mengatasi bronkokonstriksi akut pada serangan asma.",
+        "E": "SALAH. Antidiphtheria serum (ADS) dan eritromisin merupakan tatalaksana untuk difteri, bukan serangan asma bronkial dengan wheezing berulang."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn. C 35 tahun, datang ke puskesmas dengan keluhan batuk berdahak lebih dari 3 minggu, disertai keringat malam hari dan penurunan berat badan. Pasien menyampaikan bahwa sekitar 1 tahun yang lalu pernah menjalani pengobatan TB paru, namun hanya minum obat selama 2,5 bulan kemudian menghentikan pengobatan karena merasa sudah sehat. Sejak itu pasien tidak pernah kontrol kembali. Pada pemeriksaan saat ini, tes cepat molekuler (TCM) sputum menunjukkan hasil Mycobacterium tuberculosis terdeteksi (very low) dengan sensitivitas terhadap rifampisin. Apakah diagnosis paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis kasus baru",
+        "B": "Tuberkulosis relaps",
+        "C": "Tuberkulosis multidrug-resistant (MDR-TB)",
+        "D": "Tuberkulosis extensively drug-resistant (XDR-TB)",
+        "E": "Tuberkulosis putus obat"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Riwayat pengobatan OAT selama 2,5 bulan yang dihentikan selama sekitar 1 tahun disertai gejala klasik TB dan hasil TCM positif menempatkan pasien pada klasifikasi tuberkulosis putus obat (loss to follow-up). Penghentian terapi sebelum tuntas memungkinkan kuman yang masih bertahan bereplikasi kembali dan menimbulkan gejala berulang. Karena hasil uji molekuler masih sensitif rifampisin, pasien diberikan ulang terapi OAT lini pertama dengan pengawasan menelan obat yang ketat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasien sudah memiliki riwayat konsumsi OAT selama 2,5 bulan sehingga tidak lagi memenuhi kriteria kasus baru.",
+        "B": "SALAH. Pasien tidak pernah dinyatakan sembuh atau menyelesaikan regimen OAT sebelumnya sehingga tidak diklasifikasikan sebagai kasus relaps.",
+        "C": "SALAH. Hasil TCM menunjukkan kuman masih sensitif terhadap rifampisin, sehingga tidak mengarah pada MDR-TB.",
+        "D": "SALAH. Diagnosis XDR-TB memerlukan bukti resistensi multipel hingga obat lini kedua yang bertentangan dengan hasil sensitivitas rifampisin pada pasien.",
+        "E": "BENAR. Tuberkulosis putus obat tepat ditegakkan karena pasien menghentikan terapi OAT selama lebih dari 2 bulan berturut-turut setelah sebelumnya berobat 2,5 bulan dan kini kembali terkonfirmasi bakteriologis."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Tn. D, berusia 31 tahun, datang ke poliklinik dengan keluhan adanya bercak putih di dalam mulut sejak 3 hari yang lalu. Pasien juga mengeluhkan batuk yang tidak kunjung sembuh selama 2 minggu terakhir. Pada pemeriksaan fisik ditemukan tekanan darah 110/75 mmHg, denyut nadi 76 kali per menit, laju pernapasan 22 kali per menit, suhu 37,7°C, dan bercak putih di mulut (+). Hasil pemeriksaan laboratorium menunjukkan anti-HIV reaktif, TCM TB positif, dan radiologi menunjukkan adanya cavitas di apex. Berdasarkan keluhan dan hasil pemeriksaan, apakah diagnosis yang tepat untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HIV Stadium 1",
+        "B": "HIV Stadium 2",
+        "C": "HIV Stadium 4",
+        "D": "HIV Stadium 3",
+        "E": "HIV Stadium 5"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (HIV Stadium 3). Ringkasan klinis: C. HIV Stadium 3 4A SKDI Diagnosis→ascariasis Tn. D, berusia 31 tahun, datang ke poliklinik dengan keluhan adanya bercak putih di dalam mulut sejak 3 hari yang lalu. Pasien juga mengeluhkan batuk yang tidak kunjung sembuh selama 2 minggu terakhir. Pada pemeriksaan fisik ditemukan tekanan darah 110/75 mmHg, denyut nadi 76 kali per menit, laju pernapasan 22 kali per menit, suhu 37,7°C, dan bercak putih di mulut (+).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. HIV Stadium 1 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "SALAH. HIV Stadium 2 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. HIV Stadium 4 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "BENAR. HIV Stadium 3 merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "E": "SALAH. HIV Stadium 5 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang ibu membawa anaknya yang berusia 5 tahun ke rumah sakit dikarenakan mengeluhkan batuk – batuk yang tidak kunjung berhenti. Pasien juga mengeluhkan keluhan serupa pada 2 minggu yang lalu namun disertai suara mengi saat bernafas. Ibu pasien memiliki riwayat alergi terhadap debu. Pemeriksaan fisik TD 90/60 mmHg, HR 85 x/menit, RR 28x/menit, T 38˚C. Pada auskultasi didapatkan suara nafas vesicular dan ditemukan wheezing. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma intermitten",
+        "B": "Asma persisten ringan",
+        "C": "Asma persisten sedang",
+        "D": "Asma persisten berat",
+        "E": "Asma eksaserbasi akut"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Asma persisten ringan). Ringkasan klinis: ASMA PADA ANAK DIAGNOSIS GEJALA KARAKTERISTIK Wheezing, batuk, sesak napas, dada tertekan, produksi sputum ;  Biasanya lebih dari 1 gejala respiratori ;  Gejala berfluktuasi intensitasnya seiring waktu ;  Gejala memberat pada malam atau dini hari ;  Gejala timbul bila ada pencetus Sumber : UKK Respirologi IDAI, Pedoman Nasional Asma Anak, 2015 4 KONFIRMASI ADANYA LIMITASI ALIRAN UDARA EKSPIRASI Gambaran obstruksi saluran respiratori FEV1 < 80% prediksi, FEV1/FVC ≤ 90% Uji Reversibilitas (pasca bronkodilator) Pening.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asma intermitten kurang tepat karena Episode gejala asma < 6x/tahun atau jarak antar gejala ≥ 6 minggu.",
+        "B": "BENAR. Asma persisten ringan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Asma persisten sedang kurang tepat karena Episode gejala asma > 1x/minggu, namun tidak setiap hari.",
+        "D": "SALAH. Asma persisten berat kurang tepat karena Episode gejala asma terjadi hampir tiap hari.",
+        "E": "SALAH. Asma eksaserbasi akut kurang tepat karena Serangan akut mengancam jiwa pada pasien penderita asma UCIT8483."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang laki laki berusia 35 tahun datang ke puskesmas dengan keluhan batuk sejak 1 minggu yang lalu. Keluhan disertai nyeri dada terutama saat batuk dan meriang. Pasien tidak merokok. Pasien memiliki riwayat nyeri pada perut bagian atas yang hilang timbul sejak 2 bulan lalu. Pemeriksaan tanda vital TD 120/80, HR 84, RR 21, T 37,7. Pada auskultasi ditemukan wheezing pada kedua lapang paru. Pada foto thorax didapatkan corakan bronkovaskuler kasar dan prominen pada kedua paru melebihi 2/3 lapangan toraks bilateral. Diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiektaksis",
+        "B": "Bronkopneumonia",
+        "C": "Bronkhitis akut",
+        "D": "PPOK eksaserbasi akut",
+        "E": "Bronkiolitis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami bronkitis akut yang ditandai oleh batuk selama 1 minggu, subfebris, wheezing bilateral, dan corakan bronkovaskuler kasar serta prominen tanpa adanya infiltrat paru. Sebagian besar kasus bronkitis akut disebabkan oleh infeksi virus pada saluran bronkus yang memicu inflamasi mukosa dan hiperreaktivitas jalan napas sementara. Tatalaksana utama bersifat suportif dengan hidrasi adekuat, antipiretik, mukolitik atau antitusif bila perlu, serta bronkodilator apabila terdapat mengi yang mengganggu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiektasis bersifat kronik dengan produksi sputum purulen mukoid berlapis dan gambaran radiologis sarang lebah (honeycomb appearance).",
+        "B": "SALAH. Bronkopneumonia umumnya ditandai demam tinggi, ronkhi basah, dan ditemukannya bercak infiltrat atau konsolidasi pada foto toraks.",
+        "C": "BENAR. Batuk akut selama 1 minggu, demam ringan, wheezing bilateral, serta peningkatan corakan bronkovaskuler kasar bilateral tanpa infiltrat merupakan gambaran khas bronkitis akut.",
+        "D": "SALAH. Pasien berusia muda, tidak merokok, dan keluhannya baru berlangsung akut selama 1 minggu tanpa riwayat obstruksi jalan napas kronik.",
+        "E": "SALAH. Bronkiolitis adalah infeksi saluran napas bawah akut yang terutama menyerang bayi dan anak berusia di bawah 2 tahun."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang ibu membawa anaknya yang berusia 8 tahun ke rumah sakit dikarenakan mengeluhkan sesak napas sejak malam dini hari ini. Pasien juga mengeluhkan keluhan serupa pada 2 minggu yang lalu namun disertai suara mengi saat bernafas. Ibu pasien memiliki riwayat alergi terhadap debu. Pemeriksaan fisik TD 90/60 mmHg, HR 85 x/menit, RR 28x/menit, T 38˚C. Pada auskultasi didapatkan suara napas vesicular dan ditemukan wheezing. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma intermitten",
+        "B": "Asma persisten ringan",
+        "C": "Asma eksaserbasi akut",
+        "D": "Asma persisten berat",
+        "E": "Asma persisten sedang"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Asma persisten sedang). Ringkasan klinis: ASMA PADA ANAK DIAGNOSIS GEJALA KARAKTERISTIK Wheezing, batuk, sesak napas, dada tertekan, produksi sputum ;  Biasanya lebih dari 1 gejala respiratori ;  Gejala berfluktuasi intensitasnya seiring waktu ;  Gejala memberat pada malam atau dini hari ;  Gejala timbul bila ada pencetus Sumber : UKK Respirologi IDAI, Pedoman Nasional Asma Anak, 2015 4 KONFIRMASI ADANYA LIMITASI ALIRAN UDARA EKSPIRASI Gambaran obstruksi saluran respiratori FEV1 < 80% prediksi, FEV1/FVC ≤ 90% Uji Reversibilitas (pasca bronkodilator) Pening.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asma intermitten kurang tepat karena Episode gejala asma < 6x/tahun atau jarak antar gejala ≥ 6 minggu.",
+        "B": "SALAH. Asma persisten ringan kurang tepat karena Episode gejala asma > 1x/bulan, < 1x/minggu.",
+        "C": "SALAH. Asma eksaserbasi akut kurang tepat karena Serangan akut mengancam jiwa pada pasien penderita asma.",
+        "D": "SALAH. Asma persisten berat kurang tepat karena Episode gejala asma terjadi hampir tiap hari.",
+        "E": "BENAR. Asma persisten sedang merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak perempuan berusia 8 tahun datang ke IGD RS diantar orangtuanya dengan keluhan sesak napas sejak 6 jam yang lalu. Anak juga dikatakan nyeri tenggorokan dan sulit menelan, serta tampak berliur terus menerus. Keluhan batuk dan pilek disangkal. Anak merasa lebih nyaman bernapas pada posisi duduk. Pada pemeriksaan anak tampak nyaman dengan posisi tripod, terdapat hot potato voice, serta stridor inspiratorik. Pemeriksaan rontgen servikal tampak adanya thumb sign. Apakah diagnosis yang sesuai pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Laringitis",
+        "B": "Pseudocroup",
+        "C": "Faringitis",
+        "D": "Croup",
+        "E": "Difteri"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Pseudocroup). Ringkasan klinis: Nama lain : Epiglotitis Merupakan radang pada epiglotis dan atau daerah di sekitar epiglotis, meliputi kartilago arytenoid, plica aryepiglottica. Sumber: IDAI. 2008. Buku Ajar Respirologi Anak. Etiologi Infeksi Non infeksi ;  Haemophilus influenza tipe B ;  Haemophilus parainfluenzae ;  Streptococcus pneumoniae ;  Streptococcus pyogenes ;  merokok ;  benda asing, ;  zat2 termal atau toksik PSEUDOCROUP 3B MANIFESTASI KLINIS ;  Radang tenggorokan → Akibat efek inflamasi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Laringitis kurang tepat karena Nefrolithiasis Tidak tepat.",
+        "B": "BENAR. Pseudocroup merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Faringitis kurang tepat karena Ureterolithiasis media Tidak tepat.",
+        "D": "SALAH. Croup kurang tepat karena Ureterolithiasis distal Tidak tepat.",
+        "E": "SALAH. Difteri kurang tepat karena Uretrolithiasis Tidak tepat."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan berusia 50 tahun datang ke poliklinik dengan keluhan jari-jari tangan kanan mengalami kesemutan. Kesemutan dirasakan pada jari-jari 1-3 pada tangan sebelah kanan terutama pada malam hari dan dirasakan membaik saat pasien mengibas-ngibaskan tangannya. Dari pemeriksaan fisik didapatkan tekanan darah 120/80 mmHg, nadi 88x/menit, suhu 36,5 C, RR 18x/menit. Bila pertengahan pergelangan tangan kanan ditekuk, timbul nyeri menjalar ke jari 1-3. Diagnosis pada pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Todd’s paralysis",
+        "B": "Erb’s palsy",
+        "C": "Saturday night palsy",
+        "D": "Klumpke palsy",
+        "E": "Carpal tunnel syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Carpal tunnel syndrome). Ringkasan klinis: C. CARPAL TUNNEL SYNDROME Keyword: ;  Perempuan berusia 50 tahun, jari-jari tangan kanan mengalami kesemutan. ;  Kesemutan dirasakan pada jari-jari 1-3 pada tangan sebelah kanan terutama pada malam hari dan dirasakan membaik saat pasien mengibas-ngibaskan tangannya. ;  PF: tekanan darah 120/80 mmHg, nadi 88x/menit, suhu 36,5 C, RR 18x/menit. Bila pertengahan pergelangan tangan kanan ditekuk, timbul nyeri menjalar ke jari 1-3. Diagnosis pada pasien adalah... CARPAL TUNNEL SYNDROME ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Todd’s paralysis kurang tepat karena post-ictal paresis/paralysis.",
+        "B": "SALAH. Erb’s palsy kurang tepat karena cedera pleksus brachialis, C5-C6, policeman tip injury/waiter tip injury.",
+        "C": "SALAH. Saturday night palsy kurang tepat karena cedera nervus radialis.",
+        "D": "SALAH. Klumpke palsy kurang tepat karena cedera pleksus brachialis, C8- T1, refleks genggam (-).",
+        "E": "BENAR. Carpal tunnel syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 3 tahun dibawa ibunya ke poli RS karena sering mimisan dan muncul bintik-bintik pada tubuhnya sejak 1 minggu yang lalu. Ibu pasien mengatakan 2 minggu yang lalu pasien mengalami batuk pilek. Pemeriksaan tanda vital HR 110x/menit, RR 26x/menit, T 37.4 C, pada pemeriksaan fisik didapatkan petekie pada seluruh ekstremitas. Pemeriksaan lab didapatkan trombosit 75 x 109/L dan BT memanjang. RIPA test (-). Apakah kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Idiopathic thrombocytopenic purpura",
+        "B": "Von Willebrand disease",
+        "C": "Henoch Schonlein purpura",
+        "D": "Dengue fever",
+        "E": "Hemofilia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Idiopathic thrombocytopenic purpura). Ringkasan klinis: Nama lain: Autoimmune thrombocytopenic purpura, Morbus Wirlhof Adalah kelainan perdarahan (bleeding disorder), akibat destruksi prematur trombosit yang meningkat akibat autoantibodi yang mengikat antigen (glokoprotein terutama GP IIB/IIIA) yang terdapat pada membran trombosit. Onset tersering → usia 2-4 tahun Sumber: Petty et al. 2015. Text Book of Pediatric Rheumatology. IDIOPATHIC TROMBOSITOPENIA PURPURA 1 ITP Akut ITP Kronis Pada umumnya ITP bersifat akut, dan akan sembuh sendiri dalam 6 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Idiopathic thrombocytopenic purpura merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Von Willebrand disease kurang tepat karena Kurang tepat, karena RIPA test didapatkanhasil (-).",
+        "C": "SALAH. Henoch Schonlein purpura kurang tepat karena Umumnya terdapat manifestasi GIT juga.",
+        "D": "SALAH. Dengue fever kurang tepat karena Tidak ada demam.",
+        "E": "SALAH. Hemofilia kurang tepat karena Tidak ada riwayat keluarga dan BT tidakmemanjang."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang wanita berusia 42 tahun di bawa ke IGD dengan keluhan sesak sejak 2 jam lalu. Pasien memiliki riwayat gangguan panik yang sering kambuh dengan gejala sesak napas. Pada saat dilakukan pemeriksaan fisik didapatkan TD 90/60 mmHg, HR 110x/menit, RR 28x/menit, T 36.7 C. Dokter mencurigai pasien mengalami komplikasi kelainan asam basa akibat dari hiperventilasi. Saat dilakukan AGD didapatkan hasil pH 7.49, pCO2 32, HCO3 20. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alkalosis respiratorik terkompensasi parsial",
+        "B": "Alkalosis metabolik terkompensasi total",
+        "C": "Alkalosis metabolik terkompensasi parsial",
+        "D": "Alkalosis respiratorik terkompensasi total",
+        "E": "Alkalosis respiratorik tidak terkompensasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Alkalosis respiratorik terkompensasi parsial). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com GANGGUAN ASAM-BASA ETIOLOGI 4 Asidosis Metabolik Asidosis Respiratorik Alkalosis metabolic Alkalosis Respiratorik ;  Syok hipovolemik (dehidrasi, perdarahan, diare) ;  KAD, Lactic acidosis ;  Renal failure ;  Surgical drainage of intestine ;  Renal loss of bicarb.(renal tubular acid type-2) ;  Asthma ;  PPOK ;  Cardiac arrest ;  Depression of respiratory center (drugs, eg opiate) ;  Weakness of resp muscle (polio myelitis, multiple slerosis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Alkalosis respiratorik terkompensasi parsial merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Alkalosis metabolik terkompensasi total kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Alkalosis metabolik terkompensasi parsial kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Alkalosis respiratorik terkompensasi total kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Alkalosis respiratorik tidak terkompensasi kurang tepat karena Tidak tepat 0813 3723 4987."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang wanita berusia 43 tahun dibawa keluarganya ke IGD dengan keluhan demam tinggi sejak 3 hari yang lalu. Keluhan disertai sesak napas, batuk berdahak hijau, dan pilek. Pemeriksaan fisik didapatkan TD 90/50 mmHg, HR 110x/menit, RR 22x/menit, T 39,2oC. Pemeriksaan darah rutin didapatkan didapatkan leukosit 25.000/µL. Setelah pemberian cairan secara adekuat pasien belum mengalami perbaikan. Dokter menggunakan kriteria qSOFA untuk menegakan diagnosis pasien. Manakah dibawah ini yang termasuk dalam kriteria qSOFA?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tekanan darah sistolik ≤ 100 mmHg",
+        "B": "Laju pernapasan <22",
+        "C": "Laju pernapasan >30",
+        "D": "Suhu tubuh >38C",
+        "E": "Leukosit >15.000/µL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Tekanan darah sistolik ≤ 100 mmHg). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SEPSIS K L A S I F I K A S I SEPSIS 3B Sepsis ;  Disfungsi organ yang mengancam nyawa, yang disebabkan oleh disregulasi respon tubuh terhadap infeksi. ;  Fokus infeksi + qSOFA ≥ 2 Syok sepsis ;  Sepsis disertai gangguan sirkulasi, seluler, dan metabolik yang mengancam jiwa. ;  Sepsis + hipotensi persisten (membutuhkan vasopressor untuk mempertahankan MAP ≥ 65 mmHg dan laktat serum > 2 mmol/L).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tekanan darah sistolik ≤ 100 mmHg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Laju pernapasan <22 kurang tepat karena Harusnya laju pernapasan >22.",
+        "C": "SALAH. Laju pernapasan >30 kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Suhu tubuh >38C kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Leukosit >15.000/µL kurang tepat karena Tidak tepat 0813 3723 4987."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria berusia 65 tahun datang dengan keluhan sesak napas sejak 1 tahun terakhir. Sesak napas timbul bila pasien beraktivitas. Keluhan sesak disertai dengan batuk berdahak yang hilang timbul. Pada pemeriksaan fisik ditemukan TD : 120/80 mmHg, nadi 87 x/menit, RR : 24 x/menit, suhu 36,8 oC, SpO2 94%. Pemeriksaan paru ditemukan barrel chest, sela iga melebar. Pemeriksaan spirometri ditemukan FEV1/FVC paskabronkodilator 0,65 dan FEV1 35% prediksi. Diagnosis yang tepat pada pasien adalah ….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PPOK GOLD 1",
+        "B": "PPOK GOLD 2",
+        "C": "PPOK GOLD 4",
+        "D": "PPOK GOLD 3",
+        "E": "PPOK GOLD 5"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (PPOK GOLD 3). Ringkasan klinis: PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya disebabkan oleh pajanan gas atau partikel berbahaya Gejala ;  Sesak yang progresif dari waktu ke waktu, persisten dan diperberat dengan aktivitas fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. PPOK GOLD 1 kurang tepat karena Kurang tepat.",
+        "B": "SALAH. PPOK GOLD 2 kurang tepat karena Kurang tepat.",
+        "C": "SALAH. PPOK GOLD 4 kurang tepat karena Kurang tepat.",
+        "D": "BENAR. PPOK GOLD 3 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. PPOK GOLD 5 kurang tepat karena Kurang tepat."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "62 Seorang laki2 22 thn, datang ke UGD RS dengan keluhan sesak napas sejak 3 hari yang lalu. Riwayat saat ini sedang menjalani pengobatan selama 6 bulan. Pada pemeriksaan tanda vital didapatkan TD:100/60, N: 110x/menit, R:28x/menit, T:36,60C. Pada pemeriksaan fisik thoraks kanan didapatkan gerakan dada tertinggal, vocal fremitus menurun, suara nafas melemah, perkusi hipersonor. Diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "honeycomb appearance",
+        "B": "air bronkogram",
+        "C": "snow storm appearance",
+        "D": "hiperinflasi paru",
+        "E": "pelebaran corak vaskular perihiler"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien usia 22 tahun yang sedang menjalani pengobatan 6 bulan (OAT) lalu mengalami sesak napas mendadak dengan hemitoraks kanan tertinggal, fremitus menurun, suara napas melemah, dan perkusi hipersonor mengalami pneumotoraks spontan sekunder akibat ruptur lesi TB subpleura. Pilihan jawaban A–E mengalami ketidaksesuaian karena berisi temuan radiologis paru alih-alih diagnosis klinis, di mana hiperinflasi paru adalah satu-satunya istilah yang merujuk pada kondisi hiperlusensi udara berlebih. Tatalaksana pneumotoraks spontan sekunder dengan sesak berat adalah dekompresi dan pemasangan water-sealed drainage (WSD) sembari melanjutkan pengobatan OAT.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Honeycomb appearance merupakan gambaran cincin kistik multipel khas pada bronkiektasis atau fibrosis paru kronik.",
+        "B": "SALAH. Air bronkogram adalah gambaran lusensi bronkus di tengah konsolidasi parenkim paru yang khas pada pneumonia.",
+        "C": "SALAH. Snow storm appearance berupa bercak retikulogranuler difus bilateral merupakan gambaran radiologis khas TB paru milier.",
+        "D": "BENAR. Hiperinflasi paru merupakan temuan radiologis berupa peningkatan volume udara dan hiperlusensi paru yang paling mendekati gambaran akumulasi udara di rongga pleura pada opsi yang tersedia, meski diagnosis klinis soal adalah pneumotoraks spontan sekunder.",
+        "E": "SALAH. Pelebaran corak vaskular perihiler (bat-wing appearance) adalah gambaran khas edema paru kardiogenik atau gagal jantung kongestif."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang ibu membawa anaknya yang berusia 2 tahun ke poli RS dengan keluhan sesak napas sejak 2 hari yang lalu. Tidak ada riwayat batuk maupun demam. Setiap kali diberi makan atau minum, anak akan muntah. Vital sign HR 112x/m, RR 34x/m, Suhu 36,5 C., SpO2 94%. Tampak barrel chest (+), penurunan bising usus pada hemithorax kiri disertai adanya bunyi usus, abdomen tampak cekung. Pemeriksaan radiologi tampak gambaran usus pada hemithorax kiri. Apakah diagnosis yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hernia bochdalek",
+        "B": "Hernia littre",
+        "C": "Hernia spingelian",
+        "D": "Atresia esofagus",
+        "E": "Atresia pilorus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Hernia littre). Ringkasan klinis: K L A S I F I K A S I HERNIA DIAFRAGMATIKA DEFINISI KLASIFIKASI ;  Penonjolan isi intra-abdomen melalui defek/lubang di diafragma menuju ruang intratoraks ;  Kongenital ;  Adquired (Trauma) Sumber : Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC 2 Pada anak Lebih sering Lebih jarang Lebih jarang Lokasi Posterolateral, lebih sering sisi kiri Anterior, lebih sering sisi kanan Keluar dari lubang tempat esofagus menembus diafragma Klinis ;  Muncul lebih awal, ;  Cenderung simptomatik dan ukuran > morgagni ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hernia bochdalek kurang tepat karena Observasi Apabila sudut Cobb <20°.",
+        "B": "BENAR. Hernia littre merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Hernia spingelian kurang tepat karena Penggunaan figure of eight Pada Fraktur klavikula.",
+        "D": "SALAH. Atresia esofagus kurang tepat karena Penggunaan dennis brown Pada CTEV.",
+        "E": "SALAH. Atresia pilorus kurang tepat karena Operasi Apabila sudut Cobb >40°."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki usia 52 tahun datang ke poli paru dengan keluhan sesak napas yang semakin memberat sejak 2 bulan terakhir. Pasien bekerja sebagai pemecah batu selama 25 tahun. Keluhan disertai batuk kronis tanpa dahak. Pemeriksaan fisik menunjukkan ekspansi paru yang berkurang bilateral. Foto toraks menunjukkan gambaran fibrosis nodular difus pada kedua lapang paru. Dokter menegakkan diagnosis pneumokoniosis akibat paparan debu silika. Patofisiologi yang paling mendasari keluhan sesak napas pada pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penurunan volume residu paru",
+        "B": "Penurunan compliance paru",
+        "C": "Penurunan kapasitas ekspirasi paru",
+        "D": "Penurunan kapasitas residu fungsional paru",
+        "E": "Adanya zona konduksi pada sistem respirasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Penurunan compliance paru). Ringkasan klinis: K L A S I F I K A S I Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 PNEUMOKONIOSIS 2 DEFINISI DEBU INORGANIK Pneumokoniosis adalah penyakit paru lingkungan yang disebabkan oleh inhalasi kronis debu inorganik ataupun bahan-bahan partikel yang berasal dari udara lingkungan atau tempat kerja ;  Asbes ;  Silika ;  Batu bara ;  Berilium ;  Bauksit K L A S I F I K A S I Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 PNEUMOKONIOSIS 2 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penurunan volume residu paru kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Penurunan compliance paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Penurunan kapasitas ekspirasi paru kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Penurunan kapasitas residu fungsional paru kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Adanya zona konduksi pada sistem respirasi kurang tepat karena Tidak tepat."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Pasien laki-laki umur 10 tahun, kontrol bersama orang tua poli RS Tipe A. Adik koas mencoba untuk anamnesis riwayat sakit pasien. Pasien batuk berdahak terus menerus sejak umur 1 tahun, dahak kadang membuat pasien sulit bernafas. Pasien juga sering mengalami infeksi saluran napas berulang sejak saat itu. Saat ini pasien tampak lebih kecil dibandingkan teman seusianya. Pada saat lahir pasien juga mengalami kuning dan baru menghilang saat umur 6 bulan setelah kontrol ke spesialis anak. Adik koas kebingungan dalam mendiagnosis pasien Apakah kemungkinan etiologi dari penyakit anak tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inflamasi",
+        "B": "Kongenital",
+        "C": "Infeksi",
+        "D": "Autoimun",
+        "E": "Genetik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Genetik). Ringkasan klinis: DEFINISI Fibrosis kistik adalah kelainan genetic yang bersifat resesif heterogen dengan gambaran patobiologik yang mencerminkan mutase pada gen CFTR (Cystic Fibrosis Transmembrane Conductance) FIBROSIS KISTIK 1 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 Yu E, Sharma S. Cystic Fibrosis. [Updated 2020 Aug 10]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inflamasi kurang tepat karena Klinis tidak mengarahkan ke inflamasi.",
+        "B": "SALAH. Kongenital kurang tepat karena Kelainan kongenital adalah kelainan yang ada saat pasien dalam kandungan dan lahir. Terkadang bersamaan faktor genetik. ..",
+        "C": "SALAH. Infeksi kurang tepat karena Infeksi adalah komplikasi yang terjadi akibat penyakit cystic fibrosis.",
+        "D": "SALAH. Autoimun kurang tepat karena Klinis tidak mengarahkan ke autoimun.",
+        "E": "BENAR. Genetik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak perempuan berusia 1,5 tahun diantar orangtuanya ke poli rumah sakit karena sering sesak napas sejak 1 minggu yang lalu. Tidak disertai demam maupun batuk. Riwayat asma tidak ada. Bila makan dan minum terkadang diikuti muntah. HR 120x, RR 35x, SpO2 93% room air. Tampak barrel chest (+), pada hemithorax kiri terdengar adanya bunyi usus, abdomen tampak cekung. Pemeriksaan radiologi tampak gambaran usus pada hemithorax kiri. Apakah diagnosis yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia esofagus",
+        "B": "Hernia littre",
+        "C": "Hernia spingelian",
+        "D": "Hernia bochdalek",
+        "E": "Atresia pilorus"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Hernia bochdalek). Ringkasan klinis: K L A S I F I K A S I HERNIA DIAFRAGMATIKA DEFINISI KLASIFIKASI ;  Penonjolan isi intra-abdomen melalui defek/lubang di diafragma menuju ruang intratoraks ;  Kongenital ;  Adquired (Trauma) Sumber : Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC 2 Pada anak Lebih sering Lebih jarang Lebih jarang Lokasi Posterolateral, lebih sering sisi kiri Anterior, lebih sering sisi kanan Keluar dari lubang tempat esofagus menembus diafragma Klinis ;  Muncul lebih awal, ;  Cenderung simptomatik dan ukuran > morgagni ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atresia esofagus kurang tepat karena Hipersalivasi, tersedak, xray tampak coiled NGT.",
+        "B": "SALAH. Hernia littre kurang tepat karena Hernia pada diverticulum meckel.",
+        "C": "SALAH. Hernia spingelian kurang tepat karena Oleh defek fascia spingelian biasanya di bawah umbilikus, sering pada usia tua.",
+        "D": "BENAR. Hernia bochdalek merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Atresia pilorus kurang tepat karena Muntah non billous, tampak single bubble appearance."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria berusia 70 tahun datang dengan keluhan sesak napas sejak 1 tahun terakhir. Sesak napas timbul bila pasien beraktivitas. Keluhan sesak disertai dengan batuk berdahak yang hilang timbul. Riwayat merokok sejak usia 25 tahun. Pada pemeriksaan fisik ditemukan TD : 120/80 mmHg, nadi 87x/menit, RR : 24x/menit, suhu 36,8C, SpO2 94%, barrel chest, sela iga melebar. Foto toraks ditemukan gambaran hiperinflasi, diafragma mendatar dan ICS melebar. Diagnosis yang tepat pada pasien adalah..",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiektasis",
+        "B": "Tumor paru",
+        "C": "Abses paru",
+        "D": "PPOK",
+        "E": "Asma eksaserbasi akut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (PPOK). Ringkasan klinis: PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya disebabkan oleh pajanan gas atau partikel berbahaya Gejala ;  Sesak yang progresif dari waktu ke waktu, persisten dan diperberat dengan aktivitas fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiektasis kurang tepat karena Pada pemeriksaan radiologi ditemukan gambaran honeycomb appearance.",
+        "B": "SALAH. Tumor paru kurang tepat karena Penyakit kronis ditandai dengan gambaran radiologi perselubungan homogen dengan batas tegas.",
+        "C": "SALAH. Abses paru kurang tepat karena Batuk, sesak nafas, demam dengan gambaran radiologi air fluid level.",
+        "D": "BENAR. PPOK merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Asma eksaserbasi akut kurang tepat karena Serangan akut mengancam jiwa pada pasien penderita asma."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Laki-laki berusia 50 tahun datang ke poliklinik karena adanya luka di bagian leher. Awalnya terdapat benjolan di leher yang berisi cairan. Benjolan tersebut pecah dan menimbulkan luka. Pasien mengatakan bahwa dirinya mengalami demam dan batuk disertai keringat malam selama 2 minggu terakhir ini Pada pemeriksaan fisik didapatkan ulkus soliter berwarna kemerahan memanjang dengan permukaan kotor. Apakah pemeriksaan penunjang yang menjadi gold standard pada kondisi ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi jaringan",
+        "B": "Pemeriksaan BTA",
+        "C": "Pemeriksaan darah tepi",
+        "D": "PCR",
+        "E": "Kultur"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (PCR). Ringkasan klinis: SKROFULODERMA 3A Merupakan infeksi mikobakterium (M. tuberculosis atau M. bovis atau M. atypic) pada kulit akibat penjalaran langsung organ di bawah kulit yang telah terkena tuberkulosis, tersering berasal dari KGB, tulang atau sendi. PPK Perdoski 2017 DEFINISI Pembesaran KGB tanpa radang akut → abses → pecah → fistel → ulkus SKROFULODERMA Panduan Praktik Klinis Bagi Dokter Di Fasilitas Pelayanan Kesehatan Tingkat Pertama tahun 2017, PPK Perdoski 2017 3A PATOGENESIS Limfadenitis → semakin banyak Periadenitis → perl.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi jaringan kurang tepat karena Asetazolamide Kurang tepat.",
+        "B": "SALAH. Pemeriksaan BTA kurang tepat karena Spermatokelektomi Tatalaksana spermatokel.",
+        "C": "SALAH. Pemeriksaan darah tepi kurang tepat karena Embolisasi Tatalaksana varikokel.",
+        "D": "BENAR. PCR merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Kultur kurang tepat karena Varikokelektomi Tatalaksana varikokel."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Pasien laki-laki usia 58 tahun datang ke IGD RS karena sesak nafas. Pasien terdiagnosis TB Paru sejak 2 bulan yang lalu tetapi tidak mau memulai terapi OAT. Dari pemeriksaan fisik TD 137/98, HR 92x/menit, RR 28x/menit, Suhu 38.3oC, SaO2 91%. Pemeriksaan thorax perkusi redup (redup/sonor), taktil fremitus (turun/normal), rhonki (+/+), wheezing (-/-). Dari x-ray thorax posisi PA, ditemukan gambaran thorax dekstra tertutup perselubungan opak (+), sudut kostofrenikus (-), meniscus sign (+). Apa diagnosis dari kasus tersebut?. (UKMPPD Batch Mei 2021)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemopneumothorax",
+        "B": "Efusi Pleura",
+        "C": "Pneumothorax",
+        "D": "Atelektasis",
+        "E": "Pneumonia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Atelektasis). Ringkasan klinis: DEFINISI Efusi pleura adalah kondisi ketika terjadi penumpukan cairan berlebihan di rongga pleura EFUSI PLEURA 3A Sumber : Murray & Nadel’s Textbook of Respiratory Medicine, 6th Ed, 2016 MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK ;  Biasanya asimptomatik ;  Gejala sesuai dengan penyakit yang medasari ;  Sesak ;  Nyeri dada pleuritic ;  Inspeksi : gerakan dada asimetri ;  Palpasi : Fremitus taktil menurun ;  Perkusi : Redup ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hemopneumothorax kurang tepat karena Tidak sesuai Klinis hemopneumothorax yaitu hiperlusen avascular disertai air fluid level (+)..",
+        "B": "SALAH. Efusi Pleura kurang tepat karena Atelektasis Tidak sesuai, klinis atelektasis sela iga menyempit, gambaran radiologis ada opasitas, meniskus sign (-), diagragma terangkat.",
+        "C": "SALAH. Pneumothorax kurang tepat karena Tidak sesuai klini pneumothoraks, hiperlusen avaskular.",
+        "D": "BENAR. Atelektasis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pneumonia kurang tepat karena Tidak sesuai, klinis batuk demam sesak dan radiologis didapatkan inflitrat atau air bronkogram NAFA0568."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Seorang wanita usia 59 tahun datang ke klinik pratama mediko dengan keluhan batuk 3 bulan yang lalu sebelumnya, disertai BB yang menurun drastis dan didiagnosa tuberkulosis. Lalu sekarang datang dengan keluhan yang sama, tetapi pasien hanya meminum OAT selama 1 bulan, kemudian berhenti mengkonsumsi OAT karena jenuh. Pada pemeriksaan fisik didapatkan kesadaran E4M6V5, TD 117/76 mmHg, nadi 81 x/menit, RR 19 x/menit, suhu 38.0 C. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis paru kasus baru",
+        "B": "Tuberkulosis paru kasus kambuh",
+        "C": "Tuberkulosis paru kasus relaps",
+        "D": "Tuberkulosis paru kasus gagal pengobatan Full Premium Bundling B… Dashboard Dashboard Tryout Daftar Program Baru Pengaturan & Bantuan Pengaturan Bantuan Putri_C2_Mediko PB",
+        "E": "Tuberkulosis paru kasus drop-out"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien terdiagnosis TB paru dengan riwayat telah mengonsumsi OAT selama 1 bulan lalu menghentikan pengobatan sendiri karena jenuh, dan kini kembali dengan keluhan serupa. Sesuai kunci jawaban resmi pada soal ini, kasus tersebut dikelompokkan sebagai tuberkulosis paru kasus gagal pengobatan akibat terapi yang tidak adekuat/tidak tuntas. Pasien perlu segera menjalani pemeriksaan Tes Cepat Molekuler (TCM) untuk mendeteksi resistensi rifampisin sebelum memulai paduan OAT yang sesuai serta mendapatkan edukasi kepatuhan pengobatan (pengawas minum obat).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. TB paru kasus baru adalah pasien yang belum pernah mendapatkan terapi OAT atau pernah menelan OAT kurang dari 1 bulan (<28 dosis).",
+        "B": "SALAH. TB paru kasus kambuh adalah pasien yang sebelumnya telah dinyatakan sembuh atau pengobatan lengkap, lalu kembali terdiagnosis TB.",
+        "C": "SALAH. TB paru kasus relaps memiliki makna yang sama dengan kasus kambuh, yaitu kekambuhan setelah pasien menyelesaikan pengobatan sebelumnya dengan tuntas.",
+        "D": "BENAR. Sesuai kunci jawaban resmi, pasien dikategorikan sebagai tuberkulosis paru kasus gagal pengobatan karena riwayat konsumsi OAT selama 1 bulan yang terhenti tidak tuntas sehingga gejala tetap muncul dan memerlukan evaluasi ulang (TCM/uji kepekaan) untuk menentukan regimen terapi selanjutnya.",
+        "E": "SALAH. Kasus drop-out (loss to follow-up) didefinisikan sebagai pasien yang mengonsumsi OAT ≥1 bulan dan berhenti selama ≥2 bulan berturut-turut, sedangkan durasi penghentian pada narasi soal tidak dinyatakan mencapai ≥2 bulan."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak laki – laki berusia 12 tahun dibawa orang tuanya ke RS dengan keluhan sesak nafas sejak 1 hari yang lalu. Keluhan disertai batuk berdahak putih. Keluhan ini sering berulang 1-2 kali pada malam hari dalam seminggu. Diketahui pasien menderita rhinitis alergi, dan ayah seorang perokok. Pada pemeriksaan didapatkan HR 107 kali/mnt, RR 29 kali/mnt, suhu 36.8C, pernafasan cuping hidung dan wheezing. Diagnosis yang paling mungkin ialah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma bronkiale",
+        "B": "Bronkiektasis",
+        "C": "Pneumonia",
+        "D": "Empyema",
+        "E": "Bronkiolitis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Asma bronkiale). Ringkasan klinis: ASMA PADA ANAK DIAGNOSIS GEJALA KARAKTERISTIK Wheezing, batuk, sesak napas, dada tertekan, produksi sputum ;  Biasanya lebih dari 1 gejala respiratori ;  Gejala berfluktuasi intensitasnya seiring waktu ;  Gejala memberat pada malam atau dini hari ;  Gejala timbul bila ada pencetus Sumber : UKK Respirologi IDAI, Pedoman Nasional Asma Anak, 2015 4 KONFIRMASI ADANYA LIMITASI ALIRAN UDARA EKSPIRASI Gambaran obstruksi saluran respiratori FEV1 < 80% prediksi, FEV1/FVC ≤ 90% Uji Reversibilitas (pasca bronkodilator) Pening.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asma bronkiale merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Bronkiektasis kurang tepat karena Pelebaran dan dilatasi pada bronkus yang berjalan kronik, persisten dan ireversibel. Biasa disebabkan oleh suatu infeksi.",
+        "C": "SALAH. Pneumonia kurang tepat karena Suatu peradangan pada paru – paru yang biasanya disebabkan oleh infeksi.",
+        "D": "SALAH. Empyema kurang tepat karena Akumulasi pus (nanah) pada rongga pleura.",
+        "E": "SALAH. Bronkiolitis kurang tepat karena Infeksi saluran napas yang menyebabkan peradangan pada bronkiolus. Ditemukan terutama pada anak – anak <5 tahun dan bayi."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak berusia 5 tahun datang ke IGD rumah sakit dengan keluhan utama batuk darah sejak 3 bulan terakhir. Ibu pasien juga mengeluhkan berat badan yang tidak kunjung naik. Pasien sering mengalami batuk dan sesak berulang. Riwayat kelahiran pasien tidak langsung BAB selama 1 hari pertama kelahiran. Pemeriksaan fisik TD 120/80 mmHg, HR 100 x/menit, RR 20 x/menit, T 36,6˚C serta barrel chest dan ronkhi terutama di apex. Pasien terlihat menggunakan otot bantu pernafasan. Hasil pemeriksaan BTA dikatakan negative. Apakah diagnosis yang mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Influenza H5N1",
+        "B": "PPOK eksaserbasi akut",
+        "C": "Pneumonia bakterial",
+        "D": "Fibrosis kistik",
+        "E": "Tuberkulosis paru"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Tuberkulosis paru). Ringkasan klinis: DEFINISI Fibrosis kistik adalah kelainan genetic yang bersifat resesif heterogen dengan gambaran patobiologik yang mencerminkan mutase pada gen CFTR (Cystic Fibrosis Transmembrane Conductance) FIBROSIS KISTIK 1 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 Yu E, Sharma S. Cystic Fibrosis. [Updated 2020 Aug 10]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Influenza H5N1 kurang tepat karena Hipospadia subcoronal OUE pada ventral sekitar corona glans penis.",
+        "B": "SALAH. PPOK eksaserbasi akut kurang tepat karena Epispadia penile OUE pada dorsal batang penis..",
+        "C": "SALAH. Pneumonia bakterial kurang tepat karena Hipospadia midshaft OUE pada ventral sekitar batang penis.",
+        "D": "SALAH. Fibrosis kistik kurang tepat karena Epispadia glanular OUE pada dorsal sekitar glans penis.",
+        "E": "BENAR. Tuberkulosis paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang anak laki – laki berusia 8 tahun dibawa orang tuanya ke RS dengan keluhan sesak nafas sejak 1 hari yang lalu. Keluhan disertai batuk berdahak putih. Keluhan ini sering berulang 1-2 kali pada malam hari dalam seminggu. Diketahui pasien menderita rhinitis alergi, dan ayah seorang perokok. Pada pemeriksaan didapatkan HR 107 kali/mnt, RR 29 kali/mnt, suhu 36.8C, pernafasan cuping hidung dan wheezing. Diagnosis yang paling mungkin ialah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiolitis",
+        "B": "Bronkiektasis",
+        "C": "Pneumonia",
+        "D": "Empyema",
+        "E": "Asma bronkiale"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Pneumonia). Ringkasan klinis: ASMA PADA ANAK DIAGNOSIS GEJALA KARAKTERISTIK Wheezing, batuk, sesak napas, dada tertekan, produksi sputum ;  Biasanya lebih dari 1 gejala respiratori ;  Gejala berfluktuasi intensitasnya seiring waktu ;  Gejala memberat pada malam atau dini hari ;  Gejala timbul bila ada pencetus Sumber : UKK Respirologi IDAI, Pedoman Nasional Asma Anak, 2015 4 KONFIRMASI ADANYA LIMITASI ALIRAN UDARA EKSPIRASI Gambaran obstruksi saluran respiratori FEV1 < 80% prediksi, FEV1/FVC ≤ 90% Uji Reversibilitas (pasca bronkodilator) Pening.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiolitis kurang tepat karena Infeksi saluran napas yang menyebabkan peradangan pada bronkiolus. Ditemukan terutama pada anak – anak <5 tahun dan bayi.",
+        "B": "SALAH. Bronkiektasis kurang tepat karena Pelebaran dan dilatasi pada bronkus yang berjalan kronik, persisten dan ireversibel. Biasa disebabkan oleh suatu infeksi.",
+        "C": "BENAR. Pneumonia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Empyema kurang tepat karena Pneumonia Suatu peradangan pada paru – paru yang biasanya disebabkan oleh infeksi.",
+        "E": "SALAH. Asma bronkiale kurang tepat karena Empyema Akumulasi pus (nanah) pada rongga pleura."
+      },
+      "nomor": 60
+    }
+  ]
+}

@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-21-gawat-darurat-dx",
+    "judul": "SKDI Diagnosis Paket 21: Diagnosis Kegawatdaruratan & Red Flags IGD (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Diagnosis Kegawatdaruratan & Red Flags IGD) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Nn. Gillan, usia 25 tahun diantar ke IGD setelah mengalami kecelakaan motor. Pasien hanya mengalami luka ringan tanpa kondisi serius, namun ia tampak terpaku menahan tangis dan tidak dapat menjawab pertanyaan dokter dengan baik. Diagnosis yang tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PTSD",
+        "B": "Gangguan penyesuaian",
+        "C": "Gangguan depresi",
+        "D": "Reaksi stress akut",
+        "E": "Gangguan kepribadian"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Wanita, usia 25 tahun\n• Mengalami kecelakaan, namun tanpa kondisi medis yang mengancam nyawa\n• Tampak terpaku menahan tangis dan tidak dapat menjawab pertanyaan\ndokter dengan baik\nJawaban:\nC. Reaksi stress akut\n\nDefinisi: Reaksi stres yang timbul segera setelah paparan suatu kejadian\ntraumatis/stresor yang sangat berat. Gejala umumnya hilang dalam\nbeberapa hari.\nStresor yang sangat berat, misalnya:\n• Penyiksaan, terutama korban perang\n• Kecelakaan kendaraan bermotor\n• Bencana alam\n• Pemerkosaan, dll.\nReaksi Stres Akut\n\nManifestasi Klinis\n• Gejala awal yang segera terjadi → terpaku (dazed)\n• Gejala lain yang dapat menyertai:\n• Penarikan diri\n• Afek depresif\n• Kecemasan\nReaksi Stres Akut\nSumber: PPDGJ-III\n\nDiagnosis berdasarkan PPDGJ-III:\n• Kriteria waktu → segera atau beberapa menit setelah paparan stresor\n• Gejala umumnya mereda dalam 24-48 jam dan menghilang setelah 3\nhari\nTata Laksana\n• Psikoterapi → Trauma-focused CBT (lini pertama)\n• Farmakologis umumnya tidak dibutuhkan (karena durasi reaksi akut\nsingkat)\n• Kasus berat: benzodiazepin (mis. Alprazolam 0,5 -1 mg/hari PO)\nReaksi Stres Akut\n\nDiagnosis Banding\nGangguan Onset Intensitas Stresor Durasi Gejala\nReaksi stres akut Beberapa menit sejakpaparan stresor Kejadian traumatisberat Umumnya<3 hari Terpaku (dazed), afekdepresif, cemas\nPTSD 0-6 bulan sejakpaparan stresor Kejadian traumatisberat Umumnya<6 bulan Flashback,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Post-traumatic stress disorder (PTSD) baru dapat ditegakkan apabila gejala stres pascatrauma menetap lebih dari 1 bulan setelah kejadian traumatis.",
+        "B": "SALAH. Gangguan penyesuaian timbul sebagai respons terhadap stresor psikososial biasa (bukan peristiwa traumatis mengancam nyawa) dalam waktu 1–3 bulan setelah stresor.",
+        "C": "SALAH. Gangguan depresi memerlukan durasi gejala afek depresif, anhedonia, atau kelelahan minimal selama 2 minggu.",
+        "D": "BENAR. Gejala psikologis berupa terpaku (daze) dan gangguan respon komunikasi yang muncul segera setelah mengalami peristiwa traumatis akut (kecelakaan) sesuai dengan diagnosis reaksi stres akut.",
+        "E": "SALAH. Gangguan kepribadian merupakan pola perilaku dan pengalaman batin yang bersifat menetap dan pervasif sejak masa remaja atau dewasa awal, bukan reaksi sesaat pascakecelakaan."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun dibawa keluarganya ke IGD psikiatri karena sejak satu minggu terakhir tiba-tiba menjadi sangat gelisah dan mudah marah. Pasien yakin bahwa rekan kerjanya sedang menyebarkan fitnah dan berusaha meracuni makanan yang ia makan. Ia merasa selalu diawasi, terutama pada malam hari, dan mengaku mendengar suara-suara asing yang seolah membicarakan dirinya dari luar jendela. Pasien sempat mencoba mendatangi rumah rekan kerjanya dengan maksud “menegur,” sehingga membuat keluarga khawatir. Tidak ada riwayat penggunaan obat-obatan terlarang maupun penyakit medis sebelumnya. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan psikotik akut lainnya dengan dominan waham",
+        "B": "Gangguan psikotik polimorfik akut dengan gejala skizofrenia",
+        "C": "Gangguan psikotik lir skizofrenia akut",
+        "D": "Skizofrenia paranoid",
+        "E": "Gangguan psikotik polimorfik akut tanpa gejala skizofrenia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis (GANGGUAN PSIKOTIK AKUT (F23))\nGangguan psikotik polimorfik akut\ntanpa gejala skizofrenia (F23.0)\n1. Onset harus akut (2 minggu/kurang)\n2. Harus ada halusinasi/waham berubah-ubah setiap harinya\n3. Harus ada kondisi emosional yang beragam\nNamun gejala tsb tidak konsisten memenuhi kriteria skizofrenia/manik/depresi\nGangguan psikotik polimorfik akut\ndengan gejala skizofrenia (F23.1)\nMemenuhi poin 1,2,3 di F23.0 + gejala yg memenuhi kriteria skizofrenia (Bila\nonset >1 bulan maka diagnosis menjadi skizofrenia)\nGangguan psikotik lir-skizofrenia\nakut (F23.2)\n1. Onset gejala psikotik harus akut (2minggu/kurang)\n2. Terdapat gejala skizofrenia\n3. Tidak memenuhi gejala polimorfik akut\n(Bila onset >1 bulan maka diagnosis menjadi skizofrenia)\nGangguan psikotik akut lainnya\ndengan predominan waham\n(F23.3)\nDominan waham/halusinasi, tapi tidak memenuhi kriteria skizofrenia/psikotik\npolimorfik akut. Bila waham menetap >3 bulan, diagnosis berubah jadi\nGangguan Wahap Menetap\nGangguan Psikotik Akut 4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. dominan gejala waham",
+        "B": "SALAH. halusinasi/waham berubah-ubah, memenuhi kriteria skizofrenia",
+        "C": "BENAR. Gangguan psikotik lir skizofrenia akut merupakan jawaban yang paling tepat.",
+        "D": "SALAH. belum memenuhi kriteria waktu",
+        "E": "SALAH. halusinasi/waham berubah-ubah, tidak konsisten memenuhi kriteria skizofrenia/manik/depresi"
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 60 tahun dibawa ke IGD dengan penurunan kesadaran. Keluarga mengatakan pasien sempat jatuh dari sepeda motor 5 hari yang lalu, namun saat itu masih dapat beraktivitas seperti biasa. Keluarga mengatakan dalam 2 hari terakhir pasien tampak bingung dan lemah di sisi kanan. Riwayat HT, DM, atau epilepsy tidak ada. Pada pemeriksaan GCS E3M5V4, TD 110/80, HR 98, RR 20, kesan lateralisasi sisi kanan. CT scan kepala seperti di samping. Apa diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Subdural hematoma subakut",
+        "B": "Subdural hematoma akut",
+        "C": "Epidural hematoma",
+        "D": "Intracerebral hemorrhage",
+        "E": "Subarachnoid hemorrahge Modifikasi: UKMPPD Batch November 2018"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami penurunan kesadaran progresif dan lateralisasi kanan 5 hari setelah trauma kepala, yang mengarah pada diagnosis subdural hematoma (SDH) subakut. SDH terjadi akibat robekan bridging veins di ruang subdural yang sering dialami usia lanjut sehingga akumulasi darah berlangsung lambat (fase subakut pada hari ke-4 sampai ke-21 pascatrauma) dan tampak sebagai lesi berbentuk bulan sabit (crescent-shaped) isodens pada CT scan kepala. Tatalaksana meliputi stabilisasi jalan napas-pernapasan-sirkulasi, elevasi kepala 30 derajat, pengendalian tekanan intrakranial, serta konsultasi bedah saraf untuk pertimbangan evakuasi hematom (kraniotomi atau burr hole) bila ditemukan efek massa signifikan atau defisit neurologis progresif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Subdural hematoma subakut merupakan jawaban yang paling tepat.",
+        "B": "SALAH. gambaran hyperdense, onset 3 jam – 3 hari",
+        "C": "SALAH. gambaran biconvex, tidak melewati sutura",
+        "D": "SALAH. gambaran hyperdense di intraparenkim",
+        "E": "SALAH. lesi di sulkus, fisura, cistern"
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria 30 tahun diantar ke IGD setelah tidak sadarkan diri 1 jam yang lalu di rumah. Riwayat jatuh dari motor 2 hari yang lalu, pasien sempat pingsan namun sadar kembali. Pemeriksaan GCS E2M4V4. Tanda vital dalam batas normal. Tampak luka lecet dan memar pada regio temporo parietal dekstra. CT scan kepala menunjukkan gambaran hiperdense berbentuk lentiformis. Apakah diagnosis yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perdarahan epidural akut",
+        "B": "Perdarahan epidural kronis",
+        "C": "Perdarahan epidural subakut",
+        "D": "Perdarahan subdural akut",
+        "E": "Perdarahan subdural subakut"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Perdarahan epidural subakut). Ringkasan klinis: ETIOLOGI KLINIS CT SCAN Pecahnya arteri meningea media Lucid Interval : ;  Ada periode dimana pasien trauma → pingsan → sadar → pingsan lagi / penurunan kesadaran ;  EDH akut <48 jam,subakut 2- 13 hari, kronis >13 hari Tampak lesi hiperdens berbentuk binkonveks atau lentikuler EPIDURAL HAEMATOMA 3B Sumber : ATLS. 2017. Advanced Trauma Life Support 9th Edition. American College of Surgeons Caceres JA, Goldstein JN. Intracranial hemorrhage. Emerg Med Clin North Am. 2012;30(3):771–794.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan epidural akut kurang tepat karena Onset < 48 jam.",
+        "B": "SALAH. Perdarahan epidural kronis kurang tepat karena Onset > 13 hari.",
+        "C": "BENAR. Perdarahan epidural subakut merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Perdarahan subdural akut kurang tepat karena Onset 3 jam – 3 hari pasca trauma, CT scan hiperdens berbentuk crescent shape.",
+        "E": "SALAH. Perdarahan subdural subakut kurang tepat karena Onset 4-21 hari pasca trauma, CT scan isodens berbentuk crescent shape."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Ny. H usia 24 tahun dibawa ke IGD setelah mengalami kecelakaan sepeda motor sekitar 1 jam SMRS. Pasien mengeluhkan nyeri hebat pada perut kiri atas yang menjalar ke bahu kiri. Pasien tampak lemas. Pada pemeriksaan didapatkan GCS E4M6V5, TD 90/60, N 122, P 22, suhu 36,8. Abdomen tampak datar, terdapat hematoma pada regio hipokondrium kiri, nyeri tekan pada regio epigastrium dan hipokondrium sinistra, bising usus normal, dan akral dingin. Apakah pemeriksaan penunjang yang tepat untuk menegakkan diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MRI abdomen Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "B": "CT scan abdomen dengan kontras",
+        "C": "Foto polos abdomen",
+        "D": "Diagnostic peritoneal lavage (DPL)",
+        "E": "Focused Assessment Sonography for Trauma (FAST)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Trauma tumpul pada regio hipokondrium kiri disertai nyeri menjalar ke bahu kiri (Kehr's sign) dan tanda syok hemoragik (TD 90/60 mmHg, HR 122x/menit, akral dingin) sangat mengarah pada ruptur lien dengan perdarahan intraabdomen aktif. Karena hemodinamik pasien tidak stabil, pemeriksaan CT scan dikontraindikasikan sehingga pemeriksaan penunjang tercepat dan paling tepat di IGD adalah FAST (Focused Assessment Sonography for Trauma) untuk mendeteksi hemoperitoneum. Jika FAST positif pada pasien yang tetap tidak stabil setelah resusitasi cairan dan darah, laparotomi eksplorasi cito harus segera dilakukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MRI abdomen tidak digunakan pada kondisi trauma abdomen akut dengan syok karena membutuhkan waktu lama dan akses resusitasi terbatas.",
+        "B": "SALAH. CT scan abdomen dengan kontras memang baku emas untuk menilai derajat cedera organ padat, tetapi dikontraindikasikan pada pasien dengan hemodinamik tidak stabil.",
+        "C": "SALAH. Foto polos abdomen tidak dapat mendeteksi perdarahan intraabdomen secara cepat dan akurat pada trauma tumpul dengan syok hemoragik.",
+        "D": "SALAH. Diagnostic peritoneal lavage (DPL) merupakan prosedur invasif yang kini telah digantikan oleh FAST sebagai modalitas skrining awal di IGD bila alat USG tersedia.",
+        "E": "BENAR. Pada pasien trauma tumpul abdomen dengan kecurigaan ruptur lien (nyeri hipokondrium kiri menjalar ke bahu kiri/Kehr's sign) dan kondisi hemodinamik tidak stabil (TD 90/60 mmHg, nadi 122x/menit, akral dingin), FAST merupakan pemeriksaan penunjang cepat di tempat tidur untuk mendeteksi cairan bebas intraabdomen."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dibawa ke IGD dengan keluhan nyeri dada kanan sejak 1 jam yang lalu. Keluhan disertai dengan sesak napas. Pasien merupakan perokok aktif dan pernah meminum obat paru-paru selama 5 bulan lalu tidak diteruskan. Pemeriksaan tanda vital didapatkan BP 120/80, HR 100, RR 30, suhu 36,5. Pada pemeriksaan fisik didapatkan gerakan dada kanan tertinggal, perkusi hipersonor, dan suara napas kanan menurun. Apakah diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumothoraks ventil",
+        "B": "Simple pneumothoraks",
+        "C": "Pneumothoraks primer",
+        "D": "Tension pneumothoraks",
+        "E": "Pneumothoraks sekunder"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Trauma Toraks\nDefinisi\n• Pada kavum toraks terdapat organ-organ vital seperti jantung, paru-paru, pembuluh\ndarah besar; sehingga trauma pada regio toraks depan sangat membahayakan jiwa\nTrauma Toraks\nObstruksi Jalan\nNapas\nHematoraks\nMasif\nFlail Chest\nPneumotoraks\nTamponade\nJantung\nPerkusi : RedupBunyi napas tambahan Pernapasan paradoksal Perkusi : Hipersonor Trias Beck\n\nDiagnosis Banding\nAkumulasi Udara di Cavum Pleura\nTraumatik\nSimple Open Tension\nNon Traumatik\nPrimer Sekunder\nTanda vital dbn Sucking Chest Wound Deviasi Trakea & Hipotensi Asthenic Body Habitus Komplikasi Penyakit Paru\nTerapi\nAwal\nNeedle\nDecom\nPlester 3\nsisi\nNeedle\nDecom\nTerapi\nDefinitif WSD",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tension pneumothoraks",
+        "B": "SALAH. closed pneumothoraks tetapi terdapat Riwayat trauma",
+        "C": "SALAH. closed pneumothoraks, asthenic body habitus",
+        "D": "SALAH. gelisah, JVP meningkat, hipotensi, trakea deviasi kontralateral",
+        "E": "BENAR. Pneumothoraks sekunder merupakan jawaban yang paling tepat."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang Laki-laki berusia 30 tahun dibawa ke IGD dengan keluhan penurunan kesadaran sejak 30 menit yang lalu. Pasien baru saja mengalami kecelakaan lalu lintas dengan menggunakan sepeda motor. Pada pemeriksaan TD 90/60 mmHg, HR 130 x/menit, RR 32 x/menit, suhu 36.8°C, SpO2 94%, didapatkan fraktur terbuka femur dextra, pendarahan aktif (+). Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Syok kardiogenik",
+        "B": "Syok sepsis",
+        "C": "Syok neurogenik",
+        "D": "Syok hipovolemik",
+        "E": "Syok distributif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Fraktur terbuka tulang panjang seperti femur disertai perdarahan aktif dapat menyebabkan kehilangan darah dalam jumlah besar (hingga 1.000–2.000 mL). Hal ini menurunkan preload dan curah jantung secara akut sehingga menimbulkan manifestasi syok hipovolemik berupa hipotensi, takikardia, takipnea, dan penurunan kesadaran. Tata laksana segera meliputi kontrol perdarahan langsung (balut tekan/pembidaian), akses vena kaliber besar dua jalur untuk resusitasi cairan kristaloid hangat dan persiapan transfusi darah, serta stabilisasi fraktur.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Syok kardiogenik terjadi akibat kegagalan pompa jantung primer (seperti infark miokard atau aritmia berat), bukan akibat perdarahan aktif dari fraktur terbuka.",
+        "B": "SALAH. Syok sepsis merupakan syok distributif akibat respons inflamasi sistemik terhadap infeksi berat, bukan akibat trauma akut dengan perdarahan aktif.",
+        "C": "SALAH. Syok neurogenik disebabkan cedera medula spinalis yang memicu hilangnya tonus simpatis dan ditandai oleh hipotensi disertai bradikardia, bukan takikardia.",
+        "D": "BENAR. Pasien mengalami penurunan kesadaran, hipotensi (90/60 mmHg), takikardia (130x/menit), dan takipnea akibat perdarahan aktif masif dari fraktur terbuka femur, yang merupakan gambaran khas syok hipovolemik (hemoragik).",
+        "E": "SALAH. Syok distributif (sepsis, anafilaksis, atau neurogenik) disebabkan oleh vasodilatasi vaskular luas, bukan kehilangan volume darah akut."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "seorang pria berusia 25 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas. Pasien ditemukan tidak sadar di lokasi kejadian dan tidak menunjukkan perbaikan kesadaran hingga tiba di rumah sakit. Pemeriksaan GCS E2V2M3, TD 120/80, Nadi 88, RR 20, pupil isokor, reaktif, hemiparesis (-). CT scan kepala Tidak ditemukan perdarahan intrakranial atau edema yang signifikan. Terlihat lesi kecil berbentuk titik pada area corpus callosum dan substansia alba hemisfer. Apakah patofisiologi kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peningkatan tekanan intrakranial yang disebabkan oleh pecahnya aneurisma pada arteri cerebral media",
+        "B": "Trauma yang menyebabkan putusnya axon pada white matter",
+        "C": "Pecahnya pembuluh darah bridging vein pada otak",
+        "D": "Trauma yang menyebabkan pecahnya pembuluh darah arteri cerebral media",
+        "E": "Pecahnya arteri meningea media"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diffuse Axonal Injury\n• Traumatic Axonal Injury, sindrom klinis yang ditandai\noleh penurunan kesadaran setelah terjadi trauma\n• DAI terjadi karena akson mengalami tarikan atau\nrobekan pada daerah perbatasan antara substansia\nalba dan substansia grisea saat mengalami\nakselerasi, deselerasi\n• Pasien akan mengalami penurunan kesadaran\nsesaat setelah kecelakaan\n• Sekitar 50-80% pasien dengan DAI menunjukkan CT\nScan normal. Pada kasus berat akan ditemukan\ngambaran klasik berupa bercak perdarahan korpus\nkalosum, perbatasan substansia nigra dan alba,\nperbatasan pons dan mesensefalon\nCT Scan DAI\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ICH",
+        "B": "BENAR. Trauma yang menyebabkan putusnya axon pada white matter merupakan jawaban yang paling tepat.",
+        "C": "SALAH. SDH",
+        "D": "SALAH. ICH",
+        "E": "SALAH. EDH"
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "MED+QUIZ – 2 Seorang pria usia 60 tahun dibawa ke IGD dengan keluhan nyeri kepala hebat sejak 30 menit yang lalu. Keluhan dirasakan tiba-tiba saat sedang jalan pagi. Riwayat keluhan serupa disangkal. Pasien tidak pernah melakukan medical check up. Kemudian pasien tidak sadarkan diri saat observasi di IGD. Pada pemeriksaan fisik didapatkan GCS E2M4V3, TD 200/120, HR 104, RR 24, T 36.8. Pada pemeriksaan fisik didapatkan Babinski (+), Refleks fisiologis +3/+2, lateralisasi ke kanan, kaku kuduk (+). Apakah kemungkinan diagnosis dan etiologi kelainan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stroke hemoragik ec pecahnya aneurisma Berry",
+        "B": "Stroke iskemik ec emboli arteri cerebri anterior",
+        "C": "Stroke iskemik ec thrombus arteri cerebri anterior",
+        "D": "Stroke hemoragik ec perdarahan pada parenkim otak",
+        "E": "Meningoensefalitis ec cytomegalovirus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Nyeri kepala hebat yang muncul tiba-tiba saat beraktivitas fisik (thunderclap headache), penurunan kesadaran cepat, hipertensi berat, serta adanya kaku kuduk positif sangat khas untuk perdarahan subaraknoid (SAH). Penyebab nontraumatik tersering dari SAH adalah pecahnya aneurisma sakular (aneurisma Berry) pada sirkulus Willisi. Darah di ruang subaraknoid mengiritasi meningen sehingga memunculkan tanda rangsang meningeal seperti kaku kuduk, dan dapat disertai defisit fokal akibat efek massa atau vasospasme.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nyeri kepala sangat hebat mendadak saat beraktivitas yang diikuti penurunan kesadaran dan kaku kuduk positif merupakan presentasi klasik perdarahan subaraknoid akibat ruptur aneurisma Berry.",
+        "B": "SALAH. Stroke iskemik jarang menimbulkan nyeri kepala hebat mendadak (thunderclap) disertai kaku kuduk dan penurunan kesadaran progresif dalam hitungan menit.",
+        "C": "SALAH. Trombosis arteri serebri anterior menyebabkan kelemahan tungkai kontralateral tanpa tanda iritasi meningeal dan nyeri kepala hebat mendadak.",
+        "D": "SALAH. Perdarahan intraserebral (parenkim otak) umumnya tidak menampakkan tanda kaku kuduk sebagai gejala awal dominan dibandingkan perdarahan subaraknoid, kecuali bila terjadi perluasan ke sistem ventrikel.",
+        "E": "SALAH. Meningoensefalitis umumnya didahului demam dan gejala prodromal infeksi, bukan nyeri kepala hebat mendadak dengan suhu tubuh normal."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 40 tahun dibawa ke IGD dengan keluhan nyeri pada dada sebelah kanan yang disertai keluhan sesak napas. Keluhan dirasakan sejak 2 jam yang lalu. Riwayat merokok sejak usia 20 tahun dan riwayat pengobatan TB paru 5 bulan yang lalu. Riwayat trauma sebelumnya disangkal. Pemeriksaan tanda vital TD 120/80 mmHg, Nadi 90 x/menit, RR 30 x/menit, suhu afebris. Pemeriksaan fisis didapatkan pergerakkan dada kanan tertinggal, perkusi dada kanan hipersonor, suara napas kanan kesan menurun. Apakah diagnosis yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumothorax primer",
+        "B": "Pneumothorax sekunder",
+        "C": "Open pneumothorax",
+        "D": "Tension pneumothorax",
+        "E": "Simple pneumothorax"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien datang dengan nyeri dada kanan mendadak dan sesak napas, disertai tanda klasik pneumothorax pada sisi kanan berupa pergerakan dada tertinggal, perkusi hipersonor, dan suara napas menurun. Karena tidak terdapat riwayat trauma dan pasien memiliki penyakit paru yang mendasari (riwayat pengobatan TB paru dan merokok sejak lama), kondisi ini diklasifikasikan sebagai pneumothorax spontan sekunder. Hemodinamik pasien masih stabil sehingga belum mengarah pada tension pneumothorax.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumothorax spontan primer terjadi pada individu tanpa riwayat trauma maupun penyakit paru yang mendasari sebelumnya.",
+        "B": "BENAR. Pneumothorax spontan sekunder terjadi tanpa riwayat trauma pada pasien yang memiliki penyakit paru yang mendasari sebelumnya, seperti riwayat tuberkulosis paru dan kebiasaan merokok lama.",
+        "C": "SALAH. Open pneumothorax terjadi akibat trauma tembus dinding dada yang menimbulkan defek terbuka sehingga udara keluar masuk rongga pleura melalui luka dinding dada.",
+        "D": "SALAH. Tension pneumothorax ditandai oleh kolaps hemodinamik seperti hipotensi berat, takikardia hebat, distensi vena jugularis, dan deviasi trakea, yang tidak ditemukan pada pasien ini.",
+        "E": "SALAH. Istilah simple pneumothorax umumnya merujuk pada pneumothorax traumatik atau spontan tanpa gangguan hemodinamik, namun klasifikasi spesifik yang menekankan adanya penyakit paru dasar pada kasus ini adalah pneumothorax sekunder."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "SKDI 3B Seorang pria 55 tahun dibawa ke IGD RS dengan penurunan kesadaran sejak 3 jam yang lalu. Sebelumnya pasien mengeluh nyeri kepala hebat dan muntah- muntah. Pemeriksaan tanda vital TD 190/100, HR 100, RR 20, S 36. Pemeriksaan neurologis didapatkan rangsangan meningeal positif, pupil anisokor. Pasien direncanakan CT-scan kepala non kontras. Temuan pemeriksaan penunjang paling mungkin sesuai kondisi pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lesi hiperdens di hemisfer serebri",
+        "B": "Lesi hiperdens berbentuk bulan sabit",
+        "C": "Lesi hiperdens mengisi ruang gyrus dan sulcus",
+        "D": "Lesi hiperdens berbentuk bikonkav",
+        "E": "Lesi hiperdens berbentuk bikonveks"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami penurunan kesadaran akut yang didahului nyeri kepala hebat, muntah, hipertensi berat (190/100 mmHg), pupil anisokor, dan rangsang meningeal positif, yang khas untuk perdarahan subaraknoid (SAH). Patofisiologinya umumnya disebabkan oleh ruptur aneurisma intrakranial sehingga darah mengisi ruang subaraknoid dan tampak sebagai lesi hiperdens di ruang girus, sulkus, serta sisterna basalis pada CT-scan kepala nonkontras. Prinsip tata laksana awal meliputi stabilisasi jalan napas, pengendalian tekanan darah secara terukur, pemberian nimodipin untuk mencegah vasospasme, serta rujukan segera untuk intervensi bedah saraf atau endovaskular.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ICH",
+        "B": "SALAH. SDH",
+        "C": "BENAR. Lesi hiperdens mengisi ruang gyrus dan sulcus merupakan jawaban yang paling tepat.",
+        "D": "SALAH. SDH",
+        "E": "SALAH. EDH"
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "No. 45 Tn. D laki-laki 60 tahun, datang ke IGD dengan keluhan bengkak pada tungkai kanan sejak 3 hari, disertai nyeri tumpul, rasa hangat, dan kemerahan pada daerah tersebut. Riwayat trauma dan sesak napas disangkal. Riwayat pemasangan ring jantung dan rawat inap di RS 2 minggu lalu. Pada pemeriksaan fisik didapatkan perbedaan lingkar betis kanan lebih besar dibanding kiri, nyeri tekan pada betis, homan sign + dan peningkatan suhu lokal. Nadi perifer teraba baik dan simetris. Tidak ada krepitasi, shortening, ataupun angulasi. Apakah diagnosis paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peripheral artery disease (PAD)",
+        "B": "Chronic venous insufficiency",
+        "C": "Lymphedema",
+        "D": "Deep vein thrombosis (DVT)",
+        "E": "Cellulitis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien datang dengan pembengkakan tungkai kanan unilateral akut, peningkatan lingkar betis, nyeri tekan, hangat lokal, dan tanda Homan positif setelah riwayat rawat inap 2 minggu lalu. Kombinasi stasis vena akibat imobilisasi pasca rawat inap, cedera endotel, dan hiperkoagulabilitas (trias Virchow) memicu terbentuknya trombus pada vena dalam ekstremitas bawah. Penegakan diagnosis dikonfirmasi melalui skor Wells dan USG Doppler vena sebelum pemberian antikoagulan terapeutik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peripheral artery disease menimbulkan nyeri klaudikasio, ekstremitas dingin, pucat, dan pulsasi arteri perifer yang melemah atau hilang, sedangkan nadi perifer pasien teraba baik dan simetris.",
+        "B": "SALAH. Chronic venous insufficiency bersifat kronik dengan hiperpigmentasi kulit, varises, dan edema bilateral atau kronik, bukan bengkak akut hangat dalam 3 hari.",
+        "C": "SALAH. Limfedema memberikan pembengkakan padat non-pitting tanpa rasa hangat akut, kemerahan, ataupun tanda Homan positif.",
+        "D": "BENAR. Deep vein thrombosis ditandai oleh pembengkakan tungkai unilateral akut disertai nyeri tumpul, rasa hangat, pembesaran lingkar betis, tanda Homan positif, serta faktor risiko rawat inap dan imobilisasi baru-baru ini.",
+        "E": "SALAH. Selulitis umumnya menunjukkan eritema batas tidak tegas dengan demam atau porte d'entrée kulit yang jelas, tanpa perbedaan lingkar betis dalam disertai tanda Homan positif pasca rawat inap."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Neurologi nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang anak laki-laki usia 12 tahun diantar ibunya ke IGD dengan keluhan tangan kanan tidak bisa digerakkan setelah mengikuti lomba tarik tambang. Pasien jatuh ke lantai dengan posisi leher membentur lantai dan lengan kanan memegang tali tambang yang ditarik lawannya. Diketahui kepala pasien tidak terbentur dan tidak ada keluhan mual muntah. Pemeriksaan tanda vital dalam batas normal, pemeriksaan fisik didapatkan lengan atas, lengan bawah, dan tangan kanan tidak dapat digerakan dengan total. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Erb palsy",
+        "B": "Klumpke palsy",
+        "C": "Frozen shoulder nurin19001@mail.unpad.ac.id",
+        "D": "Cervical root syndrome",
+        "E": "Kerer’s paralysis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Erb-Duchenne palsy (C5 – C6)\n• Klumpke palsy (C7-8, T1)\n• Total plexus palsy (Kerer’s palsy)\n3A\nnurin19001@mail.unpad.ac.id\n\nDefinisi\n• Cedera pada trunkus superior pleksus\nbrakialis (C5-C6)\n• Nama lain: Erb-Duchenne Palsy\nEtiologi\n• Fleksi lateral leher berlebihan\n• Trauma jalan lahir: pada kasus distosia\nbahu/makrosomia\n• Terjatuh dengan bertumpu pada kepala\ndan bahu\n3A\nnurin19001@mail.unpad.ac.id\n\nManifestasi Klinis\n• Total claw hand\n• Fleksi PIP dan DIP persisten\n• Ekstensi sendi metakarpofalangeal\n• Reflek genggam (-)\n• Hilangnya sensasi pada dermatom C8-T1\n• Lokasi: jari kelingking dan sisi medial lengan\n3A\nnurin19001@mail.unpad.ac.id\n\nCedera Plexus Brachialis\nUpper Erb’s Palsy Klumpke’s Palsy Total\nMekanisme\nTrauma\nFleksi lateral leher berlebihan, distosia\nbahu, trauma\nHiperabduksi lengan (misalnya\nmenahan jatuh dengan\nmenggenggam ranting pohon)\n-\nSegmen C5-C6 C8-T1 C5-T1\nTampilan\nKlinis\nRotasi interna dan abduksi lengan\natas, ekstensi dan pronasi lengan\nbawah\nWaiter’s tip hand\nTotal claw hand Seluruh lengan paralisisflaccid\nRefleks Genggam (+), Moro (-) Genggam (-) Genggam (-)\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Erb-Duchenne palsy hanya melibatkan cedera trunkus superior pleksus brakialis (C5–C6) dengan postur khas waiter's tip sehingga jari-jari tangan masih dapat bergerak.",
+        "B": "SALAH. Klumpke palsy hanya mengenai trunkus inferior (C8–T1) yang menyebabkan kelumpuhan otot intrinsik tangan (claw hand) tanpa kelumpuhan total otot bahu dan lengan atas.",
+        "C": "SALAH. Frozen shoulder (kapsulitis adhesiva) ditandai oleh kekakuan sendi bahu dengan keterbatasan ruang gerak sendi pasif maupun aktif tanpa paralisis total lengan bawah dan tangan.",
+        "D": "SALAH. Cervical root syndrome umumnya menimbulkan nyeri radikular dan defisit sensorik-motorik terbatas sesuai satu dermatom atau miotom servikal tertentu.",
+        "E": "BENAR. Kerer’s paralysis (total plexus palsy) merupakan cedera menyeluruh pada seluruh radiks pleksus brakialis (C5–T1) akibat mekanisme tarikan lengan dan benturan leher sehingga lengan atas, lengan bawah, hingga tangan lumpuh total."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 11 tahun dibawa ke IGD karena demam tinggi sejak 3 hari yang lalu disertai nyeri kepala hebat, muntah menyemprot, dan tampak mengantuk sejak 6 jam terakhir. Pada pemeriksaan fisik, kesadaran somnolen, TD 100/65 mmHg, nadi 116 kali/menit, frekuensi napas 24 kali/menit, suhu 39,4°C. Didapatkan kaku kuduk (+), tanda Brudzinski I (+), dan tanda Kernig (+). Hasil pungsi lumbal menunjukkan cairan serebrospinal keruh, jumlah leukosit 2.400 sel/mm³ (88% polimorfonuklear), kadar glukosa 22 mg/dL (GDS 110 mg/dL), dan protein 190 mg/dL. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningitis viral",
+        "B": "Meningitis tuberkulosa",
+        "C": "Ensefalitis viral",
+        "D": "Meningitis bakterialis",
+        "E": "Perdarahan subaraknoid"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Meningitis bakterialis merupakan infeksi akut selaput otak yang ditandai demam tinggi, nyeri kepala hebat, muntah, penurunan kesadaran, serta tanda rangsang meningeal positif (kaku kuduk, Kernig, Brudzinski). Analisis cairan serebrospinal (LCS) merupakan baku emas diagnostik yang khas menunjukkan cairan keruh, peningkatan leukosit (>1.000 sel/mm³) dengan dominasi polimorfonuklear (PMN), kadar glukosa sangat rendah (<40 mg/dL atau rasio LCS/serum <0,4), dan peningkatan protein. Penanganan segera membutuhkan antibiotik empiris intravena spektrum luas serta kortikosteroid sebelum atau bersamaan dengan dosis pertama antibiotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningitis viral umumnya menampilkan cairan serebrospinal jernih dengan dominasi sel limfosit/mononuklear dan kadar glukosa yang masih normal.",
+        "B": "SALAH. Meningitis tuberkulosa biasanya berlangsung subakut-kronik dengan cairan serebrospinal xantokrom, dominasi limfosit, serta selaput pelikel/sarang laba-laba bila didiamkan.",
+        "C": "SALAH. Ensefalitis viral ditandai dominasi penurunan kesadaran, kejang, atau perubahan perilaku dengan hasil LCS jernih berdominansi limfosit dan glukosa normal.",
+        "D": "BENAR. Meningitis bakterialis akut menunjukkan gejala trias klasik (demam, nyeri kepala, kaku kuduk/rangsang meningeal) dengan LCS keruh, pleositosis neutrofil (PMN), kadar glukosa rendah, dan protein meningkat tajam.",
+        "E": "SALAH. Perdarahan subaraknoid memberikan gambaran LCS hemoragik atau xantokrom dengan jumlah eritrosit sangat tinggi, bukan dominasi leukosit PMN dan hipoglikorakia berat."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun ditemukan keluarganya tampak tidak responsif setelah sempat mengeluh pusing berputar dan penglihatan ganda mendadak 2 jam sebelumnya. Saat diperiksa di IGD, pasien mengalami kelumpuhan total keempat ekstremitas (tetraplegia), tidak mampu mengeluarkan suara atau berbicara (anartria), dan bola mata tidak dapat digerakkan ke kiri maupun ke kanan saat diminta mengikuti jari. Namun, ketika dokter memerintahkan pasien melirik ke atas dan berkedip dua kali sebagai tanda \"ya\", pasien melakukannya secara konsisten dan akurat terhadap berbagai pertanyaan. Lokasi lesi anatomi dan penyebab vaskular yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lobus frontalis medial bilateral akibat oklusi arteri serebri anterior bilateral",
+        "B": "Mesensefalon rostral dan talamus bilateral akibat oklusi ujung arteri basilaris",
+        "C": "Medula oblongata ventralis bilateral akibat oklusi arteri spinalis anterior",
+        "D": "Kapsula interna bilateral akibat oklusi arteri lentikulostriata bilateral",
+        "E": "Pons ventralis (basis pons) bilateral akibat oklusi arteri basilaris"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Locked-in syndrome merupakan kondisi neurologis berat akibat infark pada bagian ventral (basis) pons secara bilateral, paling sering disebabkan oleh oklusi akut arteri basilaris. Lesi di basis pons memutus seluruh serabut traktus kortikospinal dan kortikobulbar sehingga pasien mengalami tetraplegia dan anartria, serta merusak paramedian pontine reticular formation (PPRF) atau fasikulus nervus abdusens sehingga gerakan mata horizontal hilang total. Namun, karena tegmentum pons dorsal yang memuat ascending reticular activating system (ARAS) dan struktur mesensefalon (pusat gerak mata vertikal serta serabut nervus okulomotorius untuk mengangkat kelopak mata) tidak rusak, pasien tetap sadar penuh dan dapat berkomunikasi melalui kedipan mata maupun gerakan mata ke atas dan ke bawah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Infark lobus frontalis bilateral dapat menimbulkan mutisme akinetik di mana pasien diam dan tidak bergerak spontan, namun jalur kortikospinal tidak rusak dan tidak ada paralisis tatapan horizontal ataupun anartria total.",
+        "B": "SALAH. Infark mesensefalon rostral dan talamus bilateral akibat sindrom ujung basilaris menyebabkan koma atau hipersomnolen berat (kerusakan ARAS), serta hilangnya gerak mata vertikal, berbeda dengan kesadaran penuh pada pasien ini.",
+        "C": "SALAH. Lesi medula oblongata ventralis bilateral merusak piramid dan saraf hipoglosus, menyebabkan tetraplegia dan kelumpuhan lidah, tetapi pusat tatapan horizontal pons dan fungsi bicara laring/artikulasi wajah bagian atas tidak terganggu seperti pada pons.",
+        "D": "SALAH. Infark kapsula interna bilateral berturut-turut dapat memicu pseudobulbar palsy dan tetraparesis, namun tidak merusak pusat tatapan horizontal di pons (PPRF/nukleus N. VI) dan pasien biasanya masih dapat menggerakkan mata ke segala arah.",
+        "E": "BENAR. Tetraplegia, anartria, hilangnya gerakan mata horizontal, namun kesadaran tetap penuh dan gerak mata vertikal serta berkedip masih utuh merupakan locked-in syndrome akibat infark pons ventralis bilateral dari oklusi arteri basilaris."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun mengalami kecelakaan lalu lintas dan dirujuk dengan penurunan kesadaran cepat dari GCS 13 menjadi 7 (E1V2M4). Pada pemeriksaan neurologis awal, ditemukan pupil kanan berdiameter 6 mm yang tidak bereaksi terhadap cahaya (pupil kiri 2,5 mm reaktif), disertai hemiparesis sisi kanan yang nyata terhadap rangsang nyeri (ekstremitas kiri masih bergerak aktif terlokalisasi). CT kepala non-kontras segera menunjukkan hematom epidural temporoparietal kanan bervolume 75 mL dengan pergeseran garis tengah 13 mm ke kiri. Apakah mekanisme patofisiologi yang paling tepat menjelaskan ketidaksesuaian lateralitas defisit motorik dengan lokasi hematom tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terjadi penyilangan prematur serabut traktus kortikospinalis kanan di tingkat pons akibat variasi anatomi kongenital yang memperberat defisit ipsilateral",
+        "B": "Herniasi unkus kanan menekan nervus okulomotorius dan traktus kortikospinalis kanan secara langsung di pedunkulus serebri sisi kanan",
+        "C": "Pergeseran girus singuli ke bawah falx serebri menekan cabang arteri serebri anterior kanan sehingga memicu iskemia korteks motorik primer kanan",
+        "D": "Pergeseran mesensefalon ke arah kontralateral menekan pedunkulus serebri kiri terhadap tepi bebas tentorium serebeli kiri (fenomena Kernohan-Woltman notch)",
+        "E": "Kompresi arteri serebri posterior kanan di tepi tentorium menyebabkan infark lobus oksipitalis dan gangguan fungsi motorik sisi kanan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada herniasi unkus akibat massa supratentorial sisi kanan, pergeseran lobus temporalis medial menekan nervus okulomotorius (N. III) kanan sehingga menimbulkan tanda lokalisatorik sejati berupa midriasis ipsilateral yang tidak reaktif cahaya. Secara klasik, kompresi pedunkulus serebri kanan seharusnya menimbulkan hemiparesis kontralateral (sisi kiri); namun pada fenomena Kernohan-Woltman notch, dorongan mekanis menggeser mesensefalon ke sisi berlawanan hingga pedunkulus serebri kontralateral (kiri) menghantam tepi tajam tentorium serebeli kiri. Karena serabut motorik di pedunkulus serebri kiri berjalan menuju sisi tubuh kanan setelah menyilang di medula oblongata, cedera tersebut menghasilkan hemiparesis kanan yang bersifat ipsilateral terhadap lokasi hematom maupun pupil midriasis (\"false localizing sign\"). Pengenalan mekanisme ini sangat penting agar klinisi tidak keliru menentukan sisi kraniotomi dekompresif hanya berdasarkan sisi hemiparesis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Refleks aksonal kortikospinal yang menyilang di mesensefalon tidak terjadi secara anatomis; dekussasio piramidum berada di medula oblongata bagian kaudal.",
+        "B": "SALAH. Kompresi langsung nervus okulomotorius kanan terjadi akibat herniasi unkus kanan, namun hal tersebut tidak menjelaskan terjadinya hemiparesis di sisi kanan karena serabut kortikospinalis kanan di pedunkulus serebri kanan menginervasi sisi tubuh kiri.",
+        "C": "SALAH. Herniasi subfalsin menekan arteri serebri anterior di bawah falx serebri dan bermanifestasi sebagai kelemahan tungkai kontralateral, bukan midriasis N. III maupun hemiparesis ipsilateral menyeluruh.",
+        "D": "BENAR. Fenomena Kernohan-Woltman notch terjadi ketika massa supratentorial di sisi kanan mendorong batang otak secara lateral sehingga pedunkulus serebri sisi kiri (kontralateral) tertekan ke tepi bebas tentorium serebeli kiri; karena traktus kortikospinalis baru menyilang di dekussasio piramidum medula oblongata bagian bawah, kerusakan pedunkulus serebri kiri menimbulkan hemiparesis pada sisi tubuh kanan (ipsilateral terhadap lesi dan pupil midriasis).",
+        "E": "SALAH. Infark lobus oksipitalis akibat penekanan arteri serebri posterior kanan merupakan komplikasi sekunder herniasi unkus yang menyebabkan hemianopsia homonim kiri, bukan hemiparesis sisi kanan."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang pria berusia 40 tahun dibawa ke IGD dengan keluhan nyeri pada dada sebelah kanan yang disertai keluhan sesak napas. Keluhan dirasakan sejak 2 jam yang lalu. Riwayat merokok sejak usia 20 tahun dan riwayat pengobatan TB paru 5 bulan yang lalu. Riwayat trauma sebelumnya disangkal . Pemeriksaan tanda vital TD 120/80, HR 90, RR 30, suhu afebris. Pemeriksaan fisis didapatkan pergerakkan dada kanan tertinggal, perkusi dada kanan hipersonor, suara napas kanan kesan menurun. Apakah diagnosis yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumothorax primer",
+        "B": "Open pneumothorax",
+        "C": "Pneumothorax sekunder",
+        "D": "Tension pneumothorax",
+        "E": "Simple pneumothorax"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami pneumotoraks spontan sekunder sisi kanan, ditandai nyeri dada dan sesak mendadak disertai pergerakan dada tertinggal, hipersonor, dan penurunan suara napas tanpa adanya trauma serta dengan tanda vital stabil. Penyakit paru yang mendasari—seperti tuberkulosis paru dan kebiasaan merokok kronik—menyebabkan ruptur bula atau bleb subpleura ke dalam rongga pleura. Tatalaksana meliputi pemberian oksigen aliran tinggi serta aspirasi jarum atau pemasangan WSD sesuai luas kolaps paru dan klinis pasien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumotoraks spontan primer terjadi pada individu tanpa riwayat penyakit paru yang mendasari sebelumnya.",
+        "B": "SALAH. Open pneumothorax terjadi akibat trauma tembus dinding dada dengan luka terbuka yang menghubungkan rongga pleura dengan udara luar.",
+        "C": "BENAR. Pneumotoraks tanpa riwayat trauma pada pasien dengan penyakit paru dasar seperti riwayat TB paru dan merokok kronik didiagnosis sebagai pneumotoraks spontan sekunder.",
+        "D": "SALAH. Tension pneumothorax ditandai gangguan hemodinamik berat seperti hipotensi, takikardia hebat, dan peningkatan JVP, sedangkan tanda vital pasien ini stabil.",
+        "E": "SALAH. Simple pneumothorax merujuk pada pneumotoraks tanpa pergeseran mediastinum secara umum (sering pada trauma ringan), sedangkan keberadaan penyakit paru dasar menegaskan klasifikasi pneumotoraks sekunder."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 70 tahun diantar keluarganya ke IGD dengan keluhan penurunan kesadaran sejak 3 jam lalu. Keluhan disertai demam tinggi sejak 7 hari lalu, sesak napas dan batuk berdahak warna hijau. Pemeriksaan fisik didapatkan GCS 12, TD 70/50 mmHg, HR 122x/menit, RR 30x/menit, T 38.8oC, pada paru-paru ditemukan rhonki diseluruh lapang paru. Tekanan darah tidak naik meskipun telah diresusitasi cairan. Pemeriksaan laboratorium darah didapatkan Hb 9.5 mg/dL, leukosit 30.000/µL, trombosit 160.000/µL. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Syok sepsis",
+        "B": "Sepsis",
+        "C": "Sepsis berat",
+        "D": "SIRS",
+        "E": "Syok hipovolemik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Syok sepsis). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SEPSIS SEPSIS 3B Sepsis ;  Disfungsi organ yang mengancam nyawa, yang disebabkan oleh disregulasi respon tubuh terhadap infeksi. ;  Fokus infeksi + qSOFA ≥ 2 Syok sepsis ;  Sepsis disertai gangguan sirkulasi, seluler, dan metabolik yang mengancam jiwa. ;  Sepsis + hipotensi persisten (membutuhkan vasopressor untuk mempertahankan MAP ≥ 65 mmHg dan laktat serum > 2 mmol/L). Sumber : ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Syok sepsis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Sepsis kurang tepat karena Disfungsi organ yang mengancam nyawa, yang disebabkan oleh disregulasi respon tubuh terhadap infeksi. Fokus infeksi + qSOFA ≥ 2.",
+        "C": "SALAH. Sepsis berat kurang tepat karena Sudah tidak berlaku.",
+        "D": "SALAH. SIRS kurang tepat karena Sudah tidak berlaku.",
+        "E": "SALAH. Syok hipovolemik kurang tepat karena Syok yang diakibatkan oleh hilangnya cairan dalam tubuh (cairan plasma atau darah)."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 47 tahun, pelari rekreasional dengan riwayat keseleo pergelangan kaki kanan 1 tahun lalu dan struktur kaki datar (pes planus), datang dengan keluhan nyeri membakar dan kesemutan di telapak kaki kanan hingga jari-jari kaki sejak 4 bulan terakhir. Keluhan memburuk setelah berdiri lama atau berlari, dan terasa mengganggu tidur pada malam hari, namun bagian tumit belakang-bawah relatif tidak baal. Pada pemeriksaan fisik, tidak ada nyeri tekan pada origo fascia plantaris di kalkaneus maupun di antara kaput metatarsal, refleks Achilles kanan normal (+2), serta uji Lasegue negatif. Ketukan tepat di belakang maleolus medialis kanan (tanda Tinel) dan penahanan posisi dorsifleksi disertai eversi pergelangan kaki selama 10 detik langsung mereproduksi nyeri kesemutan yang menjalar ke telapak kaki, disertai kelemahan abduksi ibu jari kaki kanan. Diagnosis yang paling sesuai adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fasciitis plantaris kronik akibat tarikan mekanik aponeurosis plantaris pada tuberkulum medial kalkaneus",
+        "B": "Neuroma Morton pada ruang intermetatarsal kedua akibat kompresi ligamentum metatarsal transversum profundus",
+        "C": "Sindrom terowongan tarsal anterior akibat jebakan nervus peroneus profundus di bawah retinakulum ekstensor inferior",
+        "D": "Radikulopati lumbosakral S1 sisi kanan dengan penekanan selektif serabut sensorik plantaris",
+        "E": "Sindrom terowongan tarsal posterior akibat kompresi nervus tibialis posterior di bawah retinakulum fleksor maleolus medialis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Sindrom terowongan tarsal (posterior) disebabkan oleh kompresi nervus tibialis posterior saat melintasi kanal fibro-osseus di posterior-inferior maleolus medialis di bawah retinakulum fleksor. Pasien sering memiliki riwayat trauma pergelangan kaki, deformitas pes planus/hindfoot valgus, atau lesi desak ruang seperti kista ganglion, lalu mengeluhkan nyeri terbakar dan kesemutan pada telapak kaki hingga jari-jari yang memburuk saat berdiri lama atau malam hari. Uji Tinel di belakang maleolus medialis dan manuver provokasi dorsifleksi-eversi pergelangan kaki membantu menegakkan diagnosis, sedangkan kelestarian sensibilitas tumit terjadi apabila cabang kalkaneus medial sudah keluar proksimal dari retinakulum fleksor.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fasciitis plantaris menimbulkan nyeri tajam di bagian plantar-medial tumit terutama pada langkah pertama di pagi hari saat bangun tidur, tanpa gejala parestesia dermatomal telapak kaki, tanpa tanda Tinel di belakang maleolus medialis, dan tanpa kelemahan otot intrinsik kaki.",
+        "B": "SALAH. Neuroma Morton adalah fibrosis perineural saraf digitalis plantaris komunis yang paling sering terletak di ruang intermetatarsal III–IV, menimbulkan nyeri seperti menginjak kerikil di bagian depan telapak kaki (forefoot) dengan tanda Mulder positif, bukan nyeri membakar seluruh telapak kaki dari belakang maleolus medialis.",
+        "C": "SALAH. Sindrom terowongan tarsal anterior merupakan jebakan cabang terminal nervus peroneus profundus di bawah retinakulum ekstensor inferior pada punggung kaki, yang hanya menyebabkan nyeri atau baal di sela jari I–II dorsum pedis tanpa mengenai telapak kaki.",
+        "D": "SALAH. Radikulopati S1 menimbulkan nyeri menjalar dari bokong sepanjang aspek posterior paha dan betis menuju sisi lateral kaki serta jari kelingking, disertai penurunan refleks Achilles dan tes Lasegue positif, bukan Tinel positif di maleolus medialis dengan refleks Achilles normal.",
+        "E": "BENAR. Sindrom terowongan tarsal posterior merupakan neuropati jebakan nervus tibialis posterior di bawah retinakulum fleksor di belakang maleolus medialis (bersama tendon tibialis posterior, fleksor digitorum longus, arteri-vena tibialis posterior, dan fleksor halusis longus); uji provokasi dorsifleksi-eversi mempersempit ruang terowongan dan meregangkan saraf sehingga memicu nyeri terbakar ke cabang plantar medial serta lateral dengan tetap mempertahankan sensibilitas tumit bila cabang kalkaneus medial bercabang di proksimal terowongan."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn. D laki-laki 60 tahun, datang ke IGD dengan keluhan bengkak pada tungkai kanan sejak 3 hari, disertai nyeri tumpul, rasa hangat, dan kemerahan pada daerah tersebut. Riwayat trauma dan sesak napas disangkal. Riwayat pemasangan ring jantung dan rawat inap di RS 2 minggu lalu. Pada pemeriksaan fisik didapatkan perbedaan lingkar betis kanan lebih besar dibanding kiri, nyeri tekan pada betis, homan sign + dan peningkatan suhu lokal. Nadi perifer teraba baik dan simetris. Tidak ada krepitasi, shortening, ataupun angulasi. Apakah diagnosis paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Deep vein thrombosis (DVT)",
+        "B": "Chronic venous insufficiency",
+        "C": "Lymphedema",
+        "D": "Peripheral artery disease (PAD)",
+        "E": "Cellulitis SKDI DIAGNOSIS: DVT"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Manifestasi edema unilateral tungkai kanan akut dengan nyeri tekan betis, Homan sign positif, dan nadi arteri perifer normal mengarahkan kuat pada deep vein thrombosis (DVT). Riwayat rawat inap 2 minggu sebelumnya menjadi faktor pemicu klasik stasis aliran vena dalam yang membentuk bekuan darah intravaskular. Evaluasi lanjutan dengan D-dimer atau USG kompresi vena serta pemberian antikoagulan merupakan tata laksana utama untuk mencegah emboli paru.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Deep vein thrombosis merupakan diagnosis paling tepat berdasarkan edema tungkai kanan unilateral akut, perbedaan lingkar betis, Homan sign positif, dan riwayat imobilisasi pasca rawat inap.",
+        "B": "SALAH. Insufisiensi vena kronik berlangsung menahun disertai perubahan warna kulit hemosiderin dan tidak menjelaskan pembengkakan unilateral akut dalam 3 hari.",
+        "C": "SALAH. Limfedema terjadi akibat obstruksi aliran limfatik yang umumnya tidak menimbulkan nyeri hangat akut maupun tanda Homan positif.",
+        "D": "SALAH. Penyakit arteri perifer ditandai iskemia arterial berupa nyeri saat beraktivitas dan melemahnya denyut nadi perifer, bertolak belakang dengan nadi pasien yang teraba kuat dan simetris.",
+        "E": "SALAH. Selulitis merupakan infeksi jaringan lunak superfisial yang biasanya disertai demam dan lesi kulit lokal, bukan pembesaran asimetris betis pasca rawat inap tanpa luka."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 67 tahun dengan riwayat hipertensi kronis dan dislipidemia dibawa ke IGD karena mendadak mengalami gerakan melempar yang sangat keras, kasar, dan tidak terkendali pada lengan dan tungkai sisi kiri sejak 4 jam lalu, yang tetap muncul saat istirahat namun menghilang ketika pasien tertidur pulas. Kadar glukosa darah sewaktu saat masuk adalah 124 mg/dL, elektrolit dan fungsi tiroid dalam batas normal. Pemeriksaan MRI otak sekuens DWI menunjukkan adanya infark lakunar akut terbatas pada nukleus subtalamikus (STN) sisi kanan. Mekanisme patofisiologi sirkuit ganglia basalis yang paling akurat menjelaskan timbulnya manifestasi klinis tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hilangnya input eksitatorik glutamatergik dari nukleus subtalamikus kanan ke GPi/SNr kanan sehingga terjadi penurunan inhibisi GABAergik pada talamus kanan dan disinhibisi talamokortikal kontralateral",
+        "B": "Aktivasi hiperaktif jalur langsung (direct pathway) melalui reseptor D2 di striatum yang merangsang korteks motorik kiri",
+        "C": "Peningkatan eksitasi glutamatergik dari nukleus subtalamikus kanan ke GPi kanan sehingga menekan talamus secara berlebihan",
+        "D": "Peningkatan pelepasan dopamin mendadak dari substansia nigra pars retikulata kiri yang merangsang korteks motorik primer kanan secara langsung",
+        "E": "Hilangnya kontrol inhibisi traktus kortikospinalis sisi kiri akibat infark pada girus presentralis hemisfer kiri"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Hemibalismus ditandai oleh gerakan melempar involunter beramplitudo besar, kasar, dan terutama melibatkan otot proksimal ekstremitas satu sisi tubuh akibat lesi pada nukleus subtalamikus (STN) kontralateral atau koneksinya. Dalam model sirkuit ganglia basalis, STN berperan sentral dalam jalur tidak langsung (indirect pathway) dengan mengirimkan proyeksi eksitatorik glutamatergik ke segmen internal globus palidus (GPi) dan substansia nigra pars retikulata (SNr). Ketika STN mengalami infark, GPi/SNr kehilangan dorongan eksitatoriknya sehingga tonus inhibisi GABAergik terhadap nukleus talamus ventroanterior dan ventrolateral (VA/VL) menurun drastis, mengakibatkan pelepasan aktivitas talamokortikal berlebihan pada sisi tubuh kontralateral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada sirkuit jalur tidak langsung ganglia basalis, kerusakan nukleus subtalamikus kanan menghilangkan input eksitatorik glutamatergik ke GPi/SNr kanan sehingga hambatan GABAergik ke talamus VA/VL menurun, memicu disinhibisi proyeksi talamokortikal kanan dan timbulnya hemibalismus kontralateral (sisi kiri).",
+        "B": "SALAH. Jalur langsung (direct pathway) dimediasi oleh neuron striatal dengan reseptor D1 yang langsung menginhibisi GPi; lesi pada nukleus subtalamikus mengganggu jalur tidak langsung (indirect pathway).",
+        "C": "SALAH. Lesi nukleus subtalamikus menurunkan, bukan meningkatkan, eksitasi glutamatergik menuju globus palidus internus (GPi).",
+        "D": "SALAH. Substansia nigra pars kompakta melepaskan dopamin ke striatum, dan kerusakan struktur ini menurunkan gerakan (hipokinesia/parkinsonisme), bukan menyebabkan hemibalismus hiperkinetik akut.",
+        "E": "SALAH. Kerusakan korteks motorik primer atau traktus kortikospinalis menyebabkan paresis (kelemahan kontralateral), bukan pelepasan gerakan melempar beramplitudo besar secara mendadak."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Perempuan 54 tahun dibawa ke IGD RS dengan penurunan kesadaran disertai gelisah, kebingungan, dan bicara tidak jelas sejak 4 hari yang lalu. Satu minggu sebelumnya, pasien mengalami demam hilang timbul, penurunan nafsu makan, mual dan muntah 2 kali, BAB berwarna kehitaman, dan BAK berwarna pekat seperti teh. Pemeriksaan tanda vital GCS 8, TD 110/60 mmHg, HR 84x/menit, RR 28x/menit, dan suhu 36,8. Pemeriksaan fisik sklera ikterik, perut membesar cembung shifting dullness (+), eritema palmaris pada telapak tangan, dan edema pitting ekstermitas inferior. Pada pemeriksaan neurologis nervus IXII tidak ada kelainan, refleks fisiologis menurun, refleks patologis tidak ditemukan, dan rangsang selaput otak tidak ditemukan kelainan. Pemeriksaan lab GDS 98, SGOT 182, SGPT 54, dan HbsAg (+). Apa etiologi penurunan kesadaran pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipoglikemia",
+        "B": "Hipertensi",
+        "C": "Hipoksia",
+        "D": "Sirosis Hepatik",
+        "E": "Gagal ginjal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Sirosis Hepatik). Ringkasan klinis: ENSEFALOPATI 3B ;  Ensefalopati merupakan istilah yang digunakan untuk menggambarkan kelainan fungsi otak → biasanya bermanifestasi sebagai gangguan atensi berupa agitasi, hiperalert, hingga koma ;  Ensefalopati memiliki karakteristik: ;  Akut hingga subakut (jam hingga hari) ;  Adanya gejala nyata fluktuasi kesadaran ;  Sering ada halusinasi dan delusi ;  Perubahan tingkat aktivitas motorik ;  Jenis ensefalopati seringkali dibagi berdasarkan penyebab Ensefalopati. [serial 101262]. 2013. [cited] 3 Desember 2014.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hipoglikemia kurang tepat karena Hasil GDS normal.",
+        "B": "SALAH. Hipertensi kurang tepat karena Hasil tensi normal.",
+        "C": "SALAH. Hipoksia kurang tepat karena Kurang tepat.",
+        "D": "BENAR. Sirosis Hepatik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Gagal ginjal kurang tepat karena Kurang tepat."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "By. Pada usia 2 minggu, dibawa orang tuanya ke IGD RS dengan keluhan anak tampak lemas dan tidak mau menyusu. Anak juga sempat kejang kelojotan 1x dengan durasi 30 detik dan tidak sadar setelah kejang. Orang tuanya juga mengeluhkan bahwa anak terlihat kuning sejak hari pertama lahir. Anak mendapatkan ASI sejak lahir sebanyak 8 kali per hari. BAB seperti dempul dan BAK seperti warna teh disangkal. Diketahui bahwa Ibu memiliki golongan darah B. Pemeriksaan tanda vital HR 100, RR 40, suhu 37. Pada pemeriksaan fisik, anak tampak tidak aktif dan terus tertidur meski diberi rangsangan. Pada pemeriksaan laboratorium, didapatkan golongan darah anak B dan bilirubin total 22. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia bilier",
+        "B": "Breastmilk jaundice",
+        "C": "Kern icterus",
+        "D": "Breastfeeding jaundice",
+        "E": "Inkompatibilitas golongan darah Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Neonatus usia 2 minggu dengan kadar bilirubin total 22 mg/dL disertai letargi berat, malas menyusu, kejang, dan penurunan kesadaran pascakejang mengarah pada diagnosis kern icterus (ensefalopati bilirubin akut). Kadar bilirubin indirek yang sangat tinggi menembus sawar darah otak dan bersifat neurotoksik terhadap ganglia basalis serta nukleus batang otak. Tatalaksana emergensi meliputi fototerapi intensif segera dan persiapan transfusi tukar (exchange transfusion) serta tata laksana kejang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atresia bilier ditandai ikterus kolestasis dengan feses dempul (akolik) dan urin berwarna seperti teh, yang disangkal pada kasus ini.",
+        "B": "SALAH. Breastmilk jaundice muncul setelah minggu pertama kehidupan pada bayi yang bugar tanpa gejala neurologis maupun ikterus sejak hari pertama.",
+        "C": "BENAR. Kern icterus ditandai hiperbilirubinemia berat (bilirubin total 22 mg/dL) disertai tanda ensefalopati bilirubin akut berupa letargi hebat, tidak mau menyusu, kejang, dan penurunan kesadaran.",
+        "D": "SALAH. Breastfeeding jaundice terjadi pada minggu pertama akibat kurangnya asupan ASI, sedangkan bayi ini mendapat ASI cukup 8 kali per hari dan sudah mengalami ensefalopati berat.",
+        "E": "SALAH. Inkompatibilitas golongan darah ABO disingkirkan karena ibu dan anak sama-sama memiliki golongan darah B."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang wanita berusia 45 tahun dibawa ke IGD RS oleh ambulance setelah mengalami kecelakaan. Pasien ditabrak dari belakang oleh mobil, dada pasien membentur stang motor. Pasien gelisah dan mengeluh nyeri pada dada kanan. Pemeriksaan tanda vital didapatkan TD 85/50, HR 132x, RR 30x, Suhu 36,0, JVP 5+4. Pemeriksaan fisik thorax didapatkan adanya jejas pada dada sebelah kanan, deviasi trakea ke arah kiri, gerak napas kanan tertinggal, perkusi hipersonor pada lapang paru kanan, auskultasi vesikuler menurun. Apakah tatalaksana awal dan diagnosis yang tepat pada kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "WSD, tension pneumothorax",
+        "B": "Needle thoracosintesis, tension pneumothorax",
+        "C": "WSD, open pneumothorax",
+        "D": "Fiksasi, flail chest",
+        "E": "Pericardiosintesis, hemothorax"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami tension pneumothorax dekstra akibat trauma tumpul toraks yang ditandai oleh syok obstruktif (hipotensi, takikardia), peningkatan JVP, deviasi trakea ke sisi kontralateral, gerak napas kanan tertinggal, perkusi hipersonor, dan suara napas vesikuler menurun. Mekanisme katup satu arah menyebabkan udara terperangkap di rongga pleura sehingga menekan paru, menggeser mediastinum, dan menghambat aliran balik vena ke jantung. Tatalaksana awal yang harus segera dilakukan adalah dekompresi jarum (needle thoracosintesis) sebelum dilanjutkan pemasangan water sealed drainage (WSD) sebagai terapi definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tatalaksana definitif",
+        "B": "BENAR. Needle thoracosintesis, tension pneumothorax merupakan jawaban yang paling tepat.",
+        "C": "SALAH. diagnosis tidak tepat, tidak ada open wound/sucking wound",
+        "D": "SALAH. tatalaksana dan diagnosis tidak tepat",
+        "E": "SALAH. tidak tepat. Pericardiosentesis untuk cardiac tamponade"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun diantar oleh ambulance ke IGD RS setelah mengalami kecelakaan satu jam yang lalu. Pasien mengeluh nyeri pada pinggang kiri setelah tertabrak dan perut terbentur pembatas jalan. Pemeriksaan tanda vital didapatkan TD 90/80, HR 110, RR 24, suhu 36,5. Pemeriksaan fisik didapatkan nyeri flank kiri (+). Hasil CT-Scan didapatkan laserasi pada korteks ginjal dengan laserasi vena dan perdarahan lokal Apakah diagnosis yang sesuai dengan kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruptur Ginjal grade III",
+        "B": "Ruptur Ginjal grade V",
+        "C": "Ruptur Ginjal grade IV",
+        "D": "Ruptur Ginjal grade I",
+        "E": "Ruptur Ginjal grade II"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trauma Ginjal\nEtiologi\n• Trauma tumpul, penetrating trauma pada\ndaerah pinggang\nGejala Klinis\n• Hematuria dan Abdominal (flank) pain\n3B\n\nTrauma Ginjal\nDerajat Jenis Deskripsi\nI Kontusio Hematuria gross/mikroskopis\nHematoma Hematoma subcapsular\n(-) laserasi\nII Hematoma Hematoma perirenal terbatas pada daerah\nretroperitoneal\nLaserasi Laserasi < 1 cm pada korteks ginjal\n(-) kebocoran urin\nIII Laserasi Laserasi > 1 cm pada korteks ginjal\n(-) kebocoran urin\nIV Laserasi Laserasi parenkim pada korteks, medulla, dan duktus\nkolektivus\n(+) kebocoran urin\nVaskular Cedera sebagian arteri/vena utama, perdarahan lokal\nV Laserasi Ginjal hancur total\nVaskular Avulsi hillus ginjal, kerusakan total pembuluh darah ginjal",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. laserasi korteks >1 cm",
+        "B": "SALAH. ruptur hilus ginjal",
+        "C": "BENAR. Ruptur Ginjal grade IV merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kontusio",
+        "E": "SALAH. laserasi korteks <1cm"
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "SKDI 3B Seorang pria ditemukan di jalan pingsan pasca kecelakaan tunggal. Saat tiba di IGD pasien mulai perlahan sadar dan muntah-muntah. Pemeriksaan tanda vital TD 166/100 HR 101 RR 20 S 36.9. Hasil pemeriksaan CT-scan kepala non kontras sebagai berikut. Apa kemungkinan diagnosis yang paling sesuai dengan kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diffuse axonal injury",
+        "B": "Perdarahan subarakhnoid",
+        "C": "Subdural hematom",
+        "D": "Epidural hematom",
+        "E": "Kontusio serebri (UKMPPD Mei 2024)"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "SKDI 3B\nPerdarahan Intracranial\n\nSKDI 3B\nTanda Perdarahan Epidural Perdarahan Subdural\nTopis Ruang antara epidural dan\ntengkorak\nRuang antara duramater\ndan arachnoid\nPembuluh darah Arteri (a. meningea media) Vena (bridging vein)\nUsia Muda (10-30 th) >> >40 th\nInterval lucid Sering Jarang\nProgresivitas Cepat Lambat\nKronisitas (-) (+)\nKejang Jarang Sering dijumpai\nBentuk\nperdarahan\nBikonveks Bulan sabit\nEpidural vs\nSubdural\nHematoma\n\nSKDI 3B\nFraktur\nbasis cranii\n\nSKDI 3B\nDerajat GCS Penurunan Kesadaran CT-scan abnormal Defisit neurologis\nMinimal 15 - - -\nRingan 13-15 <30 menit - -\nSedang 9-12 30 menit\n24 jam + +\nBerat <8 >24 jam + +\nPrinsip Tatalaksana\nPrimary\nSurvey\nABCDE (Airway + C spine control, Breathing,\nCirculation, Disability, Environment)\nSecondary\nSurvey\nAMPLE\nMechanism of Injury\nLab : DPL, Ur/Cr, SGOT/SGPT, AGD, elektrolit, GDS\nImaging : CT scan non kontras, x ray tengkorak\nFarmakologis Cairan : Kristaloid (Target MAP 70 mmHg)\nTIK : Manitol 20% 1-2 gram/kgBB dalam ½- 1 jam\nAntikonvulsan : Fenitoin IV\nOperatif Evakuasi hematoma sesuai indikasi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diffuse axonal injury menyebabkan penurunan kesadaran berat sejak awal trauma akibat cedera akson difus tanpa fase pemulihan kesadaran sementara.",
+        "B": "SALAH. Perdarahan subarakhnoid umumnya bermanifestasi sebagai nyeri kepala mendadak sangat hebat dan tanda rangsang meningeal, bukan pola lucid interval khas ruptur arteri meningea media.",
+        "C": "SALAH. Subdural hematom disebabkan ruptur bridging vein yang cenderung bergejala progresif lebih lambat pada usia lanjut dan jarang menampilkan lucid interval.",
+        "D": "BENAR. Epidural hematom khas ditandai oleh riwayat trauma kepala yang diikuti penurunan kesadaran lalu membaik sementara (lucid interval) sebelum perburukan, disertai tanda peningkatan tekanan intrakranial seperti hipertensi.",
+        "E": "SALAH. Kontusio serebri merupakan memar fokal jaringan otak yang umumnya tidak menimbulkan pola lucid interval klasik akibat perdarahan arterial ruang epidural."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun dibawa ke IGD karena mengeluhkan nyeri pada paha bawah kanannya yang dirasakan sejak 3 minggu lalu. Keluhan nyeri yang dirasakan bersifat tumpul. Pasien juga menjadi kesulitan berjalan. Dari anamnesis diketahui 3 minggu lalu pasien ditabrak oleh mobil saat akan menyebrang tetapi pasien tidak memeriksakan diri hanya membeli obat nyeri di warung dan mengompres pada daerah pahanya. Pada pemeriksaan fisik didapatkan bengkak pada daerah femur distal dextra, eritem dan nyeri tekan. Dilakukan X-Ray sebagai berikut : Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "data/images/d_medsense_aipki1_23_p824_106.webp",
+      "opsi": {
+        "A": "Osteoartritis genu grade III",
+        "B": "Fraktur Shalter Harris grade IV",
+        "C": "Osteomielitis akut",
+        "D": "Osteomlelitis kronik",
+        "E": "Osteomlelitis subakut"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien usia dewasa dengan keluhan nyeri tumpul, bengkak, eritema, dan nyeri tekan pada femur distal kanan yang berkembang selama 3 minggu setelah riwayat trauma menunjukkan proses infeksi tulang subakut, yaitu osteomielitis subakut. Berdasarkan durasi gejala, osteomielitis diklasifikasikan sebagai akut (<2 minggu), subakut (2 minggu hingga 3 bulan), dan kronik (>3 bulan dengan sekuestrum/involukrum). Penanganan meliputi evaluasi radiologis serta pemeriksaan penanda inflamasi, kultur, pemberian antibiotik yang sesuai, dan debridemen bedah bila terdapat abses Brodie atau jaringan nekrotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteoartritis genu merupakan penyakit degeneratif kronik sendi lutut yang tidak muncul akut dalam 3 minggu pascatrauma dengan tanda inflamasi lokal seperti eritema dan nyeri tekan pada femur distal.",
+        "B": "SALAH. Fraktur Salter-Harris hanya terjadi pada lempeng epifisis (fisis) anak-anak yang masih terbuka, sedangkan pasien berusia 30 tahun.",
+        "C": "SALAH. Osteomielitis akut didefinisikan dengan durasi gejala kurang dari 2 minggu sejak onset infeksi tulang.",
+        "D": "SALAH. Osteomielitis kronik berlangsung lebih dari 3 bulan dan umumnya disertai pembentukan sekuestrum, involukrum, atau sinus drainase.",
+        "E": "BENAR. Nyeri tulang tumpul disertai tanda inflamasi lokal (bengkak, eritema, nyeri tekan) pada femur distal yang muncul 3 minggu pascatrauma tumpul sesuai dengan osteomielitis subakut (onset 2 minggu hingga 3 bulan)."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita, 62 tahun, datang dengan keluhan nyeri kepala di area dekat pelipis, seperti rasa terbakar sejak 2 minggu dan semakin memberat. Keluhan juga disertai nyeri pada rahang bawah, mudah lelah, dan pandangan menjadi kabur. Riwayat trauma, hipertensi dan DM disangkal. Riwayat keganasan dalam keluarga disangkal. Pada pemeriksaan fisik didapatkan kesadaran compos mentis, tanda-tanda vital dalam batas normal. Diagnosis yang sesuai dengan kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Neuralgia trigeminal",
+        "B": "Cluster headche",
+        "C": "Migren",
+        "D": "Te n s i o n  t y p e  h e a d a c h e",
+        "E": "Arteritis kranial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Wanita, 62 tahun → Usia ≥50 tahun\n• Nyeri kepala di area dekat pelipis, seperti rasa terbakar, 2 minggu → awitan baru\n• Nyeri pada rahang bawah, mudah lelah\n• Pandangan menjadi kabur → gangguan penglihatan (amaurosis fugax)\n\nArteritis Kranial (Giant Cell Arteritis)\n• GCA = suatu panarteritis yang terjadi terutama pada orang berusia lebih tua dan lebih\nsering mengenai cabang-cabang ekstrakranial arteri carotid\n• Gejala klinis = gejala konstitusional (demam, lelah, BB↓, malaise), sakit kepala, gangguan\npenglihatan akut (amaurosis fugax), klaudikasio rahang bawah, polimialgia reumatika\n(pada hampir 50% kasus)\n• Kriteria Diagnosis (ACR 1990)\n• Usia ≥50 tahun\n• Awitan nyeri kepala baru\n• LED ≥50 mm/jam\n• Bukti histologis arteritis nekrosis dengan inflamasi granulomatosa disertai sel giant multinuklear\n• Tat a l a ks a n aà GLUKOKORTIKOID\n• Ta n p agangguan penglihatan = Prednison 1mg/kg/hari (40-60 mg/hari), 2-4 minggu → tapering off \n• Dengan ancaman/gangguan penglihatan = Metilprednisolon IV dosis tinggi (1000mg/hari), 3 hari\n10\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. rasa nyeri tajam di daerah persarafan N. Trigeminus",
+        "B": "SALAH. nyeri kepala yang hebat, unilateral di orbita, supraorbita, temporal + gejala otonom",
+        "C": "SALAH. nyeri kepala uniteral berdenyut",
+        "D": "SALAH. Tension-type headache menimbulkan nyeri kepala bilateral terasa menekan atau mengikat dengan intensitas ringan–sedang tanpa disertai gangguan visual maupun nyeri rahang.",
+        "E": "BENAR. Arteritis kranial merupakan jawaban yang paling tepat."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan 26 tahun dengan riwayat gangguan panik sering mengalami episode kejang berulang di IGD yang gagal merespons tiga obat antiepilepsi. Pada pemantauan video-EEG selama kondisi bangun (irama alfa posterior 10 Hz utuh), pasien mengalami serangan selama 12 menit berupa gerakan kepala menggeleng kiri-kanan asinkron dengan intensitas naik-turun, tungkai mengayuh tidak teratur, mata terpejam rapat melawan saat dibuka paksa, dan tangisan terisak di akhir episode tanpa sianosis. Tidak ditemukan gelombang epileptiform maupun perlambatan selama dan sesudah serangan pada EEG, serta kadar prolaktin 15 menit pascaserangan tidak meningkat dari nilai dasar. Diagnosis paling akurat beserta pembeda utamanya dari epilepsi lobus frontal (SHE) adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epilepsi hipermotor terkait tidur (SHE); ditandai gerakan mengayuh panjang saat pasien tampak terjaga penuh pada EEG",
+        "B": "Bangkitan fungsional / psychogenic non-epileptic seizures (PNES); dibedakan melalui durasi lama yang fluktuatif, mata terpejam kuat, gerakan asinkron, dan irama alfa EEG yang utuh selama serangan",
+        "C": "Bangkitan fokal kesadaran utuh dari korteks motorik suplementer; durasi 12 menit tanpa perubahan EEG permukaan merupakan hal lazim",
+        "D": "Status epileptikus non-konvulsif dengan komponen emosional; memerlukan eskalasi benzodiazepin intravena segera",
+        "E": "Epilepsi refleks vestibulogenik; ditandai peningkatan kadar prolaktin yang baru terdeteksi setelah 2 jam pascaserangan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Standar emas untuk membedakan Psychogenic Non-Epileptic Seizures (PNES / bangkitan fungsional) dari epilepsi lobus frontal (SHE) adalah pemantauan video-EEG yang merekam episode khas pasien. Pada PNES, pasien memperlihatkan semiologi klasik berupa serangan berkepanjangan (>2–10 menit) dengan intensitas naik-turun, gerakan ekstremitas asinkron, gelengan kepala kiri-kanan, mata terpejam rapat disertai resistensi saat dibuka, serta tangisan iktal, sementara rekaman EEG mempertahankan irama dasar alfa posterior normal yang menandakan keadaan terjaga tanpa disfungsi kortikal iktal maupun pascaiktal. Pemeriksaan prolaktin serum dalam 10–20 menit pascaserangan yang tidak meningkat dari nilai basal turut memperkuat bukti non-epileptik dan mencegah pemberian benzodiazepin atau intubasi yang tidak perlu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epilepsi hipermotor terkait tidur (SHE) berlangsung singkat (<2 menit), stereotipik, muncul tiba-tiba dari fase tidur NREM dengan mata biasanya terbuka dan sangat jarang bertahan 12 menit dengan kesadaran penuh pada EEG.",
+        "B": "BENAR. Bangkitan fungsional (PNES) secara klasik berlangsung lama dengan intensitas fluktuatif, gerakan asinkron, gelengan kepala kiri-kanan, mata terpejam rapat melawan pemeriksa, tangisan iktal, tanpa peningkatan prolaktin pascaiktal, dan dikonfirmasi sebagai standar emas oleh video-EEG yang menunjukkan irama alfa posterior tetap utuh selama episode.",
+        "C": "SALAH. Meskipun kejang korteks motorik suplementer terkadang sulit terlihat pada EEG kulit kepala saat sangat singkat, irama alfa bangun yang utuh sempurna selama unresponsiveness 12 menit dengan mata terpejam kuat dan tangisan menyingkirkan bangkitan epileptik kortikal.",
+        "D": "SALAH. Tidak adanya aktivitas epileptiform maupun perlambatan pada EEG iktal selama pasien tampak tidak responsif selama 12 menit menyingkirkan status epileptikus non-konvulsif; pemberian benzodiazepin justru membahayakan karena risiko depresi napas iatrogenik.",
+        "E": "SALAH. Kadar prolaktin serum meningkat bermakna dalam 10–20 menit setelah bangkitan epileptik umum dan banyak bangkitan fokal gangguan kesadaran (bukan tertunda 2 jam), sehingga nilai normal di menit ke-15 mendukung diagnosis PNES."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 38 tahun dengan riwayat diabetes melitus tipe 2 yang sebelumnya tidak terkontrol selama 7 tahun baru saja menjalani program pengendalian gula darah intensif menggunakan kombinasi insulin basal-bolus dan metformin. Dalam 10 minggu, kadar HbA1c berhasil turun drastis dari 12,4% menjadi 7,2%. Namun, sejak 3 minggu terakhir pasien mengalami nyeri hebat seperti tersayat dan terbakar pada kedua tungkai hingga perut bagian bawah, disertai alodinia berat saat tersentuh seprai, hipotensi ortostatik, dan hiperhidrosis wajah serta tubuh bagian atas sementara kakinya kering. Kekuatan motorik 5/5 di keempat ekstremitas dan refleks patela serta Achilles masih positif (+1/+1), dengan hasil ENMG konduksi saraf besar dalam batas normal. Mekanisme dan diagnosis yang paling tepat menjelaskan kondisi akut pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Akselerasi alami polineuropati diabetik kronik akibat durasi penyakit yang sudah lama",
+        "B": "Neuropati toksik langsung akibat akumulasi metformin intraneural pada dosis terapeutik",
+        "C": "Porfiria intermiten akut yang terpicu oleh kondisi katabolik dan perubahan diet ketat",
+        "D": "Treatment-induced neuropathy of diabetes (TIND) akibat penurunan HbA1c terlalu cepat yang memicu iskemia endoneurial dan shunting mikrovaskular pada serabut saraf kecil serta otonom",
+        "E": "Mononeuritis multipleks vaskulitik yang dipresipitasi oleh reaksi hipersensitivitas insulin eksogen"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Treatment-induced neuropathy of diabetes (TIND), dahulu disebut insulin neuritis, merupakan neuropati serabut kecil (small-fiber) dan otonom akut yang dipicu oleh penurunan kadar HbA1c secara drastis (>2 poin persentase dalam 3 bulan), terlepas dari jenis agen penurun glukosa yang digunakan. Perubahan metabolik yang terlalu cepat menyebabkan pembentukan pirau arteriovena (shunting) pada epineurium dan hipoksia/iskemia endoneurial mendadak serta regenerasi serabut saraf kecil yang hipereksitabel. Kondisi ini sering disertai perburukan paralel retinopati dan nefropati diabetik, sehingga target penurunan HbA1c sebaiknya dilakukan secara bertahap dengan fokus terapi pada pengendalian nyeri neuropatik berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Polineuropati diabetik kronik klasik berkembang secara perlahan bertahun-tahun dengan dominasi gangguan sensorik serabut besar-kecil secara bertahap, bukan nyeri akut hebat disertai disautonomia mendadak dalam hitungan minggu tepat setelah koreksi glikemik drastis.",
+        "B": "SALAH. Toksisitas langsung metformin menyebabkan asidosis laktat atau defisiensi vitamin B12 kronik (mieloneuropati kolumna dorsalis), bukan badai nyeri serabut kecil akut dan disautonomia setelah perbaikan cepat HbA1c.",
+        "C": "SALAH. Porfiria intermiten akut biasanya disertai nyeri abdomen kolik berat, hiponatremia, urin berwarna kemerahan bila terkena cahaya, serta neuropati motorik proksimal dominan tanpa kaitan kausal langsung dengan laju penurunan HbA1c.",
+        "D": "BENAR. Treatment-induced neuropathy of diabetes (TIND atau insulin neuritis) dipicu oleh penurunan HbA1c yang terlalu cepat (>2% dalam 3 bulan) akibat terapi insulin atau obat antihiperglikemik intensif, menimbulkan iskemia endoneurial dan shunting arteriovena mikrovaskular yang merusak serabut saraf kecil (small fiber) serta serabut otonom secara akut.",
+        "E": "SALAH. Neuropati vaskulitik sistemik ditandai pola mononeuritis multipleks asimetris dan defisit motorik-sensorik multifokal sesuai distribusi saraf spesifik, bukan nyeri alodinia difus simetris dan disautonomia simetris pasca-koreksi HbA1c."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang laki – laki usia 18 tahun dibawa ke IGD RS post KLL. 1 jam lalu pasien mengalami kecelakaan motor ditabrak oleh truk dari belakang sehingga terlempar ke luar jalan. Saat di lokasi kejadian, pasien masih sadar, di mobil ambulans pasien mulai tampak penurunan kesadaran hingga di IGD. Pada pemeriksaan ABC clear, kesadaran GCS E3M4V3, TD: 130/85 mmHg, HR: 99x/mnt, RR: 22x/mnt, T: 36,5oC, SaO2: 97%. Dokter melakukan pemeriksaan CT scan non kontras dan didapatkan gambaran sebagai berikut. 1 jam paska tiba di IGD, kesadaran pasien menjadi GCS E2M4V2. Apakah diagnosis yang tepat pada kasus pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ICH",
+        "B": "EDH",
+        "C": "IVH",
+        "D": "SAH",
+        "E": "SDH"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penurunan kesadaran progresif pascakecelakaan lalu lintas berat dengan penurunan GCS dari E3M4V3 menjadi E2M4V2 mengindikasikan peningkatan tekanan intrakranial akibat perdarahan intrakranial, yaitu subdural hematoma (SDH). SDH terbentuk akibat robeknya bridging veins pada ruang subdural yang pada CT scan non-kontras tampak sebagai lesi hiperdens berbentuk bulan sabit (konkaf). Penanganan mencakup stabilisasi ABC, elevasi kepala 30 derajat, terapi hiperosmolar bila ada tanda herniasi, serta konsultasi bedah saraf untuk evakuasi hematom.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Intracerebral hemorrhage (ICH) terjadi di dalam parenkim otak akibat ruptur pembuluh darah intraserebral, biasanya berkaitan dengan hipertensi kronis atau trauma berat dengan defisit fokal langsung.",
+        "B": "SALAH. Epidural hematoma (EDH) umumnya berasal dari ruptur arteri meningea media dengan pola klasik lucid interval yang lebih jelas dan gambaran CT scan bikonveks (lentikuler) yang tidak melewati sutura.",
+        "C": "SALAH. Intraventricular hemorrhage (IVH) merupakan perdarahan yang mengisi sistem ventrikel otak dan jarang menjadi lesi primer tunggal tanpa perdarahan parenkim atau subaraknoid pada trauma akut.",
+        "D": "SALAH. Subarachnoid hemorrhage (SAH) ditandai gejala klasik nyeri kepala mendadak sangat hebat (thunderclap headache), kaku kuduk, dan darah mengisi sisterna basalis atau sulkus pada CT scan.",
+        "E": "BENAR. Subdural hematoma (SDH) sering terjadi akibat robekan bridging veins pascatrauma akselerasi-deselerasi hebat (terlempar dari motor) yang menyebabkan penurunan kesadaran progresif dan gambaran bulan sabit pada CT scan."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang laki-laki usia 55 tahun datang ke IGD RSUD karena rasa tidak nyaman pada perut karena tampak membesar sejak 1 minggu terakhir, pasien juga merasakan mudah lelah ketika berjalan jauh, dan sering terbangun pada malam hari karena sesak nafas. Pasien memiliki riwayat batuk lama sejak 4 tahun yang lalu dan sudah minum obat merah secara tuntas walaupun terdapat episode putus berobat. Pada pemeriksaan fisik ditemukan TD 120/80;N 90x/menit;T 36.5;Spo2 90%;RR24x/menit. Pada auskultasi didapatkan wheezing di kedua lapang paru. Apakah diagnosis dari pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cor Pulmonale Akut",
+        "B": "Cor Pulmonale Kronis",
+        "C": "Sindroma Obstruksi Pasca TB",
+        "D": "Penyakit Paru Obstruktif Kronis",
+        "E": "Acute Decompensated Heart Failure"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Cor Pulmonale Kronis). Ringkasan klinis: PULMONAL COR PULMONALE (3) HT PULMONAL (2) ;  Pembesaran RV akibat paru. ;  Akut → Peningkatan tekanan ventrikel kanan mendadak (Emboli paru/ARDS) ;  Kronik → Penyakit paru kronis, terjadi hipoksia dan peningkatan resistensi (COPD, SOPT) ;  Acute on Chronic → Bila terjadi overload paru/konstriksi (Pneumonia, aktivitas) ;  Tanda: etiologi, HF kanan ;  Terapi: diuretik, spironolakton, restriksi garam ;  P pulmonale, right axis deviation, RV hypertrophy, RV strain, right bundle branch block, and QT prolonged ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cor Pulmonale Akut kurang tepat karena Diagnosis cor pulmonale dengan etiologi akut seperti emboli paru atau gagal nafas..",
+        "B": "BENAR. Cor Pulmonale Kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Sindroma Obstruksi Pasca TB kurang tepat karena Kondisi penyebab dasar betul, hanya Gejala dan tanda yang dimunculkan lebih ke arah gagal jantung.",
+        "D": "SALAH. Penyakit Paru Obstruktif Kronis kurang tepat karena Kondisi penyebab dasar betul – akibat dari post tuberculosis – Gejala dan tanda yang dimunculkan ke arah gagal jantung..",
+        "E": "SALAH. Acute Decompensated Heart Failure kurang tepat karena Kondisi gagal jantung stabil yang mengalami perburukan kondisi..."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 31 tahun dengan riwayat myasthenia gravis generalisata stabil (terapi piridostigmin 60 mg tiga kali sehari dan prednison 10 mg/hari) hamil 36 minggu masuk ruang bersalin dengan tekanan darah 170/110 mmHg, proteinuria +3, dan nyeri kepala hebat. Dokter jaga memberikan dosis muat magnesium sulfat 4 gram intravena diikuti rumatan 1 gram/jam untuk profilaksis kejang eklamsia. Dua jam setelah infus berjalan, pasien mengalami ptosis bilateral berat, suara melemah, kesulitan menelan air liur, dan frekuensi napas menurun menjadi 10 kali/menit dengan napas paradoksal. Refleks patela menghilang. Manakah mekanisme patofisiologis yang paling tepat menjelaskan perburukan akut pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inhibisi ireversibel enzim asetilkolinesterase di celah sinaptik sehingga memicu blokade depolarisasi",
+        "B": "Inhibisi kompetitif kanal kalsium presinaps sehingga menurunkan pelepasan kuantal asetilkolin dan mengurangi sensitivitas end-plate pascasinaps",
+        "C": "Stimulasi produksi mendadak antibodi anti-AChR oleh sel plasma timus akibat stres persalinan",
+        "D": "Induksi endositosis akut dan lisis komplemen terhadap reseptor asetilkolin pascasinaps",
+        "E": "Demielinisasi akut serabut saraf motorik perifer yang menghambat konduksi saltatori aksonal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Magnesium sulfat merupakan salah satu obat yang dikontraindikasikan secara ketat atau memerlukan pengawasan ekstrem pada pasien myasthenia gravis karena dapat memicu krisis miastenik iatrogenik dalam waktu singkat. Secara patofisiologis, kadar magnesium ekstraseluler yang tinggi menghambat masuknya ion kalsium melalui kanal kalsium berpintu voltase di terminal presinaps akson motorik, sehingga menekan eksositosis vesikel asetilkolin secara drastis dan menurunkan amplitudo potensial lempeng akhir (end-plate potential). Kondisi ini memperparah defisiensi margin keamanan (safety factor) transmisi neuromuskular yang sudah sangat rapuh pada MG; bila terjadi pada preeklamsia, pemberian kalsium glukonat intravena dan dukungan napas segera diperlukan sambil mempertimbangkan alternatif antikejang yang aman seperti levetirasetam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Efek utama magnesium sulfat bukan menghambat enzim asetilkolinesterase secara ireversibel; sebaliknya, gejala pasien disebabkan oleh penurunan pelepasan asetilkolin di taut neuromuskular.",
+        "B": "BENAR. Ion magnesium (Mg2+) berkompetisi langsung dengan ion kalsium (Ca2+) di kanal kalsium berpintu voltase (VGCC) membran presinaps terminal saraf motorik sehingga menghambat fusi vesikel dan pelepasan asetilkolin, serta menurunkan sensitivitas membran pascasinaps terhadap asetilkolin.",
+        "C": "SALAH. Antibodi terhadap reseptor asetilkolin memang merupakan dasar patofisiologi MG kronik pasien, namun perburukan akut mendadak dalam hitungan jam pascainfus disebabkan oleh blokade farmakologis magnesium pada pelepasan neurotransmiter.",
+        "D": "SALAH. Magnesium sulfat tidak memicu degradasi langsung kompleks reseptor asetilkolin nikotinik pascasinaps, melainkan mengganggu proses eksositosis presinaps dan sensitivitas membran pascasinaps.",
+        "E": "SALAH. Magnesium sulfat tidak merusak selubung mielin akson motorik perifer secara akut; keluhan terjadi pada level taut neuromuskular, bukan demielinisasi akson."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Sebuah studi validasi diagnostik mengevaluasi akurasi protokol pemeriksaan HINTS dibandingkan baku emas MRI otak DWI pada 200 pasien yang datang ke IGD dengan sindrom vestibular akut (prevalensi stroke fosa posterior 25% atau 50 pasien). Dari 50 pasien yang terbukti mengalami stroke fosa posterior pada MRI, sebanyak 48 pasien terdeteksi memiliki minimal satu tanda sentral pada pemeriksaan HINTS. Sementara itu, dari 150 pasien tanpa stroke (neuritis vestibularis), sebanyak 144 pasien terklasifikasi sebagai pola perifer murni pada pemeriksaan HINTS. Berdasarkan data tersebut, nilai prediksi negatif (NPV) dan negative likelihood ratio (LR-) protokol HINTS beserta interpretasi klinisnya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NPV sebesar 92,0% dan LR- sebesar 0,25, sehingga HINTS perifer hanya sedikit menurunkan kecurigaan stroke",
+        "B": "NPV sebesar 98,6% dan LR- sebesar 0,042, sehingga hasil HINTS perifer sangat kuat untuk menyingkirkan stroke fosa posterior (rule-out) pada fase akut",
+        "C": "NPV sebesar 88,9% dan LR- sebesar 24,0, sehingga pemeriksaan ini hanya unggul untuk mengonfirmasi stroke (rule-in)",
+        "D": "NPV sebesar 96,0% dan LR- sebesar 0,10, sehingga pemeriksaan HINTS setara akurasinya dengan CT scan kepala non-kontras dini",
+        "E": "NPV sebesar 100% dan LR- sebesar 0,00, sehingga hasil HINTS perifer meniadakan seluruh kemungkinan stroke fosa posterior tanpa perlu observasi lanjut"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dalam evaluasi sindrom vestibular akut, protokol HINTS yang dilakukan oleh pemeriksa terlatih memiliki akurasi diagnostik tinggi dalam membedakan lesi sentral dan perifer. Dari 200 pasien dengan prevalensi stroke 25% (50 pasien), diperoleh TP = 48, FN = 2, TN = 144, dan FP = 6; hal ini menghasilkan sensitivitas 96%, spesifisitas 96%, serta Negative Predictive Value (NPV) sebesar 144/146 = 98,6%. Nilai Negative Likelihood Ratio (LR-) sebesar (1 - 0,96)/0,96 = 0,042 (<0,1) menunjukkan bahwa temuan HINTS pola perifer murni mampu menurunkan probabilitas pasca-uji stroke fosa posterior secara drastis dibandingkan CT scan non-kontras awal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai sensitivitas dan spesifisitas uji masing-masing adalah 48/50 = 96% dan 144/150 = 96%, namun nilai prediksi negatif (NPV) bukanlah 92,0% dan LR- bukanlah 0,25.",
+        "B": "BENAR. Dari tabel kontingensi: TP = 48, FN = 2, TN = 144, FP = 6. Nilai prediksi negatif (NPV) = TN / (TN + FN) = 144 / 146 = 98,6%. Sensitivitas = 96% dan spesifisitas = 96%, sehingga negative likelihood ratio (LR-) = (1 - 0,96) / 0,96 = 0,042 (<0,1), yang memberikan pergeseran probabilitas pasca-uji sangat besar untuk menyingkirkan stroke fosa posterior bila pemeriksaan HINTS menunjukkan pola perifer murni.",
+        "C": "SALAH. Nilai 88,9% (48/54) merupakan nilai prediksi positif (PPV), bukan nilai prediksi negatif (NPV), dan LR+ adalah 0,96/0,04 = 24, bukan LR-.",
+        "D": "SALAH. Nilai 96,0% merupakan angka spesifisitas maupun sensitivitas uji, sedangkan NPV yang dihitung dari populasi dengan prevalensi 25% ini adalah 98,6%, dan LR- bernilai 0,042 (bukan 0,10).",
+        "E": "SALAH. Meskipun hasil HINTS perifer memiliki LR- sangat rendah (0,042), uji klinis tetap memiliki angka negatif palsu kecil (2 dari 50 kasus stroke), sehingga kewaspadaan terhadap gejala baru atau faktor risiko tinggi tetap diperlukan dan tes tidak bernilai NPV 100%."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang wanita berusia 45 tahun dibawa ke IGD setelah mengalami benturan keras pada dinding dada kanan bagian lateral akibat tertabrak mobil saat menyeberang jalan. Pasien mengeluh nyeri dada hebat setiap kali menarik napas dan tampak sesak. Pemeriksaan fisik menunjukkan tekanan darah 110/70 mmHg, nadi 112 kali/menit, frekuensi napas 32 kali/menit, dan SpO2 89%. Pada inspeksi terlihat segmen dinding dada kanan bergerak masuk ke dalam saat inspirasi dan menonjol keluar saat ekspirasi, disertai krepitasi pada iga ke-4, ke-5, dan ke-6 kanan. Diagnosis yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kontusio paru",
+        "B": "Flail chest",
+        "C": "Simple pneumothorax",
+        "D": "Hemotoraks masif",
+        "E": "Tamponade jantung"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Flail chest didefinisikan sebagai fraktur segmental pada tiga atau lebih tulang iga yang berurutan sehingga segmen dinding dada terlepas dari kontinuitas rangka toraks. Kondisi ini menimbulkan pernapasan paradoksal, yaitu segmen dinding dada bergerak masuk saat inspirasi akibat tekanan negatif intratoraks dan menonjol keluar saat ekspirasi. Tata laksana awalnya berfokus pada pemberian analgesik kuat (opioid atau blok interkostal) agar ekspansi napas membaik, oksigenasi adekuat, serta pengawasan kemungkinan kontusio paru yang menyertai.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kontusio paru sering menyertai trauma tumpul dinding dada, tetapi tidak menimbulkan pergerakan dinding dada paradoksal maupun krepitasi iga segmental.",
+        "B": "BENAR. Flail chest terjadi akibat fraktur segmental pada minimal 3 tulang iga berturut-turut sehingga menimbulkan segmen dinding dada mengambang dengan pernapasan paradoksal.",
+        "C": "SALAH. Simple pneumothorax menunjukkan suara napas menurun dan perkusi hipersonor tanpa segmen iga mengambang yang bergerak terbalik saat bernapas.",
+        "D": "SALAH. Hemotoraks masif ditandai syok hemoragik dan perkusi redup pada hemitoraks yang sakit, bukan pernapasan paradoksal akibat fraktur iga segmental.",
+        "E": "SALAH. Tamponade jantung bermanifestasi sebagai Trias Beck (hipotensi, peningkatan JVP, suara jantung menjauh), bukan gerakan dada paradoksal."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang anak laki-laki usia 6 tahun dibawa ke IGD dengan keluhan kelemahan pada kaki kiri. Keluhan terjadi perlahan sejak 2 hari ini. Riwayat 1 minggu yang lalu pasien sempat demam dan diare, namun saat ini sudah turun. Kemudian kelemahan tungkai baru terjadi setelah demam mereda. Ibu tidak rutin memeriksa kondisi anak ke Puskesmas maupun posyandu. Pada pemeriksaan fisik neurologis tidak didapatkan gangguan sensoris, kekuatan motorik ekstremitas inferior 5/2, hypotonus, refleks fisiologis menurun. Apa etiologi yang mendasari penyakit diderita pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Defisiensi makronutrien",
+        "B": "Infeksi virus",
+        "C": "Infeksi bakteri",
+        "D": "Autoimun",
+        "E": "Idiopatik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Poliomielitis\nDefinisi\n• Penyakit viral sangat infeksius yang menyerang anak\nusia <5 tahun, disebabkan oleh virus polio tipe I\n(enterovirus) famili Picornaviridae\nEtiopatofisiologi\n• Virus menyebar secara fecal-oral menyerang neuron\ndi kornu anterior medulla spinalis\nManifestasi Klinis tipe paralisisManifestasi Klinis tipe paralisis\n• Kekakuan leher dan punggung, kelemahan motorik\n(LMN), arefleksia, atrofi otot\n3B\n\nPoliomielitis\nKlasifikasi\n• Poliomielitis Abortif (minor Illness) → sembuh dalam 3-10 hari\n• Poliomielitis Non-Paralitik (meningitis aseptic) → nyeri kepala, rangsang meningeal (+)\n• Poliomielitis Paralitik\n• Spinal → kelemahan motoric ekstremitas asimetris tipe LMN\n• Bulbar → disfungi respirasi\n• Bulbo-spinal → gabungan keduanya\n3B\n\nPoliomielitis\nTatalaksana\n• Medikamentosa: tidak ada\n• Suportif: antipiretik, analgetik, ventilasi mekanik/trakeostomi, rehabilitasi medik\n• Bedah: apabila terjadi displasia/kontraktur\nPencegahan\n• Vaksinasi OPV dan IPV\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada gizi buruk/kurang, kelemahan biasanya generalisata",
+        "B": "BENAR. Infeksi virus merupakan jawaban yang paling tepat.",
+        "C": "SALAH. poliomyelitis disebabkan virus bukan bakteri",
+        "D": "SALAH. poliomyelitis disebabkan infeksi virus bukan autoimun",
+        "E": "SALAH. penyebab jelas yaitu virus"
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki berusia 70 tahu n dibawa ke IGD setelah mengeluhkan nyeri perut hebat disertai lemas dan keringat dingin. Pasien memiliki Riwayat aneurisma aorta abdomen namun menolak Tindakan operasi. Riwayat trauma disangkal. Pasien tampak gelisah dengan TD 86/52 mmHg, nadi 132 kali/menit, RR 30 kali/menit, CRT 5 detik, dan kulit dingin. Tidak tampak perdarahan eksternal yang bermakna. Setelah airway dan breathing dinilai adekuat, dokter mencurigai adanya perdarahan intraperitoneal sebagai penyebab syok. Rumah sakit memiliki fasilitas u ltrasonografi di ruang resusitasi. Pemeriksaan penunjang yang paling tepat untuk membantu identifikasi sumber perdarahan pada kondisi tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Foto polos abdomen",
+        "B": "CT-scan abdomen kontras",
+        "C": "Echocardiography bedside",
+        "D": "USG eFAST",
+        "E": "Kolonoskopi darurat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada pasien suspek ruptur aneurisma aorta abdominalis dengan hemodinamik tidak stabil (syok), pemeriksaan penunjang bedside cepat (USG abdomen/FAST) dilakukan tanpa memindahkan pasien untuk konfirmasi cepat sebelum operasi darurat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Foto polos abdomen kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. CT-scan abdomen kontras kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Echocardiography bedside kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "BENAR. USG eFAST merupakan pilihan yang paling tepat. Pada pasien suspek ruptur aneurisma aorta abdominalis dengan hemodinamik tidak stabil (syok), pemeriksaan penunjang bedside cepat (USG abdomen/FAST) dilakukan tanpa memindahkan pasien untuk konfirmasi cepat sebelum operasi darurat.",
+        "E": "SALAH. Kolonoskopi darurat kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dibawa ke IGD oleh keluarganya karena sesak napas sejak 30 menit yang lalu. Saat tiba di IGD, pasien dalam kondisi penurunan kesadaran. Dokter kemudian mencoba membangunkan pasien. Ketika bangun dan dilakukan pemeriksaan, pasien tampak bingung dan gelisah. Pemeriksaan tanda vital TD 100/80 mmHg, Nadi 84 x/menit, RR 16 x/menit, dan suhu 36oC. Pemeriksaan neurologi tidak didapatkan adanya lateralisasi. Apa diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hypertensive Encephalopathy",
+        "B": "Hepatopaty Encephalopathy",
+        "C": "Hypoxic Encephalopathy WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "D": "Uremic Encephalopathy",
+        "E": "Lock in Syndrome"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien datang dengan sesak napas akut selama 30 menit yang berlanjut menjadi penurunan kesadaran dan agitasi/kebingungan tanpa defisit neurologis fokal (lateralisasi negatif). Gangguan ventilasi atau oksigenasi akut menyebabkan hipoksemia dan disfungsi serebral difus yang dikenal sebagai ensefalopati hipoksik. Tatalaksana utamanya adalah membebaskan jalan napas, memberikan suplementasi oksigen adekuat, serta mengatasi penyebab dasar sesak napas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ensefalopati hipertensif ditandai peningkatan tekanan darah yang sangat tinggi (krisis hipertensi) disertai edema papil atau defisit neurologis, sedangkan tekanan darah pasien ini normal (100/80 mmHg).",
+        "B": "SALAH. Ensefalopati hepatikum berkaitan dengan riwayat penyakit hati kronis atau gagal hati disertai ikterus, asites, atau asteriksis, yang tidak ditemukan pada kasus ini.",
+        "C": "BENAR. Sesak napas akut yang diikuti penurunan kesadaran serta kondisi bingung dan gelisah tanpa tanda lateralisasi maupun kelainan hipertensi/organ lain menunjukkan gangguan perfusi oksigen ke otak berupa hypoxic encephalopathy.",
+        "D": "SALAH. Ensefalopati uremikum terjadi pada pasien gagal ginjal berat dengan penumpukan toksin uremik, bukan akibat sesak napas akut dalam 30 menit.",
+        "E": "SALAH. Locked-in syndrome ditandai oleh tetraplegia dan paralisis bulbar dengan kesadaran tetap utuh (komunikasi melalui gerakan mata vertikal) akibat lesi pons ventral, bukan pasien bingung dan gelisah setelah sesak napas."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun dibawa ke poliklinik saraf karena penglihatan ganda dan berjalan sempoyongan sejak 4 hari lalu. Dua minggu sebelumnya ia sempat mengalami infeksi saluran napas atas ringan. Pada pemeriksaan neurologis, kesadaran kompos mentis (GCS 15), ditemukan oftalmoplegia eksternal bilateral hampir total pada semua arah lirikan, pupil isokor berdiameter 3 mm dengan refleks cahaya langsung dan tidak langsung normal, kekuatan motorik keempat ekstremitas 5/5, namun terdapat dismetria pada uji jari-hidung, langkah ataksik lebar, dan hilangnya seluruh refleks tendon dalam. Refleks patologis Babinski negatif bilateral. MRI otak dengan kontras tidak menunjukkan lesi iskemik maupun hiperintensitas pada batang otak, sedangkan analisis cairan serebrospinal pada hari ke-9 menunjukkan hitung sel 2/µL dan kadar protein 118 mg/dL. Diagnosis yang paling tepat untuk kasus ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Botulisme pangan akibat toksin Clostridium botulinum tipe A",
+        "B": "Ensefalitis batang otak Bickerstaff akibat sawar darah-otak terganggu",
+        "C": "Sindrom Miller Fisher yang dimediasi antibodi anti-GQ1b",
+        "D": "Trombosis arteri basilaris dengan iskemia pontomesensefalik akut",
+        "E": "Polineuropati pascadifteri akibat eksotoksin Corynebacterium diphtheriae"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trias klinis berupa oftalmoplegia eksternal bilateral, ataksia serebelar/sensorik, dan arefleksia tanpa penurunan kesadaran maupun tanda piramidalis merupakan manifestasi klasik sindrom Miller Fisher (SMF), suatu varian sindrom Guillain-Barre. Sekitar 85–90% pasien SMF memiliki antibodi IgG anti-GQ1b yang berikatan tinggi pada saraf okulomotor (CN III, IV, VI) dan neuron Ia spindel otot karena tingginya ekspresi gangliosida GQ1b di lokasi tersebut. Pencitraan MRI otak yang normal dan disosiasi sitoalbumin pada cairan serebrospinal menyingkirkan ensefalitis batang otak Bickerstaff maupun stroke batang otak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Botulisme klasik memang menyebabkan paralisis bulbar dan oftalmoplegia tanpa demam, tetapi hampir selalu disertai dilatasi pupil non-reaktif, mulut kering berat, konstipasi akibat blokade asetilkolin presinaps, serta tidak menimbulkan ataksia gait dan disosiasi sitoalbumin LCS.",
+        "B": "SALAH. Ensefalitis batang otak Bickerstaff juga berhubungan dengan antibodi anti-GQ1b dan menimbulkan oftalmoplegia serta ataksia, namun syarat diagnostik esensialnya adalah adanya gangguan kesadaran (somnolen hingga koma) atau hiperefleksia/tanda Babinski akibat lesi parenkim batang otak.",
+        "C": "BENAR. Sindrom Miller Fisher ditandai trias klasik oftalmoplegia eksternal, ataksia, dan arefleksia akibat ikatan antibodi IgG anti-GQ1b pada nodus Ranvier saraf kranial III, IV, VI serta neuron proprioseptif spindel otot, dengan kesadaran tetap kompos mentis tanpa tanda traktus piramidalis.",
+        "D": "SALAH. Trombosis arteri basilaris memberikan defisit fokal batang otak yang mendadak disertai gangguan kesadaran, disartria berat, dan tanda lesi upper motor neuron (hiperrefleksia atau Babinski positif), bukan arefleksia progresif subakut dengan MRI otak normal.",
+        "E": "SALAH. Polineuropati difteri muncul 2–8 minggu setelah faringitis eksudatif yang khas dengan pseudomembran abu-abu melekat dan sering diawali paralisis palatum mole sebelum keterlibatan akomodasi mata serta polineuropati sensorimotor generalisata."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Anak perempuan usia 7 tahun, datang dibawa ibunya ke IGD karena sesak napas. Terdapat Riwayat demam tinggi sejak 5 hari yang lalu, kemudian muncul batuk disertai dahak dan napas tampak cepat. Riwayat tersedak maupun alergi disangkal. Riwayat kontak dengan penderita TB disangkal. Pada pemeriksaan fisik : nadi 130x/menit, RR 40x/menit, suhu 38.3 C, SpO2 94%, napas cuping hidung (-), sianosis (-), retraksi subcostal (+), suara napas terdengar vesikuler (+/+), ronkhi basah halus (+/+). Pemeriksaan xray dada tampak seprti pada gambar. Apakah diagnosis yang sesuai dengan kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiolitis",
+        "B": "Bronkitis kronis",
+        "C": "Pneumonia",
+        "D": "Tuberkulosis paru",
+        "E": "Asma bronkial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Pneumonia). Ringkasan klinis: Pneumonia adalah infeksi akut parenkim paru yang meliputi alveolus dan jaringan interstitial. World Health Organization (WHO) mendefinisikan pneumonia hanya berdasarkan penemuan klinik yang didapat pada pemeriksaan inspeksi dan frekuensi pernapasan Sumber : Pedoman Pelayanan Medik IDAI, 2011 PNEUMONIA 4 ETIOLOGI ;  S. pneumoniae (tersering) ;  Respiratory Syncytial Virus (RSV) tersering pada anak <3 tahun ;  Adenovirus ;  Parainfluenza virus dan influenza virus. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiolitis kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Bronkitis kronis kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Pneumonia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tuberkulosis paru kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Asma bronkial kurang tepat karena Tidak tepat."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang laki - laki, usia 35 tahun dibawa ke IGD RS tidak sadarkan diri sejak 1 hari SMRS. Keluhan diawali demam dan nyeri kepala sejak 3 minggu yang lalu. Keluhan disertai mual dan muntah. TD 130/80, Nadi 80x/menit, RR 20x/menit, suhu 38 C. Didapatkan kaku kuduk (+), Brudzinski I (+), II (+), kernig dan laseque (+). Dilakukan pungsi lumbal dan didapatkan LCS xanthocrome, premielosit dominasi limfosit, protein meningkat, glukosa menurun Apakah kemungkinan diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningitis bakterialis",
+        "B": "Meningitis viral",
+        "C": "Meningitis fungal",
+        "D": "Meningitis aseptic",
+        "E": "Meningitis TB"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Meningitis tuberkulosis (TB) berkembang secara subakut hingga kronik (berminggu-minggu) dengan gejala demam, nyeri kepala, mual muntah, penurunan kesadaran, dan tanda rangsang meningeal positif. Analisis LCS pada meningitis TB menunjukkan cairan berwarna kekuningan (xanthokrom) atau jernih, pleositosis dominan limfosit (mononuklear), peningkatan protein yang bermakna, dan penurunan kadar glukosa (hipoglikorakia). Tatalaksana utama adalah pemberian Obat Anti Tuberkulosis (OAT) selama 9–12 bulan yang dikombinasikan dengan kortikosteroid (deksametason) untuk menurunkan inflamasi meningeal dan risiko sekuele neurologis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningitis bakterialis memiliki onset akut dengan LCS keruh/purulen dan dominasi sel polimorfonuklear (neutrofil).",
+        "B": "SALAH. Meningitis viral umumnya menunjukkan LCS jernih dengan kadar glukosa normal dan peningkatan protein yang ringan.",
+        "C": "SALAH. Meningitis fungal terutama mengenai pasien imunokompromais berat dengan identifikasi khas jamur berkapsul pada pewarnaan tinta India.",
+        "D": "SALAH. Meningitis aseptik umumnya merujuk pada meningitis viral dengan profil glukosa LCS yang normal dan jarang berwarna xanthokrom.",
+        "E": "BENAR. Onset subakut-kronik disertai tanda rangsang meningeal dan temuan LCS xanthokrom dengan dominasi limfosit, protein meningkat, dan glukosa menurun khas untuk meningitis tuberkulosis."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang anak perempuan berusia 7 tahun dibawa ibunya ke IGD dengan keluhan muncul bintik-bintik merah di kulit lengan dan tungkai serta mimisan sejak 1 hari yang lalu. Dua minggu sebelumnya anak mengalami demam dan batuk pilek yang sembuh sendiri. Pada pemeriksaan fisik didapatkan anak tampak aktif, TD 100/65 mmHg, N 98 x/menit, RR 22 x/menit, suhu 36,8°C, terdapat petekie dan ekimosis multipel pada ekstremitas serta perdarahan gusi ringan, tanpa limfadenopati ataupun hepatosplenomegali. Pemeriksaan laboratorium menunjukkan Hb 12,1 g/dL, leukosit 7.800/µL dengan hitung jenis normal, trombosit 14.000/µL, PT 12 detik, dan aPTT 29 detik. Apakah diagnosis yang paling tepat pada pasien anak ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Demam berdarah dengue",
+        "B": "Purpura Henoch-Schönlein",
+        "C": "Leukemia limfoblastik akut",
+        "D": "Purpura trombositopenik imun (ITP)",
+        "E": "Penyakit von Willebrand"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Purpura trombositopenik imun (ITP) akut pada anak sering muncul 1-4 minggu setelah infeksi saluran pernapasan atas oleh virus akibat destruksi trombosit oleh autoantibodi. Ciri utamanya adalah perdarahan mukokutan (petekie, ekimosis, epistaksis) pada anak yang tampak sehat dengan trombositopenia terisolasi sementara kadar Hb, leukosit, PT, dan aPTT tetap normal serta tidak ada organomegali.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Demam berdarah dengue ditandai oleh demam akut, tanda kebocoran plasma (hemokonsentrasi, efusi pleura/asites), dan umumnya disertai leukopenia.",
+        "B": "SALAH. Purpura Henoch-Schönlein berupa purpura teraba (palpable purpura) di bokong dan tungkai disertai artralgia atau nyeri abdomen dengan jumlah trombosit normal.",
+        "C": "SALAH. Leukemia limfoblastik akut disertai kelainan pada seri eritrosit/leukosit, nyeri tulang, demam persisten, dan organomegali atau limfadenopati.",
+        "D": "BENAR. Trombositopenia berat terisolasi dengan Hb, leukosit, serta waktu koagulasi (PT/aPTT) normal pada anak sehat pasca infeksi virus merupakan gambaran klasik ITP akut.",
+        "E": "SALAH. Penyakit von Willebrand umumnya memiliki jumlah trombosit normal dan pemanjangan aPTT ringan."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun dengan HIV (CD4 58 sel/µL) yang baru memulai terapi antiretroviral (ART) sejak 4 minggu lalu datang dengan hemiparesis sinistra dan hemianopsia homonim kiri yang memburuk subakut tanpa demam. MRI T2/FLAIR memperlihatkan lesi hiperintens asimetris di substansia alba parieto-oksipital kanan yang melibatkan serat-U subkortikal tanpa efek massa, disertai penyangatan kontras pungtata samar di tepi lesi. Pemeriksaan PCR DNA virus JC pada LCS positif. Manajemen etiologis paling tepat saat ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan ART sementara karena fenomena IRIS, lalu memberikan infus sidofovir sebagai antivirus spesifik virus JC",
+        "B": "Melanjutkan terapi ART secara optimal tanpa interupsi karena pemulihan imun seluler merupakan satu-satunya terapi efektif PML, dengan pemantauan ketat gejala IRIS berat",
+        "C": "Mengganti regimen ART saat ini dengan terapi gansiklovir IV dan interferon alfa intratekal selama 4 minggu",
+        "D": "Menunda ART selama 3 bulan sambil memberikan kombinasi meflokuin dan mirtazapin oral dosis penuh",
+        "E": "Melakukan radioterapi otak seluruhnya (WBRT) dan memberikan siklofosfamid IV untuk menekan proliferasi lesi substansia alba"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Progressive Multifocal Leukoencephalopathy (PML) disebabkan oleh reaktivasi virus JC pada pasien imunosupresi berat (seperti HIV dengan CD4 <100–200 sel/µL) yang melisiskan sel oligodendrosit penghasil mielin. Temuan MRI klasiknya berupa lesi hiperintens T2/FLAIR substansia alba subkortikal asimetris yang meluas hingga serat-U (U-fibers) dengan tepi tajam ke arah korteks, tanpa efek massa dan umumnya tanpa penyangatan kontras—namun penyangatan tepi pungtata/linear dapat muncul sebagai tanda dini pemulihan imun (PML-IRIS) setelah ART dimulai. Hingga saat ini tidak ada agen antivirus spesifik (termasuk sidofovir, meflokuin, atau sitarabin) yang terbukti efektif pada uji klinis manusia. Oleh karena itu, melanjutkan dan mengoptimalkan ART untuk memulihkan imunitas sel T merupakan satu-satunya terapi yang memperpanjang kesintasan; kortikosteroid hanya diberikan secara selektif bila PML-IRIS menimbulkan pembengkakan otak berat atau ancaman herniasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan ART justru membiarkan imunosupresi berlanjut sehingga replikasi virus JC tidak terkendali dan mempercepat kematian; sidofovir dalam uji klinis terbukti tidak memperbaiki kesintasan PML.",
+        "B": "BENAR. Lesi substansia alba asimetris yang melibatkan serat-U subkortikal tanpa efek massa dengan PCR virus JC positif menandakan PML; melanjutkan dan mengoptimalkan terapi ART merupakan satu-satunya intervensi yang terbukti meningkatkan kelangsungan hidup, sedangkan steroid hanya ditambahkan bila muncul edema berat/efek massa akibat PML-IRIS yang mengancam jiwa.",
+        "C": "SALAH. Gansiklovir dan interferon alfa tidak efektif mengeradikasi poliomavirus JC di oligodendrosit.",
+        "D": "SALAH. Baik meflokuin maupun mirtazapin tidak menunjukkan efikasi konklusif dalam uji klinis acak untuk PML, sedangkan menunda ART hanya memperburuk prognosis penyakit ini.",
+        "E": "SALAH. Radioterapi seluruh otak tidak memiliki peran terapeutik terhadap infeksi virus JC dan justru menyebabkan neurotoksisitas serta nekrosis jaringan otak tambahan."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 71 tahun dibawa keluarganya ke IGD karena sering tampak mengantuk, bingung, dan mengeluh nyeri kepala yang memberat disertai kelemahan lengan kiri sejak 1 minggu terakhir. Keluarga bercerita pasien sempat terpeleset dan kepalanya terbentur lantai kamar mandi sekitar 3 minggu lalu, tetapi saat itu pasien sadar penuh dan hanya memar ringan. Pada pemeriksaan fisik, kesadaran somnolen, TD 135/80 mmHg, nadi 76 kali/menit, suhu 36,6°C, kekuatan motorik ekstremitas kiri 3/3. CT scan kepala non-kontras menunjukkan lesi hipodens ekstraaksial berbentuk bulan sabit di konveksitas hemisfer kanan disertai pergeseran garis tengah ke kiri. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hematoma subdural kronik",
+        "B": "Perdarahan subaraknoid traumatik",
+        "C": "Perdarahan intraserebral hipertensif",
+        "D": "Abses serebri multipel",
+        "E": "Hematoma epidural akut"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Hematoma subdural kronik sering dijumpai pada pasien usia lanjut karena atrofi otak menyebabkan peregangan bridging veins sehingga mudah robek bahkan oleh trauma kepala ringan yang sering terlupakan. Akumulasi darah vena berjalan lambat dan mengalami likuefaksi sehingga gejala seperti nyeri kepala progresif, somnolen, atau hemiparesis baru muncul berminggu-minggu kemudian. Pada CT scan kepala non-kontras, kelainan ini tampak sebagai lesi hipodens ekstraaksial berbentuk bulan sabit (crescent-shaped) di sepanjang konveksitas hemisfer yang dapat melewati garis sutura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hematoma subdural kronik khas terjadi pada lansia beberapa minggu pascatrauma kepala ringan akibat robeknya bridging veins, dengan gambaran CT scan berupa lesi hipodens berbentuk bulan sabit (crescentic) yang dapat melewati sutura.",
+        "B": "SALAH. Perdarahan subaraknoid tampak sebagai lesi hiperdens mengisi sisterna basalis dan sulkus serebri dengan awitan nyeri kepala sangat mendadak (thunderclap headache).",
+        "C": "SALAH. Perdarahan intraserebral tampak sebagai lesi hiperdens bulat atau ireguler di dalam parenkim otak (misalnya ganglia basalis atau talamus), bukan di ruang ekstraaksial berbentuk bulan sabit.",
+        "D": "SALAH. Abses serebri memberikan gambaran massa parenkim berdinding tipis dengan penyengatan cincin (ring-enhancing lesion) dan edema perifokal, disertai riwayat fokus infeksi.",
+        "E": "SALAH. Hematoma epidural memberikan gambaran lesi hiperdens berbentuk bikonveks (lentikuler) yang tidak melewati garis sutura dan terjadi secara akut setelah trauma."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang perempuan berusia 35 tahun, dibawa ke IGD setelah ditemukan tidak sadar di tempat hiburan malam. Pasien awalnya sedang berpesta dengan teman temannya dan sempat minum obat nyeri untuk mengurangi nyeri di dadanya. Sebelumnya pasien ditinggal menikah oleh kekasih dan merasakan nyeri dada sehingga sering minum obat pereda nyeri berupa tramadol >3x sehari. Pasien sempat muntah 1 kali di IGD. Pemeriksaan fisik didapat kesadaran somnolen GCS E3M43V3, TD 90/60 mmHg, napas satu-satu, RR 10 x/menit, SpO2 89%, pupil pinpoint bilateral. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intoksikasi opioid",
+        "B": "Intoksikasi amfetamin",
+        "C": "Intoksikasi alkohol",
+        "D": "Withdrawal opioid",
+        "E": "Intoksikasi halusinogen"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami penurunan kesadaran, frekuensi napas melambat hingga 10 kali/menit dengan desaturasi, serta pupil pinpoint bilateral setelah konsumsi tramadol berlebih. Tramadol bekerja sebagai agonis reseptor mu-opioid sehingga overdosisnya menghasilkan trias intoksikasi opioid berupa depresi sistem saraf pusat, depresi napas, dan miosis. Tatalaksana emergensi meliputi stabilisasi jalan napas, oksigenasi, dan pemberian antidotum nalokson intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Riwayat konsumsi tramadol dosis berlebih yang disertai trias depresi kesadaran, bradipnea (RR 10 x/menit), dan pupil pinpoint bilateral merupakan gambaran klasik intoksikasi opioid.",
+        "B": "SALAH. Intoksikasi amfetamin menimbulkan gejala simpatomimetik berupa agitasi, takikardia, hipertensi, takipnea, dan midriasis pupil.",
+        "C": "SALAH. Intoksikasi alkohol menyebabkan ataksia, bicara pelo, dan penurunan kesadaran tanpa temuan pupil pinpoint simetris seperti pada opioid.",
+        "D": "SALAH. Sindrom putus opioid (withdrawal) ditandai hiperaktivitas otonom berupa midriasis, lakrimasi, rinorea, diare, piloereksi, dan agitasi.",
+        "E": "SALAH. Intoksikasi halusinogen umumnya memicu distorsi persepsi, takikardia, dan dilatasi pupil, bukan depresi pernapasan berat dengan miosis."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 60 tahun datang ke IGD RS karena penurunan kesadaran tiba-tiba. Sebelumnya, pasien sempat mengeluhkan nyeri kepala hebat disertai dengan kelemahan tangan dan kaki kiri. Pasien juga muntah menyemprot sebanyak 1 kali. Pada pemeriksaan tanda vital didapatkan tekanan darah 200/120 mmHg, HR 90x/menit, RR 20x/menit, dan suhu 36,7. Pada pemeriksaan neurologis didapatkan kaku kuduk (+) dengan hemiparese sinistra. Pemeriksaan CT scan menunjukan hasil seperti pada gambar. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perdarahan subdural",
+        "B": "Perdarahan intraserebral",
+        "C": "Perdarahan subarachnoid",
+        "D": "Perdarahan epidural",
+        "E": "Perdarahan arachnoid"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Perdarahan subarachnoid). Ringkasan klinis: K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  Stroke adalah defisit neurologis fokal (atau global) yang terjadi mendadak, berlangsung lebih dari 24 jam dan disebabkan oleh faktor vaskuler ;  Stroke hemoragik dapat disebabkan oleh adanya perdarahan intraserebral (ICH) atau perdarahan subaraknoid (SAH) K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan subdural kurang tepat karena Pecahnya bridging vein. CT scan ditemukan lesi hiperdens berbentuk bulan sabit, cekung, bikonkaf.",
+        "B": "SALAH. Perdarahan intraserebral kurang tepat karena Adanya perdarahan pada parenkim otak yang ditandai dengan adanya temuan area hiperdens intraserebral / intraventricular pada CT Scan.",
+        "C": "BENAR. Perdarahan subarachnoid merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Perdarahan epidural kurang tepat karena Pecahnya arteri meningea media. CT scan tampak lesi hiperdens berbentuk bikonveks atau lentikular.",
+        "E": "SALAH. Perdarahan arachnoid kurang tepat karena Kurang tepat."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 55 tahun datang ke IGD RS dengan penurunan kesadaran sejak 1 jam SMRS. Pasien sebelumnya sempat mengeluh sesak dan demam. Diketahui pasien merupakan penderita DM tipe 2 dan tidak rutin pengobatan. Dari pemeriksaan fisik pasien GCS E2V3M4, TD 90/70, HR 120, RR 28, T 38,2. Nafas bau buah (+). Dari hasil laboratorium didapatkan GDS 400, keton plasma (+), osmolaritas plasma 250. Dari hasil pemeriksaan AGD pH 7,1 HCO3 13, PCO2 40. Apakah diagnosis pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "KAD sedang",
+        "B": "KAD ringan",
+        "C": "KAD berat",
+        "D": "HHS ringan",
+        "E": "Mixed KAD HHS"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien menderita ketoasidosis diabetikum (KAD) derajat sedang berdasarkan riwayat DM tipe 2 putus obat, napas berbau aseton, GDS 400 mg/dL, keton plasma positif, pH 7,1, bikarbonat 13 mEq/L, dan kesadaran somnolen. Defisiensi insulin absolut/relatif disertai peningkatan hormon kontra-regulator memicu lipolisis dan ketogenesis hepatik berlebih sehingga menimbulkan asidosis metabolik dengan celah anion lebar. Tatalaksana kegawatdaruratan meliputi rehidrasi cairan intravena, pemberian insulin intravena kontinu, serta pemantauan ketat dan koreksi kalium maupun elektrolit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien memenuhi kriteria ketoasidosis diabetikum (KAD) derajat sedang dengan GDS >250 mg/dL, keton plasma positif, pH arteri 7,1 (rentang sedang 7,00-7,24), bikarbonat 13 mEq/L (rentang sedang 10-15 mEq/L), dan penurunan kesadaran somnolen.",
+        "B": "SALAH. KAD derajat ringan ditandai oleh pH arteri 7,25-7,30, kadar bikarbonat 15-18 mEq/L, dan status kesadaran pasien yang masih compos mentis (alert).",
+        "C": "SALAH. KAD derajat berat ditegakkan apabila pH arteri <7,00, kadar bikarbonat <10 mEq/L, dan kesadaran berada pada kondisi stupor atau koma.",
+        "D": "SALAH. Status hiperglikemia hiperosmolar (HHS) ditandai oleh hiperglikemia berat (>600 mg/dL) dan osmolalitas plasma >320 mOsm/kg tanpa adanya ketonemia atau asidosis metabolik bermakna.",
+        "E": "SALAH. Kondisi campuran KAD-HHS memerlukan pemenuhan kriteria hiperosmolalitas (>320 mOsm/kg) dan hiperglikemia berat (>600 mg/dL) di samping ketoasidosis, sedangkan osmolalitas pasien ini masih 250 mOsm/kg."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Laki-laki berusia 35 tahun dibawa ke IGD oleh keluarganya karena sesak napas sejak 30 menit yang lalu. Saat tiba di IGD, pasien dalam kondisi penurunan kesadaran. Dokter kemudian mencoba membangunkan pasien. Ketika bangun dan dilakukan pemeriksaan, pasien tampak bingung dan gelisah. Pemeriksaan tanda vital tekanan darah 100/80 mmHg, HR 84x/menit, RR 16x/menit, dan suhu 36 C. Pemeriksaan neurologi tidak didapatkan adanya lateralisasi. Apa diagnosis pasien tersebut? (AIPKI, 2020)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hypoxic Encephalopathy",
+        "B": "Hypertensive Encephalopathy",
+        "C": "Hepatopaty Encephalopathy",
+        "D": "Lock in Syndrome",
+        "E": "Uremic Encephalopathy"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Hypoxic Encephalopathy). Ringkasan klinis: ENSEFALOPATI 3B ;  Ensefalopati merupakan istilah yang digunakan untuk menggambarkan kelainan fungsi otak → biasanya bermanifestasi sebagai gangguan atensi berupa agitasi, hiperalert, hingga koma ;  Ensefalopati memiliki karakteristik: ;  Akut hingga subakut (jam hingga hari) ;  Adanya gejala nyata fluktuasi kesadaran ;  Sering ada halusinasi dan delusi ;  Perubahan tingkat aktivitas motorik ;  Jenis ensefalopati seringkali dibagi berdasarkan penyebab Ensefalopati. [serial 101262]. 2013. [cited] 3 Desember 2014.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hypoxic Encephalopathy merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Hypertensive Encephalopathy kurang tepat karena Ensefalopati akibat tekanan darah tinggi yangkronis.",
+        "C": "SALAH. Hepatopaty Encephalopathy kurang tepat karena Ensefalopati akibat kelainan fungsi hati.",
+        "D": "SALAH. Lock in Syndrome kurang tepat karena Kelainan neurologis langka terjadi kelumpuhan total semua otot sadar kecuali otot yang mengontrol gerakan mata..",
+        "E": "SALAH. Uremic Encephalopathy kurang tepat karena Ensefalopati akibat gangguan fungsi ginjal."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn. K usia 50 tahun, datang ke IGD Rumah Sakit dengan keluhan penurunan kesadaran sejak 2 jam yang lalu. Sebelumnya, pasien hanya mengatakan kepada keluarga bahwa ingin tidur, namun saat dibangunkan tidak dapat bangun. Pasien memiliki riwayat hipertensi tidak terkontrol. Pada pemeriksaan tanda-tanda vital ditemukan TD 200/100 mmHg, HR 90x/m, RR 18 x/m, suhu 37 C. Pada pemeriksaan neurologis ditemukan kesan hemiparese sinistra, refleks fisiologis meningkat, refleks patologis (+). Kemungkinan diagnosis pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stroke iskemik tipe trombus",
+        "B": "Perdarahan subarachnoid",
+        "C": "Stroke iskemik tipe emboli",
+        "D": "Stroke hemoragik",
+        "E": "Hemiparese sinistra"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Penurunan kesadaran yang terjadi mendadak hingga pasien tidak dapat dibangunkan disertai tekanan darah 200/100 mmHg pada penderita hipertensi kronis yang tidak terkontrol merupakan gambaran khas perdarahan intraserebral. Efek massa akibat hematoma intraserebral dan peningkatan tekanan intrakranial memicu penurunan kesadaran cepat yang disertai tanda lesi neuron motorik atas berupa hemiparesis sinistra, peningkatan refleks fisiologis, dan refleks patologis positif. Diagnosis klinis yang paling tepat pada kasus ini adalah stroke hemoragik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Stroke iskemik tipe trombus umumnya berkembang bertahap saat istirahat dengan kesadaran yang relatif masih terjaga pada awal awitan.",
+        "B": "SALAH. Perdarahan subaraknoid umumnya diawali nyeri kepala hebat mendadak dan tanda rangsang meningeal yang lebih menonjol dibanding defisit motorik fokal pada fase awal.",
+        "C": "SALAH. Stroke iskemik tipe emboli lebih sering berkaitan dengan sumber emboli jantung seperti fibrilasi atrium dan jarang menimbulkan penurunan kesadaran awal yang cepat kecuali terjadi oklusi arteri besar.",
+        "D": "BENAR. Penurunan kesadaran mendadak disertai riwayat hipertensi tidak terkontrol dengan tekanan darah sangat tinggi (200/100 mmHg) dan defisit neurologis fokal mengarah pada stroke hemoragik intraserebral.",
+        "E": "SALAH. Hemiparese sinistra hanya merupakan manifestasi klinis defisit motorik fokal, bukan diagnosis etiologi penyakit yang mendasarinya."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita berusia 35 tahun di bangsal rumah sakit dilaporkan mengalami penurunan kesadaran. Terdapat petekie dan purpura di hampir seluruh tubuh. Pasien sebelumnya dirawat dengan diagnosis Dengue Shock Syndrome. Pada pemeriksaan fisik didapatkan tekanan darah 80/60 mmHg, denyut jantung 115 kali per menit, laju pernapasan 28 kali per menit, dan suhu 38,5°C. Hasil pemeriksaan laboratorium menunjukkan Hb 7,4 g/dL, leukosit 8800/µL, trombosit 113000/µL, hematokrit 28%, PT dan aPTT meningkat, fibrinogen menurun, dan D-dimer meningkat. Apa diagnosis yang sesuai untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Disseminated Intravascular Coagulation",
+        "B": "Idiopathic Thrombocytopenic Purpura → hanya trombositopenia",
+        "C": "Von Willebrand Disease → PT normal",
+        "D": "Defisiensi Vitamin K → aPTT dapat normal",
+        "E": "Hemofilia A → PT normal SKDI 2 Diagnosis: Disseminated Intravascular Coagulation"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Komplikasi syok dengue berupa perdarahan luas, penurunan kesadaran, trombositopenia, pemanjangan PT/aPTT, penurunan fibrinogen, dan lonjakan D-dimer menegakkan diagnosis DIC. Kondisi ini terjadi karena aktivasi kaskade koagulasi intravaskular secara menyeluruh yang memicu mikrotrombosis, konsumsi faktor pembekuan, dan perdarahan berat. Prinsip terapi adalah stabilisasi hemodinamik, mengatasi pencetus utama, serta substitusi faktor koagulasi dan trombosit bila perdarahan aktif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Konsumsi faktor koagulasi dan trombosit disertai fibrinolisis sekunder (PT/aPTT memanjang, fibrinogen turun, D-dimer naik) merupakan profil diagnostik DIC.",
+        "B": "SALAH. Idiopathic thrombocytopenic purpura tidak mengubah nilai PT, aPTT, fibrinogen, maupun D-dimer.",
+        "C": "SALAH. Penyakit von Willebrand tidak menimbulkan konsumsi fibrinogen maupun peningkatan D-dimer sistemik.",
+        "D": "SALAH. Defisiensi vitamin K tidak menurunkan kadar fibrinogen dan tidak meningkatkan produk degradasi fibrin (D-dimer).",
+        "E": "SALAH. Hemofilia A menunjukkan aPTT memanjang dengan PT, kadar fibrinogen, jumlah trombosit, dan D-dimer normal."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Seorang pria usia 23 tahun diantar ke IGD karena keluhan sesak. Keluhan sesak dirasakan sejak 2 hari yang lalu. Dari anamnesis pasien mengeluhkan batuk berdahak sejak 1 bulan, berat badan menurun dan keringat malam, serta tidak ada riwayat trauma. Pemeriksaan tanda vital : TD 110/70 mmHg, HR 120x/menit, RR 32x/menit, T 37,6 C. Tampak pengembangan dada asimetris, dada kanan tertinggal, dan perkusi hipersonor serta suara napas menurun pada dada kanan, tidak ada deviasi trakea, akral hangat. Dilakukan pemeriksaan chest xray. Apakah diagnosis yang tepat pada pasien ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tension pneumothorax",
+        "B": "Open pneumothorax",
+        "C": "Hemothorax",
+        "D": "Pneumomediastinum",
+        "E": "Closed pneumothorax"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Closed pneumothorax). Ringkasan klinis: DEFINISI KLASIFIKASI Terjadi karena adanya hubungan terbuka antara kavum pleura dengan dunia luar ;  Closed pneumothoraks Hubungan dengan dunia luar melalui luka di jalan napas/ paru- paru ;  Open pneumothoraks Hubungan dengan dunia luar melalui luka di dinding dada ;  Tension pneumothoraks Udara bisa masuk tetapi tidak dapat keluar ( tanda-tanda shock) PNEUMOTHORAX 4 Sumber : Buku ajar ilmu bedah,ed. Hidayat S, de Jong.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tension pneumothorax kurang tepat karena Adanya udara pada kavitas pleura dengan gangguan hemodinamik.",
+        "B": "SALAH. Open pneumothorax kurang tepat karena Ada hubungan langsung antara rongga pleura dengan udara luar.",
+        "C": "SALAH. Hemothorax kurang tepat karena Darah di dalam cavum pleura.",
+        "D": "SALAH. Pneumomediastinum kurang tepat karena Udara bebas di rongga mediastinum.",
+        "E": "BENAR. Closed pneumothorax merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun dibawa ke IGD dengan keluhan demam selama 5 hari dan nyeri hebat pada tungkai kanan. Orang tua pasien melaporkan anak mengalami cedera kecil pada kaki kanan saat bermain 3 minggu yang lalu, tetapi tidak diperhatikan lebih lanjut. Pemeriksaan fisik menunjukkan pembengkakan pada tungkai kanan bagian proksimal, kemerahan, dan nyeri tekan yang hebat. Laboratorium menunjukkan leukositosis peningkatan LED dan CRP tinggi. Foto polos tulang abses brodii Apakah diagnosis kasus?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteoartritis",
+        "B": "Septic artritis",
+        "C": "Osteomielitis",
+        "D": "Osteosarcoma",
+        "E": "Ewing sarcoma"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien anak dengan demam, nyeri hebat terlokalisasi pada tungkai pascatrauma ringan, peningkatan LED dan CRP, serta gambaran abses Brodie pada foto polos merupakan tanda khas osteomielitis subakut/kronik. Abses Brodie terbentuk akibat akumulasi pus intrameduler yang terlokalisasi dan dikelilingi jaringan sklerotik sebagai respons pertahanan tubuh terhadap infeksi bakteri (tersering Staphylococcus aureus). Tata laksana meliputi pemberian antibiotik sistemik yang adekuat sesuai kultur serta tindakan bedah berupa debridemen dan drainase abses.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteoartritis merupakan penyakit degeneratif sendi pada usia lanjut tanpa gejala infeksi sistemik akut maupun abses intraosseous.",
+        "B": "SALAH. Artritis septik melibatkan infeksi rongga sendi dengan efusi dan nyeri gerak sendi pasif yang ekstrem, bukan pembentukan abses Brodie pada tulang.",
+        "C": "BENAR. Infeksi tulang ini ditandai demam, nyeri terlokalisasi pascatrauma ringan, peningkatan penanda inflamasi, serta gambaran khas abses Brodie pada foto polos.",
+        "D": "SALAH. Osteosarkoma merupakan keganasan tulang primer dengan gambaran khas Sunburst appearance atau Codman triangle, bukan abses Brodie.",
+        "E": "SALAH. Sarkoma Ewing pada anak secara khas menampilkan reaksi periosteal berlapis (onion-skin appearance) tanpa fokus abses Brodie."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 32 tahun dibawa ke IGD karena kedua tungkainya terasa lemas sejak 3 hari yang lalu dan sejak pagi ini kedua lengannya juga ikut melemah disertai rasa kebas pada ujung jari kaki dan tangan. Dua minggu sebelumnya, pasien mengalami diare cair selama 4 hari. Pada pemeriksaan fisik, TD 120/80 mmHg, nadi 88 kali/menit, frekuensi napas 20 kali/menit, suhu 36,8°C. Pemeriksaan neurologis menunjukkan kekuatan motorik ekstremitas bawah 2/2, ekstremitas atas 3/3, serta refleks patella dan Achilles menghilang bilateral. Hasil pungsi lumbal menunjukkan cairan jernih dengan jumlah sel 3 sel/mm³, glukosa 65 mg/dL, dan protein 180 mg/dL. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Guillain-Barré",
+        "B": "Miastenia gravis",
+        "C": "Mielitis transversa akut",
+        "D": "Poliomielitis paralitik",
+        "E": "Paralisis periodik hipokalemia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sindrom Guillain-Barré (SGB) merupakan polineuropati demielinisasi inflamasi akut yang sering dipicu oleh infeksi saluran napas atau gastroenteritis (seperti Campylobacter jejuni) 1–3 minggu sebelumnya. Manifestasi klinis khas meliputi kelemahan ekstremitas simetris yang bersifat asenden (dari tungkai menjalar ke lengan), penurunan hingga hilangnya refleks tendon dalam, dan parestesia distal. Pemeriksaan cairan serebrospinal menunjukkan disosiasi sitoalbumin berupa peningkatan protein LCS tanpa disertai peningkatan jumlah leukosit yang bermakna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sindrom Guillain-Barré adalah poliradikuloneuropati demielinisasi inflamasi akut yang khas berupa kelemahan motorik simetris asenden pascainfeksi dengan hiporefleksia/arefleksia dan disosiasi sitoalbumin pada LCS.",
+        "B": "SALAH. Miastenia gravis ditandai kelemahan fluktuatif yang dominan pada otot okular/bulbar tanpa kehilangan refleks fisiologis maupun disosiasi sitoalbumin.",
+        "C": "SALAH. Mielitis transversa menimbulkan defisit sensorik dengan batas dermatom yang jelas (sensory level), gangguan sfingter, serta tanda lesi upper motor neuron (hiperrefleksia setelah fase syok spinal).",
+        "D": "SALAH. Poliomielitis menyebabkan paralisis flaksid asimetris akibat kerusakan kornu anterior medula spinalis dan disertai pleositosis limfositik pada LCS tanpa disosiasi sitoalbumin.",
+        "E": "SALAH. Paralisis periodik hipokalemia menimbulkan kelemahan otot episodik akut dengan kadar kalium serum yang rendah dan kadar protein LCS yang normal."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang laki – laki usia 28 tahun dibawa oleh warga ke IGD RS post KLL 2 jam yang lalu. Pasien sedang mengendarai sepeda motor lalu ditabrak oleh mobil yang mengebut dari belakang sehingga tubuh pasien terbanting ke luar pembatas jalan. Saat ini pasien mengeluh tangan dan kaki kiri tidak dapat digerakkan serta nyeri hebat pada area leher dan punggung. Pada saat primary survey dipasang collar neck, kesadaran GCS E4M6V5, TD: 130/90 mmHg, nadi: 98x/mnt, RR: 22x/mnt, terdapat jejas pada area leher. Pemeriksaan status neurologi didapatkan hemiplegia tubuh sisi kiri dan hemianestesia tubuh sisi kanan. Apakah diagnosis pasien yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cauda equina syndrome",
+        "B": "Conus medullaris syndrome",
+        "C": "Anterior cord syndrome",
+        "D": "Posterior cord syndrome",
+        "E": "Brown-Sequard syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jejas di area leher pascatrauma yang diikuti hemiplegia kiri (ipsilateral) dan hemianestesia kanan (kontralateral) merupakan gambaran klasik Brown-Sequard syndrome akibat hemiseksi medula spinalis servikal. Kelumpuhan terjadi pada sisi yang sama dengan lesi karena traktus kortikospinalis telah menyilang di medula oblongata, sedangkan hilangnya sensasi nyeri-suhu terjadi di sisi berlawanan karena traktus spinotalamikus menyilang segera setelah memasuki medula spinalis. Penanganan awal berfokus pada stabilisasi servikal, menjaga jalan napas/hemodinamik, dan pemeriksaan MRI untuk menentukan indikasi dekompresi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cauda equina syndrome merupakan lesi radiks lumbosakral di bawah L1–L2 sehingga tidak menimbulkan hemiplegia ekstremitas atas dan bawah pada satu sisi tubuh.",
+        "B": "SALAH. Conus medullaris syndrome merupakan lesi ujung distal medula spinalis setinggi L1–L2 yang menimbulkan gejala simetris dan gangguan sfingter tanpa melibatkan ekstremitas atas.",
+        "C": "SALAH. Anterior cord syndrome menyebabkan paralisis motorik bilateral dan hilangnya sensasi nyeri-suhu bilateral di bawah level lesi, bukan pola defisit silang kanan dan kiri.",
+        "D": "SALAH. Posterior cord syndrome ditandai oleh hilangnya propriosepsi dan sensasi getar bilateral di bawah level lesi tanpa kelumpuhan motorik berat.",
+        "E": "BENAR. Brown-Sequard syndrome disebabkan oleh hemiseksi medula spinalis servikal (ditunjukkan oleh jejas leher) yang mengakibatkan paralisis motorik ipsilateral (hemiplegia kiri) dan hilangnya sensasi nyeri-suhu kontralateral (hemianestesia kanan)."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien laki-laki usia 34 tahun datang ke IGD rumah sakit dengan keluhan berbicara meracau sejak dua jam terakhir. Berdasarkan keterangan istri, pasien baru saja pulang merantau dari pulau Papua tiga hari yang lalu. Pada pemeriksaan tanda vital didapatkan GCS 2-2-4, TD 156/89 mmHg, HR 123 bpm, RR 25 x/mnt, Tax 38,90C. Pada pemeriksaan lokalis didapatkan pasien tampak menggigil, hyperhidrosis (+), hasil pemeriksaan refleks patella +3/+3, refleks patologis -/-, kedua tungkai terkesan spastis. Di tengah pemeriksaan, pasien mengalami kejang dan mereda pasca dokter memberikan diazepam secara intravena. . Pemeriksaan penunjang yang tepat dalam menentukan etiologi pada kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan apusan darah",
+        "B": "Pemeriksaan darah lengkap",
+        "C": "Pemeriksaan CT-scan kontras",
+        "D": "Pemeriksaan serum elektrolit",
+        "E": "Pemeriksaan gula darah acak"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Pemeriksaan apusan darah). Ringkasan klinis: Komplikasi infeksi dari Plasmodium falciparum Pasien dengan malaria Serebral biasanya ditandai oleh 1. Trias malaria (menggigil, demam, berkeringat) 2. Penurunan kesadaran berat 3. Disertai kejang MALARIA SEREBRAL 3B Ikatan Dokter Indonesia. 2014. Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer. Jakarta: Ikatan Dokter Indonesia NAFA0568 DIAGNOSIS 3B Ikatan Dokter Indonesia. 2014. Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pemeriksaan apusan darah merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Pemeriksaan darah lengkap kurang tepat karena TIDAK TEPAT. Alasan sudah jelas.",
+        "C": "SALAH. Pemeriksaan CT-scan kontras kurang tepat karena TIDAK TEPAT. Alasan sudah jelas.",
+        "D": "SALAH. Pemeriksaan serum elektrolit kurang tepat karena TIDAK TEPAT. Alasan sudah jelas.",
+        "E": "SALAH. Pemeriksaan gula darah acak kurang tepat karena TIDAK TEPAT. Alasan sudah jelas NAFA0568."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 56 tahun dengan riwayat hipertensi kronis mendadak tidak dapat berbicara dan tidak mampu menggerakkan keempat ekstremitas maupun otot wajahnya setelah 2 jam sebelumnya mengeluh vertigo hebat dan penglihatan ganda. Saat diperiksa di ruang intensif, pasien tampak membuka mata spontan tetapi gagal melakukan gerakan melirik ke arah kanan maupun kiri. Ketika dokter menginstruksikan, \"Lihat ke atas dua kali dan kedipkan mata jika Anda mengerti pembicaraan saya,\" pasien secara konsisten mengarahkan kedua bola mata ke atas dua kali dan berkedip tepat sesuai perintah. Diagnosis sindrom klinis dan lokasi lesi anatomis yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Status vegetatif persisten akibat kerusakan korteks serebri difus dengan preservasi batang otak",
+        "B": "Sindrom locked-in akibat lesi di pons ventral bilateral dengan preservasi tegmentum mesensefalon dan formasio retikularis asendens",
+        "C": "Mati batang otak fase awal akibat kompresi medula oblongata sebelum henti napas total",
+        "D": "Mutisme akinetik akibat infark bilateral teritori arteri serebri anterior di korteks frontal medial",
+        "E": "Sindrom medula lateral (Wallenberg) bilateral yang menyebabkan afasia motorik berat dan tetraparesis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sindrom locked-in (de-efferented state) merupakan kondisi pseudokoma yang sering disalahartikan sebagai penurunan kesadaran berat apabila pemeriksa tidak menguji gerakan mata vertikal. Lesi destruktif pada basis pontis bilateral (umumnya trombosis arteri basilaris atau mielinolisis pontin sentral) memutus seluruh serabut motorik kortikospinal dan kortikobulbar serta pusat lirikan horizontal (PPRF/nukleus N. VI), sehingga menimbulkan tetraplegia, anartria, dan hilangnya lirikan horizontal. Karena tegmentum rostral yang memuat ascending reticular activating system (ARAS) serta pusat lirikan vertikal dan kelopak mata di mesensefalon (N. III, N. IV, riMLF) tidak rusak, pasien tetap sadar penuh dan dapat berkomunikasi melalui kedipan mata serta lirikan ke atas atau ke bawah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Status vegetatif persisten ditandai oleh siklus bangun-tidur dengan hilangnya kesadaran diri dan lingkungan (awareness) secara menyeluruh, sehingga pasien tidak mungkin memahami perintah maupun berkomunikasi lewat gerakan mata.",
+        "B": "BENAR. Pada sindrom locked-in akibat infark pons ventral bilateral (sering disebabkan oklusi arteri basilaris), jaras kortikospinal, kortikobulbar, serta pusat lirikan horizontal (PPRF) rusak, menyebabkan tetraplegia, anartria, dan parese lirikan horizontal. Namun, formasio retikularis asendens (ARAS) dan pusat lirikan vertikal di mesensefalon tetap utuh sehingga kesadaran penuh dan gerakan mata vertikal/mengedip terpelihara.",
+        "C": "SALAH. Pada mati batang otak, pasien berada dalam koma ireversibel (kesadaran nol) disertai hilangnya seluruh refleks batang otak dan pusat pernapasan, yang sama sekali bertentangan dengan pasien yang sadar dan mampu mengikuti perintah berkedip.",
+        "D": "SALAH. Mutisme akinetik disebabkan oleh lesi lobus frontal medial bilateral (teritori ACA) atau diensefalon; pasien tampak terjaga namun mengalami apatis berat sehingga tidak ada inisiatif gerak atau komunikasi meskipun kekuatan motorik primer dan lirikan horizontal tidak lumpuh total.",
+        "E": "SALAH. Sindrom Wallenberg (infark medula lateral) menimbulkan ataksia, vertigo, disfagia, sindrom Horner, dan gangguan sensori bersilang, tetapi tidak menyebabkan tetraplegia maupun hilangnya seluruh gerakan wajah dan lirikan horizontal dengan kesadaran terperangkap."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun mengalami vertigo berputar mendadak, muntah berulang, suara serak, dan tersedak setiap kali mencoba minum beberapa jam setelah menjalani terapi manipulasi pijat leher. Pemeriksaan neurologis menunjukkan ptosis ringan dan miosis pada mata kanan, ataksia ekstremitas kanan, serta penurunan sensasi nyeri dan suhu pada wajah sisi kanan dan badan serta ekstremitas sisi kiri. Kekuatan motorik seluruh ekstremitas 5/5, posisi lidah saat dijulurkan lurus di tengah, dan sensasi getar serta propriosepsi keempat ekstremitas normal. Lokasi lesi anatomi dan pembuluh darah penyebab yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mesensefalon ventralis kanan; cabang perforator arteri serebri posterior kanan",
+        "B": "Medula oblongata medial kanan; arteri spinalis anterior",
+        "C": "Pons kaudal lateral kanan; arteri serebelaris inferior anterior (AICA) kanan",
+        "D": "Medula oblongata lateral kanan; arteri vertebralis/PICA kanan",
+        "E": "Pons ventralis bilateral; arteri basilaris"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sindrom Wallenberg (sindrom medular lateral) paling sering dipicu oleh oklusi atau diseksi arteri vertebralis intrakranial maupun cabangnya, arteri serebelaris inferior posterior (PICA), yang pada usia lebih muda kerap berkaitan dengan trauma leher atau manipulasi servikal. Kerusakan pada nukleus ambiguus memicu disfagia dan disfonia (suara serak), kerusakan serabut simpatis desendens menimbulkan sindrom Horner ipsilateral, dan lesi pedunkulus serebelaris inferior menyebabkan ataksia ipsilateral. Ciri lokalisasi klasik lainnya adalah hilangnya sensasi nyeri dan suhu secara bersilang—wajah ipsilateral akibat lesi nukleus/traktus spinalis nervus trigeminus serta tubuh kontralateral akibat lesi traktus spinotalamikus lateral—sementara traktus piramidalis dan lemniskus medialis di bagian medial tetap aman.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom mesensefalon ventralis (Weber) memberikan kelumpuhan saraf okulomotorius ipsilateral disertai hemiparesis spastik kontralateral, bukan vertigo, disfagia, dan defisit sensorik nyeri-suhu silang.",
+        "B": "SALAH. Sindrom medula medial (Dejerine) akibat oklusi arteri spinalis anterior menyebabkan hemiparesis kontralateral, hilangnya propriosepsi/vibrasi kontralateral, dan deviasi lidah ke sisi lesi, tanpa sindrom Horner atau gangguan menelan berat.",
+        "C": "SALAH. Sindrom pons lateral (AICA) khas ditandai oleh tuli mendadak ipsilateral dan paresis wajah tipe LMN (N. VII) ipsilateral, sementara fungsi nukleus ambiguus (menelan dan suara) tetap utuh.",
+        "D": "BENAR. Gabungan sindrom Horner ipsilateral, ataksia anggota gerak ipsilateral, disfagia/suara serak (nukleus ambiguus), dan defisit nyeri-suhu silang (wajah kanan dan tubuh kiri) merupakan sindrom medula lateral (Wallenberg) akibat diseksi arteri vertebralis yang mengganggu aliran PICA kanan.",
+        "E": "SALAH. Sindrom pons ventralis bilateral (locked-in) akibat oklusi arteri basilaris menyebabkan tetraplegia dan anartria berat, sedangkan kekuatan motorik pada pasien ini masih normal."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 23 tahun datang ke IGD RS dengan keluhan kelemahan anggota gerak kanan sejak 1 minggu lalu. Keluhan disertai dengan kelopak mata kiri tidak bisa terbuka, penglihatan ganda, dan bicara pelo. Satu minggu sebelumnya, pasien mengalami nyeri kepala berdenyut di bagian kepala kiri. Pemeriksaan tanda vital GCS E4V5M6, tekanan darah 130/100 mmHg, HR 88x/menit, RR 20x/menit, dan suhu 36,5 C. Pemeriksaan neurologis didapatkan mata kiri ptosis, dilatasi pupil, refleks cahaya (-), refleks akomodasi (-), dan bola mata hanya mampu abduksi ke arah temporal. Lipatan nasolabial dan mulut tertarik ke kiri, pasien tidak mampu menggembungkan pipi kanan, dan lidah deviasi ke kanan. Pemeriksaan motorik gerakan pasif pada sisi kanan, kekuatan motorik superior 3/5 dan inferior 2/5, refleks babinski dan chaddok positif pada sisi kanan. Kemungkinan diagnosis kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Sindrom Millard-Gubler",
+        "B": "Sindrom Weber",
+        "C": "Sindrom Benedikt",
+        "D": "Sindrom Tegmentum Pontis Kaudal",
+        "E": "Sindrom Wallenberg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Sindrom Weber). Ringkasan klinis: Kerusakan unilateral pada jaras kortikobulbar/kortikospinal di tingkat batang otak ;  Kelumpuhan UMN kontralateral di bawah tingkat lesi + Kelumpuhan LMN otot saraf kranial yang terliabat ;  Dapat terjadi di mesensefalon, pons, dan medula oblongata HEMIPLEGIA ALTERNAN 2 Baehr, M and Frotscher, M., 2012. Duus’ Topical Diagnosis in Neurology. 5th Ed. New York: Thieme MESENSEFALON 2 Baehr, M and Frotscher, M., 2012. Duus’ Topical Diagnosis in Neurology. 5th Ed. New York: Thieme Sindrom Benedikt ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Sindrom Millard-Gubler kurang tepat karena Gejala berupa: gangguan sensasi kontralateral, paresis N.VIdan N.VII perifer ipsilateral, hemiplegia spastik kontralateral.",
+        "B": "BENAR. Sindrom Weber merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Sindrom Benedikt kurang tepat karena Gejala berupa: gangguan sensasi kontralateral, hiperkinesiakontralateral, akinesia kontralateral, paresis N.III ipsilateral.",
+        "D": "SALAH. Sindrom Tegmentum Pontis Kaudal kurang tepat karena Gejala berupa: hemitaksia, intention tremor, diastria serebelar, analgesia dan thermanestesia wajah ipsilateral dan tubuh kontralateral, tuli, nistagmus, paresis N.VI nuklear dan N.VII ipsilateral, vertigo, sindrom horner.",
+        "E": "SALAH. Sindrom Wallenberg kurang tepat karena Gejala berupa: nistagmus dan kecenderungan jatuh ke sisi ipsilateral, takikardia dan dispnea, analgesia dan thermanestesia wajah ipsilateral dan tubuh kontralateral, sindrom horner, refleks korena (-), singultus (cegukan)."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang laki – laki usia 23 tahun dibawa oleh keluarganya ke IGD RS karena kedua kakinya terasa lemah sejak 3 hari yang lalu. Keluhan semula dirasakan seperti kesemutan pada ujung – ujung jari lalu tungkai menjadi lemah dan sulit digerakkan. Riwayat trauma disangkal. Sebelumnya pasien sempat mengalami diare 2 minggu lalu dan tidak berobat. Pemeriksaan neurologi kekuatan motorik ekstremitas atas 4444/4444, ekstremitas bawah 2222/2222, hipotonus, refleks fisiologi menurun, refleks patologis (-). Pada pemeriksaan analisis LCS didapatkan disosiasi sitoalbumin. Apakah diagnosis yang tepat bagi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Myasthenia gravis",
+        "B": "Multiple sclerosis",
+        "C": "Poliomyelitis",
+        "D": "Rabies",
+        "E": "Guillain Barre syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien muda dengan riwayat diare 2 minggu sebelumnya (sering dipicu Campylobacter jejuni) mengalami kelemahan tungkai progresif dari distal ke proksimal (ascending paralysis), parestesia, hipotonus, penurunan refleks fisiologis, dan disosiasi sitoalbumin pada LCS (peningkatan protein tanpa peningkatan sel). Temuan tersebut sangat khas untuk Guillain-Barre Syndrome (GBS), suatu poliradikuloneuropati demielinasi inflamasi akut akibat respons autoimun silang terhadap mielin saraf perifer. Tatalaksana definitif meliputi pemberian imunoglobulin intravena (IVIG) atau plasmaferesis serta pemantauan ketat fungsi otot pernapasan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Myasthenia gravis ditandai oleh kelemahan otot yang berfluktuasi dan membaik setelah istirahat tanpa gangguan sensorik maupun disosiasi sitoalbumin pada LCS.",
+        "B": "SALAH. Multiple sclerosis merupakan penyakit demielinasi sistem saraf pusat dengan tanda lesi UMN (hiperrefleksia, refleks patologis positif) dan lesi yang berdiseminasi dalam waktu dan ruang.",
+        "C": "SALAH. Poliomyelitis menyebabkan kelumpuhan flaksid asimetris tanpa gangguan sensorik maupun parestesia dan tidak menunjukkan disosiasi sitoalbumin klasik seperti pada GBS.",
+        "D": "SALAH. Rabies bermanifestasi setelah gigitan hewan penular dengan gejala ensefalitis, hidrofobia, dan aerofobia, bukan paralisis asendens pascadiare dengan disosiasi sitoalbumin.",
+        "E": "BENAR. Guillain-Barre Syndrome (GBS) ditandai oleh paralisis asendens akut simetris pascainfeksi saluran cerna (diare), hiporefleksia, hipotonus, parestesia distal, dan temuan khas disosiasi sitoalbumin pada analisis LCS."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 65 tahun dengan fibrilasi atrium tanpa antikoagulan mengalami penglihatan ganda mendadak dan gangguan gerak ekstremitas kanan. Pemeriksaan neurologis menunjukkan ptosis kiri, bola mata kiri berdeviasi ke inferolateral, pupil kiri 6 mm non-reaktif, disertai hemiataksia kanan dan tremor kasar berfrekuensi 3–4 Hz pada lengan kanan baik saat istirahat maupun saat menjangkau objek (tremor Holmes/rubral). Tidak ditemukan hemiparesis maupun defisit sensorik wajah. MRI otak sekuens DWI menunjukkan lesi hiperintens akut di tegmentum mesensefalon sinistra. Apakah nama sindrom dan struktur anatomis yang terlibat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Weber akibat lesi fasikulus N. III dan pedunkulus serebri sinistra",
+        "B": "Sindrom Millard-Gubler akibat lesi nukleus N. VI, fasikulus N. VII, dan traktus piramidalis pons sinistra",
+        "C": "Sindrom Benedikt akibat lesi fasikulus N. III bersama nukleus ruber dan serabut dentatorubral di tegmentum mesensefalon sinistra",
+        "D": "Sindrom Parinaud akibat lesi tektum mesensefalon dorsal dan komisura posterior",
+        "E": "Sindrom Foville akibat lesi paramedian pontine reticular formation (PPRF), fasikulus N. VII, dan traktus kortikospinalis pons"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Sindrom batang otak bersilang (crossed brainstem syndrome) pada mesensefalon sangat membantu melokalisasi lesi berdasarkan struktur tetangga fasikulus N. III yang ikut mengalami infark. Bila iskemia mengenai bagian ventral (pedunkulus serebri) dan fasikulus N. III, pasien mengalami sindrom Weber berupa parese N. III ipsilateral dan hemiparesis kontralateral. Sebaliknya, jika infark berada lebih ke posterior di tegmentum mesensefalon mengenai nukleus ruber serta serabut dentatorubrotalamik dan nigrostriatal tanpa melibatkan pedunkulus serebri, timbul sindrom Benedikt. Sindrom ini khas ditandai oleh parese N. III ipsilateral disertai gangguan gerak hiperkinetik kontralateral berupa ataksia dan tremor Holmes (tremor kasar frekuensi lambat 3–4 Hz yang muncul saat istirahat maupun intensi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Weber melibatkan fasikulus N. III dan pedunkulus serebri sehingga manifestasi kontralateralnya berupa hemiparesis spastik (wajah dan ekstremitas), bukan tremor rubral dan ataksia tanpa hemiparesis.",
+        "B": "SALAH. Sindrom Millard-Gubler terjadi di pons ventral dengan defisit ipsilateral N. VI dan N. VII LMN disertai hemiparesis kontralateral, tanpa keterlibatan N. III maupun tremor rubral.",
+        "C": "BENAR. Sindrom Benedikt terjadi akibat lesi tegmentum mesensefalon yang mengenai fasikulus N. III, nukleus ruber, serta serabut serebelotalamik/dentatorubral sehingga menimbulkan parese N. III ipsilateral dengan hemiataksia dan tremor rubral kontralateral.",
+        "D": "SALAH. Sindrom Parinaud disebabkan oleh lesi tektum mesensefalon dorsal dan komisura posterior yang ditandai paralisis tatapan vertikal ke atas, disosiasi cahaya-akomodasi, dan nistagmus retraksi-konvergensi.",
+        "E": "SALAH. Sindrom Foville berada pada pons kaudal yang menimbulkan paralisis tatapan horizontal ipsilateral, parese N. VII LMN ipsilateral, dan hemiparesis kontralateral."
+      },
+      "nomor": 60
+    }
+  ]
+}

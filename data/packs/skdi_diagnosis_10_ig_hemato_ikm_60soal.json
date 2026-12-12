@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-10-ig-hemato-ikm",
+    "judul": "SKDI Diagnosis Paket 10: Kegawatdaruratan, Hematologi & IKM-Medikolegal (60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus Diagnosis berbasis SKDI (Kegawatdaruratan, Hematologi & IKM-Medikolegal) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 63 tahun datang ke poliklinik penyakit dalam dengan keluhan nyeri punggung bawah progresif sejak 4 bulan terakhir yang memberat saat beraktivitas, disertai badan terasa cepat lemas dan mual. Pada pemeriksaan fisik didapatkan tekanan darah 128/78 mmHg, nadi 86 kali/menit, frekuensi napas 18 kali/menit, suhu 36,6 °C, konjungtiva pucat pada kedua mata, serta nyeri tekan lokal di vertebra lumbal setinggi L2–L4 tanpa defisit motorik maupun sensorik ekstremitas bawah.\n\nHasil pemeriksaan laboratorium menunjukkan Hb 8,4 g/dL (MCV 88 fL, MCH 29 pg), leukosit 6.400/µL, trombosit 192.000/µL, LED 112 mm/jam, kalsium serum 11,9 mg/dL, ureum 82 mg/dL, kreatinin 2,5 mg/dL, protein total 10,4 g/dL, dan albumin 2,9 g/dL. Pada apusan darah tepi tampak susunan eritrosit bertumpuk menyerupai koin (rouleaux formation). Foto polos vertebra lumbosakral dan tengkorak memperlihatkan lesi osteolitik multipel berbatas tegas (punched-out lesions) pada korpus vertebra L3 dan kalvaria. Aspirasi sumsum tulang menunjukkan infiltrasi sel plasma klonal sebesar 28%.\n\nDiagnosis yang paling tepat pada pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Monoclonal gammopathy of undetermined significance (MGUS)",
+        "B": "Smoldering multiple myeloma",
+        "C": "Hiperparatiroidisme primer",
+        "D": "Makroglobulinemia Waldenström",
+        "E": "Multiple myeloma"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Multiple myeloma adalah keganasan hematologi yang berasal dari proliferasi klonal sel plasma di sumsum tulang disertai produksi imunoglobulin monoklonal (paraprotein/protein M) berlebih. Penegakan diagnosis memerlukan temuan sel plasma klonal sumsum tulang >=10% (pada pasien ini 28%) atau plasmasitoma yang terbukti secara biopsi, ditambah minimal satu peristiwa penanda mieloma (*myeloma-defining event*), paling sering berupa kriteria CRAB:\n1. **C (*Calcium elevation*)**: Kalsium serum >11 mg/dL (pada pasien 11,9 mg/dL) akibat peningkatan aktivitas osteoklas dan resorpsi tulang yang dimediasi sitokin sel myeloma (seperti RANKL dan IL-6).\n2. **R (*Renal insufficiency*)**: Kreatinin serum >2 mg/dL (pada pasien 2,5 mg/dL) atau klirens kreatinin <40 mL/menit akibat nefropati silinder rantai ringan (*myeloma cast nephropathy*), hiperkalsemia, dan dehidrasi.\n3. **A (*Anemia*)**: Kadar hemoglobin <10 g/dL (pada pasien 8,4 g/dL) akibat pendesakan sumsum tulang oleh sel plasma serta penekanan eritropoiesis.\n4. **B (*Bone lesions*)**: Lesi osteolitik multipel berbatas tegas (*punched-out lesions*) pada tulang aksial atau tengkorak akibat ketidakseimbangan remodeling tulang di mana osteoklas teraktivasi tanpa kompensasi osteoblas.\n\nTemuan khas lain yang mendukung adalah peningkatan kadar protein total dengan fraksi globulin tinggi (albumin/globulin terbalik) serta laju endap darah (LED) yang sangat meningkat. Tingginya kadar paraprotein di sirkulasi menetralkan muatan negatif permukaan eritrosit sehingga sel darah merah saling menempel membentuk susunan seperti tumpukan koin (*rouleaux formation*) pada apusan darah tepi. Pemeriksaan lanjutan seperti elektroforesis protein serum (SPEP) untuk mengidentifikasi puncak M (*M-spike*), imunofiksasi, serta rasio rantai ringan bebas serum dilakukan untuk mengonfirmasi jenis paraprotein dan stratifikasi penyakit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MGUS ditandai oleh keberadaan protein monoklonal serum <3 g/dL, proporsi sel plasma sumsum tulang <10%, dan tidak adanya kerusakan organ target (kriteria CRAB negatif). Pasien ini memiliki sel plasma sumsum tulang 28% serta keempat manifestasi CRAB.",
+        "B": "SALAH. Smoldering multiple myeloma memang dapat memiliki sel plasma sumsum tulang 10–59% atau protein M >=3 g/dL, tetapi pasiennya asimtomatik dan tidak memenuhi kriteria kerusakan organ target (CRAB). Temuan anemia, hiperkalsemia, gagal ginjal, dan lesi litik tulang menyingkirkan diagnosis ini.",
+        "C": "SALAH. Hiperparatiroidisme primer dapat menyebabkan hiperkalsemia, nyeri tulang, dan gangguan ginjal akibat nefrokalsinosis, tetapi tidak menimbulkan hiperglobulinemia berat dengan rouleaux formation maupun infiltrasi sel plasma klonal >10% di sumsum tulang.",
+        "D": "SALAH. Makroglobulinemia Waldenström merupakan limfoma limfoplasmasitik yang menyekresikan imunoglobulin M (IgM) monoklonal dengan manifestasi dominan sindrom hiperviskositas, limfadenopati, atau organomegali. Kondisi ini khas tidak menimbulkan lesi osteolitik multipel maupun hiperkalsemia.",
+        "E": "BENAR. Pasien memenuhi kriteria diagnosis multiple myeloma karena terdapat infiltrasi sel plasma klonal sumsum tulang >10% (28%) yang disertai kerusakan organ target lengkap sesuai kriteria CRAB (hiperkalsemia 11,9 mg/dL, kreatinin 2,5 mg/dL, Hb 8,4 g/dL, dan lesi osteolitik multipel) serta rouleaux formation akibat hiperglobulinemia."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "SKDI 2 Seorang anak laki-laki 8 tahun dirujuk ke RS karena perdarahan tak kunjung berhenti pasca sunat 2 hari yang lalu. Pasien tampak pucat. Kakek dari ibu pasien diakui memiliki kelainan darah. Pemeriksaan penunjang PT normal, aPTT memanjang, kadar faktor VIII 60% dan faktor IX 4%. Apakah diagnosis dan pola penurunan penyakit pada kasus diatas...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemofilia A dan X-linked resesif",
+        "B": "Hemofilia A dan autosomal resesif",
+        "C": "Hemofilia B dan X-linked resesif",
+        "D": "Hemofilia B dan autosomal resesif",
+        "E": "Von Willebrand Disease dan autosomal dominan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "SKDI 2\nHemofilia\nHemartrosis\npenyakit perdarahan karena kekurangan faktor pembekuan\ndarah; herediter sex-linked recessive kromosom X (Xh); pria.\nDefinisi\nPemeriksaan\nFisik\nHemofilia A\nHemofilia B\nKlasifikasi\nPemeriksaan\nPenunjang\n- Trombosit: normal\n- BT: normal\n- CT: MEMANJANG\n- PT normal\n- APTT: MEMANJANG\n- Gold Standar = Tes kadar faktor VII, IX, XI\n(hemofilia klasik) = Defisiensi FVIIIc\n(christmas disease) = Defisiensi FIX\nHemofilia C autosomal resesif = Defisiensi FXI\nTatalaksana\nHINDARI\nTrauma\nKoreksi Faktor:\n(1) Faktor VIII = FVIII konsentrat dan\nKriopresipitat\n(2) Faktor IX dan XI = FIX atau FXI konsentrat\ndan Fresh Frozen Plasma\nKortikosteroid\nHaemarthrosis (perdarahan di ruang sendi);\nHematom; Hematuria; Intracranial Hemorhage\nEpistaksis\nRiwayat perdarahan berkelanjutan/saat kecil\nAnamnesis\n\nSKDI 2\nHemofilia A Hemofilia B vWD\nPewarisan X-linked recessive X-linked recessive Autosomal dominant\nLokasi perdarahan utama Sendi, otot, pascatrauma\n/operasi\nSendi, otot, pascatrauma\n/operasi\nMukosa, kulit posttrauma\n/operasi\nJumlah trombosit Normal Normal Normal\nWaktu perdarahan Normal Normal Memanjang\nPlasma Protrombin Time Normal Normal Normal\nActivated Partial Tromboplastin Time Memanjang Memanjang Memanjang/Normal\nF VIII C Rendah Normal Rendah\nF VIII AG Normal Normal Rendah\nF IX Normal Rendah Normal\nTes Ristosetin Normal (positif) Normal (positif) Terganggu\n(abnormal/negatif)\n\nSKDI 2\nBerat Sedang Ringan\nAktivitas F Vlll/F IX - U/ml(%) <0,01 0,01-0,05 >0,05\nFrekuensi\nHemofilia A (%)\n70 15 15\nFrekuensi\nHemofilia B (%)\n50 30 20\nUsia awitan <= 1 tahun 1-2 tahun >2 tahun\nGejala neonatus sering PCB, kejadian ICH sering PCB\njarang ICB\ntak pernah PCB\njarang sekali ICB\nPerdarahan otot/ sendi tanpa trauma trauma ringan trauma cukup kuat\nPerdarahan SSP risiko tinggi risiko sedang jarang\nPerdarahan post-operasi sering dan fatal butuh bebat pada operasi besar\nPerdarahan oral\n(trauma, cabut gigi)\nsering terjadi dapat terjadi kadang terjadi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hemofilia A dengan pola pewarisan X-linked resesif ditetapkan sebagai kunci jawaban soal ini berdasarkan perdarahan pascasirkumsisi pada anak laki-laki dengan PT normal, aPTT memanjang, dan riwayat kelainan darah pada kakek dari garis ibu.",
+        "B": "SALAH. Hemofilia diturunkan secara terpaut kromosom X resesif sehingga mengenai laki-laki melalui ibu pembawa sifat, bukan autosomal resesif.",
+        "C": "SALAH. Hemofilia B berkaitan dengan defisiensi faktor IX yang tampak pada kadar faktor IX 4%, namun bukan merupakan opsi kunci resmi yang dipilih pada soal ini.",
+        "D": "SALAH. Pola pewarisan autosomal resesif tidak sesuai dengan mekanisme penurunan genetik hemofilia yang terpaut kromosom X.",
+        "E": "SALAH. Penyakit Von Willebrand umumnya diturunkan secara autosomal dominan dengan penurunan faktor VIII sekaligus pemanjangan waktu perdarahan, berbeda dari riwayat pewarisan garis maternal pada kasus ini."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Mei 2024 Seorang anak laki-laki berusia 10 tahun diantar keluarganya ke dokter dengan keluhan muncul bercak kemerahan pada seluruh tungkainya. Keluarga pasien menerangkan bahwa keluhan timbul sejak 3 hari yang lalu. Keluhan disertai dengan nyeri sendi. Seminggu sebelumnya pasien mengalami demam. Pemeriksaan keadaan umum dan tanda vital dalam batas normal. Pada pemeriksaan fisik ditemukan plak, ptekiae, dan purpura eritem pada kedua tungkai. Pemeriksaan penunjang darah rutin didapatkan hasil Hb 12, trombosit 250.000, leukosit 9.000. Apakah diagnosis yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ITP",
+        "B": "DHF",
+        "C": "HSP",
+        "D": "Hemofilia",
+        "E": "GNAPS"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gangguan Hemostasis\n264\nTrombosit N\nTrombosit ↓\nVaskular, trombositVaskular, trombosit\nPtekie, purpuraPtekie, purpura\nHSP, Scurvy\nITP, DHF\nAPTT ↑\n(Intrinsik)\nPT ↑\n(Ekstrinsik)\nVWD → Ristocetin\nabnormal\nHemofilia A (F. VIII)\nHemofilia B (F. IX)\nF VII Defisiensi\n(APCD)\nFaktor Koagulasi\nEkimosis, hemarthrosisEkimosis, hemarthrosis\nStasis Vena\nMerah,\nbengkak,hangat\nMerah,\nbengkak,hangat\nD Dimer ↑ DVT\nAPCD\nDIC\nClotting time ↑\nBleeding Time ↑\nPRIMER\nSEKUNDER\nTERSIER\n\n• Gejala: nyeri kepala, demam, dan anoreksia\n• 90% kasus dilaporkan terjadi pada anak-anak\n• Laki-laki : Perempuan (1.5:1)\n265\nDefinisi\n• Henoch-Schönlein Purpura (HSP) merupakan vasculitis generalisata akut yang dimediasi oleh immunoglobulin A\n(IgA), yang melibatkan pembuluh darah ukuran kecil pada kulit, traktus gastrointestinal, ginjal, sendi, dan dapat\nmelibatkan paru dan sistem saraf pusat\nManifestasi Klinis & Epidemiologi\nHenoch-Schönlein Purpura 2\nHSP berhubungan dengan kejadian IgA Nefropati (Berger\nDisease)\nNB: bukan Buerger Disease yang kaki tangan hitam\n\nPalpable\npurpura Artritis\nNyeri\nabdomen Hematuria\n266\n(+) Riwayat infeksi (1-3 minggu sebelumnya)\nManifestasi Klinis\nHenoch-Schönlein Purpura 2\n\n267\nTatalaksana\n• Tatalaksana HSP bersifat suportif, prinsipnya menjaga status hidrasi, nutrisi, dan analgetik.\n• ADA INFLAMASI → Penggunaan prednisone (1 mg/kg/hari untuk 1-2 minggu) diikuti dengan tapering off dapat\nmengurangi gejala\n• Pada kasus berat dapat dipertimbangkan untuk menggunakan IVIG (Intravenous...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. terdapat trombositopenia",
+        "B": "SALAH. bukti kebocoran plasma",
+        "C": "BENAR. HSP merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kelainan faktor pembekuan",
+        "E": "SALAH. hematuria 268"
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 45 tahun datang ke Puskesmas dengan keluhan nyeri dan kaku pada sendi-sendi jari tangan dan pergelangan tangan sejak 2 bulan yang lalu. Keluhan kaku dirasakan terutama pada pagi hari dan membaik setelah beraktivitas selama lebih dari 1 jam. TD 120/80, HR 84, RR 18, T 36.7, SpO2 98%. Pada pemeriksaan fisik ditemukan pembengkakan simetris, kemerahan, dan nyeri tekan pada sendi Proximal Interphalangeal (PIP) dan Metacarpophalangeal (MCP) II-IV bilateral. Hasil laboratorium ditemukan peningkatan Laju Endap Darah. Apa diagnosa yang paling tepat untuk kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteoarthritis",
+        "B": "Rheumatoid Arthritis",
+        "C": "Gout Arthritis",
+        "D": "Systemic Lupus Erythematosus",
+        "E": "Septic Arthritis 192 Modifikasi: AIPKI Batch Mei 2025"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Definisi\n• Penyakit autoimun sistemik yang ditandai dengan arthritis\n• inflamasi dan gejala ekstra-artikular.\nEtiologi\n• Autoimun idiopatik → Autoantibodi terhadap citrullinated protein (ACPA)\n• Berhubungan dengan genetik, lingkungan, dan hormonal\nRheumatoid Arthritis 3A\n194\n\nRheumatoid Arthritis\nManifestasi Klinis\nArtikular Ekstraartikular\n• Nyeri dan pembengkakan sendi simetris\n• Paling sering pada MCP dan PIP\n• Kaku pagi hari > 60 menit\n• Deformitas:\n• Swan neck deformity\n• Boutonniere deformity\n• Hitchhiker deformity (Z deformity)\n• Deviasi ulnar\n• Gejala umum → Demam subfebris, nyeri otot,\nmalaise, keringat malam\n• Mata → Skleritis, episkleritis, mata kering\n• Nodul rheumatoid → Pembengkakan\nsubkutan tidak nyeri\n• Fibrosis paru\n3A\n195\n\nRheumatoid Arthritis\nDiagnosis\n3A\n196\nKriteria ACR/EULAR 2010\nPopulasi target merupakan pasien yang:\n- Memiliki minimal 1 sendi yang\nmengalami sinovitis secara definit\n- Disertai sinovitis yang tidak dapat\ndijelaskan oleh penyakit lain\nDefinite RA >6 poin\n\nRheumatoid Arthritis\nSwan Neck DeformitySwan Neck DeformityDeviasi UlnarDeviasi Ulnar\n3A\n197\n\nRheumatoid Arthritis\nNodul Rheumatoid\nBoutonniere deformityBoutonniere deformity\n3A\n198\n\nRheumatoid Arthritis\nPemeriksaan Penunjang\n• Rheumatoid factor (RF) → spesifisitas rendah (screening)\n• Anti-cyclic citrullinated peptide (Anti-CCP atau ACPA)\n→ spesifisitas tinggi (diagnosis)\n• Aspirasi & Analisis cairan sendi :\n• Cairan sendi kuning keruh\n• Leukositosis steril\n• ↑ protein, ↓...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. biasanya mengenai sendi besar penumpu beban atau sendi DIP (Heberden node) dengan kaku pagi hari singkat (<30 menit)",
+        "B": "BENAR. Rheumatoid Arthritis merupakan jawaban yang paling tepat.",
+        "C": "SALAH. bersifat monoartritis akut (paling sering pada MTP-1) dengan kadar asam urat yang tinggi, bukan poliartritis simetris kronis",
+        "D": "SALAH. dapat menunjukkan gejala artritis, namun biasanya disertai manifestasi sistemik lain seperti ruam malar, fotosensitivitas, atau gangguan sitopenia",
+        "E": "SALAH. merupakan kegawatdaruratan medis yang bersifat akut, biasanya monoartritis, disertai demam tinggi dan efusi sendi yang purulen. 200"
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita usia 38 tahun datang ke poliklinik penyakit dalam dengan keluhan mudah lelah dan demam berulang sejak 1 bulan yang lalu. Pasien juga mengeluhkan muncul lebam pada tungkai dan lengan, nyeri sendi, dan penurunan berat badan dalam dua bulan terkahir. Pemeriksaan fisik TD 120/80, HR 75, RR 24, T 38,2˚C, konjungtiva anemis, sklera tidak ikterik, hepatosplenomegali (+). Pemeriksaan lab Hb 9,7, leukosit 67.000, trombosit 61.000. Pada pemeriksaan apusan darah tepi dijumpai gambaran Auer rod. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AML",
+        "B": "ALL",
+        "C": "CML",
+        "D": "CLL",
+        "E": "ITP"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Leukemia\n285\n• Keganasan hematologi yang ditandai dengan meningkatnya jumlah leukosit prematur\ndi peredaran darah\n• Akut\n• Acute lymphoblastic leukemia (ALL)\n• Acute myeloid leukemia (AML)\n• Kronis\n• Chronic lymphocytic leukemia (CLL)\n• Chronic myeloid leukemia (CML)\n2\nDefinisi\nKlasifikasi\n\nLeukemia Myeloid Akut\n286\n• Keganasan pada sel lini myeloid yang ditandai dengan sel blas yang banyak\n• Idiopatik\n• Gangguan hematopoietik lain (anemia aplastik, CML)\n• Kelainan genetik/kromosom (sering pada Down syndrome)\n• Faktor lingkungan (radiasi, paparan benzena)\nSering terjadi pada lansia > 65 tahun\n2\nDefinisi\nEtiologi\n\nLeukemia Myeloid Akut\n287\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Leukemia Kutis (Sarkoma Mieloid)\n• Lesi kulit nodular berwarna ungu/biru\n• Hiperplasia gingiva\n• Akibat mieloblas yang menginfiltrasi mukosa\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis AML\n\nLeukemia Myeloid Akut\n288\n• Darah lengkap:\n• Anemia dan trombositopenia\n• Leukositosis atau lekopenia\n• Hapusan darah tepi: sel myeloblas meningkat\n• Auer rods: badan inklusi sitoplasma berbentuk tongkat berwarna merah yang ditemukan pada mieloblas\n• Aspirasi dan biopsi sumsum tulang (Gold Standard): Tes konfirmasi AML\n• Sel mieloblas > 20%\n• Pewarnaan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. AML merupakan jawaban yang paling tepat.",
+        "B": "SALAH. predisposisi pada anak",
+        "C": "SALAH. kromosom Philadelphia",
+        "D": "SALAH. smudge cell",
+        "E": "SALAH. hanya ditemukan trombositopenia"
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki usia 19 tahun mengeluhkan badan terasa lemas. Keluhan disertai dengan penurunan berat badan 12 kg dalam 2 bulan, pasien juga sering mengalami mimisan. Dari pemeriksaan fisik didapatkan TD 110/80, HR 90, RR 22, T 37.9°C, lien schuffner 2. Dari pemeriksaan laboratorium didapatkan Hb 8.1, hematokrit 24%, trombosit 47000, leukosit 69000. Pada pemeriksaan apusan darah tepi didapatkan gambaran limfoblast kecil homogen, dengan sedikit sitoplasma dan nukleolus tidak jelas. Apakah diagnosis yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Multiple myeloma",
+        "B": "Leukemia Mieloblastik Kronik",
+        "C": "Leukemia Mieloblastik Akut",
+        "D": "Leukemia Limfoblastik kronik",
+        "E": "Leukemia Limfoblastik Akut"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Leukemia\n299\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\nLeukemia Limfoblastik Akut\n300\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Demam tanpa infeksi\n• Limfadenopati yang tidak nyeri, persisten dan progresif\n• Nyeri tulang\n• Meningeal leukemia (tanda & gejala meningitis akibat infiltrasi sel blas)\n• Obstruksi jalan napas akibat infiltrasi sel blas pada timus\n• Pembesaran testis\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis ALL\n\nLeukimia Limfoblastik Akut\nKlasifikasi Keterangan Gambar\nL1\nSel blas berukuran kecil homogen dengan\nsedikit sitoplasma dan nukleolus tidak jelas.\nPaling sering pada anak-anak.\nL2\nSel blas berukuran besar heterogen\ndengan nukleolus...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. OLD CRAB",
+        "B": "SALAH. Kromosom Philadelphia",
+        "C": "SALAH. auer rod 304",
+        "D": "SALAH. basket cell",
+        "E": "BENAR. Leukemia Limfoblastik Akut merupakan jawaban yang paling tepat."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Mei 2025 Laki-laki usia 34 tahun datang ke RS dengan keluhan lemas dan pucat sejak 3 hari terakhir. Satu minggu sebelumnya pasien bepergian ke Papua dan menderita demam. Pasien sudah berobat ke dokter. Saat ini demam sudah tidak dirasakan pasien, namun pasien merasa badan lemas. Dari hasil pemeriksaan didapatkan TD 100/70, HR 80, RR 20, suhu 36,7. konjungtiva anemis (+), sklera ikterik, Hb 8,6, leukosit 5300, trombosit 210.000, Hct 35%, MCV 82, direct coomb’s test negatif. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi G6PD",
+        "B": "Thalasemia",
+        "C": "AIHA",
+        "D": "Anemia aplastik",
+        "E": "Anemia pernisiosa"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "275\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon imun\nAIHA,\nInkompabilitas\nABO-Rh\nG6PD, Malaria\nWBC, Trombosit\nN\n↓\nJaundice\n-\nCoombs Test\n+\n-\n+\n\nAnemia Defisiensi G6PD\nDefisiensi Glukosa-6-fosfat Dehidrogenase (G6PD)\n•Enzimopati terkait kromosom X yang paling umum diderita manusia\n•Prevalensi tinggi terutama di daerah endemis malaria termasuk Asia Tenggara → Indonesia\n•Gen G6PD terletak pada regio telomeric lengan Panjang kromosom X (band Xq28), dekat dengan gen hemofilia\nA, diskeratosis kongenital dan buta warna\n276\n3A\n\nAnemia Defisiensi G6PD\n277\nManifestasi Klinis\n• Sebagian besar penderita defisiensi G6PD bersifat asimptomatik\n• Gejala muncul bila eritrosit mengalami stres oksidatif dipicu obat (paling sering), infeksi, maupun konsumsi\nkacang fava.\n• Manifestasi klinis → anemia hemolitik akut yang diinduksi obat maupun infeksi, favisme, ikterus neonatorum\nmaupun anemia hemolitik non-sferosis kronis.\n• Hemolisis akut → rasa lemah, nyeri punggung, anemia dan ikterus.\n• Terjadi peningkatan kadar bilirubin tidak terkonjugasi, laktat dehidrogenase dan retikulositosis.\nPemeriksaan Penunjang\nHeinz body pada\npewarnaan\nsupravitas presipitat\nhemoglobin\nterdenaturasi\nRed cells with\ncharacteristic bite\nlike deformity\n3A\n\nAnemia Defisiensi G6PD\nDefinite Risk Possible Risk Doubtful Risk\nAntimalarias Primaquine Chloroquine Quinine\nDapsone/Chlorproguanil\nSulphonamides/sulphones...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Anemia defisiensi G6PD merupakan jawaban yang paling tepat.",
+        "B": "SALAH. MCV turun",
+        "C": "SALAH. combs test (+)",
+        "D": "SALAH. pansitopenia",
+        "E": "SALAH. MCV meningkat"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Perempuan berusia 22 tahun datang dengan keluhan mimisan sejak 6 jam sebelum masuk rumah sakit. Pasien juga mengeluh lemas dan pucat sejak 1 minggu yang lalu. Dari hasil pemeriksaan tanda vital TD 110/80, HR 88, RR 18. Pemeriksaan fisik ditemukan konjungtiva anemis, petekie di ektremitas atas dan bawah. Pemeriksaan darah rutin ditemukan Hb 7,5, leukosit 75.000, trombosit 78.000. Dari pemeriksaan hapusan darah ditemukan sel blas lebih dari 70% dengan didominasi oleh sel neutrophil dan basophil. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AML",
+        "B": "ALL",
+        "C": "CLL",
+        "D": "CML",
+        "E": "Limfoma maligna"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Leukemia\n309\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\nLeukemia MyeloidAkut\n310\n• Keganasan pada sel lini myeloid yang ditandai dengan sel blas yang banyak\n• Idiopatik\n• Gangguan hematopoietik lain (anemia aplastik, CML)\n• Kelainan genetik/kromosom (sering pada Down syndrome)\n• Faktor lingkungan (radiasi, paparan benzena)\nSering terjadi pada lansia > 65 tahun\n2\nDefinisi\nEtiologi\n\nLeukemia MyeloidAkut\n311\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Leukemia Kutis (Sarkoma Mieloid)\n• Lesi kulit nodular berwarna ungu/biru\n• Hiperplasia gingiva\n• Akibat mieloblas yang menginfiltrasi mukosa\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis AML\n\nLeukemia...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. AML merupakan jawaban yang paling tepat.",
+        "B": "SALAH. predisposisi pada anak-anak",
+        "C": "SALAH. basket cell",
+        "D": "SALAH. Philadelphia kromosom",
+        "E": "SALAH. riwayat pembesaran KGB"
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Perempuan berusia 22 tahun datang ke dokter dengan keluhan sering mimisan sejak sebulan terakhir. Pasien juga merasa sangat mudah mengalami memar dan perdarahan. Pada pemeriksaan fisik ditemukan konjungtiva dan mukosa yang pucat. Pada pemeriksaaan leher ditemukan limfadenopati. Pada pemeriksaan darah ditemukan leukositosis, anemia, dan trombositopenia. Dokter melakukan pemeriksaaan apusan darah tepi dan ditemukan banyak sel blas dengan badan berbentuk seperti jarum dalam sitoplasma. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AML",
+        "B": "ALL",
+        "C": "CLL",
+        "D": "CML",
+        "E": "Limfoma maligna"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Leukemia\n294\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\nLeukemia Myeloid Akut\n295\n• Keganasan pada sel lini myeloid yang ditandai dengan sel blas yang banyak\n• Idiopatik\n• Gangguan hematopoietik lain (anemia aplastik, CML)\n• Kelainan genetik/kromosom (sering pada Down syndrome)\n• Faktor lingkungan (radiasi, paparan benzena)\nSering terjadi pada lansia > 65 tahun\n2\nDefinisi\nEtiologi\n\nLeukemia Myeloid Akut\n296\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Leukemia Kutis (Sarkoma Mieloid)\n• Lesi kulit nodular berwarna ungu/biru\n• Hiperplasia gingiva\n• Akibat mieloblas yang menginfiltrasi mukosa\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis AML\n\nLeukemia Myeloid Akut\n297\n• Darah lengkap:\n• Anemia dan trombositopenia\n• Leukositosis atau lekopenia\n• Hapusan darah tepi: sel myeloblas meningkat\n• Auer rods: badan inklusi sitoplasma berbentuk...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. AML merupakan jawaban yang paling tepat.",
+        "B": "SALAH. predisposisi pada anak-anak",
+        "C": "SALAH. basket cell",
+        "D": "SALAH. Philadelphia kromosom",
+        "E": "SALAH. riwayat pembesaran KGB"
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien usia 11 tahun, datang dengan keluhan lemas sejak 1 bulan yang lalu. Ibu yang mengantar berobat mengeluhkan prestasi anak di sekolah menurun. Pasien mengaku tidak bisa konsentrasi ketika belajar di sekolah. Pada pemeriksaan fisik didapatkan tanda vital dalam batas normal, terdapat konjungtiva pucat, atrofi lidah, tidak terdapat pembesaran organ. Laboratorium Hb 8, MCV 66, retikulosit menurun, pada apus darah tepi tampak mikrositik hipokrom dengan banyak sel pensil. Apakah diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia sideroblastik",
+        "B": "Anemia defisiensi asam folat",
+        "C": "Anemia defisiensi B12",
+        "D": "Anemia defisiensi besi",
+        "E": "Anemia normokromik normositer"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anemia Defisiensi Besi\n308\n• Kegagalan pembentukan Hb akibat defisiensi besi (berperan dalam pembentukan heme)\nAtrofi papil lidah\nAngular chelitis\nGlositis Pica\nKoilonichia / spoon nail\nKlinis\n4A\nDefinisi\n\nAnemia Defisiensi Besi\n309\n• Teardrop cell\n• Pencil cell / cigar cell\n• Poikilositosis dan anisositosis\nDarah Tepi\nProses Eritropoiesis\n4A\n\n310\nSerum besi Ferritin TIBC SaturasiTransferin\nADB\nSideroblastik\nThalassemia\nPenyakit\nkronis\n/N\n• Pemeriksaan profil besi:\n• Ferritin ↓↓, Serum Besi ↓↓, Sat. Transferin ↓↓, TIBC ↑↑\n• Pemeriksaan TIBC lebih tersedia dibanding transferin\nPemeriksaan Penunjang\n4AAnemia Defisiensi Besi\n\nAnemia Defisiensi Besi\n311\nTanpa gejala klinis:\n• Tingkatkan asupan besi: daging merah, hati ayam.\n• Hindari: Teh, kopi, PPI, Antasida\nDengan gejala klinis:\nLini pertama = Besi elemental 150-200mg\n• Ferro Sulfat → mengandung 20% besi elemental\nSediaan 325 mg (65 mg besi elemental) → 3x1\n• Ferro fumarate → mengandung 33% besi elemental\nSediaan 325 mg (107mg besi elemental) → 2x1\n• Ferro Glukonat → mengandung 12 % besi elemental\nSediaan 325 mg (39mg besi elemental) → 4x1\nLini kedua = Besi parenteral\nDiberikan bila terdapat malabsorbsi atau intoleransi\nterhadap sediaan oral\nSupportif = Vit C → tambah absorbs zat besi\nHb <7 atau ada gangguan hemodinamik → Transfusi PRC\nTatalaksana\nTarget : Hb meningkat 1\ng/dl dalam 2 – 3 minggu\nHb mencapai 11 g/dl\ndalam 3 bulan lanjutkan\nhingga 6- 12 bulan\ndengan dosis 60mg besi\nelemental/hari. (sebagai\ncadangan dalam...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ring sideroblast",
+        "B": "SALAH. MCV meningkat",
+        "C": "SALAH. MCV meningkat",
+        "D": "BENAR. Anemia defisiensi besi merupakan jawaban yang paling tepat.",
+        "E": "SALAH. MCV 80-100 313"
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia antara 30-40 tahun ditemukan meninggal di dalam sebuah sumur. Polisi segera membawa jenazah ke RS untuk dilakukan pemeriksaan forensik. Dari pemeriksaan luar ditemukan bahwa tubuh dan pakaian korban dalam keadaan basah kuyup (+), cutis anserina (+). Dokter yang melakukan pemeriksaan forensik berencana untuk melakukan suatu pemeriksaan penunjang untuk menentukan apakah pasien meninggal karena tenggelam atau meninggal sebelum ditenggelamkan. Apa pemeriksaan yang akan dilakukan oleh dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tes apung paru",
+        "B": "Tes getah paru",
+        "C": "Tes durlacher",
+        "D": "Tes gettler",
+        "E": "Tes diatome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Tenggelam/Drowning\n1110\nDry drowning Wet drowning\nImmersion Syndrome\nSecondary\ndrowning\nPrimary SecondaryImmersion\n• Mati → tenggelam\n• Mekanisme: spasme\nlaring/refleks vagal\n• Biasanya pada: anak\nanak, dalam pengaruh\nalkohol\n• Tenggelam → mati\n• Mekanisme: aspirasi cairan → asfiksia\nAir tawar\n• Hemodilusi\n• Hipervolume\n• VF\nAir laut\n• Hemokonsentrasi\n• Hipovolume\n• Edema paru\nWhole body being under\nwater\nSubmersion Syndrome\nOnly part of the body is in\nthe water\nTenggelam →\nselamat → meninggal\nPemeriksaan luar :\n• Washer woman hand\n• Mushroom like mass\nPemeriksaan dalam :\n• Tes getah paru (lonset proef)\n• Mengetahui benda asing di dalam paru (pemeriksaan awal)\n• Tes diatome (GOLD STANDARD)\n• Mengetahui mekanisme kematian\n• Test gettler durlacher (kimia darah)\n• Menilai kadar klorida dan plasma jantung\n• Pada suhu dingin\n• Mekanisme: asistol, VF\n• Cutis anserina (+)\n\n1111\n• Terjadi aspirasi cairan\n• Aspirasi air sampai paru menyebabkan vasokonstriksi pembuluh darah paru\n• Air bergerak dengan cepat ke membran kapiler alveoli. Surfaktan menjadi rusak\nsehingga menyebabkan instabilitas alveoli, ateletaksis, dan menurunnya kemampuan\nparu untuk mengembang\n3ATenggelam/Drowning\nTipe kering (dry drowning)\n• Akibat dari reflek vagal → henti jantung atau akibat dari spasme laring karena\nmasuknya air secara tiba-tiba ke dalam hidung dan traktus respiratorius bagian atas\nTipe basah (wet drowning)\n\n1112\n• Korban masih hidup atau masih bisa diselamatkan saat hampir tenggelam. Namun...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, untuk menentukan bayi lahir hidup/mati",
+        "B": "SALAH. kurang tepat, pemeriksaan awal untuk mengetahui benda asing di dalam paru",
+        "C": "SALAH. kurang tepat, untuk menilai berat plasma jantung 1115",
+        "D": "SALAH. kurang tepat, untuk menilai kadar klorida pada jantung",
+        "E": "BENAR. Tes diatome merupakan jawaban yang paling tepat."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita usia 49 tahun berobat dengan keluhan lemas dan lesu. Pasien juga mengeluhkan mual muntah dan nafsu makan menurun. Pada pemeriksaan tanda vital didapatkan TD 120/80, HR 88, RR 24, dan T 37,0. Pada pemeriksaan fisik didapatkan konjungtiva anemis, ikterik, hepar teraba 4 cm di bawah arcus costae. Pada pemeriksaan Laboratorium didapatkan Hb 9,1, leukosit 6.300, MCV 85, MCH 30, bilirubin total 20,1 bilirubin direk 1,5, LDH meningkat, Direct Coomb test (+). Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi G6PD",
+        "B": "Anemia hemolitik autoimun",
+        "C": "Anemia penyakit kronis",
+        "D": "Thalassemia",
+        "E": "Anemia aplastik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "AIHA\n303\n• Penghancuran eritrosit oleh autoantibodi\n• Primer : tanpa adanya underlying disease\n• Sekunder: ada underlying disease, seperti limfoma, Evans syndrome, SLE,\nantiphospholipid syndrome, IBD.\n• AIHA diinduksi obat:\n• golongan penisilin, kinin, kuinidin, sulfonamid, dll\n• AIHA diinduksi aloantibodi:\n• Reaksi hemolitik transfuse\n• Penyakit hemolitik pada bayi baru lahir.\n• Warm (diperantarai IgG)\n• Cold (diperantarai IgM)\nDefinisi\nKlasifikasi\n3A\n\nWARM (70%) COLD (30%)\nSuhu aglutinasi Suhu tubuh (37⁰C) Di bawah suhu tubuh (4⁰ - 37⁰C)\nKlinis Akut dan berat ; penyakit kolagen, idiopatik Acrocyanosis (aglutiasi intravascular) ; Post infeksi, idiopatik\nPrevalensi Usia muda Usia tua\nDirect Coomb test Positif untuk IgG Positif untuk komplemen C3, IgG negatif\nTipe Autoantibodi IgG (warm agglutinin) IgM (cold agglutinin) yang mengikat komplemen (C3)\nTerapi dan\nManajemen\nKortikosteroid dosis tinggi (lini pertama)\nSplenektomi (bila terapi kortikosteroid tidak\nefektif atau dikontraindikasikan)\nAgen imunosupresif/sitotokssik\nMenghindari paparan dingin\nKortikosteroid dan splenektomi tidak begitu\nefektif\nTerapi Tranfusi pada AIHA membutuhkan perhatian khusus. Sel darah merah yang paling compatible yang diberikan.\nNamun sulit ditemukan karena autoantibodi pada pasien biasanya bereaksi dengan antigen yang terletak pada sel-\nsel darah donor.\n304\nAIHA 3A\n\nAIHA\n305\n• Normositik normokrom\n• Retikulositosis (>2%)\n• Peningkatan LDH & bilirubin indirek\n• Direct antiglobulin test (DAT) /...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. coomb’s test (-)",
+        "B": "BENAR. Kombinasi anemia normositik normokrom, ikterus dengan hiperbilirubinemia indirek dominan, hepatomegali, peningkatan LDH, dan Direct Coombs test positif merupakan temuan khas anemia hemolitik autoimun (AIHA) akibat destruksi eritrosit yang dimediasi autoantibodi.",
+        "C": "SALAH. ikterus (-)",
+        "D": "SALAH. hipokrom mikrositer",
+        "E": "SALAH. Anemia aplastik bermanifestasi sebagai pansitopenia akibat hipoplasia sumsum tulang tanpa peningkatan penanda hemolisis dan dengan Direct Coombs test negatif."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak usia 7 tahun dibawa ibunya ke poliklinik anak dengan keluhan tampak pucat sejak sebulan terakhir. Keluhan disertai sering lemas, lesu dan mudah letih. Pasien sulit berkonsentrasi di sekolah sehingga sering mendapat nilai buruk. Dari pemeriksaan fisik didapatkan HR 118, RR 24, T 36,8, sklera ikterik, hepar 3 jari bac. Pemeriksaan penunjang didapatkan Hb 5,5, leukosit 5.500, trombosit 250.000, pemeriksaan Analisa Hb didapatkan HbF 55%. Apa yang mungkin ditemukan pada pemeriksaan radiologi pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Punched out lesion",
+        "B": "Onion skin",
+        "C": "Codman triangle",
+        "D": "Sunburst appearance",
+        "E": "Hair on end appearance"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Thalassemia\n272\n• Penyakit genetic, diturunkan secara autosomal resesif akibat defek sintesis rantai globin\n• Anemia, ikteris\n• Hepatosplenomegaly\n• Facies cooley/rodent face\n• Hiperpigmentasi\n• Riwayat keluarga thalassemia\n• Riwayat transfusi\nDefinisi\nHb Normal Klinis\nHair on end\nappereanceFascies cooley Splenomegaly\n2\n\nThalassemia\nThallasemia Klasifikasi\nMinor\nFenotip\nGenotip\nMayor\nAsimptomatik\nTransfusion\nDependent\nTransfusion\nDependent\nBeta\nAlfa\nAsimptomatik\nTransfusion\nDependent\nTransfusion\nDependent\n\n274\nThalassemia Beta\n• Mutasi kromosom 11, mayoritas di Indonesia\nMinor\n• Asimtomatik\n• Terdeteksi saat screening MDT\nMayor\n• Anemia berat\n• Gejala muncul setelah usia 6 bulan\n• Transfusi seumur hidup\n• Splenomegali\nThalassemia Alfa\n• Delesi kromosom 16\nMinor\n• A-thal 2/ silent carrier state\n• A-thal 1/ a-thal carrier\n• Asimtomatik / anemia ringan\nHbh DiseaseHbh Disease\n• Hb dengan 4 rantai beta\n• Anemia hemolitik\n• Splenomegali\nHb BartsHb Barts\n• Hb dengan 4 rantai gamma\n• Hidrops fetalis, IUFD\nKlasifikasi\nThalassemia 2\n\nThalassemia\n275\n• Darah tepi:\n• Mikrositik hipokrom\n• Anisositosis, poikilositosis\n• Sel target\n• Howell-jelly body\n• Elektroforesis Hb (Gold Standard)\n• Thalassemia alfa :\nHbH dan Hb Bart’s\n• Thalassemia beta :\nHbA1 ↓, HbA2 ↑ , HbF ↑\nTarget Cell\nHowell jelly body\nPemeriksaan Penunjang\n2\n\nThalassemia\n276\n• Hemolisis kronis → Overload besi → Hemosiderosis\n• Tatalaksana:\n• Iron Chelating Agent (deferoxamine/deferiprone/deferiprox) → ↓...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. multiple myeloma",
+        "B": "SALAH. Ewing sarcoma 277",
+        "C": "SALAH. Ewing sarcoma/osteosarcoma",
+        "D": "SALAH. osteosarcoma",
+        "E": "BENAR. Hair on end appearance merupakan jawaban yang paling tepat."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki usia 3 tahun, dibawa orang tuanya dengan keluhan timbul bintik-bintik merah sejak 1 minggu yang lalu. Anak tampak pucat dan sering mengalami demam tapi tidak tinggi sejak 4 minggu yang lalu. Pemeriksaan didapatkan limfadenopati regional, hepatosplenomegali, dan ptekie. Pemeriksaan laboratorium didapatkan Hb 8,5, leukosit 69.000, trombosit 39.000, LED 100 mm, hematokrit 22%. Dari pemeriksaan hapusan darah tepi ditemukan limfoblast 25%. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia limfositik kronik",
+        "B": "Leukemia mieloblastik kronis",
+        "C": "Limfoma Burkitt",
+        "D": "Leukemia limfoblastik akut",
+        "E": "Leukemia mieloblastik akut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Leukemia\n279\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\n280\n• Keganasan hematologi yang ditandai dengan meningkatnya jumlah leukosit prematur\ndi peredaran darah\n• Akut\n• Acute lymphoblastic leukemia (ALL)\n• Acute myeloid leukemia (AML)\n• Kronis\n• Chronic lymphocytic leukemia (CLL)\n• Chronic myeloid leukemia (CML)\n2\nDefinisi\nKlasifikasi\n\n281\n• Keganasan pada sel lini limfoid (sel B atau T) yang ditandai dengan sel blas\nyang banyak\n• Idiopatik\n• Kelainan gentik/kromosom (sering pada Down syndrome)\nMerupakan keganasan paling sering pada anak-anak dengan puncak insidensi\npada usia 2-5 tahun\n2\nDefinisi\nEtiologi\n\n282\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Demam tanpa infeksi\n• Limfadenopati yang tidak nyeri, persisten dan progresif\n• Nyeri tulang\n• Meningeal leukemia (tanda & gejala meningitis akibat infiltrasi sel blas)\n• Obstruksi jalan napas akibat...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Leukemia limfositik kronik umumnya menyerang usia dewasa tua dan pada apusan darah tepi didominasi limfosit matang beserta smudge cell.",
+        "B": "SALAH. Leukemia mieloblastik kronis jarang terjadi pada balita dan ditandai oleh dominasi seri mieloid matang dengan sel blas kurang dari 20%.",
+        "C": "SALAH. Limfoma Burkitt umumnya muncul sebagai massa tumor padat yang tumbuh cepat di rahang atau abdomen, bukan leukositosis berat dengan 25% limfoblas di darah tepi.",
+        "D": "BENAR. Anak usia 3 tahun dengan manifestasi kegagalan sumsum tulang (anemia dan ptekie akibat trombositopenia), organomegali (limfadenopati dan hepatosplenomegali), serta temuan limfoblas ≥20% (25%) pada apusan darah tepi menegakkan diagnosis leukemia limfoblastik akut.",
+        "E": "SALAH. Leukemia mieloblastik akut ditandai oleh dominasi mieloblas dan temuan Auer rod serta jauh lebih sering dijumpai pada pasien dewasa dibanding anak usia 3 tahun."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Mei 2023 Pasien laki-laki 6 tahun dikelukan lemas dan pucat selama 1 bulan terakhir. Pasien sulit makan dan tidak menyukai sayuran maupun daging. Pasien sehari-hari diasuh neneknya karena orangtuanya bekerja di luar kota. Hasil pemeriksaan didapatkan TD 90/60, HR 90, RR 24, T 36,7, konjungtiva anemis, atrofi papil lidah. Pada pemeriksaan penunjang didapatkan Hb 6,6, leukosit 4100, trombosit 389.000 MCV 68, MCH 19, MCHC 22. Apakah jenis anemia pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia Defisiensi G6PD",
+        "B": "Anemia Hemolitik",
+        "C": "Anemia Defisiensi B12",
+        "D": "Anemia Defisiensi Eritropoitin",
+        "E": "Anemia Defisiensi Besi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\nAnemia Defisiensi Besi\n319\n• Kegagalan pembentukan Hb akibat defisiensi besi (berperan dalam pembentukan heme)\nAtrofi papil lidah\nAngular chelitis\nGlositis Pica\nKoilonichia / spoon nail\nKlinis\n4A\nDefinisi\n\nAnemia Defisiensi Besi\n320\n• Teardrop cell\n• Pencil cell / cigar cell\n• Poikilositosis dan anisositosis\nDarah Tepi\nProses Eritropoiesis\n4A\n\nAnemia Defisiensi Besi\n321\nTanpa gejala klinis:\n• Tingkatkan asupan besi: daging merah, hati ayam.\n• Hindari: Teh, kopi, PPI, Antasida\nDengan gejala klinis:\nLini pertama = Besi elemental 150-200mg\n• Ferro Sulfat → mengandung 20% besi elemental\nSediaan 325 mg (65 mg besi elemental) → 3x1\n• Ferro fumarate → mengandung 33% besi elemental\nSediaan 325 mg (107mg besi elemental) → 2x1\n• Ferro Glukonat → mengandung 12 % besi elemental\nSediaan 325 mg (39mg besi elemental) → 4x1\nLini kedua = Besi parenteral\nDiberikan bila terdapat malabsorbsi atau intoleransi\nterhadap sediaan oral\nSupportif = Vit C → tambah absorbs zat besi\nHb <7 atau ada gangguan hemodinamik → Transfusi PRC\nTatalaksana\nTarget : Hb meningkat 1\ng/dl dalam 2...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. bite cells",
+        "B": "SALAH. jaundice",
+        "C": "SALAH. hypersegmented neutrophil 323",
+        "D": "SALAH. anemia CKD",
+        "E": "BENAR. Anemia Defisiensi Besi merupakan jawaban yang paling tepat."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia antara 60-70 tahun ditemukan dalam kondisi meninggal dunia di dalam sebuah sumur. Polisi segera membawa jenazah ke RS untuk dilakukan pemeriksaan forensik. Dari pemeriksaan luar ditemukan bahwa tubuh dan pakaian korban dalam keadaan basah kuyup (+), cutis anserina (+). Dokter yang melakukan pemeriksaan forensik berencana untuk melakukan suatu pemeriksaan penunjang awal untuk mengetahui benda asing di dalam paru. Apa pemeriksaan yang akan dilakukan dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tes apung paru",
+        "B": "Tes getah paru",
+        "C": "Tes diatome",
+        "D": "Tes gettler",
+        "E": "Tes durlacher"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Tenggelam/Drowning\n1089\nDry drowning Wet drowning\nImmersion Syndrome\nSecondary\ndrowning\nPrimary SecondaryImmersion\n• Mati → tenggelam\n• Mekanisme: spasme\nlaring/refleks vagal\n• Biasanya pada: anak\nanak, dalam pengaruh\nalkohol\n• Tenggelam → mati\n• Mekanisme: aspirasi cairan → asfiksia\nAir tawar\n• Hemodilusi\n• Hipervolume\n• VF\nAir laut\n• Hemokonsentrasi\n• Hipovolume\n• Edema paru\nWhole body being under\nwater\nSubmersion Syndrome\nOnly part of the body is in\nthe water\nTenggelam →\nselamat → meninggal\nPemeriksaan luar :\n• Washer woman hand\n• Mushroom like mass\nPemeriksaan dalam :\n• Tes getah paru (lonset proef)\n• Mengetahui benda asing di dalam paru (pemeriksaan awal)\n• Tes diatome (GOLD STANDARD)\n• Mengetahui mekanisme kematian\n• Test gettler durlacher (kimia darah)\n• Menilai kadar klorida dan plasma jantung\n• Pada suhu dingin\n• Mekanisme: asistol, VF\n• Cutis anserina (+)\n\n1090\n• Terjadi aspirasi cairan\n• Aspirasi air sampai paru menyebabkan vasokonstriksi pembuluh darah paru\n• Air bergerak dengan cepat ke membran kapiler alveoli. Surfaktan menjadi rusak\nsehingga menyebabkan instabilitas alveoli, ateletaksis, dan menurunnya kemampuan\nparu untuk mengembang\n3ATenggelam/Drowning\nTipe kering (dry drowning)Tipe kering (dry drowning)\n• Akibat dari reflek vagal → henti jantung atau akibat dari spasme laring karena\nmasuknya air secara tiba-tiba ke dalam hidung dan traktus respiratorius bagian atas\nTipe basah (wet drowning)Tipe basah (wet drowning)\n\n1091\n• Korban masih hidup atau masih...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, untuk mengetahui bayi lahir hidup atau mati",
+        "B": "BENAR. Tes getah paru merupakan jawaban yang paling tepat.",
+        "C": "SALAH. kurang tepat, untuk mengetahui mekanisme kematian",
+        "D": "SALAH. kurang tepat, untuk menilai kadar klorida",
+        "E": "SALAH. kurang tepat, untuk menilai berat plasma jantung 1092"
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki usia 5 tahun dibawa orang tuanya berobat karena timbul bintik-bintik merah sejak 1 minggu yang lalu. Anak tampak pucat dan sering mengalami demam sejak dua bulan terakhir. Pemeriksaan didapatkan limfadenopati regional, hepatosplenomegali, dan ptekie. Pemeriksaan laboratorium didapatkan Hb 7,5, leukosit 95.000, trombosit 35.000, LED 100 mm, hematocrit 22%. Dari pemeriksaan hapusan darah tepi ditemukan limfoblast 25%. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CLL",
+        "B": "CML",
+        "C": "AML",
+        "D": "ALL",
+        "E": "Anemia aplastik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Leukemia\n303\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\nLeukemia Limfoblastik Akut\n304\n• Keganasan pada sel lini limfoid (sel B atau T) yang ditandai dengan sel blas\nyang banyak\n• Idiopatik\n• Kelainan gentik/kromosom (sering pada Down syndrome)\nMerupakan keganasan paling sering pada anak-anak dengan puncak insidensi\npada usia 2-5 tahun\n2\nDefinisi\nEtiologi\n\nLeukemia Limfoblastik Akut\n305\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Demam tanpa infeksi\n• Limfadenopati yang tidak nyeri, persisten dan progresif\n• Nyeri tulang\n• Meningeal leukemia (tanda & gejala meningitis akibat infiltrasi sel blas)\n• Obstruksi jalan napas akibat infiltrasi sel blas pada timus\n• Pembesaran...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. basket cell",
+        "B": "SALAH. kromosom Philadelphia",
+        "C": "SALAH. auer’s rod",
+        "D": "BENAR. ALL merupakan jawaban yang paling tepat.",
+        "E": "SALAH. leukopenia"
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria mengalami insiden dibacok secara tiba-tiba oleh orang yang tidak dikenal. la langsung dibawa ke rumah sakit dengan keadaan tidak sadar. Pada pemeriksaan tanda vital didapatkan kesadaran sopor, TD 80/60, HR 120, RR 20, T 36.6. Terdapat luka terbuka pada bagian leher. Kondisi pasien belum stabil sehingga saat ini pasien dirawat di ICU. Kemudian polisi datang membawa surat permintaan visum. Apa kesimpulan derajat luka yang paling tepat untuk dituliskan pada visum saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Termasuk luka derajat berat",
+        "B": "Termasuk luka derajat sedang",
+        "C": "Termasuk luka derajat ringan",
+        "D": "Derajat luka belum dapat ditentukan",
+        "E": "Luka dapat menyebabkan kematian"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Derajat Perlukaan\n1061\nLuka Ringan → KUHP Pasal 352Luka Ringan → KUHP Pasal 352\n• Tidak menimbulkan penyakit atau halangan untuk menjalankan jabatan atau pekerjaan\n• Umumnya tanpa luka, atau dengan luka lecet/memar atau tidak menurunkan fungsi alat tubuh\nLuka Sedang → KUHP Pasal 351 (1) dan Pasal 353 (3)Luka Sedang → KUHP Pasal 351 (1) dan Pasal 353 (3)\n• Di antara luka ringan dan berat, mengakibatkan korban tidak dapat melakukan pekerjaannya\nkarena sakit yang dialami, tetapi tidak sampai mengakibatkan luka berat\nLuka Berat → KUHP Pasal 90Luka Berat → KUHP Pasal 90\n• Jatuh sakit atau mendapat luka yang tidak memberi harapan akan sembuh sama sekali atau\nmenimbulkan bahaya maut\n4A\n\nDerajat Perlukaan\n• Jatuh sakit atau mendapat luka yang tidak memberi harapan akan sembuh sama\nsekali atau yang menimbulkan bahaya maut\n• Tidak mampu terus menerus untuk menjalankan tugas dan jabatan atau mata\npencahariannya\n• Kehilangan salah satu panca indera\n• Mendapat cacat berat\n• Menderita sakit lumpuh\n• Terganggunya daya pikir selama 4 minggu lebih\n• Gugur atau matinya kandungan seorang perempuan\n1062\n4A\nKUHP Pasal 90 (Luka Berat)KUHP Pasal 90 (Luka Berat)\n\nVisum et Repertum\n1063\n4A\nVeR Hidup (Ante-Mortem)VeR Hidup (Ante-Mortem)\nPada pemeriksaan korban hidup, visum et repertum dibagi menjadi:\nVeR Definitif/Biasa/TetapVeR Definitif/Biasa/Tetap\n•Korban tidak memerlukan\nperawatan dan pemeriksaan\nlanjutan.\n•Derajat luka sudah dapat\ndisimpulkan dari pemeriksaan\nVeR SementaraVeR...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. menyebabkan kematian/kecacatan permanen, mengganggu pekerjaan",
+        "B": "SALAH. mengakibatkan korban tidak dapat melakukan pekerjaannya tetapi tidak sampai luka berat",
+        "C": "SALAH. luka tidak menyebabkan kecacatan/kematian",
+        "D": "BENAR. Derajat luka belum dapat ditentukan merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak tepat"
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien laki-laki usia 14 tahun datang ke RS dengan keluhan pucat, letih dan lelah sejak 1 hari yang lalu. Keluhan disertai mata berkunang-kunang, tidak nafsu makan dan mual. Pada pemeriksaan fisik pasien tampak pucat, konjugtiva anemis, sklera subikterik, hepatosplenomegali (+), tanda vital didapatkan TD 90/60, HR 98, RR 20, T 37,0. Dari pemeriksaan penunjang didapatkan Hb 9, basophilic stippling, dan sel target. Apakah diagnosis yang paling mungkin pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi besi",
+        "B": "Anemia megaloblastik",
+        "C": "Thalasemia",
+        "D": "DIC",
+        "E": "Anemia aplastik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Thalassemia\n282\n• Penyakit genetic, diturunkan secara autosomal resesif akibat defek sintesis rantai globin\n• Anemia, ikteris\n• Hepatosplenomegaly\n• Facies cooley/rodent face\n• Hiperpigmentasi\n• Riwayat keluarga thalassemia\n• Riwayat transfusi\nDefinisi\nHb Normal Klinis\nHair on end\nappereanceFascies cooley Splenomegaly\n2\n\nThalassemiaThallasemiaThallasemia\nKlasifikasi\nMinor\nFenotip\nGenotip\nMayor\nAsimptomatik\nTransfusion\nDependent\nTransfusion\nDependent\nBeta\nAlfa\nAsimptomatik\nTransfusion\nDependent\nTransfusion\nDependent\n\n284\nThalassemia Beta\n• Mutasi kromosom 11, mayoritas di Indonesia\nMinor\n• Asimtomatik\n• Terdeteksi saat screening MDT\nMayor\n• Anemia berat\n• Gejala muncul setelah usia 6 bulan\n• Transfusi seumur hidup\n• Splenomegali\nThalassemia Alfa\n• Delesi kromosom 16\nMinor\n• A-thal 2/ silent carrier state\n• A-thal 1/ a-thal carrier\n• Asimtomatik / anemia ringan\nHbh DiseaseHbh Disease\n• Hb dengan 4 rantai beta\n• Anemia hemolitik\n• Splenomegali\nHb BartsHb Barts\n• Hb dengan 4 rantai gamma\n• Hidrops fetalis, IUFD\nKlasifikasi\nThalassemia 2\n\nThalassemia\n285\n• Darah tepi:\n• Mikrositik hipokrom\n• Anisositosis, poikilositosis\n• Sel target\n• Howell-jelly body\n• Elektroforesis Hb (Gold Standard)\n• Thalassemia alfa :\nHbH dan Hb Bart’s\n• Thalassemia beta :\nHbA1 ↓, HbA2 ↑ , HbF ↑\nTarget Cell\nHowell jelly body\nPemeriksaan Penunjang\n2\n\nThalassemia\n286\n• Hemolisis kronis → Overload besi → Hemosiderosis\n• Tatalaksana:\n• Iron Chelating Agent (deferoxamine/deferiprone/deferiprox) → ↓...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pencil cell",
+        "B": "SALAH. hipersegmented neutrophils",
+        "C": "BENAR. Thalasemia merupakan jawaban yang paling tepat.",
+        "D": "SALAH. faktor koagulasi abnormal",
+        "E": "SALAH. pansitopenia"
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Pasien erempuan usia 31 tahun, berkonsultasi ke dokter karena sering mimisan sejak 2 minggu ini. Pada bagian perut dan tungkai bawah didapatkan bercak merah. Pemeriksaan fisik didapatkan konjungtiva anemis (+/+), TD 100/60, HR 88, RR 20, T 37.7, tedapat purpura dan ekimosis di regio abdomen. Pemeriksaan darah didapatkan Hb 7,8; leukosit 88.000; trombosit 95.000. Pada apusan darah didapatkan gambaran dominan sel myeloid Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AML",
+        "B": "ALL",
+        "C": "CML",
+        "D": "CLL",
+        "E": "ITP nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "277\n• Keganasan hematologi yang ditandai dengan meningkatnya jumlah leukosit prematur\ndi peredaran darah\n• Akut\n• Acute lymphoblastic leukemia (ALL)\n• Acute myeloid leukemia (AML)\n• Kronis\n• Chronic lymphocytic leukemia (CLL)\n• Chronic myeloid leukemia (CML)\n2\nDefinisi\nKlasifikasi\nnurin19001@mail.unpad.ac.id\n\n278\n• Keganasan pada sel lini myeloid yang ditandai dengan sel blas yang banyak\n• Idiopatik\n• Gangguan hematopoietik lain (anemia aplastik, CML)\n• Kelainan genetik/kromosom (sering pada Down syndrome)\n• Faktor lingkungan (radiasi, paparan benzena)\nSering terjadi pada lansia > 65 tahun\n2\nDefinisi\nEtiologi\nnurin19001@mail.unpad.ac.id\n\n279\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Leukemia Kutis (Sarkoma Mieloid)\n• Lesi kulit nodular berwarna ungu/biru\n• Hiperplasia gingiva\n• Akibat mieloblas yang menginfiltrasi mukosa\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis AML\nnurin19001@mail.unpad.ac.id\n\n280\n• Darah lengkap:\n• Anemia dan trombositopenia\n• Leukositosis atau lekopenia\n• Hapusan darah tepi: sel myeloblas meningkat\n• Auer rods: badan inklusi sitoplasma berbentuk tongkat berwarna merah yang ditemukan pada mieloblas\n• Aspirasi dan biopsi sumsum tulang (Gold Standard): Tes konfirmasi AML\n• Sel mieloblas > 20%\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien dewasa muda dengan gejala kegagalan sumsum tulang akut (anemia, purpura, epistaksis, leukositosis 88.000/µL, dan trombositopenia) disertai dominasi sel mieloid pada apusan darah tepi paling sesuai dengan leukemia mieloid akut (AML).",
+        "B": "SALAH. ALL lebih sering menyerang anak-anak dengan dominasi sel limfoblas pada apusan darah tepi, bukan dominasi sel mieloid.",
+        "C": "SALAH. CML umumnya berjalan kronis disertai splenomegali masif dan maturasi seri mieloid lengkap, bukan presentasi perdarahan akut dengan trombositopenia pada apusan dominan mieloid tanpa organomegali.",
+        "D": "SALAH. CLL merupakan leukemia kronis pada usia lanjut yang pada apusan darah tepi didominasi sel limfosit matur, bukan sel mieloid pada kasus akut.",
+        "E": "SALAH. ITP hanya menunjukkan trombositopenia terisolasi tanpa anemia berat, leukositosis ekstrem, ataupun dominasi sel mieloid."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Perempuan berusia 22 tahun datang dengan keluhan sering mengalami mimisan. Pasien juga mengeluh di perut kiri atas membesar dan tidak nyeri, berat badan menurun, keringat malam disertai demam. Dari pemeriksaan fisik didapatkan TTV dalam batas normal. Abdomen didapatkan splenomegaly schuffner V. Hasil laboratorium Hb 11, leukosit 75.000, trombosit 25.000. Pada hapusan darah tepi didapatkan peningkatan myeloblast. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia limfoblastik akut",
+        "B": "Leukemia mieloblastik akut",
+        "C": "Limfoma Burkitt",
+        "D": "Leukemia limfositik kronik",
+        "E": "Leukemia mieloblastik kronis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Leukemia\n294\nLeukemia\nAkut\nSel blast > 20%\n(-) organomegali\nLeukosit > 30.000\nAML\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nDewasa Muda\nHipertrofi ginggiva\nPx: Myeloblast (+)\nAuer Rod\nKronik\nSel blast < 20%\n(+) organomegali\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\n90% anak\nNyeri sendi\nPx: Limfoblast (+)\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nMutasi bcr-abl\nPx: Myelosit (+)\nKromosom philadelpia\nSmudge Cell/\nBasket Cell\nSmudge Cell/\nBasket Cell\nTips Menjawab Soal UKMPPD\n• Pemeriksaan Penunjang terbaik : Aspirasi Sumsum\nTulang\n• Tatalaksana Definitive : Transplantasi sumsum tulang\nALL CML CLL\n\nLeukemia Myeloid Akut\n295\n• Keganasan pada sel lini myeloid yang ditandai dengan sel blas yang banyak\n• Idiopatik\n• Gangguan hematopoietik lain (anemia aplastik, CML)\n• Kelainan genetik/kromosom (sering pada Down syndrome)\n• Faktor lingkungan (radiasi, paparan benzena)\nSering terjadi pada lansia > 65 tahun\n2\nDefinisi\nEtiologi\n\nLeukemia Myeloid Akut\n296\n• Gejala anemia: lemas, tidak bersemangat\n• Gejala trombositopenia: Epistaksis, perdarahan gusi, petekie\n• Hepatosplenomegali: Akibat infiltrasi sel blas, insidensi pada ALL > AML\n• Sindrom lukostatsis: Pengentalan darah akibat jumlah leukosit yang terlalu banyak (>\n100.000/mm3)\n• Leukemia Kutis (Sarkoma Mieloid)\n• Lesi kulit nodular berwarna ungu/biru\n• Hiperplasia gingiva\n• Akibat mieloblas yang menginfiltrasi mukosa\n2\nManifestasi Klinis Leukemia Akut (ALL & AML)\nManifestasi Klinis AML\n\nLeukemia Myeloid...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. predisposisi pada anak anak",
+        "B": "BENAR. Leukemia mieloblastik akut merupakan jawaban yang paling tepat.",
+        "C": "SALAH. starry sky appearance",
+        "D": "SALAH. basket cell",
+        "E": "SALAH. kromosom Philadelphia"
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Perempuan berusia 22 tahun datang dengan keluhan sering mengalami mimisan. Pada pemeriksaan fisik didapatkan TD 110/80 mmHg, HR 76 x/menit, RR 20 x/menit. Dari hasil pemeriksaan darah rutin didapatkan Hb 8,3, leukosit 2.100, trombosit 88.000, dan hematokrit 17,1%. Dari apusan darah tepi tidak ditemukan sel blast dan ditemukan retikulosit 0,5%. Dari hasil aspirasi sumsum tulang ditemukan adanya hiposeluler dengan sebagian limfosit. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemofilia",
+        "B": "Leukemia",
+        "C": "Thalasemia",
+        "D": "Anemia aplastik",
+        "E": "Anemia defisiensi besi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anemia Aplastik\n302\n• Idiopatik\n• Radiasi\n• Obat dan bahan kimia: kemoterapi, benezene, gold,\nkloramfenikol, hydantoin, carbamazepine\n• Infeksi virus : hepatitis,EBV, CMV, parvovirus, IV-1\n• Penyakit imun\n• Hemoglobinuria paroksismal nocturnal\n• Kehamilan\n• Anemia yang bersifat berat atau fatal yang disebabkan karena penurunan dari produksi eritrosit, leukosit dan\ntrombosit (pansitopenia) yang disebabkan oleh gangguan stem cell pada sumsum tulang.\nDefinisi\nEtiologi\n2\n\nAnemia Aplastik\n303\nGOLD STANDARD :\n• Biopsi Sumsum Tulang → Hypocellular with fat (hiposeluler,\nbanyak lemak)\nManifestasi Klinis\n• Anemia\n• 5L : lemah, letih, lesu, lunglai, lalai, lupa\n• Pucat, pusing, jantung berdebar, dyspnea, penglihatan kabur, telinga berdenging\n• Trombositopenia\n• Perdarahan mukosa\n• Perdarahan bawah kulit (memar)\n• Leukopenia\n• Rentan terhadap infeksi\n• Demam\nPemeriksaan Penunjang\n2\n\nAnemia Aplastik\nIdentifikasi Dan Tatalaksana Etiologi Dasar\nTerapi Suportif:\n•Transfusi darah (Pada Hb<7)\n•Pencegahan perdarahan\n•Pencegahan infeksi\nTatalaksana Definitif:\n•Transplantasi sumsum tulang\n•HLA matched donor (biasanya didapat dari saudara)\nTerapi Imunosupresi:\n•Antithymocyteglobulin (ATG)\n•Antilymphocyteglubulin(ALG)\n•Cyclosporin\n•Intensive immunosupression: cyclophosphamide\n•Corticosteroids\n304\nTatalaksana\n2\n\n305\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. gangguan hemostasis",
+        "B": "SALAH. leukositosis",
+        "C": "SALAH. gejala hemolitik",
+        "D": "BENAR. Anemia aplastik merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak terdapat tanda hemolisis"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien usia 34 tahun datang ke poliklinik dengan keluhan mudah lelah dan sulit berkonsentrasi saat bekerja sejak 2 bulan yang lalu. Keluhan disertai dengan kram dan kesemutan pada kedua tungkai. Pada pemeriksaan tanda vital didapatkan TD 120/80, HR 75, RR 24, dan T 37, konjungtiva anemis (+/+). Pada pemeriksaan lab didapatkan Hb 9,1, MCV 120, MCH 33, MCHC 36. Apa pemeriksaan penunjang paling tepat untuk diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elektroforesis Hb",
+        "B": "Uji schilling",
+        "C": "Aspirasi sumsum tulang",
+        "D": "Apusan darah tepi",
+        "E": "Profil besi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anemia Makrositer\nMegaloblastik\nHipersegmented neutrophils (+)\nAnemia Makrositer\nNon Megaloblastik\nHipersegmented neutrophils (-)\n• Penyakit hati\n• AlkoholDefisiensi B 9Defisiensi B 12\n• Manifestasi Khas:\n• Gangguan neurologis\n(+) (kesemutan, kebas)\n• Glossitis atrofi\n• Pemeriksaan Penunjang:\nSchilling Test\n• Etiologi:\n• Fenitoin\n• Malabsorbsi\n• Kehamilan\n• Gangguan Neurologis (-)\nB12 → Vegan, post gastrektomi, faktor instrinsik\nB9 → Bumil, karnivora, alkoholik, konsumsi obat pirimetamin\n\n282\nDefinisi\n• Anemia yang disebabkan oleh defisiensi vitamin B12\n(kobalamin) → sintesis eritrosit dan myelinisasi sistem\nsaraf\nEtiologi\n• Malabsorpsi\n• Faktor intrinsik (IF) → gastritis atrofi autoimun\n(anemia pernisiosa)\n• Gastrektomi\n• Chron disease\n• Malnutrisi\n• Vegan/vegetarian\n2Anemia Defisiensi Vit B12\n\nAnemia Defisiensi Vit B12\n• MCV meningkat, hitung retikulosit rendah\n• Apusan darah tepi\n– Makroovalosit (sel eritrosit besar dan berbentuk oval)\n– Hypersegmented neutrofil\n• Vit B 12 serum rendah (<100 pg/mL)\n• Meningkatnya kadar asam metilmalonic dan homosistein\n• GOLD STANDARD → Tes SCHILLING untuk menilai kadar vitamin B12\n283\nDiagnosis\nTatalaksana\n• Vitamin B12 parenteral (IM atau SC) 1 mg/hari selama 1 minggu\n• Dilanjutkan dengan 1 mg/minggu selama 4 minggu, lalu 1 mg/bulan\n• Sediaan oral kurang efektif apabila terdapat gangguan absorpsi vitamin\nB12 di gastrointestinal\n2\nRESEKSI USUS\nMemicu Defisiensi Vit B12\n\n284\nAnemia Defisiensi Vit B9\nEtiologi\n• Diet yang kurang...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. thalassemia",
+        "B": "BENAR. Uji schilling merupakan jawaban yang paling tepat.",
+        "C": "SALAH. anemia aplastik",
+        "D": "SALAH. tidak spesifik",
+        "E": "SALAH. anemia defisiensi besi 286"
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria usia 35 tahun datang ke poliklinik dengan keluhan badan terasa lemas sejak 1 minggu. Dari pemeriksaan fisik tanda-tanda vital dalam batas normal, hepar teraba 4 cm bawah arcus costarum, ruang traube terisi. Konjungtiva anemis dan sklera ikterik. Pemeriksaan darah rutin ditemukan Hb 8,5, leukosit 5300, trombosit 285.000. Pasien mengatakan baru saja melakukan penelitian mengenai Komodo. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia hemolitik autoimun",
+        "B": "Anemia defisiensi G6PD",
+        "C": "Anemia penyakit kronis",
+        "D": "Thalassemia",
+        "E": "Anemia aplastic"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "310\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon imun\nAIHA,\nInkompabilitas\nABO-Rh\nG6PD, Malaria\nWBC, Trombosit\nN\n↓\nJaundice\n-\nCoombs Test\n+\n-\n+\n\nAnemia Defisiensi G6PD\nDefisiensi Glukosa-6-fosfat Dehidrogenase (G6PD)\n•Enzimopati terkait kromosom X yang paling umum diderita manusia\n•Prevalensi tinggi terutama di daerah endemis malaria termasuk Asia Tenggara → Indonesia\n•Gen G6PD terletak pada regio telomeric lengan Panjang kromosom X (band Xq28), dekat dengan gen hemofilia\nA, diskeratosis kongenital dan buta warna\n311\n3A\n\nAnemia Defisiensi G6PD\n312\nManifestasi Klinis\n• Sebagian besar penderita defisiensi G6PD bersifat asimptomatik\n• Gejala muncul bila eritrosit mengalami stres oksidatif dipicu obat (paling sering), infeksi, maupun konsumsi\nkacang fava.\n• Manifestasi klinis → anemia hemolitik akut yang diinduksi obat maupun infeksi, favisme, ikterus neonatorum\nmaupun anemia hemolitik non-sferosis kronis.\n• Hemolisis akut → rasa lemah, nyeri punggung, anemia dan ikterus.\n• Terjadi peningkatan kadar bilirubin tidak terkonjugasi, laktat dehidrogenase dan retikulositosis.\nPemeriksaan Penunjang\nHeinz body pada\npewarnaan\nsupravitas presipitat\nhemoglobin\nterdenaturasi\nRed cells with\ncharacteristic bite\nlike deformity\n3A\n\nAnemia Defisiensi G6PD\nDefinite Risk Possible Risk Doubtful Risk\nAntimalarias Primaquine Chloroquine Quinine\nDapsone/Chlorproguanil\nSulphonamides/sulphones...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Coombs test (+)",
+        "B": "BENAR. Anemia defisiensi G6PD merupakan jawaban yang paling tepat.",
+        "C": "SALAH. riwayat penyakit kronis",
+        "D": "SALAH. anemia mikrositer",
+        "E": "SALAH. pansitopenia"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien laki-laki 50 tahun mengeluh kesemutan dan sakit kepala sejak 1 tahun terakhir. Keluhan kadang disertai nyeri di ekstremita dan nyeri dada. Wajah pasien juga nampak memerah. Pemeriksaan fisik didapatkan TD 150/90, HR 80, RR 20, T 37.5 C; plethora (+) ekstremitas; lien schuffner II. Pemeriksaan laboratorium Hb 17; leukosit 18.000; trombosit 500.000; Ht 55%. Apakah etiologi yang paling mungkin pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dehidrasi",
+        "B": "Kompensasi tubuh di area miskin oksigen",
+        "C": "Hipoproduksi sumsung tulang",
+        "D": "Mutasi gen JAK2",
+        "E": "Hematopoiesis masif sel darah merah"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Polisitemia\nPolisitemia\nKlasifikasi\nSekunder\n(EPO↑)\nAbsolut\nRelatif\nPrimer\n(EPO↓/N)\nHypoxia-driven\nPolisitemia\nVera\nHemokonsentrasi\nHypoxia-\nindependent\nHigh Altitude\nCardiopulmonary\ndisease\nRenal cyst/tumor\nExtrarenal tumor\n\nDefinisi\n• Kondisi dimana Hb berada di atas nilai normal\n• Hb Laki-laki > 16,5\n• Hb Perempuan > 16\n• Kelainan neoplastik myeloproliferatif kronik à peningkatan eritrosit\n• 90% Akibat mutasi gen JAK2\nEtiologi Patofisiologi\nEritrosit\nLeukosit\nPlatelet Mutasi\ngen JAK2\nHematopoietic\nStem Cell\nSelalu aktif\ntanpa eritropoietin\n2\n\n• Biasanya asimptomatik à terdeteksi saat\nscreening\n• Gejala non spesifik : mudah Lelah, pusing,\nnyeri kepala\n• Sindrom Hiperviskositas:\n• Perdarahan mukosa\n• Gejala neurologis\n• Gangguan penglihatan\n• Plethora à wajah memerah\n• Pruritus\n• Tinnitus\n• Hipertensi\n• Splenomegali\nP V R\nMED+EASY\nPlethora\nPruritus\nhiperViskositas (perdarahan mukosa)\nRBC meningkat (HB meningkat)\nManifestasi Klinis\n2\n\nKriteria Mayor Kriteria Minor\nPeningkatan eritrosit\n• Hb >16,5 g/dL pada pria atau > 16 g/dL pada\nwanita\n• Ht >49% pada pria atau >48% pada wanita\n• Meningkatnya red cell mass\nKadar eritropoietin rendah\nBiopsi sumsum tulang\n• Hiperselularitas sel eritrosit, granulosit, dan\ntrombosit\nMutasi gen JAK2\nKriteria Diagnosis: 3 Mayor ATAU 2 Mayor Pertama + Minor\n300\nDiagnosis\n2\n\n• Phlebotomi\n• 200-500cc/minggu (hingga Ht max 45%)\n• Hidroksiurea\n• 15 mg/KgBB/hari\n• JAK2 inhibitor\n• Ruxolitinib\n• Suportif\n• Aspirin 1x80 mg à mencegah trombosis\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dehidrasi hanya menyebabkan polisitemia relatif akibat hemokonsentrasi tanpa disertai splenomegali maupun peningkatan leukosit dan trombosit.",
+        "B": "SALAH. Kompensasi hipoksia kronis memicu polisitemia sekunder yang umumnya hanya meningkatkan eritrosit/hemoglobin tanpa splenomegali, leukositosis, ataupun trombositosis.",
+        "C": "SALAH. Hipoproduksi sumsum tulang justru menyebabkan penurunan jumlah sel darah (pansitopenia), bukan peningkatan seluruh lini sel darah.",
+        "D": "BENAR. Temuan plethora, splenomegali (Schuffner II), serta peningkatan ketiga lini sel darah (eritrosit/hematokrit, leukosit, dan trombosit) khas untuk polisitemia vera yang mayoritas disebabkan oleh mutasi somatik gen JAK2.",
+        "E": "SALAH. Hematopoiesis masif sel darah merah merupakan gambaran proses patofisiologis eritropoiesis yang terjadi, namun bukan etiologi molekuler primer di balik polisitemia vera dan keterlibatan pansitosis."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi: AIPKI Batch Mei 2024 Seorang laki-laki berusia 35 tahun datang ke IGD setelah jatuh saat sedang mengendarai sepeda. Saat terjatuh, betis pasien terkena tepi jalan sehingga mengalami luka. Pada pemeriksaan fisik di betis pasien ditemukan luka dengan ukuran 8 cm x 2 cm x 0,5 cm, perdarahan aktif (+), tepi ireguler, terdapat pasir dan debu di dalamnya. Apa diagnosis luka yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vulnus morsum",
+        "B": "Vulnus caesum",
+        "C": "Vulnus punctum",
+        "D": "Vulnus laseratum",
+        "E": "Vulnus scissum"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Traumatologi\n1068\nTraumaMekanik\nTajam\nTumpul\nFisik\nListrik\nSuhu\nBarotraumaKombinasi Fisik\nMekanik\nKimia\nAsam Kuat Basa Kuat\nBuatan\nAlami\nCurrent Mark\nJoule Burn\nArborescent mark\nMagnetisasi\n• Jembatan jaringan (+)\n• Tepi tidak rata\n• Jembatan jaringan (-)\n• Tepi rata\nKering, coklat kehitaman Basah, merah kecoklatan\nV. Ekskoriatum/\nLecet\nV. Laceratum/\nRobek\nV. Contussum/\nMemar\nLapisan epidermis\nJembatan jaringan (-)\nLapisan dermis\nJembatan jaringan (+)\nBH KuNing\nBiru : 2-4 hari\nHijau : 5-7 hari\nKuning : 7-10 hari\nNormal : >10 hari\nV. Scissum/Incissivum/Iris\nV. Punctum/Stab/Tusuk\nPanjang/Lebar > Dalam\nDalam > Panjang/Lebar Panjang = dalam\nFraktur (+)\nV. Caesum/Chop/Bacok Luka Tembak\n\n1069\n• Luka terbuka akibat trauma tumpul, yang\nmenyebabkan kulit teregang ke satu arah dan bila\nbatas elastisitas kulit terlampaui, maka akan terjadi\nrobekan pada kulit\n• Pada lapisan dermis\n• Jembatan jaringan (+)\n• Tepi tidak rata\n• Dapat ditemukan jejas luka lecet tekan\nKekerasan Tumpul 4A\nLuka Robek/Vulnus Laceratum\n\nKekerasan Tajam\n1070\n• Bagian “mata” senjata yang mengenai kulit dengan arah tegak\n• Kedua sudut luka lancip dengan luka yang cukup dalam\n• Panjang/lebar luka = Dalam luka\n• Disertai fraktur\nUNTUK LUKA TUSUK\nPanjang luka = lebar maksimum senjata yang masuk\nDalam luka = panjang minimum senjata yang masuk\n• Arah kekerasan tegak terhadap permukaan kulit\n• Tepi luka rata → Jembatan jaringan (-)\n• Dalam luka > Panjang/lebar luka\n• Kekerasan bergerak sejajar dengan permukaan kulit\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, gigitan hewan",
+        "B": "SALAH. kurang tepat, panjang = dalam luka",
+        "C": "SALAH. kurang tepat, tepi luka rata, dalam > panjang luka",
+        "D": "BENAR. Vulnus laseratum merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kurang tepat, tepi luka rata, panjang > dalam luka 1072"
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang ke IGD setelah jatuh saat sedang mengendarai sepeda motor. Saat terjatuh, paha pasien terkena tepi jalan sehingga mengalami luka. Pada pemeriksaan fisik di area femoralis anterior dextra pasien ditemukan luka dengan ukuran 10 cm x 2 cm x 0,5 cm, perdarahan aktif (+), tepi ireguler, terdapat pasir dan debu di dalamnya. Apa diagnosis luka yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vulnus morsum",
+        "B": "Vulnus caesum",
+        "C": "Vulnus laseratum",
+        "D": "Vulnus punctum",
+        "E": "Vulnus scissum"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Traumatologi\n1083\nTraumaMekanik\nTajam\nTumpul\nFisik\nListrik\nSuhu\nBarotraumaKombinasi Fisik\nMekanik\nKimia\nAsam Kuat Basa Kuat\nBuatan\nAlami\nCurrent Mark\nJoule Burn\nArborescent mark\nMagnetisasi\n• Jembatan jaringan (+)\n• Tepi tidak rata\n• Jembatan jaringan (-)\n• Tepi rata\nKering, coklat kehitaman Basah, merah kecoklatan\nV. Ekskoriatum/\nLecet\nV. Laceratum/\nRobek\nV. Contussum/\nMemar\nLapisan epidermis\nJembatan jaringan (-)\nLapisan dermis\nJembatan jaringan (+)\nBH KuNing\nBiru : 2-4 hari\nHijau : 5-7 hari\nKuning : 7-10 hari\nNormal : >10 hari\nV. Scissum/Incissivum/Iris\nV. Punctum/Stab/Tusuk\nPanjang/Lebar > Dalam\nDalam > Panjang/Lebar Panjang = dalam\nFraktur (+)\nV. Caesum/Chop/Bacok Luka Tembak\n\nKekerasan Tajam\n1084\n• Bagian “mata” senjata yang mengenai kulit dengan arah tegak\n• Kedua sudut luka lancip dengan luka yang cukup dalam\n• Panjang/lebar luka = Dalam luka\n• Disertai fraktur\nUNTUK LUKA TUSUK\nPanjang luka = lebar maksimum senjata yang masuk\nDalam luka = panjang minimum senjata yang masuk\n• Arah kekerasan tegak terhadap permukaan kulit\n• Tepi luka rata → Jembatan jaringan (-)\n• Dalam luka > Panjang/lebar luka\n• Kekerasan bergerak sejajar dengan permukaan kulit\n• Tepi luka rata → Jembatan jaringan (-)\n• Panjang/lebar luka > Dalam luka\nLuka Tusuk/Stab/Vulnus PunctumLuka Tusuk/Stab/Vulnus Punctum\nLuka Iris/Sayat/Vulnus Incisivum/Vulnus ScissumLuka Iris/Sayat/Vulnus Incisivum/Vulnus Scissum\nLuka Bacok/Chop/Vulnus CaesumLuka Bacok/Chop/Vulnus Caesum\n\nTrauma Tumpul Tajam\nBentuk Luka...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, gigitan hewan",
+        "B": "SALAH. kurang tepat, panjang = dalam luka",
+        "C": "BENAR. Vulnus laseratum merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kurang tepat, tepi luka rata, dalam > panjang luka",
+        "E": "SALAH. kurang tepat, tepi luka rata, panjang > dalam luka 1086"
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 23 tahun datang ke puskesmas dengan keluhan mudah merasa lelah. Pasien mengatakan hal ini mengganggu pekerjaannya dan menyebabkan dirinya tidak mencapai target dari kantor. Keluhan stress emosional disangkal. Pada pemeriksaan fisik didapatkan TD 110/70, RR 24, HR 70, T 36,8, konjungtiva anemis. Pada pemeriksaan lab didapatkan Hb 9,5. Apakah yang mungkin ditemukan pada pemeriksaan penunjang?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peningkatan Fe Serum",
+        "B": "Penurunan MCV",
+        "C": "Penurunan TIBC",
+        "D": "Peningkatan MCHC",
+        "E": "Target cell"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anemia Defisiensi Besi\n308\n• Kegagalan pembentukan Hb akibat defisiensi besi (berperan dalam pembentukan heme)\nAtrofi papil lidah\nAngular chelitis\nGlositis Pica\nKoilonichia / spoon nail\nKlinis\n4A\nDefinisi\n\nAnemia Defisiensi Besi\n309\n• Teardrop cell\n• Pencil cell / cigar cell\n• Poikilositosis dan anisositosis\nDarah Tepi\nProses Eritropoiesis\n4A\n\n310\nSerum besi Ferritin TIBC SaturasiTransferin\nADB\nSideroblastik\nThalassemia\nPenyakit\nkronis\n/N\n• Pemeriksaan profil besi:\n• Ferritin ↓↓, Serum Besi ↓↓, Sat. Transferin ↓↓, TIBC ↑↑\n• Pemeriksaan TIBC lebih tersedia dibanding transferin\nPemeriksaan Penunjang\n4AAnemia Defisiensi Besi\n\nAnemia Defisiensi Besi\n311\nTanpa gejala klinis:\n• Tingkatkan asupan besi: daging merah, hati ayam.\n• Hindari: Teh, kopi, PPI, Antasida\nDengan gejala klinis:\nLini pertama = Besi elemental 150-200mg\n• Ferro Sulfat → mengandung 20% besi elemental\nSediaan 325 mg (65 mg besi elemental) → 3x1\n• Ferro fumarate → mengandung 33% besi elemental\nSediaan 325 mg (107mg besi elemental) → 2x1\n• Ferro Glukonat → mengandung 12 % besi elemental\nSediaan 325 mg (39mg besi elemental) → 4x1\nLini kedua = Besi parenteral\nDiberikan bila terdapat malabsorbsi atau intoleransi\nterhadap sediaan oral\nSupportif = Vit C → tambah absorbs zat besi\nHb <7 atau ada gangguan hemodinamik → Transfusi PRC\nTatalaksana\nTarget : Hb meningkat 1\ng/dl dalam 2 – 3 minggu\nHb mencapai 11 g/dl\ndalam 3 bulan lanjutkan\nhingga 6- 12 bulan\ndengan dosis 60mg besi\nelemental/hari. (sebagai\ncadangan dalam...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. seharusnya turun",
+        "B": "BENAR. Penurunan MCV merupakan jawaban yang paling tepat.",
+        "C": "SALAH. TIBC naik pada ADB",
+        "D": "SALAH. MCHC turun pada hipokromik",
+        "E": "SALAH. Thalassemia 313"
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria usia 30 tahun mengeluh lemah letih lesu dan kencing bewarna merah gelap sejak 2 minggu yang lalu. Pemeriksaan fisik ditemukan konjungtiva anemis, sclera subikterik, dan lien teraba schuffner IV. Pada pemeriksaan hematologi rutin ditemukan Hb 9,2, leukosit 6700, trombosit 242.000, Coombs test (+). Apus darah tepi didapatkan sferosit. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia pernisiosa",
+        "B": "Anemia hemolitik autoimun",
+        "C": "Anemia aplastik",
+        "D": "Anemia defisiensi Fe",
+        "E": "Anemia defisiensi asam folat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "312\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon imun\nAIHA,\nInkompabilitas\nABO-Rh\nG6PD, Malaria\nWBC, Trombosit\nN\n↓\nJaundice\n-\nCoombs Test\n+\n-\n+\n\n313\n• Penghancuran eritrosit oleh autoantibodi\n• Primer : tanpa adanya underlying disease\n• Sekunder: ada underlying disease, seperti limfoma, Evans syndrome, SLE,\nantiphospholipid syndrome, IBD.\n• AIHA diinduksi obat:\n• golongan penisilin, kinin, kuinidin, sulfonamid, dll\n• AIHA diinduksi aloantibodi:\n• Reaksi hemolitik transfuse\n• Penyakit hemolitik pada bayi baru lahir.\n• Warm (diperantarai IgG)\n• Cold (diperantarai IgM)\nDefinisi\nKlasifikasi\n3A\n\nWARM (70%) COLD (30%)\nSuhu aglutinasi Suhu tubuh (37⁰C) Di bawah suhu tubuh (4⁰ - 37⁰C)\nKlinis Akut dan berat ; penyakit kolagen, idiopatik Acrocyanosis (aglutiasi intravascular) ; Post infeksi, idiopatik\nPrevalensi Usia muda Usia tua\nDirect Coomb test Positif untuk IgG Positif untuk komplemen C3, IgG negatif\nTipe Autoantibodi IgG (warm agglutinin) IgM (cold agglutinin) yang mengikat komplemen (C3)\nTerapi dan\nManajemen\nKortikosteroid dosis tinggi (lini pertama)\nSplenektomi (bila terapi kortikosteroid tidak\nefektif atau dikontraindikasikan)\nAgen imunosupresif/sitotokssik\nMenghindari paparan dingin\nKortikosteroid dan splenektomi tidak begitu\nefektif\nTerapi Tranfusi pada AIHA membutuhkan perhatian khusus. Sel darah merah yang paling compatible yang diberikan.\nNamun sulit ditemukan karena...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia pernisiosa merupakan anemia megaloblastik akibat defisiensi vitamin B12 yang tidak memberikan temuan sferosit maupun uji Coombs positif.",
+        "B": "BENAR. Anemia dengan tanda hemolisis (sklera subikterik, urin merah gelap, dan splenomegali Schuffner IV) yang disertai sferosit pada apusan darah tepi serta uji Coombs positif menegakkan diagnosis anemia hemolitik autoimun.",
+        "C": "SALAH. Anemia aplastik ditandai oleh pansitopenia akibat kegagalan sumsum tulang tanpa tanda hemolisis seperti sklera subikterik dan splenomegali.",
+        "D": "SALAH. Anemia defisiensi besi menghasilkan gambaran mikrositik hipokromik tanpa ikterus, splenomegali bermakna, ataupun hasil Coombs test positif.",
+        "E": "SALAH. Anemia defisiensi asam folat menyebabkan anemia makrositik megaloblastik dan tidak berkaitan dengan uji Coombs positif."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien berusia 34 tahun datang ke poliklinik dengan keluhan lemas sejak 2 bulan yang lalu. Keluhan disertai dengan cepat lelah dan kram dan kesemutan pada kedua tungkai. Pada pemeriksaan tanda vital didapatkan TD 120/80, HR 60, RR 22, dan T 37, konjungtiva anemis (+/+). Pada pemeriksaan lab didapatkan Hb 7,9, MCV 110, MCH 32, MCHC 34. Apa pemeriksaan penunjang selanjutnya untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elektroforesis Hb",
+        "B": "Profil besi",
+        "C": "Aspirasi sumsum tulang",
+        "D": "Apusan darah tepi",
+        "E": "Uji schilling"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anemia Makrositer\nMegaloblastik\nHipersegmented neutrophils (+)\nAnemia Makrositer\nNon Megaloblastik\nHipersegmented neutrophils (-)\n• Penyakit hati\n• AlkoholDefisiensi B 9Defisiensi B 12\n• Manifestasi Khas:\n• Gangguan neurologis\n(+) (kesemutan, kebas)\n• Glossitis atrofi\n• Pemeriksaan Penunjang:\nSchilling Test\n• Etiologi:\n• Fenitoin\n• Malabsorbsi\n• Kehamilan\n• Gangguan Neurologis (-)\nB12 → Vegan, post gastrektomi, faktor instrinsik\nB9 → Bumil, karnivora, alkoholik, konsumsi obat pirimetamin\n\n292\nDefinisi\n• Anemia yang disebabkan oleh defisiensi vitamin B12\n(kobalamin) → sintesis eritrosit dan myelinisasi sistem\nsaraf\nEtiologi\n• Malabsorpsi\n• Faktor intrinsik (IF) → gastritis atrofi autoimun\n(anemia pernisiosa)\n• Gastrektomi\n• Chron disease\n• Malnutrisi\n• Vegan/vegetarian\n2Anemia DefisiensiVit B12\n\nAnemia DefisiensiVit B12\n• MCV meningkat, hitung retikulosit rendah\n• Apusan darah tepi\n– Makroovalosit (sel eritrosit besar dan berbentuk oval)\n– Hypersegmented neutrofil\n• Vit B 12 serum rendah (<100 pg/mL)\n• Meningkatnya kadar asam metilmalonic dan homosistein\n• GOLD STANDARD → Tes SCHILLING untuk menilai kadar vitamin B12\n293\nDiagnosis\nTatalaksana\n• Vitamin B12 parenteral (IM atau SC) 1 mg/hari selama 1 minggu\n• Dilanjutkan dengan 1 mg/minggu selama 4 minggu, lalu 1 mg/bulan\n• Sediaan oral kurang efektif apabila terdapat gangguan absorpsi vitamin\nB12 di gastrointestinal\n2\nRESEKSI USUS\nMemicu Defisiensi Vit B12\n\n294\nAnemia DefisiensiVit B9\nEtiologi\n• Diet yang kurang adekuat\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Thalassemia",
+        "B": "SALAH. anemia defisiensi besi",
+        "C": "SALAH. anemia aplastik",
+        "D": "SALAH. tidak spesifik",
+        "E": "BENAR. Uji schilling merupakan jawaban yang paling tepat."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Data audit maternal perinatal Kabupaten X pada tahun 2025 mencatat total 20.500 persalinan yang terdiri atas 20.000 kelahiran hidup dan 500 lahir mati (stillbirth). Selama tahun yang sama, tercatat sejumlah kematian perempuan usia reproduksi di wilayah tersebut: (1) 12 ibu meninggal akibat perdarahan pascasalin dan eklamsia dalam masa nifas <=42 hari; (2) 4 ibu hamil dengan penyakit jantung rematik meninggal akibat edema paru akut saat usia gestasi 32 minggu; (3) 2 ibu hamil meninggal akibat kecelakaan lalu lintas saat usia gestasi 24 minggu; (4) 1 ibu meninggal pada hari ke-50 pascasalin di ICU akibat komplikasi emboli cairan ketuban; serta (5) 3 perempuan tidak hamil meninggal akibat kanker serviks stadium lanjut. Berapakah Angka Kematian Ibu (Maternal Mortality Ratio/MMR) Kabupaten X berdasarkan definisi standar WHO?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "60 per 100.000 kelahiran hidup",
+        "B": "78 per 100.000 kelahiran hidup",
+        "C": "85 per 100.000 kelahiran hidup",
+        "D": "90 per 100.000 kelahiran hidup",
+        "E": "80 per 100.000 kelahiran hidup"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Menurut definisi WHO ICD-10/ICD-11, kematian ibu (maternal death) yang masuk dalam perhitungan Maternal Mortality Ratio (MMR) adalah kematian perempuan selama kehamilan atau dalam 42 hari setelah terminasi kehamilan akibat sebab apa pun yang berhubungan dengan atau diperberat oleh kehamilan maupun penanganannya, bukan akibat kecelakaan atau kejadian insidental. Dengan demikian, pembilang MMR menggabungkan kematian obstetrik langsung (12 kasus perdarahan dan preeklamsia) dan kematian obstetrik tidak langsung (4 kasus penyakit jantung rematik yang mengalami dekompensasi akibat beban hemodinamik kehamilan), total 16 kematian. Kematian akibat kecelakaan lalu lintas (incidental death), kematian perempuan tidak hamil akibat kanker serviks, dan kematian maternal lanjut (late maternal death >42 hari hingga <1 tahun, yaitu hari ke-50) dikeluarkan dari pembilang MMR standar. Penyebut MMR selalu menggunakan jumlah kelahiran hidup (20.000), bukan total persalinan yang menyertakan lahir mati (20.500), sehingga diperoleh 80 per 100.000 kelahiran hidup.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 60 per 100.000 kelahiran hidup hanya memperhitungkan kematian obstetrik langsung (12 kasus) dan mengabaikan kematian obstetrik tidak langsung (4 kasus) yang tetap termasuk definisi kematian ibu WHO.",
+        "B": "SALAH. Nilai 78 per 100.000 menggunakan total persalinan termasuk lahir mati (20.500) sebagai penyebut; penyebut standar MMR adalah jumlah kelahiran hidup (20.000).",
+        "C": "SALAH. Nilai 85 per 100.000 memasukkan kematian hari ke-50 pascasalin (late maternal death) ke dalam pembilang MMR standar, padahal batas definisi maternal death adalah <=42 hari.",
+        "D": "SALAH. Nilai 90 per 100.000 memasukkan kematian akibat kecelakaan lalu lintas (incidental/fortuitous death) ke dalam pembilang, yang seharusnya dieksklusi dari kematian ibu.",
+        "E": "BENAR. Pembilang MMR mencakup kematian obstetrik langsung (12) ditambah kematian obstetrik tidak langsung dalam <=42 hari pascasalin (4) sehingga berjumlah 16 kematian, dibagi 20.000 kelahiran hidup dikali 100.000, menghasilkan 80 per 100.000 kelahiran hidup."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien laki-laki 6 tahun dibawa karena perdarahan hebat setelah sirkumsisi. Pasien diketahui sering mengalami lebam di kaki. Pemeriksaan pasien tampak anemis, perdarahan aktif pada bekas sirkumsisi. Pemeriksaan Hb 9,3 g/dl, leukosit 3.700, trombosit 173.000, faal hemostasis aPTT memanjang, PT normal, BT normal, CT memanjang. Apakah diagnosis yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ITP",
+        "B": "Penyakit von Willebrand",
+        "C": "DIC",
+        "D": "VKDB",
+        "E": "Hemofilia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "276\nKlasifikasi\n• Hemophilia A : kekurangangan faktor VIII (Hemofilia klasik)\n• Hemophilia B : kekurangan faktor IX (Christmas disease)\n• Hemophilia C : kekurangan faktor XI\n• Hemophilia A (±80%)\n• Hemophilia B (±15%)\n• Hemophilia C (±5%)\nDefinisi\nEpidemiologi\nPenyakit gangguan pembekuan darah akibat kekurangan faktor pembekuan darah yang diturunkan secara x-linked\nresesif\nHemofilia 2\nRata-rata 70% memiliki riwayat\ngangguan pembekuan darah pada\nkeluarga\n\nHemofilia\nManifestasi Klinis:\n•Perdarahan : biasanya perdarahan dalam (hematoma, hemarthrosis) , perdarahan spontan walau hanya\nterkena trauma minor\n•Tipe perdarahan: Hemarthrosis, Hematoma, intracranial hemorrhage, Hematuria, Epistaxis, perdarahan frenulum\n(baby)\n•Riwayat perdarahan sejak kecil\nPemeriksaan Penunjang:\n•Trombosit: normal\n•BT: normal\n•CT: MEMANJANG\n•APTT: MEMANJANG\n•PT: normal\n•Gold Standar → Tes kadar faktor VII, IX, XI\n277\nHEMARTROSIS SPONTAN\n2\n\n278\nBerat Sedang Ringan\nAktivitas F VIII/F IX – U/mL (%) <0.01 (<1) 0.01-0.05 >0.05 (>5)\nFrekuensi Hemofilia A (%) 70 15 15\nFrekuensi Hemofilia B (%) 50 30 20\nUsia Awitan < 1 tahun 1-2 tahun > 2 tahun\nGejala Neonatus Sering post circumcisional\nbleeding\nSering post circumcisional\nbleeding\nTak pernah post circumcisional\nbleeding\nPerdarahan otot/sendi Tanpa trauma Trauma ringan Trauma cukup kuat\nPerdarahan SSP Risiko tinggi Risiko sedang Jarang\nPerdarahan Post Operasi Sering dan fatal Sering Hanya pada operasi besar\nPerdarahan Oral (Trauma cabut\ngigi)\nSering terjadi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. trombositopenia tanpa kelainan faktor keagulasi 281",
+        "B": "SALAH. BT normal",
+        "C": "SALAH. kondisi pasien tidak stabil, seluruh parameter koagulasi abnormal",
+        "D": "SALAH. riwayat injeksi vitamin K (-)",
+        "E": "BENAR. Hemofilia merupakan jawaban yang paling tepat."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Perempuan berusia 27 tahun, G2P1A0, UK 24 minggu datang ke RS karena keluhan pusing dan berkunang-kunang. Selama kehamilan pasien jarang melakukan kontrol kehamilan. Pada pemeriksaan tanda vital didapatkan TD 110/70 mmHg, HR 84x/menit, RR 18x/menit, T 36,7 C. Pemeriksaan fisik ditemukan konjungtiva anemis. Hasil lab menunjukkan Hb 8 mg/dL, MCV 83, MCH 34, leukosit 7000, thrombosit 350.000. Pada hapusan darah tepi tampak hipokrom mikrositik. Diagnosis pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi B12",
+        "B": "Anemia megaloblastik",
+        "C": "Anemia hemolitik",
+        "D": "Anemia defisiensi Fe",
+        "E": "Anemia penyakit kronis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Perempuan 27 tahun, G2P1A0, UK 24 minggu\n• Pusing dan berkunang-kunang\n• Jarang kontrol kehamilan\n• TD 110/70 mmHg, HR 84x/menit, RR 18x/menit, T 36,7 C, konjungtiva anemis (+)\n• Lab: Hb 8 mg/dL, MCV 83, MCH 34, leukosit 7000, thrombosit 350.000.\n\nAnemia Defisiensi Besi dalam Kehamilan\n• Kelainan pada ibu hamil dengan kadar Hb < 11 g/dL pada trimester I dan III \natau < 10,5 g/dL pada trimester II.\n• Penyebab tersering anemia dalam kehamilan adalah defisiensi besi, \nperdarahan akut, dan defisiensi asam folat.\n• Faktor Predisposisi\n1. Perdarahan kronis\n2. Riwayat keluarga\n3. Infeksi cacing\n4. Gangguan intake\n5. Gangguan absorbsi besi\n93\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nAnemia Defisiensi Besi dalam Kehamilan\n• Diagnosis\n1. Pemeriksaan Fisik patognomonis\n• Konjungtiva anemis\n• Atrofi papil lidah\n• Stomatitis angularis\n• Koilonichia\n2. Pemeriksaan penunjang\n• Kadar Hb\n• Apusan darah tepi\n93\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\n\nAnemia Defisiensi Besi dalam Kehamilan\n• Tat a l a ks a n a\n1. Lakukan pemantauan pertumbuhan dan kesejahteraan janin\n2. Berikan 3 x 60 mg besi elemental dan 250 µg asam folat\n3. Transfusi dilakukan bila kadar Hb < 7 g/dL atau Hb > 7 g/dL dengan gejala\nklinis\n• Pencegahan\n1. Pemberian suplemen zat besi 60 mg Fe dan 0,25 mg asam folat selama 90 \nhari\n93\nSumber : PPK Bagi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MCV dan MCH ↑, hapusan darah tepi hiperkromic makrositik",
+        "B": "SALAH. MCV dan MCH ↑, hapusan darah tepi hiperkromic makrositik, contoh anemia defisiensi B12 dan asam folat",
+        "C": "SALAH. kuning, sklera ikterik, hepatosplenomegaly, MCV dan MCH ↓",
+        "D": "BENAR. Anemia defisiensi Fe merupakan jawaban yang paling tepat.",
+        "E": "SALAH. anemia yang disebabkan penyakit kronis, MCV dan MCH N/↓"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita 35 tahun dengan keluhan lemas sejak sebulani yang lalu disertai BAB encer. Pasien merupakan seorang petani yang suka ke sawah tanpa menggunakan alas kaki. Hasil pemeriksaan fisik tampak konjungtiva anemis (+), TTV dalam batas normal. Hepar lien tidak teraba. Pada pemeriksaan darah rutin didapatkan Hb 10,4, MCV 75 MCH 20 MCHC 25. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia Pernisiosa",
+        "B": "Anemia megaloblastic",
+        "C": "Anemia Defisiensi Fe",
+        "D": "Anemia Hemolitik",
+        "E": "Anemia Aplastik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\nAnemia DefisiensiBesi\n301\n• Kegagalan pembentukan Hb akibat defisiensi besi (berperan dalam pembentukan heme)\nAtrofi papil lidah\nAngular chelitis\nGlositis Pica\nKoilonichia / spoon nail\nKlinis\n4A\nDefinisi\n\nAnemia DefisiensiBesi\n302\n• Teardrop cell\n• Pencil cell / cigar cell\n• Poikilositosis dan anisositosis\nDarah Tepi\nProses Eritropoiesis\n4A\n\n303\nSerum besi Ferritin TIBC SaturasiTransferin\nADB\nSideroblastik\nThalassemia\nPenyakit\nkronis\n/N\n• Pemeriksaan profil besi:\n• Ferritin ↓↓, Serum Besi ↓↓, Sat. Transferin ↓↓, TIBC ↑↑\n• Pemeriksaan TIBC lebih tersedia dibanding transferin\nPemeriksaan Penunjang\n4AAnemia DefisiensiBesi\n\nAnemiaDefisiensiBesi\n304\nTanpa gejala klinis:\n• Tingkatkan asupan besi: daging merah, hati ayam.\n• Hindari: Teh, kopi, PPI, Antasida\nDengan gejala klinis:\nLini pertama = Besi elemental 150-200mg\n• Ferro Sulfat → mengandung 20% besi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MCV meningkat",
+        "B": "SALAH. MCV meningkat",
+        "C": "BENAR. Anemia Defisiensi Fe merupakan jawaban yang paling tepat.",
+        "D": "SALAH. ikterus",
+        "E": "SALAH. pansitopenia"
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia 45 tahun, karyawan swasta, sedang menjalani perawatan di rumah sakit karena suatu penyakit. Suatu hari, perwakilan dari HRD perusahaan tempatnya bekerja datang bersama seorang pengacara dan meminta dokter yang merawat pasien untuk memberikan informasi mengenai diagnosisnya. Sebagai dokter yang bertanggung jawab, langkah yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan informasi secara lisan kepada HRD",
+        "B": "Menghubungi keluarga pasien untuk meminta izin",
+        "C": "Memberikan pernyataan tertulis tentang kondisi pasien kepada HRD",
+        "D": "Meminta izin langsung kepada pasien apakah informasi medisnya boleh dibuka",
+        "E": "Menunjukkan rekam medis elektronik pasien kepada HRD dan pengacara"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Rekam Medis\nRekam Medis\nIsiIsiBerkasBerkas\n• Milik pasien\n• Tidak boleh dibuka tanpa\npersetujuan pasien\n• Milik fasilitas kesehatan\nPengecualian\n• Kepentingan peradilan\n• Kepentingan penelitian/pendidikan\n• Audit medik\n• Penyakit yang membahayakan orang\nlain/infeksius\nBerkas: Catatan pasien (riwayat\nperjalanan penyakit, riwayat\npemeriksaan, terapi)\n\nRekamMedis\nDasar Hukum\nPermenkes RI No. 269/MENKES/PER/III/2008 tentang Rekam Medis\nDefinisi\nBerkas yang berisikan catatan dan dokumen tentang identitas pasien, pemeriksaan,\npengobatan, tindakan, dan pelayanan lain yang telah diberikan kepada pasien\nTata Cara\n• Rekam medis wajib dibuat oleh dokter atau dokter gigi yang menjalankan praktik\nkedokteran\n• Rekam medis harus dibuat segera dan dilengkapi setelah pasien menerima pelayanan\n\nDasar Hukum → UU No. 29 Tahun 2004 tentang Praktik KedokteranDasar Hukum → UU No. 29 Tahun 2004 tentang Praktik Kedokteran\n• Pasal 48\n• Ayat (1): Setiap dokter atau dokter gigi dalam melaksanakan praktik\nkedokteran wajib menyimpan rahasia kedokteran\n• Ayat (2): Rahasia kedokteran dapat dibuka hanya untuk kepentingan\nkesehatan pasien, memenuhi permintaan aparatur penegak hukum dalam\nrangka penegakan hukum, permintaan pasien sendiri, atau berdasarkan\nketentuan perundang-undangan\n• Pasal 51\n• Dokter atau dokter gigi mempunya kewajiban merahasiakan segala sesuatu\nyang diketahuinya tentang pasien, bahkan juga setelah pasien itu\nmeninggal dunia\nKonfidensialitasMedis\n\nKonfidensialitasMedis\nDasar Hukum → UU...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, melanggar kerahasiaan medis",
+        "B": "SALAH. kurang tepat, tidak dikatakan bahwa pasien tidak kompeten",
+        "C": "SALAH. kurang tepat, resume hanya boleh diberikan dengan persetujuan pasien",
+        "D": "BENAR. Meminta izin langsung kepada pasien apakah informasi medisnya boleh dibuka merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kurang tepat, hanya diperbolehkan jika ada perintah pengadilan dan/atau permintaan institusi berdasarkan ketentuan perundang- undangan 1127"
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita usia 28 tahun datang ke Puskesmas dengan keluhan lemah letih lesu. Keluhan disertai dengan kesemutan dirasakan di area lengan dan kaki. Pasien sering berobat ke Puskesmas karena keluhan nyeri ulu hati. Pada pemeriksaan fisik didapatkan tanda-tanda vital norma. Dari pemeriksaan penunjang didapatkan Hb 7,2 g/dl, MCV 115 fl. Apa diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia Aplastik",
+        "B": "Anemia Penyakit Kronis",
+        "C": "Anemia Defisiensi Asam Folat",
+        "D": "Anemia Defisiensi B12",
+        "E": "Anemia Hemolitik Autoimun"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anemia Makrositer\nMegaloblastik\nHipersegmented neutrophils (+)\nAnemia Makrositer\nNon Megaloblastik\nHipersegmented neutrophils (-)\n• Penyakit hati\n• AlkoholDefisiensi B 9Defisiensi B 12\n• Manifestasi Khas:\n• Gangguan neurologis\n(+) (kesemutan, kebas)\n• Glossitis atrofi\n• Pemeriksaan Penunjang:\nSchilling Test\n• Etiologi:\n• Fenitoin\n• Malabsorbsi\n• Kehamilan\n• Gangguan Neurologis (-)\nB12 → Vegan, post gastrektomi, faktor instrinsik\nB9 → Bumil, karnivora, alkoholik, konsumsi obat pirimetamin\n\n293\nDefinisi\n• Anemia yang disebabkan oleh defisiensi vitamin B12\n(kobalamin) → sintesis eritrosit dan myelinisasi sistem\nsaraf\nEtiologi\n• Malabsorpsi\n• Faktor intrinsik (IF) → gastritis atrofi autoimun\n(anemia pernisiosa)\n• Gastrektomi\n• Chron disease\n• Malnutrisi\n• Vegan/vegetarian\n2Anemia Defisiensi Vit B12\n\nAnemia Defisiensi Vit B12\n• MCV meningkat, hitung retikulosit rendah\n• Apusan darah tepi\n– Makroovalosit (sel eritrosit besar dan berbentuk oval)\n– Hypersegmented neutrofil\n• Vit B 12 serum rendah (<100 pg/mL)\n• Meningkatnya kadar asam metilmalonic dan homosistein\n• GOLD STANDARD → Tes SCHILLING untuk menilai kadar vitamin B12\n294\nDiagnosis\nTatalaksana\n• Vitamin B12 parenteral (IM atau SC) 1 mg/hari selama 1 minggu\n• Dilanjutkan dengan 1 mg/minggu selama 4 minggu, lalu 1 mg/bulan\n• Sediaan oral kurang efektif apabila terdapat gangguan absorpsi vitamin\nB12 di gastrointestinal\n2\nRESEKSI USUS\nMemicu Defisiensi Vit B12\n\n295\nAnemia Defisiensi Vit B9\nEtiologi\n• Diet yang kurang...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pansitopenia",
+        "B": "SALAH. MCV tidak meningkat",
+        "C": "SALAH. tidak ada manifestasi neurologis",
+        "D": "BENAR. Anemia Defisiensi B12 merupakan jawaban yang paling tepat.",
+        "E": "SALAH. splenomegali"
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki usia 56 tahun datang ke Puskesmas dengan keluhan mudah lelah dan letih. Pasien memiliki riwayat infeksi hepatitis C. Dari pemeriksaan fisik didapatkan konjungtiva anemis (+), sklera ikterik (+), hepar teraba 3 jari di bawah arcus costae. Dari pemeriksaan laboratorium didapatkan Hb 7,2, retikulosit 0.6%. Apa diagnosis paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia penyakit kronis",
+        "B": "Anemia defisiensi zat besi",
+        "C": "Anemia hemolitik",
+        "D": "Anemia pernisiosa",
+        "E": "Anemia aplastik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anemia Makrositer\nMegaloblastik\nHipersegmented neutrophils (+)\nAnemia Makrositer\nNon Megaloblastik\nHipersegmented neutrophils (-)\n• Penyakit hati\n• AlkoholDefisiensi B 9Defisiensi B 12\n• Manifestasi Khas:\n• Gangguan neurologis\n(+) (kesemutan, kebas)\n• Glossitis atrofi\n• Pemeriksaan Penunjang:\nSchilling Test\n• Etiologi:\n• Fenitoin\n• Malabsorbsi\n• Kehamilan\n• Gangguan Neurologis (-)\nB12 → Vegan, post gastrektomi, faktor instrinsik\nB9 → Bumil, karnivora, alkoholik, konsumsi obat pirimetamin\n\n285\nDefinisi\n• Anemia yang disebabkan oleh defisiensi vitamin B12\n(kobalamin) → sintesis eritrosit dan myelinisasi sistem\nsaraf\nEtiologi\n• Malabsorpsi\n• Faktor intrinsik (IF) → gastritis atrofi autoimun\n(anemia pernisiosa)\n• Gastrektomi\n• Chron disease\n• Malnutrisi\n• Vegan/vegetarian\n2Anemia Defisiensi Vit B12\n\nAnemia Defisiensi Vit B12\n• MCV meningkat, hitung retikulosit rendah\n• Apusan darah tepi\n– Makroovalosit (sel eritrosit besar dan berbentuk oval)\n– Hypersegmented neutrofil\n• Vit B 12 serum rendah (<100 pg/mL)\n• Meningkatnya kadar asam metilmalonic dan homosistein\n• GOLD STANDARD → Tes SCHILLING untuk menilai kadar vitamin B12\n286\nDiagnosis\nTatalaksana\n• Vitamin B12 parenteral (IM atau SC) 1 mg/hari selama 1 minggu\n• Dilanjutkan dengan 1 mg/minggu selama 4 minggu, lalu 1 mg/bulan\n• Sediaan oral kurang efektif apabila terdapat gangguan absorpsi vitamin\nB12 di gastrointestinal\n2\nRESEKSI USUS\nMemicu Defisiensi Vit B12\n\n287\nAnemia Defisiensi Vit B9\nEtiologi\n• Diet yang kurang...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. riwayat penyakit kronis",
+        "B": "SALAH. anemia mikrositer",
+        "C": "SALAH. ikterus",
+        "D": "BENAR. Anemia pernisiosa merupakan jawaban yang paling tepat.",
+        "E": "SALAH. pansitopenia 289"
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Tn. Atlas, usia 71 tahun datang dengan keluhan demam naik turun sejak 2 minggu lalu. Keluhan disertai lemas, BB turun, dan muncul benjolan pada ketiak kanan yang membesar. Pemeriksaan fisik didapatkan demam dengan suhu 38,5 C dan hepatosplenomegali. Pemeriksaan darah menunjukkan Hb 8,2 g/dL, leukosit 84.000/mikroL, trombosit 103.000/mikroL. Pada hapusan darah tepi tampak gambaran berikut (slide selanjutnya). Diagnosis yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia limfositik kronis",
+        "B": "Leukemia myeloid kronis",
+        "C": "Leukemia limfoblastik akut",
+        "D": "Leukemia myeloid akut",
+        "E": "Mieloma multipel"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 71 tahun\n• Demam naik turun sejak 2 minggu lalu\n• Lemas, BB turun, dan muncul benjolan pada ketiak kanan yang membesar\n• PF: demam dengan suhu 38,5 C dan hepatosplenomegali\n• Hasil lab: Hb 8,2 g/dL, leukosit 84.000/mikroL, trombosit 103.000/mikroL\n• Apusan darah: Smudge cells (+)\nJawaban:\nC. Leukemia limfositik kronis\n\nDefinisi: Keganasan hematologi yang ditandai dengan meningkatnya\njumlah leukosit prematur di peredaran darah\nKlasifikasi:\n• Akut\n• Acute lymphoblastic leukemia (ALL)\n• Acute myeloid leukemia (AML)\n• Kronis\n• Chronic lymphocytic leukemia (CLL)\n• Chronic myeloid leukemia (CML)\nLeukemia\n\nKlasifikasi Leukemia\nParameter ALL AML CLL CML\nUsia Tersering Anak-anak Lansia Lansia Lansia\nManifestasi Klinis\nDominan\nLimfadenopati\ntanpa nyeri\nDemam\nLeukemia kutis\nHiperplasia gingiva\nLimfadenopati\ntanpa nyeri\n3 fase: fase kronis,\nakselerasi, dan krisis\nblas\nPenunjang Khas Limfoblas sumsumtulang >20% Auer rods, mieloblas sumsumtulang >20% Smudge cells KromosomPhiladelphia dan gen BCR-ABL\n\nDefinisi: Keganasan sel B dengan akumulasi progresif limfosit B baik\nmatur maupun imatur.\nLeukemia Limfositik Kronis\nPatofisiologi\n\nSumber: Medcomics\nLeukemia Limfositik Kronis\n\nManifestasi Klinis:\n• Gejala konstitusional : BB ↓, demam, keringat malam\n• Limfadenopati yang tidak nyeri → akibat infiltrasi sel B\n• Hepatomegali dan splenomegali → akibat infiltrasi sel B\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Leukemia limfositik kronis (LLK/CLL) khas menyerang pasien usia lanjut dengan gejala B, limfadenopati, hepatosplenomegali, limfositosis berat, serta temuan patognomonik berupa smudge cells pada apusan darah tepi.",
+        "B": "SALAH. Leukemia mieloid kronis khas menunjukkan leukositosis berat dengan seluruh spektrum maturasi seri granulosit dan basofilia, bukan smudge cells.",
+        "C": "SALAH. Leukemia limfoblastik akut lebih sering terjadi pada anak-anak dan pada apusan darah tepi didominasi sel limfoblas imatur, bukan limfosit matur dengan smudge cells.",
+        "D": "SALAH. Leukemia mieloid akut ditandai dominasi sel mieloblas dan temuan Auer rod pada apusan darah tepi atau sumsum tulang, bukan smudge cells.",
+        "E": "SALAH. Mieloma multipel ditandai gejala CRAB (hiperkalsemia, gangguan ginjal, anemia, lesi tulang litik) dengan sel plasma klonal dan fenomena rouleaux, bukan limfositosis dengan smudge cells."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita usia 30 tahun mengeluh lesu dan letih disertai kencing bewarna merah gelap sejak 2 minggu yang lalu. Pemeriksaan fisik ditemukan konjungtiva anemis, sclera subikterik, dan lien teraba schuffner IV. Pada pemeriksaan lab ditemukan Hb 9,2, leukosit 6700, trombosit 242.000, Coombs test (+). Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi folat",
+        "B": "Anemia aplastic",
+        "C": "Anemia defisiensi besi",
+        "D": "Anemia defisiensi G6PD",
+        "E": "Anemia autoimun"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "312\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon imun\nAIHA,\nInkompabilitas\nABO-Rh\nG6PD, Malaria\nWBC, Trombosit\nN\n↓\nJaundice\n-\nCoombs Test\n+\n-\n+\n\nAIHA\n313\n• Penghancuran eritrosit oleh autoantibodi\n• Primer : tanpa adanya underlying disease\n• Sekunder: ada underlying disease, seperti limfoma, Evans syndrome, SLE,\nantiphospholipid syndrome, IBD.\n• AIHA diinduksi obat:\n• golongan penisilin, kinin, kuinidin, sulfonamid, dll\n• AIHA diinduksi aloantibodi:\n• Reaksi hemolitik transfuse\n• Penyakit hemolitik pada bayi baru lahir.\n• Warm (diperantarai IgG)\n• Cold (diperantarai IgM)\nDefinisi\nKlasifikasi\n3A\n\nWARM (70%) COLD (30%)\nSuhu aglutinasi Suhu tubuh (37⁰C) Di bawah suhu tubuh (4⁰ - 37⁰C)\nKlinis Akut dan berat ; penyakit kolagen, idiopatik Acrocyanosis (aglutiasi intravascular) ; Post infeksi, idiopatik\nPrevalensi Usia muda Usia tua\nDirect Coomb test Positif untuk IgG Positif untuk komplemen C3, IgG negatif\nTipe Autoantibodi IgG (warm agglutinin) IgM (cold agglutinin) yang mengikat komplemen (C3)\nTerapi dan\nManajemen\nKortikosteroid dosis tinggi (lini pertama)\nSplenektomi (bila terapi kortikosteroid tidak\nefektif atau dikontraindikasikan)\nAgen imunosupresif/sitotokssik\nMenghindari paparan dingin\nKortikosteroid dan splenektomi tidak begitu\nefektif\nTerapi Tranfusi pada AIHA membutuhkan perhatian khusus. Sel darah merah yang paling compatible yang diberikan.\nNamun sulit ditemukan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. makrositer",
+        "B": "SALAH. pansitopenia",
+        "C": "SALAH. hipokromik",
+        "D": "SALAH. faktor risiko (obat)",
+        "E": "BENAR. Anemia autoimun merupakan jawaban yang paling tepat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia 29 tahun berobat dengan keluhan gusi sering berdarah. Pasien juga merasa mudah lelah sebulan terakhir dan sering mengalami demam. Pada pemeriksaan fisik didapatkan TD 110/80, HR 76, RR 18 T 37,9. Dari hasil pemeriksaan laboratorium Hb 8,2, leukosit 2.300, trombosit 85.000, HCT 19,4%. Dari hapusan darah tepi tidak ditemukan sel blast dan ditemukan retikulosit 0,5%. Dari hasil aspirasi sumsum tulang ditemukan adanya hiposelularitas. Apakah diagnosis yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia akut",
+        "B": "ITP",
+        "C": "Hemofilia",
+        "D": "Anemia hemolitik",
+        "E": "Anemia aplastic"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anemia Aplastik\n301\n• Idiopatik\n• Radiasi\n• Obat dan bahan kimia: kemoterapi, benezene, gold,\nkloramfenikol, hydantoin, carbamazepine\n• Infeksi virus : hepatitis,EBV, CMV, parvovirus, IV-1\n• Penyakit imun\n• Hemoglobinuria paroksismal nocturnal\n• Kehamilan\n• Anemia yang bersifat berat atau fatal yang disebabkan karena penurunan dari produksi eritrosit, leukosit dan\ntrombosit (pansitopenia) yang disebabkan oleh gangguan stem cell pada sumsum tulang.\nDefinisi\nEtiologi\n2\n\nAnemia Aplastik\n302\nGOLD STANDARD :\n• Biopsi Sumsum Tulang → Hypocellular with fat (hiposeluler,\nbanyak lemak)\nManifestasi Klinis\n• Anemia\n• 5L : lemah, letih, lesu, lunglai, lalai, lupa\n• Pucat, pusing, jantung berdebar, dyspnea, penglihatan kabur, telinga berdenging\n• Trombositopenia\n• Perdarahan mukosa\n• Perdarahan bawah kulit (memar)\n• Leukopenia\n• Rentan terhadap infeksi\n• Demam\nPemeriksaan Penunjang\n2\n\nAnemia Aplastik\nIdentifikasi Dan Tatalaksana Etiologi Dasar\nTerapi Suportif:\n•Transfusi darah (Pada Hb<7)\n•Pencegahan perdarahan\n•Pencegahan infeksi\nTatalaksana Definitif:\n•Transplantasi sumsum tulang\n•HLA matched donor (biasanya didapat dari saudara)\nTerapi Imunosupresi:\n•Antithymocyteglobulin (ATG)\n•Antilymphocyteglubulin(ALG)\n•Cyclosporin\n•Intensive immunosupression: cyclophosphamide\n•Corticosteroids\n303\nTatalaksana\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. terdapat leukositosis masif",
+        "B": "SALAH. tidak disertai pansitopenia",
+        "C": "SALAH. gangguan faktor koagulasi 304",
+        "D": "SALAH. splenomegaly, ikterus",
+        "E": "BENAR. Anemia aplastic merupakan jawaban yang paling tepat."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Sebuah asrama mahasiswa melaporkan KLB penyakit infeksi akut yang ditandai ikterus, mual, dan peningkatan transaminase >10 kali batas atas normal pada 32 penghuni. Berdasarkan kurva epidemik, kasus pertama mulai bergejala pada 14 Oktober, jumlah kasus mencapai puncaknya pada 20 Oktober, dan kasus terakhir bergejala pada 26 Oktober. Kurva berbentuk unimodal dengan kemiringan landai ke kanan, serta tidak ditemukan gelombang kasus lanjutan hingga akhir November. Diketahui agen etiologi memiliki masa inkubasi minimum 15 hari, maksimum 45 hari, dan median 28 hari. Berdasarkan analisis kurva epidemik tersebut, bagaimanakah klasifikasi pola KLB dan estimasi periode paparan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propagated epidemic dengan periode paparan paling mungkin antara 29 September hingga 14 Oktober",
+        "B": "Intermittent common-source epidemic dengan periode paparan antara 25 Agustus hingga 11 September",
+        "C": "Point-source epidemic dengan periode paparan paling mungkin antara 11 hingga 29 September (titik paparan sekitar 22 September)",
+        "D": "Point-source epidemic dengan periode paparan paling mungkin antara 29 September hingga 10 Oktober",
+        "E": "Continuous common-source epidemic dengan sumber penularan tetap aktif sejak 14 Oktober hingga 26 Oktober"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kurva epidemik yang berbentuk unimodal dengan kenaikan tajam dan penurunan landai dalam durasi kurang dari satu rentang masa inkubasi, tanpa munculnya gelombang kasus sekunder berikutnya, merupakan karakteristik klasik dari point-source epidemic (paparan sumber bersama dalam waktu singkat). Untuk memperkirakan periode paparan yang paling mungkin (probable period of exposure) pada wabah point-source, dilakukan dua pendekatan komplementer: mengurangi tanggal puncak kurva dengan masa inkubasi rata-rata/median (20 Oktober dikurangi 28 hari = 22 September), serta mencari batas jendela paparan dengan mengurangi tanggal onset kasus pertama oleh masa inkubasi minimum (14 Oktober - 15 hari = 29 September) dan mengurangi tanggal onset kasus terakhir oleh masa inkubasi maksimum (26 Oktober - 45 hari = 11 September). Kedua metode ini saling mengonfirmasi bahwa pajanan terjadi di sekitar 11–29 September dengan puncak pajanan di sekitar 22 September. Informasi ini krusial untuk mengarahkan wawancara retrospektif pada riwayat konsumsi atau aktivitas spesifik di asrama pada tanggal tersebut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pola kurva unimodal tanpa gelombang sekunder bukan merupakan ciri propagated epidemic (yang umumnya memiliki beberapa puncak berjarak satu masa inkubasi), dan rentang 29 September–14 Oktober tidak memperhitungkan inkubasi minimum hingga maksimum secara benar.",
+        "B": "SALAH. Intermittent common-source epidemic ditandai oleh puncak-puncak sporadis yang tidak beraturan tanpa pola unimodal tunggal, sedangkan rentang 25 Agustus–11 September tidak sesuai dengan perhitungan masa inkubasi agen penyebab.",
+        "C": "BENAR. Kurva unimodal berdurasi sempit tanpa gelombang sekunder menandakan point-source epidemic, dengan estimasi rentang paparan 11–29 September (diperoleh dari 26 Oktober dikurangi 45 hari hingga 14 Oktober dikurangi 15 hari) dan titik paparan paling mungkin sekitar 22 September (20 Oktober dikurangi median 28 hari).",
+        "D": "SALAH. Walaupun jenis epideminya benar point-source, perhitungan rentang waktu paparan 29 September–10 Oktober keliru karena tidak menggunakan masa inkubasi maksimum dari kasus terakhir.",
+        "E": "SALAH. Continuous common-source epidemic menghasilkan kurva dengan dataran tinggi (plateau) memanjang melebihi satu kali rentang masa inkubasi, bukan berakhir tajam pada 26 Oktober."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Tn. Donia, usia 40 tahun mengeluhkan demam yang hilang timbul sejak 3 hari yang lalu. Pasien baru saja pulang dinas dari Afrika 1 minggu yang lalu. Pada PF dijumpai nodul berukuran 3x3 cm, berwarna kemerahan pada lengan kiri, dengan nyeri tekan, dan tampak Winterbottom’s sign. Pemeriksaan hapusan darah tepi tampak adanya tripomastigot. Patogen penyebab dari penyakit ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lalat tsetse",
+        "B": "Trypanosoma cruzi",
+        "C": "Trypanosoma brucei",
+        "D": "Kissing bugs",
+        "E": "Glossina spp."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Pria usia 40 tahun\n• Demam hilang timbul sejak 3 hari yang lalu\n• Riwayat dari Afrika 1 minggu yang lalu\n• PF: nodul berukuran 3x3 cm, berwarna kemerahan pada lengan kiri, dengan\nnyeri tekan, dan Winterbottom’s sign\n• Apusan darah tepi: tripomastigot\nJawaban:\nA. Trypanosoma brucei\n\nTripanosomiasis Afrika\n(Sleeping Sickness)\n\nTripanosomiasis\nTripanosomiasis Amerika Tripanosomiasis Afrika\nChagas disease Sleeping sickness\nDaerah tropis dan subtropis\n(Meksiko, Amerika tengah dan\nSelatan)\nDaerah sosioekonomi rendah,\nendemis pada sub-Sahara\nVektor: kissing bug\n(Triatomine bugs)\nVektor: lalat Tsetse\n(Glossina spp.)\nkhas: Romana’s sign\n(edema palpebra unilateral)\nkhas: Winterbottom sign\n(limfadenopati leher posterior)\n\nDefinisi: Penyakit yang disebabkan oleh infeksi parasit Trypanosoma brucei\nyang menyebabkan gangguan sistem saraf pusat\nEtiologi:\n• Patogen: Trypanosoma brucei\n• Afrika Barat: Trypanosoma brucei gambiense\n• Afrika Timur: Trypanosoma brucei rhodesiense\n• Vektor: lalat tsetse (Glossina spp.)\n• Transmisi: gigitan lalat tsetse\nTripanosomiasis Afrika\n\nManifestasi Klinis\n• Fase I (Fase hemolimfatik)\n• Demam intermiten\n• Winterbottom’s sign: limfadenopati tidak nyeri pada segitiga posterior\nleher\n• Chancre tripanosoma\n• Nodus merah & nyeri, ukuran 2-5 cm pada lokasi gigitan\n• Nodus dapat membentuk ulkus\n• Swasirna dalam 1-2 minggu\n• Trypanid: reaksi hipersensitivitas tipe...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lalat tsetse berperan sebagai vektor penular penyakit tidur Afrika, bukan patogen penyebab penyakitnya.",
+        "B": "SALAH. Trypanosoma cruzi merupakan penyebab penyakit Chagas yang endemis di Amerika Latin dan tidak berasal dari Afrika.",
+        "C": "BENAR. Riwayat perjalanan dari Afrika, adanya Winterbottom's sign (limfadenopati servikal posterior), dan temuan tripomastigot pada apusan darah tepi menunjukkan tripanosomiasis Afrika yang disebabkan oleh parasit Trypanosoma brucei.",
+        "D": "SALAH. Kissing bugs adalah vektor penular Trypanosoma cruzi pada penyakit Chagas di benua Amerika, bukan penyebab infeksi dari Afrika.",
+        "E": "SALAH. Glossina spp. adalah genus dari lalat tsetse yang bertindak sebagai vektor biologis, bukan parasit patogen penyebab penyakit."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "An. K 8 tahun, dibawa oleh orangtuanya karena merasa pertumbuhannya tidak sesuai dengan anak seusianya. Anak juga dikatakan tidak nafsu makan. Pada PF didapatkan simian facies, rambut tipis seperti warna rambut jagung, mudah dicabut, tulang rusuk tampak jelas, edema pada ekstremitas bawah, otot hipotrofi, crazy pavement dermatosis. Diagnosis yang tepat pada pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Marasmus",
+        "B": "Marasmus-kwashiorkor",
+        "C": "Kwashiorkor",
+        "D": "Defisiensi vitamin B1",
+        "E": "Defisiensi vitamin B6"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• An. K, 8 tahun\n• Pertumbuhan tidak sesuai dengan anak seusianya . Tidak nafsu makan\n• PF: simian facies , rambut tipis seperti warna rambut jagung, mudah dicabut, \ntulang rusuk tampak jelas, edema pada ekstremitas bawah, otot hipotrofi , \ncrazy pavement dermatosis\n\nKurang Energi Protein\n• Suatu kondisi patologis yang diakibatkan kegagalan kronik dan \nkumulatif terpenuhinya kebutuhan fisiologis energi dan protein\n• Penilaian status gizi anak menggunakan indeks antropometri BB/TB\n102\nSumber : Pedoman Diagnosis dan Te r a p iIlmu Kesehatan Anak. FK Unpad. Edisi 5\nKEP Sedang KEP Berat\nEdema simetris Tidak Ya(Kwashiorkor)\nBB/TB -2 s.d. -3 SD (kurus) < -3 SD (sangat kurus)\nTB/U -2 s.d. -3 SD (pendek) <-3 SD (sangat pendek)\n\nKurang Energi Protein\n• Klasifikasi KEP dapat dibagi 3:\n• Marasmus → tampak sangat kurus\n• Kwashiorkor → terdapat edema bilateral\n• Marasmus-kwashiorkor → campuran dari manifestasi marasmus dan \nkwashiorkor\n102\nSumber : Pedoman Diagnosis dan Te r a p iIlmu Kesehatan Anak. FK Unpad. Edisi 5\n\nMarasmus\n• Manifestasi Klinis:\n• Simian facies (wajah\nmenyerupai kera)\n• Kulit keriput → Baggy pants\n• Perut umumnya cekung\n• Tu l a n giga menonjol/ \nmengambang → piano sign\n102\nSumber : World Health Organization. WHO child growth standards and the identification of severe acute \nmalnutrition in infants and children. Geneva: WHO and the Unicef;...\n\nTat a l a...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada pasien ini ada gejala kwashiorkor",
+        "B": "BENAR. Marasmus-kwashiorkor merupakan jawaban yang paling tepat.",
+        "C": "SALAH. pada pasien ini ada gejala marasmus",
+        "D": "SALAH. penyakit beri-beri denagn gejala seperti bengkak tungkai, gangguan jalan",
+        "E": "SALAH. neuropati perifer, cheilosis"
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Anak laki-laki 6 tahun dibawa karena perdarahan hebat setelah sirkumsisi. Pasien diketahui sering mengalami lebam di kaki. Pemeriksaan pasien tampak anemis, perdarahan aktif pada bekas sirkumsisi. Pemeriksaan Hb 9,3 g/dl, leukosit 3.700, trombosit 173.000, faal hemostasis aPTT memanjang, PT normal, BT normal, CT memanjang. Diagnosis yang tepat adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penyakit von Willebrand",
+        "B": "Hemofilia",
+        "C": "Anemia aplastik",
+        "D": "Trombositopenia",
+        "E": "ITP"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Anak laki-laki 6 tahun\n• Perdarahan hebat setelah sirkumsisi\n• Riwayat = sering mengalami lebam di kaki\n• Pemeriksaan = anemia, perdarahan aktif pada bekas sirkumsisi\n• Pemeriksaan = Hb 9,3 g/dl, leukosit 3.700, trombosit 173.000, faal hemostasis \naPTT memanjang , PT normal, BT normal, CT memanjang\n\nHemofilia\n• Hemofilia = penyakit perdarahan akibat kukurangan faktor pembekuan\ndarah yang diturunkan (herediter) secara X-linked recessive\n• Klasifikasi\n• Hemofilia A (hemofilia klasik) → defisiensi faktor VIII\n• Hemofilia B (Christmas disease) → defisiensi faktor IX (Christmas factor)\n• Hemofilia C → defisiensi faktor XI (diturunkan secara autosomal resesif)\n109\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI\n\nHemofilia\n• Gejala dan T anda\n• Perdarahan (spontan atau akibat\ntrauma ringan-sedang) → hemartrosis, hematoma \nsubkutan/intramuscular, \nperdarahan mukosa, intracranial, \nepistaksis, hematuria\n• Diagnosis\n• Riwayat keluarga\n• Pemanjangan CT, aPTT; BT , PT dbn\n• FVIII/FIX ↓\n109\nSumber : PAPDI. Buku Ajar Ilmu Penyakit Dalam, Edisi VI\n\nHemofilia\n• T atalaksana\n• Te r a p iSuportif\n• Mencegah terjadinya trauma\n• Kortikosteroid(Prednison 0,5-1 mg/kg/hari) → menghilangkan proses inflamasi\n• Analgetik (yang tidak mengganggu proses agregasi trombosit)\n• Te r a p iPengganti Faktor Pembekuan\n• Konsentrat F VIII/F IX\n• Kriopresipitat AHF →...\n\nHemofilia...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BT memanjang",
+        "B": "BENAR. Hemofilia merupakan jawaban yang paling tepat.",
+        "C": "SALAH. pansitopenia",
+        "D": "SALAH. trombosit ↓",
+        "E": "SALAH. trombosit ↓"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak berusia 9 tahun dibawa ke IGD puskesmas 2 jam setelah digigit anjing liar tidak bertuan pada area pipi kanan dan telapak tangan (luka risiko tinggi, anjing mati dibunuh warga sehingga tidak dapat diobservasi). Anak tampak sadar penuh, tanda vital stabil, dan tidak ditemukan kelainan neurologis maupun hidrofobia. Setelah membersihkan luka secara adekuat dengan sabun di bawah air mengalir selama 15 menit, dokter segera memberikan injeksi Vaksin Anti-Rabies (VAR) dan infiltrasi Serum Anti-Rabies (SAR) di sekitar luka. Berdasarkan konsep lima tingkat pencegahan Leavell dan Clark, tindakan pemberian VAR dan SAR tersebut paling tepat diklasifikasikan sebagai apa?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pencegahan primordial (primordial prevention)",
+        "B": "Pencegahan primer tahap promosi kesehatan (health promotion)",
+        "C": "Pencegahan primer tahap perlindungan spesifik (specific protection)",
+        "D": "Pencegahan sekunder tahap diagnosis dini dan pengobatan segera (early diagnosis and prompt treatment)",
+        "E": "Pencegahan tersier tahap pembatasan kecacatan (disability limitation)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dalam kerangka Five Levels of Prevention menurut Leavell dan Clark, fase prepatogenesis dan upaya membentengi pejamu yang rentan terhadap agen biologis spesifik merupakan bagian dari pencegahan primer, yang terbagi menjadi promosi kesehatan (health promotion) dan perlindungan spesifik (specific protection). Pemberian profilaksis pascapajanan (post-exposure prophylaxis/PEP) berupa Serum Anti-Rabies (imunoglobulin pasif untuk netralisasi virus lokal di jaringan luka) bersama Vaksin Anti-Rabies (imunisasi aktif untuk merangsang antibodi sebelum virus mencapai sistem saraf pusat melalui transportasi aksonal retrograd) secara klasik dikategorikan sebagai perlindungan spesifik. Intervensi ini berbeda dari promosi kesehatan yang bersifat non-spesifik maupun pencegahan sekunder yang berfokus pada diagnosis dini proses penyakit yang sudah terjadi. Karena rabies memiliki tingkat fatalitas mendekati 100% begitu gejala neurologis muncul, perlindungan spesifik melalui pencucian luka dan pemberian VAR/SAR menjadi satu-satunya jendela pencegahan yang efektif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pencegahan primordial ditujukan untuk mencegah munculnya faktor risiko sosial-lingkungan pada tingkat hulu kebijakan populasi sebelum adanya pajanan patogen pada individu.",
+        "B": "SALAH. Promosi kesehatan bersifat umum untuk meningkatkan daya tahan tubuh dan kesadaran masyarakat secara luas (misalnya penyuluhan perilaku hidup bersih), bukan intervensi imunologis spesifik pascapajanan.",
+        "C": "BENAR. Pemberian Vaksin Anti-Rabies (VAR) dan Serum Anti-Rabies (SAR) pada individu terpajan yang belum bergejala klinis bertujuan menetralkan virus sebelum menginvasi sistem saraf pusat dan membentuk antibodi spesifik, sehingga tergolong perlindungan spesifik pada pencegahan primer.",
+        "D": "SALAH. Pencegahan sekunder mencakup penemuan kasus/skrining penyakit yang proses patologisnya telah berlangsung serta pengobatan kuratif dini; pada kasus ini, vaksinasi dan imunoglobulin pascapajanan diberikan sebelum penyakit rabies bermanifestasi secara patologis.",
+        "E": "SALAH. Pembatasan kecacatan dilakukan ketika penyakit sudah bermanifestasi klinis untuk mencegah komplikasi permanen, sedangkan pada rabies gejala klinis hampir selalu berakhir fatal."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 25 tahun, seorang aktris terkenal, datang ke bagian forensik rumah sakit untuk meminta dilakukan visum setelah terlibat perkelahian dengan aktris lain. Dari hasil pemeriksaan, ditemukan luka lecet di wajah berukuran 10 cm x 2 cm serta luka memar di lengan kanan berukuran 8 cm x 5 cm yang diduga sebagai bentuk perlawanan. Aktris tersebut mengaku bahwa ia takut tidak mendapat tawaran pekerjaan di dunia hiburan lagi akibat luka di wajah ini. Berdasarkan klasifikasi derajat luka dalam ilmu forensik, luka yang dialami pasien termasuk dalam kategori?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Luka berat",
+        "B": "Luka sedang",
+        "C": "Luka ringan",
+        "D": "Luka sangat berat",
+        "E": "Kekerasan tumpul"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "DerajatPerlukaan\n1086\nLuka Ringan → KUHP Pasal 352Luka Ringan → KUHP Pasal 352\n• Tidak menimbulkan penyakit atau halangan untuk menjalankan jabatan atau pekerjaan\n• Umumnya tanpa luka, atau dengan luka lecet/memar atau tidak menurunkan fungsi alat tubuh\nLuka Sedang → KUHP Pasal 351 (1) dan Pasal 353 (3)Luka Sedang → KUHP Pasal 351 (1) dan Pasal 353 (3)\n• Di antara luka ringan dan berat, mengakibatkan korban tidak dapat melakukan pekerjaannya\nkarena sakit yang dialami, tetapi tidak sampai mengakibatkan luka berat\nLuka Berat → KUHP Pasal 90Luka Berat → KUHP Pasal 90\n• Jatuh sakit atau mendapat luka yang tidak memberi harapan akan sembuh sama sekali atau\nmenimbulkan bahaya maut\n4A\n\nDerajatPerlukaan\n• Jatuh sakit atau mendapat luka yang tidak memberi harapan akan sembuh sama\nsekali atau yang menimbulkan bahaya maut\n• Tidak mampu terus menerus untuk menjalankan tugas dan jabatan atau mata\npencahariannya\n• Kehilangan salah satu panca indera\n• Mendapat cacat berat\n• Menderita sakit lumpuh\n• Terganggunya daya pikir selama 4 minggu lebih\n• Gugur atau matinya kandungan seorang perempuan\n1087\n4A\nKUHP Pasal 90 (Luka Berat)KUHP Pasal 90 (Luka Berat)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat, luka lecet tidak menimbulkan kecacatan permanen dan akan sembuh dalam beberapa waktu",
+        "B": "SALAH. kurang tepat, luka lecet tidak menyebabkan gangguan aktivitas sehari-hari",
+        "C": "BENAR. Luka ringan merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kurang tepat, bukan derajat luka menurut KUHP",
+        "E": "SALAH. kurang tepat, bukan derajat luka menurut KUHP 1088"
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Pasien laki-laki usia 50 tahun dibawa keluarganya ke rumah sakit karena lemas dan tampak pucat sejak 3 hari terakhir. Diketahui pasien memiliki kebiasaan minum alkohol sejak usia remaja. Pada pemeriksaan fisik didapatkan tanda vital normal, konjungtiva anemis, sklera tidak ikterik. Dilakukan pemeriksaan laboratorium, didapatkan Hb 9,2, MCV 71, dan peningkatan serum iron. Pada apusan darah tepi, ditemukan gambaran pappenheimer bodies. Apakah diagnosis yang paling mungkin pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia penyakit kronik",
+        "B": "Anemia defisiensi besi",
+        "C": "Anemia sideroblastik",
+        "D": "Thalassemia",
+        "E": "Anemia aplastik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\n280\nPrussian blue staining\n→ cincin sideroblas\nPrussian blue staining\n→ cincin sideroblas\nAnemia e.c defek eritropoiesis karena kelainan jalur porfirinn → besi masuk dalam mitokondria namun tidak bisa\nterikat pada heme\n• Congenital\n• X-linked Recessive\n• Autosomal Recessive\n• Acquired\n• Clonal/neoplastic\n• Myelodisplastic with ring sideroblast\n• Metabolic/reversible\n• Alcohol\n• Drugs (Isoniazid, chloramphenicol, linezolid)\n• Zinc toxicity\nPappenheimer\nbodies\nPappenheimer\nbodies\n• Pemeriksaan sumsum tulang → Ring Sideroblastik\nDefinisi\nEtiologi\nDiagnosis\nAnemia Sideroblastik 2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. serum iron menurun",
+        "B": "SALAH. pencil cell",
+        "C": "BENAR. Anemia sideroblastik merupakan jawaban yang paling tepat.",
+        "D": "SALAH. elektroforesis Hb",
+        "E": "SALAH. hiposelularitas sumsum tulang"
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Pada minggu epidemiologi ke-18, aplikasi Sistem Kewaspadaan Dini dan Respon (SKDR) Dinas Kesehatan memunculkan sinyal peringatan dini (alert) karena Puskesmas X melaporkan 6 kasus suspek leptospirosis dalam seminggu (melewati nilai ambang wilayah >=3 kasus/minggu). Pada hari yang sama, seorang bidan desa mengirim pesan darurat melaporkan adanya rumor 2 warga meninggal mendadak pascabanjir disertai mata kuning, oliguria, dan perdarahan gusi yang belum tercatat dalam laporan rutin puskesmas. Bagaimanakah klasifikasi kedua sumber sinyal surveilans tersebut serta tindakan prioritas dalam 24 jam pertama?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Laporan SKDR merupakan Indicator-Based Surveillance (IBS) dan rumor bidan merupakan Event-Based Surveillance (EBS); prioritas utama <24 jam adalah verifikasi sinyal dan penyelidikan epidemiologi awal oleh TGC",
+        "B": "Keduanya termasuk surveilans aktif sentinel; prioritas utama <24 jam adalah langsung menetapkan status KLB tingkat kabupaten sebelum petugas turun ke lapangan",
+        "C": "Laporan SKDR merupakan Event-Based Surveillance (EBS) dan rumor bidan merupakan surveilans pasif; prioritas utama adalah menunggu tren pelaporan minggu ke-19",
+        "D": "Keduanya merupakan surveilans pasif berbasis konfirmasi laboratorium; prioritas utama <24 jam adalah pemberian doksisiklin profilaksis massal kepada seluruh warga kecamatan",
+        "E": "Laporan SKDR merupakan surveilans khusus dan rumor bidan merupakan surveilans sentinel; prioritas utama adalah menghentikan pelaporan mingguan hingga autopsi verbal selesai"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sistem Kewaspadaan Dini dan Respon (SKDR/EWARS) mengintegrasikan dua pilar utama deteksi dini KLB: Indicator-Based Surveillance (IBS) melalui pelaporan data agregat mingguan berbasis sindrom/kasus dari fasilitas kesehatan, serta Event-Based Surveillance (EBS) melalui penangkapan sinyal cepat dari rumor masyarakat, media, atau laporan insidental petugas kesehatan di luar jadwal rutin. Kemunculan sinyal peringatan dini (alert) akibat terlampauinya ambang batas mingguan pada SKDR yang beriringan dengan laporan rumor kematian ikterik pascabanjir meningkatkan probabilitas terjadinya KLB leptospirosis berat (penyakit Weil). Sesuai standar respons SKDR, setiap sinyal alert dan rumor EBS harus segera ditindaklanjuti dengan verifikasi sinyal serta penyelidikan epidemiologi awal oleh Tim Gerak Cepat (TGC) dalam waktu kurang dari 24 jam. Verifikasi ini bertujuan memastikan kebenaran kasus, melacak penderita tambahan, mengambil spesimen diagnostik, dan memetakan paparan lingkungan banjir sebelum memutuskan eskalasi status KLB atau distribusi profilaksis terarah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Laporan mingguan terstruktur sindromik pada SKDR merupakan Indicator-Based Surveillance (IBS), sedangkan laporan mendadak rumor masyarakat/tenaga kesehatan merupakan Event-Based Surveillance (EBS); keduanya mewajibkan verifikasi sinyal dan penyelidikan epidemiologi awal dalam <24 jam oleh TGC.",
+        "B": "SALAH. Baik SKDR maupun laporan rumor bukanlah surveilans sentinel semata, dan penetapan status KLB oleh kepala daerah tidak boleh dilakukan secara tergesa-gesa sebelum dilakukan verifikasi kebenaran sinyal dan jumlah kasus di lapangan.",
+        "C": "SALAH. Klasifikasi terbalik: data agregat mingguan berbasis kode sindrom/penyakit merupakan IBS (bukan EBS), dan menunggu laporan minggu berikutnya akan menunda respons KLB yang kritis.",
+        "D": "SALAH. SKDR adalah surveilans sindromik (berbasis gejala klinis tanpa menunggu konfirmasi laboratorium), dan pemberian kemoprofilaksis massal tidak boleh dilakukan sebelum verifikasi lapangan serta penentuan sasaran berisiko.",
+        "E": "SALAH. Penanganan sinyal SKDR dan rumor EBS justru harus berjalan simultan dan segera, tanpa menunggu selesainya autopsi verbal maupun menghentikan pelaporan rutin puskesmas."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak berusia 10 tahun dibawa berobat oleh orangtuanya karena sering mengalami mimisan dengan darah yang banyak. Saat ini pasien merasa sangat lemas. Sejak 5 tahun yang lalu, pasien sering mengalami mimisan dan memar walaupun hanya benturan ringan. Pada pemeriksaan laboratorium didapatkan Hb 9,5, leukosit 5.300, trombosit 313.000, bleeding time memanjang, PT normal, aPTT sedikit memanjang. Apakah diagnosis yang paling mungkin pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemofilia A",
+        "B": "Hemofilia B",
+        "C": "Von Willebrand disease",
+        "D": "Disseminated intravascular coagulation",
+        "E": "Immune Thrombocytopenic Purpura"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gangguan Hemostasis\n269\nTrombosit N\nTrombosit ↓\nVaskular, trombosit\nPtekie, purpura\nHSP, Scurvy\nITP, DHF\nAPTT ↑\n(Intrinsik)\nPT ↑\n(Ekstrinsik)\nVWD → Ristocetin\nabnormal\nHemofilia A (F. VIII)\nHemofilia B (F. IX)\nF VII Defisiensi\n(APCD)\nFaktor Koagulasi\nEkimosis, hemarthrosis\nStasis Vena\nMerah,\nbengkak,hangat\nD Dimer ↑\nDVT\nAPCD\nDIC\nClotting time ↑\nBleeding Time ↑\nPRIMER\nSEKUNDER\nTERSIER\n\nVon Willebrand Disease\n270\n• Akibat kurangnya kuantitas atau kualitas von Willebrand Factor (vWF)\n• vWF berperan pada adhesi trombosit dan pembawa faktor VIII\n• Autosomal dominan\n• Perdarahan membrane mukosa (epistaksis)\n• Menstruasi lama dan banyak\n• Perdarahan post-operasi dan trauma\n2\nEtiologi\nManifestasi Klinis\n\nVon Willebrand Disease\n271\n• Anti fibrinolysis agent : asam traneksamat\n• Desmopressin\n• Konsentrat vWF\n• Ristotetin Abnormal\n• BT memanjang\n• Faktor VIII << → APTT>>\n• vWF <<\n2\nPemeriksaan Penunjang\nTatalaksana\n\nDiagnosis Banding\nHemofilia A Hemofilia B vWD\nPewarisan X-linked resesif Autosomal dominan\nTrombosit Normal\nBT Normal Memanjang\nPT Normal\naPTT Memanjang Normal/Memanjang\nFVIII Rendah Normal Rendah\nFIX Normal Rendah Normal\nTes ristosetin Normal Abnormal\n272\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BT normal",
+        "B": "SALAH. BT normal",
+        "C": "BENAR. Von Willebrand disease merupakan jawaban yang paling tepat.",
+        "D": "SALAH. seluruh parameter koagulasi abnormal",
+        "E": "SALAH. trombositopenia"
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Mei 2025 Pasien laki-laki usia 37 tahun dibawa ke RS dengan keluhan lemas sejak 2 minggu yang lalu. Pasien juga mengeluh batuk-batuk berdarah sejak 1 bulan. Keluhan disertai keringat dingin pada malam hari. Pasien juga mengaku berat badannya menurun drastis. Pasien memiliki riwayat hipertensi sejak 5 tahun dan tidak terkontrol. Pada pemeriksaan fisik di dapatkan konjungtiva anemis. Pada pemeriksaan lab didapatkan Hb 7 gr/dl, leukosit 6500 g/dl, trombosit 201.000, MCV 78, MCH 24, MCHC 26. Apakah diagnosis yang paling mungkin terjadi pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia hemolitik",
+        "B": "Anemia defisiensi besi",
+        "C": "Anemia sideroblastik",
+        "D": "Anemia penyakit kronis",
+        "E": "Anemia megaloblastik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\nAnemia Penyakit Kronis\n269\n• 5L\n• Lesu\n• Lelah\n• Letih\n• Lemah\n• Lalai\n• Terdapat riwayat penyakit kronis\n• Normositik normokrom\n• Mikrositik hipokrom → kasus yang sangat kronis\nSerum\nbesi Ferritin TIBC SaturasiTransferin\nADB\nSideroblastik\nThalassemia\nPenyakit\nkronis\n/N\nGejala\nPemeriksaan Penunjang\n4A\n\nAnemia Penyakit Kronis\n270\n• Sesuai etiologi\n• Transfusi jika HB <7\nPatofisiologi Tatalaksana\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. splenomegaly",
+        "B": "SALAH. tidak terdapat riwayat penyakit kronis",
+        "C": "SALAH. ring sideroblast",
+        "D": "BENAR. Anemia penyakit kronis merupakan jawaban yang paling tepat.",
+        "E": "SALAH. MCV meningkat"
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Sebuah pemerintah daerah menerbitkan peraturan daerah tata ruang terpadu bagi kawasan permukiman baru yang belum pernah mencatat kasus penyakit menular berbasis vektor maupun zoonosis. Regulasi tersebut mewajibkan pemisahan zona peternakan unggas dan babi minimal 5 kilometer dari area permukiman, mewajibkan desain infrastruktur drainase tertutup anti-genangan pada seluruh izin mendirikan bangunan, serta melarang pembangunan permukiman di bantaran rawa alami sebelum faktor risiko penularan berkembang di populasi. Berdasarkan teori perluasan tingkat pencegahan, kebijakan lintas sektor tersebut paling tepat diklasifikasikan sebagai apa?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pencegahan primordial (primordial prevention)",
+        "B": "Pencegahan primer tahap promosi kesehatan (health promotion)",
+        "C": "Pencegahan primer tahap perlindungan spesifik (specific protection)",
+        "D": "Pencegahan sekunder tahap penapisan risiko (risk screening)",
+        "E": "Pencegahan tersier tahap pembatasan dampak lingkungan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pencegahan primordial merupakan pengembangan tingkat pencegahan di hulu pencegahan primer yang bertujuan menghindari terbentuknya pola hidup sosial, ekonomi, maupun kondisi lingkungan yang berpotensi memunculkan faktor risiko penyakit di populasi. Berbeda dengan promosi kesehatan atau perlindungan spesifik yang berhadapan dengan individu atau kelompok berisiko terhadap agen tertentu, pencegahan primordial beroperasi melalui kebijakan publik, regulasi tata ruang, sanitasi infrastruktur sejak fase perencanaan, serta perundang-undangan lintas sektor. Melarang lokasi peternakan di tengah permukiman padat untuk mencegah munculnya antarmuka zoonosis dan mewajibkan sistem drainase tertutup anti-genangan sebelum vektor berkembang biak merupakan intervensi lingkungan makro sebelum faktor risiko mapan. Strategi ini memberikan dampak populasi paling luas dan berkelanjutan terhadap penurunan insidens penyakit menular berbasis lingkungan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kebijakan struktural di tingkat hulu berupa tata ruang kota, regulasi sistem drainase, dan peraturan pembatasan lokasi peternakan mencegah kemunculan faktor risiko lingkungan dan sosial di masyarakat sejak awal, yang merupakan inti pencegahan primordial.",
+        "B": "SALAH. Promosi kesehatan pada pencegahan primer umumnya berupa edukasi, kampanye perilaku sehat, atau pemberdayaan masyarakat ketika faktor risiko sudah ada, bukan sekadar perancangan regulasi tata ruang makro sebelum faktor risiko muncul.",
+        "C": "SALAH. Perlindungan spesifik merupakan intervensi protektif langsung terhadap agen spesifik (seperti imunisasi, kelambu berinsektisida, atau alat pelindung diri) pada individu atau kelompok rentan.",
+        "D": "SALAH. Skrining populasi merupakan komponen pencegahan sekunder untuk mendeteksi penyakit subklinis yang sudah terjadi, bukan intervensi tata ruang dan kebijakan hulu.",
+        "E": "SALAH. Pencegahan tersier bekerja pada individu yang telah mengalami penyakit bergejala atau kecacatan, bukan pada populasi yang sepenuhnya sehat sebelum timbulnya faktor risiko."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun datang dengan keluhan jari-jari tangan dan kaki sering terasa panas, nyeri berdenyut, dan tampak kemerahan terutama saat terpapar suhu hangat, yang mereda sementara setelah mengonsumsi aspirin. Pasien tidak memiliki riwayat perdarahan kronik, operasi pengangkatan limpa, maupun infeksi atau penyakit inflamasi menahun. Hasil darah lengkap menunjukkan Hb 13,1 g/dL, MCV 86 fL, feritin 95 ng/mL, leukosit 8.900/uL, dan trombosit 1.080.000/uL yang menetap pada dua kali pemeriksaan terpisah. Biopsi sumsum tulang menunjukkan proliferasi megakariosit berukuran besar dengan inti hiperlobulasi (staghorn-like) tanpa peningkatan fibrosis retikulin bermakna, serta uji molekuler CALR positif. Diagnosis yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Trombositosis reaktif sekunder akibat defisiensi besi terselubung",
+        "B": "Mielofibrosis primer stadium prefibrotik dengan transformasi",
+        "C": "Leukemia mieloid kronik fase akselerasi dengan trombositosis",
+        "D": "Polisitemia vera terselubung tanpa peningkatan massa eritrosit",
+        "E": "Trombositemia esensial dengan karakteristik mutasi klonal megakariositik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Trombositemia esensial (ET) merupakan neoplasma mieloproliferatif kronik yang terutama melibatkan garis keturunan megakariositik, ditandai trombositosis persisten ≥450.000/uL tanpa penyebab reaktif (defisiensi besi, inflamasi kronik, keganasan padat, atau pascasplenektomi). Sekitar 90% pasien ET membawa salah satu mutasi penggerak klonal yang saling eksklusif, yakni JAK2 V617F (~50–60%), CALR (~25%), atau MPL (~3–5%). Gejala vasomotor khas berupa eritromelalgia (nyeri terbakar dan eritema akral yang responsif terhadap aspirin dosis rendah) terjadi akibat agregasi trombosit di mikrosirkulasi. Konfirmasi biopsi sumsum tulang memperlihatkan proliferasi megakariosit berukuran besar dengan inti hiperlobulasi menyerupai tanduk rusa (staghorn) dan tidak memenuhi kriteria PV, CML, atau mielofibrosis primer.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Defisiensi besi telah disingkirkan oleh kadar feritin, Hb, dan MCV yang normal, serta tidak ditemukan gambaran trombositosis reaktif tanpa mutasi klonal.",
+        "B": "SALAH. Mielofibrosis primer umumnya disertai peningkatan fibrosis retikulin sumsum tulang derajat ≥2–3, leukoeritroblastosis, dan sel air mata (dacryocytes), bukan tanpa fibrosis dengan Hb normal.",
+        "C": "SALAH. Leukemia mieloid kronik membutuhkan pembuktian kromosom Philadelphia atau gen fusi BCR-ABL1 serta disertai leukositosis dengan pergeseran maturasi mieloid, bukan trombositosis terisolasi dengan CALR positif.",
+        "D": "SALAH. Polisitemia vera tidak ditandai oleh mutasi CALR dan hampir selalu memiliki mutasi JAK2 disertai peningkatan massa sel darah merah.",
+        "E": "BENAR. Trombositosis persisten ≥450.000/uL, tidak adanya penyebab reaktif, megakariosit matang hiperlobulasi (staghorn) tanpa fibrosis signifikan, serta mutasi CALR positif menegakkan diagnosis trombositemia esensial."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun didiagnosis terinfeksi HIV stadium klinis II dengan viral load tinggi (180.000 kopi/mL) dan koinfeksi sifilis sekunder. Pasien mengaku rutin berhubungan seksual tanpa kondom dengan istrinya yang sedang hamil trimester kedua, namun melarang keras dokter memberitahukan status infeksinya kepada sang istri karena takut diceraikan. Setelah tiga kali sesi konseling mendalam, edukasi penularan vertikal ke janin, dan tawaran konseling pasangan bersama, pasien tetap bersikeras merahasiakan diagnosisnya serta menolak penggunaan pengaman. Bagaimana sikap etik dan medikolegal yang paling tepat bagi dokter dalam situasi ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengirimkan salinan hasil laboratorium HIV dan sifilis pasien kepada seluruh keluarga besar serta atasan tempat kerja pasien untuk efek jera",
+        "B": "Melakukan pembukaan informasi terbatas demi melindungi keselamatan istri dan janin melalui protokol notifikasi pasangan serta pelaporan ke otoritas kesehatan sesuai regulasi setelah upaya konseling gagal",
+        "C": "Mempertahankan kerahasiaan diagnosis secara mutlak tanpa tindakan notifikasi apa pun karena wajib simpan rahasia kedokteran bersifat tidak dapat diganggu gugat",
+        "D": "Menghentikan pemberian terapi antiretroviral kepada pasien dan memutus kontrak layanan karena pasien tidak kooperatif melindungi istrinya",
+        "E": "Memanggil istri pasien lalu meresepkan obat antiretroviral sebagai vitamin kehamilan tanpa menjelaskan diagnosis penyakit suami maupun indikasi sebenarnya"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kewajiban menyimpan rahasia kedokteran merupakan turunan prinsip autonomy dan non-maleficence, namun tidak bersifat absolut apabila berhadapan dengan ancaman bahaya serius yang nyata dan dapat dicegah terhadap pihak ketiga yang teridentifikasi. Berdasarkan KODEKI serta kerangka regulasi kesehatan di Indonesia (UU No. 17 Tahun 2023 dan peraturan penanggulangan penyakit menular), pembukaan informasi medis terkait penyakit menular berisiko tinggi dilakukan secara bertahap: dimulai dari edukasi berulang, konseling pasangan, dan bantuan penyingkapan status sukarela. Apabila setelah upaya persuasif pasien tetap menolak memberi tahu pasangannya sementara hubungan seksual tanpa pengaman terus berlangsung, dokter diperbolehkan melakukan pembukaan rahasia terbatas secara profesional melalui layanan notifikasi pasangan atau dinas kesehatan setempat demi melindungi nyawa dan kesehatan pihak ketiga.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Membocorkan status medis pasien langsung ke seluruh anggota keluarga besar dan tempat kerja melanggar prinsip kerahasiaan medis karena pembukaan rahasia harus bersifat terbatas dan proporsional hanya kepada pihak yang berisiko langsung atau otoritas berwenang.",
+        "B": "BENAR. Dokter wajib melakukan konseling intensif dan memfasilitasi notifikasi pasangan oleh pasien terlebih dahulu; bila pasien tetap menolak secara persisten sehingga pasangan berisiko tinggi tertular secara nyata, pembukaan rahasia terbatas dapat dilakukan melalui mekanisme notifikasi pasangan atau otoritas kesehatan sesuai regulasi.",
+        "C": "SALAH. Menjaga kerahasiaan secara mutlak tanpa upaya intervensi sama sekali dalam kondisi bahaya penularan nyata terhadap pihak ketiga yang dapat diidentifikasi bertentangan dengan doktrin perlindungan pihak ketiga (duty to warn/protect) dan hukum kesehatan masyarakat.",
+        "D": "SALAH. Menghentikan seluruh layanan obat antiretroviral dan memutus hubungan dokter-pasien bertentangan dengan kewajiban beneficence serta menghambat pengendalian penularan di masyarakat.",
+        "E": "SALAH. Memberikan resep profilaksis pasca-pajanan atau PrEP kepada istri tanpa anamnesis dan penjelasan indikasi medis yang jujur melanggar prinsip otonomi istri terhadap tubuhnya serta merusak integritas rekam medis."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita usia 50 tahun dibawa keluarganya ke klinik penyakit dengan keluhan lemas dan tampak pucat sejak 3 hari terakhir. Pasien memiliki kebiasaan minum alkohol sejak usia remaja. Pada pemeriksaan fisik didapatkan tanda vital normal, konjungtiva anemis, sklera tidak ikterik. Dilakukan pemeriksaan laboratorium, didapatkan Hb 8.1, MCV 62, dan peningkatan kadar besi serum. Pada apusan darah tepi, ditemukan gambaran pappenheimer bodies. Dokter melakukan pemeriksaan biopsi sumum tulang didapatkan gambaran deposit granula biru berbentuk cincin pada eritroblas. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia sideroblastik",
+        "B": "Anemia aplastic",
+        "C": "Anemia defisiensi besi",
+        "D": "Anemia defisiensi G6PD",
+        "E": "Anemia defisiensi folat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\n313\nPrussian blue staining\n→ cincin sideroblas\nAnemia e.c defek eritropoiesis karena kelainan jalur porfirinn → besi masuk dalam mitokondria namun tidak bisa\nterikat pada heme\n• Congenital\n• X-linked Recessive\n• Autosomal Recessive\n• Acquired\n• Clonal/neoplastic\n• Myelodisplastic with ring sideroblast\n• Metabolic/reversible\n• Alcohol\n• Drugs (Isoniazid, chloramphenicol, linezolid)\n• Zinc toxicity\nPappenheimer\nbodies\n• Pemeriksaan sumsum tulang → Ring Sideroblastik\nDefinisi\nEtiologi\nDiagnosis\nAnemia Sideroblastik 2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Anemia sideroblastik merupakan jawaban yang paling tepat.",
+        "B": "SALAH. pansitopenia",
+        "C": "SALAH. hipokromik",
+        "D": "SALAH. faktor risiko (obat)",
+        "E": "SALAH. makrositer"
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 66 tahun mengeluh nyeri punggung bawah yang semakin berat dalam 3 bulan terakhir terutama saat bergerak, disertai lemas dan sering buang air kecil malam hari. Foto polos vertebra torakolumbal menunjukkan fraktur kompresi korpus L2 dan L4, sedangkan foto tengkorak memperlihatkan beberapa lesi litik berbatas tegas menyerupai lubang pelubang kertas (punched-out lesions). Hasil laboratorium menunjukkan Hb 8,9 g/dL, kalsium serum 11,8 mg/dL, kreatinin 2,4 mg/dL, laju endap darah 110 mm/jam, serta fenomena rouleaux pada apusan darah tepi. Pemeriksaan tambahan paling menentukan untuk menegakkan diagnosis pasti beserta beban tumornya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi kelenjar getah bening aksila dan profil imunohistokimia",
+        "B": "Pemeriksaan sitogenetika darah tepi untuk mencari kromosom Philadelphia",
+        "C": "Aspirasi sumsum tulang dan elektroforesis protein serum imunofiksasi",
+        "D": "Uji Coombs direk dan pengukuran kadar haptoglobin serta LDH serum",
+        "E": "Pengukuran kadar eritropoietin serum dan tes mutasi gen JAK2 V617F"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Mieloma multipel merupakan neoplasma sel plasma klonal yang memproduksi imunoglobulin monoklonal (protein M) dan menimbulkan kerusakan organ target sesuai akronim CRAB: hyperCalcemia, Renal insufficiency, Anemia, dan Bone lesions. Tingginya kadar paraprotein di serum menyebabkan peningkatan viskositas serta memfasilitasi penumpukan eritrosit berbaris seperti tumpukan koin (fenomena rouleaux) dan laju endap darah yang sangat tinggi. Sesuai kriteria International Myeloma Working Group (IMWG), konfirmasi diagnosis membutuhkan pembuktian sel plasma klonal sumsum tulang ≥10% (atau plasmasitoma terkonfirmasi biopsi) disertai minimal satu kejadian penentu mieloma (CRAB atau biomarker keganasan). Elektroforesis protein serum dan urin disertai imunofiksasi krusial untuk mengkuantifikasi puncak M serta mengidentifikasi tipe rantai berat dan rantai ringannya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi kelenjar getah bening ditujukan untuk kecurigaan limfoma, sedangkan gambaran CRAB dan lesi litik punched-out sangat khas untuk mieloma multipel.",
+        "B": "SALAH. Kromosom Philadelphia t(9;22) merupakan penanda diagnostik untuk leukemia mieloid kronik (CML), bukan kelainan sel plasma.",
+        "C": "BENAR. Diagnosis mieloma multipel ditegakkan dengan menemukan ≥10% sel plasma klonal pada biopsi/aspirasi sumsum tulang serta identifikasi paraprotein monoklonal melalui elektroforesis dan imunofiksasi serum/urin.",
+        "D": "SALAH. Uji Coombs direk dan haptoglobin digunakan untuk mengevaluasi anemia hemolitik autoimun, sedangkan anemia pada pasien ini berasal dari infiltrasi sumsum tulang dan gangguan ginjal.",
+        "E": "SALAH. Kadar eritropoietin rendah dan mutasi JAK2 V617F merupakan pemeriksaan diagnostik untuk polisitemia vera, bukan keganasan sel plasma."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria, usia 30 tahun datang ke IGD setelah terjatuh saat berkebun. Saat terjatuh betis pasien terkena tepi jalan sehingga mengalami luka. Pada pemeriksaan luka memiliki panjang 6 cm, perdarahan aktif (+), jembatan jaringan (+), berbentuk iregular, dan terdapat pasir dan debu di dalamnya. Diagnosis yang paling tepat dari kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vulnus scissum",
+        "B": "Vulnus caesum",
+        "C": "Vulnus laceratum",
+        "D": "Vulnus punctum",
+        "E": "Vulnus sclopetorum (Soal AIPKI Mei 2024)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penyebab Trauma\nTrauma\nMekanik\nFisik\n● Benda Tumpul (4A)\n● Benda Tajam (4A)\n● Tembakan Senjata Api (3A)\n● Suhu (2)\n● Listrik dan petir (2)\n● Barotrauma  (2)\nKimiawi ● Asam kuat (3A)● Basa kuat (3A)\n\nPenyebab Trauma\nMenyebabkan luka/ diskontinuitas jaringan\n● Luka memar/ kontusio\n● Luka lecet/ luka baret/ abrasi/ vulnus excoriatum\n● Luka robek/ laserasi/ vulnus laceratum\nLuka akibat\nkekerasan\ntumpul\n● Luka iris/ sayat/ vulnus schissum/ vulnus incisivum\n● Luka tusuk/ stab wound/ vulnus ictum/ vulnus punctum\n● Luka bacok/ chop wound\nLuka akibat\nkekerasan\ntajam\n● Luka tembak masuk (tempel, sangat dekat, dekat,\njauh)\n● Luka tembak keluar\nLuka\nTembak\nSenjata Api\n\nLuka\nTembak\nSenjata Api\nLuka Akibat Kekerasan Tumpul (4A)\n● Bentuk luka tidak teratur\n● Tepi tidak rata\n● Jembatan jaringan (+)\nLuka Memar Luka Lecet Luka Robek\nLuka tertutup perdarahan\nsubkutis akibat pecahnya\nkapiler/ vena.\n★ Merah : Hari 1\n★ Ungu/biru : Hari 2-4\n★ Hijau : Hari 5-7\n★ Kuning : Hari 7-10\n★ Normal : Hari > 14\nCedera epidermis akibat\npenekanan/pergeseran\nbenda tumpul\nLuka terbuka hingga\ndermis, bentuk tidak\nteratur, tepi tidak rata,\njembatan jaringan (+),\ndasar luka tidak teratur.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. panjang > dalam luka",
+        "B": "SALAH. panjang = dalam luka, luka tak beraturan, dasar terlihat tulang yang ikut rusak",
+        "C": "BENAR. Vulnus laceratum merupakan jawaban yang paling tepat.",
+        "D": "SALAH. panjang < dalam luka",
+        "E": "SALAH. jejas laras, stelata, kelim api/jelaga/tato/lecet (Soal AIPKI Mei 2024)"
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 59 tahun penderita trombositemia esensial datang ke poli karena muncul perdarahan gusi berkepanjangan dan epistaksis berulang sejak 2 minggu terakhir meskipun ia tidak mengonsumsi antikoagulan maupun obat antiplatelet. Pemeriksaan darah tepi menunjukkan Hb 11,4 g/dL, leukosit 10.200/uL, dan trombosit melonjak hingga 1.850.000/uL. Uji hemostasis memperlihatkan waktu perdarahan dan PFA-100 memanjang, aPTT sedikit memanjang, serta aktivitas kofaktor ristosetin faktor von Willebrand menurun drastis. Mekanisme utama yang menjelaskan timbulnya perdarahan paradoksal pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Adsorpsi dan pembersihan multimer besar faktor von Willebrand oleh trombosit",
+        "B": "Penekanan produksi trombopoietin endogen akibat kegagalan sumsum tulang",
+        "C": "Peningkatan fibrinolisis primer akibat aktivasi plasminogen berlebihan",
+        "D": "Defisiensi sintesis faktor VIII dan IX secara kongenital di hepatosit",
+        "E": "Destruksi trombosit di limpa oleh antibodi autoimun terhadap glikoprotein"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Meskipun trombositemia esensial identik dengan risiko trombosis, pasien dengan trombositosis ekstrem (umumnya >1.000.000–1.500.000/uL) justru rentan mengalami perdarahan mukokutan paradoksal. Fenomena ini disebabkan oleh penyakit von Willebrand didapat (acquired vWD), di mana reseptor glikoprotein Ib pada jutaan trombosit sirkulasi menyerap multimer berukuran besar dari faktor von Willebrand (vWF) dan memfasilitasi pemecahannya oleh protease ADAMTS13. Hilangnya multimer vWF bermolekul tinggi mengganggu adhesi trombosit di endotel dan menurunkan kadar faktor VIII sekunder sehingga aktivitas kofaktor ristosetin anjlok serta waktu perdarahan memanjang. Sebelum memberikan aspirin pada pasien ET dengan trombosit >1.000.000/uL, skrining aktivitas vWF wajib dilakukan dan terapi sitoreduksi segera (misalnya hidroksiurea) harus dimulai untuk mengendalikan hitung trombosit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada trombositosis ekstrem (>1.000.000–1.500.000/uL), jumlah trombosit berlebih mengikat dan mendegradasi multimer besar faktor von Willebrand (vWF) sehingga memicu penyakit von Willebrand didapat (acquired vWD).",
+        "B": "SALAH. Pasien mengalami trombositosis ekstrem (>1,8 juta/uL), bukan kegagalan sumsum tulang atau trombositopenia akibat supresi trombopoietin.",
+        "C": "SALAH. Hiperfibrinolisis primer memanjangkan PT/aPTT secara luas disertai penurunan drastis kadar fibrinogen dan peningkatan produk degradasi fibrin, tidak secara selektif menurunkan aktivitas kofaktor ristosetin.",
+        "D": "SALAH. Defisiensi faktor VIII (hemofilia A) dan IX (hemofilia B) bersifat kongenital terkait kromosom X dengan manifestasi perdarahan sendi dalam sejak anak-anak, bukan trombositosis ekstrem pada dewasa.",
+        "E": "SALAH. Destruksi trombosit oleh antibodi seperti pada ITP menyebabkan trombositopenia berat, bertolak belakang dengan hitung trombosit 1.850.000/uL pada pasien ini."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Dinas Kesehatan Provinsi merancang alur skrining tuberkulosis paru bagi calon pekerja migran menggunakan dua uji yang saling independen secara kondisional: Uji A (skrining gejala dan foto toraks AI-CAD; sensitivitas 90%, spesifisitas 70%) diikuti Uji B (Tes Cepat Molekuler sputum; sensitivitas 85%, spesifisitas 98%). Program menetapkan strategi pengujian serial: Uji B hanya dikerjakan jika Uji A positif, dan peserta dinyatakan terdiagnosis TB hanya apabila Uji A dan Uji B sama-sama positif. Berapakah sensitivitas bersih (net sensitivity) dan spesifisitas bersih (net specificity) alur skrining tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sensitivitas bersih 98,5% dan spesifisitas bersih 68,6%",
+        "B": "Sensitivitas bersih 87,5% dan spesifisitas bersih 84,0%",
+        "C": "Sensitivitas bersih 95,0% dan spesifisitas bersih 68,6%",
+        "D": "Sensitivitas bersih 85,0% dan spesifisitas bersih 98,0%",
+        "E": "Sensitivitas bersih 76,5% dan spesifisitas bersih 99,4%"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pengujian diagnostik berangkai secara serial (sequential testing) mengharuskan suatu subjek mendapatkan hasil positif pada seluruh tahapan uji agar diklasifikasikan sebagai positif sakit. Dengan asumsi independensi kondisional antara Uji A (sensitivitas 90%, spesifisitas 70%) dan Uji B (sensitivitas 85%, spesifisitas 98%), sensitivitas bersih dihitung sebagai perkalian kedua sensitivitas (0,90 x 0,85 = 76,5%) karena peluang lolos dari deteksi bertambah di tiap tahap. Sebaliknya, positif palsu hanya terjadi apabila kedua uji salah mengklasifikasikan orang sehat sebagai sakit (0,30 x 0,02 = 0,006), sehingga spesifisitas bersih meningkat menjadi 1 - 0,006 = 99,4%. Strategi serial lazim dipilih oleh dinas kesehatan untuk menekan biaya konfirmasi mahal sekaligus meminimalkan diagnosis positif palsu yang dapat merugikan aspek keimigrasian dan ketenagakerjaan peserta.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Angka 98,5% dan 68,6% merupakan hasil dari pengujian paralel (dianggap positif bila salah satu atau kedua uji positif), bukan pengujian serial.",
+        "B": "SALAH. Nilai 87,5% dan 84,0% merupakan rata-rata aritmetika sederhana dari kedua uji dan tidak mencerminkan hukum probabilitas bersyarat pengujian serial.",
+        "C": "SALAH. Pada pengujian serial, tidak mungkin sensitivitas bersih meningkat melampaui masing-masing uji individual karena syarat positif ganda pasti menyingkirkan sebagian kasus sakit.",
+        "D": "SALAH. Nilai 85,0% dan 98,0% hanya mengambil performa Uji B secara terpisah tanpa memperhitungkan penyaringan awal oleh Uji A yang masih berisiko menghasilkan 10% negatif palsu.",
+        "E": "BENAR. Pada pengujian serial, subjek positif hanya jika Uji A dan Uji B keduanya positif, sehingga sensitivitas bersih = 0,90 x 0,85 = 76,5% dan spesifisitas bersih = 1 - (0,30 x 0,02) = 99,4%."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia 67 tahun datang untuk kontrol rutin dengan keluhan benjolan kecil di leher dan ketiak yang membesar perlahan selama 1 tahun terakhir tanpa demam maupun penurunan berat badan. Pemeriksaan fisik menemukan limfadenopati servikal dan aksila multipel berdiameter 1–2 cm yang mobile dan tidak nyeri, serta ujung limpa teraba 1 cm di bawah arkus kosta. Hasil darah lengkap menunjukkan Hb 12,9 g/dL, trombosit 185.000/uL, dan leukosit 54.000/uL dengan hitung jenis limfosit 86%. Apusan darah tepi memperlihatkan dominasi limfosit kecil matur berkromatin padat disertai banyak sel rusak gepeng (smudge cells). Profil imunofenotiping yang mengonfirmasi diagnosis penyakit ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CD10 positif, CD19 positif, TdT positif",
+        "B": "CD5 positif, CD19 positif, CD23 positif",
+        "C": "CD15 positif, CD30 positif, PAX5 lemah",
+        "D": "CD34 positif, CD117 positif, MPO positif",
+        "E": "CD38 positif, CD138 positif, CD56 positif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Leukemia limfositik kronik (CLL) adalah leukemia tersering pada populasi lansia yang sering kali ditemukan secara insidental atau datang dengan limfadenopati tidak nyeri tanpa gejala konstitusional. Kriteria diagnostik utama meliputi limfositosis sel B klonal absolut di darah tepi ≥5.000/uL selama minimal 3 bulan dengan morfologi limfosit kecil matur dan kerapuhan membran yang membentuk smudge cells (basket cells) saat pembuatan apusan. Imunofenotiping aliran sitometri menjadi baku emas untuk membedakan CLL dari limfoma sel mantel, di mana CLL khas mengekspresikan CD5+, CD19+, CD23+, CD20 redup, dan negatif terhadap siklin D1. Pasien stadium awal asimtomatik tanpa sitopenia atau progresivitas cepat cukup dipantau berkala dengan strategi watch-and-wait.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ekspresi CD10, CD19, dan TdT positif merupakan profil imunofenotiping leukemia limfoblastik akut prekursor B (B-ALL), bukan CLL.",
+        "B": "BENAR. Leukemia limfositik kronik (CLL) memiliki ciri khas koekspresi petanda sel T menyimpang CD5 bersama petanda sel B CD19, CD20 redup, dan CD23 positif.",
+        "C": "SALAH. Petanda CD15, CD30, dan PAX5 lemah ditemukan pada sel Reed-Sternberg di Limfoma Hodgkin klasik.",
+        "D": "SALAH. Kombinasi CD34, CD117, dan mieloperoksidase merupakan petanda karakteristik sel blas pada leukemia mieloid akut (AML).",
+        "E": "SALAH. Ekspresi CD38, CD138, dan CD56 adalah profil imunofenotipe khas sel plasma neoplastik pada mieloma multipel."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 64 tahun menjalani pemeriksaan kesehatan berkala dan didapatkan peningkatan kadar protein total serum dengan rasio albumin/globulin terbalik secara insidental. Pasien tidak memiliki keluhan nyeri tulang, kelelahan, maupun gangguan berkemih. Pemeriksaan laboratorium menunjukkan Hb 13,2 g/dL, kalsium serum 9,1 mg/dL, kreatinin 0,8 mg/dL, dan elektroforesis protein serum menemukan pita monoklonal IgG kappa sebesar 1,6 g/dL. Aspirasi sumsum tulang menunjukkan infiltrasi sel plasma klonal sebesar 6% dan survei tulang seluruh tubuh tidak menunjukkan adanya lesi litik. Diagnosis yang paling sesuai untuk kondisi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gamopati monoklonal signifikansi tak pasti",
+        "B": "Mieloma multipel asimtomatik",
+        "C": "Makroglobulinemia Waldenstrom primer",
+        "D": "Amiloidosis sistemik rantai ringan",
+        "E": "Plasmasitoma soliter ekstramedular"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gamopati monoklonal signifikansi tak pasti (MGUS) merupakan kondisi premaligna sel plasma yang paling sering ditemukan secara tidak sengaja pada individu berusia di atas 50 tahun. Kriteria diagnostik MGUS menurut IMWG mencakup tiga syarat mutlak: kadar protein monoklonal serum <3 g/dL, proporsi sel plasma klonal sumsum tulang <10%, dan tidak adanya kerusakan organ target akibat sel plasma (kriteria CRAB maupun amiloidosis). Berbeda dengan mieloma smoldering (protein M ≥3 g/dL atau sel plasma sumsum tulang 10–59%), MGUS memiliki risiko progresi tahunan sekitar 1% per tahun untuk berkembang menjadi mieloma multipel atau keganasan limfoplasmasitik. Pasien dengan MGUS tidak memerlukan terapi kemoterapi maupun imunomodulator, melainkan observasi berkala sesuai stratifikasi risiko.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Protein M serum <3 g/dL disertai sel plasma klonal sumsum tulang <10% tanpa adanya kerusakan organ (CRAB) memenuhi definisi MGUS.",
+        "B": "SALAH. Mieloma multipel asimtomatik (smoldering) memerlukan kadar protein M serum ≥3 g/dL atau infiltrasi sel plasma sumsum tulang 10–59% tanpa kriteria CRAB.",
+        "C": "SALAH. Makroglobulinemia Waldenstrom adalah neoplasma limfoplasmasitik yang secara khas memproduksi paraprotein monoklonal tipe IgM, bukan IgG, dan sering disertai sindrom hiperviskositas atau organomegali.",
+        "D": "SALAH. Amiloidosis AL sistemik ditandai deposisi fibril rantai ringan yang menyebabkan disfungsi organ target seperti sindrom nefrotik, kardiomiopati restriktif, atau neuropati, yang tidak ada pada pasien ini.",
+        "E": "SALAH. Plasmasitoma soliter ekstramedular membutuhkan bukti adanya massa tumor sel plasma tunggal di luar tulang dengan sumsum tulang normal."
+      },
+      "nomor": 60
+    }
+  ]
+}

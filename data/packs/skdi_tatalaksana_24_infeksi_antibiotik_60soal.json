@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-24-infeksi-antibiotik",
+    "judul": "SKDI Tatalaksana Paket 24: Terapi Antibiotik, Antivirus, Antijamur & Antiparasit (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Terapi Antibiotik, Antivirus, Antijamur & Antiparasit) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 33 tahun dengan koinfeksi HIV-TB paru (CD4 awal 32 sel/µL) memulai terapi ARV tepat 3 minggu setelah menerima OAT Kategori 1 (2RHZE). Dua minggu pascapemberian ARV, pasien mengalami demam kembali disertai pembengkakan cepat kelenjar getah bening leher kiri yang melunak dan sebagian pecah menjadi ulkus bertepi menggaung livid menyerupai skrofuloderma. Pemeriksaan Xpert MTB/RIF aspirat KGB mendeteksi *M. tuberculosis* tanpa resistensi rifampisin dan kepatuhan OAT terkonfirmasi baik. Apa interpretasi kondisi dan langkah tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kegagalan OAT akibat resistensi primer; ganti seluruh regimen menjadi terapi MDR-TB berbasis bedakuilin",
+        "B": "*Paradoxical TB-IRIS* bermanifestasi skrofuloderma; teruskan OAT dan ARV, lakukan aspirasi jarum tertutup bila abses fluktuatif, dan berikan prednison jangka pendek bila inflamasi berat",
+        "C": "Efek toksisitas berat ARV pada sistem limfatik; hentikan ARV secara permanen sampai skrofuloderma sembuh",
+        "D": "Abses piogenik sekunder yang membutuhkan insisi drainase lebar terbuka tanpa mengonsumsi steroid",
+        "E": "Kegagalan virologis ARV lini pertama sehingga perlu segera beralih ke regimen ARV lini kedua"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada pasien koinfeksi HIV-TB dengan hitung CD4 awal sangat rendah (<50–100 sel/µL), inisiasi terapi antiretroviral (ARV) dalam 2–4 minggu setelah dimulainya OAT sering memicu *Paradoxical Tuberculosis-Associated Immune Reconstitution Inflammatory Syndrome* (TB-IRIS). Pemulihan mendadak respons sel T CD4+ memicu reaksi inflamasi hebat terhadap antigen sisa *M. tuberculosis*, yang dapat bermanifestasi sebagai pembesaran cepat KGB servikalis, abses dingin fluktuatif, hingga pecah membentuk ulkus khas skrofuloderma. Sebelum menyimpulkan kegagalan OAT atau MDR-TB, evaluasi mikrobiologis wajib dilakukan dan jika hasil Xpert MTB/RIF tetap sensitif rifampisin serta pasien patuh OAT, diagnosis mengarah kuat pada TB-IRIS. Penatalaksanaan utama adalah tetap melanjutkan OAT dan ARV, melakukan aspirasi jarum tertutup jika abses fluktuatif besar, serta menambahkan prednison jangka pendek pada kasus inflamasi berat atau mengancam jalan napas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengganti seluruh OAT menjadi regimen MDR-TB hanya berdasarkan pembesaran KGB tanpa bukti resistensi rifampisin pada Xpert MTB/RIF tidak berdasar dan memicu toksisitas lini kedua yang tidak perlu.",
+        "B": "BENAR. Pembesaran KGB akut yang melunak membentuk abses dingin dan ulkus livid beberapa minggu pascainisiasi ARV pada pasien HIV-TB dengan CD4 rendah tanpa resistensi rifampisin merupakan *Paradoxical TB-IRIS* bermanifestasi skrofuloderma, sehingga OAT dan ARV dilanjutkan dengan tambahan aspirasi abses serta prednison sistemik bila inflamasi berat.",
+        "C": "SALAH. Menghentikan ARV secara permanen akan membuat replikasi HIV kembali tak terkendali dan memicu infeksi oportunistik fatal pada pasien dengan CD4 awal yang sangat rendah.",
+        "D": "SALAH. Melakukan insisi lebar dan membiarkan luka terbuka pada abses tuberkulosis sering menyebabkan terbentuknya sinus kronik persisten dan infeksi sekunder bakterial; aspirasi jarum tertutup lebih dianjurkan.",
+        "E": "SALAH. Kegagalan virologis primer ARV tidak menyebabkan respons inflamasi granulomatosa akut yang justru mencerminkan pemulihan cepat fungsi sel T CD4+."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun datang dengan keluhan ruam di tungkai bawah kanan yang awalnya berbentuk cincin gatal setelah berolahraga, lalu diobati sendiri menggunakan salep betametason dipropionat selama 6 minggu. Gatal sempat mereda, namun bercak justru melebar dengan batas kabur dan muncul papul dalam, nodul lunak kemerahan, serta pustul di sekitar folikel rambut betis yang rutin dicukur pasien. Penggunaan krim ketokonazol selama 2 minggu terakhir tidak membuahkan perbaikan. Biopsi kulit dengan pewarnaan Periodic Acid-Schiff (PAS) memperlihatkan elemen hifa jamur di dalam folikel rambut serta infiltrat granulomatosa supuratif di lapisan dermis. Apakah diagnosis yang tepat dan alasan kegagalan terapi antijamur topikal pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tinea imbrikata akibat perluasan superfisial skuama konsentris, di mana krim ketokonazol gagal karena resistensi intrinsik terhadap semua golongan azol.",
+        "B": "Folikulitis Malassezia akibat efek oklusi steroid pada kelenjar sebasea, yang seharusnya membaik hanya dengan sampo selenium sulfida harian.",
+        "C": "Selulitis bakterial sekunder oleh Staphylococcus aureus di folikel rambut yang mengalami maserasi, sehingga hanya membutuhkan antibiotik sefalosporin oral.",
+        "D": "Granuloma Majocchi (tinea profunda) akibat invasi hifa menembus folikel ke dermis yang dipicu steroid topikal dan trauma cukur, sehingga membutuhkan antijamur sistemik.",
+        "E": "Dermatitis kontak alergi terhadap komponen pengawet krim betametason yang memicu reaksi granulomatosa benda asing di dermis."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Penggunaan kortikosteroid topikal poten pada infeksi dermatofita awalnya menekan respons imun seluler lokal sehingga mengurangi eritema dan gatal (*tinea incognito*), namun justru memfasilitasi proliferasi jamur tanpa hambatan. Apabila kondisi ini disertai trauma mikro pada folikel rambut—misalnya akibat kebiasaan mencukur bulu kaki—dermatofita (paling sering *Trichophyton rubrum*) dapat menembus dinding folikel dan masuk ke lapisan dermis, memicu perifolikulitis supuratif dan granulomatosa yang dikenal sebagai granuloma Majocchi. Secara klinis, kondisi ini bermanifestasi sebagai papul dalam, pustul perifolikular, atau nodul eritematosa yang tidak responsif terhadap antijamur topikal karena obat oles tidak mencapai dermis dalam. Terapi definitif membutuhkan antijamur oral seperti terbinafine 250 mg/hari atau itrakonazol 100–200 mg/hari selama 4–8 minggu disertai penghentian segera steroid topikal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tinea imbrikata oleh Trichophyton concentricum tampil sebagai skuama lamelar konsentris mirip genteng di kulit glabrosa tanpa pustul folikular supuratif di dermis.",
+        "B": "SALAH. Folikulitis Malassezia (Pityrosporum) umumnya berupa papulopustul monomorfik pruritik di batang tubuh atas dan tidak membentuk granuloma hifa dermal bersepta pada pewarnaan PAS.",
+        "C": "SALAH. Pada biopsi PAS jelas terbukti terdapat hifa dermatofita di dalam folikel dan dermis, sehingga kondisi ini bukan selulitis bakterial murni yang cukup diatasi dengan sefaleksin.",
+        "D": "BENAR. Granuloma Majocchi adalah infeksi dermatofita profunda (perifolikulitis granulomatosa) yang dipicu oleh imunosupresi steroid topikal dan trauma mekanik cukur; karena lokasi hifa sudah mencapai dermis, antijamur topikal gagal dan wajib diberikan antijamur sistemik.",
+        "E": "SALAH. Dermatitis kontak alergi menimbulkan spongiosis epidermis dan infiltrat limfositik tanpa invasi elemen hifa jamur ke dalam folikel maupun dermis."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang petugas kebersihan berusia 42 tahun datang dengan keluhan nyeri, bau tidak sedap, dan kulit sela jari kaki ke-3 dan ke-4 yang mengalami maserasi tebal berwarna putih-kehijauan serta erosi basah meradang. Awalnya keluhan hanya berupa gatal ringan yang diobati sendiri dengan salep kombinasi kortikosteroid-antijamur-antibiotik selama 3 minggu hingga justru memburuk. Pemeriksaan KOH 10% tidak menemukan hifa, sementara penyinaran lampu Wood memancarkan fluoresensi hijau-kebiruan terang pada area maserasi. Apakah patogen penyebab, senyawa fluoresen, dan prinsip tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Microsporum canis; senyawa pteridin; berikan terbinafin oral selama 4 minggu",
+        "B": "Corynebacterium minutissimum; koproporfirin III; berikan eritromisin oral selama 14 hari",
+        "C": "Pseudomonas aeruginosa; pigmen pioverdin; hentikan steroid dan berikan antibiotik anti-Pseudomonas serta kompres pengering",
+        "D": "Trichophyton mentagrophytes; asam azelaat; berikan itrakonazol oral selama 2 minggu",
+        "E": "Candida parapsilosis; melanin ekstraseluler; berikan bedak nistatin topikal"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Infeksi sela jari kaki oleh bakteri gram negatif (gram-negative toe web infection), terutama Pseudomonas aeruginosa, sering terjadi sebagai infeksi sekunder di atas tinea pedis atau akibat penggunaan salep steroid-antibiotik jangka panjang dalam kondisi sepatu tertutup yang lembap. Secara klinis tampak plak maserasi tebal berwarna putih-kehijauan yang sangat nyeri, erosi basah, dan berbau khas, sedangkan pemeriksaan KOH negatif menyingkirkan dermatofitosis aktif sebagai penyebab lesi akut. Penyinaran lampu Wood sangat membantu karena Pseudomonas aeruginosa memproduksi siderofor pigmen pioverdin (fluorescein) yang berpendar hijau-kebiruan terang; tata laksananya meliputi penghentian kortikosteroid topikal, kompres pengering (seperti larutan asam asetat/Burow), serta antibiotik anti-Pseudomonas seperti siprofloksasin oral atau gentamisin topikal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Microsporum canis memberikan pendaran hijau-kekuningan pada rambut kapitis, sangat jarang menginfeksi sela jari kaki, dan pemeriksaan KOH seharusnya positif menunjukkan hifa bersepta.",
+        "B": "SALAH. Corynebacterium minutissimum menghasilkan pigmen koproporfirin III yang berpendar merah-koral pada lampu Wood, bukan hijau-kebiruan, dan jarang menyebabkan erosi nyeri akut dengan eksudat kehijauan.",
+        "C": "BENAR. Maserasi putih-kehijauan yang nyeri dan berbau khas disertai fluoresensi hijau-kebiruan pada lampu Wood dan KOH negatif disebabkan oleh pigmen pioverdin Pseudomonas aeruginosa; penanganannya menuntut penghentian steroid dan pemberian antibiotik anti-Pseudomonas.",
+        "D": "SALAH. Trichophyton mentagrophytes tidak memancarkan fluoresensi pada lampu Wood dan tidak memproduksi asam azelaat (metabolit Malassezia); di samping itu KOH negatif pada pemeriksaan sela jari.",
+        "E": "SALAH. Candida parapsilosis tidak menghasilkan pigmen yang berpendar hijau-kebiruan di bawah sinar UV lampu Wood dan infeksi Candida aktif seharusnya positif pada pemeriksaan KOH."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun dengan skrofuloderma aksila bilateral yang sedang menjalani OAT Kategori 1 (2RHZE/4RH) minggu ketiga datang dengan keluhan mual hebat, muntah berulang, lemas, dan mata menguning sejak 3 hari terakhir. Pemeriksaan fisik menunjukkan sklera ikterik dan nyeri tekan ringan hipokondrium kanan tanpa asites. Hasil laboratorium memperlihatkan SGOT 312 U/L (normal <35), SGPT 368 U/L (normal <40), bilirubin total 4,2 mg/dL, serta serologi HBsAg dan anti-HCV nonreaktif. Bagaimana tindakan tata laksana yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lanjutkan rifampisin dan pirazinamid dosis penuh sambil menurunkan dosis isoniazid menjadi separuhnya",
+        "B": "Hentikan seluruh OAT secara permanen dan lanjutkan perawatan luka topikal saja sampai ulkus menutup",
+        "C": "Hentikan seluruh obat hepatotoksik (rifampisin, isoniazid, pirazinamid) hingga fungsi hati membaik (<2x ULN), lalu lakukan reintroduksi bertahap",
+        "D": "Ganti rifampisin dengan klofazimin 300 mg/hari dan tetap lanjutkan isoniazid serta pirazinamid",
+        "E": "Tambahkan prednison 1 mg/kgBB/hari untuk menurunkan transaminase tanpa menghentikan regimen 2RHZE"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "*Drug-Induced Liver Injury* (DILI) merupakan efek samping serius tersering pada terapi OAT untuk skrofuloderma karena tiga dari empat obat fase intensif (rifampisin, isoniazid, dan pirazinamid) dimetabolisme di hati dan bersifat hepatotoksik. Diagnosis DILI OAT ditegakkan apabila kadar SGOT/SGPT melebihi 3 kali batas atas normal disertai gejala klinis (mual, muntah, ikterus, nyeri kuadran kanan atas), melebihi 5 kali batas atas normal meskipun asimtomatik, atau bilirubin total >2 mg/dL. Langkah penanganan pertama adalah menghentikan segera seluruh obat hepatotoksik (R, H, Z), menyingkirkan penyebab lain seperti hepatitis virus akut, dan memantau fungsi hati berkala; apabila kondisi TB berat membutuhkan terapi berkelanjutan, dapat diberikan regimen sementara non-hepatotoksik (streptomisin, etambutol, dan fluorokuinolon). Setelah kadar transaminase turun di bawah 2 kali batas atas normal dan gejala mereda, reintroduksi dilakukan bertahap satu per satu (dimulai dari rifampisin, kemudian isoniazid) sementara pirazinamid umumnya tidak dilanjutkan kembali pada riwayat DILI berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan pirazinamid sambil hanya menurunkan dosis isoniazid pada kondisi hepatitis imbas obat berat berisiko menyebabkan gagal hati fulminan karena pirazinamid merupakan komponen OAT yang paling hepatotoksik.",
+        "B": "SALAH. Penghentian permanen seluruh pengobatan tanpa penjadwalan reintroduksi atau regimen alternatif non-hepatotoksik akan memicu progresivitas skrofuloderma dan resistensi mikobakterium.",
+        "C": "BENAR. Kriteria *Drug-Induced Liver Injury* (DILI) akibat OAT terpenuhi (SGOT/SGPT >3x ULN disertai gejala atau >5x ULN tanpa gejala), sehingga rifampisin, isoniazid, dan pirazinamid wajib dihentikan sementara hingga fungsi hati membaik (<2x ULN), lalu direintroduksi bertahap tanpa pirazinamid bila DILI berat.",
+        "D": "SALAH. Mengganti rifampisin langsung dengan klofazimin dosis tinggi tidak sesuai pedoman penatalaksanaan tuberkulosis maupun tata laksana hepatotoksisitas OAT.",
+        "E": "SALAH. Pemberian kortikosteroid tunggal untuk menekan transaminase sementara OAT hepatotoksik tetap diteruskan tidak mencegah kerusakan hepatoseluler dan berisiko memperburuk infeksi mikobakterium."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun dibawa ke IGD karena benjolan lunak kemerahan yang bernanah dan sangat nyeri di kulit kepala bagian belakang sejak 10 hari lalu. Pasien sudah mendapat amoksisilin-klavulanat selama 5 hari dan sempat direncanakan insisi drainase oleh klinik sebelumnya karena dicurigai abses bakterial, namun tidak ada perbaikan. Pemeriksaan fisik menunjukkan massa boggy berdiameter 6 cm dengan pustul folikuler multipel, krusta purulen tebal, rambut di atas lesi yang sangat mudah dicabut tanpa nyeri, serta limfadenopati servikal posterior bilateral. Pemeriksaan KOH 10% dari rambut yang dicabut menunjukkan hifa bersepta dan artrokonidia. Langkah penatalaksanaan manakah yang paling tepat untuk mengeradikasi infeksi sekaligus mencegah komplikasi jangka panjang?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan antijamur sistemik (griseofulvin atau terbinafine) yang dikombinasi dengan kortikosteroid oral jangka pendek serta menghindari insisi drainase.",
+        "B": "Mengganti antibiotik ke klindamisin intravena disertai kompres basah NaCl 0,9% sambil menunggu hasil kultur bakteri.",
+        "C": "Memberikan antijamur oral tunggal yang dikombinasi dengan salep klobetasol propionat 0,05% di atas massa untuk meredakan bengkak.",
+        "D": "Melakukan insisi dan drainase segera untuk mengevakuasi pus diikuti pemberian antibiotik spektrum luas tanpa antijamur.",
+        "E": "Observasi dengan sampo selenium sulfida saja karena reaksi kerion menandakan respons imun kuat yang akan menyembuh spontan tanpa sekuele."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kerion Celsi adalah bentuk inflamasi berat tinea kapitis yang dimediasi oleh reaksi hipersensitivitas tipe lambat terhadap dermatofita (sering zoofilik seperti *T. verrucosum*, *T. mentagrophytes*, atau *M. canis*). Tampilan klinis berupa massa *boggy* berfluktuasi disertai pustul dan pembesaran kelenjar getah bening sering disalahartikan sebagai abses atau karbunkel bakterial, padahal tanda khas rambut mudah dicabut tanpa nyeri (*loose hairs*) serta KOH positif memastikan etiologi jamur. Tindakan insisi dan drainase harus dihindari karena tidak mengeluarkan pus terlokalisasi secara efektif dan malah memperberat trauma jaringan. Kombinasi antijamur oral dengan kortikosteroid sistemik jangka pendek (seperti prednison 1 mg/kgBB/hari selama 1–2 minggu) dianjurkan untuk meredam inflamasi destruktif sehingga risiko alopesia sikatrisial permanen dapat ditekan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kerion merupakan reaksi inflamasi hipersensitivitas hebat terhadap dermatofita; kombinasi antijamur sistemik dengan kortikosteroid oral jangka pendek menekan kerusakan folikel tanpa perlu insisi drainase sehingga mencegah alopesia sikatrisial permanen.",
+        "B": "SALAH. Pemberian antibiotik tunggal tanpa antijamur gagal mengatasi etiologi jamur primer meskipun terdapat krusta purulen dan limfadenopati reaktif.",
+        "C": "SALAH. Kortikosteroid topikal superpoten dapat memperlambat klirens jamur lokal dan tidak cukup menekan reaksi hipersensitivitas tipe lambat yang dalam di folikel dermis.",
+        "D": "SALAH. Insisi dan drainase merupakan kesalahan tata laksana yang sering terjadi pada kerion karena massa boggy bukan merupakan abses bakterial murni; tindakan bedah justru memperparah destruksi folikel dan jaringan parut.",
+        "E": "SALAH. Meskipun kerion dapat mengalami resolusi lambat secara spontan dalam jangka panjang, menunggu tanpa terapi menyebabkan destruksi folikel permanen dan kebotakan menetap."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 46 tahun datang dengan selulitis non-purulen di tungkai bawah kiri (eritema batas tidak tegas, hangat, nyeri tekan, tanpa fluktuasi maupun pus) disertai demam 38,3°C sejak 2 hari setelah tergores ranting pohon. Pasien memiliki riwayat alergi penisilin berat berupa anafilaksis dan edema laring 3 tahun lalu, serta riwayat tendinopati Achilles akibat siprofloksasin dengan fungsi ginjal normal. Pilihan antibiotik sistemik yang paling tepat dan aman untuk kasus ini adalah:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sefazolin intravena karena risiko reaksi silang penisilin dan sefalosporin generasi pertama hampir nol pada riwayat anafilaksis.",
+        "B": "Kotrimoksazol oral 2 x 960 mg sebagai monoterapi karena memiliki aktivitas bakterisidal terkuat terhadap Streptococcus pyogenes.",
+        "C": "Klindamisin oral atau intravena (atau linezolid/vankomisin bila gejala berat) karena aman dari reaksi silang beta-laktam serta efektif terhadap streptokokus dan stafilokokus.",
+        "D": "Gentamisin intravena dosis tunggal harian untuk mengatasi flora lingkungan ranting pohon tanpa risiko alergi beta-laktam.",
+        "E": "Levofloksasin oral 1 x 750 mg karena kuinolon respirasi memiliki bioavailabilitas 100% dan aman pada riwayat tendinopati."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Berdasarkan pedoman tata laksana infeksi kulit dan jaringan lunak (IDSA), selulitis non-purulen tanpa abses maupun eksudat terutama disebabkan oleh Streptococcus beta-hemolitikus (S. pyogenes) sehingga terapi lini pertamanya ditujukan pada bakteri tersebut. Pada pasien dengan riwayat reaksi hipersensitivitas tipe I berat terhadap penisilin seperti anafilaksis dan edema laring, penggunaan golongan beta-laktam secara empiris sebaiknya dihindari apabila tersedia alternatif non-beta-laktam yang efektif. Pilihan antibiotik yang paling tepat adalah klindamisin (oral maupun intravena tergantung keparahan, atau vankomisin/linezolid bila berat) karena memiliki aktivitas kuat terhadap streptokokus serta bebas risiko alergi silang beta-laktam. Sebaliknya, kotrimoksazol dan doksisiklin tunggal tidak adekuat untuk streptokokus, sedangkan levofloksasin harus dihindari mengingat riwayat tendinopati akibat fluorokuinolon.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada riwayat alergi penisilin berat tipe I (anafilaksis dan edema laring), pemberian beta-laktam seperti sefazolin berisiko tinggi dan harus dihindari kecuali telah dipastikan aman melalui uji kulit atau protokol alergi khusus.",
+        "B": "SALAH. Kotrimoksazol memiliki aktivitas yang lemah dan tidak dapat diandalkan sebagai monoterapi terhadap Streptococcus pyogenes, yang merupakan patogen utama selulitis non-purulen.",
+        "C": "BENAR. Klindamisin (atau linezolid/vankomisin pada infeksi berat) aman dari reaktivitas silang beta-laktam sekaligus mencakup Streptococcus pyogenes dan sebagian besar stafilokokus pada selulitis non-purulen.",
+        "D": "SALAH. Gentamisin menargetkan bakteri batang Gram-negatif aerob dan tidak efektif sebagai terapi tunggal untuk selulitis streptokokus maupun stafilokokus.",
+        "E": "SALAH. Fluorokuinolon seperti levofloksasin dikontraindikasikan relatif/kuat pada pasien dengan riwayat tendinopati Achilles akibat kuinolon karena risiko tinggi ruptur tendon."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 6 tahun dibawa ke poliklinik kulit karena muncul luka berkeropeng tebal berwarna kuning kecokelatan menyerupai madu di sekitar lubang hidung dan sudut mulut sejak 4 hari lalu. Keluhan diawali lepuh kecil yang mudah pecah, sementara adik pasien berusia 3 tahun mulai mengalami keluhan serupa di pipi sejak kemarin. Pemeriksaan fisik menunjukkan tanda vital stabil, terdapat erosi dangkal dengan krusta kekuningan di perinasal tanpa edema palpebra maupun hematuria makroskopis. Ibu pasien sangat khawatir karena keponakannya pernah mengalami komplikasi ginjal pasca-infeksi kulit serupa dan menanyakan peran antibiotik untuk mencegahnya. Penjelasan manakah yang paling tepat mengenai implikasi terapi antibiotik pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik mempercepat penyembuhan lesi dan memutus penularan strain nefritogenik, tetapi tidak terbukti mencegah terjadinya glomerulonefritis pascastreptokokus pada pasien yang sudah terinfeksi.",
+        "B": "Pemberian antibiotik penisilin oral wajib diberikan segera karena terbukti menurunkan insidensi glomerulonefritis akut pascastreptokokus hingga lebih dari 80%.",
+        "C": "Lesi krusta madu disebabkan oleh toksin eksfoliatif stafilokokus yang memecah desmoglein-3 sehingga berisiko tinggi memicu sindrom nefrotik autoimun sekunder.",
+        "D": "Terapi antibiotik topikal mupirosin hanya diindikasikan bila kultur darah menunjukkan bakteremia streptokokus guna mencegah komplikasi demam rematik akut.",
+        "E": "Pengobatan cukup dengan kompres antiseptik NaCl 0,9% karena impetigo non-bulosa bersifat swasirna dalam 48 jam dan tidak menular melalui kontak langsung."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Impetigo krustosa (non-bulosa) pada anak ditandai oleh vesikel atau pustul rapuh yang cepat pecah menjadi erosi tertutup krusta kuning kecokelatan menyerupai madu (honey-colored crust) di area perinasal atau perioral. Secara klinis, strain Streptococcus pyogenes tipe nefritogenik (misalnya tipe M tertentu) dapat memicu glomerulonefritis akut pascastreptokokus (GNAPS) melalui deposisi kompleks imun di glomerulus. Meskipun demikian, pemberian antibiotik topikal maupun sistemik tidak terbukti secara meyakinkan mencegah terjadinya GNAPS pada penderita yang sudah terkolonisasi, tidak seperti pencegahan demam rematik pada faringitis streptokokus. Manfaat utama antibiotik adalah mempercepat resolusi lesi, menurunkan komplikasi lokal, dan mengeradikasi kuman guna mencegah penularan strain nefritogenik kepada anggota keluarga atau lingkungan sekitar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Terapi antibiotik pada impetigo mempercepat penyembuhan klinis, mengurangi risiko autoinokulasi, serta memutus rantai penularan strain nefritogenik ke kontak rentan, tetapi tidak terbukti mencegah timbulnya GNAPS pada pasien indeks yang sudah terinfeksi.",
+        "B": "SALAH. Berbeda dengan demam rematik akut akibat faringitis streptokokus yang dapat dicegah oleh penisilin dini, antibiotik tidak secara konsisten mencegah GNAPS pasca-impetigo.",
+        "C": "SALAH. Krusta madu merupakan ciri khas impetigo non-bulosa yang umumnya dipicu oleh Streptococcus pyogenes atau ko-infeksi S. aureus, bukan pemecahan desmoglein-3 maupun pemicu sindrom nefrotik autoimun.",
+        "D": "SALAH. Mupirosin topikal merupakan terapi lini pertama untuk impetigo terlokalisasi tanpa bakteremia, sedangkan impetigo streptokokus tidak memicu demam rematik akut.",
+        "E": "SALAH. Impetigo sangat menular melalui kontak langsung dan memerlukan terapi antibiotik topikal (atau oral bila luas/multipel) untuk memutus transmisi."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun datang dengan luka berlubang yang mengeluarkan cairan encer di dinding dada kanan bawah sejak 3 bulan lalu. Sebelumnya muncul benjolan lunak tidak nyeri dan tidak merah selama 4 bulan sebelum pecah sendiri. Pada pemeriksaan tampak dua ulkus berdinding livid dan bertepi menggaung yang saling terhubung oleh terowongan subkutan di atas arkus kosta VII–VIII dekstra; foto toraks dan CT-scan menunjukkan lesi litik destruktif pada kosta VIII dengan koleksi cairan parakostal, sedangkan aspirat menunjukkan BTA positif dan Xpert MTB/RIF sensitif rifampisin. Diagnosis apa yang paling tepat dan bagaimana implikasi lama terapi OAT-nya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis kutis verukosa akibat inokulasi eksogen; cukup terapi OAT standar 6 bulan",
+        "B": "Lupus vulgaris dinding dada akibat penyebaran hematogen; terapi OAT standar 6 bulan",
+        "C": "Granuloma akuarium akibat *Mycobacterium marinum*; terapi klaritromisin dan etambutol selama 3 bulan",
+        "D": "Skrofuloderma sekunder dari fokus tuberkulosis tulang iga; memerlukan evaluasi tulang dan regimen OAT ekstraparu total 9–12 bulan",
+        "E": "Nocardiosis kutis dengan osteomielitis sekunder; terapi kotrimoksazol dosis tinggi selama 6 bulan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Walaupun paling sering berasal dari limfadenitis tuberkulosis, skrofuloderma juga dapat terbentuk melalui perluasan perkontinuitatum dari fokus tuberkulosis pada tulang, sendi, atau periosteum seperti osteomielitis iga dan spondilitis TB. Proses ini diawali oleh terbentuknya abses dingin (*cold abscess*) subkutan tanpa tanda radang akut yang perlahan mencari jalan keluar ke permukaan kulit, lalu pecah meninggalkan ulkus livid menggaung serta sinus multipel yang dihubungkan jembatan kulit. Identifikasi asal fokus infeksi sangat menentukan tata laksana karena tuberkulosis tulang dan sendi memerlukan pencitraan radiologis serta durasi terapi OAT yang lebih lama dibandingkan skrofuloderma KGB terisolasi, yaitu fase intensif 2 bulan (RHZE) diikuti fase lanjutan 7–10 bulan (total 9–12 bulan). Kegagalan mengevaluasi fokus tulang yang mendasari berisiko menyebabkan kekambuhan sinus kulit dan deformitas skeletal progresif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis kutis verukosa terjadi melalui inokulasi eksogen langsung pada kulit individu yang sudah tersensitisasi dan bermanifestasi sebagai plak verukosa hiperkeratotik di ekstremitas tanpa fokus dingin tulang.",
+        "B": "SALAH. Lupus vulgaris umumnya menyebar secara hematogen atau limfogen dengan gambaran plak atrofi sentral dan nodul kecokelatan (*apple-jelly appearance* pada diaskopi), tersering di wajah atau leher tanpa abses dingin iga.",
+        "C": "SALAH. Granuloma *swimming pool* akibat *Mycobacterium marinum* timbul pascatrauma di lingkungan perairan membentuk papul atau nodul sporotrikoid di ekstremitas atas, bukan abses dingin dinding dada dari destruksi iga.",
+        "D": "BENAR. Abses dingin dinding toraks akibat osteomielitis TB pada iga atau spondilitis TB yang menembus jaringan subkutis hingga membentuk ulkus menggaung livid merupakan varian skrofuloderma dari fokus tulang, sehingga memerlukan evaluasi radiologis tulang dan OAT ekstraparu dengan durasi fase lanjutan lebih panjang (total 9–12 bulan).",
+        "E": "SALAH. Nocardiosis kutis primer lebih sering mengikuti inokulasi tanah pada ekstremitas dan menghasilkan misetoma atau selulitis purulen, serta bukan penyebab destruksi iga dengan granuloma kaseosa BTA positif."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 34 tahun dengan HIV yang tidak rutin mengonsumsi antiretroviral (CD4 terakhir 28 sel/uL) dirawat karena demam berkepanjangan 3 minggu, pembesaran hati dan limpa, serta munculnya papul-papul multipel berlekuk di bagian tengah (umbilikasi sentral) pada wajah dan dada atas. Pasien juga baru mengonsumsi rifampisin selama 2 minggu untuk tuberkulosis paru. Pemeriksaan apusan kerokan dasar papul dengan pewarnaan Giemsa memperlihatkan sel ragi oval intraseluler di dalam makrofag yang membelah dengan membentuk septum melintang jelas di bagian tengah. Apa diagnosis etiologi dan langkah terapi antijamur awal yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Histoplasmosis diseminata; induksi flukonazol oral dosis tinggi selama 2 minggu",
+        "B": "Infeksi Talaromyces marneffei; induksi amfoterisin B intravena selama 2 minggu dilanjutkan itrakonazol setelah penyesuaian interaksi rifampisin",
+        "C": "Kriptokokosis kutaneus diseminata; terapi ketokonazol oral 400 mg/hari selama 10 minggu",
+        "D": "Moluskum kontagiosum diseminata pada HIV; kuretase lesi kulit multipel dan krioterapi",
+        "E": "Infeksi Talaromyces marneffei; langsung itrakonazol oral tanpa fase induksi bersama regimen rifampisin standar"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada pasien HIV dengan CD4 di bawah 100 sel/uL di wilayah endemik Asia Tenggara, papul umbilikasi sentral yang disertai demam dan organomegali merupakan manifestasi klasik talaromikosis diseminata akibat Talaromyces (sebelumnya Penicillium) marneffei. Berbeda dari Histoplasma capsulatum yang membelah secara tunas (budding), T. marneffei bereproduksi melalui fisi biner membentuk sel oval memanjang dengan septum melintang (transverse septum) yang khas pada pewarnaan Giemsa atau Wright. Terapi standar meliputi fase induksi amfoterisin B intravena selama 2 minggu diikuti konsolidasi itrakonazol oral; dokter juga harus mengantisipasi interaksi rifampisin sebagai penginduksi poten CYP3A4 yang secara drastis menurunkan kadar itrakonazol serum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Histoplasma capsulatum juga berupa ragi intraseluler kecil di makrofag, tetapi bereproduksi dengan pertunasan pangkal sempit (narrow-based budding), bukan pembelahan fisi biner dengan septum melintang; selain itu, flukonazol kurang efektif dibanding amfoterisin B dan itrakonazol.",
+        "B": "BENAR. Temuan ragi intraseluler berbentuk sosis dengan septum melintang khas untuk Talaromyces marneffei, yang pada bentuk diseminata wajib mendapat terapi induksi amfoterisin B intravena selama 2 minggu sebelum dilanjutkan itrakonazol dengan penyesuaian interaksi rifampisin.",
+        "C": "SALAH. Kriptokokosis kutaneus diseminata juga dapat meniru moluskum kontagiosum pada pasien HIV, tetapi memperlihatkan sel ragi berkapsul tebal pada tinta India tanpa septum melintang, dan ketokonazol oral tidak memadai untuk penyakit diseminata.",
+        "D": "SALAH. Walaupun lesi kulit berupa papul umbilikasi menyerupai moluskum kontagiosum, gejala sistemik berat berupa demam, hepatosplenomegali, dan hasil apusan Giemsa membuktikan infeksi jamur sistemik oportunistik yang fatal jika hanya diterapi lokal.",
+        "E": "SALAH. Pemberian langsung itrakonazol oral tanpa fase induksi amfoterisin B meningkatkan mortalitas pada talaromikosis berat, dan pemberiannya bersamaan dengan rifampisin akan menurunkan kadar itrakonazol hingga hampir tidak terdeteksi akibat induksi kuat CYP3A4."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 116 Seorang pria berusia 50 tahun datang ke rumah sakit dengan keluhan diare berulang selama 2 minggu terakhir. Keluhan ini disertai dengan kelemahan tubuh, kurang nafsu makan, dan penurunan berat badan. Pemeriksaan fisik menunjukkan berat badan 45 kg, tinggi badan 165 cm, tekanan darah 120/80 mmHg, denyut jantung 80 kali per menit, laju pernapasan 20 kali per menit, dan suhu 36,5°C. Tampak bercak putih di lidah yang berdarah saat dibersihkan. Pemeriksaan cepat HIV menunjukkan hasil positif, dengan CD4 sebesar 250 sel/µL, dan TCM menunjukkan MTB positif serta sensitif terhadap Rifampisin. Apa penanganan yang tepat untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian ARV dan OAT secara bersamaan",
+        "B": "Pemberian ARV dalam 2 minggu pertama setelah memulai OAT",
+        "C": "Pemberian OAT dalam 8 minggu pertama setelah memulai ARV",
+        "D": "Menunda pemberian ARV sampai pengobatan TB selesai",
+        "E": "Pemberian ARV dalam 8 minggu pertama setelah memulai OAT"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami koinfeksi HIV dan tuberkulosis paru terkonfirmasi TCM MTB positif sensitif rifampisin dengan manifestasi kandidiasis oral dan diare kronis. Pada koinfeksi TB-HIV, terapi OAT harus didahulukan untuk menurunkan beban mikobakterium dan mencegah sindrom pulih imun (IRIS) yang berat bila dimulai bersamaan. Selanjutnya, pemberian ARV dimulai dalam 2 minggu pertama setelah inisiasi OAT tanpa menunggu pengobatan TB selesai, disertai kotrimoksazol dan antijamur untuk kandidiasis oral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian ARV dan OAT secara bersamaan meningkatkan risiko terjadinya sindrom pulih imun (IRIS) berat serta tumpang tindih toksisitas obat.",
+        "B": "BENAR. Sesuai pedoman tata laksana koinfeksi TB-HIV, OAT dimulai terlebih dahulu dan ARV diberikan segera dalam 2 minggu pertama setelah memulai OAT.",
+        "C": "SALAH. Terapi TB harus dimulai terlebih dahulu sebelum ARV karena prioritas awal adalah mengendalikan infeksi oportunistik aktif.",
+        "D": "SALAH. Menunda ARV hingga pengobatan TB tuntas dapat memperburuk progresivitas HIV dan meningkatkan mortalitas pasien.",
+        "E": "SALAH. Menunggu hingga 8 minggu setelah memulai OAT menunda pemulihan imun yang diperlukan pasien koinfeksi TB-HIV berdasarkan pedoman tata laksana terkini."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 34 tahun dengan IMT 32 kg/m² dan riwayat merokok 15 bungkus-tahun mengeluhkan nodul nyeri berulang, abses berfluktuasi, saluran sinus (sinus tracts) yang saling terhubung dengan sekret purulen berbau, serta jaringan parut hipertrofik menyerupai tali (rope-like scarring) di kedua aksila dan lipat paha sejak 4 tahun. Pasien telah beberapa kali menjalani insisi-drainase serta mendapat doksisiklin selama 16 minggu diikuti kombinasi klindamisin 300 mg dan rifampisin 300 mg dua kali sehari selama 10 minggu, tetapi kekambuhan berat terus berulang (Hurley stadium III). Dokter merencanakan terapi biologik adalimumab. Pemeriksaan skrining wajib pra-terapi biologik beserta patomekanisme dasar penyakit ini yang paling tepat adalah:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skrining profil lipid dan fungsi tiroid; proses primer berupa infeksi bakteri Staphylococcus aureus pada kelenjar ekrin aksila",
+        "B": "Skrining tuberkulosis laten (IGRA atau uji tuberkulin serta foto toraks) dan virus hepatitis B; proses primer berupa oklusi folikular pilosebasea diikuti ruptur yang mengaktivasi jalur TNF-alfa, IL-1beta, dan IL-17",
+        "C": "Skrining kadar komplemen C3/C4 dan anti-CCP; proses primer berupa hiperplasia primer kelenjar apokrin akibat defisiensi progesteron",
+        "D": "Skrining enzim G6PD dan kadar methemoglobin; proses primer berupa vaskulitis leukositoklastik pada pleksus vaskular dermis profunda",
+        "E": "Skrining kadar ACE serum dan kalsium urin; proses primer berupa pembentukan granuloma non-kaseosa epiteloid akibat mutasi gen NOD2"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Hidradenitis supurativa (akne inversa) merupakan penyakit inflamasi kronik unit folikel pilosebasea di area intertriginosa yang kaya kelenjar apokrin, dengan faktor risiko utama obesitas dan kebiasaan merokok. Patogenesisnya tidak bermula dari infeksi primer kelenjar keringat, melainkan dari hiperkeratosis infundibulum dan oklusi folikular yang berujung pada dilatasi serta ruptur folikel, melepaskan fragmen keratin dan mikrobiota ke dermis yang memicu aktivasi masif sitokin proinflamasi seperti TNF-alfa, IL-1beta, dan IL-17. Pada Hurley stadium III yang refrakter terhadap kombinasi klindamisin-rifampisin maupun doksisiklin jangka panjang, terapi biologik anti-TNF-alfa (adalimumab) menjadi pilihan eskalasi utama. Sebelum memulai adalimumab, penapisan tuberkulosis laten (uji IGRA atau Mantoux dan foto toraks) serta infeksi hepatitis B kronis bersifat wajib untuk mencegah reaktivasi infeksi oportunistik yang fatal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hidradenitis supurativa bukan infeksi primer kelenjar ekrin, melainkan penyakit inflamasi folikular kronik, dan profil lipid/tiroid bukan skrining pra-adalimumab yang krusial untuk mencegah reaktivasi infeksi laten.",
+        "B": "BENAR. Hidradenitis supurativa berawal dari oklusi dan ruptur folikel pilosebasea yang memicu badai sitokin TNF-alfa, IL-1beta, dan IL-17; sebelum memulai terapi biologik anti-TNF-alfa (adalimumab), skrining TB laten (IGRA/Mantoux dan foto toraks) serta hepatitis B wajib dilakukan.",
+        "C": "SALAH. Kadar komplemen C3/C4 dan anti-CCP digunakan dalam evaluasi lupus atau artritis reumatoid, sedangkan patogenesis penyakit ini bukan hiperplasia apokrin akibat defisiensi progesteron.",
+        "D": "SALAH. Penyakit ini tidak berawal dari vaskulitis leukositoklastik dan penggunaan adalimumab tidak mensyaratkan skrining enzim G6PD seperti pada pemberian dapson.",
+        "E": "SALAH. Skrining kadar ACE serum terkait dengan sarkoidosis, sementara hidradenitis supurativa bukan granuloma primer akibat mutasi tunggal gen NOD2 seperti penyakit Crohn klasik meski dapat berkomorbiditas."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang perempuan usia 21 tahun datang dengan keluhan benjolan pada kelopak bawah mata kiri muncul sejak 4 bulan lalu. Benjolan tidak terasa nyeri. TD 110/80, HR 75, RR 18, T 36,5. VODS 6/6. Pemeriksaan oftalmologis OS didapatkan benjolan pada palpebra inferior, hiperemis (-), fluktuasi (-). Tatalaksana yang tepat untuk kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik oral",
+        "B": "Kompres hangat",
+        "C": "Insisi vertikal",
+        "D": "Ekokleasi",
+        "E": "Steroid tetes mata"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "InfeksiKelenjarMata\nHordeolum\nInterna\n(4)\nPeradangan supuratif\nakut pada kelenjar\nMeibom\n-Edema, Merah pada margopalpebra\ndisertainyeri (Stadium Infiltratif) → bintik ke-\nkuningan(Stadium Supurasi)\n-Penonjolan ke arah dalam\nHordeolum\nEksterna\n(4)\nPeradangan supuratif\nakut pada kelenjar Zeis\natau Moll\n-Edema, Merah pada margopalpebra\ndisertainyeri (Stadium Infiltratif) → bintik ke-\nkuningan(Stadium Supurasi)\n-Penonjolan ke arah luar\n-Pseudoptosis\nChalazion\n(3A)\nPeradangan\ngranulomatosa kronik\nnon-infektif pada\nkelenjar Meibomyang\ntersumbat\n-Benjolan pada palpebra\n-Nyeri (-), hiperemis (-)\n-Tidak berfluktuasi\n-Berkembang dalam beberapa minggu\n24\n4\n3A\n\nInfeksiKelenjarMata\nHordeolum\nFase Infiltratif Fase Supuratif\n• Kompres hangat\n• Antibiotik topikal\n- Eritromicin 0.7% ointment 4 x 1\n- Kloramfenikol 1% ointment 3 x 1\n- Kloramfenikol 0,25% tetes mata\n• Antibiotik sistemik\n- Eritromisin 2x500 mg\n- Dikloksasilin 125-250 mg 4 x 1\n• Insisi & drainase pus\n25\nHordeolum interna =\nInsisi secara vertical\nHordeolum eksterna =\nInsisi secara horizontal.\nChalazion\n•Konservatif\n- kompres hangat 2-4 kali\nsehari selama 15 menit\n•Steroid intralesi\n- Injeksi intralesi\nkortikostreroid (0.1–0.2 ml\ntriamcinolone acetonid 40\nmg/ml)\n•Ekokleasi chalazion\nMED+EASY\nHordeolum : Hot\nChalazion : Cold\n4\n3A\nTatalaksana\nManifestasi Klinis",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. hordeolum eksterna/interna",
+        "B": "SALAH. perdarahan subkonjungtiva",
+        "C": "SALAH. hordeolum interna",
+        "D": "BENAR. Ekokleasi merupakan jawaban yang paling tepat.",
+        "E": "SALAH. konjungtivitis alergi 26"
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 9 tahun dari sebuah asrama dibawa ke IGD dengan keluhan wajah sembab sejak 2 hari dan buang air kecil berwarna seperti air cucian daging. Tiga minggu sebelumnya, pasien mengalami gatal hebat terutama malam hari di sela jari, pergelangan tangan, dan bokong yang kemudian disertai koreng berkrusta tebal kekuningan dan ulkus dangkal bernanah di kedua tungkai bawah akibat sering digaruk. Pada pemeriksaan fisik didapatkan tekanan darah 145/95 mmHg, edema periorbital dan pretibial, serta plak eritematosa dengan krusta madu dan ektima di ekstremitas bawah. Hasil laboratorium menunjukkan urinalisis eritrosit +3 dengan silinder eritrosit, ASO 640 IU/mL, kadar C3 serum menurun, dan kreatinin 1,3 mg/dL. Apakah pendekatan tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera berikan prednison oral 2 mg/kgBB/hari untuk menekan inflamasi glomerulus sambil menunda antibiotik dan skabisida hingga fungsi ginjal normal",
+        "B": "Berikan antibiotik sistemik (penisilin/amoksisilin) untuk eradikasi Streptococcus pyogenes, kendalikan hipertensi serta kelebihan cairan dengan pembatasan garam/diuretik loop, dan berikan permetrin 5% serta obati seluruh kontak asrama",
+        "C": "Berikan terapi topikal mupirosin tunggal untuk krusta dan ulangi krim permetrin 5% setiap hari tanpa perlu evaluasi tekanan darah atau fungsi ginjal",
+        "D": "Oleskan emulsi benzil benzoat 25% secara agresif di atas krusta yang basah tanpa antibiotik sistemik agar penetrasi skabisida lebih cepat",
+        "E": "Lakukan debridemen bedah pada seluruh ektima di tungkai lalu oleskan losio lindane 1% sesegera mungkin untuk menghentikan pelepasan toksin tungau"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami skabies yang mengalami infeksi sekunder (impetiginisasi/ektima) oleh strain nefritogenik Streptococcus pyogenes beta-hemolitikus grup A, yang kemudian memicu glomerulonefritis akut pascastreptokokus (GNAPS). Kompleks imun yang terbentuk memicu aktivasi komplemen jalur alternatif (penurunan C3) dan kerusakan kapiler glomerulus, bermanifestasi sebagai sindrom nefritik akut (hematuria makroskopik, edema periorbital, hipertensi, peningkatan kreatinin). Penatalaksanaan komprehensif meliputi eradikasi kausal infeksi streptokokus dengan antibiotik sistemik (penisilin/amoksisilin), manajemen suportif keseimbangan cairan dan tekanan darah (restriksi natrium/cairan serta diuretik loop seperti furosemid), serta eradikasi skabies (permetrin 5% dengan kewaspadaan terhadap area erosi luas dan tata laksana serentak penghuni asrama) untuk mencegah reinfeksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian kortikosteroid sistemik dosis tinggi merupakan kontraindikasi relatif pada infeksi aktif impetigo streptokokus dan skabies karena berisiko memicu penyebaran infeksi bakterial maupun perburukan skabies, serta tidak terbukti memperbaiki luaran GNAPS klasik.",
+        "B": "BENAR. Pada impetiginisasi skabies yang telah memicu glomerulonefritis akut pascastreptokokus (GNAPS), prioritas utama adalah antibiotik antistreptokokus sistemik (golongan penisilin/amoksisilin atau makrolida bila alergi) untuk mengeradikasi sumber antigen nefritogenik, tata laksana suportif hipertensi/edema (pembatasan garam/cairan, diuretik loop), serta pemberian skabisida yang lembut (permetrin 5% setelah lesi erosif akut terkendali atau secara hati-hati bila kulit tidak terlalu terkelupas) bersama skrining kontak asrama.",
+        "C": "SALAH. Pemberian permetrin tunggal tanpa antibiotik sistemik tidak mengeradikasi fokus infeksi Streptococcus pyogenes beta-hemolitikus grup A dan mengabaikan tata laksana komplikasi hipertensi/retensi cairan ginjal.",
+        "D": "SALAH. Benzil benzoat 25% menyebabkan iritasi hebat pada kulit anak yang mengalami erosi ekstensif dan krusta impetigo, serta menunda antibiotik sistemik dapat meningkatkan risiko komplikasi nefritik/hipertensif.",
+        "E": "SALAH. Tindakan debridemen bedah dan pemberian gameksan pada kulit yang mengalami erosi luas meningkatkan absorpsi sistemik lindane yang berpotensi toksik terhadap SSP, terutama pada pasien dengan gangguan fungsi ginjal."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang remaja perempuan berusia 17 tahun dengan dermatitis atopik sedang-berat dan riwayat kekambuhan 6–8 kali per tahun di fossa kubiti, fossa poplitea, serta leher baru saja menyelesaikan terapi akut menggunakan krim mometason furoat 0,1% selama 2 minggu. Saat kontrol, area fleksural sudah tampak bersih tanpa eritema aktif meskipun masih sedikit kering. Dokter menjelaskan adanya inflamasi subklinis yang bertahan di kulit yang tampak sembuh. Strategi terapi pemeliharaan jangka panjang berbasis bukti untuk menekan angka kekambuhan sekaligus meminimalkan efek samping steroid adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi proaktif berupa aplikasi takrolimus salep 0,1% atau kortikosteroid topikal potensi sedang dua kali seminggu pada area yang sering kambuh disertai emolien harian",
+        "B": "Memberikan prednison oral dosis rendah 5 mg setiap hari selama 6 bulan sebagai profilaksis",
+        "C": "Menghentikan seluruh obat topikal termasuk pelembap hingga muncul lesi kemerahan baru yang berat",
+        "D": "Aplikasi salep klobetasol propionat 0,05% setiap malam pada seluruh area fleksural selama 1 tahun",
+        "E": "Memberikan antibiotik mupirosin topikal setiap hari pada lipatan kulit untuk eradikasi permanen flora normal"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kulit pasien dermatitis atopik yang tampak bersih secara klinis setelah terapi fase akut sesungguhnya masih menyimpan infiltrasi sel T subklinis, ekspresi sitokin Th2 residual, serta kerentanan sawar epidermis yang mudah memicu kekambuhan. Strategi terapi proaktif (sering disebut weekend therapy) dilakukan dengan mengaplikasikan agen antiinflamasi topikal dosis rendah, yakni penghambat kalsineurin topikal (salep takrolimus 0,1% pada dewasa/remaja atau 0,03% pada anak) maupun kortikosteroid potensi sedang seperti flutikason propionat atau mometason sebanyak dua kali seminggu secara rutin pada area predileksi yang sering kambuh, sambil mempertahankan penggunaan emolien harian di seluruh tubuh. Berbagai uji klinis acak membuktikan pendekatan proaktif ini memperpanjang waktu bebas kekambuhan secara bermakna tanpa meningkatkan risiko atrofi kulit maupun efek samping sistemik. Sebaliknya, penggunaan antibiotik topikal harian atau steroid kelas I jangka panjang pada lipatan sangat dihindari karena risiko resistensi dan komplikasi lokal ireversibel.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Terapi proaktif menggunakan takrolimus 0,1% atau kortikosteroid topikal potensi sedang 2 kali seminggu pada area rawan kambuh (weekend therapy) terbukti secara signifikan menekan inflamasi subklinis dan memperpanjang interval bebas kekambuhan.",
+        "B": "SALAH. Penggunaan kortikosteroid sistemik jangka panjang tidak direkomendasikan pada tata laksana dermatitis atopik karena profil efek samping sistemik berat dan risiko rebound parah saat dihentikan.",
+        "C": "SALAH. Pendekatan reaktif (hanya mengobati saat kambuh) terbukti menghasilkan tingkat relaps jauh lebih tinggi karena inflamasi subklinis dan disfungsi sawar kulit tetap aktif pada kulit yang tampak sembuh.",
+        "D": "SALAH. Pemberian steroid kelas I (klobetasol) setiap malam di lipatan fleksural selama 1 tahun pasti memicu atrofi kulit berat, striae, dan supresi aksis HPA.",
+        "E": "SALAH. Aplikasi mupirosin kronik tidak mengatasi inflamasi subklinis sel Th2 dan justru memicu resistensi bakteri S. aureus terhadap mupirosin."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun datang ke poliklinik dengan keluhan bercak putih bersisik halus di tangan bawah kanan. Awalnya terasa gatal dan sejak 1 bulan yang lalu menjadi baal. Pada pemeriksaan fisik didapatkan apanya lesi tunggal, hipopigmentasi, dengan diameter 6 cm disertai rasa baal pada ruam. Ujung jari kelingking dan jari manis juga dikeluhkan terasa kaku saat digerakkan. Apakah terapi yang dapat diberikan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dapson 100 mg setiap hari dan rifampisin 600 mg pada hari pertama",
+        "B": "Dapson 100 mg",
+        "C": "Dapson 100 mg, rifampisin 600 mg, klofazimin 300 mg pada hari pertama dan klofazimin 50 mg, dapson 100 mg hari ke-2 sampai ke-28",
+        "D": "Rifampisin 450 mg, Dapson 50 mg, Klofazimin 50 mg",
+        "E": "Rifampisin 600 mg, Ofloksasin 400 mg, dan Minosiklin 100 mg dosis tunggal SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Lepra Pausibasiler\n\n● Sinonim : morbus hansen, kusta\n● Definisi : infeksi menular kronik yang disebabkan oleh Mycobacterium leprae \n(bakteri tahan asam dan obligat intraseluler)\n● Transmisi : kontak erat lama dan terus menerus (>1 bulan)\n● Inkubasi rata-rata 2.5 tahun\n● Faktor risiko\n○ Sosial ekonomi rendah\n○ Kontak lama dengan pasien yang didiagnosis lepra (anggota keluarga)\n○ Imunokompromais\n○ Tinggal di daerah endemik lepra\nPENDAHULUAN DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nTRIAS DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI WHO DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI \nRidley & Jopling\nDIAGNOSIS KERJA:\nLepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen MDT pausibasiler tidak cukup diberikan dengan rifampisin 600 mg hanya pada hari pertama saja, melainkan harus diulang setiap bulan pada hari pertama selama 6 bulan bersama dapson 100 mg setiap hari.",
+        "B": "BENAR. Lesi tunggal hipopigmentasi dengan anestesia disertai kekakuan jari IV–V (keterlibatan satu batang saraf ulnaris) merupakan lepra tipe pausibasiler (PB), dengan terapi harian rutin dalam rejimen MDT PB berupa dapson 100 mg/hari (didampingi rifampisin 600 mg setiap bulan pada hari pertama selama 6 bulan).",
+        "C": "SALAH. Penambahan klofazimin merupakan rejimen MDT untuk lepra multibasiler (MB), sedangkan pasien hanya memiliki 1 lesi kulit dan 1 keterlibatan saraf tepi (tipe pausibasiler).",
+        "D": "SALAH. Dosis rifampisin 450 mg, dapson 50 mg, dan klofazimin 50 mg merupakan rejimen MDT multibasiler untuk kelompok usia anak (10–14 tahun), bukan untuk pasien dewasa 35 tahun tipe pausibasiler.",
+        "E": "SALAH. Regimen ROM (Rifampisin, Ofloksasin, Minosiklin) dosis tunggal hanya diindikasikan pada lesi tunggal tanpa adanya keterlibatan atau gangguan saraf tepi, sedangkan pasien ini sudah mengalami gangguan saraf ulnaris."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 55 tahun dengan obesitas (IMT 33 kg/m2) dan diabetes melitus tipe 2 tidak terkontrol mengeluhkan bercak kemerahan kecokelatan di kedua lipat paha sejak 2 bulan lalu yang terasa sedikit gatal saat berkeringat. Pemeriksaan fisik menunjukkan plak kecokelatan berbatas tegas dengan skuama halus merata di inguinal bilateral tanpa peninggian tepi aktif maupun penyembuhan sentral yang jelas, dan kulit skrotum tidak terlibat. Kerokan kulit dengan KOH 10% negatif terhadap hifa maupun pseudohifa, sedangkan pemeriksaan lampu Wood dalam ruang gelap memperlihatkan fluoresensi merah koral (coral-red). Apakah penyebab temuan lampu Wood tersebut dan terapi lini pertama yang paling sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Produksi koproporfirin III oleh Corynebacterium minutissimum (Eritrasma); diterapi dengan eritromisin oral atau klindamisin topikal.",
+        "B": "Kandidiasis intertriginosa disertai superinfeksi Pseudomonas; diterapi dengan kombinasi mikonazol krim dan steroid topikal.",
+        "C": "Psoriasis inversa yang mengalami kolonisasi Malassezia; diterapi dengan salep takrolimus 0,1% dan kontrol gula darah.",
+        "D": "Infeksi Epidermophyton floccosum dengan kolonisasi saprofit; diterapi dengan terbinafine krim selama 2 minggu.",
+        "E": "Infeksi Trichophyton rubrum dengan endapan pigmen hemosiderin; diterapi dengan itrakonazol oral 200 mg/hari."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Lipat paha merupakan lokasi klasik bagi beberapa dermatosis dengan gambaran klinis yang sering tumpang tindih, yakni tinea kruris, kandidiasis intertriginosa, psoriasis inversa, dan eritrasma. Eritrasma adalah infeksi bakteri superfisial kronik pada stratum korneum akibat *Corynebacterium minutissimum* yang sering terjadi pada pasien obesitas atau diabetes melitus; secara klinis tampak sebagai makula hingga plak merah kecokelatan berbatas tegas tanpa tepi aktif menimbul maupun penyembuhan sentral yang khas pada tinea. Pemeriksaan penunjang menggunakan lampu Wood menjadi kunci pembeda karena bakteri ini memproduksi koproporfirin III yang menghasilkan fluoresensi merah koral (*coral-red*), disertai hasil KOH negatif terhadap elemen jamur. Penatalaksanaan lini pertama menggunakan antibiotik makrolida oral (eritromisin atau klaritromisin) atau antibiotik topikal seperti klindamisin atau asam fusidat, bukan antijamur tunggal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Eritrasma disebabkan oleh bakteri Corynebacterium minutissimum yang menghasilkan porfirin (koproporfirin III) sehingga berpendar merah koral di bawah lampu Wood; terapinya adalah antibiotik seperti eritromisin oral atau klindamisin topikal.",
+        "B": "SALAH. Kandidiasis intertriginosa umumnya melibatkan skrotum disertai lesi satelit papulopustul dengan hasil KOH menunjukkan pseudohifa/blastospora, bukan fluoresensi merah koral.",
+        "C": "SALAH. Psoriasis inversa menampilkan plak eritematosa licin berwarna merah daging di lipatan tanpa skuama nyata dan tidak menunjukkan pendaran merah koral pada lampu Wood.",
+        "D": "SALAH. Epidermophyton floccosum menyebabkan tinea kruris dengan tepi aktif berskuama dan tidak memancarkan fluoresensi merah koral di bawah sinar lampu Wood.",
+        "E": "SALAH. Trichophyton rubrum tidak menghasilkan koproporfirin III dan pada pemeriksaan KOH 10% seharusnya menampakkan hifa bersepta panjang dengan artrokonidia."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Anak laki-laki, datang dengan keluhan gatal-gatal diseluruh badan, dirasakan terutama pada malam hari. Ditemukan di sela jari tangan luka bekas garukan yang membuat pasien susah untuk menulis. Teman-temanya dipondok juga mengalami hal yang sama. Adik pasien yang baru berusia 1.5 bulan tertular gatal yang sama seperti kakaknya. Gatal muncul terutama di tangan dan gentalia adiknya. Apa obat yang dpat diberikan untuk adik anak tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Permetrine 5 %",
+        "B": "Permetrine 1 %",
+        "C": "Benzil benzoat 5% SOAL",
+        "D": "Sullfur Presipitatum 1 %",
+        "E": "Sulfur Presipitatum 5%"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Skabies\n\n● Infeksi dan sensitisasi terhadap Sarcoptes scabei var hominis dan produknya\n● Sarcoptes scabei merupakan tungau kecil, translusen. Tungau hidup pada stratum \nkorneum, menggali terowongan sambil meletakkan telurnya\n● Faktor risiko :\n○ Sosial ekonomi rendah\n○ Hygene buruk\n○ Promiskuitas \n● Transmisi\n○ Kontak langsung (kulit-kulit)\n○ Kontak tidak langsung (melalui benda, misalnya handuk, kasur)\nPENDAHULUAN DIAGNOSIS KERJA:Skabies\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Diagnosis skabies ditegakkan dengan menemukan 2 dari 4 tanda kardinal berikut :\n○ Pruritus nokturna\n○ Menyerang manusia secara kelompok\n○ Ada terowongan (kunikulus) warna putih keabuan dan diujung terowongan \nditemukan papul atau vesikel. Predileksi : sela jari tangan, pergelangan tangan, \nsiku, lipat ketiak depan, areola mammae, umbilikus, bokong, genital eksterna.\n○ Menemukan tungau\nMANIFESTASI DIAGNOSIS KERJA:Skabies\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Obat topikal\n○ Sulfur presipitatum 4-20% (salap/krim)\n■ Tidak efektif untuk stadium telur → penggunaan 3 hari; aman untuk anak < 2 th\n○ Benzil benzoat 20-25% (emulsi)\n■ Efektif untuk",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Permetrin 5% merupakan lini pertama skabies untuk anak usia ≥2 bulan dan dewasa, namun dikontraindikasikan pada bayi berusia di bawah 2 bulan.",
+        "B": "SALAH. Permetrin 1% adalah sediaan untuk pengobatan pedikulosis kapitis, bukan terapi skabies.",
+        "C": "SALAH. Benzil benzoat bersifat sangat iritatif bagi kulit sensitif bayi dan dikontraindikasikan untuk anak berusia di bawah 2 tahun.",
+        "D": "SALAH. Konsentrasi sulfur presipitatum 1% berada di bawah kadar terapeutik efektif skabisida (umumnya digunakan konsentrasi 4–10%).",
+        "E": "BENAR. Pada bayi berusia di bawah 2 bulan (1,5 bulan) yang tertular skabies, pilihan terapi paling aman adalah sulfur presipitatum 5% (rentang aman 4–10%) karena tidak menimbulkan toksisitas sistemik pada neonatus/bayi muda."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dengan HIV terkontrol (CD4 340 sel/mikroliter) mengeluhkan nyeri hebat saat buang air besar, tenesmus, serta keluar cairan lendir bercampur darah dari anus sejak 3 minggu terakhir. Pasien memiliki riwayat seks anal reseptif tanpa kondom 5 minggu lalu. Kolonoskopi menunjukkan proktitis ulseratif hemoragik berat pada 10 cm distal rektum disertai penyempitan lumen ringan, sementara biopsi mukosa menunjukkan kriptitis dan granuloma non-kaseosa yang sempat dicurigai sebagai penyakit Crohn. Pemeriksaan NAAT apus rektal menunjukkan hasil positif Chlamydia trachomatis, sedangkan NAAT N. gonorrhoeae, HSV, serta serologi RPR/TPHA negatif. Apa langkah tata laksana paling tepat selanjutnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulai terapi mesalazin dan prednison oral karena gambaran endoskopi serta histopatologi konsisten dengan penyakit Crohn perianal",
+        "B": "Memberikan valasiklovir 1 gram oral dua kali sehari selama 10 hari karena proktitis berat paling sering disebabkan oleh HSV-2 pada HIV",
+        "C": "Memberikan seftriakson 500 mg IM dosis tunggal dan doksisiklin 100 mg oral dua kali sehari selama 7 hari untuk koinfeksi gonore-klamidia biasa",
+        "D": "Memberikan doksisiklin 100 mg oral dua kali sehari selama 21 hari untuk tata laksana LGV rektal sambil melakukan genotiping serovar L1-L3 bila tersedia",
+        "E": "Merujuk untuk reseksi anterior rektum elektif guna mencegah perforasi dan pembentukan fistula rektovaginal atau perianal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada populasi LSL (terutama dengan infeksi HIV), Chlamydia trachomatis serovar L1-L3 sering menimbulkan sindrom anorektal primer tanpa didahului ulkus penis atau bubo inguinal. Secara klinis dan endoskopis, proktitis LGV menampakkan nyeri anorektal berat, tenesmus, keluar darah dan mukus purulen, serta ulserasi rektal dalam dengan granuloma pada biopsi yang kerap salah didiagnosis sebagai Inflammatory Bowel Disease (khususnya penyakit Crohn). Pada pasien dengan NAAT C. trachomatis rektal positif yang disertai proktitis hemoragik berat, terapi empiris untuk LGV berupa doksisiklin 100 mg dua kali sehari selama 21 hari harus segera dimulai meskipun pemeriksaan genotiping spesifik serovar L1-L3 belum keluar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terapi imunosupresif sistemik untuk dugaan penyakit Crohn pada pasien LSL HIV-positif dengan proktitis hemoragik berat tanpa menyingkirkan LGV sangat berbahaya dan memperburuk infeksi menular seksual invasif.",
+        "B": "SALAH. Valasiklovir digunakan untuk proktitis herpes simpleks (HSV), yang umumnya menimbulkan lesi vesikel/ulserasi perianal eksternal sangat nyeri, sedangkan pada kasus ini NAAT apus rektal sudah positif Chlamydia trachomatis.",
+        "C": "SALAH. Seftriakson dosis tunggal ditambah doksisiklin 7 hari adalah regimen gonore/klamidia non-LGV; durasi 7 hari tidak adekuat untuk LGV rektal yang invasif dan berisiko tinggi menimbulkan striktur atau fistula perianal.",
+        "D": "BENAR. Proktitis hemoragik akut dengan sekret mukopurulen, tenesmus, limfadenopati perirektal, serta gambaran ulserasi rektal yang menyerupai IBD pada LSL HIV-positif dengan NAAT C. trachomatis rektal positif sangat khas untuk LGV anorektal sehingga wajib diterapi dengan doksisiklin 100 mg 2x1 selama 21 hari.",
+        "E": "SALAH. Pembedahan reseksi rektum segera tidak diindikasikan sebelum eradikasi infeksi karena kelainan mukosa pada LGV proktitis bersifat reversibel dengan terapi antibiotik yang tepat."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun datang ke IGD dengan keluhan demam sumer, nyeri berpindah-pindah pada pergelangan tangan kanan dan lutut kiri sejak 4 hari lalu, serta muncul bintik kemerahan menjadi lenting bernanah di sekitar punggung tangan dan pergelangan kaki. Pasien menyangkal nyeri berkemih, namun mengeluhkan keputihan kekuningan ringan sejak 2 minggu lalu setelah berganti pasangan. Pemeriksaan fisik menunjukkan tenosinovitis ekstensor pergelangan tangan kanan serta 6 buah lesi pustul dengan dasar eritematosa dan pusat hemoragik-nekrotik di dorsum manus dan malleolus lateralis. Pemeriksaan inspekulo memperlihatkan servisitis mukopurulen dan NAAT apus endoserviks positif Neisseria gonorrhoeae, sedangkan kultur darah awal belum keluar. Apa diagnosis dan tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan terapi rawat jalan siprofloksasin 500 mg oral dua kali sehari selama 7 hari sambil menunggu hasil kultur darah",
+        "B": "Menunda antibiotik sistemik hingga hasil kultur cairan sendi dan lesi kulit terbukti positif menumbuhkan diplokokus Gram-negatif",
+        "C": "Merawat inap pasien untuk pemberian seftriakson 1 gram intravena setiap 24 jam serta mengevaluasi kemungkinan defisiensi komplemen terminal (C5-C9)",
+        "D": "Mendiagnosis sebagai demam reumatik akut dan memulai terapi prednison 1 mg/kgBB/hari disertai benzathine penicillin G",
+        "E": "Mendiagnosis sebagai artritis reaktif pasca servisitis dan memberikan terapi antiinflamasi nonsteroid tanpa antibiotik intravena"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Disseminated Gonococcal Infection (DGI) terjadi akibat penyebaran hematogen Neisseria gonorrhoeae dari mukosa primer (sering kali infeksi serviks atau faring asimtomatik), khususnya oleh galur yang resisten terhadap aktivitas bakterisidal serum dan pada individu dengan defisiensi komponen komplemen terminal (C5-C9) atau menstruasi. Bentuk klasiknya adalah sindrom artritis-dermatitis berupa demam, poliartralgia asimetris migrans, tenosinovitis pada pergelangan tangan/kaki, serta sedikit lesi makulopapular hingga pustul hemoragik-nekrotik di area akral. Tata laksananya membutuhkan rawat inap dengan seftriakson 1 gram IV/IM setiap 24 jam minimal selama 7 hari (dilanjutkan terapi oral setelah perbaikan klinis 24-48 jam bila tersedia uji kepekaan), ditambah penatalaksanaan untuk koinfeksi klamidia jika belum disingkirkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Siprofloksasin oral rawat jalan sangat tidak memadai baik dari sisi cakupan resistensi gonokokus maupun rute pemberian pada infeksi diseminata sistemik.",
+        "B": "SALAH. Meskipun pada DGI sering terjadi bakteremia intermiten dan hasil kultur kulit/darah dapat negatif, diagnosis tetap ditegakkan secara klinis dan mikrobiologis dari lokasi mukosa primer (NAAT serviks positif) sehingga rawat inap untuk terapi intravena tidak boleh ditunda.",
+        "C": "BENAR. Trias poliartralgia migrans, tenosinovitis, dan lesi kulit pustular-hemoragik akral dengan dasar eritematosa merupakan gambaran klasik Disseminated Gonococcal Infection (DGI), yang memerlukan rawat inap dengan seftriakson 1 gram IV setiap 24 jam serta evaluasi defisiensi jalur komplemen terminal.",
+        "D": "SALAH. Demam reumatik akut maupun sindrom Stevens-Johnson tidak diawali lesi pustul nekrotik akral terisolasi disertai servisitis gonokokal; kortikosteroid tunggal justru berbahaya pada bakteremia gonokokus.",
+        "E": "SALAH. Artritis reaktif (sindrom Reiter) khas dengan keratitis, konjungtivitis, balanitis sirsinata, serta lesi psoriasiformis telapak kaki (keratoderma blennorrhagica) tanpa pustul nekrotik bakteremik pada pergelangan tangan, dan lazim dipicu klamidia bukan bakteremia gonokokus akut."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang ke puskesmas dengan keluhan batuk berdahak sejak 3 bulan yang lalu. Keluhan disertai demam yang tidak terlalu tinggi dan penurunan berat badan. Pasien memiliki riwayat BAB cair sejak 1 bulan lalu. Riwayat perilaku seksual berisiko (+). Riwayat pengobatan sebelumnya disangkal. Pada tanda vital didapatkan TD 120/90, HR 100 , RR 22, T 37.9, SpO2 96% RA. Hasil pemeriksaan fisik : konjungtiva anemis, oral thrush (+), thorax didapatkan ronkhi basah pada kedua lapang paru. Foto thorax didapatkan kavitas pada lapang atas paru dextra. TCM MTb detected high, Rif resistance not detected. Pemeriksaan laboratorium Anti-HIV reaktif. Apakah tatalaksana yang paling tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasien diberikan regimen 2RHZE/RHZES/5RHE",
+        "B": "Pasien harus diberikan OAT suntik",
+        "C": "Pasien diberikan regimen 2RHZE/4RH selama 12 bulan",
+        "D": "Pasien diberikan regimen 2RHZE/4RH selama 6-9 bulan",
+        "E": "Pemberian OAT ditunda"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami koinfeksi tuberkulosis paru sensitif obat (TCM positif tanpa resistensi rifampisin) dan HIV reaktif (ditandai perilaku berisiko, diare kronik, serta kandidiasis oral). Penurunan imunitas seluler CD4 akibat HIV mempermudah aktivasi dan progresivitas infeksi Mycobacterium tuberculosis di paru. Tatalaksana utama adalah segera memberikan OAT kategori 1 (2RHZE/4RH selama 6-9 bulan) terlebih dahulu, kemudian memulai terapi antiretroviral (ARV) dalam 2-8 minggu setelah OAT ditoleransi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen 2RHZE/RHZES/5RHE merupakan regimen kategori 2 untuk kasus pengobatan ulang yang sudah tidak lagi direkomendasikan, terlebih pasien belum pernah mendapat OAT.",
+        "B": "SALAH. OAT injeksi seperti streptomisin tidak digunakan sebagai terapi awal pada kasus baru TB sensitif rifampisin.",
+        "C": "SALAH. Durasi pengobatan OAT selama 12 bulan diperuntukkan bagi TB ekstraparu berat seperti meningitis TB atau spondilitis TB, bukan TB paru tanpa penyulit.",
+        "D": "BENAR. Pasien koinfeksi TB-HIV dengan TB sensitif obat diberikan regimen OAT standar kategori 1 yaitu 2RHZE/4RH selama 6 sampai 9 bulan sesuai respons klinis.",
+        "E": "SALAH. Pada koinfeksi TB-HIV, pemberian OAT tidak boleh ditunda dan harus segera dimulai sebelum inisiasi terapi antiretroviral."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. A berusia 20 tahun dengan obesitas, datang ke poli kulit karena mengeluh gatal-gatal di daerah sela-sela paha. Pasien sering mengenakan jeans ketat meskipun cuaca panas dan lembab. Pemeriksaan fisik menunjukkan beberapa plak annular dengan skuama di atasnya dan sentral healing pada paha bagian dalam. Pada pemeriksaan KOH menunjukkan hifa sejati dengan Arsthospora. Apakah terapi yang tepat yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Selenium sulfida 2.5% SOAL",
+        "B": "Ketokonazol 100mg/hari selama 1 minggu",
+        "C": "Itrakonazol 100mg/hari selama 4 minggu",
+        "D": "Griseofulvin 250 mg/hari selama 4 minggu",
+        "E": "Terbinafin 250mg/hari selama 2 minggu"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea kruris\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Efloresensi : makula eritema berbatas \ntegas dengan tepi aktif; pada lesi \nkronik dapat ditemui makula \nhiperpigmentasi. Dapat disertai \neksoriasi dan infeksi sekunder akibat \ngarukan\n● Predileksi : lipat paha, genital, \nbokong, perineum, perut bagian \nbawah\nMANIFESTASI DIAGNOSIS KERJA:Tinea kruris\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. K",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Selenium sulfida 2,5% merupakan terapi topikal untuk pitiriasis versikolor atau dermatitis seboroik, bukan untuk tinea kruris.",
+        "B": "SALAH. Dosis ketokonazol oral untuk dermatofitosis umumnya 200 mg/hari selama 2–4 minggu dan tidak dianjurkan sebagai pilihan utama karena risiko hepatotoksisitas.",
+        "C": "SALAH. Itrakonazol untuk tinea kruris umumnya diberikan dengan dosis 100 mg/hari selama 2 minggu atau 200 mg/hari selama 1 minggu, sehingga pemberian 4 minggu terlalu lama.",
+        "D": "SALAH. Dosis griseofulvin dewasa adalah 500 mg/hari dan bukan merupakan terapi pilihan utama untuk tinea kruris dibandingkan terbinafin.",
+        "E": "BENAR. Terbinafin oral 250 mg/hari selama 2 minggu merupakan terapi sistemik lini pertama untuk tinea kruris pada pasien dengan faktor risiko seperti obesitas dan lesi yang luas."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 65 tahun datang ke poliklinik dengan keluhan merah dan bengkak pada punggung kaki kanan sejak 1 minggu yang lalu. Pasien memiliki riwayat Diabetes Mellitus. Pada pemeriksaan didapatkan patch eritematous di dorsum pedis dextra, batas tegas. Pada perabaan lesi teraba hangat dan terdapat nyeri tekan. Pemeriksaan penunjang didapatkan hasil leukositosis. Apakah terapi yang tepat diberikan untuk kasus tersebut ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi Procain penicillin 2x600.000 unit selama 5 hari SOAL",
+        "B": "Kloksasilin 4x500mg po selama 7 hari",
+        "C": "Asam fusidat 2% cream",
+        "D": "Erythromycin 4x250mg po selama 5 hari",
+        "E": "Mupirocin 2% cream"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Erisipelas\n\n● Definisi : infeksi bakteri akut yang melibatkan dermis atas dengan tanda khas \nmeluas ke limfatik kutaneus superficial\n● Etiologi : streptococcus grup A (erisipelas pada wajah), streptococcus non grup A \n(pada tungkai bawah)\n● Predileksi 85% di tungkai bawah\n● Faktor risiko :\n○ Penderita DM\n○ Hygene buruk\n○ Gizi kurang\n○ Gangguan saluran limfatik\nPENDAHULUAN DIAGNOSIS KERJA:Erisipelas\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ Gejala konstitusi (demam, malaise)\n○ Lesi kulit yang gatal, terbakar, nyeri, bengkak\n○ Riw. trauma kulit (+)\n● PF\n○ Efloresensi : eritema berwarna merah cerah, batas tegas, tepi meninggi, \ndengan tanda radang akut. Dapat disertai edema, vesikel, dan bula. \nPermukaan lesi seperti kulit jeruk\n○ Predileksi : kaki, tangan, dan wajah\n● PP\n○ Darah lengkap → leukositosis\nMANIFESTASI DIAGNOSIS KERJA:Erisipelas\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nMANIFESTASI DIAGNOSIS KERJA:Erisipelas\nPanduan Praktik Klinis b",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Patch eritematosa berbatas tegas yang hangat, nyeri tekan, disertai leukositosis pada penderita diabetes melitus mengarah pada erisipelas (infeksi dermis superfisial dan limfatik oleh Streptococcus), yang terapi lini pertamanya adalah antibiotik penisilin sistemik seperti injeksi Prokain Penisilin 2x600.000 unit selama 5 hari.",
+        "B": "SALAH. Kloksasilin merupakan penisilin anti-stafilokokus, sedangkan erisipelas terutama disebabkan oleh Streptococcus beta-hemolitikus yang lebih tepat diterapi dengan preparat penisilin.",
+        "C": "SALAH. Krim asam fusidat topikal tidak memadai untuk erisipelas yang melibatkan jaringan dermis superfisial dan pembuluh limfatik sehingga memerlukan terapi antibiotik sistemik.",
+        "D": "SALAH. Eritromisin oral merupakan alternatif bagi pasien yang alergi penisilin (dengan dosis lazim dewasa 4x500 mg selama 7–10 hari), bukan terapi lini pertama pada pasien tanpa riwayat alergi penisilin.",
+        "E": "SALAH. Krim mupirosin hanya efektif untuk infeksi kulit superfisial seperti impetigo dan tidak dapat menjangkau infeksi dermis atas serta limfatik pada erisipelas."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 27 tahun menderita vitiligo segmental pada pipi dan dagu sisi kanan sejak 6 tahun lalu. Bercak putih tidak lagi meluas selama 2 tahun terakhir, tidak ditemukan lesi baru di tempat lain, dan rambut janggut yang tumbuh di atas lesi telah memutih (leukotrikia). Pasien sudah rutin menggunakan salep takrolimus 0,1%, mometason furoat, serta menjalani fototerapi NB-UVB selama 12 bulan namun tidak mengalami repigmentasi yang memuaskan. Dokter mempertimbangkan terapi pembedahan berupa non-cultured epidermal cell suspension (NCES) atau suction blister epidermal grafting. Pertimbangan syarat dan penapisan pra-tindakan manakah yang paling menentukan keberhasilan prosedur tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penyakit harus stabil minimal 12 bulan (tidak ada lesi baru, perluasan lesi lama, maupun fenomena Koebner) dan wajib menapis riwayat kecenderungan pembentukan keloid atau jaringan parut hipertrofik",
+        "B": "Adanya leukotrikia merupakan kontraindikasi absolut karena melanosit donor tidak dapat bertahan hidup pada kulit dengan folikel rambut yang sudah amelanotik",
+        "C": "Tindakan dapat langsung dilakukan meski terdapat pembesaran lesi dalam 3 bulan terakhir karena vitiligo segmental tidak pernah mengalami fenomena Koebner",
+        "D": "Prosedur hanya diindikasikan bila luas keterlibatan vitiligo melebihi 50% luas permukaan tubuh dan wajib didahului siklosporin oral selama 3 bulan pasca-tindakan",
+        "E": "Riwayat kegagalan fototerapi NB-UVB merupakan kontraindikasi relatif karena radiasi UV sebelumnya merusak viabilitas keratinosit resipien untuk menerima cangkok melanosit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Vitiligo segmental sering kali mencapai fase stabil dalam 1–2 tahun setelah awitan, namun kerap disertai leukotrikia dini yang menghabiskan cadangan melanosit di selubung akar luar folikel rambut. Hilangnya reservoir folikular tersebut menyebabkan vitiligo segmental sering refrakter terhadap terapi topikal maupun fototerapi NB-UVB, sehingga menjadikannya kandidat ideal untuk terapi bedah seluler (*non-cultured epidermal cell suspension*/NCES) atau cangkok jaringan (*suction blister epidermal grafting*). Penentu keberhasilan prosedur ini adalah stabilitas klinis penyakit minimal 12 bulan tanpa munculnya lesi baru, perluasan lesi lama, atau fenomena Koebner (baik secara riwayat maupun uji mini-grafting). Selain stabilitas, evaluasi wajib sebelum tindakan adalah menyingkirkan riwayat pembentukan keloid atau jaringan parut hipertrofik yang dapat merusak hasil kosmetik pada lokasi donor maupun resipien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Syarat utama pembedahan vitiligo (seperti NCES atau suction blister grafting) adalah kestabilan penyakit minimal 12 bulan tanpa lesi baru, pembesaran lesi, atau fenomena Koebner, serta wajib menapis riwayat kecenderungan keloid pada pasien.",
+        "B": "SALAH. Leukotrikia (rambut memutih) justru menandakan habisnya reservoir melanosit folikular sehingga terapi medis/fototerapi gagal dan menjadi indikasi utama terapi bedah transplantasi melanosit, bukan kontraindikasi.",
+        "C": "SALAH. Meskipun vitiligo segmental cenderung stabil lebih awal dibanding tipe non-segmental, pembedahan pada lesi yang masih aktif berkembang dalam 3 bulan berisiko tinggi mengalami fenomena Koebner dan kegagalan cangkok.",
+        "D": "SALAH. Transplantasi melanosit terutama diindikasikan pada vitiligo terlokalisasi/segmental stabil dengan luas permukaan terbatas, bukan vitiligo >50% BSA, dan tidak memerlukan siklosporin oral jangka panjang pasca-prosedur.",
+        "E": "SALAH. Riwayat fototerapi NB-UVB sebelumnya tidak menghalangi transplantasi melanosit; bahkan fototerapi pasca-operasi sering dilanjutkan untuk merangsang penyebaran melanosit yang telah ditransplantasikan."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 20 tahun datang ke puskesmas dengan keluhan koreng pada kaki sejak 2 hari yang lalu. 1 minggu yang lalu, timbul bintil kemerahan yang berubah menjadi bisul kemudian pecah mengeluarkan nanah. Dari pemeriksaan status dermatologikus regio dorsum pedis sinistra tampak ulkus dangkal dengan krusta tebal berwarna kuning keabuan. Apakah tatalaksana yang tepat untuk kasus pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "kompres dengan sol. permanganas kalikus 1: 5000",
+        "B": "kompres dengan sol. Ringer Asetat",
+        "C": "kompres dengan sol. Ringer Lactate",
+        "D": "Neomycin cream",
+        "E": "Clindamycin cream SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Ektima\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Infeksi kulit yang ditandai dengan krusta tebal yang kemudian menjadi ulkus\n● Etiologi : S. aureus/Streptococcus grup A\n● Faktor risiko\n○ Impetigo yang tidak diobati\n○ Hygene buruk\n○ Immunocompromised\n○ Diabetes\nPENDAHULUAN DIAGNOSIS KERJA:Ektima\nAndrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Predileksi : ekstremitas bawah/daerah yang sering \ntrauma\n● Efloresensi :\n○ Vesikel/vesikopustule → krusta tebal warna \nkuning keabuan, bila dilepaskan akan \nmeninggalkan ulkus dengan tepi yang meninggi \n(“punched out”)\n● Penyembuhan luka lama \nMANIFESTASI DIAGNOSIS KERJA:Ektima\nAndrew’s Dise",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ulkus dangkal yang tertutup krusta tebal kuning keabuan pada tungkai bawah merupakan ektima, sehingga langkah tatalaksana awal yang tepat adalah kompres terbuka dengan larutan permanganas kalikus (PK) 1:5000 untuk melunakkan dan mengangkat krusta sebelum pemberian antibiotik.",
+        "B": "SALAH. Larutan Ringer Asetat adalah cairan kristaloid intravena untuk resusitasi cairan, bukan larutan antiseptik topikal untuk kompres lesi ektima.",
+        "C": "SALAH. Larutan Ringer Laktat merupakan cairan infus intravena, bukan cairan antiseptik untuk melunakkan krusta pada pioderma.",
+        "D": "SALAH. Krim neomisin tidak dapat menembus krusta tebal ektima tanpa kompres terlebih dahulu serta berisiko tinggi menimbulkan dermatitis kontak alergi.",
+        "E": "SALAH. Krim klindamisin topikal umumnya diindikasikan untuk akne vulgaris dan tidak efektif menembus krusta tebal ektima tanpa debridement atau kompres terbuka."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Kulit Kelamin - 1",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke Puskesmas dengan keluhan muncul bintil-bintil berisi cairan jernih di seluruh tubuh sejak 3 hari yang lalu. Keluhan bintil disertai rasa panas dan nyeri. Riwayat penyakit maupun konsumsi obat disangkal. Pemeriksaan tanda vital TD 100/70, HR 100, RR 20, T 37.1. Pemeriksaan status lokalis didapatkan papul dan vesikel yang berwarna bening dengan dasar eritema tersebar di seluruh tubuh, tzanck test (+). Apakah tatalaksana yang sesuai pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asiklovir 3x400 mg selama 1 minggu",
+        "B": "Asiklovir 5x200 mg selama 1 minggu",
+        "C": "Asiklovir 5x400 mg selama 1 minggu",
+        "D": "Valasiklovir 3x500 mg selama 1 minggu",
+        "E": "Valasiklovir 3x1000 mg selama 1 minggu 68 Modifikasi: AIPKI Batch Agustus 2024"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Varisela\n70\nDefinisi\n• Infeksi akut oleh virus Varicella zoster yang bersifat self limited\n• Transmisi via droplet saat batuk atau bersin\nPatogenesis\n4\n• Fase prodormal : Gejala non-spesifik\n• Demam\n• Nyeri kepala\n• Rasa lemas\n• Gejala ISPA (batuk, nyeri tenggorokan)\n• Fase ruam :\n• Lesi polimorfik ditemukan berbagai stadium lesi kulit di berbagai area tubuh\n• Awalnya makula dan papul kemudian menjadi vesikel dan pustul dan apabila pecah\ndapat meninggalkan krusta kemudian lesi sembuh.\n• Vesikel yang terbentuk berwarna bening dengan dasar eritema (Dewdrop on rose\npetal).\n• Pola penyebaran: Sentrifugal (dari tengah tubuh ke perifer)\n\n71\nPemeriksaan Penunjang\n• Tzanck Test\n• Pemeriksaan mikroskop dari kerokan dasar vesikel\n• Hasil positif: sel datia berinti banyak (Sel Tzanck)\nTatalaksana\n• Sistemik\n• Terapi simptomatik\n• Antipiretik dan antipruritus\n• Terapi antivirus\n• Asiklovir 5x800 mg selama 7 hari (anak 4x10-20 mg/kg, max 800 mg/hari)\n• Valasiklovir 3x1000 mg selama 7 hari\n• Famsiklovir 3x250 mg selama 7 hari\nVarisela\nMED+EASY\nVarisela & Herpes Zoster : Total 13\nHerpes Simpleks : Total 7\n4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis herpes simpleks",
+        "B": "SALAH. Dosis herpes simpleks",
+        "C": "SALAH. Dosis tidak tepat",
+        "D": "SALAH. Dosis herpes simpleks",
+        "E": "BENAR. Valasiklovir 3x1000 mg selama 1 minggu 68 Modifikasi: AIPKI Batch Agustus 2024 merupakan jawaban yang paling tepat."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 27 tahun yang sedang hamil 9 minggu datang dengan keluhan bercak kemerahan anular berskuama sangat gatal hampir di seluruh punggung dan kedua lengan sejak 1 bulan lalu setelah memelihara kucing yang berjamur. Pemeriksaan KOH 10% positif hifa bersepta panjang. Pasien mengeluh sulit tidur akibat gatal dan meminta obat minum agar keluhan cepat sembuh. Fungsi hati dan ginjal pasien dalam batas normal. Pertimbangan farmakoterapi antijamur manakah yang paling tepat sesuai keamanan kehamilan trimester pertama?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan griseofulvin oral selama 4 minggu karena merupakan antijamur tertua dengan profil keamanan kehamilan terbaik di trimester pertama.",
+        "B": "Memberikan flukonazol oral 150 mg setiap hari selama 4 minggu karena tidak melewati sawar plasenta pada usia gestasi di bawah 12 minggu.",
+        "C": "Memberikan itrakonazol oral dosis denyut 1 minggu karena paparan singkat tidak mengganggu proses organogenesis janin.",
+        "D": "Menunda seluruh antijamur oral dan memberikan antijamur topikal yang aman (seperti klotrimazol atau mikonazol krim) karena absorpsi sistemiknya minimal pada kehamilan trimester pertama.",
+        "E": "Memberikan prednison oral 20 mg/hari untuk meredakan gatal hebat hingga memasuki trimester kedua sebelum memulai terapi antijamur."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Penatalaksanaan dermatofitosis superfisial pada kehamilan trimester pertama menuntut kehati-hatian ekstra karena fase organogenesis sangat rentan terhadap paparan obat sistemik. *Griseofulvin* dikontraindikasikan secara mutlak selama kehamilan karena efek teratogenik dan embriotoksik (termasuk gangguan pembelahan sel dan risiko kembar siam/malformasi); sementara azol oral seperti *itraconazole* dan *fluconazole* dosis berulang juga dihindari pada trimester pertama karena peningkatan risiko abortus spontan serta kelainan bawaan. Meskipun *terbinafine* tergolong kategori B berdasarkan studi hewan, data klinis pada kehamilan trimester pertama masih terbatas sehingga pemberiannya untuk tinea superfisial non-mengancam nyawa umumnya ditunda hingga pascapersalinan atau minimal setelah trimester pertama jika sangat mendesak. Terapi pilihan utama pada kasus ini adalah antijamur topikal berabsorpsi sistemik minimal seperti klotrimazol, mikonazol, atau terbinafine topikal yang dikombinasikan dengan edukasi eliminasi sumber penularan pada kucing peliharaan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Griseofulvin merupakan kontraindikasi absolut pada kehamilan karena terbukti bersifat embriotoksik dan teratogenik pada studi hewan maupun laporan klinis manusia.",
+        "B": "SALAH. Penggunaan flukonazol oral dosis harian atau berulang pada trimester pertama kehamilan berisiko meningkatkan kejadian abortus spontan dan malformasi kongenital (termasuk defek jantung dan kraniofasial).",
+        "C": "SALAH. Itrakonazol bersifat embriotoksik dan teratogenik pada dosis tinggi hewan percobaan serta dikontraindikasikan pada kehamilan kecuali dalam infeksi jamur sistemik yang mengancam nyawa.",
+        "D": "BENAR. Pada ibu hamil trimester pertama, antijamur sistemik (termasuk griseofulvin, azol oral, dan terbinafine oral) sedapat mungkin dihindari atau ditunda karena risiko teratogenik/keterbatasan data keamanan, sedangkan antijamur topikal (seperti klotrimazol atau mikonazol) dengan absorpsi sistemik minimal merupakan pilihan lini pertama yang aman.",
+        "E": "SALAH. Kortikosteroid oral justru memperburuk dan memperluas infeksi tinea korporis akibat imunosupresi tanpa memberikan efek antijamur apa pun."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 50 tahun datang ke poli umum dengan keluhan muncul benjolan disekitar pantat sejak 5 hari terakhir disertai nyeri dan badan terasa lemah. Pasien juga mengalami demam sejak 3 hari lalu. Pada pemeriksaan fisik lokalis regio gluteus ditemukan massa dengan diameter 4 cm, nyeri (+), teraba lunak, fluktuatif dengan punctate multiple warna kuning. Apakah terapi pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ekstirpasi",
+        "B": "eksisi drainase",
+        "C": "insisi drainase",
+        "D": "antibiotik topikal",
+        "E": "antibiotik sistemik SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Karbunkel\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Definisi\n○ Furunkel : radang folikel rambut dan sekitarnya\n○ Furunkulosis : furunkel >1, terpisah\n○ Karbunkel : furunkel >1 dan menyatu\n● Etiologi : staphylococcus aureus\n● Faktor risiko\n○ DM\n○ Immunocompromised\nPENDAHULUAN DIAGNOSIS KERJA:Karbunkel\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Fitzpatrick 8th ed\nFurunkel\nKarbunkel\n\n● Furunkel\n○ Efloresensi : papul, vesikel, pustul \ndengan eritema jaringan sekitar\n○ Predileksi : area berambut\nMANIFESTASI DIAGNOSIS KERJA:Karbunkel\nIlmu Peny",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ekstirpasi merupakan pengangkatan utuh massa berkapsul seperti kista atau tumor jinak dan tidak dilakukan pada abses infeksi akut.",
+        "B": "SALAH. Eksisi luas bukan prosedur standar untuk karbunkel atau abses akut karena tidak perlu membuang jaringan sekitar secara berlebihan.",
+        "C": "BENAR. Massa eritematosa nyeri berdiameter 4 cm yang sudah lunak, fluktuatif, dan memiliki punctate multipel kuning menunjukkan karbunkel yang telah mengalami supurasi/abses sehingga tatalaksana utamanya adalah insisi dan drainase (disertai antibiotik sistemik).",
+        "D": "SALAH. Antibiotik topikal tidak mampu berpenetrasi ke dalam rongga pus yang dalam pada karbunkel yang sudah berfluktuasi.",
+        "E": "SALAH. Antibiotik sistemik diperlukan sebagai terapi adjuvan, namun tidak cukup sebagai terapi tunggal tanpa tindakan insisi drainase bila abses sudah fluktuatif."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 36 tahun datang dengan keluhan luka pada kemaluan sejak 5 hari yang lalu. 1 bulan sebelumnya pasien pernah berhubungan dengan PSK. Pada pemeriksaan fisik didapatkan adanya ulkus tunggal, tepi teratur, dasar bersih, dan tidak terasa nyeri, teraba padat, tanda radang (-), dasar lesi hiperemis berisi serum, nyeri (-). Apakah terapi yang paling tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inj. Prokain Penicilline 2,4 jt single dose",
+        "B": "Inj. Prokain Penicilline 4,8 jt single dose",
+        "C": "Inj. Penicilline G Benzatine 2,4 jt single dose",
+        "D": "Inj. Penicilline G Benzatine 2,4 jt selama 10 hari",
+        "E": "Inj. Prokain Penicilline 0,6 jt single dose SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Sifilis stadium I (ulkus durum)\n\n● Sifilis : infeksi Treponema pallidum (bakteri spirochaeta)\n● Kronik dan bersifat sistemik\n● Klasifikasi WHO\n○ Stadium dini menular (Stadium I, II, rekuren, laten dini)\n○ Stadium lanjut tidak menular (stadium III, laten lanjut)\nDEFINISI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis primer/stadium I\n○ Masa tunas 2-4 minggu\n○ Ulkus durum → diawali papul lentikular yang \ncepat erosi dan menjadi ulkus → bulat \nsoliter, dasarnya bersih, diatasnya hanya \ntampak serum, dinding tidak bergaung, kulit \nsekitar tidak ada tanda radang akut. Indolen \ndan teraba indurasi. Ulkus TIDAK NYERI\n○ Predileksi : genitalia eksterna\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis sekunder/ stadium II\n○ 6-8 minggu setelah sifilis primer\n○ Gejala sistemik (+) → mukosa, KGB, mata, hepar, tulang, dan saraf\n○ Condiloma lata (di anus)\n○ Copper penny rash (di telapak tangan dan kaki)\n○ Bubo → pembesaran KGB\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\nCondiloma lata Copper penny rash\n\n● Sifilis",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prokain penisilin memiliki kerja lebih singkat sehingga pada sifilis primer tidak boleh diberikan dosis tunggal 2,4 juta IU, melainkan injeksi harian selama 10 hari.",
+        "B": "SALAH. Injeksi prokain penisilin 4,8 juta IU dosis tunggal bukan regimen terapi standar untuk sifilis stadium primer.",
+        "C": "BENAR. Ulkus tunggal, tepi teratur, dasar bersih, tidak nyeri, dan teraba padat (ulkus durum) merupakan manifestasi sifilis stadium I dengan terapi lini pertama berupa injeksi Benzatin Penisilin G 2,4 juta IU intramuskular dosis tunggal.",
+        "D": "SALAH. Benzatin Penisilin G merupakan sediaan kerja panjang sehingga pada sifilis primer cukup diberikan dosis tunggal, bukan disuntikkan setiap hari selama 10 hari.",
+        "E": "SALAH. Injeksi prokain penisilin 600.000 IU harus diberikan setiap hari selama 10 hari berturut-turut untuk mengeradikasi Treponema pallidum pada sifilis primer, tidak cukup dosis tunggal."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang kembali dengan keluhan rasa terbakar saat berkemih dan sekret uretra mukoid persisten di pagi hari. Satu bulan lalu pasien didiagnosis uretritis non-gonore (pewarnaan Gram sekret uretra menunjukkan leukosit >15/LPB tanpa diplokokus Gram-negatif intraseluler, serta NAAT N. gonorrhoeae dan C. trachomatis negatif) dan telah tuntas mengonsumsi doksisiklin 100 mg dua kali sehari selama 7 hari. Dua minggu lalu keluhan menetap dan pasien diberi azitromisin 1 gram dosis tunggal namun gejala tetap tidak membaik; pemeriksaan NAAT T. vaginalis negatif dan pasien memastikan tidak melakukan hubungan seksual sejak pengobatan pertama. Patogen penyebab paling mungkin adalah Mycoplasma genitalium dengan kecurigaan resistensi makrolida. Regimen terapi manakah yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan azitromisin 2 gram oral dosis tunggal untuk mengatasi peningkatan nilai hambat minimal klamidia",
+        "B": "Memberikan terapi sekuensial doksisiklin 100 mg oral 2 kali sehari selama 7 hari untuk menurunkan beban bakteri, diikuti moksifloksasin 400 mg oral sekali sehari selama 7 hari",
+        "C": "Memberikan seftriakson 1 gram IM ditambah tinidazol 2 gram oral dosis tunggal untuk dugaan ko-infeksi gonore dan trikomoniasis",
+        "D": "Mengulang doksisiklin 100 mg oral 2 kali sehari selama 21 hari sebagai monoterapi jangka panjang",
+        "E": "Memberikan sefiksim 400 mg oral dosis tunggal disertai ofloksasin 200 mg dua kali sehari selama 7 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Mycoplasma genitalium merupakan penyebab utama uretritis non-gonore (UNG) persisten atau rekuren ketika infeksi Neisseria gonorrhoeae, Chlamydia trachomatis, dan Trichomonas vaginalis telah disingkirkan atau gagal membaik setelah doksisiklin maupun azitromisin. Karena M. genitalium tidak mempunyai dinding sel, seluruh antibiotik beta-laktam tidak bekerja, sementara mutasi pada gen 23S rRNA menyebabkan resistensi makrolida yang meluas secara global. Pendekatan terapi terpandu resistensi (resistance-guided therapy) merekomendasikan doksisiklin 100 mg 2 kali sehari selama 7 hari guna menurunkan beban organisme dan mencegah resistensi sekunder, dilanjutkan dengan moksifloksasin 400 mg sekali sehari selama 7 hari apabila dicurigai atau terbukti resisten makrolida.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengulang azitromisin dosis lebih tinggi tidak efektif apabila M. genitalium telah memiliki mutasi titik pada gen 23S rRNA yang memberikan resistensi tingkat tinggi terhadap seluruh golongan makrolida.",
+        "B": "BENAR. Uretritis non-gonore persisten setelah pemberian doksisiklin dan azitromisin sangat mengarah pada Mycoplasma genitalium resisten makrolida (mutasi 23S rRNA); tata laksana lini kedua berbasis resistensi adalah doksisiklin 100 mg 2x1 selama 7 hari diikuti moksifloksasin 400 mg 1x1 selama 7 hari.",
+        "C": "SALAH. Pemberian seftriakson tidak akan mengeradikasi Mycoplasma genitalium karena bakteri ini secara intrinsik tidak memiliki dinding sel peptidoglikan sehingga kebal terhadap seluruh antibiotik beta-laktam.",
+        "D": "SALAH. Pengulangan doksisiklin jangka panjang tanpa terapi lanjutan fluorokuinolon hanya memiliki angka kesembuhan sekitar 30-40% pada infeksi M. genitalium sehingga tidak direkomendasikan sebagai monoterapi.",
+        "E": "SALAH. Sefiksim maupun ofloksasin tidak efektif mengatasi Mycoplasma genitalium resisten makrolida dan memiliki tingkat kegagalan klinis tinggi dibandingkan moksifloksasin."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Kulit Kelamin",
+      "pertanyaan": "Seorang laki-laki usia 39 tahun datang ke puskesmas dengan keluhan luka di daerah leher dialami sejak 5 bulan terakhir. Awalnya muncul benjolan yang tidak nyeri, kemudian membesar, melunak dan pecah. Benjolan mudah digerakkan, lunak pada perabaan, terjadi supurasi dan mengeluarkan cairan, serta terdapat jembatan jaringan dan ulkus livid. Pasien memiliki riwayat batuk kering lama sejak 1 tahun lalu namun tidak konsumsi obat. Apakah yang termasuk kriteria penyembuhan penyakit pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diameter KGB < 5 cm dan teraba kenyal",
+        "B": "Diameter KGB < 3 cm dan teraba keras",
+        "C": "Diameter KGB < 2 cm dan teraba kenyal",
+        "D": "Diameter KGB < 0,5 cm dan teraba kenyal",
+        "E": "Diameter KGB < 1 cm dan teraba keras"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Definisi\n• Infeksi mikobakterium (M. Tuberculosis atau M. Bovis atau M. Atypic) pada kulit akibat penjalaran\nlangsung organ di bawah kulit yang telah terkena tuberkulosis, tersering berasal dari KGB, tulang\natau sendi.\n• Kelenjar getah bening : ketiak, leher\nGejala Klinis\n• Pembesaran kelenjar getah bening tanpa tanda radang\n• Terbentuk abses → pecah → fistel → ulkus\n• Efloresensi : pembesaran kelenjar getah bening tanpa radang akut kecuali tumor dengan\nkonsistensi bermacam-macam, periadenitis, abses dan fistel multipel, ulkus-ulkus khas, sikatriks-\nsikatriks yang memanjang dan tidak teratur serta jembatan kulit.\n3ASkrofuloderma\n\nSkrofuloderma\nTatalaksana\n• Tahap intensif (2 bulan), RHZE dosis sama dengan TB paru\n• Tahap lanjutan (4 bulan), RH dosis sama dengan TB paru\n• Topikal : ulkus → kompres dengan larutan antiseptic (povidone iodine 1%)\nKriteria Penyembuhan\n• Fistel dan ulkus menutup\n• Kelenjar getah bening mengecil, berdiameter kurang dari 1 cm dan konsistensi keras\n• Sikatriks eritematosa menjadi tidak merah lagi\n• Laju endap darah menurun\n3A\nTatalaksana: OAT + Tatalaksana Topikal",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Jawaban tidak tepat",
+        "B": "SALAH. Jawaban tidak tepat",
+        "C": "SALAH. Jawaban tidak tepat",
+        "D": "SALAH. Jawaban tidak tepat 90",
+        "E": "BENAR. Diameter KGB < 1 cm dan teraba keras merupakan jawaban yang paling tepat."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Wanita usia 70 tahun datang dengan keluhan muncul bintil-bintil berisi cairan di pinggang sebelah kanan sejak 3 hari yang lalu, pasien mengeluh terasa nyeri dan seperti terbakar pada pinggang sebelah kanannya. Pada pemeriksaan fisik didapatkan ttv dbn. Status lokalis didapatkan vesikel bergerombol sesuai dermatom thorakal 10. Apakah terapi yang dapat diberikan pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acyclovir 5x800mg selama 7 hari",
+        "B": "Acyclovir 3x400mg selama 5 hari",
+        "C": "Acyclovir 5x800mg selama 5 hari",
+        "D": "Acyclovir 5x200mg selama 7 hari",
+        "E": "Acyclovir 3x400mg selama 7 hari SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Herpes zoster\n\n● Reaktivasi infeksi varicella zoster virus (VZV) yang dorman pada ganglion sensorik\n● Umumnya menyerang dewasa dan lansia atau pasien imunodefisiensi\n● Patogenesis : infeksi primer → varicella → virus menetap seumur hidup pada \nganglion sensorik → reaktivasi (umumnya pada keadaan imunosupresi) → herpes \nzoster\n● Predileksi tersering : ganglion T1-L2, N. Trigeminal cabang oftalmik (N V1)\n● Karakteristik khas : lesi UNILATERAL dan mengikuti DERMATOM\nPENDAHULUAN DIAGNOSIS KERJA:Herpes zoster\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Anamnesis\n○ Gejala prodromal sistemik : demam, malaise\n○ Gejala prodromal lokal berupa nyeri/panas/gatal di tempat lesi (sebelum lesi \nmuncul) → kulit kemerahan → vesikel berkelompok → pecah\n● PF\n○ Eflorensi kulit : vesikel berkelompok dengan dasar eritema terletak unilateral \nsepanjang distribusi dermatom saraf spinal atau kranial, dapat mengenai lebih \ndari 1 dermatom secara bersamaan, jarang bilateral\nMANIFESTASI DIAGNOSIS KERJA:Herpes zoster\nIlmu Penyakit",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Vesikel bergerombol unilateral sesuai dermatom torakal 10 yang disertai nyeri terbakar pada pasien lansia merupakan herpes zoster, dengan terapi antivirus standar berupa asiklovir oral 5x800 mg/hari selama 7 hari.",
+        "B": "SALAH. Dosis asiklovir 3x400 mg selama 5 hari merupakan rejimen untuk herpes simpleks rekuren sehingga tidak adekuat untuk mengatasi infeksi VZV.",
+        "C": "SALAH. Durasi pemberian 5 hari terlalu singkat untuk herpes zoster karena durasi standar asiklovir adalah 7 hari.",
+        "D": "SALAH. Dosis 5x200 mg selama 7 hari merupakan rejimen untuk herpes simpleks episode primer dan terlalu rendah untuk replikasi Varicella Zoster Virus.",
+        "E": "SALAH. Rejimen asiklovir 3x400 mg/hari diperuntukkan bagi infeksi herpes simpleks, bukan dosis adekuat untuk herpes zoster."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak 6 tahun datang dengan keluhan muncul plenting-plenting diseluruh tubuhnya terutama didada dan punggungnya. Sebelumnya pasien mengeluh batuk, pilek, dan disertai demam. Pada pemeriksaan fisik ditemukan BP 90/60, HR 111x, RR23x, Tax 38, BB20kg. status lokalis kulit ditemukan lesi polimorfik yang tersebar generalisata. Apakah terapi yang tepat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acyclovir 4x400mg selama 5 hari",
+        "B": "Acyclovir 3x400mg selama 7 hari",
+        "C": "Acyclovir 5x400mg selama 7 hari SOAL",
+        "D": "Acyclovir 4x400mg selama 15 hari",
+        "E": "Acyclovir 4x400mg selama 7 hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Varicella\n\n● Varicella : Infeksi primer dari Varicella Zoster Virus (VZV)\n● Reaktivasi virus akan menimbulkan penyakit herpes zoster\n● Nama lain : cacar air, chicken pox\n● Penularan melalui udara (air-borne) dan kontak langsung\n● Faktor risiko : anak-anak, riw. Kontak dengan penderita varicella, imunodefisiensi\n● Individu paling infeksius 5 hari sebelum ruam kulit muncul hingga 5 hari setelah \nruam kulit hilang\nPENDAHULUAN DIAGNOSIS KERJA:Varicella\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis :\n○ Gejala prodromal : demam, malaise, nyeri kepala (2-3 hari)\n○ Disusul munculnya lesi kulit yang gatal (papul eritem yang berkembang cepat \nmenjadi vesikel, vesikel keruh, kemudian pecah meninggalkan daerah erosi).\n● PF\n○ Lesi polimorfik (papul eritema, vesikel “teardrop” dikelilingi tepi eritema, \nvesikel keruh → pecah, erosi, krusta)\n○ Penyebaran lesi secara sentrifugal \n○ Lesi juga dapat timbul di mukosa berupa ulkus dangkal 2-3 mm\nMANIFESTASI DIAGNOSIS KERJA:Varicella \nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, Andre",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Durasi terapi selama 5 hari lebih singkat daripada rejimen standar asiklovir oral 7 hari pada tatalaksana varisela.",
+        "B": "SALAH. Frekuensi pemberian 3 kali sehari belum mencukupi karena asiklovir oral untuk varisela anak diberikan 4 kali sehari dengan dosis 20 mg/kgBB/kali.",
+        "C": "SALAH. Frekuensi pemberian 5 kali sehari (dengan dosis 800 mg) ditujukan untuk varisela dewasa atau herpes zoster, sedangkan dosis anak adalah 4 kali sehari.",
+        "D": "SALAH. Durasi 15 hari terlalu lama dan tidak diperlukan untuk kasus varisela akut tanpa komplikasi pada anak imunokompeten.",
+        "E": "BENAR. Pasien mengalami varisela (lesi polimorfik dominan di dada dan punggung) dengan berat badan 20 kg sehingga dosis asiklovir anak adalah 20 mg/kgBB/kali (400 mg) diberikan 4 kali sehari selama 7 hari."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Sebuah uji klinis acak tersamar ganda mengevaluasi efektivitas asiklovir oral dosis tinggi dibandingkan plasebo dalam mempercepat resolusi lengkap lesi pitiriasis rosea pada hari ke-14 bagi pasien dengan onset lesi kurang dari 7 hari. Dari 100 pasien kelompok asiklovir, 70 pasien mencapai resolusi lengkap pada hari ke-14, sedangkan pada 100 pasien kelompok plasebo tercatat 45 pasien mencapai resolusi lengkap (p = 0,0004). Berapakah nilai Absolute Risk Reduction (ARR) / peningkatan manfaat absolut dan Number Needed to Treat (NNT) dari terapi ini, serta bagaimana interpretasi klinisnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ARR 35,7% dan NNT 3; asiklovir wajib diberikan pada semua pasien pitiriasis rosea tanpa memandang durasi onset lesi",
+        "B": "ARR 25% dan NNT 25; diperlukan 25 pasien yang diobati untuk mendapatkan 1 resolusi tambahan dalam 14 hari",
+        "C": "ARR 25% dan NNT 4; 4 pasien perlu diterapi asiklovir sejak fase awal untuk menghasilkan 1 tambahan resolusi komplit pada hari ke-14, namun penggunaannya tetap selektif karena penyakit ini bersifat swasirna",
+        "D": "ARR 15% dan NNT 7; manfaat hanya terlihat pada pasien yang sudah mengalami lesi lebih dari 4 minggu",
+        "E": "ARR 55,5% dan NNT 2; menunjukkan mekanisme antiviral langsung terhadap poxvirus penyebab pitiriasis rosea"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dalam mengevaluasi uji klinis terapi dermatologi, perhitungan Absolute Risk Reduction (ARR) atau Absolute Benefit Increase diperoleh dari selisih langsung proporsi luaran antara kelompok intervensi dan kontrol (70% - 45% = 25% atau 0,25). Nilai Number Needed to Treat (NNT) merupakan kebalikan dari ARR (1 / 0,25 = 4), yang bermakna kita perlu mengobati 4 pasien pitiriasis rosea fase awal (<7 hari) dengan asiklovir dosis tinggi untuk memperoleh 1 pasien tambahan yang mengalami resolusi lengkap pada hari ke-14 dibandingkan plasebo. Meskipun NNT = 4 tergolong cukup kuat secara statistik, interpretasi klinis harus mempertimbangkan bahwa pitiriasis rosea adalah penyakit swasirna tanpa sekuele jangka panjang pada sebagian besar pasien sehat. Oleh karena itu, pemberian asiklovir oral dosis tinggi diprioritaskan secara selektif bagi pasien yang datang pada minggu pertama dengan lesi luas, gejala prodromal atau pruritus berat, bukan sebagai kewajiban rutin untuk semua kasus ringan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 35,7% merupakan selisih relatif (atau perhitungan rasio keliru), bukan Absolute Risk Reduction (70% - 45% = 25%), dan pemberian asiklovir tidak wajib pada seluruh kasus pitiriasis rosea tanpa mempertimbangkan durasi onset maupun keparahan.",
+        "B": "SALAH. Meskipun ARR dihitung benar sebesar 25%, nilai NNT dihitung sebagai 1/ARR = 1/0,25 = 4, bukan 25.",
+        "C": "BENAR. Selisih tingkat resolusi absolut (ARR/ABI) antara kelompok asiklovir (70%) dan plasebo (45%) adalah 25% (0,25), sehingga Number Needed to Treat (NNT) adalah 1/0,25 = 4; karena pitiriasis rosea bersifat swasirna, terapi ini digunakan secara selektif pada kasus awal yang berat atau sangat simtomatik.",
+        "D": "SALAH. Nilai ARR dari 70% dikurangi 45% adalah 25%, bukan 15%, sehingga NNT-nya adalah 4, bukan 7; studi menunjukkan asiklovir paling bermanfaat pada fase sangat awal (<7 hari).",
+        "E": "SALAH. Nilai ARR sebesar 55,5% merupakan hasil perhitungan Relative Benefit Increase ((70-45)/45), bukan selisih risiko absolut; selain itu pitiriasis rosea berkaitan dengan HHV-6/7 (herpesvirus), bukan poxvirus."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki usia 17 tahun datang ke dokter dengan keluhan terdapat sisik putih keabuan di kulit kepala sejak sekitar 1 bulan yang lalu, disertai gatal, rambut rapuh dan mudah patah. Pada pemeriksaan dermatologis di dapatkan lesi eritema minimal, skuama halus (+), putih keabuan, xerosis area vertex (+). Apakah tatalaksana yang dapat diberikan pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ketokonazol tablet 200 mg/hari",
+        "B": "Griseofulvin tablet 500 mg/hari",
+        "C": "Krim mikonazol 2%",
+        "D": "Krim nistatin",
+        "E": "Krim ketokonazol 2% SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Grey patch ring worm\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Kelainan kulit dan rambut kepala yang diebabkan oleh dermatofita\n● Kelainan dapat berupa lesi bersisik, kemerahan, alopesia atau yang lebih berat \n(kerion)\n● Jenis-jenis :\n○ Grey patch ringworm\n○ Kerion\n○ Black dot ringworm\n○ Tinea favosa\nDEFINISI DIAGNOSIS KERJA:Tinea kapitis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Sering pada anak-anak\n● Etiologi : Microsporum\n● Efloresensi : papul",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ketokonazol oral tidak direkomendasikan sebagai lini pertama tinea kapitis karena efektivitasnya lebih rendah dan memiliki risiko hepatotoksisitas.",
+        "B": "BENAR. Tinea kapitis tipe grey patch ringworm melibatkan infeksi hingga ke folikel rambut sehingga memerlukan antijamur sistemik, dengan griseofulvin oral 500 mg/hari sebagai terapi lini pertama.",
+        "C": "SALAH. Krim mikonazol 2% hanya bersifat topikal sehingga tidak mampu menembus batang dan folikel rambut secara adekuat untuk mengeradikasi tinea kapitis.",
+        "D": "SALAH. Nistatin topikal hanya efektif terhadap spesies Candida dan tidak aktif terhadap jamur dermatofita penyebab tinea kapitis.",
+        "E": "SALAH. Krim ketokonazol 2% tidak dapat menjangkau infeksi di dalam folikel rambut sehingga tidak efektif sebagai terapi tunggal tinea kapitis."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang remaja perempuan berusia 17 tahun datang dengan keluhan ruam kemerahan yang menyebar cepat di seluruh batang tubuh dan ekstremitas proksimal sejak 5 hari. Dua minggu sebelumnya pasien mengalami nyeri tenggorokan disertai demam yang sembuh sendiri tanpa pengobatan antibiotik. Pada pemeriksaan ditemukan ratusan papul dan plak eritematosa berbatas tegas berukuran 0,3-1 cm menyerupai tetesan air dengan skuama halus di bagian tengah, disertai peningkatan titer ASTO sebesar 620 IU/mL. Mekanisme imunologis pencetus serta tata laksana awal yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipersensitivitas tipe III akibat kompleks imun streptokokus; terapi dengan prednison oral 1 mg/kg/hari selama 2 minggu",
+        "B": "Aktivasi sel B poliklonal langsung oleh lipopolisakarida bakteri; terapi dengan salep kalsipotriol dosis tinggi di seluruh tubuh",
+        "C": "Aktivasi sel T CD4+ secara masif melalui ikatan superantigen streptokokus pada segmen V-beta TCR dan molekul MHC kelas II di luar alur peptida; terapi dengan fototerapi narrowband UVB",
+        "D": "Degranulasi sel mast dimediasi IgE terhadap eksotoksin pirogenik; terapi dengan antihistamin generasi kedua dan steroid poten",
+        "E": "Sitotoksisitas sel NK terhadap melanosit epidermal akibat mimikri molekuler; terapi dengan antibiotik amoksisilin jangka panjang"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Psoriasis gutata sering muncul secara akut pada anak dan dewasa muda 1-3 minggu setelah faringitis Streptococcus pyogenes (grup A), ditandai papul-plak eritematosa kecil berbentuk tetesan air (0,3-1 cm) dengan skuama halus yang tersebar sentripetal. Secara imunopatogenesis, eksotoksin pirogenik streptokokus bertindak sebagai superantigen yang menghubungkan molekul MHC kelas II sel penyaji antigen dengan domain V-beta reseptor sel T (TCR) tanpa perlu pemrosesan peptida spesifik, menghasilkan aktivasi poliklonal sel T (sekaligus memicu mimikri molekuler dengan keratin 17) dan lonjakan sitokin IL-17/IL-23/IFN-gamma. Pada lesi yang tersebar luas, fototerapi narrowband UVB (NB-UVB) merupakan tata laksana pilihan lini pertama yang efektif menginduksi apoptosis sel T kulit dan mempercepat resolusi lesi. Kortikosteroid sistemik harus dihindari guna mencegah efek rebound, sedangkan antibiotik hanya diberikan bila masih terdapat infeksi aktif atau karier faring yang terkonfirmasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Psoriasis gutata bukan reaksi kompleks imun tipe III, dan pemberian prednison oral sistemik dikontraindikasikan karena berisiko menyebabkan rebound berat atau transformasi menjadi psoriasis pustulosa generalisata.",
+        "B": "SALAH. Streptokokus grup A merupakan bakteri Gram-positif yang tidak memiliki lipopolisakarida (LPS), dan penggunaan salep kalsipotriol dosis tinggi di seluruh tubuh berisiko memicu hiperkalsemia serta iritasi luas.",
+        "C": "BENAR. Eksotoksin pirogenik Streptococcus pyogenes bertindak sebagai superantigen yang mengikat segmen V-beta reseptor sel T dan molekul MHC kelas II di luar alur antigen konvensional sehingga memicu aktivasi sel T masif; fototerapi NB-UVB merupakan terapi lini pertama yang efektif untuk lesi luas.",
+        "D": "SALAH. Psoriasis gutata tidak dimediasi oleh degranulasi sel mast berbasis IgE, sehingga antihistamin tidak mengatasi patogenesis utama lesi maupun hiperproliferasi epidermal.",
+        "E": "SALAH. Kerusakan pada psoriasis disebabkan oleh hiperproliferasi keratinosit yang dipicu sitokin Th1/Th17, bukan sitotoksisitas terhadap melanosit; antibiotik jangka panjang tidak terbukti efektif menghilangkan erupsi kulit setelah kaskade imun berjalan."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 55 tahun dengan riwayat sirosis hepatis et causa hepatitis B kronis datang ke IGD dengan nyeri betis kiri yang sangat hebat, demam tinggi, dan syok (TD 85/50 mmHg, nadi 118x/menit) yang memburuk pesat dalam 10 jam. Sehari sebelumnya betis pasien tergores cangkang tiram saat membersihkan hasil laut mentah di tambak air payau. Pada betis tampak plak eritematosa keunguan yang meluas cepat disertai bula hemoragik multipel. Selain resusitasi cairan dan konsultasi bedah cito, kombinasi antibiotik intravena manakah yang paling tepat segera diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seftazidim atau seftriakson ditambah doksisiklin intravena.",
+        "B": "Vankomisin monoterapi dosis muatan 25-30 mg/kgBB intravena.",
+        "C": "Ampisilin-sulbaktam ditambah gentamisin intravena.",
+        "D": "Sefazolin ditambah metronidazol intravena.",
+        "E": "Benzatin penisilin G intramuskular ditambah kloksasilin intravena."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Paparan luka terhadap air payau/laut atau produk laut mentah (terutama tiram) pada penderita sirosis hepatis, kelebihan zat besi, atau imunokompromais merupakan skenario klasik infeksi Vibrio vulnificus. Bakteri batang Gram-negatif halofilik ini mengalami proliferasi eksponensial akibat gangguan klirens retikuloendotelial hepar dan peningkatan kadar besi bebas serum, memicu selulitis berat yang progresif dalam hitungan jam menuju bula hemoragik, fasciitis nekrotikans, serta syok septik. Angka mortalitasnya melampaui 50% apabila antibiotik spesifik dan evaluasi debridemen bedah terlambat diberikan. Regimen empiris intravena pilihan pertama adalah kombinasi sefalosporin generasi ketiga (seftazidim atau seftriakson) dengan doksisiklin (atau fluorokuinolon bila doksisiklin tidak tersedia).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Infeksi Vibrio vulnificus pada pasien sirosis pasca-paparan air payau atau tiram mentah menimbulkan selulitis bula hemoragik fulminan yang harus segera diterapi dengan sefalosporin generasi ketiga (seftazidim/seftriakson) ditambah doksisiklin intravena.",
+        "B": "SALAH. Vankomisin hanya aktif terhadap bakteri Gram-positif sehingga tidak bekerja sama sekali terhadap Vibrio vulnificus yang merupakan batang Gram-negatif.",
+        "C": "SALAH. Ampisilin-sulbaktam dan gentamisin tidak merupakan regimen pilihan utama berbasis bukti untuk infeksi sistemik Vibrio vulnificus.",
+        "D": "SALAH. Sefazolin generasi pertama dan metronidazol tidak memiliki cakupan adekuat terhadap Vibrio vulnificus.",
+        "E": "SALAH. Penisilin G dan kloksasilin hanya menargetkan kokus Gram-positif sehingga akan gagal mengatasi syok septik akibat Vibrio vulnificus."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 26 tahun dengan perilaku seksual lelaki berhubungan seks dengan lelaki (LSL) datang untuk skrining rutin IMS tanpa keluhan disuria, duh tubuh uretra, maupun nyeri tenggorokan. Pemeriksaan apus orofaring menggunakan metode Nucleic Acid Amplification Test (NAAT) menunjukkan hasil positif untuk Neisseria gonorrhoeae, sedangkan NAAT urine dan rektal negatif. Pemeriksaan uji kepekaan belum tersedia dan status infeksi Chlamydia trachomatis belum diperiksa. Pasien memiliki berat badan 68 kg dan tidak memiliki riwayat alergi obat. Apa penatalaksanaan serta tindak lanjut yang paling sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan seftriakson 500 mg IM dosis tunggal disertai doksisiklin 100 mg oral 2 kali sehari selama 7 hari serta menjadwalkan test-of-cure dalam 7-14 hari",
+        "B": "Memberikan sefiksim 400 mg oral dosis tunggal karena kepatuhan lebih baik dan eradikasi faringeal setara dengan injeksi seftriakson",
+        "C": "Memberikan azitromisin 1 gram oral dosis tunggal saja dan hanya melakukan kontrol ulang bila muncul duh tubuh uretra",
+        "D": "Memberikan spektinomisin 2 gram IM dosis tunggal karena pasien hanya memiliki hasil positif di faring tanpa gejala disuria",
+        "E": "Memberikan siprofloksasin 500 mg oral dosis tunggal dengan kombinasi metronidazol 2 gram dosis tunggal"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Infeksi Neisseria gonorrhoeae pada faring umumnya asimtomatik namun berperan penting sebagai reservoir penularan dan sumber timbulnya galur resisten antibiotik melalui pertukaran genetik dengan spesies Neisseria komensal. Farmakokinetik antimikroba di mukosa faring jauh lebih menantang dibandingkan uretra atau serviks, sehingga regimen oral seperti sefiksim atau spektinomisin IM memiliki tingkat kegagalan terapi yang tinggi. Terapi pilihan utama adalah seftriakson 500 mg IM dosis tunggal (atau 1 gram bila berat badan >=150 kg) ditambah doksisiklin 100 mg dua kali sehari selama 7 hari apabila koinfeksi klamidia belum disingkirkan, serta wajib menjalani test-of-cure (NAAT atau kultur) 7-14 hari setelah selesai pengobatan khusus untuk lokasi faring.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gonore faringeal sering bersifat asimtomatik dan memiliki penetrasi jaringan serta klirens antibiotik yang lebih buruk dibandingkan lokasi urogenital; kombinasi seftriakson 500 mg IM dosis tunggal dan doksisiklin 100 mg dua kali sehari selama 7 hari (bila klamidia belum disingkirkan) disertai test-of-cure 7-14 hari pasca terapi adalah standar tata laksana yang tepat.",
+        "B": "SALAH. Sefiksim oral memiliki bioavailabilitas dan kadar puncak serum yang kurang memadai untuk mengeradikasi Neisseria gonorrhoeae di mukosa faring, sehingga angka kegagalan terapinya tinggi.",
+        "C": "SALAH. Azitromisin dosis tunggal 1 gram tidak lagi direkomendasikan sebagai monoterapi gonore karena tingginya resistensi dan efektivitas faringeal yang buruk, sementara pengobatan klamidia tidak boleh meniadakan terapi gonore definitif.",
+        "D": "SALAH. Spektinomisin tidak efektif untuk infeksi gonore faringeal karena penetrasi jaringan tonsil dan faring yang sangat rendah.",
+        "E": "SALAH. Siprofloksasin tidak boleh digunakan secara empiris pada gonore di Indonesia maupun secara global akibat prevalensi resistensi kuinolon pada Neisseria gonorrhoeae yang sangat tinggi."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak perempuan berusia 6 tahun dibawa orang tuanya ke poliklinik mata dan kulit dengan keluhan kedua kelopak mata terasa gatal hebat dan berkerak sejak 3 minggu terakhir, yang tidak membaik dengan pemberian tetes mata antibiotik dan antihistamin oral. Pada pemeriksaan dermoskopi dan slit-lamp pada margo palpebra superior ditemukan organisme gepeng pendek berbentuk seperti kepiting yang mencengkeram pangkal bulu mata dengan banyak telur transparan keabu-abuan menempel erat di batang silia. Tidak tampak keterlibatan rambut kepala. Apakah tata laksana klinis dan langkah lanjutan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pengolesan losio permetrin 1% tipis pada pangkal bulu mata selama 10 menit dan pengobatan seluruh teman bermain di sekolah tanpa evaluasi keluarga",
+        "B": "Pengolesan tebal vaselin album (petrolatum murni) pada tepi palpebra 2 kali sehari selama 8–10 hari disertai ekstraksi mekanis kutu/telur dan evaluasi kemungkinan kekerasan seksual anak",
+        "C": "Pencukuran seluruh bulu mata di bawah sedasi ringan dilanjutkan pengolesan losio lindane 1% pada margo palpebra selama 3 hari",
+        "D": "Pemberian salep mata kombinasi kloramfenikol dan deksametason 3 kali sehari selama 14 hari sebagai terapi definitif blefaritis alergika",
+        "E": "Pemberian ivermectin oral dosis tunggal 400 mcg/kgBB tanpa terapi lokal di palpebra karena kutu bulu mata hanya berasal dari penularan handuk biasa"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pthiriasis palpebrarum adalah infestasi Pthirus pubis pada bulu mata yang sering menyerupai blefaritis seboroik atau konjungtivitis alergika apabila tidak diperiksa secara saksama dengan slit-lamp atau lup. Karena pedikulisida topikal konvensional seperti permetrin, malathion, dan lindane bersifat iritatif serta toksik bagi kornea dan konjungtiva, tata laksana lini pertama adalah mengoleskan vaselin album (petrolatum murni tanpa pewangi/medikasi) secara tebal pada tepi palpebra dua kali sehari selama 8–10 hari untuk menutup spirakel respirasi kutu sehingga menyebabkan asfiksia, dilengkapi pengambilan mekanis kutu dan telur menggunakan pinset halus. Pada pasien anak, ditemukannya Pthirus pubis mewajibkan klinisi melakukan anamnesis dan evaluasi menyeluruh secara multidisiplin untuk menyingkirkan kemungkinan kekerasan seksual anak (child sexual abuse), meskipun transmisi tidak langsung melalui fomit atau kontak erat non-seksual tetap dapat terjadi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pengolesan losio permetrin 1% atau malathion 0,5% secara langsung pada kelopak mata berisiko menyebabkan keratokonjungtivitis kimiawi dan toksisitas okular berat.",
+        "B": "BENAR. Pada pthiriasis palpebrarum, terapi pilihan utama yang aman untuk area okular adalah pengolesan vaselin album (petrolatum murni non-medikasi) secara tebal 2 kali sehari selama 8–10 hari untuk menyumbat spirakel kutu hingga mati lemas, disertai ekstraksi mekanis dengan pinset halus; selain itu, temuan kutu pubis pada anak wajib memicu penelusuran sensitif terhadap kemungkinan kekerasan seksual anak (child sexual abuse).",
+        "C": "SALAH. Pencukuran seluruh bulu mata merupakan tindakan traumatis yang tidak diperlukan dan berisiko melukai kornea, serta pemberian lindane di sekitar mata sangat berbahaya.",
+        "D": "SALAH. Terapi kortikosteroid dan antibiotik topikal mata saja tidak akan membunuh Pthirus pubis maupun meluruhkan telur yang melekat erat pada pangkal silia.",
+        "E": "SALAH. Ivermectin oral dosis tunggal memang dapat digunakan pada kasus dewasa tertentu yang resisten, namun pada anak kecil untuk lesi terlokalisasi di silia, oklusi petrolatum tetap lini pertama sekaligus tidak boleh mengabaikan evaluasi perlindungan anak."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Kulit Kelamin - 1",
+      "pertanyaan": "Seorang bayi laki-laki berusia 5 bulan dibawa berobat ke poliklinik RS oleh ibunya dengan keluhan kulit tubuh melepuh sejak 1 minggu yang lalu. Awalnya terdapat lenting berisi cairan pada area lipatan tubuh bayi yang kemudian melepuh dan meluas ke seluruh kulit kecuali sekitar mata dan mulut. Sebelumnya anak sempat alami demam terus menerus. Ibu mengatakan belum pernah memberikan obat atau makanan selain ASI. Pada pemeriksaan dermatologi tampak kulit tampak mengelupas di seluruh tubuh disertai krusta menyerupai sandpaper-like, nikolsky sign (+). Apakah kemungkinan penyebab dari keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibodi IgG terhadap hemidesmosom",
+        "B": "Autoantibodi terhadap desmoglein",
+        "C": "Endotoksin dari Streptococcus",
+        "D": "Reaktivasi Varicella Zoster Virus",
+        "E": "Eksotoksin dari Staphylococcus"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Staphylococcal Scalded Skin Syndrome\nDefinisi Etiologi\n• Penyakit infeksi mengancam nyawa, ditandai dengan terbentuknya bula kendur pada\npermukaan kulit akibat toksin eksfoliatif dari bakteri Staphylococcus aureus.\n• Nama lain : Ritter disease → SSSS pada neonatus\n• Epidemiologi : pada anak usia <6 tahun\nManifestasi Klinis\n• Kulit melipat dengan permukaan seperti kertas tisu / sandpaper-like\n• Terbentuk bula kendur dengan Nikolsky sign (+)\n• Tidak melibatkan mukosa\n• Bula yang pecah akan membentuk krusta warna kemerahan\n• Sad man facies → edema wajah ringan, eritema periorbital, dan\n• krusta radial di perioral\n3B\n\nStaphylococcal Scalded Skin Syndrome\nManifestasi Klinis\n3B\n\nStaphylococcal Scalded Skin Syndrome\nTatalaksana → eradikasi Staphylococcus aureusTatalaksana → eradikasi Staphylococcus aureus\n• Rawat inap 6-7 hari\n• Antibiotik sistemik selama 1 minggu\n• Terapi suportif\n• IVFD untuk pencegahan dehidrasi\n• Emolien pada erosi\n• Analgesik untuk nyeri\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemfigoid bulosa",
+        "B": "SALAH. Pemfigus vulgaris 94",
+        "C": "SALAH. Jawaban tidak tepat",
+        "D": "SALAH. Herpes zoster",
+        "E": "BENAR. Eksotoksin dari Staphylococcus merupakan jawaban yang paling tepat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 32 tahun datang dengan keluhan muncul plenting-plenting di bibir kanan sejak 3 hari yang lalu. Pasien mengeluh plenting tersebut terasa perih dan seperti terbakar. 3 bulan yang lalu pasien juga pernah mengalami hal serupa. Pada pemeriksaan fisik ditemukan vesikel bergerombol di ujung bibir kanan. Apakah terapi yang dapat diberikan pada pasien tsb?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acyclovir 5x800mg selama 5 hari",
+        "B": "Acyclovir 5x200mg selama 7 hari",
+        "C": "Acyclovir 5x200mg selama 10 hari",
+        "D": "Acyclovir 5x200mg selama 5 hari",
+        "E": "Acyclovir 3x400mg selama 7 hari SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Herpes Simpleks Rekuren (tipe 1)\n\n● Infeksi akut yang disebabkan oleh virus herpes simpleks (HSV), tipe 1 maupun tipe 2.\n● HSV tipe 1 memiliki predileksi pada pinggang ke atas, terutama area mulut dan \nhidung, sementara HSV tipe 2 memiliki predileksi pada genital.\n● HSV tipe 1 dapat terjadi mulai usia kanak-kanak, sementara HSV tipe 2 umumnya \nterjadi pada usia reproduksi\n● Penularan terjadi secara kontak kulit langsung\nETIOLOGI DIAGNOSIS KERJA:Herpes Simpleks Rekuren (tipe 1)\nHSV tipe 1 HSV tipe 2\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nInfeksi herpes simpleks terbagi menjadi 3 tahap\n1. Infeksi primer → lebih lama dan lebih berat (+/- 3 minggu), \ndisertai gejala sistemik (demam, malaise)\n2. Laten → tidak ada gejala klinis, tapi HSV inaktif dapat ditemukan \npada ganglion dorsalis\n3. Infeksi rekuren → HSV inaktif menjadi aktif karena suatu pencetus \n(demam, infeksi, stress, dll); gejala klinis lebih ringan (7-10 hari). \nSering ditemukan prodromal lokal berupa panas, gatal, nyeri → \nmenjadi vesikel\nTAHAP INFEKSI DIAGNOSIS KERJA:Herpes Simpleks Rekuren (tipe 1)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis 5x800 mg umumnya digunakan untuk infeksi Varicella-Zoster Virus (herpes zoster/varisela dewasa), sehingga terlalu tinggi untuk herpes simpleks rekuren.",
+        "B": "SALAH. Durasi pemberian 7 hari ditujukan untuk infeksi herpes simpleks episode primer, bukan untuk episode rekuren seperti pada kasus ini.",
+        "C": "SALAH. Durasi 7–10 hari merupakan rejimen untuk herpes simpleks episode pertama/primer agar mencegah komplikasi, bukan episode rekuren.",
+        "D": "BENAR. Pasien mengalami herpes simpleks tipe 1 rekuren (vesikel bergerombol di bibir disertai riwayat berulang) yang diterapi dengan asiklovir oral 5x200 mg/hari selama 5 hari.",
+        "E": "SALAH. Dosis alternatif asiklovir 3x400 mg/hari untuk herpes simpleks rekuren diberikan selama 5 hari, bukan 7 hari yang merupakan durasi episode primer."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny P. berusia 30 tahun datang ke dokter kulit untuk ruam putih di kukunya. Pasien melaporkan bahwa dia memiliki riwayat tinea pedis dan tinea manum dan berpikir bahwa ini mungkin berhubungan. Pada pemeriksaan fisik, jari kirinya yang keempat dan kelima memiliki perubahan warna kuku yang tipis, putih, dan seperti bubuk. Apakah terapi yang diberikan untuk pasien ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tablet Griseovulfin 500 mg/hari selama 4 minggu",
+        "B": "Tablet Ketoconazol 150 mg/hari selama 3 minggu",
+        "C": "Selenium Sulfida sampoo sampai lesi hilang",
+        "D": "Tablet terbinafine 250 mg /hari selama 12 minggu",
+        "E": "Tablet albendazole 400 mg selama 3 hari SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea unguium\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Moccasin foot\n○ Predileksi : pada seluruh kaki\n○ Efloresensi : Kulit menebal, bersisik, tepi lesi \ntampak eritema, papul, vesikel\n● Bentuk interdigitalis\n○ Predileksi : paling sering di antara jari 4 dan \n5\n○ Efloresensi : fisura yang dilingkari sisik halus\nMANIFESTASI DIAGNOSIS KERJA:Tinea Unguium\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. KOH 20% → sediaan k",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Griseofulvin membutuhkan durasi pengobatan sangat lama (6–12 bulan) untuk tinea unguium dengan angka kesembuhan lebih rendah dibanding terbinafin.",
+        "B": "SALAH. Ketokonazol oral tidak direkomendasikan untuk terapi jangka panjang tinea unguium karena efektivitas yang lebih rendah dan risiko hepatotoksisitas berat.",
+        "C": "SALAH. Sampo selenium sulfida hanya bekerja secara topikal untuk pitiriasis versikolor atau ketombe dan tidak dapat menembus lempeng kuku.",
+        "D": "BENAR. Terbinafin tablet 250 mg/hari selama 12 minggu (atau 6 minggu untuk kuku tangan) merupakan terapi sistemik lini pertama tinea unguium karena penetrasi ke kuku yang baik dan tingkat kesembuhan tertinggi.",
+        "E": "SALAH. Albendazol merupakan obat antihelmintik untuk infeksi cacing dan tidak memiliki efek antijamur terhadap dermatofita penyebab tinea unguium."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun dengan epilepsi dan gout datang dengan makula targetoid atipikal yang nyeri, bula dengan tanda Nikolsky positif, krusta hemoragik pada bibir, serta konjungtivitis bilateral dengan pelepasan epidermis 18% LPB (SJS/TEN overlap). Riwayat pengobatan pasien meliputi: amlodipin 5 mg/hari sejak 3 tahun lalu, metformin 2x500 mg sejak 2 tahun lalu, lamotrigin 50 mg/hari yang baru dimulai 16 hari lalu dengan titrasi cepat, parasetamol 500 mg yang diminum 12 jam setelah timbul demam dan nyeri tenggorokan (2 hari sebelum ruam), serta amoksisilin-klavulanat yang diresepkan 1 hari sebelum muncul bula untuk dugaan faringitis. Berdasarkan algoritma ALDEN, agen penyebab paling mungkin beserta mekanisme efektor utamanya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parasetamol sebagai pemicu utama; dimediasi degranulasi sel mast berbasis IgE (hipersensitivitas tipe I) dan pelepasan histamin masif",
+        "B": "Amlodipin sebagai pemicu utama; dimediasi deposisi kompleks imun sirkulasi (hipersensitivitas tipe III) pada mikrovaskulatur dermis papiler",
+        "C": "Lamotrigin sebagai pemicu utama; dimediasi sel T sitotoksik CD8+ melalui pelepasan granulisin, perforin/granzim B, dan ligan Fas-FasL",
+        "D": "Metformin sebagai pemicu utama; dimediasi aktivasi jalur komplemen alternatif akibat ikatan langsung terhadap desmoglein-1 keratinosit",
+        "E": "Amoksisilin-klavulanat sebagai pemicu utama; dimediasi pembentukan autoantibodi IgG terhadap kolagen XVII pada lamina lusida"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penentuan obat penyebab pada SJS/TEN menggunakan algoritma ALDEN sangat memperhatikan jendela latensi (index day dikurangi tanggal mulai obat antara 4 hingga 28 hari untuk paparan pertama) serta menyingkirkan obat yang diminum setelah onset gejala prodromal (demam, nyeri tenggorokan, fotofobia) guna menghindari bias protopatik. Lamotrigin merupakan salah satu agen berisiko tinggi (notorious drug), terutama bila dosisnya dititrasi terlalu cepat, dan waktu mulainya 16 hari sebelum erupsi berada tepat di puncak jendela risiko SJS/TEN. Secara imunopatogenesis, SJS/TEN adalah reaksi hipersensitivitas tipe IVc yang dimediasi sel T sitotoksik CD8+ (dan sel NK) yang memicu kematian keratinosit masif terutama melalui sekresi sitotoksik granulisin, didukung jalur perforin/granzim B dan interaksi Fas-FasL.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Parasetamol dan amoksisilin-klavulanat dikonsumsi setelah gejala prodromal (demam dan nyeri tenggorokan) muncul, yang merupakan bias protopatik (obat diberikan untuk mengobati gejala awal SJS/TEN itu sendiri); mekanisme SJS/TEN juga bukan reaksi tipe I yang dimediasi IgE.",
+        "B": "SALAH. Amlodipin yang telah dikonsumsi rutin selama 3 tahun melampaui jendela latensi sensitif SJS/TEN (biasanya 4-28 hari sejak paparan awal), dan SJS/TEN tidak dimediasi oleh kompleks imun tipe III.",
+        "C": "BENAR. Berdasarkan skor ALDEN, lamotrigin memiliki masa latensi tipikal (16 hari, rentang 4-28 hari) dan risiko tinggi (terutama dengan titrasi cepat), dengan efektor utama apoptosis keratinosit yang dimediasi sel T sitotoksik CD8+ spesifik-obat melalui sekresi granulisin, perforin/granzim B, dan jalur Fas-FasL.",
+        "D": "SALAH. Metformin sudah digunakan bertahun-tahun tanpa kaitan kausalitas kuat dengan SJS/TEN, dan patogenesis SJS/TEN bukanlah aktivasi jalur alternatif komplemen oleh anti-Dsg1.",
+        "E": "SALAH. Pemberian amoksisilin-klavulanat hanya 1 hari sebelum lepuh muncul terlalu singkat untuk fase sensitisasi dan ekspansi klonal primer pada pasien tanpa riwayat paparan SJS sebelumnya, serta merupakan contoh klasik bias protopatik."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun dengan HIV tidak terkontrol (kadar CD4 terakhir 42 sel/µL dan tidak mengonsumsi ART) dibawa ke IGD karena sesak napas progresif, batuk kering, dan demam tinggi sejak 2 hari lalu. Lima hari sebelumnya muncul nyeri dan vesikel berkelompok pada regio inguinal hingga paha anterior kanan (dermatom L1–L2). Pada pemeriksaan fisis didapatkan takipnea (frekuensi napas 28 kali/menit), SpO₂ 90% udara ruang, serta lebih dari 35 lesi vesikel diskret di atas dasar eritematosa yang tersebar luas di wajah, punggung, dan ekstremitas di luar dermatom L1–L2. Foto toraks menunjukkan infiltrat interstisial retikulonodular difus bilateral. Manakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Valasiklovir oral 3 x 1000 mg/hari selama 7 hari disertai isolasi kontak standar di ruang rawat biasa.",
+        "B": "Famsiklovir oral 3 x 500 mg/hari ditambah prednison 1 mg/kgBB/hari untuk menekan respons inflamasi di parenkim paru.",
+        "C": "Asiklovir salep topikal 5% lima kali sehari pada seluruh lesi kulit disertai seftriakson intravena empiris sebagai terapi pneumonitis.",
+        "D": "Pemberian vaksin zoster rekombinan dosis tunggal segera untuk merangsang imunitas seluler sitotoksik terhadap virus.",
+        "E": "Asiklovir intravena 10 mg/kgBB setiap 8 jam selama 7–10 hari disertai tindakan isolasi airborne dan isolasi kontak ketat."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Herpes zoster diseminata secara klinis didefinisikan sebagai munculnya lebih dari 20 vesikel di luar dermatom primer atau dermatom yang berdekatan, yang terjadi hampir eksklusif pada individu imunokompromais berat (seperti HIV dengan CD4 <200 sel/µL, keganasan hematologi, atau penerima transplantasi). Penyebaran hematogen VZV pada kondisi ini berpotensi menimbulkan keterlibatan viseral fatal berupa pneumonitis varisela, hepatitis, atau ensefalitis. Tatalaksana wajib pada herpes zoster diseminata dan/atau keterlibatan viseral adalah rawat inap dengan pemberian asiklovir intravena 10 mg/kgBB setiap 8 jam selama 7–10 hari hingga lesi membaik dan tidak muncul lesi baru. Karena potensi penularan VZV secara aerosol pada fase diseminata, pasien harus ditempatkan dalam isolasi airborne dan kontak hingga seluruh vesikel mengering menjadi krusta.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Valasiklovir oral dan isolasi kontak saja tidak memadai untuk pasien imunokompromais berat dengan herpes zoster diseminata disertai komplikasi viseral berupa pneumonitis.",
+        "B": "SALAH. Famsiklovir oral tidak mencapai kadar terapeutik sistemik secepat asiklovir intravena pada infeksi viseral VZV, sementara kortikosteroid sistemik berisiko memperburuk replikasi virus dan penyebaran diseminata pada penderita HIV lanjut.",
+        "C": "SALAH. Asiklovir topikal memiliki absorpsi sistemik yang sangat rendah dan tidak memiliki peran pada herpes zoster diseminata, sedangkan seftriakson tidak mengatasi etiologi viral pada pneumonitis VZV.",
+        "D": "SALAH. Vaksin zoster rekombinan bersifat preventif dan tidak berfungsi sebagai terapi infeksi akut maupun penyelamat nyawa pada kasus VZV diseminata dengan pneumonitis.",
+        "E": "BENAR. Pada herpes zoster diseminata (>20 lesi di luar dermatom primer) dengan keterlibatan organ viseral pada pasien imunokompromais berat, terapi standarnya adalah asiklovir intravena 10 mg/kgBB setiap 8 jam disertai isolasi airborne dan kontak."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang pria berusia 50 tahun dengan infeksi P. falciparum (parasitemia 6%) datang ke IGD dengan tekanan darah 72/44 mmHg, nadi 128 kali/menit lemah, ekstremitas dingin dan lembap, pengisian kapiler 4 detik, pH arteri 7,18, HCO3- 11 mEq/L, laktat 7,4 mmol/L, dan leukosit 21.500/uL (neutrofil 88%). Setelah pemberian cairan kristaloid terukur awal 500 mL, tekanan darah masih tetap 76/48 mmHg. Bagaimana interpretasi klinis kondisi ini dan pendekatan tata laksana segera yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Syok anafilaksis akibat toksin skizon pecah; berikan epinefrin 0,5 mg IM dan DHP oral segera",
+        "B": "Syok kardiogenik murni akibat miokarditis malaria; berikan dobutamin dosis tinggi tanpa antibiotik empiris",
+        "C": "Malaria serebral fase terminal; berikan manitol 20% dan artesunat IV saja tanpa antibiotik hingga kultur darah teridentifikasi",
+        "D": "Syok hipovolemik murni akibat dehidrasi; lanjutkan resusitasi kristaloid 4 liter dalam 2 jam pertama tanpa vasopresor",
+        "E": "Malaria algid yang sering disertai bakteremia Gram-negatif akibat iskemia splanknik dan translokasi bakteri usus; berikan artesunat IV, antibiotik spektrum luas IV empiris segera (misalnya seftriakson), norepinefrin, serta cairan secara hati-hati"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Malaria algid adalah bentuk malaria falciparum berat yang bermanifestasi sebagai syok sirkulatorik (hipotensi, akral dingin dan lembap, takikardia, serta asidosis metabolik berat) menyerupai syok septik. Patofisiologinya sering diperberat oleh bakteremia sekunder—terutama bakteri Gram-negatif enterik seperti Salmonella non-tifoid atau E. coli—akibat iskemia mukosa saluran cerna dari sekuestrasi mikrovaskular splanknik yang memfasilitasi translokasi bakteri. Karena sulit dibedakan secara klinis dari syok septik murni dan memiliki mortalitas tinggi, pedoman WHO mewajibkan pemberian antibiotik spektrum luas IV empiris segera (seperti seftriakson) bersamaan dengan artesunat IV serta pengambilan kultur darah. Resusitasi cairan harus dilakukan secara hati-hati untuk mencegah edema paru, dengan eskalasi dini vasopresor (norepinefrin) bila hipotensi menetap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gambaran syok dengan asidosis laktat berat, leukositosis netrofilik nyata, dan infeksi P. falciparum berat merupakan sindrom malaria algid, bukan syok anafilaksis, dan tidak boleh hanya diterapi DHP oral.",
+        "B": "SALAH. Menunda atau meniadakan antibiotik spektrum luas empiris pada malaria algid meningkatkan angka kematian secara tajam akibat tingginya ko-insidensi bakteremia Gram-negatif.",
+        "C": "SALAH. Manitol tidak dianjurkan dan menunda antibiotik pada pasien syok refrakter dengan leukositosis 21.500/uL sangat berbahaya.",
+        "D": "SALAH. Pemberian bolus cairan masif 4 L dalam 2 jam pada malaria berat memicu edema paru akut yang mematikan tanpa mengatasi syok distributif-septik akibat endotoksemia.",
+        "E": "BENAR. Malaria algid menyerupai syok septik dan sangat sering disertai koinfeksi bakteremia Gram-negatif dari translokasi usus; tata laksananya meliputi artesunat IV, antibiotik spektrum luas IV empiris segera, vasopresor norepinefrin, dan resusitasi cairan terukur."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 30 tahun G2P1-1Ab0 datang dengan keluhan muncul benjolan dikemaluannya sejak 2 minggu yang lalu. Pasien merasa benjolan tersebut tidak nyeri. Suami pasien seorang supir truk yang jarang pulang ke rumah. Pada pemeriksaan fisik ditemukan papul pendikulated (berbentuk seperti bunga kol). Apakah terapi yang dapat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TCA 80-90%",
+        "B": "Asam salisilat 20-40%",
+        "C": "Tingtura podofilin",
+        "D": "AgNO3 25% SOAL",
+        "E": "TCA 50%"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Kondiloma akuminata\n\n● Definisi : infeksi menular seksual oleh human papilloma virus risiko rendah\n● Epidemologi : dewasa usia reproduktif, laki = perempuan\n● Transmisi : kontak kulit langsung\n● Etiologi : HPV tipe 6 & 11 (paling sering)\n● Pada pasien hamil, perkembangan penyakit lebih cepat\nPENDAHULUAN DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Eflorensi kulit : benjolan/massa bertangkai, warna kemerahan/kehitaman, \npermukaan berjonjot (seperti bunga kol)\n● Predileksi : wanita : daerah vulva, introitus vagina, portio uteri; pria : perineum \ndan sekitar anus, sulkus koronarius, glans penis, muara uretra eksterna, korpus \npenis\nMANIFESTASI DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Veruka vulgaris : vegetasi tidak bertangkai, kering, warna abu-abu atau sama \ndengan warna kulit\n● Kondiloma lata : sifilis stadium II, plak erosif, pewarnaan Gram : banyak \nspirochaeta pallidum\n● Karsinoma sel skuamosa : vegetasi seperti kembang kol, mudah berdarah, berbau\nDD DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Konsentrasi TCA 80–90% bersifat terlalu kaustik sehingga berisiko tinggi menimbulkan iritasi berat hingga ulserasi mukosa dibandingkan konsentrasi 50% pada kasus kehamilan ini.",
+        "B": "SALAH. Asam salisilat topikal tidak digunakan untuk kondiloma akuminata pada mukosa genital karena bersifat sangat iritatif.",
+        "C": "SALAH. Tingtura podofilin bersifat teratogenik dan dapat memicu kematian janin sehingga dikontraindikasikan mutlak pada kehamilan.",
+        "D": "SALAH. Perak nitrat (AgNO3) 25% berfungsi sebagai agen kauterisasi untuk jaringan granulasi atau epistaksis, bukan terapi pilihan standar kondiloma akuminata pada kehamilan.",
+        "E": "BENAR. Papul bertangkai menyerupai bunga kol pada genitalia merupakan kondiloma akuminata (HPV tipe 6 dan 11), dan pada wanita hamil pilihan terapi topikal yang aman karena tidak terabsorpsi sistemik adalah asam trikloroasetat (TCA) 50%."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 47 tahun yang bekerja sebagai akuntan mengeluhkan gatal paroksismal hebat terutama pada malam hari atau saat tekanan pekerjaan meningkat di area tengkuk dan pergelangan kaki kanan sejak 1,5 tahun. Keluhan mereda sementara bila digaruk hingga terasa perih. Pemeriksaan dermatologikus memperlihatkan plak tunggal berbatas tegas berukuran 6x4 cm di regio nuchae dengan likenifikasi tebal, garis kulit sangat menonjol, hiperpigmentasi, dan beberapa ekskoriasi tanpa vesikel. Sebelumnya pasien telah mengoleskan salep mometason furoat 0,1% secara teratur selama 6 minggu tanpa perbaikan bermakna. Langkah eskalasi terapi yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti terapi ke losio hidrokortison 1% dan kompres terbuka rivanol 0,1%",
+        "B": "Memberikan ketokonazol oral 200 mg/hari selama 4 minggu untuk eradikasi kolonisasi jamur",
+        "C": "Aplikasi kortikosteroid topikal potensi sangat tinggi dengan oklusi atau injeksi triamsinolon asetonid intralesi",
+        "D": "Memberikan asiklovir topikal 5% lima kali sehari disertai fototerapi UVB spektrum luas",
+        "E": "Eksisi bedah luas pada plak likenifikasi diikuti cangkok kulit ketebalan parsial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Neurodermatitis sirkumskripta atau liken simpleks kronikus (LSK) dipertahankan oleh siklus gatal-garuk (itch-scratch cycle) yang diperkuat oleh faktor stres psikologis dan hiperplasia saraf kutaneus lokal. Garukan kronik memicu akantosis epidermal dan penebalan stratum korneum yang nyata (likenifikasi), sehingga secara farmakokinetik sangat menghambat penetrasi kortikosteroid topikal biasa. Apabila plak gagal membaik dengan kortikosteroid potensi sedang-tinggi seperti mometason furoat, eskalasi terapi dilakukan dengan meningkatkan potensi ke kelas I (seperti klobetasol propionat 0,05%) menggunakan metode oklusi jangka pendek atau memberikan injeksi kortikosteroid intralesi (triamsinolon asetonid). Intervensi ini harus dibarengi edukasi penghentian garukan, emolien, dan pengelolaan stres atau antihistamin sedatif malam hari untuk mencegah kekambuhan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hidrokortison 1% memiliki potensi terlalu rendah untuk menembus stratum korneum plak likenifikasi yang sangat tebal di tengkuk, dan kompres terbuka ditujukan untuk lesi basah/eksudatif.",
+        "B": "SALAH. Liken simpleks kronikus bukan infeksi dermatofita ataupun ragi, sehingga terapi ketokonazol oral tidak memiliki dasar patofisiologis maupun manfaat terapeutik.",
+        "C": "BENAR. Plak likenifikasi tebal yang gagal dengan steroid potensi tinggi konvensional memerlukan peningkatan penetrasi obat melalui kortikosteroid potensi sangat tinggi (misalnya klobetasol) dengan oklusi atau injeksi triamsinolon asetonid intralesi untuk memutus siklus gatal-garuk.",
+        "D": "SALAH. Asiklovir hanya untuk infeksi virus herpes dan tidak berperan pada neurodermatitis, sementara fototerapi UVB spektrum luas bukan langkah eskalasi pertama untuk plak likenifikasi soliter lokal.",
+        "E": "SALAH. Eksisi bedah luas bukan tata laksana neurodermatitis karena lesi bersifat inflamasi reaktif akibat garukan berulang dan berisiko tinggi kambuh pada tepi luka operasi."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 6 tahun dengan riwayat dermatitis atopik dibawa ibunya karena muncul sekitar 25 bintil padat berbentuk kubah mengilap seperti mutiara berukuran 2–4 mm dengan lekukan kecil di tengahnya pada dada, ketiak, dan lengan atas kanan sejak 2 bulan lalu. Ibu pasien memperhatikan beberapa bintil baru terus bermunculan dalam barisan lurus memanjang pada bekas garukan anak, disertai bercak merah bersisik yang sangat gatal di sekeliling bintil-bintil tersebut. Apakah mekanisme penyebaran lesi linier serta pendekatan tatalaksana terpadu yang paling tepat bagi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penyebaran hematogen Poxvirus ke seluruh dermis yang dipicu oleh penggunaan pelembap berbahan dasar seramid pada kulit atopik.",
+        "B": "Autoinokulasi (fenomena pseudo-Koebner) akibat garukan; tatalaksana meliputi pengendalian dermatitis sekitar dengan emolien/steroid topikal potensi rendah, destruksi lesi terpilih (seperti kuretase atau KOH 10%), dan penghindaran pemakaian handuk bersama.",
+        "C": "Diseminasi sistemik yang harus ditangani dengan kortikosteroid topikal superpoten pada seluruh badan tanpa melakukan terapi lokal terhadap papul.",
+        "D": "Kuretase paksa di bawah anestesi umum secara mendadak tanpa menangani dermatitis sekitar karena penggunaan steroid topikal ringan selalu memicu sepsis viral.",
+        "E": "Reaksi hipersensitivitas tipe IV terhadap vaksinasi masa kanak yang memunculkan plak eksematosa di sekitar lesi viral."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak dengan dermatitis atopik memiliki risiko lebih tinggi mengalami infeksi moluskum kontagiosum yang lebih luas dan persisten akibat defek sawar epidermis serta gangguan imunitas kulit lokal. Sekitar 10% kasus disertai reaksi eksematosa di sekitar papul umbilikasi yang disebut molluscum dermatitis, yang menimbulkan rasa gatal hebat sehingga mendorong anak menggaruk dan menyebarkan virion secara linier ke kulit sehat di sekitarnya melalui mekanisme autoinokulasi (fenomena pseudo-Koebner). Penatalaksanaan yang tepat harus memutus siklus gatal-garuk dengan pemberian emolien rutin dan kortikosteroid topikal potensi rendah jangka pendek hanya pada area dermatitis di sekitar papul (bukan di atas seluruh lesi moluskum tanpa kontrol). Untuk lesi moluskumnya sendiri dapat dipilih kuretase, aplikasi KOH 10% atau kantaridin topikal, maupun observasi aktif pada anak imunokompeten, disertai edukasi ketat tidak berbagi handuk atau spons mandi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Moluskum kontagiosum bereplikasi terbatas pada sel epitel epidermis melalui inokulasi langsung kontak kulit atau autoinokulasi, tidak melalui penyebaran hematogen maupun dipicu oleh pelembap berbahan dasar seramid.",
+        "B": "BENAR. Susunan linier disebabkan oleh autoinokulasi (fenomena pseudo-Koebner) saat anak menggaruk lesi yang gatal; tatalaksana terpadu mencakup pengendalian dermatitis sekitar dengan emolien/steroid topikal potensi rendah, destruksi lesi terpilih, serta edukasi pencegahan penularan.",
+        "C": "SALAH. Pengolesan kortikosteroid topikal poten secara luas tanpa mengendalikan lesi moluskum dan edukasi garukan dapat memperparah proliferasi virus akibat imunosupresi lokal.",
+        "D": "SALAH. Kortikosteroid topikal potensi rendah hanya untuk meredakan eksema sekitar dalam jangka pendek, tidak menyebabkan sepsis viral, dan pengendalian inflamasi justru penting untuk memutus siklus gatal-garuk.",
+        "E": "SALAH. Plak eksematosa di sekitar papul moluskum merupakan reaksi inflamasi eczematous terhadap virus dan garukan (molluscum dermatitis), bukan hipersensitivitas tipe IV terhadap vaksin masa kanak."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 62 tahun dengan penyakit ginjal kronis stadium 5 yang menjalani hemodialisis rutin dirawat karena eritema difus yang sangat nyeri di aksila, inguinal, dan leher yang meluas cepat ke seluruh badan dalam 36 jam. Kulit tampak berkerut dan mudah terkelupas saat digosok ringan (tanda Nikolsky positif), namun mukosa oral, konjungtiva, dan genitalia tetap utuh. Tiga hari sebelumnya pasien mengalami abses kecil di sekitar akses AV-shunt yang pecah spontan, dan pewarnaan Gram dari cairan bula baru di dada tidak menemukan bakteri. Apakah mekanisme patofisiologi utama kondisi ini serta kesalahan tata laksana yang harus dihindari?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Reaksi hipersensitivitas tipe IV terhadap metabolit membran dialisis; hindari pemberian antihistamin sedatif.",
+        "B": "Invasi langsung Streptococcus pyogenes ke stratum korneum; hindari debridemen bula secara steril.",
+        "C": "Akumulasi sistemik eksfoliatin stafilokokus akibat penurunan klirens renal; hindari pemberian kortikosteroid sistemik.",
+        "D": "Defisiensi antibodi antitoksin bawaan akibat uremia; hindari pemberian antibiotik penghambat sintesis protein.",
+        "E": "Infeksi polimikrobial fasia superfisial akibat AV-shunt; hindari resusitasi cairan intravena awal."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Staphylococcal Scalded Skin Syndrome (SSSS) pada orang dewasa jarang terjadi dan hampir selalu berkaitan dengan gangguan fungsi ginjal berat atau kondisi imunokompromais. Eksfoliatin yang dihasilkan oleh Staphylococcus aureus dari fokus infeksi lokal (seperti abses akses AV-shunt) memasuki sirkulasi dan secara normal diekskresikan melalui ginjal; pada penyakit ginjal kronis stadium 5, akumulasi toksin memicu pengelupasan epidermis superfisial yang luas dengan tanda Nikolsky positif dan mukosa utuh. Cairan bula yang baru terbentuk steril karena mekanisme lesi sepenuhnya dimediasi toksin hematogen, bukan invasi bakteri langsung di bula. Pemberian kortikosteroid sistemik karena keliru mendiagnosis kondisi ini sebagai nekrolisis epidermal toksik merupakan kesalahan fatal karena steroid menekan respons imun dan memperburuk morbiditas serta mortalitas infeksi stafilokokus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kondisi ini bukan reaksi hipersensitivitas tipe IV terhadap membran dialisis karena adanya eritroderma nyeri akut, Nikolsky positif, dan fokus infeksi AV-shunt sebelumnya.",
+        "B": "SALAH. SSSS bukan disebabkan oleh invasi langsung S. pyogenes ke stratum korneum melainkan oleh penyebaran hematogen toksin S. aureus, sehingga cairan bula baru bersifat steril.",
+        "C": "BENAR. Pada pasien gagal ginjal kronis, eksfoliatin stafilokokus tidak dapat dibersihkan melalui filtrasi glomerulus sehingga kadarnya menumpuk secara sistemik, dan kortikosteroid dikontraindikasikan karena memperparah infeksi dan menghambat klirens kuman.",
+        "D": "SALAH. Antibiotik penghambat sintesis protein seperti klindamisin justru sangat bermanfaat untuk menekan produksi toksin lebih lanjut pada SSSS.",
+        "E": "SALAH. Resusitasi cairan awal tetap esensial pada pasien SSSS luas akibat hilangnya fungsi sawar kulit, dan fokus lesi berada di epidermis superfisial, bukan fasia profunda."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dengan riwayat dermatitis atopik berat dan asma bronkial dibawa ke IGD karena demam tinggi 39,2°C, malaise, dan nyeri hebat pada wajah sejak 2 hari terakhir. Selama 2 minggu terakhir pasien rutin mengoleskan salep takrolimus 0,03% pada wajah. Pemeriksaan fisik menunjukkan vesikel berkelompok berumbilikasi sentral, pustul, dan erosi punched-out berkrusta hemoragik di regio periorbital, pipi, dan leher disertai limfadenopati servikal nyeri. Pemeriksaan apusan Tzanck dari dasar vesikel memperlihatkan sel datia berinti banyak (multinucleated giant cells). Tata laksana awal yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan sementara takrolimus topikal dan memberikan asiklovir intravena segera",
+        "B": "Menaikkan potensi terapi menjadi salep betametason dipropionat 0,05% dan sefaleksin oral",
+        "C": "Melanjutkan takrolimus topikal sambil menambahkan salep mupirosin 2% tiga kali sehari",
+        "D": "Memberikan deksametason intravena dosis tinggi dan kompres NaCl 0,9% terbuka",
+        "E": "Mengganti terapi topikal dengan krim ketokonazol 2% dan antihistamin sedatif oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami eczema herpeticum (erupsi variseliformis Kaposi), suatu superinfeksi virus herpes simpleks (HSV) yang mengancam jiwa pada pasien dermatitis atopik akibat defek sawar kulit dan supresi imunitas seluler lokal maupun sistemik. Gambaran khasnya berupa erupsi mendadak vesikel berkelompok berumbilikasi sentral yang cepat berubah menjadi erosi punched-out berkrusta hemoragik disertai demam tinggi dan limfadenopati, dengan konfirmasi sel datia berinti banyak pada apusan Tzanck. Penatalaksanaan utama meliputi penghentian sementara imunomodulator atau kortikosteroid topikal di area terinfeksi dan inisiasi segera terapi antivirus sistemik (asiklovir intravena bila terdapat gejala sistemik, anak usia muda, atau keterlibatan periorbital). Keterlambatan terapi antiviral meningkatkan risiko keratitis herpetik, bakteremia sekunder, hingga komplikasi sistemik berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Eczema herpeticum merupakan kegawatdaruratan dermatologi akibat diseminasi HSV pada sawar kulit yang rusak; takrolimus topikal harus dihentikan sementara dan asiklovir sistemik (IV pada kasus berat/demam tinggi) harus segera diberikan.",
+        "B": "SALAH. Kortikosteroid topikal potensi tinggi akan semakin menekan imunitas seluler lokal dan memperparah replikasi virus HSV, sementara sefaleksin hanya menargetkan bakteri dan tidak mengatasi infeksi virus primer.",
+        "C": "SALAH. Melanjutkan penghambat kalsineurin topikal di tengah infeksi virus aktif memperburuk penyebaran lesi, dan mupirosin hanya bersifat antibakteri topikal terhadap Staphylococcus atau Streptococcus.",
+        "D": "SALAH. Kortikosteroid sistemik dosis tinggi dikontraindikasikan pada fase akut infeksi HSV kutaneus diseminata karena risiko penyebaran viseral atau ensefalitis herpetik.",
+        "E": "SALAH. Lesi vesikel berumbilikasi dengan sel datia berinti banyak pada apusan Tzanck merupakan tanda khas infeksi virus herpes, bukan infeksi jamur superfisial yang ditangani dengan ketokonazol."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang pria berusia 50 tahun datang ke rumah sakit dengan keluhan diare berulang selama 2 minggu terakhir. Keluhan ini disertai dengan kelemahan tubuh, kurang nafsu makan, dan penurunan berat badan. Pemeriksaan fisik menunjukkan berat badan 45 kg, tinggi badan 165 cm, tekanan darah 120/80 mmHg, denyut jantung 80 kali per menit, laju pernapasan 20 kali per menit, dan suhu 36,5°C. Tampak bercak putih di lidah yang berdarah saat dibersihkan. Pemeriksaan cepat HIV menunjukkan hasil positif, dengan CD4 sebesar 250 sel/µL, dan TCM menunjukkan MTB positif serta sensitif terhadap Rifampisin. Apa penanganan yang tepat untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian ARV dan OAT secara bersamaan → risiko IRIS",
+        "B": "Menunda pemberian ARV sampai pengobatan TB selesai → memperburuk HIV",
+        "C": "Pemberian OAT dalam 8 minggu pertama setelah memulai ARV → tidak sesuai panduan",
+        "D": "Pemberian ARV dalam 2 minggu pertama setelah memulai OAT",
+        "E": "Pemberian ARV dalam 8 minggu pertama setelah memulai OAT → terlalu lama SKDI 4A Tatalaksana: Pemberian ARV dalam 2 minggu pertama setelah memulai OAT"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Gambaran klinis kandidiasis oral, penurunan berat badan, diare berulang, tes cepat HIV reaktif dengan CD4 250 sel/µL, serta TCM MTB positif sensitif rifampisin memastikan diagnosis koinfeksi TB-HIV. Strategi terapi mengutamakan pengendalian infeksi TB terlebih dahulu dengan OAT kategori 1 guna mengurangi risiko sindrom pulih imun (IRIS). Terapi ARV kemudian diinisiasi dalam 2 minggu pertama setelah OAT dimulai untuk memperbaiki luaran klinis dan mencegah progresivitas HIV.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inisiasi ARV dan OAT secara simultan memicu risiko tinggi reaksi paradoksikal IRIS serta interaksi dan efek samping obat.",
+        "B": "SALAH. Penundaan ARV sampai OAT selesai berisiko memperburuk defisiensi imun dan meningkatkan angka kematian akibat infeksi oportunistik lain.",
+        "C": "SALAH. OAT tidak ditunda hingga setelah ARV karena pengobatan TB aktif harus diberikan lebih dulu sebelum memulai terapi antiretroviral.",
+        "D": "BENAR. Pemberian OAT didahulukan, kemudian ARV dimulai dalam 2 minggu pertama setelah terapi OAT untuk menurunkan mortalitas sekaligus meminimalkan risiko IRIS.",
+        "E": "SALAH. Interval hingga 8 minggu terlalu lama menurut rekomendasi terkini yang menganjurkan inisiasi ARV dalam 2 minggu pertama terapi OAT."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang perempuan usia 43 tahun dibawa ke IGD RS dengan keluhan sesak napas sejak 1 hari yang lalu. Sebelumnya pasien mengalami sakit gigi tapi tidak pergi berobat. Pemeriksaan tanda vital TD 120/80, HR 107, RR 30, T 38C, SpO2 88. Pemeriksaan fisis didapatkan lidah terdorong ke belakang dan terdapat pembengkakan pada leher yang teraba keras. Tata laksana awal yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik IV",
+        "B": "Anti difteri serum",
+        "C": "Eksisi",
+        "D": "Amankan jalan napas",
+        "E": "Aspirasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "INTINYA\nPERHATIKAN LOKASI ABSES DI SOAL UKMPPD\nAbses Leher Dalam\n769\nAbses Peritonsil\n(Quinsy)\nAbses\nRetrofaring\nAbses\nParafaring Abses Submandibula Angina Ludwig\nEtiologi Komplikasi tonsilitis ISPA, limfadenitis retrofaring Penjalaran infeksi Penjalaran infeksi Selulitis ec. Penjalaran infeksi (terutama infeksi gigi)\nGejala dan Tanda\nOdinofagia, regurgitasi,\nfoetor ex ore, hot\npotato voice\nhipersalivasi, trismus\nDemam, nyeri\ntenggorokan,\nodinofagi, nyeri leher,\nsesak napas,\nmengences\nTrismus\nBengkak angulus\nmandibula Pergeseran\ndinding faring ke arah\nmedial\nTrismus, pembengkakan\nbawah\nmandibula/bawah\nlidah unilateral, fluktuasi\n(+)\nNyeri, dasar mulut\nmembengkak\nmendorong lidah ke\nbelakang\nPemeriksaan\nFisik\nPalatum mole edema,\nuvula terdorong,\ndetritus (+)\nDinding belakang\nfaring ada benjolan\nyang bersifat unilateral\nRontgen Rontgen Keras seperti papan\nTatalaksana\nAntibiotik, obat kumur,\npungsi, insisi,\ntonsilektomi\nAntibiotik parenteral\ndosis tinggi, insisi abses\nAntibiotik parenteral\ndosis tinggi, insisi abses\nAntibiotik parenteral\ndosis tinggi, insisi abses\nAntibiotik parenteral\ndosis tinggi, insisi abses",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Setelah tatalaksana awal",
+        "B": "SALAH. Tidak tepat",
+        "C": "SALAH. Tidak tepat",
+        "D": "BENAR. Amankan jalan napas merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Tidak tepat"
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 39 tahun datang ke IGD dengan pembengkakan yang panas, sangat nyeri, dan kemerahan progresif di punggung tangan kanan disertai demam 38,4°C serta limfangitis lengan bawah, tepat 12 jam setelah digigit kucing peliharaannya hingga meninggalkan luka tusuk sempit. Pasien tidak memiliki riwayat alergi penisilin. Pemilihan antibiotik utama beserta alasan farmakologis yang paling tepat untuk kasus ini adalah:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin-klavulanat atau ampisilin-sulbaktam merupakan pilihan utama karena mencakup Pasteurella multocida, stafilokokus, streptokokus, dan anaerob, sedangkan sefaleksin dan klindamisin memiliki cakupan buruk terhadap Pasteurella.",
+        "B": "Sefaleksin dosis tinggi merupakan lini pertama karena sefalosporin generasi pertama paling kuat terhadap flora rongga mulut kucing.",
+        "C": "Doksisiklin monoterapi merupakan satu-satunya pilihan karena ko-amoksiklav cepat memicu resistensi pada luka gigitan hewan.",
+        "D": "Eritromisin intravena dipilih karena golongan makrolid memiliki penetrasi terbaik ke selubung tendon tangan.",
+        "E": "Klindamisin oral tunggal efektif karena Pasteurella multocida merupakan kokus Gram-positif anaerob fakultatif."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Luka tusuk akibat gigitan kucing cenderung dalam, cepat menutup, dan menyuntikkan flora rongga mulut hewan langsung ke jaringan subkutis maupun selubung tendon, memicu selulitis progresif dalam 12 hingga 24 jam. Patogen paling sering pada selulitis gigitan kucing atau anjing adalah Pasteurella multocida, suatu kokobasilus Gram-negatif, yang kerap hidup bersama Staphylococcus, Streptococcus, dan bakteri anaerob seperti Fusobacterium atau Prevotella. Antibiotik beta-laktam dengan penghambat beta-laktamase (amoksisilin-klavulanat oral atau ampisilin-sulbaktam intravena) merupakan pilihan utama karena mencakup seluruh spektrum polimikrobial tersebut. Sebaliknya, terapi standar selulitis komunitas seperti sefaleksin, dikloksasilin, eritromisin, maupun klindamisin monoterapi harus dihindari karena aktivitasnya sangat buruk terhadap Pasteurella multocida.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Selulitis progresif dalam <24 jam pasca-gigitan kucing sangat khas untuk Pasteurella multocida; ko-amoksiklav atau ampisilin-sulbaktam mencakup Pasteurella, stafilokokus, streptokokus, dan anaerob, sedangkan sefaleksin dan klindamisin tidak efektif terhadap Pasteurella.",
+        "B": "SALAH. Sefaleksin memiliki aktivitas intrinsik yang buruk terhadap Pasteurella multocida sehingga kerap menyebabkan kegagalan terapi pada luka gigitan kucing.",
+        "C": "SALAH. Doksisiklin bukanlah satu-satunya pilihan dan amoksisilin-klavulanat tetap menjadi lini pertama pada pasien tanpa alergi penisilin karena mencakup flora polimikrobial gigitan hewan.",
+        "D": "SALAH. Eritromisin memiliki tingkat resistensi dan kegagalan yang tinggi terhadap Pasteurella multocida serta anaerob rongga mulut hewan.",
+        "E": "SALAH. Pasteurella multocida adalah kokobasilus Gram-negatif kecil, bukan kokus Gram-positif, dan klindamisin tunggal tidak efektif terhadapnya."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Kulit Kelamin - 1 nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang ke poli kulit dengan keluhan luka di daerah ketiak kiri dialami sejak 1 bulan lalu. Awalnya muncul benjolan yang sebesar kelereng, tidak nyeri dan teraba kenyal. Benjolan membesar dalam waktu 1 tahun, melunak dan pecah meninggalkan borok keunguan dan sesekali mengeluarkan nanah. Pemeriksaan tanda vital didapatkan TD 120/80, RR 22, HR 99, T 37.6. Pemeriksaan lokalis terdapat ulkus livid mengeluarkan cairan, serta terdapat jembatan jaringan. Apakah pernyataan tepat dari keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Reaktivasi Human papillomavirus",
+        "B": "Diagnosis limfogranuloma venereum",
+        "C": "Perlu pemeriksaan Gram",
+        "D": "Infeksi kulit oleh Mycobacterium atypic",
+        "E": "Merupakan proses autoimun 92 nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Definisi\n• Infeksi mikobakterium (M. Tuberculosis atau M. Bovis atau M. Atypic) pada kulit akibat penjalaran\nlangsung organ di bawah kulit yang telah terkena tuberkulosis, tersering berasal dari KGB, tulang\natau sendi.\n• Kelenjar getah bening : ketiak, leher\nGejala Klinis\n• Pembesaran kelenjar getah bening tanpa tanda radang\n• Terbentuk abses → pecah → fistel → ulkus\n• Efloresensi : pembesaran kelenjar getah bening tanpa radang akut kecuali tumor dengan\nkonsistensi bermacam-macam, periadenitis, abses dan fistel multipel, ulkus-ulkus khas, sikatriks-\nsikatriks yang memanjang dan tidak teratur serta jembatan kulit.\n3A\nnurin19001@mail.unpad.ac.id\n\nLimfadenitis TB :\nmeluas dan\nberkonfluens\nPeriadenitis :\nperlekatan dengan\njaringan sekitar KGB\nPerlunakan KGB\ndengan konsistensi\nberagam\nAbses dingin\nFistel\nUlkus : memanjang,\nireguler, bergaung,\nlivid, jaringan\ngranulasi\nSembuh spontan :\nsikatriks/jembatan\nkulit/skin bridge\n3A\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi Human papillomavirus menyebabkan lesi proliferatif seperti veruka atau kondiloma, bukan limfadenitis kronis yang membentuk ulkus berjembatan jaringan.",
+        "B": "SALAH. Limfogranuloma venereum akibat Chlamydia trachomatis berpredileksi pada kelenjar getah bening inguinal (bubo), bukan pada aksila dengan jembatan jaringan.",
+        "C": "SALAH. Penegakan diagnosis skrofuloderma memerlukan pemeriksaan basil tahan asam (Ziehl-Neelsen), kultur mikobakterium, atau histopatologi, bukan pewarnaan Gram rutin.",
+        "D": "BENAR. Pembesaran kelenjar getah bening aksila yang melunak dan pecah meninggalkan ulkus livid dengan jembatan jaringan khas untuk skrofuloderma akibat infeksi Mycobacterium (M. tuberculosis, M. bovis, atau M. atypic).",
+        "E": "SALAH. Skrofuloderma merupakan penyakit infeksi mikobakterium kronis pada kulit yang menjalar dari organ di bawahnya, bukan proses autoimun."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Kulit Kelamin",
+      "pertanyaan": "Modifikasi: UKMPPD Batch Mei 2023 Seorang anak perempuan berusia 5 tahun datang ke puskesmas dibawa ibunya dengan keluhan muncul plenting-plenting di seluruh tubuh sejak 3 hari yang lalu. Seminggu sebelumnya pasien mengeluh demam dan nyeri kepala. Riwayat keluhan serupa disangkal. Pemeriksaan tanda vital dalam batas normal dan BB 10 kg. Pemeriksaan status lokalis didapatkan papul dan vesikel yang berwarna bening dengan dasar eritema tersebar di seluruh tubuh, tzanck test (+). Apakah tatalaksana yang sesuai pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asiklovir 5x800 mg selama 7 hari",
+        "B": "Asiklovir 3x400 mg selama 7 hari",
+        "C": "Asiklovir 4x300 mg selama 7 hari",
+        "D": "Asiklovir 4x200 mg selama 7 hari",
+        "E": "Asiklovir 5x300 mg selama 7 hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Varisela\n69\nDefinisi\n• Infeksi akut oleh virus Varicella zoster yang bersifat self limited\n• Transmisi via droplet saat batuk atau bersin\nPatogenesis\n• Viremia primer: Perjalanan virus sejak masuk\ntubuh hingga ke organ sistem retikuloendotelial\nuntuk menginfeksi limfosit.\n• Viremia sekunder: Limfosit yang terinfeksi\n‘membawa’ virus ke keratinosit untuk diinvasi.\n4\n\n70\nPemeriksaan Penunjang\n• Tzanck Test\n• Pemeriksaan mikroskop dari kerokan dasar vesikel\n• Hasil positif: sel datia berinti banyak (Sel Tzanck)\nTatalaksana\n• Sistemik\n• Terapi simptomatik\n• Antipiretik dan antipruritus\n• Terapi antivirus\n• Asiklovir 5x800 mg selama 7 hari (anak 4x10-20 mg/kg, max 800 mg/hari)\n• Valasiklovir 3x1000 mg selama 7 hari\n• Famsiklovir 3x250 mg selama 7 hari\nVarisela\nMED+EASY\nVarisela & Herpes Zoster : Total 13\nHerpes Simpleks : Total 7\n4\n\nAnalisis Jawaban\nKasus:\nUsia 2 tahun, BB 10 kg\nTatalaksana Varisela Anak:\n4x10-20 mg/kg, max 800 mg/hari\n→ 4x100-200 mg/hari\n71",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Jawaban tidak tepat",
+        "B": "SALAH. Jawaban tidak tepat",
+        "C": "SALAH. Jawaban tidak tepat",
+        "D": "BENAR. Asiklovir 4x200 mg selama 7 hari merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Jawaban tidak tepat 72"
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak 2 tahun datang dengan keluhan hidung berbau sejak 3 hari, demam 1 hari ini. Riwayat sakit yang sama 1 minggu lalu, dibawa ke dokter dan membaik dengan obat. Pemeriksaan rhinoskopi anterior didapatkan sekret kental di hidung kanan. Tatalaksana yang tepat untuk kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ekstraksi korpus alienum",
+        "B": "Pemberian steroid SOAL",
+        "C": "Pemberian antibiotik",
+        "D": "Pemberian nasal dekongestan",
+        "E": "Irigasi sinus"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Sinusitis: salah satu keluhan kesehatan paling umum yang mengarah ke \nkunjungan dokter, serta salah satu penyebab utama diberikannya obat \nresep antibiotik, dimana pasien akan merasa lebih nyaman setelahnya.\n● (+) Imobilitas siliaris → peningkatan viskositas lendir → menghambat \ndrainase. Bakteri masuk ke dalam sinus dengan batuk & hembusan \nhidung. Sinusitis bakteri biasanya terjadi setelah infeksi saluran \npernapasan atas & gejala yang memburuk setelah 5 hari / gejala \npersisten setelah 10 hari.\nIA; SB Sinusitis [Internet]. Statpearls publishing. U.S. National Library of Medicine; 2020 [cited 2020Jul5]. Available from:\nhttps://www.ncbi.nlm.nih.gov/books/NBK470383/\n\nDEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Rhinosinusitis adalah inflamasi hidung dan paranasal sinus.\n● Adanya gangguan klirens mukosiliar dan patensi ostium sinus.\n● Semua terlibat bila ada peradangan pada hidung maka oleh Rhinology \n& Paranasal Sinus Committee 1997, memilih menggunakan \nrhinosinusitis (RS) dibandingkan dengan sinusitis, walaupun \nsebelumnya, kedua diagnosis ini dipisah.\nIDisease of ear, nose and throat textbook, Jaypee\n\nANATOMI SINUS DIAGNOSA KERJA:Rhinosinusit",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan rinoskopi anterior hanya menemukan sekret kental tanpa visualisasi benda asing sehingga ekstraksi korpus alienum tidak terindikasi.",
+        "B": "SALAH. Kortikosteroid tidak mengatasi akumulasi sekret mukopurulen dan tidak tepat sebagai terapi utama pada infeksi akut yang sedang berlangsung.",
+        "C": "SALAH. Pemberian antibiotik tunggal kurang memadai apabila tidak disertai pembersihan sekret kental yang menyumbat drainase sinus setelah terapi sebelumnya gagal bertahan.",
+        "D": "SALAH. Dekongestan nasal topikal tidak dianjurkan pada anak usia 2 tahun karena risiko efek samping sistemik serta tidak membersihkan sekret kental.",
+        "E": "BENAR. Pada kasus rhinosinusitis anak dengan sekret kental persisten yang mengalami kekambuhan setelah pengobatan sebelumnya, irigasi sinus/nasal berperan penting membersihkan akumulasi sekret mukopurulen dan memulihkan klirens mukosiliar."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun dengan Morbus Hansen tipe LL telah menyelesaikan 12 dosis MDT-MB dengan kepatuhan pengobatan yang terpantau penuh di puskesmas, tetapi lesi infiltratif baru terus bermunculan dan BTA ulang menunjukkan IM meningkat menjadi 12%. Pemeriksaan sekuensing PCR dari biopsi kulit mengidentifikasi mutasi pada gen *rpoB*, sementara gen *folP1* dan *gyrA* bertipe *wild-type*. Regimen terapi lini kedua manakah yang paling tepat diberikan sesuai pedoman WHO?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengulang siklus penuh MDT-MB standar (rifampisin, dapson, klofazimin) selama 12 bulan dengan pengawasan langsung",
+        "B": "Memberikan klofazimin 50 mg ditambah ofloksasin 400 mg dan minosiklin 100 mg harian selama 6 bulan, dilanjutkan klofazimin ditambah ofloksasin atau minosiklin selama 18 bulan berikutnya",
+        "C": "Mengganti regimen menjadi isoniazid 300 mg/hari dan etambutol 15 mg/kgBB/hari selama 9 bulan",
+        "D": "Memberikan monoterapi ofloksasin 400 mg/hari selama 6 bulan sampai indeks morfologi mencapai 0%",
+        "E": "Meningkatkan dosis rifampisin menjadi 1200 mg/bulan dan dapson menjadi 200 mg/hari selama 12 bulan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kegagalan terapi pada pasien Morbus Hansen dengan kepatuhan minum obat yang terverifikasi menuntut evaluasi resistensi antimikobakterium melalui pemeriksaan molekuler gen target utama: *rpoB* (rifampisin), *folP1* (dapson), dan *gyrA* (kuinolon). Apabila terdeteksi mutasi pada gen *rpoB*, rifampisin kehilangan efektivitas bakterisidalnya sehingga pengulangan MDT-MB standar tidak lagi memadai dan berisiko memperburuk kecacatan serta penularan strain resisten. Pedoman WHO menetapkan regimen lini kedua untuk kasus resisten rifampisin berupa fase intensif 6 bulan dengan kombinasi harian klofazimin 50 mg bersama dua agen bakterisidal lini kedua (misalnya ofloksasin 400 mg atau levofloksasin/moksifloksasin ditambah minosiklin 100 mg atau klaritromisin 500 mg apabila terjadi resistensi ganda terhadap kuinolon). Terapi kemudian dilanjutkan pada fase lanjutan selama 18 bulan dengan klofazimin 50 mg ditambah salah satu dari ofloksasin atau minosiklin harian hingga total durasi mencapai 24 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengulang regimen MDT-MB standar (rifampisin, dapson, klofazimin) tidak akan efektif karena sudah terdapat bukti mutasi gen *rpoB* yang mengonfirmasi resistensi terhadap rifampisin.",
+        "B": "BENAR. Pada kasus Morbus Hansen dengan bukti resistensi rifampisin (mutasi gen *rpoB*), WHO merekomendasikan regimen lini kedua berupa klofazimin 50 mg ditambah minimal dua obat lini kedua (ofloksasin 400 mg dan minosiklin 100 mg, atau klaritromisin 500 mg) setiap hari selama 6 bulan, dilanjutkan klofazimin ditambah satu obat lini kedua selama 18 bulan berikutnya (total 24 bulan).",
+        "C": "SALAH. Pemberian etambutol dan isoniazid merupakan regimen tuberkulosis yang tidak memiliki aktivitas bakterisidal bermakna terhadap *M. leprae*.",
+        "D": "SALAH. Monoterapi ofloksasin selama 6 bulan akan segera memicu mutasi resistensi sekunder pada gen *gyrA* tanpa mengeradikasi populasi basil multibasiler.",
+        "E": "SALAH. Pemberian dapson dan rifampisin dosis ganda tidak dapat mengatasi resistensi rifampisin bermutasi *rpoB* dan hanya meningkatkan risiko toksisitas obat."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang anak laki-laki 10 tahun dibawa ke Poliklinik dengan keluhan kelopak mata kanan bengkak dan kemerahan sejak 2 hari lalu. Pasien memiliki riwayat gigitan serangga di sekitar mata. Riwayat trauma sebelumnya disangkal. TD 90/60, HR 94, RR 20, T 37.2. Visus OD 6/6. Pemeriksaan oftalmologis oculi dextra didapatkan edema dan eritema palpebra, tidak ada nyeri saat pergerakan bola mata dan tidak terdapat proptosis. Lab: WBC 9.000, HGB 12, PLT 203.000. Dokter mencurigainya sebagai selulitis preseptal. Temuan berikut yang paling membantu membedakan kondisi pasien dari selulitis orbital adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Demam",
+        "B": "Leukositosis 6",
+        "C": "Edema palpebra unilateral",
+        "D": "Riwayat infeksi kulit lokal",
+        "E": "Keterbatasan gerak bola mata"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Selulitis Preseptal vs Orbita\n8\n2\nSelulitis postseptal/orbita\nSelulitis\npreseptal/periorbital\nSelulitis preseptal\nSelulitis orbita\n\nSelulitis Preseptal vs Orbita\n9\nPreseptal Orbita\nDefinisi\nInfeksi akut yang mempengaruhi kelopak\nmata dan jaringan lunak periorbital yang\nterletak di anterior septum orbital\nInfeksi akut yang mempengaruhi kelopak\nmata dan jaringan lunak periorbital yang\nterletak di posterior septum orbital\nEtiologi Trauma kelopak, gigitan serangga, infeksi kulit lokal, sinusitis etmoid Rinosinusitis bakteri, infeksi gigi/telinga tengah/wajah, dakriosistitis, trauma orbita\nKlinid dan\nFisis Eritema, edema dan nyeri pada kelopak mata\nPenglihatan Normal Bisa terjadi penurunan tajam penglihatan, diplopia\nGerakan\nbola mata Normal Terbatas atau nyeri saat digerakkan\nProptosis Tidak ada Ada\nDemam Biasanya tidak ada Ada\nPemeriksaan\npenunjang CBC, CT Scan, MRI\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dapat juga ditemukan pada selulitis preseptal",
+        "B": "SALAH. Dapat juga ditemukan pada selulitis preseptal 10",
+        "C": "SALAH. Dapat juga ditemukan pada selulitis preseptal",
+        "D": "SALAH. Dapat juga ditemukan pada selulitis preseptal",
+        "E": "BENAR. Keterbatasan gerak bola mata merupakan jawaban yang paling tepat."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki usia 55 tahun datang ke Poli Mata dengan keluhan mata kanan sering berair sejak 3 bulan lalu. Keluhan disertai dengan mata kanan merah yang hilang timbul. Tanda vital TD 130/70, HR 96, RR 20, T 36.8. Pemeriksaan fisis terlihat seperti pada gambar, tes regurgitasi (+) mukopurulen saat dilakukan penekanan pada kantung lakrimal. Tatalaksana awal non farmakologi yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kompres dingin",
+        "B": "Dakriosistorinostomi",
+        "C": "Antibiotik topikal",
+        "D": "Antibiotik oral",
+        "E": "Probing"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Infeksi Kelenjar Air Mata\n30\nDakrioadenitis Dakriosistitis Dakriostenosis\nDefinisi Radang pada glandula lacrimalis Radang pada saccus lacrimalis Penyempitan saccus lacrimalis\nManifestasi Klinis Kelopak mata berbentuk S terbalik di bagian temporal superior - Bengkak dan nyeri tekan pada daerah nasal- Epifora - Epifora- Sekret sejak lahir (congenital)\nPemeriksaan\nPenunjang Tes Anel (+) , Regurgitasi (-) Tes Anel (-) , Regurgitasi (+) Tes Anel (-) , Regurgitasi (+)\nEtiologi Mumps, EBV, Stafilokokus, GO Staphylococcus aureus, Strep β hemolitikus, H. influenza CongenitalAcquired → trauma\nTatalaksana • Kompres hangat• Bila bakteri: antibiotik\n• Antibiotik lokal\n• Antibiotik sistemik\n• Irigasi saccus lakrimal\n• Dakriosistorinotomi\n• Pijat daerah sakus\n• AB topikal\nGambar\n\nUntuk memeriksa fungsi pengeluaran\nair mata ke hidung (ekskresi sistem\nlakrimal)\nTes Anel (+) = didapatkan rasa asin\npada tenggorokan (NORMAL)\nTes Anel (–) = cairan keluar melalui\npunctum lakrimal (regurgitasi) →\nobstruksi saluran\nPemeriksaan Penunjang\nAnel Test\nInfeksi Kelenjar Air Mata 3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tidak tepat",
+        "B": "SALAH. Jika probing tidak berhasil 32",
+        "C": "SALAH. Tatalaksana dakriosistitis akut",
+        "D": "SALAH. Tatalaksana dakriosistitis akut",
+        "E": "BENAR. Probing merupakan jawaban yang paling tepat."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang dengan keluhan demam tinggi 38,8°C, nyeri tenggorokan, pembesaran kelenjar getah bening servikal dan aksila, ruam makulopapular difus di dada dan punggung, serta ulkus dangkal nyeri di mukosa bukal sejak 3 hari terakhir. Pasien melaporkan riwayat hubungan seksual berisiko tanpa kondom 15 hari sebelum gejala muncul. Uji cepat antibodi HIV generasi ke-3 dan uji heterofil (Monospot) hari ini menunjukkan hasil negatif. Apakah langkah diagnostik dan tata laksana yang paling tepat saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ulangi tes antibodi HIV cepat generasi ke-3 pada minggu ke-4 karena sindrom mononukleosis tidak dapat didiagnosis sebelum serokonversi antibodi selesai",
+        "B": "Periksa HIV-1 RNA kuantitatif (NAAT) dan/atau tes kombinasi antigen-antibodi HIV generasi ke-4 segera, lalu inisiasi ARV 3 obat secepatnya bila infeksi HIV akut terkonfirmasi",
+        "C": "Berikan profilaksis pascapajanan (PEP) dua obat TDF/FTC selama 28 hari sambil menunggu hasil kultur virus tenggorokan",
+        "D": "Diagnosis sebagai mononukleosis EBV seronegatif dan berikan prednison oral 40 mg/hari selama 5 hari untuk meredakan faringitis berat",
+        "E": "Singkirkan infeksi HIV dan fokus pada infeksi virus lain karena tes generasi ke-3 negatif menandakan tidak ada viremia bermakna saat ini"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sindrom retroviral akut (infeksi HIV primer) muncul 2–4 minggu setelah pajanan berupa demam, limfadenopati, faringitis eksudatif atau non-eksudatif, ruam makulopapular di batang tubuh, serta ulkus mukokutan yang nyeri. Pada fase Fiebig I–II (hari ke-10 hingga ke-21), tes antibodi generasi ke-3 sering memberikan hasil negatif palsu karena serokonversi IgM/IgG belum terjadi, padahal viral load plasma (HIV-1 RNA) sedang berada pada puncak sangat tinggi sehingga risiko transmisi sangat besar. Pemeriksaan HIV-1 RNA kuantitatif (NAAT) atau uji kombinasi p24 Ag/Ab generasi ke-4 mendeteksi infeksi jauh lebih awal, dan inisiasi ARV 3 obat segera pada infeksi HIV akut terbukti menekan ukuran reservoir laten serta menjaga fungsi sel T CD4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada hari ke-15 pascapajanan, respons antibodi IgM/IgG terhadap HIV sering belum terdeteksi sehingga pengulangan uji antibodi generasi ke-3 di minggu ke-3 tetap berisiko negatif palsu, dan menunda diagnostik pada fase viremia puncak meningkatkan risiko penularan sekunder.",
+        "B": "BENAR. Pada fase infeksi HIV akut (hari ke-10–15 pascapajanan), antibodi masih negatif (periode jendela tes generasi ke-3), sedangkan HIV-1 RNA (NAAT) sudah meningkat sangat tinggi di plasma (> 100.000 kopi/mL) disusul antigen p24 pada uji generasi ke-4; konfirmasi cepat memungkinkan inisiasi ARV 3 obat segera.",
+        "C": "SALAH. Profilaksis pascapajanan (PEP) hanya efektif bila dimulai dalam <= 72 jam pascapajanan; pada hari ke-15 dengan gejala sindrom retroviral akut, pemberian 2 obat (TDF/FTC) tidak adekuat untuk terapi infeksi HIV terkonfirmasi dan justru memicu resistensi obat.",
+        "D": "SALAH. Tes Monospot negatif dan ulkus mukokutan orogenital yang nyeri disertai ruam makulopapular pada pasien berisiko tinggi lebih mengarah ke sindrom retroviral akut dibanding mononukleosis EBV, dan pemberian kortikosteroid tidak beralasan.",
+        "E": "SALAH. Reagen generasi ke-3 hanya mendeteksi antibodi (anti-HIV-1/2), bukan antigen p24; tidak adanya antibodi pada hari ke-15 tidak menyingkirkan sindrom retroviral akut yang baru memasuki tahap awal serokonversi."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 58 tahun dengan diabetes melitus tipe 2 tidak terkontrol (GDS 340 mg/dL, HbA1c 10,4%) datang dengan benjolan sangat nyeri di tengkuk yang membesar cepat dalam 6 hari. Pada pemeriksaan tampak plak eritematosa induratif berukuran 8 x 6 cm dengan multipel pustul serta beberapa muara sinus yang mengeluarkan pus kental bercampur jaringan nekrotik, disertai demam 38,6°C dan leukositosis 18.400/µL. Pasien diketahui sempat menjalani rawat inap 2 bulan lalu akibat infeksi kaki diabetik. Bagaimana strategi tatalaksana yang paling komprehensif untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian salep iktiol dan mupirosin topikal selama 7 hari tanpa tindakan bedah guna mencegah bakteremia.",
+        "B": "Terapi tunggal amoksisilin oral 3 x 500 mg selama 5 hari sambil menunggu karbunkel matang dan pecah spontan.",
+        "C": "Insisi dan drainase disertai pemecahan lokulasi abses secara adekuat, kultur pus, antibiotik sistemik yang mencakup MRSA, serta kendali glikemik intensif.",
+        "D": "Eksisi total kulit tengkuk hingga fasia profunda diikuti penutupan primer segera dengan skin graft.",
+        "E": "Kompres hangat dan kloksasilin oral tunggal karena fokus utama pengobatan karbunkel adalah kendali gula darah."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Karbunkel adalah infeksi mendalam yang melibatkan sekelompok folikel rambut berdekatan beserta jaringan subkutis di sekitarnya, membentuk massa induratif dengan beberapa muara sinus yang mengalirkan pus menyerupai saringan (sieve-like appearance). Pasien dengan diabetes melitus tidak terkontrol sangat rentan mengalami karbunkel luas di tengkuk atau punggung disertai gejala toksik sistemik dan risiko infeksi MRSA bila memiliki riwayat rawat inap sebelumnya. Tata laksana yang efektif tidak cukup dengan antibiotik saja, melainkan wajib memadukan tindakan bedah berupa insisi, drainase, dan pemecahan seluruh lokulasi atau septa fibrosa abses secara adekuat agar evakuasi pus tuntas. Regimen ini harus ditunjang dengan pemeriksaan kultur pus, antibiotik sistemik yang aktif terhadap MRSA, serta pengendalian kadar glukosa darah secara intensif untuk memulihkan fungsi fagositosis neutrofil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbunkel berukuran besar dengan lokulasi multipel dan gejala sistemik pada pasien DM tidak akan sembuh hanya dengan salep topikal tanpa evakuasi pus.",
+        "B": "SALAH. Amoksisilin tidak stabil terhadap penisilinase S. aureus, dan menunggu karbunkel pecah spontan berisiko memicu sepsis atau perluasan nekrosis subkutis pada pasien DM.",
+        "C": "BENAR. Karbunkel besar pada pasien DM dengan risiko MRSA memerlukan insisi dan drainase dengan pemecahan septa/lokulasi abses, kultur, antibiotik sistemik yang mencakup MRSA, serta kendali glikemik intensif.",
+        "D": "SALAH. Penutupan primer dengan skin graft pada jaringan infeksi akut purulen merupakan kontraindikasi karena menjebak bakteri dan menyebabkan kegagalan cangkok.",
+        "E": "SALAH. Kloksasilin tidak mencakup kemungkinan MRSA pada pasien dengan riwayat rawat inap baru, dan terapi antibiotik saja tanpa drainase pus sering gagal menembus rongga abses."
+      },
+      "nomor": 60
+    }
+  ]
+}

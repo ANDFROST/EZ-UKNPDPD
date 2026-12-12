@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-50-ig-hemato-ikm",
+    "judul": "SKDI Diagnosis Paket 50: Kegawatdaruratan, Hematologi & IKM-Medikolegal (Seri 5 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 5 fokus Diagnosis berbasis SKDI (Kegawatdaruratan, Hematologi & IKM-Medikolegal) tingkat kesulitan UKNPDPD, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dibawa oleh tetangganya karena keluhan sesak sejak 4 hari lalu. Orang tua pasien saat ini sedang bekerja di luar kota dan tidak memiliki nomor ponsel, sehingga sulit untuk dihubungi. Pasien tidak memiliki anggota keluarga lain. Diduga anak tersebut mengalami pneumonia derajat sedang dan harus dirawat inap. Terkait penjelasan rencana perawatan pasien, dokter dapat menjelaskannya kepada…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetangga yang mengantar",
+        "B": "Orang tua pasien",
+        "C": "Pasien sendiri",
+        "D": "Tidak perlu diberitahukan pada siapa-siapa",
+        "E": "Menunda penjelasan sampai orang tua dapat dihubungi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Tetangga yang mengantar). Ringkasan klinis: K L A S I F I K A S I DEFINISI ;  Tindakan medis yang dilakukan tanpa izin pasien, dapat digolongkan sebagai tindakan melakukan penganiayaan berdasarkan KUHP Pasal 351 (trespass, battery, bodily assault ) = Informed consent ;  Pengecualian terhadap keharusan pemberian informasi sebelum dimintakan persetujuan tindakan kedokteran adalah: 1. Keadaan gawat (emergensi) → dokter harus segera bertindak untuk menyelamatkan jiwa 2. Keadaan emosi pasien yang sangat labil sehingga ia tidak bisa menghadapi situasi dirinya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tetangga yang mengantar merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Orang tua pasien kurang tepat karena Kurang tepat, saat ini masih sulit dihubungi.",
+        "C": "SALAH. Pasien sendiri kurang tepat karena Pasien masih berusia anak-anak 🡪 belum bisa memberikan persetujuan secara mandiri.",
+        "D": "SALAH. Tidak perlu diberitahukan pada siapa-siapa kurang tepat karena Informed consent sebaiknya tetap diberikan pada keluarga / orang yang mengantar pasien.",
+        "E": "SALAH. Menunda penjelasan sampai orang tua dapat dihubungi kurang tepat karena Kondisi pasien (pneumonia derajat sedang) memerlukan perawatan segera. Menunda penanganan dengan alasan administratif bertentangan dengan asas beneficence (mengutamakan keselamatan pasien)."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Jenazah seorang laki-laki berusia 28 tahun ditemukan mengapung di sungai berarus tenang 6 jam setelah dilaporkan terpeleset saat memancing. Pada pemeriksaan luar tampak buih putih halus dan persisten keluar dari mulut dan lubang hidung, kulit jari tangan mengeriput, serta genggaman tangan kanan mencengkam erat rumput tebing sungai (cadaveric spasm). Pada pemeriksaan dalam ditemukan paru membesar, pucat, terasa seperti spons berisi air, serta tampak perdarahan subpleura. Manakah pernyataan patofisiologi dan pemeriksaan penunjang forensik yang paling tepat untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aspirasi air hipotonik memicu hemodilusi, hemolisis, serta hiperkalemia yang berujung pada fibrilasi ventrikel, dengan konfirmasi temuan diatom pada organ dalam",
+        "B": "Hemodilusi di jantung kiri dapat disingkirkan jika terdapat kulit telapak tangan mengeriput (washerwoman's hand)",
+        "C": "Tes getah paru positif membuktikan kematian terjadi akibat refleks vagal sebelum air masuk ke alveoli",
+        "D": "Masuknya air menyebabkan hemokonsentrasi intravaskular masif akibat perpindahan plasma ke alveoli",
+        "E": "Uji apung paru merupakan pemeriksaan baku emas untuk memastikan korban meninggal sebelum masuk ke sungai"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus tenggelam di air tawar (hipotonik), air cepat diserap melalui membran alveolar-kapiler ke sirkulasi sistemik sehingga terjadi hemodilusi, lisis eritrosit, pelepasan kalium intraselular, dan fibrilasi ventrikel yang mematikan dalam beberapa menit. Pemeriksaan penunjang destruksi asam untuk menemukan diatom di sumsum tulang atau organ dalam membantu memastikan bahwa korban masih hidup saat terendam dan mengalami aspirasi air.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tenggelam di air tawar menyebabkan hemodilusi cepat karena air hipotonik masuk ke sirkulasi paru, memicu hemolisis, hiperkalemia, dan fibrilasi ventrikel, yang pada otopsi ditunjang oleh temuan diatom positif di jaringan paru atau sumsum tulang.",
+        "B": "SALAH. Pemeriksaan berat jenis darah kedua bilik jantung (uji Durlacher) membandingkan pengenceran atau pemekatan darah antara jantung kiri dan kanan, bukan mencari tanda makroskopis kulit.",
+        "C": "SALAH. Uji getah paru dan pemeriksaan diatom bertujuan mendeteksi partikel air atau plankton di jaringan paru/sumsum tulang, bukan mengukur elektrolit darah.",
+        "D": "SALAH. Hemokonsentrasi darah dengan peningkatan hematokrit dan edema paru berat lebih khas terjadi pada tenggelam di air asin yang bersifat hipertonik.",
+        "E": "SALAH. Uji apung paru dilakukan pada jenazah bayi baru lahir untuk menentukan apakah bayi pernah bernapas setelah lahir, bukan untuk kasus tenggelam dewasa."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 30 tahun datang ke Poli Penyakit Dalam dengan keluhan lemas sejak 2 bulan lalu. Keluhan disertai pusing dan kulit tampak kuning. Pemeriksaan fisik didapatkan tampak pucat, TD 120/80 mmHg, HR 84 x/menit, RR 20 x/menit, T 36,5˚C, conjungtiva anemia (+/+), sklera ikterik (+/+), splenomegali (+). Pemeriksaan laboratorium didapatkan Hb 9.4 g/dl, MCV 88 fL, leukosit 7800/µL, trombosit 235.000/µL, coombs test(+). Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi B12",
+        "B": "Anemia hemolitik autoimun",
+        "C": "Anemia penyakit kronik",
+        "D": "Anemia defisiensi zat besi",
+        "E": "Anemia defisiensi asam folat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Anemia hemolitik autoimun). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA HEMOLITIK K L A S I F I K A S I ANEMIA HEMOLITIK 3A Anemia Hemolitik Auto Imun (AIHA) ;  Adanya antibodi IgM atau IgG yang menyerang eritrosit. Anemia Hemolitik Non Imun ;  Defek molekular (defisiensi G6PD) ;  Abnormalitas struktur membran (Sferositosis herediter) ;  Faktor lingkungan (malaria, hipersplenisme, hemolytic uremic syndrome). GEJALA KLINIS ;  Trias : Anemia, ikterus, organomegali ;  Gejala anemia ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia defisiensi B12 kurang tepat karena Anemia makrositer.",
+        "B": "BENAR. Anemia hemolitik autoimun merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Anemia penyakit kronik kurang tepat karena Anemia normokrom normositer/hipokrom mikrositer, ada penyakit yg mendasari.",
+        "D": "SALAH. Anemia defisiensi zat besi kurang tepat karena Anemia hipokrom mikrositer.",
+        "E": "SALAH. Anemia defisiensi asam folat kurang tepat karena Anemia makrositer."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang laki-laki usia 27 tahun datang ke poliklinik untuk berkonsultasi. Pasien merasa takut yang berlebihan akan ditinggal oleh pacarnya. Dalam hubungannya pasien selalu mengutamakan kepentingan pacarnya dan ia selalu bergantung pada pacarnya dalam mengambil suatu keputusan. Pasien sempat mengancam untuk mengakhiri hidupnya ketika pacarnya ingin meminta putus. Berdasarkan keadaan pasien, apa diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan kepribadian paranoid",
+        "B": "Gangguan kepribadian dissosial",
+        "C": "Gangguan kepribadian skizoid",
+        "D": "Gangguan kepribadian avoidance",
+        "E": "Gangguan kepribadian dependen"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Gangguan kepribadian dependen). Ringkasan klinis: TIPE KEPRIBADIAN 2 Sumber : Adshead G, Brodrick P, Preston J M, Deshpande M. Personality disorder in adolescence. Advances in psychiatric treatment (2012), vol. 18, 109–118 TIPE A PARANOID SKIZOID SKIZOTIPAL ;  Peka terhadap kegagalan dan penolakan ;  Pendendam ;  Menyalahartikan tindakan orang lain yang bersahabat sebagai sikap permusuhan atau penghinaan ;  Ngotot ;  Curiga berulang tanpa dasar, cemburuan ;  Merasa ada yang bersekongkol, tidak peracaya orang lain ;  Sedikit aktivitas yang menyenangkan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan kepribadian paranoid kurang tepat karena Gangguan kepribadianparanoid Curgia berulang tanpa dasar, cemburuan, merasaada yang bersekongkol, tidak percaya orang lain.",
+        "B": "SALAH. Gangguan kepribadian dissosial kurang tepat karena Gangguan kepribadiandissosial Senang berkonflik.",
+        "C": "SALAH. Gangguan kepribadian skizoid kurang tepat karena Gangguan kepribadianskizoid Emosi dingin, afek datar, tidak pedulian.",
+        "D": "SALAH. Gangguan kepribadian avoidance kurang tepat karena Gangguan kepribadianavoidance Preukopasi berlebihan terhadap kritik, menghindariaktivitas interpersonal.",
+        "E": "BENAR. Gangguan kepribadian dependen merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 25 tahun datang ke puskesmas dengan keluhan mudah lelah sejak 3 bulan lalu. Pasien memiliki kebiasaan jarang memakan sayuran. Pasien tidak mengeluhkan kesemutan ataupun baal. Pemeriksaan fisik didapatkan TD 100/70 mmHg, HR 88x/menit, RR 20x/menit, T 36.6C, tampak pucat dan konjungtiva anemis (+/+), hipertrofi gingiva(+). Pemeriksaan lab didapatkan MCV 120 fL. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia hemolitik",
+        "B": "Anemia defisiensi B12",
+        "C": "Anemia defisiensi zat besi",
+        "D": "AIHA",
+        "E": "Anemia defisiensi asam folat"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Anemia defisiensi asam folat). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA MEGALOBLASTIK ANEMIA MEGALOBLASTIK 3A Vitamin B12 deficiency ;  Causes ;  Diet poor in meat ;  Pernicious anemia ;  Gastric or ileal surgery or bypass ;  Lack of gastric acid Folate deficiency ;  Diet poor in vegetables ;  Alcoholism, drugs, small bowel ;  Disease or hemolysis Gejala Klinis ;  Gejala anemia ;  Glossitis, angular cheilosis, hipertrofi gingiva ;  Gejala neurologis (parestesia, ataksia, demensia, gangguan penglihatan) Gejala Klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia hemolitik kurang tepat karena Ikterik, splenomegali.",
+        "B": "SALAH. Anemia defisiensi B12 kurang tepat karena Gejala neurologis(+), riwayat reseksi usus 0813 3723 4987.",
+        "C": "SALAH. Anemia defisiensi zat besi kurang tepat karena Anemis, organomegali(-), kurang konsumsi Fe.",
+        "D": "SALAH. AIHA kurang tepat karena Anemia hemolitik ec autoimun, coombs test(+).",
+        "E": "BENAR. Anemia defisiensi asam folat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang laki-laki usia 50 tahun datang ke puskesmas dengan keluhan kemerahan yang terasa nyeri pada tungkai bawah sejak 3 hari yang lalu. Riwayat luka tusuk akibat bambu pada kaki tersebut 5 hari yang lalu dan tidak mendapatkan perawatan medis. Pemeriksaan fisik didapatkan TD 120/70 mmHg, HR 98 x/menit, RR 20 x/menit, T 38˚C, pada regio cruris sinistra tampak eritem berbatas tegas dengan indurasi. Apakah diagnosis penyakit ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tinea pedis",
+        "B": "Eritrasma",
+        "C": "Selulitis",
+        "D": "Erisipelas",
+        "E": "Dermatitis kontak alergi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Erisipelas). Ringkasan klinis: ERISIPELAS 3A Panduan Praktik Klinis Bagi Dokter Di Fasilitas Pelayanan Kesehatan Tingkat Pertama tahun 2017, PPK Perdoski 2017 DEFINISI Erisipelas aalah penyakit infeksi akut yang disebabkan oleh bakteri Streptococcus Beta Hemolyticus SELULITIS 3A Panduan Praktik Klinis Bagi Dokter Di Fasilitas Pelayanan Kesehatan Tingkat Pertama tahun 2017, PPK Perdoski 2017 DEFINISI Selulitis ialah penyakit infeksi akut yang disebabkan oleh bakteri Staphylococcus aureus / GABHS ERISIPELAS 3A Panduan Praktik Klinis Bagi Dokter Di.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tinea pedis kurang tepat karena Dermatofitosis pada kaki dengan gambaran khas central healing +.",
+        "B": "SALAH. Eritrasma kurang tepat karena Makula eritema atau kecoklatan dan dapat terasagatal.",
+        "C": "SALAH. Selulitis kurang tepat karena Eritema batas tidak tegas dan terasa nyeri.",
+        "D": "BENAR. Erisipelas merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Dermatitis kontak alergi kurang tepat karena Ditandai tanda-tanda peradangan tanpa tanda infeksi akibat kontak dengan bahan alergen.."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 7 tahun dibawa oleh tetangganya karena keluhan sesak sejak 4 hari lalu. Orang tua pasien saat ini sedang bekerja di luar kota dan tidak memiliki nomor ponsel, sehingga sulit untuk dihubungi. Pasien tidak memiliki anggota keluarga lain. Diduga anak tersebut mengalami pneumonia derajat sedang dan harus dirawat inap. Terkait penjelasan rencana perawatan pasien, dokter dapat menjelaskannya kepada…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Orang tua pasien",
+        "B": "Tetangga yang mengantar",
+        "C": "Pasien sendiri",
+        "D": "Tidak perlu diberitahukan pada siapa-siapa",
+        "E": "Ketua RT tempat tinggal pasien"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tetangga yang mengantar). Ringkasan klinis: K L A S I F I K A S I DEFINISI ;  Tindakan medis yang dilakukan tanpa izin pasien, dapat digolongkan sebagai tindakan melakukan penganiayaan berdasarkan KUHP Pasal 351 (trespass, battery, bodily assault ) = Informed consent ;  Pengecualian terhadap keharusan pemberian informasi sebelum dimintakan persetujuan tindakan kedokteran adalah: 1. Keadaan gawat (emergensi) → dokter harus segera bertindak untuk menyelamatkan jiwa 2. Keadaan emosi pasien yang sangat labil sehingga ia tidak bisa menghadapi situasi dirinya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Orang tua pasien kurang tepat karena Peritonitis ec appendiks perforasi Riwayat nyeri perut kanan bawah.",
+        "B": "BENAR. Tetangga yang mengantar merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pasien sendiri kurang tepat karena Peritonitis ec ascites Kurang tepat.",
+        "D": "SALAH. Tidak perlu diberitahukan pada siapa-siapa kurang tepat karena Peritonitis ec ulkus peptikum Riwayat nyeri daerah ulu hati.",
+        "E": "SALAH. Ketua RT tempat tinggal pasien kurang tepat karena Peritonitis ec ruptur buli Kurang tepat."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 28 tahun datang ke RS dengan keluhan badan lemas dan pucat sejak 3 hari yang lalu. Keluhan muncul setelah pasien makan antibiotik. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, konjungtiva anemis, splenomegali (+). Pemeriksaan lab Hb 6,5 g/dL, leukosit 12.000/µL, trombosit 200.000/µL. Pemeriksaan apusan darah tepi dijumpai retikulositosis dan bite cell. Apakah diagnosis pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia aplastik",
+        "B": "Anemia defisiensi besi",
+        "C": "Anemia hemolitik",
+        "D": "Anemia defisiensi vit b12",
+        "E": "Anemia sideroblastik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Anemia hemolitik). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA HEMOLITIK ANEMIA HEMOLITIK 3A Anemia Hemolitik Auto Imun (AIHA) ;  Adanya antibodi IgM atau IgG yang menyerang eritrosit. Anemia Hemolitik Non Imun ;  Defek molekular (defisiensi G6PD) ;  Abnormalitas struktur membran (Sferositosis herediter) ;  Faktor lingkungan (malaria, hipersplenisme, hemolytic uremic syndrome). GEJALA KLINIS ;  Trias : Anemia, ikterus, organomegali ;  Gejala anemia ;  Urin berwarna merah gelap PEMERIKSAAN PENUNJANG ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia aplastik kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Anemia defisiensi besi kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Anemia hemolitik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Anemia defisiensi vit b12 kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Anemia sideroblastik kurang tepat karena Tidak tepat."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang wanita usia 28 tahun datang ke poliklinik dengan keluhan demam sejak 6 hari yang lalu. Demam dirasakan naik turun terutama malam hari. Selain demam pasien juga mengeluhkan mual dan kesulitan BAB. Nafsu makan menurun. Pemeriksaan fisik didapatkan TD 120/80 mmHg, nadi 89 x/ menit, RR 20 x/menit, suhu 38,3 C, lidah berselaput ditengah dengan pinggir putih, nyeri tekan epigastrium (-). Pemeriksaan penunjang didapatkan Hb 14 g/dL, leukosit 4000/mm3, trombisit 190.000/mm3. Apa pemeriksaan gold standard yang paling sesuai pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kultur darah di minggu 1",
+        "B": "Hpusan darah tipis",
+        "C": "Uji Tubex",
+        "D": "Hapusan darah tebal",
+        "E": "Kultur darah minggu 3"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Kultur darah di minggu 1). Ringkasan klinis: D. Kultur darah di minggu 1 Keyword: ; Keluhan demam sejak 6 hari yang lalu. Demam dirasakan naik turun terutama malam hari.,mengeluhkan mual dan kesulitan BAB. Nafsu makan menurun. ; PF: TD 120/80 mmHg, nadi 89 x/ menit, RR 20 x/menit, suhu 38,3 C, lidah berselaput ditengah dengan pinggir putih, nyeri tekan epigastrium (-). ; Lab: Hb 14 g/dL, leukosit 4000/mm3, trombisit 190.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kultur darah di minggu 1 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Hpusan darah tipis kurang tepat karena malaria.",
+        "C": "SALAH. Uji Tubex kurang tepat karena pemeriksaan awal.",
+        "D": "SALAH. Hapusan darah tebal kurang tepat karena malaria.",
+        "E": "SALAH. Kultur darah minggu 3 kurang tepat karena kultur feses."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun datang ke IGD dengan keluhan penis ereksi yang menetap sejak 6 jam yang lalu. Keluhan disertai nyeri hebat dan timbul terus menerus tanpa adanya stimulasi seksual. Pasien memiliki riwayat penyakit darah dan rutin transfusi. Pada pemeriksaan fisik didapatkan penis dalam keadaan ereksi, tegang, warna kulit tampak lebih gelap,dan nyeri tekan. Glans penis tampak pucat. Tanda vital dalam batas normal. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Priapismus non iskemik",
+        "B": "Disfungsi ereksi",
+        "C": "Priapismus high flow",
+        "D": "Priapismus low flow",
+        "E": "Peyronie disease"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Priapismus low flow). Ringkasan klinis: K L A S I F I K A S I DEFINISI ETIOLOGI Keadaan dimana penis terus dalam posisi ereksi dan tidak berhubungan dengan stimulasi seksual (lebih dari 4 jam) ;  Primer (idiopatik) ;  Sekunder 1. Hematologi (sickle cell anemia, thalasemia) 2. Neurologi 3. Tumor (metastatic cancer) 4. Trauma perineal, pelvic, penis 5. Iatrogenik 6. Obat-obatan (antikoagulan, antihipertensi, antidepressant, injeksi intrakaverna, alpha- blocker, metilfenidat, kokain) 7. Infeksi 8.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Priapismus non iskemik kurang tepat karena Sinonim priapismus high flow.",
+        "B": "SALAH. Disfungsi ereksi kurang tepat karena TIdak mampu untuk mencapai atau mempertahankan ereksi.",
+        "C": "SALAH. Priapismus high flow kurang tepat karena Sering ada riwayat traum, nyeri ringan-sedang, tidak terlalu tegang, penis berwarna merah.",
+        "D": "BENAR. Priapismus low flow merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Peyronie disease kurang tepat karena Penis melengkung saat ereksi akibat plak fibrotik pada tunika albuginea."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang anak perempuan berusia 6 tahun dibawa ke puskesmas oleh Ibunya dengan keluhan mudah lelah, dan nyeri pada tulangnya. Diketahui anak sering mengalami batuk pilek dan jika mimisan sulit berhenti. Pemeriksaan tanda vital HR 100x/m, RR 24x/m, Suhu 37.9 C, abdomen didapatkan hepatosplenomegali. Hasil pemeriksaan laboratorium didapatkan anemia, trombositopenia, dan leukositosis. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Immune thrombocytopenic purpura",
+        "B": "Anemia aplastik",
+        "C": "Polisitemia vera",
+        "D": "Leukemia",
+        "E": "Multiple myeloma"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Leukemia). Ringkasan klinis: LEUKEMIA 2 Acute Chronic Myeloid Acute Myeloid Leukemia (AML) Chronic Myeloid Leukemia (CML) Lymphoid Acute Lymphoblastic Leukemia (ALL) Chronic Lymphocytic Leukemia (CLL) PREDILEKSI USIA GEJALA KLINIS LAB ALL Anak-anak >> Demam, lemas,nyeri tulang dan sendi, perdarahan, hepatosplenomegali dan limfadenopati Anemia, leukositosis, trombositopenia Blast > 20% AML Dewasa (80%)Anak-anak Demam, lemas, penurunan BB, perdarahan, hepatosplenomegali Anemia, leukositosis, trombositopeniaAuer rod (+)Blast > 20% CLL Dewasa(> 65.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Immune thrombocytopenic purpura kurang tepat karena Gejala terdapat memar memar atau purpura.",
+        "B": "SALAH. Anemia aplastik kurang tepat karena Seharusnya leukosit juga menurun.",
+        "C": "SALAH. Polisitemia vera kurang tepat karena Tidak anemia.",
+        "D": "BENAR. Leukemia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Multiple myeloma kurang tepat karena Umumnya pada orang tua, gangguan ginjal, dan lesitulang."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "No. 118 Tn. Salman, 24 tahun, datang ke poli dengan keluhan pucat sejak 2 bulan yang lalu. Tidak ada perdarahan dari gusi, BAB berdarah, BAK berdarah. Keluhan disertai dengan jidat yang tampak lebih menonjol. Riwayat keluhan serupa pada saudara kandung yang sudah meninggal. Pemeriksaan fisik didapatkan S 36,7, TD 110/85, HR 90, wajah pucat, konjungtiva anemis, sklera ikterik, splenomegali, frontal bossing (+). Pemeriksaan laboratorium didapatkan Hb 10, MCV 76, indeks Mentzer <13. Apa kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi besi",
+        "B": "Thalasemia",
+        "C": "Anemia penyakit kronis",
+        "D": "Leukemia",
+        "E": "Anemia hemolitik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dewasa muda mengalami anemia kronik disertai tanda hemolisis (sklera ikterik dan splenomegali) serta hiperplasia sumsum tulang kompensatorik berupa frontal bossing. Adanya riwayat keluarga dengan keluhan serupa dan indeks Mentzer < 13 pada anemia mikrositik menguatkan diagnosis talasemia. Pemeriksaan analisis hemoglobin (elektroforesis Hb atau HPLC) diperlukan untuk menentukan tipe dan derajat keparahan talasemia sebagai dasar perencanaan transfusi maupun kelasi besi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia defisiensi besi memiliki indeks Mentzer (MCV/eritrosit) > 13 dan tidak menimbulkan ikterus, splenomegali, maupun deformitas tulang seperti frontal bossing.",
+        "B": "BENAR. Anemia mikrositik (MCV 76 fL) dengan indeks Mentzer < 13, riwayat keluarga serupa, sklera ikterik, splenomegali, dan frontal bossing merupakan gambaran klasik talasemia.",
+        "C": "SALAH. Anemia penyakit kronis umumnya bersifat normositik normokrom dan tidak berhubungan dengan eritropoiesis ekstramedular yang memicu frontal bossing.",
+        "D": "SALAH. Leukemia biasanya ditandai oleh kelainan seri leukosit, trombositopenia, serta tanda perdarahan atau infeksi, bukan hemolisis kronik dengan perubahan tulang kraniofasial.",
+        "E": "SALAH. Anemia hemolitik didapat umumnya normositik dan tidak selalu disertai riwayat keluarga meninggal dengan keluhan serupa maupun deformitas tulang sejak pertumbuhan."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 21 tahun datang ke poliklinik RS dengan keluhan terdapat bercak merah di kedua pipi seperti bentuk kupu-kupu saat terpapar sinar matahari sejak 3 bulan lalu. Keluhan disertai nyeri sendi, sering sariawan, dan kadang demam. Pemeriksaan fisik didapatkan tanda vital dalam batas normal, conjungtiva anemis(+/+). Hasil pemeriksaan laboratorium didapatkan Hb 8.50 mg/dL, Trombosit 120.000, Leukosit 2.500, ANA test(+). Apakah diagnosis kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Talasemia",
+        "B": "Anemia aplastik",
+        "C": "SLE",
+        "D": "Anemia hemolitik",
+        "E": "Leukemia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (SLE). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SLE SLE SLE → Penyakit autoimun dengan etiologi yang belum jelas dimana sistem imun menyerang jaringan tubuh sendiri dan menyebabkan kerusakan organ sistemik. Faktor risiko: ;  Perempuan usia 20-50 tahun ;  Ras Afrika-Amerika ;  Merokok ;  Paparan sinar UV ;  Obat 3A Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Talasemia kurang tepat karena Gejala anemia, splenomegali.",
+        "B": "SALAH. Anemia aplastik kurang tepat karena Gejala anemia, lab: pansitopenia.",
+        "C": "BENAR. SLE merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Anemia hemolitik kurang tepat karena Gejala anemia, ikterik, splenomegali.",
+        "E": "SALAH. Leukemia kurang tepat karena Keganasan sel darah putih (ALL, AML, CLL, CML)."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "An. K usia 4 tahun dibawa ibunya ke Puskesmas karena keluhan tubuhnya lebih kecil dibanding teman seusianya. Diketahui bahwa anak memiliki riwayat anak sulit makan, makan hanya 2-3 sendok per hari, serta tidak suka minum susu. Pada pemeriksaan antropometri didapatkan BB 11 kg, TB 80 cm. Setelah dilakukan ploting ke kurva pertumbuhan WHO, didapatkan BB/U < -2 SD, TB/U < -2 SD, BB/TB < -3 SD. Apa diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gizi kurang, severe stunting",
+        "B": "Gizi buruk, severe stunting",
+        "C": "Gizi buruk, stunting",
+        "D": "Gizi kurang, stunting",
+        "E": "Underweight, stunting"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Berdasarkan kurva pertumbuhan WHO, anak dengan BB/TB < -3 SD didiagnosis sebagai gizi buruk (severely wasted) dan TB/U < -2 SD diklasifikasikan sebagai stunting (pendek), sementara BB/U < -2 SD menunjukkan berat badan kurang. Kekurangan asupan makronutrien dan mikronutrien kronis akibat kesulitan makan menyebabkan gangguan pertumbuhan linear (stunting) sekaligus defisit massa tubuh akut-kronis. Tatalaksana utama meliputi tata laksana gizi buruk (fase stabilisasi, transisi, dan rehabilitasi dengan F-75/F-100) serta edukasi pola makan dan stimulasi tumbuh kembang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gizi kurang ditandai BB/TB antara -2 SD hingga -3 SD, sedangkan pasien memiliki BB/TB < -3 SD yang masuk kategori gizi buruk, serta TB/U < -2 SD belum memenuhi kriteria severe stunting (< -3 SD).",
+        "B": "SALAH. Meskipun status gizinya adalah gizi buruk (BB/TB < -3 SD), kriteria severe stunting membutuhkan TB/U < -3 SD sedangkan pasien hanya < -2 SD.",
+        "C": "BENAR. Nilai BB/TB < -3 SD menunjukkan gizi buruk (severely wasted) dan TB/U < -2 SD (hingga -3 SD) menunjukkan stunting (perawakan pendek).",
+        "D": "SALAH. Pasien mengalami BB/TB < -3 SD yang diklasifikasikan sebagai gizi buruk (severely wasted), bukan gizi kurang.",
+        "E": "SALAH. Istilah underweight (BB/U < -2 SD) tidak mencerminkan kondisi wasting berat (BB/TB < -3 SD) yang perlu diprioritaskan sebagai diagnosis gizi buruk."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita 31 tahun datang dengan keluhan lemah dan pucat disertai muncul bintik kemerahan di kedua tangan. Pemeriksaan laboratorium didapatkan Hb 8,9, leukosit 3.300, trombosit 72.000. Dari pemeriksaan biopsi sumsum tulang didapatkan gambaran hiposeluler, sumsum tulang terisi vakuola lemak. Pasien tidak ada riwayat mengkonsumsi obat obatan sebelumnya. Apakah diagnosis yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acute leukemia",
+        "B": "Anemia hemolitik",
+        "C": "ITP",
+        "D": "Leukemia kronis",
+        "E": "Anemia Aplastik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami anemia aplastik idiopatik yang ditegakkan dari gejala perdarahan mukokutan dan anemia disertai pansitopenia pada darah tepi serta gambaran biopsi sumsum tulang hiposeluler yang terisi jaringan lemak. Kerusakan atau destruksi sel punca hematopoietik (sering kali dimediasi oleh mekanisme autoimun sel T) menyebabkan kegagalan produksi seluruh lini sel darah di sumsum tulang. Tatalaksana definitif meliputi transplantasi sel punca alogenik pada pasien muda yang memiliki donor sesuai atau terapi imunosupresif (ATG dan siklosporin) disertai perawatan suportif transfusi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Leukemia akut ditandai oleh sumsum tulang yang hiperseluler akibat infiltrasi masif sel blas, bukan sumsum tulang hiposeluler yang terisi lemak.",
+        "B": "SALAH. Anemia hemolitik hanya menurunkan kadar hemoglobin dengan respons hiperplasia eritroid di sumsum tulang, bukan menyebabkan pansitopenia dan sumsum tulang hiposeluler.",
+        "C": "SALAH. Idiopathic thrombocytopenic purpura (ITP) menyebabkan trombositopenia terisolasi dengan kadar hemoglobin serta leukosit normal dan jumlah megakariosit sumsum tulang yang meningkat.",
+        "D": "SALAH. Leukemia kronis menunjukkan leukositosis nyata dan sumsum tulang yang hiperseluler, bertolak belakang dengan temuan hiposeluler pada kasus ini.",
+        "E": "BENAR. Anemia aplastik ditegakkan berdasarkan adanya pansitopenia (penurunan Hb, leukosit, dan trombosit) disertai gambaran biopsi sumsum tulang yang hiposeluler dan tergantikan oleh vakuola lemak."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 38 tahun datang ke poliklinik penyakit dalam dengan keluhan nyeri pada pada lutut kiri sejak 3 hari lalu. Keluhan disertai lutut sulit digerakan, bengkak, dan demam. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 94 x/menit, RR 20 x/menit, T 38.5˚C, a/r genu sinistra: eritema(+), edema(+), nyeri tekan(+), ROM terbatas. Pemeriksaan lab didapatkan leukositosis. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gout artritis",
+        "B": "Septik artritis",
+        "C": "Rheumatoid artritis",
+        "D": "Osteoartritis",
+        "E": "Osteoporosis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Septik artritis). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ARTRITIS SEPTIK K L A S I F I K A S I ARTRITIS SEPTIK Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A ETIOLOGI ;  Staphylococcus aureus ;  Streptococcus ;  Neisseria gonorrhoeae ;  Basil gram (-) → E. coli, Proteus mirabilis, Klebsiella, Enterobacter, Pseudomonas areruginosa 0813 3723 4987 DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 ANAMNESIS ;  Nyeri sendi akut (mono >> poliartikular) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gout artritis kurang tepat karena Predileksi: MTP-1 (podagra).",
+        "B": "BENAR. Septik artritis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Rheumatoid artritis kurang tepat karena Nyeri sendi simetris bilateral, kaku sendi >1 jam, autoimun.",
+        "D": "SALAH. Osteoartritis kurang tepat karena Nyeri sendi, kaku sendi < 30 mnt, krepitasi, umumnya disendi lutut.",
+        "E": "SALAH. Osteoporosis kurang tepat karena Penurunan densitas massa tulang 0813 3723 4987."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter ingin menguji sensitivitas dari uji saliva dalam mendiagnosis COVID-19 terhadap uji baku emasnya, yaitu RT-PCR nasofaring COVID-19. Sebanyak 500 penderita COVID-19 gejala ringan dikumpulkan untuk menjadi subjek penelitian. Dari jumlah tersebut, 300 orang ditemukan memiliki hasil RT PCR nasofaring positif. Dari jumlah tersebut, terdapat 250 orang yang juga memiliki hasil uji saliva (+). Maka sensitivitas alat diagnosis COVID-19 berbasis saliva tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "80%",
+        "B": "83%",
+        "C": "60%",
+        "D": "53%",
+        "E": "50%"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (83%). Ringkasan klinis: UJI DIAGNOSTIK Sudigdo Sastroasmoro & Sofyan Ismael. 2014, Dasar-dasar Metodologi Penelitian Klinis, Edisi ke-5, Jakarta: Sagung Seto Baku emas / disease (+) Baku emas/ disease (-) Total Alat uji baru (+) A B A+B Alat uji baru (-) C D C+D Total A+C B+D AB+C+D Sensitivitas : A/(A+C) Spesifitas : D/(B+D) PPV : A/(A+B) NPV : D/(C+D) A : true positive B : false positive C : false negative D : true negative ;  Sensitivitas ➔ kemampuan alat mendeteksi penyakit;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 80% kurang tepat karena Kurang tepat.",
+        "B": "BENAR. 83% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. 60% kurang tepat karena Kurang tepat.",
+        "D": "SALAH. 53% kurang tepat karena Kurang tepat.",
+        "E": "SALAH. 50% kurang tepat karena Kurang tepat."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Pasien wanita usia 20 tahun mengeluh sering mengalami gusi berdarah dan mimisan. Pasien juga mengeluhkan pusing, badan terasa lemas, dan sering mengalami demam. Pada pemeriksaan fisik pasien tampak pucat, tensi 100/60 mmHg, RR 19x/menit, suhu 37,2oC, nadi 89x/menit. Pemeriksaan darah lengkap didapatkan Hb 8,1 g/dl. Hasil pemeriksaan hapusan darah tepi menunjukkan sel darah normokromik normositer. Pemeriksaan sumsum tulang didapatkan hasil sumsum tulang yang hiposelular dan berlemak. Diagnosis pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia aplastik",
+        "B": "Limfoma hodgkin",
+        "C": "Anemia akibat penyakit kronis",
+        "D": "AIHA",
+        "E": "Leukimia akut"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Anemia aplastik). Ringkasan klinis: C. Anemia aplastik Keyword: ;  Keluhan: sering mengalami gusi berdarah, mimisan, pusing, badan terasa lemas, dan demam. ;  PF: pasien tampak pucat ;  Pemeriksaan penunjang: Hb 8,1 g/dl. Hasil pemeriksaan hapusan darah tepi menunjukkan sel darah normokromik normositer. Pemeriksaan sumsum tulang didapatkan hasil sumsum tulang yang hiposelular dan berlemak. Diagnosis pada pasien ini adalah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Anemia aplastik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Limfoma hodgkin kurang tepat karena khas: reed-sternberg cell.",
+        "C": "SALAH. Anemia akibat penyakit kronis kurang tepat karena ada penyakit dasar sebagai penyebab.",
+        "D": "SALAH. AIHA kurang tepat karena Coomb’s test positif.",
+        "E": "SALAH. Leukimia akut kurang tepat karena leukositosis+bisitopenia."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Seorang pasien perempuan berusia 22 tahun datang ke puskesmas dengan keluhan sering mengecek pintu rumah walaupun sudah terkunci. Pasien mengaku bahwa keluhan tarsebut sudah dirasakan beberapa tahun yang lalu dan semakin lama semakin dirasakan mengganggu. Pasien juga sering pulang kerumah untuk mengecek kompor apakah sudah mati saat jam kantor, pasien sadar bahwa kebiasaan tersebut mengganggu karena melakukan kegiatan ini berulangulang. Apakah diagnosis yang tepat untuk kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan obsesif hoarding",
+        "B": "Gangguan obsesif contamination Soal 39",
+        "C": "Gangguan obsesif symmetrical",
+        "D": "Gangguan obsesif intrussive thought",
+        "E": "Gangguan obsesif checking"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Dorongan berulang yang bersifat mengganggu dan disadari tidak rasional untuk mengecek pintu terkunci maupun kompor hingga mengganggu pekerjaan menunjukkan gangguan obsesif kompulsif (OCD) subtipe checking. Pikiran obsesif berupa keraguan patologis memicu ansietas yang diredakan sementara melalui perilaku kompulsif memeriksa objek secara repetitif. Penatalaksanaan lini pertama adalah psikoterapi Exposure and Response Prevention (ERP) yang dapat dikombinasikan dengan antidepresan golongan SSRI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan obsesif hoarding ditandai oleh kesulitan membuang dan kebiasaan menimbun barang yang tidak diperlukan, bukan memeriksa berulang kali.",
+        "B": "SALAH. Gangguan obsesif contamination berfokus pada ketakutan berlebihan terhadap kotoran atau kuman yang disertai kompulsi mencuci atau membersihkan berulang.",
+        "C": "SALAH. Gangguan obsesif symmetrical ditandai oleh dorongan menyusun atau menata benda agar simetris dan tepat secara berlebihan.",
+        "D": "SALAH. Gangguan obsesif intrusive thought merujuk pada pikiran berulang yang mengganggu tanpa harus disertai tindakan motorik kompulsif memeriksa pintu atau kompor.",
+        "E": "BENAR. Kebiasaan berulang memeriksa pintu yang sudah terkunci dan kompor secara terus-menerus meski disadari mengganggu dan tidak masuk akal (ego-distonik) merupakan ciri khas gangguan obsesif kompulsif tipe checking."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 32 tahun datang ke IGD dengan keluhan lemas sejak 2 minggu SMRS. Sebelumnya pasien tidak nafsu makan dan cepat lelah yang dirasakan sejak 3 bulan. Pemeriksaan fisik muka dan telapak tangan tampak pucat; TD 120/80, RR 20x/menit; HR 80x/menit; konjungtiva anemis (+). Pemeriksaan laboratorium Hb 9.2, leukosit 5400, trombosit 250.000, MCV 125; MCH 25; MCHC 35%. Pemeriksaan HDT didapatkan gambaran neutrophil hipersegmented. Apa diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Thalassemia",
+        "B": "Anemia aplastik",
+        "C": "Anemia defisiensi Fe",
+        "D": "Anemia megaloblastik",
+        "E": "Anemia defisiensi G6PD 30. Seorang anak perempuan berusia 4 tahun dibawa ke IGD dengan keluhan tampak pucat. Pada pemeriksaan fisik didapatkan konjungtiva anemis, sklera ikterik, dan hepatosplenomegali. Pada pemeriksaan radiologis, terdapat gambaran hair on end appearance. Diagnosis yang paling mungkin pada kasus ini adalah?"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien perempuan dengan gejala sindrom anemia, nilai MCV meningkat tajam (125 fL), serta temuan neutrofil hipersegmentasi pada hapusan darah tepi (HDT) secara khas menunjukkan diagnosis anemia megaloblastik. Kelainan ini terjadi akibat gangguan maturasi inti sel hematopoietik karena defisiensi vitamin B12 atau asam folat yang menghambat sintesis DNA. Tata laksana utamanya meliputi identifikasi penyebab defisiensi serta suplementasi sianokobalamin (vitamin B12) dan/atau asam folat sesuai indikasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Talasemia menyebabkan anemia mikrositik hipokrom dengan kadar MCV rendah dan sesuai dengan fragmen soal nomor 30 pada opsi E, bukan dengan MCV 125 fL dan neutrofil hipersegmentasi.",
+        "B": "SALAH. Anemia aplastik umumnya bermanifestasi sebagai pansitopenia (anemia, leukopenia, dan trombositopenia) dengan MCV normositik.",
+        "C": "SALAH. Anemia defisiensi besi memberikan gambaran eritrosit mikrositik hipokrom dengan MCV dan MCH yang rendah.",
+        "D": "BENAR. Anemia megaloblastik ditandai oleh anemia makrositik (MCV 125 fL) akibat gangguan sintesis DNA (defisiensi vitamin B12 atau asam folat) dengan temuan patognomonik neutrofil hipersegmentasi pada hapusan darah tepi.",
+        "E": "SALAH. Anemia defisiensi G6PD merupakan anemia hemolitik normositik akibat stres oksidatif dengan temuan bite cells atau Heinz bodies, dan opsi ini juga memuat fragmen soal talasemia."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang anak laki2 usia 10 tahun datang ke poli anak bersama ibunya dengan keluhan sering mimisan sejak 5 bulan yg lalu. Paman pasien meninggal karena kanker darah 1 tahun yg lalu. Dari hasil pemeriksaan fisik ditemukan hepar lien teraba. Dokter curiga pasien menderita sakit yg sama dengan pamannya. Hasil pemeriksaan penunjang yang diharapkan adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia, Leukositosis, Trombositosis, neutrofilia",
+        "B": "Anemia, Leukopenia, Trombositopenia, neutropenia",
+        "C": "Anemia, Leukositosis, Trombositosis, eosinofilia",
+        "D": "Polisitemia, Leukopenia, Trombositosis, limfositosis",
+        "E": "Anemia, Leukositosis, Trombositopenia, neutropenia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Anemia, Leukositosis, Trombositopenia, neutropenia). Ringkasan klinis: E. Anemia, Leukositosis, Trombositopenia, Neutropenia Keyword: ;  Anak laki2 usia 10 tahun dengan keluhan sering mimisan sejak 5 bulan yg lalu. ;  Riwayat penyakit keluarga : paman pasien meninggal karena kanker darah 1 tahun yg lalu. ;  Pemeriksaan fisik : hepar lien teraba. ;  Dokter curiga pasien menderita sakit yg sama dengan pamannya Hasil pemeriksaan penunjang yang diharapkan adalah… Leukemia Akut ;  Merupakan keganasan tersering pada anak ;  Pembagian : ;  Acute Lymphoblastic Leukemia (ALL) → tersering ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia, Leukositosis, Trombositosis, neutrofilia kurang tepat karena kurang relevan.",
+        "B": "SALAH. Anemia, Leukopenia, Trombositopenia, neutropenia kurang tepat karena kurang relevan.",
+        "C": "SALAH. Anemia, Leukositosis, Trombositosis, eosinofilia kurang tepat karena kurang relevan.",
+        "D": "SALAH. Polisitemia, Leukopenia, Trombositosis, limfositosis kurang tepat karena kurang relevan.",
+        "E": "BENAR. Anemia, Leukositosis, Trombositopenia, neutropenia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter puskesmas akan melaksanakan sosialisasi terkait cuci tangan yang baik dan benar. Program ini dilaksanakan guna memutus mata rantai penyakit diare yang mewabah di wilayah tersebut.. Sebelum melaksanakan kegiatan tersebut, dokter ingin mengetahui presentase jumlah penderita baru yang terdiagnosis diare dalam trimester 1 tahun 2018. Istilah data epidemiologi yang dimaksud adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prevalensi",
+        "B": "Insidensi",
+        "C": "Case Fatality Rate",
+        "D": "Attack rate",
+        "E": "Prevalence rate"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Attack rate). Ringkasan klinis: UKURAN FREKUENSI PENYAKIT ;  Z Ismah. 2018, Bahan Ajar Dasar Epidemiologi ;  Bonita R et al. 2006. Basic Epidemiology, Edisi 2. Geneva: World Health Organization Press, hal 18-22 ;  Kemenkes RI. Definisi Operasional Juknis Profil Kesehatan 2019. No Jenis Pengertian Rumus 1 Prevalensi jumlah total seluruh penderita suatu penyakit, baik penderita lama dan baru pada kelompok masyarakat tertentu dalam suatu waktu tertentu 2 Insidensi jumlah kejadian kasus atau penderita baru suatu penyakit yang ditemukan pada populasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prevalensi kurang tepat karena Jumlah seluruh penderita penyakit, baik kasus baru danlama.",
+        "B": "SALAH. Insidensi kurang tepat karena Jumlah penderita baru suatu penyakit.",
+        "C": "SALAH. Case Fatality Rate kurang tepat karena Jumlah seluruh kematian akibat penyakit dibandingjumlah seluruh penderita penyakit.",
+        "D": "BENAR. Attack rate merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Prevalence rate kurang tepat karena Jumlah total seluruh penderita penyakit dalampersentase."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "No. 76 Seorang perempuan berusia 28 tahun datang ke puskesmas dengan keluhan cepat lelah, berdebar, dan sering merasa pusing sejak 2 bulan terakhir. Pasien adalah vegetarian ketat selama 3 tahun karena kepercayaan yang dianut, dan sama sekali tidak mengkonsumsi produk hewani. Pada pemeriksaan fisik ditemukan konjungtiva pucat dan glossitis (+). Hasil laboratorium menunjukkan Hb 8,2 g/dL, MCV 112 fL, MCH 34 pg, serta hypersegmented neutrophils pada hapusan darah tepi. Diagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi vitamin B12",
+        "B": "Anemia defisiensi vitamin B9",
+        "C": "Anemia defisiensi vitamin B6",
+        "D": "Anemia makrositik",
+        "E": "Anemia penyakit kronis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anemia makrositik (MCV 112 fL) disertai glositis dan neutrofil hipersegmentasi pada hapusan darah tepi dengan riwayat vegetarian ketat selama 3 tahun khas untuk anemia megaloblastik akibat defisiensi vitamin B12. Vitamin B12 hanya bersumber dari produk hewani dan berperan sebagai kofaktor sintesis DNA sehingga kekurangannya menghambat pematangan inti eritrosit. Tatalaksana meliputi suplementasi vitamin B12 (sianokobalamin oral dosis tinggi atau parenteral) dan edukasi nutrisi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Diet vegetarian ketat jangka panjang menyebabkan defisiensi vitamin B12 yang bersumber dari produk hewani sehingga menimbulkan anemia megaloblastik dengan MCV tinggi, glositis, dan neutrofil hipersegmentasi.",
+        "B": "SALAH. Defisiensi asam folat (vitamin B9) memang menyebabkan anemia megaloblastik, namun jarang terjadi pada vegetarian karena banyak terdapat dalam sayuran hijau.",
+        "C": "SALAH. Defisiensi vitamin B6 mengganggu sintesis heme dan lebih sering menyebabkan anemia sideroblastik dengan gambaran mikrositik atau normositik.",
+        "D": "SALAH. Anemia makrositik hanya menggambarkan ukuran sel darah merah (MCV tinggi) secara umum, bukan diagnosis etiologi spesifik pasien.",
+        "E": "SALAH. Anemia penyakit kronis umumnya bersifat normositik normokromik atau mikrositik dengan kadar feritin normal atau meningkat."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki usia 36 tahun datang ke RS dengan keluhan pusing dan badan lemas sejak 1 bulan yang lalu. Pasien mempunyai kebiasaan mengkonsumsi minuman beralkohol setiap hari. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, konjungtiva anemis. Pemeriksaan lab Hb 8,5 g/dL, leukosit 6.000/µL, platelet 200.000/µL, MCV 110 fL. Apakah diagnosis pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi vit B12",
+        "B": "Anemia defisiensi vit B9",
+        "C": "Anemia defisiensi besi",
+        "D": "Anemia ec penyakit kronik",
+        "E": "Anemia hemolitik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Anemia defisiensi vit B9). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA MEGALOBLASTIK ANEMIA MEGALOBLASTIK 3A Vitamin B12 deficiency ;  Causes ;  Diet poor in meat ;  Pernicious anemia ;  Gastric or ileal surgery or bypass ;  Lack of gastric acid Folate deficiency ;  Diet poor in vegetables ;  Alcoholism, drugs, small bowel ;  Disease or hemolysis Gejala Klinis ;  Gejala anemia ;  Glossitis, angular cheilosis, hipertrofi gingiva ;  Gejala neurologis (parestesia, ataksia, demensia, gangguan penglihatan) Gejala Klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia defisiensi vit B12 kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Anemia defisiensi vit B9 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Anemia defisiensi besi kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Anemia ec penyakit kronik kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Anemia hemolitik kurang tepat karena Tidak tepat."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Perempuan berusia 47 tahun datang ke puskesmas dengan keluhan nyeri pada jari sejak 7 hari yang lalu. Keluhan nyeri terasa di pangkal jari tengah dan telunjuk. Pasien juga mengeluhkan terkadang jari terkunci, tidak dapat diluruskan lagi setelah ditekuk. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan fisik didapatkan bunyi “klik” pada sisi palmar metacarpophalangeal jari tengah dan telunjuk. Apakah diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Median Nerve Palsy",
+        "B": "Carpal Tunnel Syndrome",
+        "C": "Mallet Finger",
+        "D": "Trigger Finger",
+        "E": "Flexor Tenosynovitis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Trigger Finger). Ringkasan klinis: TRIGGER FINGER 3A ;  Pembengkakan fusiform dan terbentuknya nodulus pada tendo otot fleksor jari daerah metakarpofalangeal ;  Gejala dan tanda khas: ;  Nyeri sendi interfalangeal proksimal pada pagi hari. ;  Bila jari difleksikan akan sulit untuk diekstensikan kembali ;  Bila diekstensikan secara pasif akan timbul bunyi ”klek” disertai nyeri di daerah metacarpofalangeal ;  Pada PF akan ditemukan tendovaginitis otot-otot fleksor jari tangan dan nyeri sendi interfalangeal ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Median Nerve Palsy kurang tepat karena gangguan fungsi N. medianus, yang dapat menyebabkankombinasi gangguan motorik, sensorik, dan fungsi oposisi ibu jari..",
+        "B": "SALAH. Carpal Tunnel Syndrome kurang tepat karena Neuropati akibat tekanan terhadap N. Medianus di dalam terowongan karpal. Gejala khas: parestesia pada jari 1-3, terutama pada malam hari, berkurang bila memijat atau menggerakan tangan atau meletakkan tangan pada posisi yang lebih tinggi.",
+        "C": "SALAH. Mallet Finger kurang tepat karena Cedera pada extensor digitorum tendon di ujung jari, tepatnya pada distal interphalangeal (DIP) joint. Akibatnya pasien tidak mampu melakukan ekstensi aktif pada sendi DIP..",
+        "D": "BENAR. Trigger Finger merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Flexor Tenosynovitis kurang tepat karena Peradangan pada selubung (tendon sheath) tendon fleksor jari.."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang pria usia 50 tahun datang ke polilinik RS dengan keluhan sering mimisan sejak seminggu terakhir. Mimisan terjadi hampir setiap hari ketika mengorek hidung atau membuang ingus. Pasien mempunyai riwayat operasi pemotongan usus pada 3 bulan lalu. Pemeriksaan fisik didapatkan TD 130/80 mmHg, HR 88x/m, RR 20x/m, T 36.5 C, serta terdapat memar (+) di lutut dan tungkai bawah bilateral. Pemeriksaan penunjang didapatkan Hb 11 g/dL, Trombosit 200.000, dan PT memanjang. Apakah kemungkinan kondisi yang terjadi pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia aplastik",
+        "B": "Idiopathic Thrombocytopenic Purpura",
+        "C": "Defisiensi Vitamin K",
+        "D": "Thalasemia beta mayor",
+        "E": "Hemofilia klasik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Defisiensi Vitamin K). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com Defisiensi Vitamin K K L A S I F I K A S I Vitamin K Terdapat 2 jenis bentuk vitamin K alami : Vitamin KI (filoquinon) dari sumber hewani & nabati dan Vitamin KII (menaquinon) yang disintesis oleh flora normal usus. Pro-vitamin disintesis dalam bentuk vitamin KIII (menadione) dan dikonversi menjadi menaquinon oleh hepar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia aplastik kurang tepat karena Lab darah: pansitopenia.",
+        "B": "SALAH. Idiopathic Thrombocytopenic Purpura kurang tepat karena Manifestasi perdarahan, trombositopenia.",
+        "C": "BENAR. Defisiensi Vitamin K merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Thalasemia beta mayor kurang tepat karena Herediter, gejala anemia hemolitik, mongoloid facies, splenomegali.",
+        "E": "SALAH. Hemofilia klasik kurang tepat karena Herediter, jumlah trombosit normal, clotting time dan aPTT memanjang, PT dan bleeding time normal, kekurangan faktor VIII 0813 3723 4987."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan usia 21 tahun datang ke IGD dengan keluhan lemas, pucat, mata dan kulit tampak kekuningan. Dari hasil pemeriksaan fisik didapatkan lien di schuffner 3 . Dari hasil pemeriksaan penunjang didapatkan Hb 7,1 g/dl, MCV 86 fl, MCH 28 pg, bilirubin indirek meningkat, retikulositosis, peningkatan serum haptoglobulin. Apakah pemeriksaan penunjang utama pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Analisis sumsum tulang",
+        "B": "Coomb’s test",
+        "C": "Index eritrosit",
+        "D": "Hb elektroforesis",
+        "E": "Hapusan darah tepi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Coomb’s test). Ringkasan klinis: E. Coomb’s test Keyword: ;  Keluhan: lemas, pucat, mata dan kulit tampak kekuningan. ;  PF: lien Schuffner 3 ;  Pemeriksaan penunjang: Hb 7,1 g/dl, MCV 86 fl, MCH 28 pg, bilirubin indirek meningkat, retikulositosis, peningkatan serum haptoglobulin. Pemeriksaan penunjang utama pada penyakit tersebut adalah... AIHA Definisi: Merupakan suatu kelainan dimana terdapat autoantibodi terhadap sel-sel eritrosit sehingga eritrosit mudah lisis dan umur eritrosit memendek. Gejala dan tanda: Lemas, mudah capek, sesak napas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Analisis sumsum tulang kurang tepat karena untuk anemia aplastik.",
+        "B": "BENAR. Coomb’s test merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Index eritrosit kurang tepat karena kurang spesifik.",
+        "D": "SALAH. Hb elektroforesis kurang tepat karena untuk Thalasemia.",
+        "E": "SALAH. Hapusan darah tepi kurang tepat karena kurang spesifik."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang pria usia 68 tahun datang ke IGD dengan keluhan mudah lelah dan demam berulang sejak 2 bulan yang lalu. Pemeriksaan fisik TD 110/70 mmHg, HR 88 kpm, RR 24 kpm, T 38,2, konjungtiva anemis, sklera tidak ikterik, hepatosplenomegali (+). Pemeriksaan lab Hb 6,7 g/dL, leukosit 70.000/mm3, trombosit 60.000/mm3. Pemeriksaan apusan darah tepi dijumpai seperti berikut. Apakah diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia aplastik",
+        "B": "CLL",
+        "C": "CML",
+        "D": "AML",
+        "E": "ALL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (CLL). Ringkasan klinis: LEUKEMIA 2 Acute Chronic Myeloid Acute Myeloid Leukemia (AML) Chronic Myeloid Leukemia (CML) Lymphoid Acute Lymphoblastic Leukemia (ALL) Chronic Lymphocytic Leukemia (CLL) PREDILEKSI USIA GEJALA KLINIS LAB ALL Anak-anak >> Demam, lemas,nyeri tulang dan sendi, perdarahan, hepatosplenomegali dan limfadenopati Anemia, leukositosis, trombositopenia Blast > 20% AML Dewasa (80%)Anak-anak Demam, lemas, penurunan BB, perdarahan, hepatosplenomegali Anemia, leukositosis, trombositopeniaAuer rod (+)Blast > 20% CLL Dewasa(> 65.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia aplastik kurang tepat karena Pansitopenia.",
+        "B": "BENAR. CLL merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. CML kurang tepat karena Leukemia mieloid kronik Apusan darah terpi dijumpai mielosit.",
+        "D": "SALAH. AML kurang tepat karena Leukemia mieloid akut Apusan darah tepi dijumpai auer rod.",
+        "E": "SALAH. ALL kurang tepat karena Leukemia limfoblastikakut anak-anak, apusan darah tepi dijumpai sel blast > 20%."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "An. T usia 8 tahun dibawa ke poliklinik dengan keluhan bengkak dan kemerahan di sekitar pergelangan kaki sejak 2 minggu. Diketahui sejak kecil pasien sering mimisan dan perdarahan pada gusi berulang. Pada pemeriksaan fisik didapatkan HR 95, RR 30, suhu 37.0°C, hemarthrosis (+). Pada pemeriksaan penunjang didapatkan BT normal, PT normal, APTT memanjang, dan defisiensi faktor VIII. Apakah diagnosis yang paling mungkin pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemofilia B",
+        "B": "ITP",
+        "C": "Hemofilia C",
+        "D": "Hemofilia A",
+        "E": "HSP Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak laki-laki dengan riwayat perdarahan berulang sejak kecil, hemarthrosis pada pergelangan kaki, BT normal, PT normal, APTT memanjang, dan defisiensi faktor VIII didiagnosis sebagai Hemofilia A. Gangguan jalur koagulasi intrinsik akibat defisiensi faktor VIII menghambat pembentukan bekuan fibrin stabil sehingga memicu perdarahan dalam rongga sendi dan mukosa. Tatalaksana utamanya adalah pemberian konsentrat faktor VIII intravena (on-demand atau profilaksis) serta imobilisasi dan kompres dingin pada sendi yang mengalami hemarthrosis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hemofilia B disebabkan oleh defisiensi faktor IX (Christmas disease), bukan defisiensi faktor VIII.",
+        "B": "SALAH. Immune Thrombocytopenic Purpura (ITP) ditandai trombositopenia dengan pemanjangan bleeding time (BT) serta manifestasi perdarahan mukokutan seperti petekie, tanpa kelainan faktor koagulasi VIII.",
+        "C": "SALAH. Hemofilia C disebabkan oleh defisiensi faktor XI dan umumnya menimbulkan perdarahan lebih ringan tanpa kecenderungan hemarthrosis spontan.",
+        "D": "BENAR. Hemofilia A merupakan kelainan koagulasi resesif terkait-X akibat defisiensi faktor VIII yang ditandai perdarahan berulang sejak kecil, hemarthrosis, BT dan PT normal, serta pemanjangan APTT.",
+        "E": "SALAH. Henoch-Schönlein Purpura (HSP) merupakan vaskulitis pembuluh darah kecil yang bermanifestasi sebagai purpura palpabel, artralgia, nyeri abdomen, dan nefritis dengan hasil koagulasi normal."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki, usia 36 tahun datang ke klinik dengan keluhan mudah lelah sejak 3 minggu yang lalu. Keluhan juga disertai sulit konsentrasi dan cepat mengantuk. Pasien seorang petani yang setiap harinya sering minum teh dan kopi hingga 5 gelas perhari. Pada pemeriksaan fisik didapatkan TD 100/70 mmHg, nadi 82 x/ menit, RR 20 x/menit, Suhu 37 C, konjungtiva anemis (+/+), lidah bengkak, kuku seperti sendok. Pemeriksaann penujang didapatkan kadar Hb 9 g/dl. Apakah pemeriksaan penunjang yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hematokrit",
+        "B": "Tes Schilling",
+        "C": "Serum iron, TIBC, feritin",
+        "D": "Tes Coombs",
+        "E": "Hb elektroforesa"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Serum iron, TIBC, feritin). Ringkasan klinis: C. Serum iron, TIBC, feritin Keyword: ;  Keluhan mudah lelah sejak 3 minggu yang lalu. Keluhan juga disertai sulit konsentrasi dan cepat mengantuk. Pasien seorang petani yang setiap harinya sering minum teh dan kopi. ;  PF: didapatkan TD 100/70 mmHg, nadi 82 x/ menit, RR 20 x/menit, Suhu 37 C, konjungtiva anemis (+/+), lidah bengkak, kuku seperti sendok. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hematokrit kurang tepat karena tidak tepat.",
+        "B": "SALAH. Tes Schilling kurang tepat karena Anemia megaloblastik.",
+        "C": "BENAR. Serum iron, TIBC, feritin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tes Coombs tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. Hb elektroforesa kurang tepat karena Thalasemia."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun dibawa ke IGD dengan keluhan demam tinggi sejak 3 hari lalu. Keluhan disertai badan pegal linu, nyeri kepala, nyeri perut, dan bintik-bintik merah di tangan. Pemeriksaan fisik didapatkan TD 90/60 mmHg, HR 120x/menit, RR 23x/menit, T 39.2C, ptekiae(+), akral dingin dan CRT >2 detik. Pemeriksaan laboratorium didapatkan Hb 13 g/dL, Ht 55%, leukosit 2.670/mm3, trombosit 46.000/mm3. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dengue Shock Syndrome",
+        "B": "Dengue Hemorrhagic Fever",
+        "C": "Dengue Fever",
+        "D": "Demam Tifoid",
+        "E": "Demam Chikungunya"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Dengue Shock Syndrome). Ringkasan klinis: Y our Lifelong Learning Partner futuredoctorindonesia.com DENGUE FEVER DAN DHF K L A S I F I K A S I DEMAM DENGUE DAN DHF Demam dengue (DF) dan demam berdarah dengue (DHF) adalah penyakit infeksi yang disebabkan oleh virus dengue yang ditularkan melalui vektor nyamuk Aedes aegypti dan Aedes albopictus. 4 3B Perbedaan DF dan DHF : pada DHF terjadi kebocoran plasma yang ditandai dengan peningkatan hematokrit, hipoproteinemia, asites, efusi pleura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Dengue Shock Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Dengue Hemorrhagic Fever kurang tepat karena Adanya kebocoran plasma.",
+        "C": "SALAH. Dengue Fever kurang tepat karena Tanpa kebocoran plasma.",
+        "D": "SALAH. Demam Tifoid kurang tepat karena Demam > 7 hari, step ladder, gangguan pasase usus (diare/konstipasi).",
+        "E": "SALAH. Demam Chikungunya kurang tepat karena Demam < 7 hari, rash, tidak ada gejala perdarahan, tidak ada kebocoran plasma 0813 3723 4987."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki usia 30 tahun datang ke RS dengan keluhan pusing sejak 1 minggu yang lalu. Pasien merupakan pecandu minuman beralkohol. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, konjungtiva anemis. Pemeriksaan lab Hb 8,5 g/dL, MCV 120 fL, leukosit 6.000/µL, platelet 200.000/µL. Apakah kemungkinan diagnosis pada kasus ini? (AIPKI 2024)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi Vit B9",
+        "B": "Anemia hemolitik",
+        "C": "Anemia defisiensi besi",
+        "D": "Anemia defisiensi Vit B12",
+        "E": "Anemia akibat penyakit kronik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Anemia defisiensi Vit B9). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA MEGALOBLASTIK NAFA0568 ANEMIA MEGALOBLASTIK 3A Vitamin B12 deficiency ;  Diet poor in meat ;  Pernicious anemia ;  Gastric or ileal surgery or bypass ;  Lack of gastric acid Folate (B9) deficiency ;  Diet poor in vegetables ;  Alcoholism, drugs, small bowel ;  Disease or hemolysis Gejala Klinis ;  Gejala anemia ;  Glossitis, angular cheilosis, hipertrofi gingiva ;  Gejala neurologis (parestesia, ataksia, demensia, gangguan penglihatan) Gejala Klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Anemia defisiensi Vit B9 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Anemia hemolitik kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Anemia defisiensi besi kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Anemia defisiensi Vit B12 kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Anemia akibat penyakit kronik kurang tepat karena Anemia akibatpenyakit kronik Tidak tepat NAFA0568."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Laki-laki, usia 18 tahun, diantar keluarganya ke dokter karena mengeluh ada benjolan di leher sejak 3 minggu yang lalu. Keluhan lainnya yakni demam naik turun & penurunan nafsu makan. Pemeriksaan fisik didapatkan nodul multiple di area leher, diameter 2-5 cm; konsistensi kenyal, mudah digerakkan; tidak nyeri tekan. Pada pemeriksaan PA didapatkan serbukan sel limfositik & didapatkan gambaran owl eyes. Diagnosis yang mungkin pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Limfadenitis tuberkulosa",
+        "B": "Limfoma non-Hodgkin",
+        "C": "Limfoma Hodgkin",
+        "D": "Limfadenitis non spesifik",
+        "E": "Limfadenopati non spesifik No. 128"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Laki-laki muda dengan limfadenopati multipel di leher yang kenyal, mudah digerakkan, tidak nyeri tekan, disertai gejala B (demam naik turun dan penurunan nafsu makan), serta temuan histopatologi sel owl eyes sangat khas untuk limfoma Hodgkin. Sel owl eyes atau sel Reed-Sternberg merupakan sel B berinti ganda atau multilobus patognomonik yang dikelilingi serbukan sel inflamasi reaktif. Penatalaksanaan utama meliputi kemoterapi kombinasi (seperti regimen ABVD) dengan atau tanpa radioterapi sesuai stadium penyakit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Limfadenitis tuberkulosa umumnya menunjukkan gambaran histopatologi granuloma kaseosa dengan sel raksasa datia Langhans, bukan gambaran sel owl eyes.",
+        "B": "SALAH. Limfoma non-Hodgkin tidak menunjukkan keberadaan sel Reed-Sternberg berinti ganda (owl eyes) pada pemeriksaan patologi anatomi.",
+        "C": "BENAR. Limfoma Hodgkin ditandai oleh pembesaran kelenjar getah bening tidak nyeri disertai gejala B (demam naik-turun, penurunan nafsu makan) serta gambaran patognomonik sel Reed-Sternberg (owl eyes) pada biopsi PA.",
+        "D": "SALAH. Limfadenitis nonspesifik menunjukkan hiperplasia reaktif folikel limfoid disertai infiltrat sel radang tanpa adanya sel Reed-Sternberg ganas.",
+        "E": "SALAH. Limfadenopati nonspesifik hanya merupakan gambaran pembesaran kelenjar jinak reaktif tanpa tanda keganasan seperti sel owl eyes."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Nn. P usia 28 tahun datang ke IGD setelah menjadi korban penganiayaan. Pasien mengalami fraktur terbuka tibia kanan dan segera menjalani tindakan operasi. Dua jam setelah pasien dirawat, penyidik kepolisian datang membawa Surat Permintaan Visum (SPV). Menurut dokter, derajat luka belum dapat ditentukan karena pasien masih menjalani perawatan intensif dan kemungkinan memerlukan tindakan lanjutan. Jenis Visum et Repertum yang paling tepat untuk dibuat saat ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "VeR Sementara",
+        "B": "VeR Definitif",
+        "C": "VeR Lanjutan",
+        "D": "VeR Jenazah",
+        "E": "VeR Ekspertise Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Untuk korban hidup yang mengalami penganiayaan, jenis Visum et Repertum (VeR) disesuaikan dengan status akhir perawatan dan kepastian derajat luka. Karena pasien mengalami fraktur terbuka tibia dan masih menjalani perawatan intensif serta berpotensi memerlukan tindakan lanjutan sehingga derajat luka belum dapat ditetapkan, dokter harus menerbitkan VeR Sementara. Setelah masa perawatan selesai dan derajat luka dapat dipastikan, barulah dibuat VeR Lanjutan sebagai pelengkap bagi penyidik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. VeR Sementara dibuat ketika korban masih menjalani perawatan atau tindakan medis lanjutan sehingga dokter belum dapat menyimpulkan derajat luka akhirnya.",
+        "B": "SALAH. VeR Definitif baru dapat dibuat apabila kondisi luka sudah selesai ditangani dan derajat kualifikasi lukanya sudah dapat ditentukan secara pasti saat itu juga.",
+        "C": "SALAH. VeR Lanjutan dibuat setelah perawatan berakhir atau pasien sembuh/pindah rawat untuk melengkapi kesimpulan derajat luka pada VeR Sementara sebelumnya.",
+        "D": "SALAH. VeR Jenazah dibuat untuk korban yang telah meninggal dunia guna menentukan sebab dan mekanisme kematian.",
+        "E": "SALAH. VeR Ekspertise bukan merupakan istilah jenis VeR baku bagi korban hidup yang masih dalam perawatan di Indonesia."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Hematologi dan Infeksi",
+      "pertanyaan": "Tn. K usia 50 tahun datang ke poliklinik dengan keluhan Lelah dan nyeri kepala sejak 4 hari yang lalu. Pemeriksaan TTV dalam batas normal. Pada pemeriksaan fisik didapatkan wajah merah, splenomegaly schuffner 2. Pada pemeriksaan lab didapatkan Hb 22 g/dL, Ht 50%, leukosit 16.000, trombosit 550.000, asam urat 9,7. Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Polisitemia vera",
+        "B": "Polisitemia sekunder",
+        "C": "Anemia aplastic",
+        "D": "ALL",
+        "E": "AML"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien menunjukkan gejala sindrom hiperviskositas (lelah, nyeri kepala), wajah merah (plethora), splenomegali Schuffner 2, serta pansitosis/panmyelosis berupa peningkatan Hb/Ht, leukosit, dan trombosit disertai hiperurisemia akibat pergantian sel yang tinggi. Temuan ini mengarah pada polisitemia vera, yaitu neoplasma mieloproliferatif kronik yang sering berhubungan dengan mutasi JAK2 V617F. Tatalaksana utama meliputi flebotomi berkala untuk menurunkan hematokrit (<45%), aspirin dosis rendah untuk mencegah trombosis, serta terapi sitoreduktif seperti hidroksiurea pada pasien risiko tinggi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peningkatan ketiga lini sel darah (eritrositosis dengan Hb 22 g/dL dan Ht 50%, leukositosis, serta trombositosis), wajah kemerahan (plethora), splenomegali, dan hiperurisemia merupakan gambaran khas polisitemia vera.",
+        "B": "SALAH. Polisitemia sekunder hanya ditandai peningkatan massa eritrosit akibat hipoksia kronik atau peningkatan eritropoietin tanpa leukositosis, trombositosis, maupun splenomegali.",
+        "C": "SALAH. Anemia aplastik ditandai oleh kegagalan sumsum tulang yang menyebabkan pansitopenia, bukan peningkatan seluruh lini sel darah.",
+        "D": "SALAH. Leukemia limfoblastik akut (ALL) umumnya bermanifestasi dengan anemia, trombositopenia, dan dominasi limfoblas, bukan eritrositosis berat.",
+        "E": "SALAH. Leukemia mieloid akut (AML) ditandai oleh proliferasi sel blas mieloid yang disertai anemia dan trombositopenia."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sebuah riset ingin mencari hubungan antara kadar laktat darah dengan derajat keparahan pasien sepsis di ICU. Variabel kadar laktat terbagi menjadi dua kelompok, yaitu normal dan tidak normal. Sedangkan derajat keparahan sepsis menggunakan nilai skor SOFA. Jika uji normalitas memperoleh hasil p < 0.05, Jenis uji statistik yang paling tepat sesuai desain penelitian ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Independent T test",
+        "B": "Chi Square",
+        "C": "McNemar",
+        "D": "Wilcoxon",
+        "E": "Mann Whitney"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Mann Whitney). Ringkasan klinis: PEMILIHAN UJI HIPOTESIS UJI Berpasangan/Tidak VariabelIndependen Variabel Dependen Data terdistribusi normal (P ≥ 0,05) Data terdistribusi tidak normal (P < 0,05) Komparatif Berpasangan (before after) Kategorik (2 perlakuan) Numerik Pair T test Wilcoxon (ordinal)/McNemar (nominal) Tidak berpasangan Kategorik(2 perlakuan) Numerik Independent T Test Mann-Whitney Berpasangan (before after) Kategorik (> 2 perlakuan Numerik Repeated ANOVA Friedman Tidak berpasangan Kategorik(> 2 perlakuan) Numerik ANOVA One Way Kruskal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Independent T test kurang tepat karena Independen kategorik 2 kelompok Dependen numerik distribusi normal, tidak berpasangan.",
+        "B": "SALAH. Chi Square kurang tepat karena Independen kategorik 2 kelompok Dependen kategorik distribusi normal, tidak berpasangan.",
+        "C": "SALAH. McNemar kurang tepat karena Independen kategorik 2 kelompok nominal Dependen numerik Distribusi tidak normal, berpasangan.",
+        "D": "SALAH. Wilcoxon kurang tepat karena Independen kategorik 2 kelompok ordinal Dependen numerik Distribusi tidak normal, berpasangan.",
+        "E": "BENAR. Mann Whitney merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Perempuan berusia 53 tahun datang ke puskesmas dengan keluhan nyeri pada jari sejak 5 hari yang lalu. Keluhan nyeri terasa di pangkal jari tengah. Pasien juga mengeluhkan terkadang jari tengah terkunci, tidak dapat diluruskan lagi setelah ditekuk. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan fisik didapatkan bunyi “klik” pada sisi palmar metacarpophalangeal jari tengah. Apakah diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "De Quarvein Tenosynovitis",
+        "B": "Carpal Tunnel Syndrome",
+        "C": "Trigger Thumb",
+        "D": "Guyon’s Canal Syndrome",
+        "E": "Trigger Finger"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Trigger Finger). Ringkasan klinis: TRIGGER FINGER 3A ;  Pembengkakan fusiform dan terbentuknya nodulus pada tendo otot fleksor jari daerah metakarpofalangeal ;  Gejala dan tanda khas: ;  Nyeri sendi interfalangeal proksimal pada pagi hari. ;  Bila jari difleksikan akan sulit untuk diekstensikan kembali ;  Bila diekstensikan secara pasif akan timbul bunyi ”klek” disertai nyeri di daerah metacarpofalangeal ;  Pada PF akan ditemukan tendovaginitis otot-otot fleksor jari tangan dan nyeri sendi interfalangeal ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. De Quarvein Tenosynovitis kurang tepat karena Penyakit dengan nyeri pada daerah prosesus stiloideus akibat inflamasi kronik pembungkus tendon otot abduktor polisis longus dan ekstensor polisis brevis. Gejala khas: nyeri berasal dari arah ibu jari atau lengan bawah, semakin memburuk bila digerakkan, finkelstein test (+).",
+        "B": "SALAH. Carpal Tunnel Syndrome kurang tepat karena Neuropati akibat tekanan terhadap N. Medianus di dalam terowongan karpal. Gejala khas: parestesia pada jari 1-3, terutama pada malam hari, berkurang bila memijat atau menggerakan tangan atau meletakkan tangan pada posisi yang lebih tinggi.",
+        "C": "SALAH. Trigger Thumb kurang tepat karena Trigger finger yang terjadi pada ibu jari.",
+        "D": "SALAH. Guyon’s Canal Syndrome kurang tepat karena Kompresi N. Ulnaris distal setinggi pergelangan tangan saat memasuki tangan melalui kanal Guyon. Gejala khas: parestesia jari 4-5, atrofi otot tenar, atrofi m. adductor pollicis, atrofi m. interosseus, gambaran claw hand.",
+        "E": "BENAR. Trigger Finger merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "An. K usia 12 tahun dibawa oleh orang tuanya ke Puskesmas karena postur tubuh anak yang tampak tidak biasa. Anak tampak lebih tinggi dibandingkan dengan teman-teman sebayanya. Ayah pasien memiliki tinggi 163 cm dan ibu 150 cm. Saat ini tinggi anak sudah mencapai 190 cm. Pemeriksaan tanda vital didapatkan TD 110/70, HR 90, RR 20, suhu 36,3. Diagnosis yang tepat pada pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pubertas prekoks",
+        "B": "Dwarfisme",
+        "C": "Gigantisme",
+        "D": "Akromegali",
+        "E": "Kretinisme Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anak usia 12 tahun dengan tinggi badan mencapai 190 cm yang jauh melampaui teman sebaya serta potensi tinggi genetik kedua orang tuanya didiagnosis mengalami gigantisme. Kondisi ini umumnya disebabkan oleh adenoma hipofisis penghasil growth hormone (GH) yang muncul sebelum penutupan lempeng epifisis sehingga memacu pertumbuhan tulang memanjang secara berlebihan. Tatalaksana utamanya adalah reseksi tumor hipofisis secara transsfenoidal, atau terapi medikamentosa dengan analog somatostatin (okreotid) maupun antagonis reseptor GH bila pembedahan belum mencukupi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pubertas prekoks ditandai pematangan tanda seks sekunder terlalu dini sebelum usia 8 tahun (perempuan) atau 9 tahun (laki-laki), disertai penutupan epifisis lebih cepat sehingga tinggi akhir justru pendek.",
+        "B": "SALAH. Dwarfisme merupakan perawakan sangat pendek (di bawah -2 atau -3 SD) akibat defisiensi growth hormone atau kelainan skeletal, berlawanan dengan tinggi 190 cm pada pasien.",
+        "C": "BENAR. Gigantisme disebabkan oleh kelebihan sekresi growth hormone sebelum lempeng epifisis tulang panjang menutup pada anak-anak, sehingga memicu pertumbuhan tinggi badan yang jauh melebihi potensi genetik dan usianya.",
+        "D": "SALAH. Akromegali terjadi akibat kelebihan growth hormone pada orang dewasa setelah lempeng epifisis menutup, yang ditandai pembesaran akral dan rahang tanpa pertambahan tinggi badan linier.",
+        "E": "SALAH. Kretinisme adalah gangguan pertumbuhan fisik (perawakan pendek) dan retardasi mental akibat hipotiroidisme kongenital yang tidak tertangani."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun datang ke IGD dengan keluhan demam sejak 4 hari yang lalu. Keluhan disertai badan lemas, nyeri kepala, mual, serta terdapat bintik-bintik merah di tangan dan kaki. Riwayat keluhan serupa sebelumnya, tidak ada. Pemeriksaan fisik didapatkan TD 110/80mmHg, HR 98x/menit, RR 20x/menit, T 38.5C. Pemeriksaan lab didapatkan leukosit 2.500, trombosit 82.000, hematokrit 43%. Apakah pemeriksaan penunjang yang dapat dilakukan berikutnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NS-1",
+        "B": "IgM Anti-dengue",
+        "C": "Tubex",
+        "D": "Tes Widal",
+        "E": "IgG Anti-dengue"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (IgM Anti-dengue). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DENGUE FEVER DAN DHF DEMAM DENGUE DAN DHF Demam dengue (DF) dan demam berdarah dengue (DHF) adalah penyakit infeksi yang disebabkan oleh virus dengue yang ditularkan melalui vektor nyamuk Aedes aegypti dan Aedes albopictus. 4 3B Perbedaan DF dan DHF : pada DHF terjadi kebocoran plasma yang ditandai dengan peningkatan hematokrit, hipoproteinemia, asites, efusi pleura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. NS-1 kurang tepat karena Hari demam ke 1-3.",
+        "B": "BENAR. IgM Anti-dengue merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Tubex kurang tepat karena Demam tifoid.",
+        "D": "SALAH. Tes Widal kurang tepat karena Demam tifoid.",
+        "E": "SALAH. IgG Anti-dengue kurang tepat karena Infeksi dengue sekunder."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun datang ke IGD dengan keluhan demam sejak 5 hari yang lalu. Keluhan disertai badan lemas, nyeri kepala, mual, serta terdapat bintik-bintik merah di tangan dan kaki. Riwayat keluhan serupa sebelumnya, tidak ada. Pemeriksaan fisik didapatkan TD 110/80mmHg, HR 98x/menit, RR 20x/menit, T 38.5C. Pemeriksaan lab didapatkan leukosit 2.500, trombosit 82.000, hematokrit 43%. Apakah pemeriksaan penunjang yang dapat dilakukan berikutnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NS-1",
+        "B": "Tes Widal",
+        "C": "Tubex",
+        "D": "IgG Anti-dengue",
+        "E": "IgM Anti-dengue"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (IgM Anti-dengue). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DENGUE FEVER DAN DHF DEMAM DENGUE DAN DHF Demam dengue (DF) dan demam berdarah dengue (DHF) adalah penyakit infeksi yang disebabkan oleh virus dengue yang ditularkan melalui vektor nyamuk Aedes aegypti dan Aedes albopictus. 4 3B Perbedaan DF dan DHF : pada DHF terjadi kebocoran plasma yang ditandai dengan peningkatan hematokrit, hipoproteinemia, asites, efusi pleura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. NS-1 kurang tepat karena Hari demam ke 1-3.",
+        "B": "SALAH. Tes Widal kurang tepat karena Demam tifoid.",
+        "C": "SALAH. Tubex kurang tepat karena Demam tifoid.",
+        "D": "SALAH. IgG Anti-dengue kurang tepat karena Infeksi dengue sekunder 0813 3723 4987.",
+        "E": "BENAR. IgM Anti-dengue merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang pria usia 60 tahun datang ke IGD dengan keluhan lemas sejak 4 bulan lalu. Keluhan disertai pusing, sering demam, serta sering mimisan. Pemeriksaan fisik didapatkan tampak pucat, TD 120/80 mmHg, HR 88 x/menit, RR 20 x/menit, T 36,9˚C, konjungtiva anemis (+/+). Pemeriksaan laboratorium didapatkan Hb 8,2 g/dl, MCV 92 fL, leukosit 2900/µL, trombosit 98.000/µL. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia hemolitik",
+        "B": "Anemia aplastik",
+        "C": "Leukemia kronik",
+        "D": "Anemia defisiensi zat besi",
+        "E": "Talasemia"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Anemia aplastik). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA APLASTIK ANEMIA APLASTIK 2 ETIOLOGI Primer ;  Kongenital (Fanconi’s anemia) ;  Idiopatik Sekunder ;  Obat (kloramfenikol, fenitoin, karbamazepin, kemoterapi) ;  Radiasi ;  Senyawa kimia (Benzena, insektisida) ;  Infeksi (EBV, hepatitis, HIV) ;  Penyakit autoimun (SLE, RA, Graft-versus-host disease) ;  Paroxysmal nocturnal hemoglobinuria (PNH) ;  Kehamilan GEJALA KLINIS ;  Gejala anemia ;  Gejala leukopenia : rentan infeksi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia hemolitik kurang tepat karena Anemia normokrom normositer, organomegali(+).",
+        "B": "BENAR. Anemia aplastik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Leukemia kronik kurang tepat karena Keganasan pada sel darah putih.",
+        "D": "SALAH. Anemia defisiensi zat besi kurang tepat karena Anemia hipokrom mikrositer.",
+        "E": "SALAH. Talasemia kurang tepat karena Anemia hipokrom mikrositer."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Anak laki-laki berusia 3 tahun dibawa ibunya ke RS karena demam dan tampak pucat. Dalam 3 bulan belakang, anak sering mengalami batuk pilek. Riwayat kehamilan dan persalinan dalam batas normal. Pemeriksaan fisik didapat suhu 37.8 C, lingkar kepala <-2 SD, TB/U <-2 SD, epichantus (+), hypoplasia ibu jari bilateral, dan café-au-lait spots pada punggung. Pemeriksaan lab Hb 8 g/dL, leukosit 2.000/mm3, trombosit 25.000/mm3. Hasil aspirasi sumsum tulang menunjukan hypoplasia bone marrow. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia penyakit kronis",
+        "B": "Leukemia",
+        "C": "Fanconi anemia",
+        "D": "Anemia aplastik",
+        "E": "Trombositopenia idiopatik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Fanconi anemia). Ringkasan klinis: Kelainan herediter multisistem yang menyebabkan gangguan pada bone marrow dan predisposisi keganasan (myelodysplasia, AML, kanker epitel) Etiologi mutasi gen FANC (jumlahnya ada 21 gen) Pola herediter Autosomal resesif Triad 1. Bone marrow failure 2. Anomali kongenital 3. Kromosom yang mudah hancur Sumber: Nelson’s textbook of Pediatrics 21st edition. 2020.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia penyakit kronis kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Leukemia kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Fanconi anemia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Anemia aplastik kurang tepat karena Kurang spesifik, terdapat anomali karakteristik fisikyang mengarah ke anemia Fanconi.",
+        "E": "SALAH. Trombositopenia idiopatik kurang tepat karena Tidak tepat."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 20 tahun dibawa ke IGD RS dengan keluhan demam tinggi sejak 4 hari lalu. Keluhan disertai mimisan, nyeri kepala, nyeri perut, dan muntah 1x warna kehitaman. Pemeriksaan fisik didapatkan TD 70/50 mmHg, HR 128x/menit, RR 23x/menit, T 39.0 C, akral dingin dan CRT >3 detik. Pemeriksaan laboratorium didapatkan Hb 13 g/dL, Ht 55%, leukosit 2.500/mm3, trombosit 50.000/mm3. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dengue Fever",
+        "B": "DHF grade I",
+        "C": "DHF grade II",
+        "D": "Demam Chikungunya",
+        "E": "Dengue Shock Syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Dengue Shock Syndrome). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DENGUE FEVER DAN DHF NAFA0568 K L A S I F I K A S I DEMAM DENGUE DAN DHF Demam dengue (DF) dan demam berdarah dengue (DHF) adalah penyakit infeksi yang disebabkan oleh virus dengue yang ditularkan melalui vektor nyamuk Aedes aegypti dan Aedes albopictus. 4 3B Perbedaan DF dan DHF : pada DHF terjadi kebocoran plasma yang ditandai dengan peningkatan hematokrit, hipoproteinemia, asites, efusi pleura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dengue Fever kurang tepat karena Tanpa kebocoran plasma.",
+        "B": "SALAH. DHF grade I kurang tepat karena Adanya kebocoran plasma, rumple leed test(+).",
+        "C": "SALAH. DHF grade II kurang tepat karena Kebocoran plasma + perdarahan spontan.",
+        "D": "SALAH. Demam Chikungunya kurang tepat karena Demam < 7 hari, rash, tidak ada gejala perdarahan, tidakada kebocoran plasma 0813 3723 4987 NAFA0568.",
+        "E": "BENAR. Dengue Shock Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang pria usia 63 tahun dibawa ke dokter oleh anaknya karena sering mimisan sejak 1 bulan terakhir. Selain itu pasien mengaku sering mengalami perdarahan gusi, bintik-bintik merah pada kulit, mudah lelah dan sering demam. Saat dilakukan pemeriksaan pasien tampak lemah, konjungtiva anemis, ptekie (+). Hasil pemeriksaan penunjang didapatkan leukosit Hb 7,5 g/dl, trombosit 25.000/ʯl, lekosit 64.000/ʯl, hapusan darah tepi tampak sebagai berikut: Diagnosis pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Limfoma hodgkin",
+        "B": "DIC",
+        "C": "ALL",
+        "D": "ITP",
+        "E": "AML"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (AML). Ringkasan klinis: D. AML Keyword: ;  Keluhan : sering mimisan sejak 1 bulan terakhir. Selain itu pasien mengaku sering mengalami perdarahan gusi, bintik- bintik merah pada kulit, mudah lelah dan sering demam. ;  PF: pasien tampak lemah, konjungtiva anemis, ptekie (+). ;  Pemeriksaan penunjang: leukosit Hb 7,5 g/dl, trombosit 25.000/ʯl, lekosit 64.000/ʯl, hapusan darah tepi tampak auer rod Diagnosis pasien ini adalah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Limfoma hodgkin kurang tepat karena khas:terdapat reed sternberg cell (owl eyes).",
+        "B": "SALAH. DIC kurang tepat karena D dimer meningkat.",
+        "C": "SALAH. ALL kurang tepat karena limfoblast banyak, shift to the right, auer rod (-).",
+        "D": "SALAH. ITP kurang tepat karena coomb test positif.",
+        "E": "BENAR. AML merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Pria usia 48 tahun datang ke poliklinik RS dengan keluhan sering mimisan sejak seminggu terakhir. Mimisan terjadi hampir setiap hari ketika mengorek hidung atau membuang ingus. Pasien mempunyai riwayat operasi pemotongan usus pada 3 bulan lalu. Pemeriksaan fisik didapatkan TD 130/80 mmHg, HR 88x/m, RR 20x/m, T 36.5 C, serta terdapat memar (+) di lutut dan tungkai bawah bilateral. Pemeriksaan penunjang didapatkan Hb 11 g/dL, Trombosit 200.000, dan PT memanjang. Apakah kemungkinan kondisi yang terjadi pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia aplastik",
+        "B": "Idiopathic Thrombocytopenic Purpura",
+        "C": "Defisiensi Vitamin K",
+        "D": "Thalasemia beta mayor",
+        "E": "Hemofilia klasik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Defisiensi Vitamin K). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com Defisiensi Vitamin K Vitamin K Terdapat 2 jenis bentuk vitamin K alami : Vitamin KI (filoquinon) dari sumber hewani & nabati dan Vitamin KII (menaquinon) yang disintesis oleh flora normal usus. Pro-vitamin disintesis dalam bentuk vitamin KIII (menadione) dan dikonversi menjadi menaquinon oleh hepar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia aplastik kurang tepat karena Lab darah: pansitopenia.",
+        "B": "SALAH. Idiopathic Thrombocytopenic Purpura kurang tepat karena Manifestasi perdarahan, trombositopenia.",
+        "C": "BENAR. Defisiensi Vitamin K merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Thalasemia beta mayor kurang tepat karena Herediter, gejala anemia hemolitik, mongoloid facies, splenomegali.",
+        "E": "SALAH. Hemofilia klasik kurang tepat karena Herediter, jumlah trombosit normal, clotting time dan aPTT memanjang, PT dan bleeding time normal, kekurangan faktor VIII 0813 3723 4987."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Wanita usia 35 tahun datang ke poliklinik RS dengan keluhan nyeri pada pada lutut kiri sejak 3 hari lalu. Keluhan disertai lutut sulit digerakan, bengkak, dan demam. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 94 x/menit, RR 20 x/menit, T 38.5˚C, a/r genu sinistra: eritema(+), edema(+), nyeri tekan(+), ROM terbatas. Pemeriksaan lab didapatkan leukositosis. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Septik artritis",
+        "B": "Osteoartritis",
+        "C": "Rheumatoid artritis",
+        "D": "Gout artritis",
+        "E": "Osteoporosis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Septik artritis). Ringkasan klinis: ARTRITIS SEPTIK Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A ETIOLOGI ;  Staphylococcus aureus ;  Streptococcus ;  Neisseria gonorrhoeae ;  Basil gram (-) → E. coli, Proteus mirabilis, Klebsiella, Enterobacter, Pseudomonas areruginosa DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 ANAMNESIS ;  Nyeri sendi akut (mono >> poliartikular) ;  Tanda inflamasi sendi (sendi merah, bengkak, nyeri) ;  Sendi sulit digerakkan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Septik artritis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Osteoartritis kurang tepat karena Nyeri sendi, kaku sendi < 30 mnt, krepitasi, umumnya di sendi besar yang menopang beban tubuh.",
+        "C": "SALAH. Rheumatoid artritis kurang tepat karena Nyeri sendi simetris bilateral, kaku sendi >1 jam, autoimun.",
+        "D": "SALAH. Gout artritis kurang tepat karena Predileksi: MTP-1 (podagra).",
+        "E": "SALAH. Osteoporosis kurang tepat karena Penurunan densitas tulang 0813 3723 4987."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang anak laki laki berusia 12 tahun dibawa oleh orang tuanya ke puskesmas karena postur tubuh anak yang sangat tinggi. Ayah memiliki tinggi 165 cm dan ibu memiliki tinggi 159 cm. Pemeriksaan tanda vital TD 90/60 mmHg, Nadi 80 x/menit, RR 20 x/menit, dan Suhu 36,5oC. Pemeriksaan fisik berupa pengukuran tinggi badan saat ini sudah mencapai 190 cm. Diagnosis yang tepat untuk pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gigantisme",
+        "B": "Akromegali",
+        "C": "Pubertas prekoks",
+        "D": "Kretinisme",
+        "E": "Dwarfisme"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tinggi badan 190 cm pada anak laki-laki berusia 12 tahun jauh melampaui kurva pertumbuhan normal maupun potensi tinggi genetik kedua orang tuanya (165 cm dan 159 cm). Kondisi ini paling khas disebabkan oleh gigantisme hipofisis, yaitu kelebihan sekresi hormon pertumbuhan (growth hormone) sebelum penutupan lempeng epifisis tulang panjang. Evaluasi lanjutan meliputi pemeriksaan kadar IGF-1, tes supresi glukosa oral untuk growth hormone, serta pencitraan MRI hipofisis untuk mendeteksi adenoma somatotrop.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hipersekresi growth hormone sebelum penutupan lempeng epifisis tulang panjang pada usia anak-anak menyebabkan pertumbuhan linier berlebihan melampaui potensi genetik orang tua, sehingga tinggi badan mencapai 190 cm pada usia 12 tahun.",
+        "B": "SALAH. Akromegali terjadi akibat kelebihan growth hormone setelah lempeng epifisis menutup pada usia dewasa, yang ditandai pembesaran akral dan tulang wajah tanpa pertambahan tinggi badan bermakna.",
+        "C": "SALAH. Pubertas prekoks memicu akselerasi pertumbuhan awal disertai tanda seks sekunder dini, tetapi penutupan epifisis yang lebih cepat justru membuat tinggi akhir cenderung pendek atau tidak mencapai tinggi ekstrem seperti pada gigantisme.",
+        "D": "SALAH. Kretinisme merupakan hipotiroidisme kongenital yang menyebabkan perawakan pendek disertai disabilitas intelektual.",
+        "E": "SALAH. Dwarfisme ditandai oleh perawakan sangat pendek akibat defisiensi growth hormone atau kelainan displasia tulang."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang pria usia 60 tahun datang karena adanya benjolan pada leher yangng tidak nyeri sejak 1 bulan lalu. Selain itu pasien mengaku juga mengalami penurunan berat badan 10 kilogram dalam 1 bulan terakhir. Dari pemeriksaan fisik pasien tampak kurus dan pucat. Konjungtiva anemis, dan terdapat limfadenopati pada leher. Dari hasil pemeriksaan laboratorium didapatkan hasil anemia dan limfositosis. Histopatologis gambaran owl’s eye. Diagnosis pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Limfadenitis akut",
+        "B": "Leukimia mielositik akut",
+        "C": "Limfadenitis TB",
+        "D": "Limfoma hodgkin",
+        "E": "Limfoma non hodgkin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Limfoma hodgkin). Ringkasan klinis: D. Limfoma hodgkin Keyword: ;  Keluhan: benjolan pada leher yangng tidak nyeri sejak 1 bulan lalu. Selain itu pasien mengaku juga mengalami penurunan berat badan 10 kilogram dalam 1 bulan terakhir. ;  PF: ;  Pemeriksaan penunjang: Diagnosis pasien ini adalah... Limfoma hodgkin Faktor resiko: Infeksi virus onkogenik (seperti virus Epstein-Barr, HIV, sitomegalovirus, HHV-6), kondisi defisiensi imun.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Limfadenitis akut kurang tepat karena benjolan nyeri, merah, hangat.",
+        "B": "SALAH. Leukimia mielositik akut kurang tepat karena tanda leukimia akut(+), leukositosis+ bisitopenia.",
+        "C": "SALAH. Limfadenitis TB kurang tepat karena histopatologi: nekrosis kaseosa dikelilingi sel epiteloid.",
+        "D": "BENAR. Limfoma hodgkin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Limfoma non hodgkin kurang tepat karena owl’s eye(-)."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Tn. Salman, 24 tahun, datang ke poli dengan keluhan pucat sejak 2 bulan yang la lu. Tidak ada perdarahan dari gusi, BAB berdarah, BAK berdarah. Keluhan disertai dengan jidat yang tampak lebih menonjol. Riwayat keluhan serupa pada saudara kandung yang sudah meninggal. Pemeriksaan fisik didapatkan S 36,7, TD 110/85, HR 90, wajah pucat, konjungtiva anemis, sklera ikterik, splenomegali, frontal bossing (+). Pemeriksaan laboratorium didapatkan Hb 10, MCV 76, indeks Mentzer <13. Apa kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia defisiensi besi -> kurang tepat, tidak ada klinis frontal bossing dan indeks mentzer > 13",
+        "B": "Anemia penyakit kronis -> kurang tepat, anemia normositik normokrom",
+        "C": "Thalassemia",
+        "D": "Leukemia -> kurang tepat, umumnya ditemukan pansitopenia",
+        "E": "Anemia hemolitik -> kurang tepat, tidak ditemukan frontal bossing. Belum tentu ada riwayat yang serupa pada keluarga. SKDI 2 DIAGNOSIS: Thalasemia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trias klinis anemia hemolitik kronik (pucat, ikterus, splenomegali) ditambah deformitas tulang frontal bossing akibat ekspansi rongga sumsum tulang merupakan tanda khas talasemia. Nilai MCV yang rendah dengan indeks Mentzer < 13 membedakan kondisi ini dari anemia defisiensi besi karena jumlah eritrosit pada talasemia relatif tinggi. Konfirmasi dilakukan melalui analisis Hb serta konseling genetik bagi pasien dan keluarga.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia defisiensi besi menunjukkan indeks Mentzer > 13 serta tidak menyebabkan hiperplasia sumsum tulang kraniofasial (frontal bossing) maupun ikterus hemolitik.",
+        "B": "SALAH. Anemia penyakit kronis tidak menimbulkan kelainan morfologi tulang wajah maupun peningkatan destruksi eritrosit ekstravaskular secara herediter.",
+        "C": "BENAR. Kombinasi anemia mikrositik dengan indeks Mentzer < 13, splenomegali, ikterus, frontal bossing, dan riwayat kematian saudara kandung akibat keluhan serupa menegakkan diagnosis talasemia.",
+        "D": "SALAH. Leukemia bermanifestasi sebagai proliferasi sel blas dengan gangguan trombosit dan leukosit, bukan anemia mikrositik herediter dengan indeks Mentzer < 13.",
+        "E": "SALAH. Anemia hemolitik non-talasemia umumnya bersifat normositik atau makrositik akibat retikulositosis dan tidak memiliki indeks Mentzer < 13."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dibawa ke poli RS oleh Ibunya dengan keluhan mudah lemah, mudah memar, dan sering pucat. Pemeriksaan tanda vital HR 100x/m, RR 24x/m, suhu 37.9 C, didapatkan limfadenopati inguinal dan servikal. Hasil pemeriksaan aspirasi sumsum tulang didapatkan sel blast 40%. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia myeloblastik akut",
+        "B": "Leukemia limfoblastik akut",
+        "C": "Leukemia myeloblastik kronis",
+        "D": "Leukemia limfositik kronik",
+        "E": "Multiple myeloma"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Leukemia limfoblastik akut). Ringkasan klinis: K L A S I F I K A S I LEUKEMIA 2 Acute Chronic Myeloid Acute Myeloid Leukemia (AML) Chronic Myeloid Leukemia (CML) Lymphoid Acute Lymphoblastic Leukemia (ALL) Chronic Lymphocytic Leukemia (CLL) PREDILEKSI USIA GEJALA KLINIS LAB ALL Anak-anak >> Demam, lemas,nyeri tulang dan sendi, perdarahan, hepatosplenomegali dan limfadenopati Anemia, leukositosis, trombositopenia Blast > 20% AML Dewasa (80%)Anak-anak Demam, lemas, penurunan BB, perdarahan, hepatosplenomegali Anemia, leukositosis, trombositopeniaAuer rod (+)Blast.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Leukemia myeloblastik akut kurang tepat karena Khas dengan auer rod.",
+        "B": "BENAR. Leukemia limfoblastik akut merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Leukemia myeloblastik kronis kurang tepat karena Leukemia myeloblastik kronik Myelosit meningkat.",
+        "D": "SALAH. Leukemia limfositik kronik kurang tepat karena Khas dengan smudge cell/basket cell.",
+        "E": "SALAH. Multiple myeloma kurang tepat karena Umumnya pada orang tua, gangguan ginjal, dan lesitulang."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki laki berusia 39 tahun datang ke IGD dengan sesak napas dan gelisah. Pasien demam sejak 4 hari ini, demam tinggi disertai dengan nyeri kepala belakang mata, nyeri sendi seluruh tubuh, dan penurunan nafsu makan. TTV didapatkan TD 100/70, HR 100, RR 30, suhu 39.0. Pada pemeriksaan lab didapatkan hb 12, hct 45, trombosit 60.000, leukosit 4500, NS1 +. Paada pemeriksaan rhontgent thorax didapatkan adanya meniscus sign. Diagnosis pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dengue fever",
+        "B": "Dengue hemorrhagic fever grade II",
+        "C": "Dengue hemorrhagic fever grade I",
+        "D": "Dengue hemorrhagic fever grade III",
+        "E": "Dengue hemorrhagic fever grade IV"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Dengue hemorrhagic fever grade I). Ringkasan klinis: Manifestasi Klinis Demam Dengue Etiologi: Dengue virus Vektor: Aedes aegypti Demam < 7 hari Pola: pelana/ bifasik Perdarahan spontan Nyeri pada bagian otot dan sendi Demam < 7 hari Pola: pelana/ bifasik Perdarahan spontan Nyeri pada bagian otot dan sendi Pemeriksaan Penunjang ;  Darah rutin (Ht, Trombosit) ;  NS 1 ;  IgM dan IgG Pemeriksaan Penunjang ;  Darah rutin (Ht, Trombosit) ;  NS 1 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dengue fever kurang tepat pada kasus ini (ada plasma leakage).",
+        "B": "SALAH. Dengue hemorrhagic fever grade II kurang tepat pada kasus ini (tidak ada sponta bleed).",
+        "C": "BENAR. Dengue hemorrhagic fever grade I merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Dengue hemorrhagic fever grade III kurang tepat pada kasus ini (tidak syok).",
+        "E": "SALAH. Dengue hemorrhagic fever grade IV kurang tepat pada kasus ini (tidak syok)."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "No. 124 Tn. Sulis, 36 tahun, datang ke Puskesmas dengan keluhan kaki kanan bengkak sejak 1 minggu yang lalu. Keluhan bengkak juga ditemukan pada buah zakar sebelah kanan. Keluhan disertai nyeri dan kulit kaki kanan tampak lebih merah dibandingkan kaki kiri. Pemeriksaan fisik didapatkan TD 110/70 mmHg, N 76 kali per menit, RR 18 kali per menit, suhu 37 derajat Celsius. Pemeriksaan mikroskopis didapatkan gambaran parasit dengan inti menyebar dan tidak ada terminal nuclei. Apa kemungkinan etiologi kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Loa-loa",
+        "B": "Brugia malayi",
+        "C": "Wuchereria bancrofti",
+        "D": "Brugia timori",
+        "E": "Onchocerca volvulus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pembengkakan tungkai bawah disertai pembesaran skrotum (hidrokel atau limfedema skrotum) mengarah pada filariasis limfatik. Pemeriksaan mikroskopis yang menunjukkan mikrofilaria dengan inti sel somatik menyebar rapi tanpa adanya inti terminal (terminal nuclei) di ujung ekor merupakan ciri khas Wuchereria bancrofti. Spesies ini paling sering menyebabkan keterlibatan saluran limfe genitalia dibandingkan genus Brugia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mikrofilaria Loa-loa memiliki inti tubuh yang tersusun hingga ke ujung posterior ekor dan menyebabkan pembengkakan Calabar, bukan limfedema skrotum.",
+        "B": "SALAH. Brugia malayi memiliki dua inti terminal (terminal nuclei) yang terpisah di ujung ekor dan umumnya jarang mengenai organ genitalia.",
+        "C": "BENAR. Wuchereria bancrofti ditandai oleh mikrofilaria bersarung dengan inti tersebar teratur tanpa terminal nuclei dan sering menyebabkan pembengkakan tungkai serta skrotum.",
+        "D": "SALAH. Brugia timori memiliki dua terminal nuclei di bagian ujung ekor yang membedakannya dari Wuchereria bancrofti.",
+        "E": "SALAH. Onchocerca volvulus menyebabkan nodul subkutan dan kebutaan (river blindness) tanpa mikrofilaria dalam darah tepi."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "© FDI2020 Seorang perempuan berusia 27 tahun datang dengan keluhan nyeri seperti ditusuk-tusuk pada rahang kanan bawah sejak 3 hari yang lalu. Keluhan nyeri timbul secara mendadak dan terasa tajam seperti ditikam. Keluhan terutama timbul ketika pasien menggosok gigi. Pasien sudah ke dokter gigi tapi tidak ada kelainan. Diagnosis pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Trigeminal neuralgia",
+        "B": "Bell’s palsy",
+        "C": "Tension headache",
+        "D": "Cluster headache",
+        "E": "Migrain"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Trigeminal neuralgia). Ringkasan klinis: D. TRIGEMINAL NEURALGIA Keyword: ;  Perempuan berusia 27 tahun, nyeri pada rahang kanan bawah sejak 3 hari yang lalu. ;  Nyeri timbul secara mendadak dan terasa tajam seperti ditusuk-tusuk. ;  Timbul ketika pasien menggosok gigi. Diagnosis pada pasien ini adalah... TRIGEMINAL NEURALGIA ;  Rasa nyeri tajam di daerah persarafan n. Trigeminus (N. V), dapat merupakan suatu kondisi idiopatik maupun simtomatik. ;  Gejala dan tanda: ✓ Serangan nyeri paroksismal berlangsung beberapa detik sampai < 2 menit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Trigeminal neuralgia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Bell’s palsy kurang tepat karena kelemahan atau paralisis saraf fasial (N VII), unilateral.",
+        "C": "SALAH. Tension headache kurang tepat karena nyeri kepala bilateral, seperti ditekan atau diikat, tidak berdenyut, timbul sesaat atau terus menerus.",
+        "D": "SALAH. Cluster headache kurang tepat karena nyeri hebat unilateral, pada daerah orbita, supraorbita dan/atau temporal.",
+        "E": "SALAH. Migrain kurang tepat karena nyeri kepala unilateral, berdenyut."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 23 tahun dibawa ke IGD RS karena mengeluh sesak napas memberat setelah mengalami kekerasan oleh ayah kandungnya, Dari hasil pemeriksaan fisik dan X-ray, pasien mengalami tension pneumotoraks sinistra sehingga segera dilakukan needle thoracostomy. Pasien dikonsulkan ke spesialis ortopedi untuk rencana operasi cito. Jika pasien hendak membuat visum, derajat kualifikasi luka yang tepat sesuai kondisi pasien adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Luka derajat sangat ringan",
+        "B": "Luka derajat ringan",
+        "C": "Luka derajat sedang",
+        "D": "Luka derajat berat",
+        "E": "Kejadian sentinel"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Luka derajat berat). Ringkasan klinis: LUKA AKIBAT KEKERASAN Sumber : Budiyanto, A, dkk, Ilmu Kedokteran Forensik , Bagian Kedokteran Forensik Fakultas Kedokteran Universitas Indonesia 4 DERAJAT LUKA LUKA RINGAN PASAL 352 KUHP LUKA SEDANG PASAL 351 (1) DAN 353 (1) KUHP LUKA BERAT PASAL 90 KUHP Tidak menimbulkan penyakit /halangan untuk menjalankan pekerjaan/akivitas ;  Mengganggu aktivitas/menimbulkan penyakit, namun tidak menimbulkan ancaman kematian ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Luka derajat sangat ringan kurang tepat karena Tidak ada kategori kualifikasi luka ini.",
+        "B": "SALAH. Luka derajat ringan kurang tepat karena Tidak memerlukan perawatan / penanganan lanjut.",
+        "C": "SALAH. Luka derajat sedang kurang tepat karena Memerlukan perawatan/penanganan lanjut, tapitidak masuk kriteria luka derajat berat.",
+        "D": "BENAR. Luka derajat berat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Kejadian sentinel kurang tepat karena Tidak ada kategori kualifikasi luka ini."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang ke RS dengan keluhan badan menguning sejak 1 hari yang lalu. Keluhan muncul setelah pasien memulai pengobatan malaria. Pemeriksaan fisik konjungtiva anemis, sklera ikterik, splenomegali. Pemeriksaan penunjang Hb 8,5 g/dl, MCV 88 fL, leukosit 5.500/µl, platelet 320.000/µl. Bagaimanakah cara pewarisan penyakit ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "X-linked dominan",
+        "B": "Autosomal dominan",
+        "C": "Autosomal recessive",
+        "D": "X-linked recessive",
+        "E": "Bukan penyakit turunan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (X-linked recessive). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA HEMOLITIK ANEMIA HEMOLITIK 3A Anemia Hemolitik Auto Imun (AIHA) ;  Adanya antibodi IgM atau IgG yang menyerang eritrosit. Anemia Hemolitik Non Imun ;  Defek molekular (defisiensi G6PD) ;  Abnormalitas struktur membran (Sferositosis herediter) ;  Faktor lingkungan (malaria, hipersplenisme, hemolytic uremic syndrome). GEJALA KLINIS ;  Trias : Anemia, ikterus, organomegali ;  Gejala anemia ;  Urin berwarna merah gelap PEMERIKSAAN PENUNJANG ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. X-linked dominan kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Autosomal dominan kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Autosomal recessive kurang tepat karena Tidak tepat.",
+        "D": "BENAR. X-linked recessive merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Bukan penyakit turunan kurang tepat karena Tidak tepat."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "An. O usia 6 tahun, diantar tuanya ke Puskesmas dengan keluhan anaknya sulit mengikuti pelajaran. Anak tidak bisa diam, selalu dihukum karena tidak mengerjakan tugas, selalu mengganggu temannya, dan suka merebut mainan temannya. Ibu pasien juga mengelukan pasien tidak bisa fokus dalam mengerjakan sesuatu. IQ pasien 79. Apakah diagnosis yang paling tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom asperger",
+        "B": "Retardasi mental ringan",
+        "C": "Autisme",
+        "D": "Gangguan pemusatan perhatian dan hiperaktivitas",
+        "E": "Retardasi mental berat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Keluhan anak berupa ketidakmampuan memusatkan perhatian saat belajar, perilaku hiperaktif, serta sikap impulsif seperti mengganggu teman dan merebut mainan yang terjadi baik di sekolah maupun di rumah sebelum usia 12 tahun memenuhi kriteria gangguan pemusatan perhatian dan hiperaktivitas (GPPH). Hasil IQ sebesar 79 menyingkirkan kemungkinan retardasi mental karena berada di atas ambang batas disabilitas intelektual (<70). Penegakan diagnosis dini penting untuk merencanakan terapi perilaku maupun medikamentosa agar prestasi belajar anak membaik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Asperger terutama melibatkan hendaya interaksi sosial dan minat terbatas tanpa hiperaktivitas-inatensi menyeluruh sebagai kelainan primer.",
+        "B": "SALAH. Retardasi mental ringan memiliki rentang IQ 50–69, sedangkan IQ pasien sebesar 79 berada pada kategori fungsi intelektual ambang (borderline).",
+        "C": "SALAH. Gangguan spektrum autisme ditandai oleh defisit menetap pada komunikasi sosial timbal balik serta pola perilaku atau minat yang terbatas dan berulang.",
+        "D": "BENAR. Perilaku tidak bisa diam, sulit fokus, sering mengganggu teman, dan impulsif merebut mainan yang muncul di rumah maupun sekolah sejak usia 6 tahun dengan IQ di atas batas retardasi mental khas untuk GPPH (ADHD).",
+        "E": "SALAH. Retardasi mental berat ditandai skor IQ 20–34 dengan keterbatasan fungsi adaptif dan komunikasi yang sangat nyata."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun datang dengan keluhan lidahnya terasa nyeri dan terbakar sejak 2 minggu terakhir. Pasien diketahui sangat gemar mengonsumsi es teh jumbo. Pemeriksaan tanda vital dalam batas normal, namun pada pemeriksaan fisik tampak konjungtiva anemis, lidah licin serta eritem. Pemeriksaan penunjang menunjukan Hb 9.5, MCV 70, MCH 24. Apakah diagnosis pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Geographic tongue",
+        "B": "Glositis atrofikan",
+        "C": "Eritroplakia",
+        "D": "Oral thrust",
+        "E": "Anemia def B9"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami glositis atrofikan yang merupakan manifestasi rongga mulut dari anemia defisiensi besi (Hb 9,5 g/dL, MCV 70 fL, MCH 24 pg). Kebiasaan mengonsumsi teh secara berlebihan berperan dalam menghambat absorpsi zat besi di saluran cerna karena kandungan tanin di dalamnya, sehingga menyebabkan atrofi papil filiformis dan fungiformis lidah. Tatalaksana meliputi suplementasi zat besi oral, evaluasi sumber kehilangan darah atau faktor diet, serta edukasi membatasi konsumsi teh terutama berdekatan dengan waktu makan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Geographic tongue ditandai plak kemerahan dengan tepi putih menyerupai peta yang berpindah-pindah dan tidak berkaitan dengan anemia defisiensi besi.",
+        "B": "BENAR. Keluhan lidah nyeri dan terasa terbakar disertai gambaran lidah licin eritematosa (atrofi papil lidah) dan anemia mikrositik hipokrom (Hb 9,5 g/dL, MCV 70 fL, MCH 24 pg) akibat konsumsi teh berlebih merupakan glositis atrofikan.",
+        "C": "SALAH. Eritroplakia merupakan lesi prakanker mukosa oral berupa plak merah beludru yang umumnya asimtomatik dan tidak berhubungan dengan anemia mikrositik hipokrom.",
+        "D": "SALAH. Oral thrush (kandidiasis pseudomembranosa) berupa plak putih kekuningan yang dapat dikerok dan meninggalkan dasar kemerahan, bukan lidah licin atrofik.",
+        "E": "SALAH. Anemia defisiensi asam folat (vitamin B9) menghasilkan gambaran anemia makrositik (MCV >100 fL), bukan mikrositik hipokrom."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 28 tahun datang ke RS dengan keluhan mudah lelah dan badan menguning sejak 1 bulan yang lalu. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, konjungtiva anemis, sklera ikterik, lien teraba keras, Schuffner III. Pemeriksaan lab Hb 8 g/dL, leukosit 6.000/µL, trombosit 180.000/µL, tes antiglobulin (+). Apakah diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia penyakit kronik",
+        "B": "Anemia megaloblastik",
+        "C": "Anemia defisiensi besi",
+        "D": "Anemia hemolitik non-imun",
+        "E": "Anemia hemolitik autoimun"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Anemia hemolitik autoimun). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA HEMOLITIK K L A S I F I K A S I ANEMIA HEMOLITIK 3A Anemia Hemolitik Auto Imun (AIHA) ;  Adanya antibodi IgM atau IgG yang menyerang eritrosit. Anemia Hemolitik Non Imun ;  Defek molekular (defisiensi G6PD) ;  Abnormalitas struktur membran (Sferositosis herediter) ;  Faktor lingkungan (malaria, hipersplenisme, hemolytic uremic syndrome). GEJALA KLINIS ;  Trias : Anemia, ikterus, organomegali ;  Gejala anemia ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia penyakit kronik kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Anemia megaloblastik kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Anemia defisiensi besi kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Anemia hemolitik non-imun kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Anemia hemolitik autoimun merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dibawa ke puskesmas oleh Ibunya karena tampak kuning dan lemas. Anak mempunyai kerabat dengan keluhan yang sama sejak kecil. Pemeriksaan tanda vital HR 110x/m, RR 26x/m, Suhu 37.2 C, sklera ikterik (+/+), konjungtiva anemis (+/+). Hasil pemeriksaan laboratorium didapatkan Hb 9 g/dL, MCV dan MCHC menurun, gambaran X-ray hair on end. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukemia",
+        "B": "Anemia defisiensi besi",
+        "C": "Hemofilia",
+        "D": "Sickle cell anemia",
+        "E": "Talasemia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Talasemia). Ringkasan klinis: ETIOLOGI Penyakit genetik yang diturunkan secara autosomal resesif akibat defek pada sintesis rantai globin (komponen alfa dan beta). Sumber: Windiastuti. 2006. Buku Ajar Hematologi Onkologi Anak. THALASEMIA 2 UCIT8483 Thalasemia Alpha (Kromosom 16, kelainan berupa delesi) ;  α-thal2/silent carrier state: delesi 1 gen ;  α-thal1/ α-thalcarrier: delesi 2 gen: anemia ringan ;  Penyakit HbH : delesi 3 gen: anemia hemolitik sedang, splenomegali ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Leukemia kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Anemia defisiensi besi kurang tepat karena Gejala pada pasien lebih mengarah ke talasemia UCIT8483.",
+        "C": "SALAH. Hemofilia kurang tepat karena Gejala pasien bukan perdarahan.",
+        "D": "SALAH. Sickle cell anemia kurang tepat karena Gejala pada pasien lebih mengarah ke talasemia.",
+        "E": "BENAR. Talasemia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Seorang pria berusia 30 tahun datang ke puskesmas dengan keluhan terdapat luka pada tumit kaki sejak 2 minggu yang lalu. Keluhan disertai dengan rasa nyeri yang semakin memberat. Pada pemeriksaan didapatkan luka tepi ireguler, diameter 5 cm, punched out, kulit disekitar teraba kering dingin dan tampak mengkilap, pulsasi arteri (-). Apakah diagnosis yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ulkus venosum",
+        "B": "Ulkus diabetikum",
+        "C": "Ulkus dekubitus",
+        "D": "Ulkus arteriosum",
+        "E": "Ulkus neuropati"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Luka di tumit kaki yang nyeri hebat dengan tepi ireguler punched-out, kulit sekitar kering, dingin, tampak mengkilap, dan pulsasi arteri tidak teraba merupakan gambaran klasik ulkus arteriosum. Penurunan perfusi arterial perifer menyebabkan iskemia jaringan kronik sehingga timbul perubahan trofik kulit dan nekrosis yang sulit sembuh serta sangat nyeri. Tata laksana utama meliputi pemeriksaan ankle-brachial index (ABI) dan USG Doppler/angiografi untuk menilai derajat iskemia serta revaskularisasi disertai perawatan luka yang tepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ulkus venosum umumnya berlokasi di sekitar maleolus medialis dengan dasar dangkal, tepi tidak rata, kulit sekitar hangat serta hiperpigmentasi/edema, dan pulsasi arteri tetap teraba.",
+        "B": "SALAH. Ulkus diabetikum paling sering muncul di area penekanan plantar tanpa nyeri berat akibat neuropati, dan biasanya tidak disertai hilangnya seluruh pulsasi arteri perifer pada pasien usia 30 tahun tanpa riwayat diabetes.",
+        "C": "SALAH. Ulkus dekubitus timbul akibat penekanan mekanik berkepanjangan pada tonjolan tulang pasien imobilisasi, bukan akibat oklusi arteri dengan hilangnya pulsasi perifer.",
+        "D": "BENAR. Ulkus arteriosum (ulkus iskemik) ditandai oleh nyeri berat yang memberat, lokasi di area distal seperti tumit atau jari kaki, tepi punched-out, kulit sekitar kering dingin mengkilap, serta pulsasi arteri perifer tidak teraba.",
+        "E": "SALAH. Ulkus neuropati ditandai oleh hilangnya sensasi nyeri (hipoestesia/anestesia) di area kalus atau titik tumpu kaki, bukan nyeri hebat yang semakin memberat."
+      },
+      "nomor": 60
+    }
+  ]
+}

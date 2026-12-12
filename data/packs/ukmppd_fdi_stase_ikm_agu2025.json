@@ -1,0 +1,380 @@
+{
+  "pack_info": {
+    "id": "ukmppd-fdi-stase-ikm-agu2025",
+    "judul": "TO Komprehensif Stase Ikm — FDI (Batch III Agu 2025)",
+    "sumber": "FDI",
+    "tipe": "UKMPPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket TO Komprehensif Stase Ikm — FDI (Batch III Agu 2025) lengkap dengan kunci jawaban terverifikasi, pembahasan klinis, dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Pediatri",
+      "pertanyaan": "Posyandu balita Nusa Indah melakukan evaluasi kinerja yang telah dilakukan selama 1 tahun terakhir. Posyandu ini memiliki 12 kader yang aktif berpartisipasi kegiatan posyandu, kegiatan rutin yang telah dilakukan sebanyak 10x/tahun, cakupan kegiatan utama posyandu tersebut mencapai 80% dengan dana sehat 40%. Berdasarkan tingkat posyandu KIA, posyandu Nusa Indah termasuk dalam tingkatan posyandu … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pratama",
+        "B": "Madya",
+        "C": "Purnama",
+        "D": "Mandiri",
+        "E": "Sejahtera"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Sejahtera). Ringkasan klinis: POSY ANDU KIA Kementerian Kesehatan RI. Pedoman Umum Pengelolaan Posyandu. 2011 ;  Contoh kegiatan di posyandu: KIA, KB, imunisasi, gizi, dan penanggulangan diare ;  Lokasi: setiap desa/kelurahan ;  Waktu: 1x setiap bulan Merupakan Upaya Kesehatan Bersumber Daya Masyarakat (UKBM) yang dikelola dan diselenggarakan dari, oleh, untuk dan bersama masyarakat dalam penyelenggaraan pembangunan kesehatan, guna memberdayakan masyarakat dan memberikan kemudahan kepada masyarakat dalam memperoleh pelayanan kesehatan dasar unt.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pratama kurang tepat karena Kader <5, kegiatan tidak rutin, cakupan kegiatan utama <50%, dan dana sehat <50%.",
+        "B": "SALAH. Madya kurang tepat karena Kader >5, kegiatan >8x/tahun, cakupan kegiatan utama <50%, dan dana sehat <50%.",
+        "C": "SALAH. Purnama kurang tepat karena Mandiri Kader >5, kegiatan >8x/tahun, cakupan kegiatan utama >50%, dan dana sehat >50%.",
+        "D": "SALAH. Mandiri kurang tepat karena Sejahtera Tidak ada UCIT8483.",
+        "E": "BENAR. Sejahtera merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Pediatri",
+      "pertanyaan": "Suatu puskesmas menemukan masalah di salah satu desadimana masyarakat masih buang air besar di sungai. Kepala puskesmas merencanakan untuk membangun jamban sehat di desa tersebut dan menunjuk beberapa tim untuk menganggarkan dana program, survey lokasi dan pembelian jamban. Berdasarkan manajemen kesehatan, tahap yang dikerjakan oleh puskesmas A adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Planning",
+        "B": "Organizing",
+        "C": "Actuating",
+        "D": "Controlling",
+        "E": "Evaluating"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Organizing). Ringkasan klinis: MANAJEMEN KESEHA T AN KOMPONEN PENGERTIAN Planning Fungsi perencanaan, menyusun/menganalisis data, analisis SWOT Organizing Fungsi pelaksanaan, membagi jobdesc/kinerja tim sesuai SOP Actuating Melaksanakan kegiatan sesuai SOP yang disepakati Controlling Fungsi kontrol/pengawasan saat dilakukan suatu kegiatan Evaluating Fungsi evaluasi UCIT8483 ;  Pengenalan masalah ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Planning kurang tepat karena Fungsi perencanaan, menyusun/menganalisis data, analisis SWOT.",
+        "B": "BENAR. Organizing merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Actuating kurang tepat karena Melaksanakan kegiatan sesuai SOP yang disepakati.",
+        "D": "SALAH. Controlling kurang tepat karena Fungsi kontrol/pengawasan saat dilakukan suatu kegiatan.",
+        "E": "SALAH. Evaluating kurang tepat karena Fungsi evaluasi UCIT8483."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang peneliti Ingin meneliti perbandingan antara pemberian vaksin Sinovac, AstraZeneca, Moderna dan Pfizer dengan suhu tubuh pasien post vaksin. Peneliti hanya mencatat suhu pasien setelah vaksinasi, uji normalitas dari suhu tubuh p = 0.01 Uji hipotesis yang tepat digunakan untuk penelitian di atas adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "One way anova",
+        "B": "Kruskall wallis",
+        "C": "Friedmann",
+        "D": "Repeated ANOVA",
+        "E": "Cochrane"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kruskall wallis). Ringkasan klinis: K L A S I F I K A S I Uji Hipotesis Studi Komparatif Clue soal : perbandingan/pengaruh Distribusi Tidak Normal V ariabel T erikat (Dependen) UCIT8483 PEMILIHAN UJI HIPOTESIS UJI Berpasangan/Tidak Variabel Independen Variabel Dependen Data terdistribusi normal (P ≥ 0,05) Data terdistribusi tidak normal (P < 0,05) Komparatif Berpasangan (before after) Kategorik (2 perlakuan) Numerik Pair T test Wilcoxon (ordinal)/McNemar (nominal) Tidak berpasangan Kategorik(2 perlakuan) Numerik Independent T Test Mann-Whitney Berpas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. One way anova kurang tepat karena Untuk >2 kelompok tidak berpasangan dengan variable dependen berupa skala data nominal.",
+        "B": "BENAR. Kruskall wallis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Friedmann kurang tepat karena Untuk variabel independen >2 kelompok berpasangan, dengan variabel dependen berupa skala data ordinal, atau numerik dengan data tidak terdistribusi normal..",
+        "D": "SALAH. Repeated ANOVA kurang tepat karena Untuk variable independent >2 kelompok berpasangan dengan variable dependen berupa skala data numerik.",
+        "E": "SALAH. Cochrane kurang tepat karena Untuk variable independent >2 kelompok berpasangan dengan variable dependen berupa skala data nominal UCIT8483."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang dokter keluarga ingin mengetahui adanya fungsi keluarga terhadap lingkungan sosial sekitarnya. Family assesment tools yang perlu digunakan oleh dokter tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Genogram",
+        "B": "Family APGAR",
+        "C": "Family SCREEM",
+        "D": "Family Cycle",
+        "E": "Family Lifeline"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Genogram). Ringkasan klinis: F AMIL Y APGAR Badan Kerjasama IKM IKP IKK Regio 3. Pedoman Penyelenggaraan Modul Kepaniteraan Klinik Kedokteran Keluarga. 2014. Jakarta: Medio KOMPONEN PENGERTIAN A Adaptasi (Adaptation) Tingkat kepuasan anggota keluarga dalam menerima bantuan yangdiperlukannya dari anggota keluarga yang lain. P Kemitraan (Partnership) Saling berpartisipasi dalam pengambilan keputusan dan komunikasiyang baik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Genogram merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Family APGAR kurang tepat karena Genogram Mengetahui secara cepat hubungan diantara anggota keluarga, sebagai cara untuk melihat masalah medis dan psikologis keluarga dan sebagai alat untuk mengerti keluarga dari multigenerasi.",
+        "C": "SALAH. Family SCREEM kurang tepat karena Family APGAR Menganalisis masalah internal terdiri dari adaptation, partnership, growth, affection, resolve.",
+        "D": "SALAH. Family Cycle kurang tepat karena Siklus hidup keluarga: membantu anggota keluarga menyiapkan diri dari masalah dan membantu memecahkannya. Siklus hidup keluarga konsepnya dibuat menjadi tahapan –tahapan.",
+        "E": "SALAH. Family Lifeline kurang tepat karena menggambarkan secara kronologis stress kehidupan/ kejadian klinis & pemecahannya (bagaimana mereka mengatasi) UCIT8483."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Dokter sedang melakukan edukasi kepada warga kecamatan tentang pentingnya vaksinasi COVID-19. Warga kecamatan tersebut menolak melakukan vaksinasi karena masalah adat yang tidak memperbolehkan vaksin COVID. Faktor yang terlibat dalam masyarakat tersebut dalam tahapan promosi kesehatan adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Predisposing Factor",
+        "B": "Enabling Factor",
+        "C": "Reinforcing Factor",
+        "D": "Culture Factor",
+        "E": "Behaviour Factor"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Predisposing Factor). Ringkasan klinis: PROMOSI KESEHA T AN Keputusan Menteri Kesehatan No. 1114/Menkes/SK/VIII/2005 http://bppsdmk.kemkes.go.id/pusdiksdmk/wp-content/uploads/2017/08/Promkes-Komprehensif.pdf Upaya untuk meningkatkan kemampuan masyarakat dalam mengendalikan faktor-faktor kesehatan melalui pembelajaran dari, oleh, untuk dan bersama masyarakat, agar mereka dapat menolong dirinya sendiri, serta mengembangkan kegiatan yang bersumberdaya masyarakat, sesuai sosial budaya setempat dan didukung oleh kebijakan publik yang berwawasan kesehatan Heal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Predisposing Factor merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Enabling Factor kurang tepat karena Faktor pemungkin (enabling factor), yaitu faktor yang memungkinkan atau yang menfasilitasi perilaku atau tindakan, antara lain: prasarana, sarana, ketersediaan sumber daya manusia.",
+        "C": "SALAH. Reinforcing Factor kurang tepat karena Faktor penguat (reinforcing factor), yaitu faktor yang mendorong atau memperkuat terjadinya perilaku, antara lain: sikap petugas kesehatan, sikap tokoh masyarakat, dukungan suami, dukungan keluarga, tokoh adat, dsb..",
+        "D": "SALAH. Culture Factor kurang tepat karena Tidak ada.",
+        "E": "SALAH. Behaviour Factor kurang tepat karena Tidak ada UCIT8483."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Di awal bulan Desember 2024, sebuah kecamatan mengalami lonjakan kasus gagal ginjal yang penyebabnya belum diketahui. Saat ini kasus sudah menyebar hingga ke negara tetangga. Dokter menduga penyebabnya adalah virus. Berdasarkan fenomena epidemiologi, kondisi yang dialami pada kasus di atas disebut dengan … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Wabah",
+        "B": "Epidemi",
+        "C": "KLB",
+        "D": "Outbreak",
+        "E": "Pandemi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Epidemi). Ringkasan klinis: Endemik Suatu penyakit pada wilayah tertentu menetap dalam waktu lama, berkenaan dengan adanya penyakit yang secara normal biasa timbul dalam suatu wilayah tertentu Epidemik/wabah Kejadian suatu penyakit menular yang meningkat secara nyata melebihi keadaan lazim pada waktu dan daerah tertentu serta dapat menimbulkan malapetaka, cakupan lebih luas (beberapa kota atau provinsi;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Wabah kurang tepat karena Kejadian suatu penyakit menular yang meningkat secara nyata melebihi keadaan lazim pada waktu dan daerah tertentu serta dapat menimbulkan malapetaka, cakupan lebih luas (beberapa kota atau provinsi; nasional).",
+        "B": "BENAR. Epidemi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. KLB kurang tepat karena Epidemi Sama dengan wabah.",
+        "D": "SALAH. Outbreak kurang tepat karena KLB Timbulnya/meningkatnya kejadian morbiditas atau mortalitas yang bermakna secara epidemiologis pada suatu daerah dalam kurun waktu tertentu (lokal: misalnya kota).",
+        "E": "SALAH. Pandemi kurang tepat karena Outbreak Outbreak sama dengan KLB diatas UCIT8483."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Sebuah puskesmas memiliki program UKM Pengembangan berupa Kesehatan dan Keselamatan Kerja (K3) karena berada di wilayah industri. Puskesmas tersebut menganalisis masalah K3 pada pabrik tekstil di wilayah tersebut dan ditemukan masalah yang sering dialami pegawai adalah nyeri tulang belakang, puskesmas mengidentifikasi posisi bekerja pegawai kurang baik. Golongan masalah K3 yang diidentifikasi oleh puskesmas adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kimia",
+        "B": "Fisika",
+        "C": "Biologi",
+        "D": "Ergonomi",
+        "E": "Psikososial"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Ergonomi). Ringkasan klinis: KESEHA T AN DAN KESELAMA T AN KERJA (K3) Redjeki S. 2016. Kesehatan dan Keselamatan Kerja. Pusdik SDM Kesehatan. Kementerian Kesehatan RI PERMENKES No. 56 /2016 Suatu ilmu pengetahuan dan penerapannya dalam usaha mencegah kemungkinan terjadinya kecelakaan dan penyakit akibat kerja.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kimia kurang tepat karena debu, uap, uap logam, gas, larutan, kabut, partikel nano, dll.",
+        "B": "SALAH. Fisika kurang tepat karena Suhu ekstrem, bising, pencahayaan, vibrasi, radiasi pengion dan non pengion dan tekanan udara.",
+        "C": "SALAH. Biologi kurang tepat karena Bakteri, virus, jamur, bioaerosol, dll.",
+        "D": "BENAR. Ergonomi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Psikososial kurang tepat karena Beban kerja, organisasi kerja, kerja monoton, hubungan interpersonal, kerja shift, lokasi kerja UCIT8483."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Sebuah kecelakaan beruntun terjadi di sebuah jalan tol. Kecelakaan melibatkan 1 buah bus pariwisata dan 3 mobil pribadi. Dari hasil penyisiran di lokasi, ditemukan ada 5 korban meninggal dunia dan 10 orang menderita luka berat. Supir bus ditemukan dalam kondisi cedera ringan dan dibawa juga ke rumah sakit. Saat diperiksa, hasil tes etanol darah supir bus (+). Pihak yang seharusnya menanggung biaya pengobatan supir bus adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "BP JS kesehatan",
+        "B": "Jasa Raharja",
+        "C": "Asuransi Swasta",
+        "D": "BP JS ketenagakerjaan",
+        "E": "Mandiri"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Mandiri). Ringkasan klinis: JASA RAHARJA https://www.jasaraharja.co.id ;  memberikan perlindungan dasar kepada masyarakat terkait kecelakaan lalu lintas UCIT8483 JENIS KECELAKAAN Y ANG DIT ANGGUNG JASA RAHARJA ;  Pejalan kaki ditabrak kendaraan bermotor ;  Penumpang kendaraan bermotor dan sepeda motor pribadi yang ditabrak ;  T abrakan dua atau lebih kendaraan bermotor ;  T abrak lari ;  Kecelakaan lalu lintas jalan kereta api https://www.jasaraharja.co.id/layanan/lingkup-jaminan UU No.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BP JS kesehatan kurang tepat karena BPJS ketenagakerjaan Pada soal tidak disebutkan jika kecelakaan terjadi di waktu pergi/pulang dari tempat kerja.",
+        "B": "SALAH. Jasa Raharja kurang tepat karena Asuransi Swasta Pada soal tidak disebutkan jika supir bus memilikiasuransi swasta.",
+        "C": "SALAH. Asuransi Swasta kurang tepat karena Jasa Raharja Tidak mencakup kasus kecelakaan beruntun jika sisupir penyebabnya dalam kondisi mabuk.",
+        "D": "SALAH. BP JS ketenagakerjaan kurang tepat karena BPJS kesehatan Tidak mencakup kasus kecelakaan beruntun seperti di soal UCIT8483.",
+        "E": "BENAR. Mandiri merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sebuah kabupaten memiliki 100.000 penduduk, Dinas kesehatan ingin menghitung kejadian penyakit Penyakit jantung Koroner di wilayahnya. Pada tahun 2022 hingga bulan Agustus didapatkan 30 kasus P JK baru, sebelumnya kasus P JKdi kabupaten tersebut adalah 570 kasus. Berapakah prevalensi penyakit Penyakit Jantung koroner di wilayah kabupaten A?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "30/100.000",
+        "B": "600/100.000",
+        "C": "30/(100.000-570)",
+        "D": "600/(100.000-570)",
+        "E": "570/100.000"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (600/100.000). Ringkasan klinis: UKURAN FREKUENSI PENY AKIT ;  Z Ismah. 2018, Bahan Ajar Dasar Epidemiologi ;  Bonita R et al. 2006. Basic Epidemiology, Edisi 2. Geneva: World Health Organization Press, hal 18-22 ;  Kemenkes RI. Definisi Operasional Juknis Profil Kesehatan 2019. No Jenis Pengertian Rumus 1 Prevalensi jumlah total seluruh penderita suatu penyakit, baik penderita lama dan baru pada kelompok masyarakat tertentu dalam suatu waktu tertentu 2 Insidensi jumlah kejadian kasus atau penderita baru suatu penyakit yang ditemukan pada populasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 30/100.000 kurang tepat karena Kurang tepat.",
+        "B": "BENAR. 600/100.000 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. 30/(100.000-570) kurang tepat karena Kurang tepat.",
+        "D": "SALAH. 600/(100.000-570) kurang tepat karena Kurang tepat.",
+        "E": "SALAH. 570/100.000 kurang tepat karena Kurang tepat UCIT8483."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Pediatri",
+      "pertanyaan": "Kepala Desa Ingin mendukung keberhasilan program STBM (Sanitasi T otalBerbasis Masyarakat) dengan cara menekan angka buang air besar sembarangan. Bapak kepala desa menganggarkan dana untuk pembuatan jamban umum, jamban yang dipilih memiliki saluran seperti leher angsa dan melengkung sehingga selalu terisi air. Jamban yang dimaksud oleh kepala desa adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Water Steal Latrine",
+        "B": "Pit Latrine",
+        "C": "Jamban Cemplung",
+        "D": "Plengsengan",
+        "E": "Bucket Latrine"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Water Steal Latrine). Ringkasan klinis: JAMBAN SEHA T Peraturan Menteri Kesehatan Republik Indonesia Nomor 3 Tahun 2014 Tentang Sanitasi Total Berbasis Masyarakat Bangunan atas jamban (dinding/atap) ;  Agar dapat terlindungi dari cuaca Bangunan tengah jamban ;  Lubang tempat pembuangan saniter yang dilengkapi konstuksi leher angsa, jika semi seniter diberi tutup ;  Lantai jamban terbuat dari bahan kedap air, tidak licin, dan ada saluran pembuangan air bekas ke sistem pembuangan air limbah (SPAL) Bangunan bawah ;  Tangi septik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Water Steal Latrine merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Pit Latrine kurang tepat karena Bentuk jamban yang paling sederhana, Terdiri dari galian dan atasnya diberi lantai sehingga kotoran langsung masuk ke penampungan.",
+        "C": "SALAH. Jamban Cemplung kurang tepat karena Sama dengan pit latrine diatas.",
+        "D": "SALAH. Plengsengan kurang tepat karena Lebih baik daripada cemplung. terdapat saluran miring-penghubung antara tempat jongkok ke tempat pembuangan kotoran.",
+        "E": "SALAH. Bucket Latrine kurang tepat karena Tinja ditampung dalam ember atau bejana lain dan kemudian dibuang di tempat lain UCIT8483."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Pulmonologi",
+      "pertanyaan": "Dokter A menerima pasien di IGD dan melakukan pemeriksaan, dokter mendiagnosis pasien dengan suspect pneumonia, dan meminta tolong perawat untuk memasang infus dan melakukan injeksi antibiotic, mengarahkan transporter untuk mengantarkan pasien ke radiologi, memberikan sampel laboratorium ke laboran dan konsul ke dokter spesialis. Prinsip kedokteran yang dijalankan oleh dokter adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Komprehensif",
+        "B": "Holistik",
+        "C": "Koordinatif dan kolaboratif",
+        "D": "Continue",
+        "E": "Paripurna"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Continue). Ringkasan klinis: Y our Lifelong Learning Partner futuredoctorindonesia.com KEDOKTERAN KELUARGA UCIT8483 Komprehensif/ Paripurna Pelayanan yang megoptimalkan seluruh sumber dan pelayanan seperti preventif, promotif, kuratif, rehabilitatif, paliatif. Holistik/ Menyeluruh Mengintegrasi-kan faktor biologis, psikologis, sosial, budaya, dan spiritual dengan membina hubungan dokter yang erat dan setara Continue/ Berkesinambungan Mengkoordinasi-kan lintas level (primer ke sekunder) Meliputi tahapan siklus kehidupan Tidak berhenti hingga pe.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Komprehensif kurang tepat karena Pelayanan yang megoptimalkan seluruh sumber dan pelayanan seperti preventif, promotif, kuratif, rehabilitatif, paliatif.",
+        "B": "SALAH. Holistik kurang tepat karena Mengintegrasi-kan faktor biologis, psikologis, sosial, budaya, dan spiritual dengan membina hubungan dokter yang erat dan setara.",
+        "C": "SALAH. Koordinatif dan kolaboratif kurang tepat karena Continue Mengkoordinasi-kan lintas level (primer ke sekunder) Meliputi tahapan siklus kehidupan Tidak berhenti hingga penyelesaian suatu penyakit/risiko.",
+        "D": "BENAR. Continue merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Paripurna kurang tepat karena Pelayanan yang megoptimalkan seluruh sumber dan pelayanan seperti preventif, promotif, kuratif, rehabilitatif, paliatif UCIT8483."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang peneliti ingin mencari hubungan antara kebiasaan merokok dengan kejadian kanker paru. Peneliti mengambil data 200 pasien, dimana 100 pasien tidak memiliki kanker paru, dan 100 pasien dengan kanker paru dan melihat riwayat merokok pasien sebelumnya. Pada pasien dengan kanker paru didapatkan 80 pasien merokok, dan pada kelompok pasien yang tidak memiliki kanker paru didapatkan 40 pasien merokok. Nilai hubungan penelitian di atas adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prevalence Ratio;  80/120 : 10/70",
+        "B": "Odd Ratio; (80x60)/(10x40)",
+        "C": "Relative Risk;  80/120 : 10/70",
+        "D": "Odd Ratio;  80/120 : 10/70",
+        "E": "Prevalence Ratio; (80x60)/(10x40)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Odd Ratio; (80x60)/(10x40)). Ringkasan klinis: DESAIN PENELITIAN: ANALITIK OBSERVASIONAL Sudigdo Sastroasmoro & Sofyan Ismael. 2014, Dasar-dasar Metodologi Penelitian Klinis, Edisi ke-5, Jakarta: Sagung Seto PEMBEDA CROSS SECTIONAL CASE CONTROL COHORT RETROSPEKTIF PROSPEKTIF IDENTIFIKASI Penelitian yang singkat, pada saat itu juga, diobservasi satu kali pada pengumpulan data Penelitian singkat, dimulai dari identifikasi kasus vs kontrol, kemudian ditelusuri faktor risiko ke belakang (retrospektif) Pencarian data lampau melalui rekam medis Pencarian data di masa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prevalence Ratio;  80/120 : 10/70 kurang tepat karena Prevalence Ratio; 80/120 : 10/70 Metode Case control menggunakan Odd Ratio.",
+        "B": "BENAR. Odd Ratio; (80x60)/(10x40) merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Relative Risk;  80/120 : 10/70 kurang tepat karena Relative Risk; 80/120 : 10/70 Metode Case control menggunakan Odd Ratio.",
+        "D": "SALAH. Odd Ratio;  80/120 : 10/70 kurang tepat karena Odd Ratio; 80/120 : 10/70 Benar menggunakan odd ratio, rumusnya kurang tepat..",
+        "E": "SALAH. Prevalence Ratio; (80x60)/(10x40) kurang tepat karena Metode Case control menggunakan Odd Ratio UCIT8483."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Puskesmas adalah fasilitas pelayanan kesehatan yang menyelenggarakan upaya kesehatan masyarakat (UKM) dan upaya kesehatan perseorangan tingkat pertama (UKP). UKM adalah kegiatan untuk memelihara dan meningkatkan kesehatan serta mencegah dan menanggulangi timbulnya masalah kesehatan dengan sasaran keluarga, kelompok, dan masyarakat. Di bawah ini yang termasuk dalam UKM Pengembangan adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Promosi Kesehatan",
+        "B": "Kesehatan Lingkungan",
+        "C": "KIA",
+        "D": "Kesehatan Kerja",
+        "E": "Pengendalian dan Pencegahan Penyakit"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kesehatan Kerja). Ringkasan klinis: KONSEP DASAR PUSKESMAS PERATURAN MENTERI KESEHATAN REPUBLIK INDONESIA NOMOR 43 TAHUN 2019 TENTANG PUSAT KESEHATAN MASYARAKAT PUSKESMAS: fasilitas pelayanan kesehatan yang menyelenggarakan upaya kesehatan masyarakat dan upaya kesehatan perseorangan tingkat pertama, dengan lebih mengutamakan upaya promotif dan preventif, di wilayah kerjanya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Promosi Kesehatan kurang tepat karena UKM esensial.",
+        "B": "SALAH. Kesehatan Lingkungan kurang tepat karena UKM esensial.",
+        "C": "SALAH. KIA kurang tepat karena UKM esensial.",
+        "D": "BENAR. Kesehatan Kerja merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pengendalian dan Pencegahan Penyakit kurang tepat karena UKM esensial UCIT8483."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Pediatri",
+      "pertanyaan": "Sebuah puskesmas mengikuti evaluasi program rutin dari dinas Kesehatan setiap bulannya. Puskesmas tersebut tidak mencapai target pada salah satu UKM esensial yaitu Kesehatan Lingkungan. Kepala puskesmas berdiskusi dengan pemegang program Kesehatan Lingkungan dan meninjau kembali pilar- pilar dari Sanitasi T otalBerbasis Masyarakat. Di bawah ini yang termasuk 5 pilar STBM dadalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peningkatan aktivitas fisik",
+        "B": "Pencegahan dan Deteksi Dini Sakit pada keluarga",
+        "C": "Perilaku hidup bersih dan sehat",
+        "D": "Konsumsi sayur dan buah untuk seluruh keluarga",
+        "E": "Pengelolaan Air Minum dan Makanan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Peningkatan aktivitas fisik). Ringkasan klinis: SANIT ASI TOT AL BERBASIS MASY ARAKA T ;  Peraturan Menteri Kesehatan Republik Indonesia Nomor 3 Tahun 2014 Tentang Sanitasi Total Berbasis Masyarakat ;  Yayasan Plan International Indonesia Pendekatan untuk mengubah perilaku higienis dan saniter melalui pemberdayaan masyarakat dengan cara pemicuan Lima pilar STBM 1. Stop Buang Air Besar Sembarangan 2. Cuci T angan Pakai Sabun 3. Pengelolaan Air Minum dan Makanan Rumah T angga 4. Pengamanan Sampah Rumah T angga 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peningkatan aktivitas fisik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Pencegahan dan Deteksi Dini Sakit pada keluarga kurang tepat karena Peningkatan aktivitas fisik Termasuk dalam program GERMAS.",
+        "C": "SALAH. Perilaku hidup bersih dan sehat kurang tepat karena Pencegahan dan Deteksi Dini Sakit pada keluarga Termasuk dalam program GERMAS.",
+        "D": "SALAH. Konsumsi sayur dan buah untuk seluruh keluarga kurang tepat karena Perilaku hidup bersih dan sehat Termasuk dalam program GERMAS.",
+        "E": "SALAH. Pengelolaan Air Minum dan Makanan kurang tepat karena Konsumsi sayur dan buah untuk seluruh keluarga Termasuk dalam program GERMAS UCIT8483."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Kardiologi",
+      "pertanyaan": "Peneliti D ingin meneliti tentang perbandingan antara pemberian obat antihipertensi captopril dan amlodipine dalam menurunkan tekanan darah pada pasien P JK, peneliti mengukur tekanan darah sebelum dan sesudah pemberian obat. Peneliti Ingin mengekslusi pasien yang memiliki komorbid penyakit lainnya. V ariabelconfounding pada penlitian di atas adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dosis captopril dan amlodipin",
+        "B": "T ekanandarah pre dan post pemberian obat antihipertensi",
+        "C": "Pasien P JK",
+        "D": "Pasien komorbid gagal ginjal kronis",
+        "E": "T ekanandarah pasien P JK"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pasien komorbid gagal ginjal kronis). Ringkasan klinis: Peneliti ingin mengadakan studi mengenai hubungan antara kebiasaan minum kopi terhadap kejadian hipertensi. Variabel bebas? Variabel tergantung? Variabel perancu? VARIABEL PENELITIAN https://explorable.com/controlled-variables Effect/outcome (dependent variable) Cause (independent variable) Other Factor (confounding variable) UCIT8483 VARIABEL PENELITIAN Sudigdo Sastroasmoro & Sofyan Ismael.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis captopril dan amlodipin kurang tepat karena Variabel Bebas /Independen/ Determinan/ Kausa/ Prediktor/ Risiko.",
+        "B": "SALAH. T ekanandarah pre dan post pemberian obat antihipertensi kurang tepat karena Tekanan darah pre dan post pemberian obat antihipertensi Variabel Tergantung/ Dependen/ Hasil/ Response/ Efek/Event.",
+        "C": "SALAH. Pasien P JK kurang tepat karena Pasien PJK Sample Penelitian.",
+        "D": "BENAR. Pasien komorbid gagal ginjal kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. T ekanandarah pasien P JK kurang tepat karena Tekanan darah pasien PJK Variabel Tergantung/ Dependen/ Hasil/ Response/ Efek/ Event UCIT8483."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Pediatri",
+      "pertanyaan": "Posyandu balita Anggrek memiliki 50 bayi yang terdaftar dan 40 bayi diantaranya sudah memiliki buku KMS. Pada kegiatan posyandu terdapat 20 bayi yang datang dan diperiksa, pada kegiatan tersebut didapatkan 18 bayi bayi mengalami peningkatan berat badan. Berdasarkan surveilans gizi, tingkat partisipasi posyandu balita anggrek adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "20/40",
+        "B": "18/20",
+        "C": "18/50",
+        "D": "40/50",
+        "E": "20/50"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (20/50). Ringkasan klinis: KEGIA T AN POSY ANDU KIA Kementerian Kesehatan RI. Pedoman Umum Pengelolaan Posyandu. 2011 Kegiatan Utama KIA Ibu Hamil Pemeriksaan ibu hamil (10T), KB pasca persalinan, senam ibu hamil Ibu nifas dan menyusui Konseling KB, IMD, ASI eksklusif, vit A Bayi dan anak balita Penimbangan BB, status pertumbuhan, penyuluhan dan konseling KB Pemberian kondom, pil ulangan, konseling KB Imunisasi Dilaksanakan oleh petugas puskesmas Gizi Penimbangan BB, deteksi dini gangguan pertumbuhan, PMT, vit A, Fe Diare PHBS, oralit, zink.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 20/40 kurang tepat karena Ditimbang/KMS ; tidak ada parameter.",
+        "B": "SALAH. 18/20 kurang tepat karena Naik/Ditimbang ; tingkat keberhasilan.",
+        "C": "SALAH. 18/50 kurang tepat karena Naik/Semua ; Tingkat pencapaian.",
+        "D": "SALAH. 40/50 kurang tepat karena KMS/Semua ; Tingkat Cakupan UCIT8483.",
+        "E": "BENAR. 20/50 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      }
+    }
+  ]
+}

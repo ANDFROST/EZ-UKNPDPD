@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-17-pediatri-neo",
+    "judul": "SKDI Diagnosis Paket 17: Pediatri & Neonatologi (Seri 2 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket lanjutan Seri 2 fokus Diagnosis berbasis SKDI (Pediatri & Neonatologi) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal baru (0 tumpang tindih dengan Seri 1) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang bayi berusia 5 bulan dibawa ibunya karena rewel hebat setiap kali lengan kanannya disentuh. Pada pemeriksaan fisik ditemukan memar berbentuk cetakan jari di pipi kiri dan daun telinga kiri, disertai pembengkakan di paha kanan. Foto rontgen awal memperlihatkan fraktur spiral femur kanan serta lesi metafisis sudut (bucket-handle fracture) pada tibia kiri yang sudah menunjukkan pembentukan kalus. Pemeriksaan penunjang lanjutan yang wajib dilakukan pada anak ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan MRI tulang belakang servikal tunggal tanpa evaluasi tulang ekstremitas lain",
+        "B": "Pemeriksaan densitometri tulang DEXA guna menilai kemungkinan osteogenesis imperfekta tipe ringan",
+        "C": "Pemeriksaan survei skeletal radiografi lengkap untuk mendeteksi fraktur okult lain",
+        "D": "Observasi klinis selama tujuh hari sebelum memutuskan pemeriksaan radiologi lanjutan",
+        "E": "Biopsi sumsum tulang guna menyingkirkan keganasan hematologi penyebab fraktur patologis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Memar pada lokasi tubuh yang terlindungi sesuai kaidah TEN-4-FACESp (Torso, Ear, Neck pada anak <=4 tahun, atau memar di area wajah/pipi/telinga, maupun memar di mana saja pada bayi <4 bulan) memiliki nilai prediksi tinggi terhadap kekerasan fisik anak. Pada pasien berusia 5 bulan ini, ditemukannya fraktur spiral femur kanan (akibat gaya puntir paksa) bersama classic metaphyseal lesion (bucket-handle fracture) pada tibia kiri yang sudah menyembuh menunjukkan cedera multipel dengan kronologi waktu berbeda, yang bersifat patognomonik untuk child physical abuse. Sesuai pedoman AAP, setiap anak berusia di bawah 2 tahun dengan kecurigaan kekerasan fisik wajib menjalani pemeriksaan survei skeletal lengkap (complete skeletal survey) yang mencakup seluruh tulang kepala, tulang belakang, iga, pelvis, dan ekstremitas secara terpisah. Survei skeletal ini sangat krusial untuk mendeteksi fraktur tersembunyi (seperti fraktur iga posterior) yang sering kali tidak bergejala, dan idealnya diulang 2 minggu kemudian bila temuan awal meragukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan pencitraan hanya pada satu segmen tulang seperti servikal akan melewatkan fraktur tulang rusuk posterior, klavikula, atau metafisis ekstremitas lain yang sering tanpa gejala klinis.",
+        "B": "SALAH. Pemeriksaan densitometri tulang (DEXA) tidak digunakan untuk mendiagnosis kekerasan fisik akut atau menyingkirkan osteogenesis imperfekta pada bayi; osteogenesis imperfekta ditandai sklera biru dan riwayat keluarga.",
+        "C": "BENAR. Bayi <2 tahun dengan kecurigaan kuat kekerasan fisik wajib menjalani survei skeletal radiografi lengkap seluruh tubuh untuk mendeteksi fraktur okult di tulang lain yang berbeda usia penyembuhan.",
+        "D": "SALAH. Menunda pemeriksaan radiologi hingga tujuh hari membahayakan keselamatan jiwa bayi karena pasien berisiko dipulangkan kembali ke lingkungan pelaku kekerasan.",
+        "E": "SALAH. Fraktur metafisis sudut (bucket-handle) dan fraktur spiral femur sangat spesifik akibat trauma puntir atau tarikan paksa, bukan manifestasi keganasan hematologi sumsum tulang."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "An. AB, seorang anak berusia 13 tahun, datang ke UGD rumah sakit dengan kondisi penurunan kesadaran yang berlangsung selama tiga hari terakhir. Sebelum penurunan kesadaran, pasien mengalami demam, batuk, dan pilek yang datang dan pergi selama dua minggu terakhir tetapi tidak mendapatkan pengobatan secara teratur. Pemeriksaan status umum menunjukkan GCS E3V4M5, tekanan darah 118/73 mmHg, denyut jantung 113 bpm, laju pernapasan 32 x/menit, suhu tubuh 39,8°C, dan saturasi oksigen 88%. Pada pemeriksaan neurologis ditemukan tanda Kernig positif dan peningkatan refleks fisiologis pada kedua kaki. Keluarga pasien mengungkapkan bahwa pasien tidak pernah mendapatkan imunisasi sejak kecil, termasuk BCG. Dokter kemudian melakukan pemeriksaan penunjang berupa rontgen toraks dan pungsi lumbal. Hasil pemeriksaan lumbal pungsi yang sesuai dengan kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Glukosa dalam batas normal → glukosa menurun",
+        "B": "Warna cairan otak keruh → warna xantokrom",
+        "C": "Warna cairan otak kuning jernih",
+        "D": "Peningkatan leukosit dengan dominansi neutrofil → dominasi monosit",
+        "E": "Leukosit dalam batas normal → leukosit meningkat SKDI 3B PP: Warna cairan otak kuning jernih"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gambaran klinis penurunan kesadaran subakut pascagejala infeksi saluran napas 2 minggu, demam tinggi, tanda rangsang meningeal Kernig positif, dan riwayat tidak imunisasi BCG mengarahkan diagnosis ke meningitis tuberkulosis. Proses peradangan granulomatosa di meninges basalis meningkatkan permeabilitas sawar darah-otak sehingga memicu tingginya protein dengan tampilan cairan serebrospinal berwarna kuning jernih (xantokrom), dominansi limfosit, dan kadar glukosa rendah. Penatalaksanaan harus segera dimulai dengan regimen OAT 4 obat ditambah kortikosteroid sistemik serta terapi suportif oksigenasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kadar glukosa cairan serebrospinal pada meningitis tuberkulosis menurun rendah (hipoglikorakia), tidak dalam batas normal.",
+        "B": "SALAH. Warna cairan serebrospinal yang keruh menandakan meningitis bakterial purulenta, sedangkan meningitis TB berwarna kuning jernih atau xantokrom.",
+        "C": "BENAR. Temuan khas analisis cairan serebrospinal pada meningitis tuberkulosis adalah warna kuning jernih (xantokrom) akibat tingginya kadar protein disertai hipoglikorakia dan pleositosis limfositik.",
+        "D": "SALAH. Dominansi neutrofil ditemukan pada meningitis bakterial akut, sementara meningitis TB menunjukkan dominansi sel mononuklear (limfosit/monosit).",
+        "E": "SALAH. Penderita meningitis tuberkulosis mengalami peningkatan jumlah leukosit cairan serebrospinal (umumnya 50–500 sel/mm³), bukan nilai normal."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 3 tahun datang diantar oleh orang tuanya ke rumah sakit dengan keluhan ruam pada seluruh tubuh. Ruam kemerahan muncul sejak dua hari lalu. Keluhan disertai dengan demam, nyeri tenggorok dan nyeri kepala yang muncul sejak 2 hari lalu. Pemeriksaan tanda vital TD 90/60, HR 100, RR 24, T 39. Pada pemeriksaan fisik didapatkan ruam makulopapular generalisata, lidah edema dan eritema. Etiologi pada keluhan pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parvovirus B19",
+        "B": "Streptococcus BHGA",
+        "C": "Autoimun",
+        "D": "Coxsackie A16",
+        "E": "Human herpes virus 6"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Scarlett Fever\n668\nNama lain: Demam scarlatinaNama lain: Demam scarlatina\nEtiologi: Streptococcus beta hemoliticus grup AEtiologi: Streptococcus beta hemoliticus grup A\nKlinis\n• Gejala prodromal berupa demam, nyeri tenggorokan, muntah, nyeri\nkepala. Dalam 12-24 jam timbul ruam\n• Tonsil membesar dan eritem, dapat ditemui eksudat putih abu pada\npalatum dan uvula\n• Lidah edem dan eritem (strawberry tongue)\n• Ruam merah yang menjadi pucat jika ditekan. Muncul pertama di leher,\ndada, dan fleksor, lalu menyebar ke seluruh tubuh dalam 24 jam\n• Beberapa hari kemudian ruam merah hilang, kulit tampak sandpaper\nlalu mengalami deskuamasi setelah hari ke-3\n2\n\nScarlett Fever\n669\nPemeriksaan Penunjang\n• Kultur positif GABHS dari secret nasofaring\n• Serologis: ASTO meningkat\nTatalaksana\n• Penisilin per oral atau IV, eritromisin, atau sefalosporin sedini mungkin\n• Amoksisilin 50 mg/kgBB/hari dibagi dalam 3 dosis (10 hari)\n• Eritromisin 30 mg/kgBB/hari dibagi dalam 3 dosis (10 hari)\n• Suportif\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eritema infeksiosum",
+        "B": "BENAR. Streptococcus BHGA merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Kawasaki disease",
+        "D": "SALAH. HFMD",
+        "E": "SALAH. Roseola infantum 670"
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "© FDI2021 Seorang bayi perempuan baru lahir sekitar 2 jam yang lalu, dibawa ke IGD Rumah Sakit oleh keluarganya dengan adanya benjolan pada leher sisi kiri. Dikatakan bayi tidak menangis saat benjolan disentuh oleh ibunya. Bayi lahir di dukun beranak, dikatakan langsung menangis. Orang tua dari bayi tersebut mengatakan tidak pernah memeriksakan kandungannya ke dokter maupun bidan karena rumahnya jauh dari praktik bidan maupun puskesmas. Tanda vital bayi dalam batas normal. Tidak ditemukan adanya tanda kegawatdaruratan pada bayi. Pemeriksaan fisik didapatkan benjolan memiliki diameter sekitar 5 cm, berbentuk bulat, permukaan licin, berbatas tegas, dan berlokasi di trigonum posterior colli. Tidak ada tanda radang di benjolan itu. Dokter kemudian melakukan USG didapatkan massa kista tunggal pada leher sisi kiri bayi. Diagnosis yang tepat untuk pasien tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tortikolis kongenital",
+        "B": "Kistik higroma",
+        "C": "Hidrops fetalis",
+        "D": "Kista duktus tiroglosus",
+        "E": "Sindrom rubella kongenital NILA8482"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kistik higroma). Ringkasan klinis: B. KISTIK HIGROMA Keyword: ;  Seorang bayi perempuan baru lahir sekitar 2 jam yang lalu, dibawa ke IGD Rumah Sakit oleh keluarganya dengan adanya benjolan pada leher sisi kiri. Dikatakan bayi tidak menangis saat benjolan disentuh oleh ibunya. ;  Bayi lahir di dukun beranak, dikatakan langsung menangis. Orang tua dari bayi tersebut mengatakan tidak pernah memeriksakan kandungannya ke dokter maupun bidan karena rumahnya jauh dari praktik bidan maupun puskesmas. ;  Tanda vital bayi dalam batas normal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tortikolis kongenital kurang tepat karena suatu kondisi di mana kepala berada pada posisi miring, dengan dagu menunjuk ke salah satu bahu, sedangkan kepala miring ke arah bahu yang berlawanan, akibat gangguan pada otot sternokleidomastoideus.",
+        "B": "BENAR. Kistik higroma merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Hidrops fetalis kurang tepat karena kondisi yang sering terjadi bersamaan dengan kistik higroma, berupa akumulasi cairan abnormal di minimal dua kavitas tubuh, diantaranya, pleural, perikardial, peritoneal, dan jaringan lunak dengan ketebalan dinding lebih dari 5 mm.",
+        "D": "SALAH. Kista duktus tiroglosus kurang tepat karena kasus terbanyak ditemukan pada usia 2- 10 tahun, sekitar 90% ditemukan di sekitar tulang hyoid, penunjang diagnosis bisa dengan USG.",
+        "E": "SALAH. Sindrom rubella kongenital NILA8482 kurang tepat karena Sindrom rubella kongenital → terdiri dari, katarak, penyakit jantung bawaan, gangguan pendengaran dan keterlambatan perkembangan termasuk keterlambatan bicara serta disabilitas intelektual NILA8482."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Anak, 5 tahun, dibawa orangtuanya karena merasa badan anaknya tampak lemah dan sering terjatuh. Saat pasien ingin berdiri ia harus bertumpu pada kedua tangan dan kaki sebelum akhirnya perlahan mendekatkan kedua tangannya ke kaki dan bertumpu pada kedua lutut. Pemeriksaan tulang belakang tampak lordosis. Pasien pernah diperiksakan IQnya dan didapatkan nilai 50. Riwayat imunisasi lengkap sesuai usia. Diagnosis yang tepat untuk kasus pasien di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lambert Eaton Syndrome",
+        "B": "Cerebral palsy",
+        "C": "Duchene muscular dystrophy",
+        "D": "Poliomyelitis",
+        "E": "Gullain-Barre syndrome"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Anak, 5 tahun\n• Ta m p a klemah dan sering terjatuh\n• Saat ingin berdiri harus bertumpu pada kedua tangan dan kaki, kemudian perlahan\nmendekatkan kedua tangannya ke kaki dan bertumpu pada kedua lutut → Gowers’s sign\n• Pemeriksaan tulang belakang tampak lordosis\n• IQ = 50 → gangguan kognisi\n\nDuchene Muscular Dystrophy (DMD)\n• DMD = penyakit otot pada anak-anak\nyang disebabkan kelainan genetik X -\nlinked (resesif) berupa mutasi gen \ndystrophin , menyebabkan seorang anak\nlaki-laki mengalami kelumpuhan\nsebelum mencapai usia 13 tahun, \nkardiomiopati dan gangguan kognisi\n3\nSumber : PPK Neurologi, PERDOSSI 2016\n\nDuchene Muscular Dystrophy (DMD)\n3\nSumber : PPK Neurologi, PERDOSSI 2016\nhttps://creativemeddoses.com/\nDiagnosis:\n- Analisis genetik (GOLD STANDARD)\n- Biopsi otot\n- Serum Kreatinin Kinase ↑\n- EMG \n- X-Ray Vertebra (melihat komplikasi scoliosis)\nTat a l a ks a n amedikamentosa = \nKortikosteroid (Prednisone \n0,75mg/kgBB/24 jam, 6 bulan)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. penyakit autoimun berupa kelemahan otot, mulai dari ekstremitas dan ascendens",
+        "B": "SALAH. tanda lesi UMN, klinis bisa spastik, diskinetik, maupun ataksik",
+        "C": "BENAR. Duchene muscular dystrophy merupakan jawaban yang paling tepat.",
+        "D": "SALAH. paralisis flaccid asimetris, riwayat imunisasi tidak lengkap",
+        "E": "SALAH. paralisis ascending simetris, biasa ada riwayat diare atau ISPA sebelumnya"
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 45 tahun datang ke poliklinik dengan keluhan kesulitan menelan yang semakin berat sejak 3 bulan terakhir. Pasien juga merasakan kulit di tangan dan wajahnya semakin kaku dan tegang. Ia sering merasa tangannya berubah warna menjadi putih lalu biru dan merah ketika terkena udara dingin . Pemeriksaan fisik menunjukkan kulit wajah dan tangan tampak mengeras dengan gambaran hipopigmentasi dan hiperpigmentasi yang tidak merata dan adanya pelebaran pembuluh darah yang terlihat jelas di wajah serta fenomena jari-jari tangan yang memutih bila terkena dingin. Apakah diagnosis yang paling mungkin untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lupus eritematosus sistemik",
+        "B": "Dermatomyositis",
+        "C": "Sindrom Sjogren",
+        "D": "Polimiositis",
+        "E": "Skleroderma Sistemik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DIAGNOSIS: Sistemik sklerosis\n\nSistemik Sklerosis\nSKDI\n3A\nDefinisi\n● Disregulasi sistem imun yang menyebabkan pembentukan jaringan fibrosis berlebihan (sklerosis) pada jaringan \nikat di berbagai organ termasuk pembuluh darah.\n● Trias patogenik: autoimun, kerusakan mikrovaskular, fibrosis multiorgan\n● Nama lain: skleroderma\n● Bedakan dengan multiple sclerosis (kerusakan pada dinding myelin saraf)\nManifestasi Klinis\n● Kulit : Salt-pepper appearance, telangiektasis\n● Vaskular : Raynaud phenomenon\n● Ginjal : Krisis renal skleroderma\n● GI tract : Disfagia, odinofagia, GERD, muntah, diare, kembung\nPemeriksaan Penunjang\n● Pemeriksaan autoantibodi, \n● Pemeriksaan darah rutin dan LED\n● Fungsi hati dan ginjal. CT scan paru, ekokardiografi\nTatalaksana\n● Simtomatik\n● Imunosupresan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ruam malar",
+        "B": "SALAH. ruam heliotrope, kelemahan otot proksimal",
+        "C": "SALAH. Xerostomia (mulut kering) dan keratoconjunctivitis sicca (mata kering)",
+        "D": "SALAH. Kelemahan otot proksimal tanpa manifestasi kulit",
+        "E": "BENAR. Skleroderma Sistemik merupakan jawaban yang tepat."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang bayi perempuan baru lahir di RS dengan keluhan bayi tampak sesak dan biru. Bayi lahir dari seorang ibu G1P0A0 usia kandungan 39 minggu secara SC karena berat bayi 4200 gram. Bayi tidak menangis spontan setelah lahir. Pemeriksaan tanda vital didapatkan HR 140, RR 70, T 36,1. Pada pemeriksaan fisik didapatkan pernafasan retraksi intercostal (+), pernapasan cuping hidung (+), sianosis perioral (+). Pemeriksaan penunjang rontgen dada didapatkan gambaran fisura interlobaris terisi cairan. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiolitis",
+        "B": "Hyaline membrane disease",
+        "C": "Meconium aspiration syndrome",
+        "D": "Transient tachypnea of the newborn",
+        "E": "Bronchopulmonary dysplasia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Definisi\n• Distres nafas pada bayi aterm atau prematur karena resorbsi dan\npengeluaran cairan alveolar paru yang terhambat sehingga ada\nretensi cairan di paru\n• Distres napas bersifat sementara (muncul 1-2 jam setelah lahir,\nmembaik dalam 24-48 jam)\nFaktor risiko\n• Bayi lahir dengan SC\n• Ibu dengan DM, asma\n• Makrosomia\nPatogenesis\n• Pada persalinan pervaginam, lonjakan epinefrin dan tekanan\npada dada bayi saat melewati jalan lahir à membantu\nmembersihkan paru dari sisa cairan amnion\n651\n3B\n\nKlinis\n• Takipneu\n• Retraksi dinding dada, grunting, napas cuping hidung, sianosis\n• Berespon terhadap suplementasi O2, jarang perlu VTP\nPemeriksaan Radiologi\n• Fisura interlobaris terisi cairan\n• Efusi\n• Hiperinflasi paru\n• Garis perihilar prominen / fuzzy vessel\nTatalaksana\n• Gejala hilang dalam beberapa hari\n• Tidak perlu terapi spesifik\n• Oksigen bila sesak berat\n652\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiolitis adalah infeksi saluran napas bawah akibat virus pada bayi usia lebih besar (1–24 bulan) yang ditandai mengi dan hiperinflasi paru, bukan gangguan adaptasi cairan paru saat lahir.",
+        "B": "SALAH. Hyaline membrane disease terutama terjadi pada bayi prematur akibat defisiensi surfaktan dengan gambaran khas retikulogranular (ground-glass) dan air bronchogram pada foto toraks.",
+        "C": "SALAH. Meconium aspiration syndrome terjadi pada bayi dengan riwayat cairan ketuban bercampur mekonium (umumnya post-term) yang memperlihatkan gambaran bercak infiltrat kasar dan atelektasis pada foto toraks.",
+        "D": "BENAR. Transient tachypnea of the newborn (TTN) terjadi akibat tertundanya resorpsi cairan alveolar pada bayi cukup bulan yang lahir melalui operasi sesar, dengan temuan khas sesak napas akut dan fisura interlobaris terisi cairan pada rontgen dada.",
+        "E": "SALAH. Bronchopulmonary dysplasia adalah penyakit paru kronis pada bayi prematur yang bergantung pada terapi oksigen jangka panjang (≥28 hari), bukan kondisi distres napas akut segera setelah lahir."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 13 tahun dibawa ibunya karena merasa paling pendek di antara teman sekelasnya dan belum menunjukkan tanda-tanda pubertas. Tinggi badan saat ini berada di bawah persentil 3 dengan kecepatan tumbuh 4,8 cm/tahun. Ayah pasien memiliki tinggi badan 172 cm dan dahulu baru mengalami lonjakan tinggi badan saat duduk di bangku SMA. Pemeriksaan fisik menunjukkan status pubertas Tanner G1P1 dengan proporsi tubuh normal, sementara hasil pemeriksaan usia tulang (bone age) menunjukkan usia 10 tahun 6 bulan. Apakah diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipogonadisme hipogonadotropik kongenital akibat mutasi reseptor GnRH sejak lahir",
+        "B": "Familial short stature yang disertai kegagalan aksis hipotalamus-hipofisis-gonad permanen",
+        "C": "Defisiensi hormon pertumbuhan idiopatik dengan usia tulang yang sesuai kronologis",
+        "D": "Constitutional delay of growth and puberty dengan prognosis tinggi dewasa normal",
+        "E": "Sindrom Klinefelter dengan kegagalan testis primer dan kadar gonadotropin rendah"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Constitutional Delay of Growth and Puberty (CDGP) merupakan varian normal pertumbuhan yang paling sering menyebabkan perawakan pendek pada remaja laki-laki. Karakteristik kuncinya meliputi tinggi badan di bawah persentil 3 dengan kecepatan tumbuh prepubertal yang tetap normal (>=4 cm/tahun), keterlambatan awitan pubertas (Tanner G1P1 pada usia 13 tahun), serta adanya riwayat keluarga (ayah atau ibu) yang juga mengalami pubertas terlambat. Pemeriksaan radiografi pergelangan tangan kiri menunjukkan usia tulang (bone age) yang terlambat >=2 tahun dibandingkan usia kronologis namun sebanding dengan usia tinggi (height age). Karena lempeng epifisis menutup lebih lambat, pasien CDGP memiliki waktu pertumbuhan lebih panjang dan umumnya akan mencapai tinggi badan akhir dewasa yang normal sesuai potensi genetik keluarganya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hipogonadisme hipogonadotropik kongenital tidak memiliki riwayat keluarga dengan pemulihan tinggi dewasa spontan dan sering disertai mikropenis, kriptorkismus, atau anosmia.",
+        "B": "SALAH. Pada familial short stature, usia tulang seharusnya sesuai dengan usia kronologis dan awitan pubertas umumnya berlangsung normal sesuai waktunya.",
+        "C": "SALAH. Defisiensi hormon pertumbuhan ditandai dengan penurunan kecepatan tumbuh (<4 cm/tahun) yang progresif, bukan kecepatan tumbuh normal sebesar 4,8 cm/tahun.",
+        "D": "BENAR. Kecepatan tumbuh normal (>=4 cm/tahun), pubertas belum muncul pada usia 13 tahun, riwayat pubertas terlambat pada ayah, dan usia tulang terlambat yang sesuai usia tinggi khas untuk CDGP.",
+        "E": "SALAH. Sindrom Klinefelter biasanya bermanifestasi sebagai perawakan tinggi dengan proporsi tungkai panjang, testis kecil dan keras, serta kadar gonadotropin yang meningkat (hipergonadotropik)."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dibawa ibunya ke puskesmas dengan keluhan demam, batuk pilek dan muncul ruam kulit sejak 4 hari yang lalu. Ruam awalnya muncul pada mulut berupa sariawan merah yang perih. Pasien mengeluhkan nyeri saat menelan. Pemeriksaan tanda vital TD 90/60, HR 100, RR 24, T 38,2. Pada pemeriksaan fisik ditemukan lesi papul, vesikel eritematosa multipel pada palmar, plantar dan ditemukan 6 lesi aphtosa dengan tepi eritema pada mukosa bukal dan palatum. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Campak jerman",
+        "B": "Eritema infeksiosum 636",
+        "C": "Roseola infantum",
+        "D": "Rubeola",
+        "E": "Hand foot mouth disease"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hand Foot Mouth Disease/ Flu Singapur\n638\nDefinisi\n• Penyakit pada anak-anak yang disebabkan oleh infeksi\nEnterovirus non-polio → Coxsackievirus A16 dan Enterovirus 71,\nbersifat self-limiting\nManifestasi Klinis:Manifestasi Klinis:\n• Gejala prodromal → Demam 1-2 hari, malaise, nyeri perut, ISPA\n• Enanthem: ulkus pada mukosa oral\n• Eksantem: Lesi makula-papul-vesikel multipel dan nyeri pada\ntelapak dan sisi tangan dan kaki, bokong, genitalia, wajah\n• Lesi akan membentuk krusta → sembuh dalam 7-10 hari\n3B\n\nHand Foot Mouth Disease/ Flu Singapur\n639\n3B\n\nHand Foot Mouth Disease/ Flu Singapur\nTatalaksana\nTerapi suportif\nNon-medikamentosa:\n• Isolasi\n• Asupan cairan untuk mencegah dehidrasi\n• Makanan yang lembut\n• Menjaga higiene oral\nMedikamentosa:\n• Antipiretik/analgesik → Parasetamol, ibuprofen, obat OTC lainnya bila ada demam/nyeri\n640\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. limfadenopati postauricular (+)",
+        "B": "SALAH. slapped cheek 641",
+        "C": "SALAH. ruam muncul setelah demam turun",
+        "D": "SALAH. 3C (cough, coryza, conjunctivitis)",
+        "E": "BENAR. Hand foot mouth disease merupakan jawaban yang paling tepat."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 2 tahun dibawa ke dokter anak karena belum dapat berbicara. Orang tua pasien juga mengatakan bahwa tumbuh kembang anaknya tidak sesuai dengan teman seusianya. Pemeriksaan tanda vital TD 90/60, HR 100, RR 24, T 36,2. Pada pemeriksaan fisik didapatkan kepala microcephal dengan bagian anteroposterior mendatar, sela hidung datar, mata sipit dengan sudut bagian bawah tengah membentuk lipatan, jarak antara jari pertama dan kedua pada tangan dan kaki melebar, serta terdapat macroglossia. Etiologi penyebab kasus pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kelainan kromosom 13",
+        "B": "Kelainan kromosom 21",
+        "C": "Kelainan kromosom 18",
+        "D": "Kelainan kromosom 45",
+        "E": "Kelainan kromosom 47"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kelainan Genetik\nSindrom Patau\nTrisomi Kromosom 13\nManifestasi\n• Gangguan SSP, Retardasi mental\n• Mikrosefali\n• Polidaktil\n• Bibir sumbing\n• Abnormalitas jantung\nSindrom Edward Sindrom Down\nTrisomi Kromosom 18\nManifestasi\n• Retardasi mental\n• Mikrosefali\n• Mikrognatia\n• Bibir sumbing\n• Club foot\n• Abnormalitas jantung\nTrisomi Kromosom 21\nManifestasi\n• Mikrosefali\n• Makroglossia\n• Epicanthal fold\n• Sela hidung datar\n• Low set ears\nPED 13-18-21\nMED+EASY\n\nKelainan Genetik\nSindrom Turner\nPerempuan 45 XO\nKlinis:\n• Perawakan pendek\n• Webbed neck\n• Shield chest (dada\nlebar)\n• Gangguan Jantung\nDiagnosis:\n• Hypergonadotropic\nHypogonadism\n• ↑ FSH, ↑ LH\nSindrom Klinefelter\nLaki-Laki 47 XXY\nKlinis:\n• Perawakan tinggi\n• Ginekomasti\n• Atrofi Testis\nDiagnosis:\n• Hypergonadotropic\nHypogonadism\n• ↑ FSH, ↑ LH",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. sindrom patau",
+        "B": "BENAR. Kelainan kromosom 21 merupakan jawaban yang paling tepat.",
+        "C": "SALAH. sindrom edward",
+        "D": "SALAH. sindrom turner",
+        "E": "SALAH. sindrom klinefelter 644"
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 7 tahun dibawa karena pertumbuhannya terasa sangat melambat dalam 2 tahun terakhir. Tinggi badannya berada di bawah -2,5 SD dengan berat badan menurut tinggi badan +1 SD, dan kecepatan tumbuhnya hanya 2,5 cm/tahun. Pada pemeriksaan fisik ditemukan kulit kering, rambut kusam kasar, frekuensi nadi 68 kali/menit, serta fase relaksasi refleks patela yang tampak melambat. Pemeriksaan penunjang awal yang paling tepat untuk menegakkan etiologi utama kelainan ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kadar IGF-1 dan uji stimulasi hormon pertumbuhan dengan klonidin",
+        "B": "Foto rontgen tulang panjang untuk menyingkirkan displasia skeletal kongenital",
+        "C": "Analisis kromosom karyotyping untuk menyingkirkan sindrom Turner pada anak perempuan",
+        "D": "Pengukuran kadar kortisol bebas urin 24 jam untuk sindrom Cushing",
+        "E": "Pemeriksaan kadar TSH dan Free T4 serum sebagai skrining awal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Perawakan pendek patologis akibat gangguan endokrin dicurigai bila kecepatan tumbuh turun di bawah nilai normal (kurang dari 4–5 cm/tahun pada anak usia sekolah) disertai perubahan proporsi berat terhadap tinggi badan. Berbeda dengan gangguan malnutrisi kronik di mana berat badan turun mendahului tinggi badan, pasien hipotiroidisme didapat (tersering akibat tiroiditis autoimun Hashimoto) justru menunjukkan berat badan terhadap tinggi badan yang cenderung berlebih akibat penurunan laju metabolisme basal. Gejala penyerta seperti kulit kering, rambut kasar, bradikardia, dan fase relaksasi refleks tendon dalam yang melambat (Woltman sign) semakin memperkuat kecurigaan klinis hipotiroidisme. Pemeriksaan kadar TSH dan Free T4 (FT4) serum merupakan uji skrining awal yang paling tepat, murah, dan menentukan sebelum mempertimbangkan uji hormon pertumbuhan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan IGF-1 dan uji stimulasi GH baru dilakukan apabila penyebab endokrin lain yang lebih sering dan mudah diskrining seperti hipotiroidisme sudah disingkirkan terlebih dahulu.",
+        "B": "SALAH. Displasia skeletal ditandai dengan perawakan pendek disproporsional (kelainan rasio segmen atas dan bawah tubuh), sedangkan kasus ini menunjukkan gambaran metabolik sistemik hipotiroid.",
+        "C": "SALAH. Meskipun sindrom Turner wajib dipikirkan pada anak perempuan berperawakan pendek, temuan bradikardia, kulit kering, dan relaksasi refleks lambat mengarah kuat pada hipotiroidisme.",
+        "D": "SALAH. Sindrom Cushing ditandai dengan obesitas sentral, hipertensi, striae keunguan, dan wajah bulan (moon face), bukan bradikardia dan perlambatan relaksasi refleks tendon.",
+        "E": "BENAR. Perlambatan kecepatan tumbuh (<4 cm/tahun), rasio BB/TB meningkat, kulit kering, bradikardia, dan relaksasi refleks melambat khas untuk hipotiroidisme didapat sehingga perlu diperiksa TSH dan FT4."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 3 tahun datang dibawa orangtuanya ke IGD dengan keluhan BAB cair > 10 kali sejak tadi pagi. Keluhan demam dan BAB lendir darah disangkal. Menurut orang tua, anak tampak kehausan. Pada pemeriksaan fisik ditemukan mata cowong dan mukosa bibir kering. Tanda Vital TD 100/70, HR 89×/m, RR 24 x/m, SpO2 98% room air. Pemeriksaan turgor kulit abdomen kembali dengan cepat, akral teraba hangat dan nadi teraba kuat. Apakah diagnosis yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diare cair akut tanpa dehidrasi",
+        "B": "Diare cair akut dengan syok hipovolemik terkompensasi",
+        "C": "Diare cair akut dengan dehidrasi berat",
+        "D": "Diare cair akut dengan dehidrasi ringan-sedang",
+        "E": "Disentri akut (Modifikasi soal UKMPPD Februari 2024)"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diare\nPerubahan pola defekasi lebih dari 3x sehari dengan perubahan konsistensi tinja lunak sampai cair\natau  lebih sering dari biasanya dalam 24 jam dan < 14 hari.\nDefinisi\n● Diare akut: diare yang\nberlangsung kurang dari 14\nhari.\n● Disentri: diare yang disertai\ndarah dan lender.\n● Diare persisten: diare akut\ndengan atau tanpa disertai\ndarah yang  berlangsung\nselama 14 hari\n● Diare kronis: diare dengan\natau tanpa disertai darah\nyang  berlangsung selama 14\nhari atau lebih yang bukan\ndisebabkan oleh infeksi\nAnamnesis: durasi, frekuensi, konsistensi, darah/ tidak.\nFaktor risiko berupa riwayat makanan, berpergian, gejala\npenyerta, tanda dehidrasi, RPD\nPemeriksaan fisik: status dehidrasi, status gizi, perianal\nrash (tanda malabsorpsi karbohidrat karena feses asam),\ntanda malnutrisi, edema\nPemeriksaan penunjang: darah lengkap, tinja, AGD dan\nelektrolit\n\nDiare",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada kasus, ada tanda mata cowong, mukosa bibir kering, anak kehausan yang menandakan dehidrasi",
+        "B": "SALAH. ada tanda syok seperti TD rendah, akral dingin namun HR cepat",
+        "C": "SALAH. malas minum, KU lemah, turgor kembali lambat",
+        "D": "BENAR. Diare cair akut dengan dehidrasi ringan-sedang merupakan jawaban yang paling tepat.",
+        "E": "SALAH. disertai tanda lendir darah (Modifikasi soal UKMPPD Februari 2024)"
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Bayi perempuan lahir melalui seksio sesarea elektif tanpa tanda persalinan pada usia gestasi 38 minggu dengan berat 3.200 gram. Pada usia 2 jam bayi tampak takipnea dengan laju napas 78 kali/menit, napas cuping hidung ringan, retraksi minimal, dan suhu normal. Foto toraks memperlihatkan corakan vaskular perihiler prominen, diafragma mendatar, serta garis cairan pada fisura minor kanan. Apakah mekanisme patofisiologi utama yang mendasari gangguan pernapasan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Keterlambatan absorpsi cairan paru akibat lemahnya aktivasi kanal natrium",
+        "B": "Obstruksi mekanis jalan napas disertai inaktivasi surfaktan oleh mekonium",
+        "C": "Defisiensi produksi surfaktan akibat imaturitas sel pneumosit tipe dua",
+        "D": "Peningkatan resistensi vaskular pulmonal yang memicu pirau kanan ke kiri",
+        "E": "Infeksi bakteri intrauterin yang memicu konsolidasi parenkim paru secara difus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Takipnea transien neonatus (TTN) paling sering dijumpai pada bayi cukup bulan atau hampir cukup bulan yang dilahirkan melalui seksio sesarea elektif sebelum munculnya kontraksi persalinan spontan. Selama proses persalinan normal, lonjakan hormon katekolamin dan kortisol janin mengubah epitel alveolus dari sekretorik klorida menjadi absorptif natrium melalui aktivasi kanal natrium epitel (ENaC) serta pompa Na+/K+-ATPase, yang menarik cairan paru masuk ke sirkulasi limfatik dan kapiler. Ketiadaan proses persalinan menurunkan aktivasi ENaC sehingga cairan paru tertahan sementara di ruang interstisial dan perivaskular, menurunkan komplians paru, dan memicu takipnea kompensatorik. Gambaran radiologis khas berupa corakan vaskular perihiler prominen, diafragma mendatar, dan garis cairan pada fisura interlobaris akan membaik seiring klirens cairan dalam 48-72 jam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Takipnea transien neonatus disebabkan oleh lambatnya pembersihan cairan paru janin akibat rendahnya lonjakan katekolamin dan aktivasi kanal natrium epitel (ENaC) saat lahir tanpa persalinan.",
+        "B": "SALAH. Obstruksi bronkiolus dan inaktivasi surfaktan oleh mekonium mendasari sindrom aspirasi mekonium pada ketuban hijau kental, bukan lahir seksio elektif dengan ketuban jernih.",
+        "C": "SALAH. Defisiensi surfaktan akibat imaturitas pneumosit tipe II merupakan mekanisme penyakit membran hialin pada bayi prematur, bukan takipnea transien pada bayi cukup bulan.",
+        "D": "SALAH. Peningkatan resistensi vaskular pulmonal dengan pirau kanan ke kiri merupakan patofisiologi hipertensi pulmonal persisten yang ditandai sianosis refrakter berat.",
+        "E": "SALAH. Infeksi intrauterin menimbulkan pneumonia kongenital dengan infiltrat konsolidatif dan tanda infeksi sistemik, berbeda dengan gambaran cairan fisura dan hiperaerasi TTN."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak usia 3 tahun datang dengan keluhan sesak napas dan tampak biru beberapa hari ini. Pasien memiliki riwayat sesak napas berulang dan berat badan yang tidak meningkat dalam beberapa bulan terakhir. Pada pemeriksaan fisik didapatkan Nadi 140 x/menit, SpO2 85%, RR 56 x/menit, dan Suhu 36,9oC. Pada pemeriksaan fisik jantung didapatkan pansistolik murmur pada ICS III Linea parasternalis sinistra dan pada pemeriksaan paru didapatkan rhonki minimal pada kedua lapang paru. Dokter di IGD memberikan terapi oksigen sebagai tatalaksana awal namun saturasi oksigen tidak mengalami peningkatan. Apakah diagnosa yang paling tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transposition of Great Arteries",
+        "B": "Eisenmenger Syndrome",
+        "C": "VSD L to R shunt",
+        "D": "ASD large PMO",
+        "E": "PDA WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Adanya riwayat sesak napas berulang, gagal tumbuh, serta murmur pansistolik di ICS III linea parasternalis sinistra mengarah pada defek septum ventrikel (VSD) yang berlangsung kronis. Tekanan tinggi kronis di sirkulasi pulmonal menyebabkan remodeling vaskular dan hipertensi pulmonal berat, membalikkan arah pirau menjadi kanan-ke-kiri (sindrom Eisenmenger) sehingga timbul sianosis dengan SpO2 85% yang tidak responsif terhadap pemberian oksigen. Penanganan berfokus pada terapi suportif, pengendalian gagal jantung dan hipertensi pulmonal (misalnya sildenafil atau bosentan), serta menghindari penutupan defek bedah karena justru dapat memperberat gagal ventrikel kanan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transposition of Great Arteries (TGA) merupakan penyakit jantung bawaan sianotik yang sudah menimbulkan sianosis berat sejak periode neonatus (baru lahir).",
+        "B": "BENAR. Sindrom Eisenmenger terjadi ketika defek septum ventrikel (VSD) dengan pirau kiri-ke-kanan berlangsung lama menyebabkan hipertensi pulmonal berat hingga membalikkan aliran darah menjadi kanan-ke-kiri sehingga muncul sianosis yang tidak membaik dengan oksigen.",
+        "C": "SALAH. VSD dengan pirau kiri-ke-kanan merupakan kelainan asianotik yang belum menimbulkan sianosis maupun penurunan saturasi oksigen perifer.",
+        "D": "SALAH. ASD umumnya menimbulkan murmur ejeksi sistolik di area pulmonal dan fixed split bunyi jantung kedua tanpa sianosis pada fase awal.",
+        "E": "SALAH. PDA memiliki temuan khas berupa murmur kontinu (machinery murmur) di ICS II linea parasternalis sinistra dan tidak menyebabkan sianosis sentral kecuali sudah terjadi sindrom Eisenmenger."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 16 bulan dengan riwayat kelahiran prematur 29 minggu dan perdarahan intraventrikular derajat III datang untuk evaluasi motorik. Saat ini ia belum dapat duduk tanpa topangan, kedua tungkai kaku dan menyilang seperti gunting ketika diangkat vertikal, refleks patela +4 disertai klonus pergelangan kaki, sedangkan fungsi kedua tangannya relatif baik. Instrumen standar yang digunakan untuk mengklasifikasikan derajat keterbatasan fungsional motorik kasar pada kondisi pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Modified Ashworth Scale sebagai klasifikasi fungsional aktivitas mobilitas harian",
+        "B": "Manual Ability Classification System sebagai standar fungsi ekstremitas bawah",
+        "C": "Gross Motor Function Classification System untuk menentukan derajat mobilitas kasar",
+        "D": "Communication Function Classification System untuk menilai keterbatasan berjalan mandiri",
+        "E": "Bayley Scales of Infant Development sebagai klasifikasi tingkat spastisitas otot"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gambaran klinis bayi prematur dengan riwayat perdarahan intraventrikular yang mengalami keterlambatan duduk, kekakuan kedua tungkai dengan posisi menyilang (scissoring), hiperrefleksia, dan klonus pergelangan kaki persisten sementara fungsi tangan relatif baik sangat khas untuk Cerebral Palsy (CP) tipe diplegia spastik. Untuk menstandarkan derajat keterbatasan fungsional motorik kasar serta memprediksi kebutuhan alat bantu mobilitas pada pasien CP, sistem klasifikasi baku emas yang digunakan secara internasional adalah Gross Motor Function Classification System (GMFCS) tingkat I hingga V. Sistem ini berfokus pada kemampuan inisiasi gerakan, duduk, dan berpindah tempat anak sesuai kelompok usianya. Klasifikasi pelengkap lainnya meliputi MACS untuk fungsi tangan dan CFCS untuk fungsi komunikasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Modified Ashworth Scale digunakan untuk mengukur derajat spastisitas atau tahanan tonus otot, bukan klasifikasi kemampuan mobilitas fungsional harian.",
+        "B": "SALAH. Manual Ability Classification System (MACS) dipakai untuk mengklasifikasikan kemampuan tangan memanipulasi benda sehari-hari pada anak cerebral palsy, bukan fungsi tungkai bawah.",
+        "C": "BENAR. Gross Motor Function Classification System (GMFCS) adalah sistem klasifikasi 5 tingkat standar untuk menilai derajat keterbatasan fungsi motorik kasar pada cerebral palsy.",
+        "D": "SALAH. Communication Function Classification System (CFCS) menilai efektivitas kemampuan komunikasi sehari-hari pada penderita cerebral palsy, bukan keterbatasan berjalan.",
+        "E": "SALAH. Bayley Scales merupakan instrumen evaluasi perkembangan bayi/batita secara umum, bukan sistem klasifikasi fungsional spesifik untuk cerebral palsy."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki usia 7 tahun dibawa ke poliklinik dengan keluhan urin berwarna merah kecokelatan sejak kemarin. Sejak 2 hari sebelumnya anak mengalami demam ringan, batuk, dan nyeri tenggorok. Enam bulan lalu anak pernah mengalami keluhan warna urin serupa tepat saat menderita batuk pilek, yang membaik sendiri dalam beberapa hari. Pada pemeriksaan fisis tekanan darah 100/65 mmHg tanpa edema maupun ruam kulit, sedangkan pemeriksaan laboratorium menunjukkan eritrosit urin penuh dengan silinder eritrosit, proteinuria +1, C3 118 mg/dL (normal), C4 normal, dan ASTO negatif. Diagnosis yang paling mungkin pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Glomerulonefritis akut pasca streptokokus dengan komplemen C3 normal",
+        "B": "Nefropati IgA akibat deposisi kompleks imun di mesangium",
+        "C": "Sindrom Alport yang diturunkan secara resesif autosomal klasik",
+        "D": "Nefritis lupus sistemik dengan aktivitas komplemen yang meningkat",
+        "E": "Sindrom nefrotik idiopatik tipe kelainan minimal pada anak"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis banding utama hematuria makroskopik glomerulus akut pada anak adalah antara GNAPS dan nefropati IgA (penyakit Berger). Kunci pembeda klinis yang paling menonjol terletak pada jarak waktu antara infeksi saluran napas atas dan munculnya hematuria, serta profil komplemen serum. Pada nefropati IgA, hematuria makroskopik bersifat sinfaringitik—muncul dalam 1–3 hari bersamaan dengan infeksi saluran napas atas—dan cenderung berulang setiap kali anak mengalami infeksi serupa, disertai kadar C3 dan C4 yang normal. Sebaliknya, GNAPS memiliki masa laten 7–21 hari pascainfeksi streptokokus dengan aktivasi jalur komplemen alternatif yang menurunkan kadar C3 serum secara bermakna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. GNAPS memiliki periode laten 1–3 minggu pascafaringitis (bukan bersamaan dengan ISPA akut) dan hampir selalu disertai penurunan kadar komplemen C3.",
+        "B": "BENAR. Hematuria makroskopik berulang yang timbul hampir bersamaan (1–3 hari) dengan infeksi saluran napas atas (sinfaringitik) disertai kadar komplemen C3 normal merupakan karakteristik khas nefropati IgA.",
+        "C": "SALAH. Sindrom Alport umumnya bermanifestasi dengan hematuria mikroskopik persisten sejak dini disertai gangguan pendengaran sensorineural dan kelainan lensa mata dengan riwayat keluarga yang jelas.",
+        "D": "SALAH. Nefritis lupus ditandai gejala sistemik seperti ruam malar, artritis, sitopenia, serta penurunan kadar komplemen C3 dan C4, bukan peningkatan komplemen.",
+        "E": "SALAH. Sindrom nefrotik kelainan minimal ditandai proteinuria masif dan edema anasarka, bukan hematuria makroskopik berulang tanpa edema."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang wanita 40 tahun datang ke poli RS dengan keluhan nyeri pada sendi-sendi kedua jari tangan sejak 1 tahun lalu. Nyeri dirasakan memberat saat pagi hari dan berkurang jika pasien beraktivitas fisik. Keluhan disertai rasa kaku yang biasanya muncul saat bangun tidur pagi dengan durasi kaku sekitar 1 jam. Pasien juga merasakan sendi - sendi jari tangan tampak bengkak hilang timbul. Riwayat demam disangkal. Keluhan ruam di kulit disangkal. Pemeriksaan tanda vital didapatkan TD 120/76, HR 78, RR 18, SpO2 99%, T 36.6, dan VAS nyeri 5. Pada pemeriksaan fisik ditemukan swan neck deformity (+) pada manus bilateral. Manakah hasil pemeriksaan penunjang yang mendukung diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ditemukan titer ANA normal",
+        "B": "Ditemukan peningkatan titer ASTO",
+        "C": "Didapatkan peningkatan kadar asam urat darah",
+        "D": "Peningkatan laju endap darah",
+        "E": "Penurunan titer rheumatoid factor"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien menunjukkan gambaran klasik rheumatoid arthritis (RA) berupa poliartritis simetris pada sendi-sendi kecil kedua tangan selama lebih dari 6 minggu, kaku pagi hari sekitar 1 jam yang membaik dengan aktivitas, serta deformitas khas swan neck deformity. Patofisiologi RA melibatkan proses autoimun yang memicu sinovitis kronik, pembentukan pannus, serta erosi tulang rawan dan tulang subkondral. Pemeriksaan penunjang yang mendukung meliputi peningkatan penanda inflamasi (LED dan CRP) serta deteksi autoantibodi seperti rheumatoid factor (RF) dan anti-CCP, dengan tatalaksana utama menggunakan DMARD seperti metotreksat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Titer ANA normal tidak mendukung diagnosis spesifik rheumatoid arthritis dan pemeriksaan ANA lebih ditujukan untuk menyaring penyakit autoimun sistemik seperti lupus eritematosus sistemik.",
+        "B": "SALAH. Peningkatan titer ASTO merupakan penanda infeksi Streptococcus beta-hemolitikus grup A sebelumnya yang khas pada demam rematik akut, bukan rheumatoid arthritis.",
+        "C": "SALAH. Peningkatan kadar asam urat darah merupakan temuan laboratorium pada hiperurisemia atau artritis gout, bukan pada rheumatoid arthritis.",
+        "D": "BENAR. Peningkatan laju endap darah (LED) mencerminkan proses inflamasi sistemik kronik yang merupakan salah satu temuan laboratorium pendukung diagnosis dan pemantauan aktivitas rheumatoid arthritis.",
+        "E": "SALAH. Pada pasien rheumatoid arthritis justru ditemukan peningkatan titer rheumatoid factor (RF) atau anti-CCP, bukan penurunan titer."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan usia 6 tahun dengan riwayat sindrom nefrotik sebelumnya berhasil mencapai remisi penuh dengan prednison dosis penuh 4 minggu. Namun, ketika dosis prednison diturunkan menjadi dosis selang sehari 40 mg/m²LPB/hari, anak mengalami edema palpebra dan proteinuria +3 selama 3 hari berturut-turut. Setelah diberi prednison dosis penuh hingga remisi kembali dan dosisnya diturunkan ulang ke fase selang sehari, anak kembali mengalami relaps kedua berturut-turut. Klasifikasi klinis yang paling tepat untuk kondisi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom nefrotik relaps jarang",
+        "B": "Sindrom nefrotik relaps sering",
+        "C": "Sindrom nefrotik resisten steroid",
+        "D": "Sindrom nefrotik kongenital primer",
+        "E": "Sindrom nefrotik dependen steroid"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Klasifikasi respons klinis pasien sindrom nefrotik sangat menentukan pemilihan terapi imunosupresan tambahan seperti siklofosfamid, mikofenolat mofetil, atau penghambat kalsineurin. Relaps didefinisikan sebagai kembalinya proteinuria ≥+2 (atau rasio protein/kreatinin urin ≥2 mg/mg) selama 3 hari berturut-turut setelah sebelumnya mencapai remisi. Apabila pasien mengalami 2 kali relaps berturut-turut ketika dosis steroid sedang diturunkan pada fase selang sehari atau dalam kurun waktu 14 hari pasca penghentian steroid, kondisi tersebut diklasifikasikan sebagai sindrom nefrotik dependen steroid (SNDS). Penentuan status SNDS penting untuk mencegah toksisitas steroid kronis melalui strategi pemberian steroid dosis rendah harian atau agen hemat-steroid.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom nefrotik relaps jarang didefinisikan sebagai relaps kurang dari 2 kali dalam 6 bulan pertama setelah respons awal atau kurang dari 4 kali dalam setahun.",
+        "B": "SALAH. Sindrom nefrotik relaps sering ditandai oleh relaps ≥2 kali dalam 6 bulan pertama atau ≥4 kali dalam setahun, tanpa pola khusus saat penurunan dosis steroid.",
+        "C": "SALAH. Sindrom nefrotik resisten steroid adalah kondisi gagal mencapai remisi setelah pemberian prednison dosis penuh selama 4–8 minggu.",
+        "D": "SALAH. Sindrom nefrotik kongenital muncul sejak lahir hingga usia 3 bulan dan umumnya berkaitan dengan mutasi genetik atau infeksi kongenital, bukan responsif steroid.",
+        "E": "BENAR. Terjadinya relaps 2 kali berturut-turut saat dosis steroid diturunkan ke fase selang sehari (atau dalam 14 hari setelah steroid dihentikan) merupakan definisi sindrom nefrotik dependen steroid."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 8 tahun datang diantar oleh orang tuanya ke rumah sakit dengan keluhan ruam pada seluruh tubuh. Ruam kemerahan muncul sejak 3 hari lalu. Keluhan disertai dengan demam dan nyeri pada tenggorok. Pemeriksaan tanda vital TD 90/60, HR 100, RR 24, T 39,2. Pada pemeriksaan fisik didapatkan ruam makulopapular generalisata, lidah eritema dan edema. Etiologi pada keluhan pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parvovirus B19",
+        "B": "Streptococcus BHGA",
+        "C": "Autoimun",
+        "D": "Human herpes virus 6",
+        "E": "Coxsackie A16"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "677\nNama lain: Demam scarlatina\nEtiologi: Streptococcus beta hemoliticus grup A\nKlinis\n• Gejala prodromal berupa demam, nyeri tenggorokan, muntah, nyeri\nkepala. Dalam 12-24 jam timbul ruam\n• Tonsil membesar dan eritem, dapat ditemui eksudat putih abu pada\npalatum dan uvula\n• Lidah edem dan eritem (strawberry tongue)\n• Ruam merah yang menjadi pucat jika ditekan. Muncul pertama di leher,\ndada, dan fleksor, lalu menyebar ke seluruh tubuh dalam 24 jam\n• Beberapa hari kemudian ruam merah hilang, kulit tampak sandpaper\nlalu mengalami deskuamasi setelah hari ke-3\n2\n\n678\nPemeriksaan Penunjang\n• Kultur positif GABHS dari secret nasofaring\n• Serologis: ASTO meningkat\nTatalaksana\n• Penisilin per oral atau IV, eritromisin, atau sefalosporin sedini mungkin\n• Amoksisilin 50 mg/kgBB/hari dibagi dalam 3 dosis (10 hari)\n• Eritromisin 30 mg/kgBB/hari dibagi dalam 3 dosis (10 hari)\n• Suportif\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Parvovirus B19 merupakan penyebab eritema infektiosum (fifth disease) yang khas dengan ruam kemerahan pada pipi (slapped cheek) tanpa faringitis berat maupun lidah stroberi.",
+        "B": "BENAR. Demam tinggi disertai nyeri tenggorok, ruam makulopapular generalisata, serta lidah eritema dan edema (strawberry tongue) merupakan manifestasi klasik demam skarlatina yang disebabkan oleh toksin eritrogenik bakteri Streptococcus beta-hemolyticus grup A (BHGA).",
+        "C": "SALAH. Meskipun penyakit Kawasaki yang bersifat autoimun juga dapat memunculkan lidah stroberi, gambaran demam akut disertai nyeri tenggorok dan ruam skarlatiniformis pada anak usia 8 tahun lebih khas disebabkan oleh infeksi Streptococcus BHGA.",
+        "D": "SALAH. Human herpesvirus 6 menyebabkan roseola infantum (exanthema subitum) yang umumnya menyerang bayi dengan demam tinggi yang mereda sebelum ruam muncul.",
+        "E": "SALAH. Coxsackie A16 menyebabkan hand-foot-and-mouth disease yang khas dengan lesi vesikular pada mukosa mulut, telapak tangan, dan telapak kaki."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun datang ke UGD dengan keluhan mual muntah dan perut semakin membesar sejak seminggu yang lalu. Pasien juga mengeluhkan BAB berdarah sejak 1 tahun yang lalu. Keluhan juga disertai dengan mual muntah, penurunan berat badan, dan konstipasi dalam 1 tahun terakhir. Pemeriksaan tanda vital didapatkan TD 130/80 mmHg, Nadi 86 x/menit, Laju Napas 18 x/menit, Suhu 36.5 C. Pada pemeriksaan fisik didapatkan tampak anemis, perut distended, suara bising usus meningkat dan metalic sound. Pemeriksaan Rectal Toucher didapatkan lendir darah pada sarung tangan ketika dikeluarkan. Perkiraan letak kelainan dan pemeriksaan penunjang paling tepat pada penyakit pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rektum, Fecal Ocult Blood Testing",
+        "B": "Kolon ascendent, Flexible Sigmoidoscopy",
+        "C": "Ileum, Colon in Loop",
+        "D": "Kolon descendent, Kolonoskopi",
+        "E": "Kolon transversum, Barium Enema"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kolon ascendent, Flexible Sigmoidoscopy). Ringkasan klinis: TUMOR MARKER 2 Sumber : Vaidyanathan, Kannan & Vasudevan, Damodaran. (2012). Organ Specific Tumor Markers: What's New?. Indian journal of clinical biochemistry : IJCB. 27. 110-20. DEFINISI FAKTOR RESIKO Merupakan keganasan pada kolon dan rectum ;  Dx secara klinis ;  USG 🡪 terbatas hingga 2 cm dari anal probe ;  MRI 🡪 gold standard untuk melihat anatomi fistula ;  Kultur abses ;  Kurang makan sayur dan buah ;  Sering makan daging merah ;  Rokok dan alkohol GEJALA & PEMFIS ;  Awal asimtomatik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rektum, Fecal Ocult Blood Testing kurang tepat karena Hidrosefalus konginetal Akumulasi CSS akibat gangguan pada masa intrauterine.",
+        "B": "BENAR. Kolon ascendent, Flexible Sigmoidoscopy merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Ileum, Colon in Loop kurang tepat karena Hidrosefalus nonkomunikans Obstruksi aliran CSS melalui system ventrikel.",
+        "D": "SALAH. Kolon descendent, Kolonoskopi kurang tepat karena Hidrosefalus ex vacuo Dilatasi ventrikel akibat atrofi serebral.",
+        "E": "SALAH. Kolon transversum, Barium Enema kurang tepat karena Holoprosensefali Kegagalan proliferasi jaringan otak membentuk 2 hemisfer."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 26 bulan dibawa ibunya karena hanya mampu mengucapkan 'mama' dan 'papa' secara tidak spesifik. Anak memiliki kontak mata yang sangat baik, aktif menunjuk benda yang diinginkan, serta mampu meniru gestur tepuk tangan, namun sering tidak bereaksi bila dipanggil dari arah belakang tanpa isyarat visual. Pemeriksaan otoskopi menunjukkan membran timpani intak bilateral tanpa cairan efusi. Pemeriksaan penunjang prioritas pertama yang wajib dilakukan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan fungsi pendengaran objektif dengan Brainstem Evoked Response Audiometry",
+        "B": "Pemeriksaan pencitraan MRI otak dengan kontras pada area korteks bicara",
+        "C": "Pemeriksaan elektroensefalografi rutin untuk menyingkirkan epilepsi subklinis lobus temporal",
+        "D": "Pemeriksaan analisis kromosom karyotyping untuk mendeteksi kelainan sindrom genetik",
+        "E": "Pengukuran kapasitas kognitif non-verbal menggunakan skala intelegensi Stanford-Binet"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada setiap anak dengan keterlambatan bicara (speech delay), langkah diagnostik paling mendasar adalah menyingkirkan gangguan pendengaran sebelum menegakkan diagnosis gangguan bahasa ekspresif primer. Meskipun anak menunjukkan kontak mata yang baik dan mampu berkomunikasi non-verbal melalui gestur menunjuk (yang membuat autisme kurang mungkin), ketiadaan reaksi saat dipanggil dari belakang tanpa isyarat visual merupakan tanda bahaya tuli sensorineural atau konduktif. Membran timpani yang tampak intak secara otoskopi tidak menyingkirkan adanya gangguan koklea atau retrokoklear. Oleh karena itu, pemeriksaan objektif berupa Brainstem Evoked Response Audiometry (BERA/ABR) dan timpanometri merupakan pemeriksaan penunjang prioritas pertama yang wajib dilakukan pada anak usia 26 bulan tersebut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Setiap anak dengan keterlambatan bicara disertai respons auditorik minimal wajib menjalani evaluasi pendengaran objektif seperti BERA meskipun tampak membran timpani normal.",
+        "B": "SALAH. Pencitraan MRI otak bukan pemeriksaan lini pertama pada keterlambatan bicara terisolasi tanpa kelainan lingkar kepala, kejang, atau defisit motorik fokal.",
+        "C": "SALAH. Sindrom Landau-Kleffner ditandai dengan regresi bahasa pada anak yang sebelumnya sudah bicara normal (umumnya usia 3–7 tahun), bukan keterlambatan bicara primer dengan gangguan respons suara.",
+        "D": "SALAH. Pemeriksaan analisis kromosom karyotyping tidak menjadi prioritas pertama sebelum menyingkirkan penyebab sensorik paling umum yakni gangguan pendengaran.",
+        "E": "SALAH. Tes intelegensi formal seperti Stanford-Binet belum akurat pada usia 26 bulan dan tidak dapat menggantikan evaluasi fungsi pendengaran dasar."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 1,5 ahun dibawa ke dokter anak karena belum dapat berinteraksi dengan orang tuanya dan tumbuh kembang tidak sesuai dengan teman seusianya. Orang tua juga mengeluhkan anak sering sesak dan tampak biru. Pemeriksaan tanda vital HR 120, RR 40, T 36,1. Pemeriksaan fisik didapatkan bibir sumbing, mikrosefal, polidaktili. Pada pemeriksaan USG jantung didapatkan kelainan pada katup jantung. Etiologi penyebab pada kasus pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kelainan kromosom 21",
+        "B": "Kelainan kromosom 18",
+        "C": "Kelainan kromosom 13",
+        "D": "Kelainan kromosom 45",
+        "E": "Kelainan kromosom 47"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kelainan Genetik\nSindrom Patau\nTrisomi Kromosom 13\nManifestasi\n• Gangguan SSP, Retardasi mental\n• Mikrosefali\n• Polidaktil\n• Bibir sumbing\n• Abnormalitas jantung\nSindrom Edward Sindrom Down\nTrisomi Kromosom 18\nManifestasi\n• Retardasi mental\n• Mikrosefali\n• Mikrognatia\n• Bibir sumbing\n• Club foot\n• Abnormalitas jantung\nTrisomi Kromosom 21\nManifestasi\n• Mikrosefali\n• Makroglossia\n• Epicanthal fold\n• Sela hidung datar\n• Low set ears\nPED 13-18-21\nMED+EASY\n\nKelainan Genetik\nSindrom Turner\nPerempuan 45 XO\nKlinis:\n• Perawakan pendek\n• Webbed neck\n• Shield chest (dada\nlebar)\n• Gangguan Jantung\nDiagnosis:\n• Hypergonadotropic\nHypogonadism\n• ↑ FSH, ↑ LH\nSindrom Klinefelter\nLaki-Laki 47 XXY\nKlinis:\n• Perawakan tinggi\n• Ginekomasti\n• Atrofi Testis\nDiagnosis:\n• Hypergonadotropic\nHypogonadism\n• ↑ FSH, ↑ LH",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. sindrom Down",
+        "B": "SALAH. sindrom Edward",
+        "C": "BENAR. Kelainan kromosom 13 merupakan jawaban yang paling tepat.",
+        "D": "SALAH. sindrom Turner",
+        "E": "SALAH. sindrom Klinefelter 600"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun datang ke poliklinik dengan keluhan nyeri perut hilang timbul, sakit kepala, nyeri punggung, mudah lelah, serta sering merasa mual dan kembung yang sudah dialaminya 1 tahun ini. Keluhan tersebut berpindah-pindah dan tidak menetap. Pasien sering berpindah dokter untuk mencari pengobatan, namun dinyatakan tidak ditemukan kelainan, Pasien tampak sangat khawatir terhadap kondisi kesehatannya dan merasa bahwa keluhannya belum tertangani dengan baik. Keluhan ini menyebabkan gangguan dalam pekerjaan dan aktivitas sehari-hari. Pemeriksaan fisik didapatkan TD 120/80, HR 80, RR 18, T 36,5. Apa diagnosis yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Malingering",
+        "B": "Hipokondriasis",
+        "C": "Factitious disorder",
+        "D": "Gangguan somatisasi",
+        "E": "Gangguan cemas"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Gangguan somatisasi). Ringkasan klinis: Gangguan Somatoform Definisi Definisi ;  Keluhan-keluhan fisik yang berulang disertai dengan permintaan pemeriksaan medis, meskipun sudah berkali-kali terbukti tidak ditemukan kelainan yang menjadi dasar keluhannya. Diagnosa BandingDiagnosa Banding Gangguan Somatisasi Banyak gejala fisik dari berbagai sistem organ yang tidak dapat dijelaskan dengan pemeriksaan fisik atau laboratorium Gangguan Hipokondriasis Meyakini satu diagnosis tertentu, biasanya penyakit berat Gangguan Konversi Keluhan berupa defisit neurologis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Malingering kurang tepat pada kasus ini (Gejala dibuat sedcara sadar untuk keuntungan eksternal).",
+        "B": "SALAH. Hipokondriasis kurang tepat pada kasus ini (Meyakini satu diagnosis tertentu, biasanya penyakit berat).",
+        "C": "SALAH. Factitious disorder kurang tepat pada kasus ini (Gejala dibuat secara sadar untuk mendapat perhatian).",
+        "D": "BENAR. Gangguan somatisasi merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Gangguan cemas kurang tepat pada kasus ini (Kecemasan terhadap berbagai hal, tidak dominan dengan keluhan fisik)."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki-laki berusia 23 tahun datang dibawa oleh warga ke IGD RS dengan keluhan nyeri pada dada dan sesak. Menurut informasi warga, 30 menit sebelumnya laki-laki tersebut ditusuk di dada kanan oleh orang yang tidak dikenal secara tiba-tiba saat berjalan di trotoar. Pemeriksaan tanda vital TD 90/60, HR 110x, RR 30x, Suhu 36,7 Pemeriksaan hemithorax dextra didapatkan luka tusuk dengan ukuran 3x1 cm, darah (+), dada asimetris, ketertinggalan gerak (+), fremitus taktil menurun, perkusi redup, auskultasi menurun. Hemithorax sinistra perkusi sonor, auskultasi vesikuler, Pemeriksaan radiologi didapatkan gambaran sebagai berikut: Apakah kemungkinan diagnosis pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemopneumothorax",
+        "B": "Hemothoraks",
+        "C": "Simple pneumothorax",
+        "D": "Open pneumothorax",
+        "E": "Contusio pulmonum"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Hemothoraks). Ringkasan klinis: Hemothorax ; Laserasi pemb. darah rongga dada (a. intercostalis/ a.thoracica) Manifestasi Klinis ; Dispneu, takipneu, takikardi, disertai tanda syok Pemeriksaan Fisik ; Inspeksi : Dada sakit tertinggal/asimetris ; Palpasi : Fremitus ↓ ; Perkusi : Redup, pada massif sampai costa II ; Auskultasi : Suara napas menurun Dapat terjadi penekanan pada jantung Thoracotomy ;  Volume awal saat thoracostomy >1000 mL (trauma tajam) atau >1500 mL (trauma tumpul) ;  Volume thoracostomy >200 mL/jam dalam 3 jam berturut-turut ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hemopneumothorax kurang tepat pada kasus ini (hemothorax dengan pneumothorax yang terjadi bersamaan; harus ada tanda-tanda pneumothorax).",
+        "B": "BENAR. Hemothoraks merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Simple pneumothorax kurang tepat pada kasus ini (tidak ada luka terbuka, astenic body).",
+        "D": "SALAH. Open pneumothorax kurang tepat pada kasus ini (adanya luka terbuka “sucking chest wound”).",
+        "E": "SALAH. Contusio pulmonum kurang tepat pada kasus ini (trauma parenkim paru tanpa adanya robekan. Sering pada trauma benda tumpul)."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Perempuan berusia 27 tahun datang dengan keluhan sesak nafas yang makin lama makin memberat terutama bila beraktivitas sejak 2 minggu terakhir. Sesak berkurang dengan istirahat dan bertambah sesak dengan posisi berbaring. Pasien adalah ibu dari 1 orang anak usia 4 tahun dan seorang bayi yang baru dilahirkan 3 minggu yang lalu. Pada pemeriksaan fisik didapatkan : Kesadaran CM, tekanan darah 140/90 mmHg, denyut nadi 12x/menit, frekuensi napas 28x/menit, suhu 36,7 , JVP 5+3 cm H2O, iktus kordis teraba 2 cm lateral linea mid clavicular sinistra, Gallops (+) ronkhi basah halus di basal kedua paru dan kedua kaki edema. Apakah kemungkinan diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipertensi urgensi",
+        "B": "Kardiomiopati pasca persalinan",
+        "C": "Gagal jantung kiri",
+        "D": "Penyakit jantung bawaan",
+        "E": "Hipertensi emergensi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kardiomiopati pasca persalinan). Ringkasan klinis: K L A S I F I K A S I CARDIOMYOPATHY Cardiomyopathy is a general term for diseases of the heart muscle, where the walls of the heart chambers have become stretched, thickened or stiff. This affects the heart's ability to pump blood around the body. KARDIOMIOPATI Kardiomiopati Dilatasi (DCM) PPCM Kemoterapi LV Aneurisma Takotsubo Sarkoidosis Hemochromatosis Anemia kronis Restriktif (RCM) Radioterapi- Fibrosis Amiloidosis Hipertrofi (HCM) HHD Athlete’s heart K L A S I F I K A S I PPCM KRITERIA ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hipertensi urgensi kurang tepat karena Tekanan darah ≥ 160/90 tidak disertai dengan gangguan organ.",
+        "B": "BENAR. Kardiomiopati pasca persalinan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Gagal jantung kiri kurang tepat karena Ketidakmampuan jantung untuk memompa darah ke seluruh tubuh.",
+        "D": "SALAH. Penyakit jantung bawaan kurang tepat karena Gangguan jantung yang sudah dimulai gejalanya sejak dini atau bahkan memberat saat usia dewasa.",
+        "E": "SALAH. Hipertensi emergensi kurang tepat karena Tekanan darah ≥ 160/90 disertai dengan gangguan organ."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Dokter memeriksa seorang bayi laki-laki berusia 1 bulan yang sedang berada di ruang NICU, bayi berada di ruang NICU selama satu bulan ini karena lahir premature dan terpasang ventilator hingga sekarang. Perawat ruangan mengatakan bahwa kondisi bayi tampak sesak dan sering terjadi desutari yang berulang. Pada pemeriksaan fisik didapatkan HR 160, RR 80, Suhu 36.3, retraksi intercostal +/+, retraksi subcostal +. Bila dilakukan pemeriksaan penunjang berupa foto thorax, gambaran apa yang mungkin muncul pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Area atelectasis",
+        "B": "Ground glass",
+        "C": "Pola mosaic lung",
+        "D": "Air bronchogram",
+        "E": "Fuzzy vessel"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi prematur berusia 1 bulan yang masih bergantung pada ventilator sejak lahir dan mengalami sesak serta desaturasi berulang memenuhi kriteria klinis displasia bronkopulmoner (bronchopulmonary dysplasia/BPD). Penggunaan oksigen konsentrasi tinggi dan barotrauma ventilator jangka panjang (>28 hari) memicu cedera epitel saluran napas, inflamasi kronis, fibrosis interstisial, serta terperangkapnya udara secara heterogen. Pada pemeriksaan pencitraan toraks, perubahan struktural tersebut tampak sebagai pola mosaic lung (perpaduan area hiperinflasi radiolusen dan densitas fibrosis/kolaps) sehingga tatalaksananya berfokus pada optimalisasi ventilasi protektif, nutrisi adekuat, dan diuretik atau bronkodilator bila terindikasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Area atelektasis fokal atau infiltrat kasar lebih sering menjadi bagian dari gambaran sindrom aspirasi mekonium maupun kolaps lobaris lokal dibandingkan ciri pola menyeluruh pada displasia bronkopulmoner.",
+        "B": "SALAH. Gambaran ground glass dengan volume paru menurun khas ditemukan pada penyakit membran hialin atau sindrom gawat napas neonatus fase akut dalam jam-jam pertama kehidupan.",
+        "C": "BENAR. Displasia bronkopulmoner akibat ventilasi mekanik dan terapi oksigen berkepanjangan pada bayi prematur (>28 hari) menghasilkan gambaran radiologis khas berupa pola mosaic lung akibat campuran area hiperinflasi dan fibrosis/kolaps jaringan paru.",
+        "D": "SALAH. Tanda air bronchogram merupakan temuan klasik konsolidasi alveoli pada penyakit membran hialin maupun pneumonia kongenital akut.",
+        "E": "SALAH. Gambaran fuzzy vessel atau penebalan vaskular perihiler disertai cairan di fisura interlobaris merupakan ciri khas takipnea transien pada neonatus (TTN)."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki-laki berusia 23 tahun datang ke IGD RS dengan keluhan nyeri pada daerah mulut dan leher sejak 1 jam yang lalu. Rasa nyeri dirasakan memberat saat pasien mencoba membuka mulut. Terdapat riwayat tertusuk paku bekas 3 hari yang lalu, namun tidak pergi berobat. Pada pemeriksaan didapatkan GCS 456, TD 130/80 mmHg, HR 88 x/mnt, RR 20 x/mnt, Suhu 38,90C, dan VAS 7-8. Pada pemeriksaan lokalis plantar pedis dextra, ditemukan ukuran luka 1x1x2 cm, jaringan kontaminan (-), pus (+), nekrosis (+), eritem dan nyeri tekan di sekitar luka. Pemeriksaan kepala leher ditemukan trismus berat, hipersalivasi (+). Riwayat vaksinasi tetanus tidak diketahui pasti. Diagnosa dan grading Abblet pada kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetanus lokal, Grade Abblet II",
+        "B": "Tetanus sefalik, Grade Abblet III",
+        "C": "Tetanus generalisata, Grade Abblet IV",
+        "D": "Tetanus generalisata, Grade Abblet III",
+        "E": "Tetanus generalisata, Grade Abblet II"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Tetanus generalisata, Grade Abblet IV). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com INFEKSI ;  Disebabkan tetanospasmin (neurotoksin) yang dihasilkan Clostridium tetani ;  Ditandai dengan spasme tonik persisten ;  Spasme hampir selalu terjadi pada otot leher dan rahang → trismus, lockjaw ;  Serta melibatkan tidak hanya otot ekstremitas, tetapi juga otot-otot batang tubuh. TETANUS 3B PERDOSSI., 2017. Panduan Praktik Klinis Neurologi MANIFESTASI KLINIS 3B PERDOSSI., 2017.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tetanus lokal, Grade Abblet II kurang tepat karena TIDAK TEPAT. Diagnosa dan grading abblet salah..",
+        "B": "SALAH. Tetanus sefalik, Grade Abblet III kurang tepat karena TIDAK TEPAT. Diagnosa dan grading abblet salah..",
+        "C": "BENAR. Tetanus generalisata, Grade Abblet IV merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tetanus generalisata, Grade Abblet III kurang tepat karena KURANG TEPAT. Diagnosa benar namun grading abblet salah..",
+        "E": "SALAH. Tetanus generalisata, Grade Abblet II kurang tepat karena KURANG TEPAT. Diagnosa benar namun grading abblet salah.."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki usia 16 tahun datang ke poli THT dengan keluhan hidung kiri tersumbat sejak 3 bulan yang lalu. 1 bulan terakhir pasien baru menyadari adanya benjolan pada rongga hidung kiri. Benjolan tidak nyeri, namun bertambah besar. Pasien juga sering mimisan 2 minggu terakhir disertai indra penciumannya menurun. Pemeriksaan tanda vital TD 120/80 mmHg, nadi 88x/menit, RR 19x/menit, suhu 36,6oC. Pemeriksaan hidung kiri didapatkan massa berwarna putih kemerahan pada meatus nasi media, secret (+). Pada rinoskopi posterior hidung kiri didapatkan massa tumor merah muda dilapisi lendir keunguan pada nasofaring. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Adenoiditis",
+        "B": "Hipertrofi Adenoid",
+        "C": "Ca Nasofaring",
+        "D": "Polip hidung",
+        "E": "Angiofibroma nasofaring juvenille"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Angiofibroma nasofaring juvenille). Ringkasan klinis: ANGIOFIBROMA NASORAFING JUVENILLE - Definisi Tumor jinak pembuluh darah di nasofaring yang secara klinis ganas karena memiliki kemampuan mendestruksi tulang dan meluas ke jaringan sekitarnya namun secara histopatologi jinak, serta sangat mudah berdarah dan sulit dihentikan. Etiologi Masih belum jelas, dikaitkan dengan teori jaringan asal, ketidakseimbangan hormonal. Faktor resikonya adalah laki-laki, remaja (7-19 tahun). Manifestasi Klinis ;  Wajah terasa penuh ;  Frog face deformity ;  Epistaksis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Adenoiditis kurang tepat karena Peradangan yang terjadi pada adenoid akibat infeksi, gejala suara sengau, nyeri tenggorokan.",
+        "B": "SALAH. Hipertrofi Adenoid kurang tepat karena Pembesaran kronik adenoid akibat infeksi berulang/alergi. Gejala OSAS, hidung tersumbat, facies adenoid..",
+        "C": "SALAH. Ca Nasofaring kurang tepat karena Massa pada fossa rosenmuller. Gejala bisa pada mata, telinga, hidung dan intracranial..",
+        "D": "SALAH. Polip hidung kurang tepat karena Massa lunak yang tumbuh di dalam rongga hidung yang bertangkai..",
+        "E": "BENAR. Angiofibroma nasofaring juvenille merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki-laki usia 45 tahun datang ke IGD dengan keluhan demam hilang timbul sejak 3 minggu terakhir. Pasien memiliki riwayat gagal ginjal kronik dan rutin menjalani hemodialisis dua kali seminggu. Pasien mengeluhkan badan lemas dan sesak ringan saat aktivitas. Pada pemeriksaan fisik didapatkan TD 120/70 mmHg, nadi 118 x/menit ireguler, RR 22 x/menit, suhu 38,4°C. Pada auskultasi ditemukan murmur sistolik baru pada apeks jantung. Didapatkan lesi Osler pada ujung jari tangan. Pemeriksaan transthoracic echocardiography menunjukkan vegetasi pada katup mitral. Apakah pemeriksaan penunjang yang paling penting untuk menegakkan diagnosis definitif pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CT-scan thoraks",
+        "B": "Kultur darah serial",
+        "C": "Transesophageal ekokardiografi",
+        "D": "Pemeriksaan D-dimer",
+        "E": "Elektrokardiografi 12 Lead"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kultur darah serial). Ringkasan klinis: INTRAKARDIAK 2 ENDOKARDITIS DESKRIPSI EI DEFINITIF LAINNYA FR: RHD, Kel. katup, katup buatan, obat IV, HD, DM, Imunodefisiensi, kanker Patof: Bakteri → endokard → clumping factor & monosit → vegetasi ;  Fenomena Vaskular → akibat emboli septik → vaskular, perdarahan ;  Fenomena Imun akibat imun kompleks menumpuk di perifer → picu reaksi lokal Kriteria Patologis: ;  Mikroorganisme pada pemeriksaan kultur pada vegetasi, vegetasi yang mengalami embolisasi, / abses intrakardiak, atau ;  Lesi patologis;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. CT-scan thoraks kurang tepat karena CT thoraks bukan pemeriksaan utama untuk diagnosis IE.",
+        "B": "BENAR. Kultur darah serial merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Transesophageal ekokardiografi kurang tepat karena TEE sangat sensitif mendeteksi vegetasi, tetapi diagnosis definitif tetap membutuhkan bukti mikrobiologis.",
+        "D": "SALAH. Pemeriksaan D-dimer kurang tepat karena D-dimer digunakan untuk evaluasi tromboemboli, bukan IE.",
+        "E": "SALAH. Elektrokardiografi 12 Lead kurang tepat karena KG dapat menunjukkan gangguan irama, tetapi tidak menegakkan diagnosis endokarditis."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Anak laki-laki berusia 15 tahun dibawa orang tuanya ke RS dengan keluhan nyeri perut menjalar hingga ke punggung & dada, hilang timbul sejak 3 hari yang lalu. Ibu menyatakan anak tidak nafsu makan, mudah marah dan sulit tidur. Terdapat keluhan BAK merah dan kaki sulit menopang dirinya saat berdiri. Riwayat pengobatan kejang (+) selama 1 tahun. Pemeriksaan fisik didapatkan pasien kurus dan lemas, HR 125x/menit, TD 150/90 mmHg, T 37 C, nyeri tekan abdomen, dada dan punggung. CT-Scan abdomen dan USG hepatorenal dalam batas normal. Pemeriksaan urin menunjukkan peningkatan ALA PBG. Apakah diagnosis yang paling tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pankreatitis",
+        "B": "Tirosinemia tipe 1",
+        "C": "Porfiria intermiten akut",
+        "D": "Kolesistitis",
+        "E": "Keracunan timah"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Porfiria intermiten akut). Ringkasan klinis: Porfiria adalah penyakit metabolik akibat perubahan aktivitas enzim spesifik dari jalur biosintesis heme. Enzim ini paling aktif di sumsum tulang dan hati. ;  Porfiria yang diturunkan menunjukkan autosomal dominan, autosomal resesif, atau X-linked inheritance. ;  Protoporfiria eritropoietik adalah porfiria paling umum pada anak-anak. ;  Sebagian besar porfiria terjadi di hati, dengan produksi berlebih dan akumulasi awal prekursor porfirin δ-aminolevulinic acid (ALA) and porphobilinogen (PBG) atau porfirin di hati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pankreatitis kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Tirosinemia tipe 1 kurang tepat karena Gejala mirip dengan porfiria akut, disebabkan karena akumulasi suksinilaseton yang menginhibisi ALAD. Dibedakan dengan pemeriksaan urine.",
+        "C": "BENAR. Porfiria intermiten akut merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Kolesistitis kurang tepat karena ISK atas perlu rawat inap dengan obat parenteral.",
+        "E": "SALAH. Keracunan timah kurang tepat karena Gejala mirip dengan porfiria akut, namun umumnyaada anemia mikrositik dan Burton’s line."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun dibawa ke IGD karena mengatakan melihat hantu di kamarnya. Dari anamnesis diketahui pasien digigit kelelawar 10 hari yang lalu saat sedang memasuki suatu gua yang ternyata dipenuhi banyak kelelawar. Menurut orang tua pasien saat ini pasien mengeluhkan sakit pada tenggerokan saat minum air. Pada pemeriksaan tanda vital TD 120/80, HR 90, RR 18, suhu 37.8. Pada pemeriksaan fisik didapatkan vulnus morsum ukuran 1x2 cm dengan tidak ada perdarahan aktif dengan jaringan granulasi di atasnya Apakah stadium klinis yang dialami pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inkubasi",
+        "B": "Prodromal",
+        "C": "Sensoris",
+        "D": "Eksitasi",
+        "E": "Paralisis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien memiliki riwayat gigitan kelelawar (hewan penular rabies) yang kini bermanifestasi sebagai halusinasi visual, demam subfebris, dan nyeri tenggorokan saat minum air yang mengarah pada hidrofobia. Perjalanan klinis rabies terdiri atas masa inkubasi, fase prodromal/sensoris, fase eksitasi (neurologis akut), dan fase paralisis; kemunculan hidrofobia, spasme otot faring, serta gejala psikiatrik/halusinasi menandakan stadium eksitasi. Penatalaksanaan pada fase klinis ini bersifat suportif dan paliatif karena hampir selalu berakibat fatal, sehingga pencegahan pascapajanan (cuci luka, VAR, dan SAR) segera setelah gigitan merupakan langkah terpenting.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Masa inkubasi merupakan fase asimtomatik sejak terjadinya gigitan hingga munculnya gejala klinis pertama, sedangkan pasien ini sudah mengalami gejala neurologis berat.",
+        "B": "SALAH. Stadium prodromal ditandai gejala awal nonspesifik seperti demam ringan, lemas, dan nyeri kepala tanpa adanya hidrofobia maupun halusinasi.",
+        "C": "SALAH. Fase sensoris merupakan manifestasi awal berupa nyeri, gatal, atau parestesia lokal pada area bekas gigitan sebelum munculnya gangguan sistem saraf pusat yang berat.",
+        "D": "BENAR. Adanya gejala halusinasi (melihat hantu) serta nyeri tenggorokan saat minum air (hidrofobia atau spasme faring) pascagigitan kelelawar menunjukkan pasien sudah memasuki stadium eksitasi (neurologis akut) rabies.",
+        "E": "SALAH. Stadium paralisis merupakan fase akhir yang ditandai oleh kelemahan otot progresif, koma, dan henti napas setelah fase eksitasi mereda."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang wanita berusia 20 tahun datang dengan keluhan utama sesak dan demam yang dirasakan sejak 1 minggu yang lalu. Pasien mengeluhkan terdapat riwayat abses gigi dan cabut gigi 1 minggu yang lalu tanpa diobati antibiotik. Diketahui bahwa pasien memiliki riwayat penyakit jantung bawaan defek pada septum ventrikel. Dari pemeriksaan tanda vital ditemukan tekanan darah 120/80 mmHg, HR 100x/menit, T 38 derajat, dan RR 30 x/menit. Pada auskultasi ditemukan suara jantung dua mengeras, dan ada murmur pansistolik di ics 3-4 bagian apex. Wheezing negatif. Suara nafas ronkhi halus di basal simetris. Osler node (+) Kemungkinan diagnosis pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pneumonia bilateral",
+        "B": "Asma bronkiale",
+        "C": "Perikarditis",
+        "D": "Miokarditis",
+        "E": "Endokarditis infeksi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Perikarditis). Ringkasan klinis: K L A S I F I K A S I INTRAKARDIAK 2 ENDOKARDITIS DESKRIPSI EI DEFINITIF LAINNYA FR: RHD, Kel. katup, katup buatan, obat IV, HD, DM, Imunodefisiensi, kanker Patof: Bakteri → endokard → clumping factor & monosit → vegetasi ;  Fenomena Vaskular → akibat emboli septik → vaskular, perdarahan ;  Fenomena Imun akibat imun kompleks menumpuk di perifer → picu reaksi lokal Kriteria Patologis: ;  Mikroorganisme pada pemeriksaan kultur pada vegetasi, vegetasi yang mengalami embolisasi, / abses intrakardiak, atau ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia bilateral kurang tepat karena Fraktur mandibula Tidak tepat.",
+        "B": "SALAH. Asma bronkiale kurang tepat karena Fraktur Le Fort 2 Tidak tepat. Garis fraktur pada infraorbital rim dan os nasal. PF floating maxilla.",
+        "C": "BENAR. Perikarditis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Miokarditis kurang tepat karena Fraktur Le Fort 3 Tidak tepat. Garis fraktur melewati zygomatic arch.",
+        "E": "SALAH. Endokarditis infeksi kurang tepat karena Fraktur pyramidal Tidak tepat. Nama lain fraktur Le Fort 2."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 3 tahun datang ke puskesmas dibawa oleh orang tuanya dengan keluhan batuk sejak 3 minggu yang lalu. Batuk disertai bunyi yang melengking. Setelah batuk pasien mengalami muntah. Riwayat imunisasi tidak lengkap. Pemeriksaan tanda vital TD 90/60, HR 100, RR 70, T 36. Pada pemeriksaan fisik didapatkan keadaan umum tampak sesak, serta ditemukan mata merah dan sianosis pada bibir. Diagnosis yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Laryngotracheobronchitis",
+        "B": "Epiglottitis",
+        "C": "Laryngomalacia",
+        "D": "Pertussis",
+        "E": "Croup"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pertussis\nEtiologi\nPenyakit yang disebabkan oleh bakteri basil Gram negative Bordetella pertussis melalui droplet.\nNama lain:\n• Batuk rejan / whooping cough\n• 100 day cough\n674\n4A\nFaktor Risiko\n• Belum imunisasi DPT\n• Hamil\n• Kontak erat dengan individu terinfeksi\n\nPertussis\nManifestasi Klinis\n675\n4A\nFase Manifestasi Klinis\nKataralis\n(hari 1 – 7) Flu like symptomps\nParoksismal\n(hari 7 – 14)\n• Batuk berat >2 minggu, whooping cough\n• Setelah batuk diakhiri muntah, tercekik, sianosis, inspirasi\ndalam dan, apneu. Pada bayi mungkin tidak disertai\nwhoop.\n• Batuk dapat berlanjut sampai 3 bulan atau lebih.\n• Anak infeksius selama 2 minggu sampai 3 bulan setelah\nterjadinya penyakit\n• Sering disertai perdarahan subkonjungtiva\nKonvalesens\n(hari 14 – 21) Proses penyembuhan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. nama lain croup",
+        "B": "SALAH. disfagia, drooling, disfonia, distress napas",
+        "C": "SALAH. kelainan kongenital pada laring yang dapat beresolusi",
+        "D": "BENAR. Pertussis merupakan jawaban yang paling tepat.",
+        "E": "SALAH. batuk menggonggong 676"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki – laki berusia 87 tahun datang ke IGD rumah sakit dengan keluhan utama kaki kanan tiba – tiba nyeri dan menghitam. Keempat eksremitas tampak tidak bisa digerakkan dan kesemutan. Pasien sebelumnya sering mengeluhkan apabila berjalan terasa nyeri di kaki. Pulsasi di keempat ekstremitas tidak teraba. Pasien memiliki Riwayat merokok. Tanda – tanda vital pada pasien normal. Dari pemeriksaan fisik didapatkan tungkai kanan dan kiri serta telapak tangan dan kiri mulai kehitaman dan didapatkan lesi ulseratif pada digiti II dan III pedis dextra dan sinistra serta pulsasi arteri sulit diraba. Pemeriksaan penunjang yang tepat untuk menegakkan diagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Foto xray pedis D/S dengan kontras",
+        "B": "USG doppler",
+        "C": "Angiografi",
+        "D": "MRI pedis D/S",
+        "E": "Laboratorium lengkap"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Laboratorium lengkap). Ringkasan klinis: K L A S I F I K A S I METABOLIK 3A Sumber : Mann, Zippes, Libby. 2019. Brauwnalds Heart Disease; A Textbook of Cardiovascular Medicine 11th Edition. Elsevier. United States Hardman RL, Jazaeri O, Yi J, et al. Overview of Classification Systems in Peripheral Artery Disease. Semin Intervent Radiol. Des 2014; 31(4): 378-88. PAD DESKRIPSI GEJALA PENUNJANG ;  Penyakit akibat proses atherosklerosis (plak) pada arteri perifer ;  Nonmodifiable: usia, laki- laki, ras, RPK, CKD ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Foto xray pedis D/S dengan kontras kurang tepat karena Pleksus aurbach dan kiesselbach Kurang tepat.",
+        "B": "SALAH. USG doppler kurang tepat karena Pleksus aurbach dan woodruff Kurang tepat.",
+        "C": "SALAH. Angiografi kurang tepat karena Pleksus kiesselbach dan woodruff Kurang tepat.",
+        "D": "SALAH. MRI pedis D/S kurang tepat karena Pleksus kiesselbach dan meissner Kurang tepat.",
+        "E": "BENAR. Laboratorium lengkap merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 5 tahun dibawa berobat karena tampak agak pucat saat pemeriksaan skrining sekolah, tanpa keluhan lemas atau gangguan pertumbuhan. Riwayat makan anak cukup bervariasi termasuk daging merah dan sayuran hijau setiap hari. Pemeriksaan fisis dalam batas normal dan tidak teraba organomegali. Hasil darah tepi menunjukkan Hb 10,6 g/dL, eritrosit 5,8 juta/µL, MCV 60 fL, MCH 18,2 pg, RDW 13,1%, serta kadar feritin 64 ng/mL. Pemeriksaan penunjang lanjutan yang paling tepat untuk menegakkan diagnosis pasti pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Uji Coombs direk dan indirek untuk menyingkirkan hemolisis autoimun",
+        "B": "Pemeriksaan fragilitas osmotik eritrosit dan kadar G6PD darah",
+        "C": "Aspirasi sumsum tulang dengan pewarnaan besi Prussian blue",
+        "D": "Pemeriksaan kadar retikulosit absolut dan haptoglobin serum",
+        "E": "Analisis hemoglobin dengan metode HPLC atau elektroforesis hemoglobin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anemia mikrositik hipokromik ringan dengan jumlah eritrosit yang tinggi (5,8 juta/µL), RDW normal (13,1%), dan feritin normal (64 ng/mL) sangat mengarah ke trait talasemia (talasemia minor), bukan anemia defisiensi besi. Penghitungan indeks Mentzer (MCV/eritrosit = 60/5,8 = 10,3; nilai <13) memperkuat dugaan talasemia minor dengan eritropoiesis mikrositik yang homogen. Diagnosis pasti trait talasemia beta ditegakkan melalui analisis hemoglobin (HPLC atau elektroforesis Hb) yang lazimnya menunjukkan peningkatan fraksi HbA2 (>3,5%) dengan atau tanpa peningkatan ringan HbF. Konseling genetik kepada orang tua penting dilakukan mengingat pola pewarisan autosomal resesif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Uji Coombs digunakan untuk anemia hemolitik autoimun yang umumnya bersifat normositik dengan retikulositosis bermakna.",
+        "B": "SALAH. Uji fragilitas osmotik bermanfaat untuk sferositosis herediter sedangkan G6PD untuk anemia hemolitik oksidatif, yang keduanya memiliki pola morfologi berbeda.",
+        "C": "SALAH. Aspirasi sumsum tulang merupakan prosedur invasif yang tidak diperlukan untuk menegakkan diagnosis trait talasemia maupun menilai simpanan besi bila feritin sudah jelas normal.",
+        "D": "SALAH. Retikulosit dan haptoglobin menilai aktivitas eritropoiesis dan hemolisis intravaskular, tetapi tidak membedakan defek sintesis rantai globin secara spesifik.",
+        "E": "BENAR. Gambaran mikrositosis dengan jumlah eritrosit tinggi, RDW normal, dan feritin normal khas untuk talasemia minor yang dikonfirmasi lewat peningkatan HbA2 pada HPLC atau elektroforesis Hb."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan usia 8 tahun dibawa ke poliklinik karena kembali mengompol setiap malam sejak 3 minggu terakhir, padahal anak sudah berhenti mengompol sejak usia 5 tahun. Ibu juga mengeluhkan anak belakangan ini tampak sangat sering haus, banyak minum air, lebih sering buang air kecil pada siang maupun malam hari, serta berat badannya turun 2 kg dalam sebulan terakhir. Pemeriksaan penunjang awal yang paling mendesak dilakukan pada anak ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan urinalisis lengkap dan kadar glukosa darah sewaktu",
+        "B": "Pemberian langsung desmopresin oral tanpa pemeriksaan laboratorium",
+        "C": "Pemasangan alarm enuresis dan pembatasan cairan ketat malam hari",
+        "D": "Pemeriksaan miksi sistouretrografi untuk mencari refluks vesikoureter",
+        "E": "Rujukan ke psikolog anak tanpa evaluasi medis lebih lanjut"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Enuresis sekunder adalah kembalinya kebiasaan mengompol pada anak setelah sebelumnya sempat mengalami periode kering selama minimal 6 bulan berturut-turut. Berbeda dengan enuresis primer yang sering bersifat maturasi fungsional, enuresis sekunder menuntut kewaspadaan tinggi terhadap pencetus organik baru maupun stres psikososial. Adanya gejala penyerta berupa peningkatan frekuensi berkemih siang-malam (poliuria), rasa haus berlebihan (polidipsia), dan penurunan berat badan merupakan tanda bahaya klasik diabetes melitus tipe 1 maupun diabetes insipidus. Oleh karena itu, langkah diagnostik paling mendesak pada pertemuan pertama adalah pemeriksaan urinalisis (menilai glukosuria, ketonuria, berat jenis, dan tanda ISK) serta kadar glukosa darah sewaktu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Enuresis sekunder yang disertai poliuria, polidipsia, dan penurunan berat badan sangat mengarah pada diabetes melitus atau gangguan ginjal, sehingga wajib segera diperiksa urinalisis dan glukosa darah sewaktu.",
+        "B": "SALAH. Pemberian desmopresin tanpa evaluasi penyebab organik pada enuresis sekunder dengan gejala poliuria-polidipsia berisiko menunda diagnosis kegawatan metabolik seperti diabetes melitus.",
+        "C": "SALAH. Pembatasan cairan ketat pada anak dengan kemungkinan diabetes melitus atau diabetes insipidus dapat memicu dehidrasi berat dan ketoasidosis diabetikum.",
+        "D": "SALAH. Miksi sistouretrografi tidak diindikasikan tanpa riwayat ISK febris atau temuan hidronefrosis pada USG, serta tidak menjelaskan gejala polidipsia dan penurunan berat badan.",
+        "E": "SALAH. Meskipun enuresis sekunder sering dikaitkan dengan stres psikososial, adanya gejala sistemik seperti polidipsia dan penurunan berat badan mewajibkan penapisan penyakit organik terlebih dahulu."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Bayi laki-laki cukup bulan berusia 8 hari yang sebelumnya bugar mendadak mengalami muntah berulang berwarna hijau pekat sejak 5 jam lalu, disertai rewel hebat dan tampak kesakitan. Pemeriksaan fisik menunjukkan nadi 174 kali/menit, akral mulai dingin, nyeri tekan epigastrium dengan distensi minimal, serta keluar bercak darah segar dari rektum. Foto polos abdomen memperlihatkan gambaran double bubble tidak sempurna dengan gas usus distal minimal. Apakah pemeriksaan penunjang baku emas yang segera dilakukan bila hemodinamik stabil?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Uji pH-metri esofagus 24 jam untuk menilai derajat refluks bilier",
+        "B": "Endoskopi saluran cerna atas untuk menyingkirkan ulkus duodenum",
+        "C": "Pemeriksaan kontras saluran cerna atas (upper GI series) segera",
+        "D": "Enema barium guna mengevaluasi letak sekum dan kolon asendens",
+        "E": "Skintigrafi technetium-99m guna mendeteksi mukosa lambung ektopik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Muntah bilier (berwarna hijau) mendadak pada neonatus yang sebelumnya sehat, disertai nyeri hebat dan hematokezia, harus selalu dianggap sebagai malrotasi usus dengan volvulus midgut sampai terbukti bukan. Putaran usus di sekitar tangkai sempit arteri mesenterika superior dengan cepat menyebabkan iskemia usus tengah yang luas sehingga merupakan kegawatan bedah absolut. Pada pasien yang hemodinamiknya cukup stabil untuk pencitraan cepat, upper GI contrast series merupakan baku emas untuk mengidentifikasi gagalnya duodenojejunal junction menyilang garis tengah ke kiri serta tampilan klasik gambaran pembuka botol (corkscrew) sebelum prosedur bedah Ladd segera dikerjakan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Uji pH-metri esofagus hanya mengevaluasi refluks gastroesofageal dan tidak relevan maupun aman untuk kondisi obstruksi mekanik akut saluran cerna neonatus.",
+        "B": "SALAH. Endoskopi saluran cerna atas tidak mampu mendeteksi kelainan rotasi mesenterium dan justru menunda diagnosis kegawatan iskemia usus tengah.",
+        "C": "BENAR. Pemeriksaan kontras saluran cerna atas (upper GI series) adalah baku emas untuk mendeteksi posisi abnormal duodenojejunal junction dan gambaran corkscrew pada malrotasi dengan volvulus midgut.",
+        "D": "SALAH. Enema barium dapat menunjukkan letak sekum yang tinggi, tetapi akurasinya lebih rendah dan memiliki tingkat negatif palsu lebih tinggi dibanding pemeriksaan kontras saluran cerna atas.",
+        "E": "SALAH. Skintigrafi technetium-99m digunakan untuk mendeteksi mukosa lambung ektopik pada divertikulum Meckel yang umumnya bermanifestasi perdarahan saluran cerna tanpa nyeri hebat."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 1 tahun datang bersama ibunya ke posyandu untuk imunisasi rutin. Namun, ibu mengeluhkan terdapat lenting-lenting kecil berisi air di kedua punggung tangan kaki sejak 3 hari ini. Pasien juga sempat demam di hari pertama lenting muncul. Ibu mengaku anak juga tampak rewel saat disuapkan makan. Hasil pemeriksaan tanda vital dalam batas normal, pada palmar dan plantar ditemukan lesi papul dan vesikel eritematosa serta enanthem oral. Apakah etiologi dari keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Poxvirus",
+        "B": "Human herpesvirus",
+        "C": "Coxsackievirus",
+        "D": "Varicella-zoster virus",
+        "E": "Epstein-Barr virus 97"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hand Foot And Mouth Disease (HFMD)\n99\nEtiologi\nCoxsackievirus A16 dan Enterovirus 71, bersifat self limiting\nManifestasi klinis\n• Gejala prodromal → demam tinggi 1-2 hari, malaise\n• Enanthem : ulkus pada mukosa oral\n• Eksantem : lesi makula papul vesikel multiple dan nyeri pada telapak\ndam sisi tangan dan kaki\n3A\nJangan Terkecoh!\nPerhatikan di soal, apakah vesikel terdapat di seluruh tubuh (Varicella) atau\nhanya terdapat di Tangan, Kaki dan Mulut (HFMD)\n\nHand Foot And Mouth Disease (HFMD)\n100\nTatalaksana\n• Non-medikamentosa:\n• Isolasi\n• Asupan cairan untuk mencegah dehidrasi dan menjaga hygiene oral\n• Medikamentosa:\n• Antipiretik/analgesik: Parasetamol, ibuprofen obat OTC lainnya bila ada demam/nyeri\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Etiologi moluskum kontangiosum",
+        "B": "SALAH. Etiologi pityriasis rosea",
+        "C": "BENAR. Coxsackievirus merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Etiologi herpes/varisela",
+        "E": "SALAH. Etiologi limfoma, KNF 101"
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Anak laki-laki berusia 5 tahun dibawa ke IGD RS karena tidak bisa berjalan secara mendadak sejak 3 hari yang lalu. Pasien diketahui mengalami demam disertai batuk, mual muntah, dan sakit kepala 7 hari sebelumnya. Riwayat trauma disangkal. Pasien tidak pernah mendapatkan imunisasi sebelumnya. Pemeriksaan tanda vital didapatkan pasien tampak gelisah, HR 120x/menit, RR 25x/menit, suhu 38 C. Pemeriksaan neurologis didapatkan kekuatan motoric ekstremitas bawah 5/3, sensibilitas kedua tungkai normal, refleks fisiologis kaki kiri menurun. Pemeriksaan penunjang yang paling tepat untuk menunjang diagnosis kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Darah lengkap",
+        "B": "MRI vertebra",
+        "C": "Analisis CSF",
+        "D": "Pemeriksaan kultur feses",
+        "E": "Apusan darah tepi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pemeriksaan kultur feses). Ringkasan klinis: Polio (poliomyelitis) adalah infeksi oleh enterovirus dari famili Picornaviridae ;  Bermanifestasi dalam 4 bentuk: inapparent infection (90-95%), abortif/minor illness (4-8%), poliomielitis nonparalitik (meningitis aseptik), dan poliomyelitis paralitik (1-2%) ;  Lebih sering mengenai anak < 5 tahun ;  Poliovirus (RNA virus) → transmisi melalui orofekal atau tertelan air yang terkontaminasi. ;  Masa inkubasi 5-35 hari. POLIOMIELITIS 3B IDAI., 2009. Pedoman Pelayanan Medis. Edisi II. Jakarta: IDAI DIAGNOSIS IDAI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Darah lengkap kurang tepat karena Salah satu pemeriksaan awal pada kasus polio, tetapi kurang spesifik dibandingkan kultur.",
+        "B": "SALAH. MRI vertebra kurang tepat karena Bukan pemeriksaan pilihan pada kasus polio.",
+        "C": "SALAH. Analisis CSF kurang tepat karena Salah satu pemeriksaan pada kasus polio,tetapi kurang spesifik dibandingkan kultur.",
+        "D": "BENAR. Pemeriksaan kultur feses merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Apusan darah tepi kurang tepat karena Bukan pemeriksaan pilihan pada kasus polio."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang wanita 48 tahun datang ke IGD RS dengan keluhan sesak nafas sejak 2 minggu yang lalu. Keluhan disertai batuk berdahak terdapat darah. Pasien juga mengaku demam sejak 1 bulan yang lalu. Pasien tidak nafsu makan selama 2 minggu terakhir. Tidak ada riwayat minum OAT. Diketahui pasien memiliki Riwayat merokok sejak usia 20 tahun 1 pack per hari.. Pada pemeriksaan fisik ditemukan auskultasi suara paru vesikuler dan pada perkusi ditemukan suara pekak pada paru kanan bagian medial. Pemeriksaan suhu tubuh 37 C, tekanan darah 135/90 mmHg, frekuensi napas 26 kali/menit. Pada pemeriksaan foto thorax ditemukan gambaran coin lesion pada lapang paru kanan bagian medial. Apakah diagnosis pada pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TB paru",
+        "B": "Pneumonia",
+        "C": "Tumor paru",
+        "D": "Bronkiektasis",
+        "E": "Bronkitis kronis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Tumor paru). Ringkasan klinis: Sumber : Pedoman Diagnosis dan Penaltalaksanaan Tumor Mediastinum di Indonesia. PDPI. 2003 Jilani TN, Siddiqui AH. Mediastinal Cancer. [Updated 2020 Aug 11]. StatPearls Publishing; 2020 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK513231/ TUMOR MEDIASTINUM 2 DEFINISI Tumor yang terdapat di dalam mediastinum, yaitu ringga yang berada di antara paru kanan dan kiri. MANIFESTASI KLINIS ;  Tergantung jenis dan ukuran tumor ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. TB paru kurang tepat karena Infeksi paru yang terjadi secara kronis ditandai dengan batuk >2 minggu, keringat malam, dan penurunan berat badan. Dari foto thorax didapatkan bercak infiltrat.",
+        "B": "SALAH. Pneumonia kurang tepat karena Infeksi pada paru namun biasanya terjadi secara akut, dengan trias batuk sesak dan demam. Dari foto thorax didapatkan bercak infiltrat.",
+        "C": "BENAR. Tumor paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Bronkiektasis kurang tepat karena Massa pada paru, manifestasi klinis bisa bermacam – macam. Dari foto thorax didapatkan gambaran opasitas.",
+        "E": "SALAH. Bronkitis kronis kurang tepat karena Penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel.."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 4 bulan datang dibawa orang tuanya dengan keluhan sesak. Keluhan sesak dialami sejak usia 1 bulan, namun terlihat semakin sesak dalam 1 minggu terakhir. Pemeriksaan tanda vital HR 140, RR 70, T 37,1. Pada pemeriksaan fisik didapatkan anak tampak sesak, stridor (+), sianosis (+). Dokter ingin melakukan pemeriksaan penunjang. Setelah dilakukan pemeriksaan, dokter mengatakan bahwa kelainan pada anak dapat beresolusi dalam waktu sekitar 2 tahun. Hasil dari pemeriksaan penunjang yang akan ditemukan pada kasus tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Thumbprint sign",
+        "B": "Wine bottle sign",
+        "C": "Pencil sign",
+        "D": "Omega-shaped sign",
+        "E": "Steeple sign 678"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Laryngomalacia\nDefinisi Etiologi\n• Kelainan kongenital dari kartilago laring → supraglotis jatuh saat inspirasi → obstruksi\n• Kemungkinan karena keterlambatan maturitas laring\n• Dimulai usia 4-6 minggu, memuncak usia 6-8 bulan, remisi usia 2 tahun\nManifestasi Klinis\n• Stridor inspirasi: memburuk pada posisi\nterlentang, saat menangis dan makan\n• Tidak ada kesulitan makan atau\npertumbuhan\n• Gagal tumbuh dan gangguan\npernapasan saat tidur pada kasus yang\nberat\n\nLaryngomalacia\nPemeriksaan penunjang\n• Laringoskopi : Omega-shaped epiglottis\nTatalaksana\n• Observasi → biasanya sembuh pada usia 2 tahun\n• Operatif → pada kasus berat (gagal napas)\n681",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. epiglottitis",
+        "B": "SALAH. croup",
+        "C": "SALAH. croup",
+        "D": "BENAR. Omega-shaped sign merupakan jawaban yang paling tepat.",
+        "E": "SALAH. croup 682"
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki -laki berusia 6 bulan datang dibawa orang tuanya dengan keluhan sesak. Keluhan sesak dialami sejak usia 6 minggu, namun terlihat semakin sesak dalam 1 minggu terakhir. Pemeriksaan tanda vital TD 80/60, HR 100, RR 70, T 36,5. Pada pemeriksaan fisik didapatkan anak tampak sesak, stridor inspirasi (+), sianosis (+). Dokter ingin melakukan pemeriksaan penunjang. Setelah dilakukan pemeriksaan, dokter mengatakan bahwa kelainan pada anak dapat beresolusi dalam waktu sekitar 2 tahun. Hasil dari pemeriksaan penunjang yang akan ditemukan pada kasus tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Thumbprint sign",
+        "B": "Steeple sign",
+        "C": "Wine bottle sign",
+        "D": "Pencil sign",
+        "E": "Omega-shaped sign"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi usia 6 bulan dengan riwayat stridor inspiratoar yang muncul sejak usia 6 minggu dan diperkirakan membaik spontan pada usia sekitar 2 tahun mengalami laringomalasia. Kelainan kongenital ini disebabkan oleh kolapsnya struktur kartilago supraglotis yang masih lunak saat fase inspirasi, dan pada pemeriksaan laringoskopi fleksibel tampak epiglotis yang melipat membentuk huruf omega (*omega-shaped epiglottis*). Sebagian besar kasus ringan-sedang ditatalaksana secara konservatif dengan pemantauan tumbuh kembang dan posisi menyusu, sedangkan kasus berat dengan sianosis atau gagal napas memerlukan supraglotoplasti.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Thumbprint sign merupakan gambaran pembengkakan epiglotis pada foto polos leher lateral pasien epiglotitis akut.",
+        "B": "SALAH. Steeple sign merupakan gambaran penyempitan trakea subglotis pada foto polos leher AP yang khas dijumpai pada pasien croup.",
+        "C": "SALAH. Wine bottle sign merupakan gambaran penyempitan subglotis pada foto servikal AP pasien croup/laringotrakeobronkitis akut.",
+        "D": "SALAH. Pencil sign bukan gambaran khas laringomalasia pada pemeriksaan laringoskopi maupun radiologi jalan napas.",
+        "E": "BENAR. Pada laringomalasia, pemeriksaan laringoskopi fleksibel menunjukkan lipatan epiglotis berbentuk huruf omega (omega-shaped sign) disertai kolapsnya struktur supraglotis saat inspirasi."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "No. 119 Seorang anak laki-laki, usia 7 tahun, dibawa ke IGD setelah dikatakan keluarga tidak mau minum. Ketika ada air pasien langsung menjauh. Pada 1 bulan yang lalu, pasien baru saja digigit anjing liar di betis kanannya. Setelahnya, tidak dibawa ke rumah sakit dan hanya dibersihkan dengan air mengalir. Pada 2 hari terakhir, pasien demam dan muntah setiap diberikan makan. Pemeriksaan fisik didapat kesadaran compos mentis, S 39,5 derajat Celsius, N 120x/menit, RR 20x/menit. Pemeriksaan neurologi dalam batas normal. status lokalis didapat multipel hiperpigmentasi berbentuk gigitan pada betis kanan. Apa fase yang sedang dialami oleh pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inkubasi",
+        "B": "Prodromal",
+        "C": "Katarhal",
+        "D": "Koma",
+        "E": "Neurologi akut"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anak mengalami rabies yang terkonfirmasi dari riwayat gigitan anjing liar 1 bulan lalu tanpa tatalaksana profilaksis pascapajanan, diikuti demam tinggi dan gejala khas hidrofobia. Virus rabies berjalan secara retrograd melalui saraf perifer menuju sistem saraf pusat dan memicu ensefalitis berat, yang pada fase neurologi akut menimbulkan spasme otot faring-laring menyakitkan saat melihat atau mencoba menelan air. Apabila gejala klinis sudah muncul, prognosis hampir selalu fatal dan tatalaksana bersifat suportif serta paliatif di ruang isolasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fase inkubasi merupakan periode tanpa gejala sejak gigitan terjadi hingga munculnya keluhan awal, yang rata-rata berlangsung 20 hingga 60 hari.",
+        "B": "SALAH. Fase prodromal ditandai gejala nonspesifik awal seperti demam, malaise, nyeri kepala, dan parestesia pada lokasi luka gigitan selama 2-10 hari sebelum munculnya gejala neurologis khas.",
+        "C": "SALAH. Fase katarhal bukan bagian dari perjalanan klinis rabies, melainkan fase awal penyakit pertusis yang menyerupai infeksi saluran napas atas.",
+        "D": "SALAH. Fase koma ditandai oleh gangguan otonom berat, disfungsi batang otak, ketidakstabilan kardiorespirasi, hingga penurunan kesadaran mendalam menjelang kematian.",
+        "E": "BENAR. Munculnya hidrofobia (menjauh dan takut saat melihat air) setelah demam dan muntah menandakan pasien sudah memasuki fase neurologi akut rabies."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun datang ke poliklinik dokter dengan keluhan nyeri kepala yang hilang timbul sejak 4 bulan yang lalu. Nyeri dirasakan di seluruh bagian kepala seperti terikat dan adanya rasa tegang pada area tengkuk dengan durasi berjam-jam. Tidak terdapat keluhan demam, mual muntah, batuk, dan sesak. Keluhan biasanya muncul ketika pasien sedang dikejar deadline pekerjaaan. Dalam 1 bulan terakhir, nyeri kepala terjadi setidaknya 14 hari. Pemeriksaan tanda vital didapatkan tekanan darah 110/70 mmHg, HR 88x/menit, RR 18x/menit, dan suhu 36.6 C. Diagnosis yang tepat pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cluster Headache",
+        "B": "TTH Tipe Episodik Frekuen",
+        "C": "TTH Tipe Episodik Infrekuen",
+        "D": "Migrain tanpa aura",
+        "E": "TTH Tipe Kronik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (TTH Tipe Episodik Frekuen). Ringkasan klinis: TENSION TYPE HEADACHE Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4 PATOFISIOLOGI Kontraksi otot yang terus menerus akan menyebabkan turunnya perfusi darah dan melepaskan substansi pemicu nyeri (laktat, asam piruvat, dan sebagainya). Substansi tersebut kemudian menstimulasi saraf yang akan menghasilkan sensasi nyeri pada otot dan ligamen yang dipersarafi. Pada TTH, nyeri terjadi pada insersi otot leher posterior di area oksipital. TTH EPISODIK INFREKUEN 4 A.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cluster Headache kurang tepat karena Nyeri kepala primer dengan gejala khas berupa nyeri kepala di daerah orbita, seperti tertusuk, disertai dengan hiperhidrosis, ptosis unilateral, miosis, lakrimasi, dan rhinorrhea pada area ipsilateral.",
+        "B": "BENAR. TTH Tipe Episodik Frekuen merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. TTH Tipe Episodik Infrekuen kurang tepat karena TTH dengan paling tidak terdapat 10 episode serangan dengan rata rata <1 hari/bulan (<12 hari/tahun).",
+        "D": "SALAH. Migrain tanpa aura kurang tepat karena Nyeri kepala primer dengan gejala khas berupa nyeri kepala berdenyut dan unilateral yang disertai dengan mual muntah atau aura.",
+        "E": "SALAH. TTH Tipe Kronik kurang tepat karena TTH dengan paling tidak terdapat 10 episode serangan dengan rata rata >14 hari/bulan selama >3 bulan (>12 dan <180 hari/tahun),."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Laki-laki berusia 29 tahun datang ke IGD RS karena keluhan nyeri pada daerah dubur sejak 2 hari yang lalu. Keluhan juga disertai demam dan gangguan BAK. Pemeriksaan tanda vital didapatkan TD 120/80 mmHg, HR 110x/menit, RR 18x/menit, T 38 C. Pada pemeriksaan fisik ditemukan massa pada area perianal, fluktuasi (+). Diagnosis pada pasien…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fisura ani",
+        "B": "Abses perianal",
+        "C": "Hemoroid interna",
+        "D": "Hemoroid eksterna",
+        "E": "Prolaps rektum"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki berusia 29 tahun\n• Nyeri pada daerah dubur sejak 2 hari yang lalu, demam dan gangguan BAK. \n• TTV: TD 120/80 mmHg, HR 110x/menit, RR 18x/menit, T 38 C\n• Pemfis: massa pada area perianal, fluktuasi (+)\n\nAbses perianal\n• Merupakan manifestasi paling \numum akibat infeksi pada kelenjar\nanal (infeksi cryptoglandular)\n• Manifestasi klinis:\n1. Nyeri anal hebat\n2. Demam\n3. Retensi urin\n4. Te r ab amassa\n• Diagnosis umumnya dapat\nditegakkan cukup dengan\npemeriksaan fisik\n• Penunjang\n1. CT scan\n2. MRI\n• T atalaksana\n1. Drainase → secepatnya setelah diagnosis \nditegakkan; dengan local anestesi\n2. Antibiotik → bila terdapat selulitis atau\npasien immunocompromised, DM, atau\npenyakit katup jantung\n• Komplikasi → septicemia dan nekrosis\njaringan\n66\nSumber : Schwartz’s Principle of Surgery \nBila presentasi klinis atipikal\natau kompleks",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. robekan pada anoderm distal, tampak fissure pada anoderm",
+        "B": "BENAR. Abses perianal merupakan jawaban yang paling tepat.",
+        "C": "SALAH. terdapat massa yang keluar dari anus, awalnya dapat masuk sendiri kemudian memburuk hingga tidak dapat dimasukkan kembali, BAB berdarah",
+        "D": "SALAH. massa kebiruan dan sangat nyeri, BAB berdarah",
+        "E": "SALAH. Wanita > pria, protrusi bagian rectum melewati anus, terdapat sensasi BAB tidak lampias, nyeri, sensasi massa menonjol dari anus"
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak laki-laki, usia 7 tahun, dibawa ke IGD setelah dikatakan keluarga tidak mau minum. Ketika ada air pasien langsung menjauh. Pada 1 bulan yang lalu, pasien baru saja digigit anjing liar di betis kanannya. Setelahnya, tidak dibawa ke rumah sakit dan hanya dibersihkan dengan air mengalir. Pada 2 hari terakhir, pasien demam dan muntah setiap diberikan makan. Pemeriksaan fisik didapat kesadaran compos mentis, S 39,5 derajat Celsius, N 120x/menit, RR 20x/menit. Pemeriksaan neurologi dalam batas normal. status lokalis didapat multipel hiperpigmentasi berbentuk gigitan pada betis kanan. Apa fase yang sedang dialami oleh pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Neurologi akut",
+        "B": "Prodromal → periode muncul gejala pertama yaitu demam, nyeri kepala, kebas di area gigitan bisa berlangsung 2-10 hari",
+        "C": "Inkubasi → periode 20-60 hari setelah pajanan yang belum menunjukan gejala",
+        "D": "Koma → periode terdapat gangguan jantung, hipotalamus, hingga koma",
+        "E": "Katarhal → fase penyakit pertusis SKDI 2 DIAGNOSIS: Rabies"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Perjalanan klinis rabies terbagi menjadi fase inkubasi, prodromal, neurologi akut, dan koma, di mana kemunculan hidrofobia atau aerofobia menandai peralihan menuju fase neurologi akut. Gejala ini disebabkan oleh replikasi virus di sistem limbik dan batang otak yang memicu hipereksitabilitas serta spasme involunter otot menelan dan pernapasan saat terstimulasi cairan. Pencegahan melalui pencucian luka dengan sabun dan air mengalir 15 menit serta pemberian VAR/SAR segera setelah gigitan merupakan satu-satunya langkah efektif mencegah fase fatal ini.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hidrofobia merupakan tanda spesifik keterlibatan sistem saraf pusat yang menandakan pasien berada pada fase neurologi akut rabies.",
+        "B": "SALAH. Fase prodromal hanya memunculkan keluhan umum seperti demam, lemas, mual, atau kesemutan lokal di bekas gigitan sebelum muncul tanda eksitasi SSP.",
+        "C": "SALAH. Masa inkubasi bersifat asimtomatik dan berlangsung sejak inokulasi virus hingga timbulnya gejala klinis pertama.",
+        "D": "SALAH. Fase koma merupakan stadium terminal rabies yang ditandai oleh penurunan kesadaran berat dan kegagalan fungsi batang otak.",
+        "E": "SALAH. Stadium katarhal merupakan istilah untuk fase awal pertusis (batuk rejan) dan tidak terdapat pada klasifikasi klinis rabies."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki-laki umur 70 tahun datang ke IGD RS dengan keluhan utama demam yang dirasakan sejak 3 hari yang lalu. Demam naik turun tidak pernah mencapai suhu normal. Pasien juga mengeluhkan sesak hebat. Pada 3 minggu sebelumnya pasien sempat berpergian ke luar negeri tempat endemic SARS. Pemeriksaan fisik didapatkan kesadaran penuh dengan TD 120/80 mmHg, nadi 100x/m, RR 28x/m, saturasi 96% udara bebas. Dari auskultasi didapatkan ronkhi pada kedua paru. Dari pemeriksaan foto thorax ditemukan gambaran infiltrate pada paru. Apakah kemungkinan diagnosis pada pasien ini",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infeksi SARS kasus probable kasus ringan",
+        "B": "Infeksi MERS kasus suspek",
+        "C": "Infeksi SARS kasus definitif",
+        "D": "Infeksi SARS kasus probable kasus berat",
+        "E": "Infeksi MERS kasus definitif"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Infeksi SARS kasus probable kasus ringan). Ringkasan klinis: SEVERE ACUTE RESPIRATORY SYNDROME (SARS) 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014c ETIOLOGI SARS adalah penyakit infeksi saluran napas yang disebabkan oleh virus corona dengan sekumpulan gejala klinis yang berat Disebabkan oleh infeksi virus Genus Coronavirus (SARS-CoV) Pertama kali muncul di Guangzhou pada Maret 2003 Cara penularan utama adalah melalui kontak langsung membrane mukosa (mata, hidung dan mulut) dengan droplet pasien yang terinfeksi SEVERE ACUTE RESPIRATORY SYNDROME (SARS) 3B Sumber : B.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Infeksi SARS kasus probable kasus ringan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Infeksi MERS kasus suspek kurang tepat karena Pasien riwayat bepergian ke daerah endemik SARS.",
+        "C": "SALAH. Infeksi SARS kasus definitif kurang tepat karena Kasus definitif dibutuhkan pemeriksaan RT PCR.",
+        "D": "SALAH. Infeksi SARS kasus probable kasus berat kurang tepat karena Pasien masih dalam kesadaran penuh dnegan tanda vital yang cenderung stabil.",
+        "E": "SALAH. Infeksi MERS kasus definitif kurang tepat karena Pasien riwayat bepergian ke daerah endemik SARS."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang wanita berusia 35 tahun datang ke poliklinik dengan keluhan benjolan pada payudara kirinya yang dirasakannya semakin membesar dalam beberapa bulan terakhir. Pasien mengaku benjolan tersebut tidak nyeri, dan tidak ada perubahan pada kulit di atasnya . Pemeriksaan fisik menunjukkan massa padat dengan batas tegas, berukuran sekitar 11 cm, permukaannya halus, dan dapat digerakkan dari jaringan di sekitarnya. Tidak ditemukan pembesaran kelenjar getah bening aksila. Hasil pemeriksaan histopatologi menunjuk kan adanya pola \"leaf -like\" dengan proliferasi stromal dan epitelial. Apakah diagnosa kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fibroadenoma",
+        "B": "Kanker payudara",
+        "C": "Kista payudara",
+        "D": "Tumor phyloides",
+        "E": "Mastitis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tumor filoides (cystosarcoma phyllodes) adalah neoplasma fibroepitelial payudara yang jarang, ditandai pertumbuhan massa yang relatif cepat hingga berukuran besar (>5–10 cm) namun tetap berbatas tegas, permukaan halus, dan dapat digerakkan tanpa keterlibatan KGB aksila pada sebagian besar kasus. Pemeriksaan histopatologi menjadi kunci diagnosis dengan gambaran celah epitel menyerupai daun (leaf-like pattern) dan hiperselularitas komponen stroma. Tatalaksana utamanya adalah eksisi luas dengan batas bebas tumor (wide local excision) guna mencegah kekambuhan lokal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fibroadenoma mammae umumnya berukuran lebih kecil (<3–5 cm), tumbuh lambat, dan secara histopatologi tidak menunjukkan pola leaf-like yang dominan.",
+        "B": "SALAH. Kanker payudara umumnya berupa massa keras berbatas tidak tegas, terfiksir, serta sering disertai perubahan kulit atau limfadenopati aksila.",
+        "C": "SALAH. Kista payudara berupa massa kistik berisi cairan tanpa proliferasi stroma padat maupun arsitektur histopatologi berbentuk daun.",
+        "D": "BENAR. Massa payudara berukuran besar (11 cm) yang tumbuh cepat namun tetap berbatas tegas dan mobile dengan gambaran histopatologi pola \"leaf-like\" (proliferasi stromal dan epitelial) sangat khas untuk tumor filoides.",
+        "E": "SALAH. Mastitis adalah peradangan akut payudara yang disertai tanda inflamasi seperti nyeri, kemerahan, hangat, dan demam."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Laki-laki berusia 70 tahun datang ke RS dibawa oleh keluarga karena kesulitan berjalan sejak 1 bulan. Pasien merasa kaku, sulit untuk memulai berjalan dan melangkah, berjalan kecil-kecil, dan mudah sekali terjatuh. Keluhan diawali dengan tangan kanan sering bergetar sendiri terutama ketika istirahat, kemudian diikuti dengan tangan kirinya sekitar 6 bulan terakhir. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan neurologi didapatkan bradikinesia, cogwheel phenomenon, dan pull test (+). Apa etiologi yang mendasari kondisi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penurunan kadar dopamin pada substantia nigra pars compacta",
+        "B": "Peningkatan kadar dopamin pada substantia nigra pars reticularis",
+        "C": "Penurunan kadar dopamin pada substantia nigra pars reticularis",
+        "D": "Peningkatan kadar dopamin pada batang otak",
+        "E": "Penurunan kadar dopamin pada cerebellum"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Penurunan kadar dopamin pada substantia nigra pars compacta). Ringkasan klinis: PARKINSON DISEASE Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic Hauser, S. L., 2013. Harrison’s Neurology in Clinical Medicine. 3rd ed. New York: McGraw-Hill Education 3A ;  Penyakit degenerasi otak ;  Patofisiologi : penurunan jumlah dopamin di otak yang berperan dalam mengontrol gerakan sebagai akibat kerusakan sel saraf di substansia nigra pars kompakta di mesencephalon. STADIUM HOEHN AND YAHR Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Penurunan kadar dopamin pada substantia nigra pars compacta merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Peningkatan kadar dopamin pada substantia nigra pars reticularis kurang tepat karena Sudah cukup jelas.",
+        "C": "SALAH. Penurunan kadar dopamin pada substantia nigra pars reticularis kurang tepat karena Sudah cukup jelas.",
+        "D": "SALAH. Peningkatan kadar dopamin pada batang otak kurang tepat karena Sudah cukup jelas.",
+        "E": "SALAH. Penurunan kadar dopamin pada cerebellum kurang tepat karena Sudah cukup jelas."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Laki-laki berusia 38 tahun dibawa oleh keluarganya ke IGD setelah terjatuh dari ketinggian sejak 2 jam yang lalu. Saat ini pasien mengeluhkan tidak bisa menggerakkan kedua kakinya sama sekali. Pada pemeriksaan tanda vital didapatkan GCS E4M6V5, tekanan darah 120/80 mmHg, HR 90x/menit, RR 20x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan paraplegi dengan penurunan fungsi sensoris ekstremitas inferior, refleks fisiologis (-), refleks patologis (-). Pemeriksaan radiologi menunjukkan adanya lesi medulla spinalis setinggi L3-4. Apakah kemungkinan diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tranverse Cord Lesion",
+        "B": "Posterior Cord Syndrome",
+        "C": "Brown Sequard Syndrome",
+        "D": "Central Cord Syndrome",
+        "E": "Anterior Cord Syndrome"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Tranverse Cord Lesion). Ringkasan klinis: TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 ETIOLOGI 3A PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI ;  Kecelakaan bermotor ;  Terjatuh saat beraktivitas ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tranverse Cord Lesion merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan proprioseptif bilateral, paresthesia pada punggung leher bokong, dan gejalamotorik paresis ringan.",
+        "C": "SALAH. Brown Sequard Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN ipsilateral di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, gangguan proprioseptif ipsilateral.",
+        "D": "SALAH. Central Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis lebih berat padaekstremitas atas dibandingkan bawah dan terdapatgejala otonom (disfungsi miksi, defekasi, seksual).",
+        "E": "SALAH. Anterior Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN di bawah lesidan LMN setinggi lesi, gangguan sensasi nyeri dansuhu kontralateral, proprioseptif normal."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Anak perempuan usia 12 tahun dibawa ibunya ke poli anak dengan keluhan nyeri sendi sejak 6 bulan terakhir. Dari anamnesis, diketahui nyeri sendi pertama kali dirasakan di jari-jari tangan kemudian berpindah ke siku, bahu dan lutut. Pasien tidak memiliki riwayat penyakit apapun. Dari pemeriksaan fisik, tidak ditemukan edema, eritema atau deformitas, teraba hangat (+), ROM berkurang. Dilakukan pemeriksaan penunjang dengan hasil laju sedimentasi eritrosit meningkat, RF (-), dsDNA (-). Apakah kemungkinan diagnosis pada kasus tersebut ? (AIPKI 2019 BATCH I REGIONAL IV)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Juvenile idiopathic arthritis",
+        "B": "Rheumatoid arthritis",
+        "C": "Osteoarthris",
+        "D": "Hemathrosis",
+        "E": "SLE"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Juvenile idiopathic arthritis). Ringkasan klinis: JUVENILE IDIOPATHIC ARTHRITIS 44 2 Disebut juga Juvenile Rheumatoid Arthritis (JIA) ;  Penyakit rematik yang paling umum pada anak-anak dan salah satu penyakit kronis yang umum pada anak-anak ;  Merupakan penyakit autoimun yang berhubungan dengan perubahan pada imunitas yang dimediasi oleh sel dan humoral Definisi Gejala Diagnosis TatalaksanaKlasifikasi Sumber : Nelson Textbook of Pediatrics 19th Edition, 2011 JUVENILE IDIOPATHIC ARTHRITIS 44 2 Defenisi Gejala Diagnosis TatalaksanaKlasifikasi Sumber : Nelson Textbo.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Juvenile idiopathic arthritis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Rheumatoid arthritis kurang tepat karena kurang tepat.",
+        "C": "SALAH. Osteoarthris kurang tepat karena Osteoarthritis kurang tepat.",
+        "D": "SALAH. Hemathrosis kurang tepat karena kurang tepat, pada pasien gangguan pembekuan darah.",
+        "E": "SALAH. SLE kurang tepat karena tidak tepat, dsDNA (+)."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun datang ke poliklinik dengan keluhan nyeri kepala. Nyeri kepala dirasakan hilang timbul sejak 3 bulan ini. Nyeri dirasakan di seluruh kepala seperti terikat dan tegang pada area tengkuk dengan durasi berjam-jam. Tidak terdapat keluhan demam, mual muntah, batuk, dan sesak. Menurut pasien, keluhan biasanya muncul ketika sedang dikejar deadline pekerjaaan. Nyeri kepala terjadi setidaknya 14 hari dalam 1 bulan. Pemeriksaan tanda vital didapatkan tekanan darah 110/70 mmHg, HR 88x/menit, RR 20x/menit, dan suhu 36.5 C. Diagnosis yang tepat pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tension Type Headache Tipe Episodik Frekuen",
+        "B": "Migrain dengan Aura",
+        "C": "Tension Type Headache Tipe Episodik Infrekuen",
+        "D": "Cluster Headache",
+        "E": "Vertigo Perifer"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Tension Type Headache Tipe Episodik Frekuen). Ringkasan klinis: TENSION TYPE HEADACHE Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4 PATOFISIOLOGI Kontraksi otot yang terus menerus akan menyebabkan turunnya perfusi darah dan melepaskan substansi pemicu nyeri (laktat, asam piruvat, dan sebagainya). Substansi tersebut kemudian menstimulasi saraf yang akan menghasilkan sensasi nyeri pada otot dan ligamen yang dipersarafi. Pada TTH, nyeri terjadi pada insersi otot leher posterior di area oksipital.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tension Type Headache Tipe Episodik Frekuen merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Migrain dengan Aura kurang tepat karena Nyeri kepala primer dengan gejala khas berupa nyeri kepala berdenyut dan unilateral yang disertai dengan mual muntah atau aura visual/lainnya yang bertahap selama ≥5 menit.",
+        "C": "SALAH. Tension Type Headache Tipe Episodik Infrekuen kurang tepat karena TTH dengan paling tidak terdapat 10 episode serangan dengan rata rata <1 hari/bulan (<12 hari/tahun).",
+        "D": "SALAH. Cluster Headache kurang tepat karena Nyeri kepala primer dengan gejala khas berupa nyeri kepala di daerah orbita, seperti tertusuk, disertai dengan hiperhidrosis, ptosis unilateral, miosis, lakrimasi, dan rhinorrhea pada area ipsilateral.",
+        "E": "SALAH. Vertigo Perifer kurang tepat karena Pusing berputar yang sedang-berat, dipic oleh pergerakan kepala, dapat disertai mual dan muntah.."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang pria usia 19 tahun datang ke puskesmas dengan keluhan nyeri pada lutut sebelah kanan sejak 3 hari yang lalu. Saat kejadian terdengar bunyi “klik” pada lutut. Sejak itu, lutut terasa nyeri terutama saat menekuk, disertai rasa seperti “tersangkut” di dalam sendi. Vital sign normal. Pemeriksaan status lokalis tidak ada deformitas, tampak eritem dan edema, saat dipalpasi nyeri tekan (+) dan terdengar bunyi klik, ROM aktif dan pasif sulit dievaluasi. Pemeriksaan Mcmurray test (+) saat dilakukan rotasi internal, tes Lachman dan Drawer negatif. Apakah diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruptur Lateral collateral ligamen",
+        "B": "Ruptur Medial collateral ligamen",
+        "C": "Ruptur ACL",
+        "D": "Ruptur Meniscus medial",
+        "E": "Ruptur Meniscus lateral"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Ruptur Meniscus medial). Ringkasan klinis: MENISCUS ;  Khas : Lutut terasa terkunci/click/pop saat digerakkan ;  Mc Murray Test : Terdapat “palpable pop” atau bunyi klik = positif ;  (+) pada endorotasi 🡪 Ruptur meniscus lateral. ;  (+) pada eksorotasi 🡪 Ruptur meniscus Medial. ;  Apley Grind / Compression test (+) ;  Thessaly Test (+) RUPTUR LIGAMENT & MENISKUS Sumber : Apley dan Solomon’s System of Orthopaedics and Trauma. Tenth edition PEMERIKSAAN TATALAKSANA MRI ;  Terapi Konservatif : pasien tua , trauma minor, non atlet ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ruptur Lateral collateral ligamen kurang tepat karena Varus stress test (+).",
+        "B": "SALAH. Ruptur Medial collateral ligamen kurang tepat karena Valgus stress test (+).",
+        "C": "SALAH. Ruptur ACL kurang tepat karena Pivot test / Lachman test / anterior drawer test (+).",
+        "D": "BENAR. Ruptur Meniscus medial merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Ruptur Meniscus lateral kurang tepat karena Mcmurray (+) saat endorotasi."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang anak perempuan usia 7 tahun menderita dermatitis atopik derajat berat sejak bayi dengan skor SCORAD 62. Selama 8 minggu terakhir pasien telah patuh menjalani terapi optimal berupa emolien rutin, mandi natrium hipoklorit encer, balutan basah, serta kortikosteroid topikal potensi kuat, namun lesi eksim tetap luas dengan pruritus berat yang mengganggu tidur. Pilihan terapi biologik target yang sesuai dengan patogenesis imunologis penyakit ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Omalizumab yang menetralisasi ikatan IgE bebas",
+        "B": "Adalimumab yang menghambat faktor nekrosis tumor",
+        "C": "Mepolizumab yang mengikat sitokin IL-5 sirkulasi",
+        "D": "Rituksimab yang mendeplesi limfosit B penanda CD20",
+        "E": "Dupilumab yang memblokade reseptor IL-4 dan IL-13"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Patogenesis dermatitis atopik didominasi oleh aktivasi jalur imun tipe 2 (Th2) dengan sitokin interleukin-4 (IL-4) dan interleukin-13 (IL-13) sebagai mediator utama yang menurunkan ekspresi filagrin, memperburuk disfungsi sawar kulit, dan memicu pruritus kronis. Pada anak dengan dermatitis atopik sedang-berat yang refrakter terhadap terapi topikal optimal (emolien, steroid topikal poten, balutan basah, dan mandi natrium hipoklorit encer), terapi biologik sistemik menjadi pilihan efektif. Dupilumab merupakan antibodi monoklonal manusia yang menghambat subunit alfa reseptor IL-4 (IL-4Rα) sehingga memblokade pensinyalan IL-4 dan IL-13 sekaligus, dan telah disetujui untuk anak mulai usia 6 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Omalizumab merupakan antibodi monoklonal anti-IgE untuk asma alergi berat dan urtikaria kronis spontan, namun uji klinisnya tidak menunjukkan efikasi adekuat pada dermatitis atopik.",
+        "B": "SALAH. Adalimumab merupakan penghambat TNF-alfa yang efektif untuk psoriasis dan artritis idiopatik juvenil, namun tidak diindikasikan dan bahkan dapat memperburuk kondisi atopik.",
+        "C": "SALAH. Mepolizumab menargetkan sitokin IL-5 untuk menurunkan eosinofil pada asma eosinofilik berat, tetapi tidak efektif mengatasi lesi kulit dermatitis atopik.",
+        "D": "SALAH. Rituksimab mendeplesi sel B melalui target CD20 dan digunakan pada penyakit autoimun atau keganasan limfoid, bukan jalur patogenesis utama dermatitis atopik.",
+        "E": "BENAR. Dupilumab memblokade subunit alfa reseptor IL-4 (IL-4Rα) sehingga menghambat sinyal IL-4 dan IL-13 sebagai sitokin sentral inflamasi tipe 2 pada dermatitis atopik."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang bayi perempuan berusia 6 hari dibawa oleh orang tuanya ke dokter karena kuning hampir seluruh badan sejak hari pertama lahir. Riwayat demam disangkal. Riwayat pasien mendapatkan ASI rutin dan cukup. BAB warna coklat dan urin warna kuning jernih. Ibu golongan darah A+, anak O+. Pemeriksaan fisik tampak ikterus hingga telapak tangan dan kaki. Pemeriksaan penunjang didapatkan bilirubin total 18. Diagnosis yang tepat untuk pasien tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia bilier",
+        "B": "Inkompatibilitas resus",
+        "C": "Breastfeeding jaundice",
+        "D": "Inkompatibilitas golongan darah",
+        "E": "Breastmilk jaundice"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bayi berusia 6 hari dengan riwayat ikterus sejak hari pertama lahir hingga telapak tangan dan kaki (Kramer V) serta kadar bilirubin total 18 mg/dL menunjukkan ikterus neonatorum patologis akibat proses hemolisis dini. Tidak adanya tinja dempul maupun urin gelap menyingkirkan atresia bilier, sementara asupan ASI yang cukup sejak awal menyingkirkan ikterus akibat kekurangan ASI. Meskipun secara imunologis inkompatibilitas ABO klasik terjadi pada ibu bergolongan darah O dengan bayi A atau B, di antara pilihan yang tersedia inkompatibilitas golongan darah merupakan diagnosis hemolitik dini yang paling sesuai karena status Rhesus ibu dan bayi sama-sama positif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atresia bilier umumnya bermanifestasi setelah usia 2 minggu berupa ikterus persisten yang disertai tinja dempul (akolik) dan urin berwarna gelap seperti teh, bukan tinja coklat dan urin jernih sejak hari pertama.",
+        "B": "SALAH. Inkompatibilitas Rhesus terjadi apabila ibu memiliki golongan darah Rhesus negatif sedangkan janin Rhesus positif, padahal pada kasus ini ibu dan bayi sama-sama Rhesus positif.",
+        "C": "SALAH. Breastfeeding jaundice disebabkan oleh kurangnya asupan ASI sehingga muncul ikterus pada hari ke-2 hingga ke-5 disertai tanda dehidrasi, sedangkan pada pasien ini asupan ASI rutin dan cukup.",
+        "D": "BENAR. Ikterus yang muncul sejak hari pertama kehidupan (kurang dari 24 jam) dengan kadar bilirubin total tinggi (18 mg/dL) dan mencapai telapak tangan serta kaki merupakan ikterus patologis akibat proses hemolitik dini seperti inkompatibilitas golongan darah ABO setelah menyingkirkan inkompatibilitas Rhesus dan kolestasis.",
+        "E": "SALAH. Breastmilk jaundice timbul lebih lambat, umumnya setelah hari ke-4 hingga ke-7 kehidupan akibat zat dalam ASI yang menghambat konjugasi bilirubin, bukan muncul sejak hari pertama lahir."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Perempuan usia 35 tahun datang ke IGD dengan keluhan utama nyeri dada yang dirasakan sejak 3 hari yang lalu. Pasien juga mengeluhkan sesak dan batuk darah. Batuk darah dirasakan sejak 1 bulan terakhir ini. Pasien memiliki riwayat penyakit HIV sudah dengan pengobatan selama 6 bulan. Pada pemeriksaan fisik didapatkan pasien gelisah, TD 90/60, Nadi 100 x/menit reguler, RR 40x/menit, suhu 37,5 derajat, saturasi 91% room air. Dari pemeriksaan foto thorax didapatkan gambaran infiltrate dan deteksi antigen kriptokokus positif. Salah satu kriteria mayor untuk mendiagnosis penyakit ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Halo sign pada gambaran CT-scan thorax",
+        "B": "Adanya pleural friction rub saat auskultasi",
+        "C": "Ditemukannya gambaran pleural visceral line",
+        "D": "Mulai timbul gejala batuk darah",
+        "E": "Ditemukannya gambaran infiltrate luas seperti salju"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Halo sign pada gambaran CT-scan thorax). Ringkasan klinis: MANIFESTASI KLINIS DEFINISI KLASIFIKASI(BERDASARKAN JAMUR PENYEBAB) Gangguan paru dan/atau saluran napas yang disebabkan oleh infeksi jamur, kolonisasi, maupun reaksi hipersensitif terhadap jamur ;  Aktinomisetes (aktinomikosis, nokardiosis) ;  Ragi dan jamur menyerupai ragi (kriptokokus, kandidosis) ;  Jamur berfilamen (aspergillosis, mukormikosis) ;  Jamur dimorfik (histoplasmosis, koksidiodomikosis, blastomikosis, sporotrikosis) Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Halo sign pada gambaran CT-scan thorax merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Adanya pleural friction rub saat auskultasi kurang tepat karena Merupakan kriteria minor.",
+        "C": "SALAH. Ditemukannya gambaran pleural visceral line kurang tepat karena Gambaran foto thorax pada pneumothorax.",
+        "D": "SALAH. Mulai timbul gejala batuk darah kurang tepat karena Masuk ke dalam kriteria gejala minor.",
+        "E": "SALAH. Ditemukannya gambaran infiltrate luas seperti salju kurang tepat karena Gambaran foto thorax pada TB miliar."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Perempuan berusia 32 tahun datang ke klinik dokter dengan keluhan nyeri kepala. Nyeri kepala dirasakan hilang timbul sejak 4 bulan ini. Nyeri dirasakan di seluruh kepala seperti terikat dan adanya rasa tegang pada area tengkuk dengan durasi berjam-jam. Tidak terdapat keluhan demam, mual muntah, batuk, dan sesak. Keluhan biasanya muncul ketika pasien sedang dikejar deadline pekerjaaan. Dalam 1 bulan, nyeri kepala terjadi setidaknya 14 hari. Pemeriksaan tanda vital didapatkan tekanan darah 110/80 mmHg, HR 75x/menit, RR 17x/menit, dan suhu 36 C. Diagnosis yang tepat pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Migrain",
+        "B": "Nyeri Kepala Klaster",
+        "C": "Neuralgia Trigeminal",
+        "D": "Tension Type Headache",
+        "E": "Idiopathic Intracranial Hypertension"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Migrain). Ringkasan klinis: TENSION TYPE HEADACHE Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4 PATOFISIOLOGI Kontraksi otot yang terus menerus akan menyebabkan turunnya perfusi darah dan melepaskan substansi pemicu nyeri (laktat, asam piruvat, dan sebagainya). Substansi tersebut kemudian menstimulasi saraf yang akan menghasilkan sensasi nyeri pada otot dan ligamen yang dipersarafi. Pada TTH, nyeri terjadi pada insersi otot leher posterior di area oksipital. TTH EPISODIK INFREKUEN 4 A.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Migrain merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Nyeri Kepala Klaster kurang tepat karena Sag Test Ruptur PCL.",
+        "C": "SALAH. Neuralgia Trigeminal kurang tepat karena Pivot test Ruptur ACL.",
+        "D": "SALAH. Tension Type Headache kurang tepat karena Varus stress test Ruptur LCL.",
+        "E": "SALAH. Idiopathic Intracranial Hypertension kurang tepat karena Valgus stress test Ruptur MCL."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang wanita usia 42 tahun datang ke poliklinik dengan keluhan nyeri pada kedua pergelangan tangan dan jari-jari tangan sejak 4 bulan yang lalu. Nyeri dirasakan terutama saat bangun pagi dan disertai kekakuan yang berlangsung sekitar 45 menit sebelum membaik dengan aktivitas. Pasien juga mengeluhkan kedua tangannya terasa bengkak dan sulit digerakkan di pagi hari. Pemeriksaan fisik didapatkan pembengkakan dan nyeri tekan pada sendi MCP bilateral. Pemeriksaan laboratorium menunjukkan peningkatan CRP. Apakah pemeriksaan penunjang yang paling tepat untuk menegakkan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam urat serum",
+        "B": "Kreatinin serum Referensi: UKMPPD Batch Agustus",
+        "C": "ANA test",
+        "D": "LED",
+        "E": "Rheumatoid factor"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Rheumatoid factor). Ringkasan klinis: Penyakit autoimun sistemik yang ditandai dengan arthritis ;  inflamasi dan gejala ekstra-artikular. ;  Autoimun idiopatik → Autoantibodi terhadap citrullinated protein (ACPA) ;  Berhubungan dengan genetik, lingkungan, dan hormonal Diagnosis (ARA/EULAR 2020) Rheumatoid Arthritis 3A Manifestasi Klinis Artikular Ekstraartikular ;  Nyeri dan pembengkakan sendi simetris ;  Paling sering pada MCP dan PIP ;  Kaku pagi hari > 60 menit ;  Deformitas: ;  Swan neck deformity ;  Boutonniere deformity ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam urat serum kurang tepat pada kasus ini (Untuk gout arthritis).",
+        "B": "SALAH. Kreatinin serum Referensi: UKMPPD Batch Agustus kurang tepat pada kasus ini (Menilai fungsi).",
+        "C": "SALAH. ANA test kurang tepat pada kasus ini (Untuk penyakit autoimun lain, biasanya SLE).",
+        "D": "SALAH. LED kurang tepat pada kasus ini (Marker inflamasi nonspesifik).",
+        "E": "BENAR. Rheumatoid factor merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang bayi laki-laki berusia 21 hari dibawa oleh orang tuanya ke rumah anak karena anak tampak kuning dan perut semakin membesar. Pasien kuning sejak awal kelahiran tetapi semakin lama semakin kuning. Kuning terlihat sampai ke telapak tangan dan kaki sebelah kanan dan kiri. BAB anak selama ini tampak pucat, serta BAK seperti teh. Riwayat anak lahir di bidan dengan BBL 3200 gram, menangis spontan. Pemeriksaan tanda vital TD 80/60, HR 120, RR 36, T 36,3. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia bilier",
+        "B": "Breastmilk jaundice",
+        "C": "Kern icterus",
+        "D": "Inkompatibilitas golongan darah",
+        "E": "Breastfeeding jaundice"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Definisi\n• Kondisi obstruksi total aliran empedu dan obliterasi ductus biliaris ekstrahepatik\nManifestasi klinisManifestasi klinis\n• Jaundice\n• Tinja pucat atau akolik (stercobilin feses negatif)\n• Urin berwarna seperti teh (bilirubin urin positif)\n• Hepatomegali\nPemeriksaan Penunjang\n• Laboratorium\n• Bilirubin direk > 1 mg/dl, bila bilirubin total <5 mg/dl\n• Bilirubin direk >20% dari bilirubin total bila bilirubin total >5 mg/dl\n• Peningkatan enzim hati (ALT, ALP, GGT)\n• USG → Triangular Cord Sign\nTatalaksana\n• Hepatoportoenterostomi (Metode Kasai)\nAtresia Bilier\n599\n2\n\nTriangular cord sign\nAtresia Bilier\n600\n2\nProsedur Kasai/\nHepatoportoenterostomi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Atresia bilier merupakan jawaban yang paling tepat.",
+        "B": "SALAH. ikterus fisiologis; asi cukup",
+        "C": "SALAH. ikterus patologis; defisit neurologis (+)",
+        "D": "SALAH. ibu goldar O, anak goldar A/B",
+        "E": "SALAH. ikterus fisiologis; asi kurang 601"
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pediatri & Neonatologi",
+      "pertanyaan": "Seorang laki - laki usia 50 tahun datang ke IGD dengan keluhan utama penurunan kesadaran yang terjadi sejak 1 jam yang lalu. Pasien baru saja mengalami kebakaran yang terjadi di rumahnya karena gas elpiji yang meledak. Pasien sedang berada di rumahnya, sendirian tanpa ventilasi dan terhirup banyak gas. Pemeriksaan fisik TD 130/80, HR 137x/menit, RR 27x/m T 37,2 C. Dari pemeriksaan auskultasi didapatkan ronkhi pada seluruh lapang paru. Dari pemeriksaan spirometry didapatkan PaO2/FiO2 75 mmHg dan foto thorax ditemukan gambaran batwing appearance. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Emboli paru",
+        "B": "Edema paru kardiogenik",
+        "C": "Pneumonitis hipersensitivitas",
+        "D": "Pneumonia",
+        "E": "ARDS"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (ARDS). Ringkasan klinis: K L A S I F I K A S I DEFINISI ARDS merupakan sindrome yang ditandai oleh peningkatan permeabilitas membrane alveolar-kapiler terhadap air, larutan dan protein plasma, disertai kerusakan alveolar difus, dan akumulasi cairan yang mengandung protein dalam parenkim paru ARDS 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 Acute Respiratory Distress Syndrome. Ina J CHEST Crit and Emerg Med, Vol. 3, No. 2, 2016 MANIFESTASI KLINIS FAKTOR RESIKO LANGSUNG TIDAK LANGSUNG ;  Dyspnea, tachypnea ;  Tachycardia ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Emboli paru kurang tepat karena Penyumbatan pada pembuluh darah di paru-paru..",
+        "B": "SALAH. Edema paru kardiogenik kurang tepat karena Edema paru yang ditandai dengan Riwayat penyakitjantung sebelumnya.",
+        "C": "SALAH. Pneumonitis hipersensitivitas kurang tepat karena Reaksi alergi terhadap partikel dalam debu yang dapatmenyebabkan gejala seperti batuk dan sesak napas..",
+        "D": "SALAH. Pneumonia kurang tepat karena Infeksi paru yang bisa diakibatkan oleh bakteri, virus, jamur, debu partikel, dll.",
+        "E": "BENAR. ARDS merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 60
+    }
+  ]
+}

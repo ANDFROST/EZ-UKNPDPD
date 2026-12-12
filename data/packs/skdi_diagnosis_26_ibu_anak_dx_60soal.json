@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-26-ibu-anak-dx",
+    "judul": "SKDI Diagnosis Paket 26: Diagnosis Obstetri, Ginekologi & Pediatri-Neonatologi (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Diagnosis Obstetri, Ginekologi & Pediatri-Neonatologi) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Bayi laki-laki berusia 6 bulan dibawa oleh ibunya ke puskesmas untuk pemantauan tumbuh kembang. Riwayat kehamilan dan persalinan bayi dalam batas normal. Pemeriksaan antropometri plotting BB/PB dan BB/U di antara -3 dan -2 SD, PB/U serta lingkar kepala terletak di garis median. Pemeriksaan dengan KPSP didapatkan jawaban “ya” sebanyak 9. Pemeriksaan fisik tanda vital dalam batas normal, bayi tampak kurus, edema pitting (+) pada punggung kaki bilateral, rambut jagung (-), turgor kulit baik. Pemeriksaan GDS 63 mg/dL. Apakah diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gizi kurang",
+        "B": "Gangguan perkembangan",
+        "C": "Stunted",
+        "D": "Hipoglikemia",
+        "E": "Gizi buruk"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Gizi buruk). Ringkasan klinis: PERTUMBUHAN ANAK INDEKS KATEGORI STATUS GIZI AMBANG BATAS (Z-SCORE) Berat Badan menurut Umur (BB/U) anak usia 0-60 bulan Berat badan sangat kurang (severely underweight) <-3 SD Berat badan kurang (underweight) -3 SD sd <-2 SD Berat badan normal -2 SD sd +1 SD Risiko berat badan lebih1 >+1 SD Panjang Badan atau Tinggi Badan menurut Umur (PB/U atau TB/U) anak usia 0-60 bulan Sangat pendek (severely stunted) <-3 SD Pendek (stunted) -3 SD sd <-2 SD Normal -2 SD sd +3 SD Tinggi2 >+3 SD PERTUMBUHAN ANAK INDEKS KATEGORI S.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gizi kurang kurang tepat karena Tidak memenuhi karena terdapat edema bilateral.",
+        "B": "SALAH. Gangguan perkembangan kurang tepat karena Skrining KPSP menunjukkan hasil normal, - meragukan jika “ya” 7 atau 8, - penyimpangan jika “ya” 6 atau kurang.",
+        "C": "SALAH. Stunted kurang tepat karena PB/U dalam garis median (normal untuk anakseusianya).",
+        "D": "SALAH. Hipoglikemia kurang tepat karena Hipoglikemia jika GDS <54 mg/dL.",
+        "E": "BENAR. Gizi buruk merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi laki-laki berusia 1 minggu di rujuk dari puskesmas dengan keluhan bintik-bintik keunguan generalisata pada tubuh, dokter puskesmas curiga ada infeksi kongenital pada saat kehamilan. Ibu melahirkan di bidan desa. Ibu sempat mengalami demam saat kehamilan, tetapi tidak berobat dan hanya mengonsumsi obat warung saja. Pada pemeriksaan fisik didapatkan HR 140, RR 38, Suhu 37.4, lingkar kepala kecil, korioretinitis, petekie-purpura generalisata. Pada radiologi didapatkan kalsifikasi intraventrikuler. Diagnosis yang tepat pada pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Toxoplasma kongenital",
+        "B": "CMV kongenital",
+        "C": "Rubella kongenital",
+        "D": "Herpes kongenital",
+        "E": "Sifilis kongenital"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Neonatus dengan mikrosefali, korioretinitis, petekie-purpura generalisata, dan kalsifikasi intraventrikular pada radiologi otak mengarah kuat pada infeksi sitomegalovirus (CMV) kongenital. Transmisi vertikal CMV merusak sel prekursor neural di zona subventrikular otak janin serta megakariosit sehingga menimbulkan kalsifikasi periventrikular dan trombositopenia. Penegakan diagnosis dilakukan melalui PCR CMV dari urin atau saliva dalam 3 minggu pertama kehidupan, dan terapi antiviral gansiklovir atau valgansiklovir dipertimbangkan pada kasus dengan keterlibatan sistem saraf pusat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Toksoplasmosis kongenital umumnya menimbulkan kalsifikasi intrakranial yang tersebar difus di korteks atau ganglia basalis disertai hidrosefalus, bukan kalsifikasi periventrikular/intraventrikular.",
+        "B": "BENAR. Infeksi sitomegalovirus (CMV) kongenital merupakan penyebab tersering infeksi TORCH dengan temuan klasik mikrosefali, korioretinitis, ruam petekie-purpura generalisata (blueberry muffin), serta kalsifikasi intraventrikular/periventrikular pada pencitraan otak.",
+        "C": "SALAH. Sindrom rubela kongenital khas dengan trias katarak kongenital, tuli sensorineural, dan kelainan jantung bawaan (terutama PDA).",
+        "D": "SALAH. Infeksi herpes simpleks kongenital umumnya muncul sebagai lesi vesikel kulit, ensefalitis, atau penyakit diseminata pasca paparan jalan lahir, tanpa gambaran khas kalsifikasi periventrikular.",
+        "E": "SALAH. Sifilis kongenital ditandai oleh snuffles (rinitis hemoragik), lesi mukokutaneus deskuamatif pada telapak tangan-kaki, hepatosplenomegali, dan kelainan tulang (osteokondritis/periostitis)."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 2 minggu dibawa oleh orang tuanya ke IGD karena anak tidak bangun sejak 2 hari lalu. Anak lahir secara pervaginam. Riwayat ibu pasien mengalami ketuban pecah dini saat hamil. Saat hamil ibu pasien memelihara kucing di rumah. Pemeriksaan tanda vital HR 140, RR 35, T 36. Pemeriksaan fisik anak tampak somnolen dan terdapat hidrosefalus. Pemeriksaan mata tampak adanya korioretinitis dan CT scan tampak kalsifikasi intracranial difus. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Toxoplasmosis",
+        "B": "Rubella",
+        "C": "Cytomegalovirus",
+        "D": "Herpes simplex",
+        "E": "Sifilis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Etiologi: Toxoplasma gondii\nTransmisi\n• Maternal: kotoran kucing, daging mentah, susu tanpa pasteurisasi\n• Fetus: transmisi transplasental\nManifestasi Klinis\n• Trimester I : meningkatkan risiko kelahiran prematur dan abortus spontan\n• Classic Triad: Chorioretinitis, Kalsifikasi Intrakranial, Hidrosefalus\n683\n3B\n\n684\nTrias Toxoplasmosis\nKorioretinitis Hidrosefalus Kalsifikasi Intrakranial\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Trias klasik berupa hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus pada neonatus disertai riwayat ibu memelihara kucing saat hamil sangat khas untuk toksoplasmosis kongenital akibat infeksi Toxoplasma gondii.",
+        "B": "SALAH. Rubella kongenital khas bermanifestasi sebagai trias katarak kongenital, tuli sensorineural, dan kelainan jantung bawaan seperti patent ductus arteriosus.",
+        "C": "SALAH. Infeksi cytomegalovirus (CMV) kongenital lebih khas menunjukkan kalsifikasi intrakranial periventrikular, mikrosefali, hepatosplenomegali, dan purpura atau petekie.",
+        "D": "SALAH. Infeksi herpes simplex virus neonatal umumnya menimbulkan lesi vesikular mukokutan, keratokonjungtivitis, atau ensefalitis akut tanpa trias kalsifikasi difus dan korioretinitis.",
+        "E": "SALAH. Sifilis kongenital ditandai oleh rinitis hemoragik (snuffles), lesi kulit makulopapular pada telapak tangan dan kaki, hepatosplenomegali, serta kelainan tulang."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Bayi perempuan berusia 4 hari dibawa orang tuanya ke poliklinik karena muntah tiap kali minum susu. Muntah tidak hijau. Ibu pasien juga mengatakan air liur bayi selalu menetes dan anak tampak rewel. Riwayat kehamilan ibu dengan air ketuban berlebih. Pemeri ksaan TTV dalam batas normal. Dilakukan pemasangan NGT dan didapatkan NGT tergulung Berdasarkan klasifikasi GROSS, tipe tersering pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia esofagus tipe A",
+        "B": "Atresia esofagus tipe C",
+        "C": "Atresia esofagus tipe B",
+        "D": "Atresia esofagus tipe D",
+        "E": "Atresia esofagus tipe E"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami atresia esofagus yang ditandai oleh riwayat polihidramnion, hipersalivasi (drooling), muntah non-bilious tiap minum susu, dan kegagalan masuknya NGT hingga tampak tergulung pada pemeriksaan. Kelainan ini terjadi akibat kegagalan rekanalisasi dan pemisahan foregut menjadi trakea dan esofagus selama masa embriogenesis, dengan tipe tersering menurut klasifikasi Gross adalah tipe C (atresia proksimal disertai fistula trakeoesofageal distal). Prinsip tatalaksana awal meliputi puasakan bayi, dekompresi kantong esofagus proksimal dengan suction kontinu, pemberian cairan intravena, serta pembedahan definitif untuk ligasi fistula dan anastomosis esofagus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atresia esofagus tipe A (atresia murni tanpa fistula trakeoesofageal) hanya mencakup sekitar 8% kasus dan bukan merupakan tipe tersering.",
+        "B": "BENAR. Atresia esofagus tipe C (atresia esofagus proksimal buntu disertai fistula trakeoesofageal distal) merupakan varian tersering menurut klasifikasi Gross, mencapai sekitar 85% kasus, yang ditandai polihidramnion, hipersalivasi, muntah non-bilious segera setelah minum, dan NGT tergulung di esofagus proksimal.",
+        "C": "SALAH. Atresia esofagus tipe B (atresia dengan fistula trakeoesofageal proksimal) sangat jarang ditemukan, hanya sekitar 1% dari seluruh kasus.",
+        "D": "SALAH. Atresia esofagus tipe D (atresia dengan fistula proksimal dan distal) merupakan tipe yang sangat jarang (<1% kasus).",
+        "E": "SALAH. Atresia esofagus tipe E atau tipe H (fistula trakeoesofageal tanpa atresia) hanya meliputi sekitar 4% kasus dan tidak menyebabkan NGT tergulung di esofagus proksimal."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Bayi berusia 1 bulan dibawa ke puskesmas oleh keluarganya karena terdapat benjolan pada punggung bayi. Selama kehamilan, ibu pasien tidak pernah memeriksakan kehamilannya, dan riwayat persalinan di dukun bayi. Benjolan diamati sudah ada sejak bayi lahir. Pada pemeriksaan tanda vital dalam batas normal, anak tampak aktif, tonus keempat ekstremitas normal. Pemeriksaan status lokalis terdapat benjolan setinggi VL1, selaput (+). Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Myeloschisis",
+        "B": "Kistik higroma",
+        "C": "Meningocele",
+        "D": "Myelomeningocele",
+        "E": "Encephalocele"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Meningocele). Ringkasan klinis: Merupakan malformasi spinal cord yang disebabkan oleh defek dari neural tube. Penutupan neural tube berlangsung sejak usia gestasi 17 hari dan sudah menutup sempurna sebelum 30 hari. Sumber: WHO. 2009. Buku Saku Pelayanan Kesehatan Anak di Rumah Sakit. SPINA BIFIDA 2 FAKTOR RESIKO ;  Genetik ;  Lingkungan (radiasi, teratogen) ;  Nutrisi: defisiensi asam folat ;  DM tipe 2 dan DM gestasional ;  Obesitas maternal ;  Hipertermia ;  Obat antiepilepsi selama kehamilan (asam valproat dan carbamazepine) Sumber: WHO. 2009.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Myeloschisis kurang tepat karena Benjolan pada punggung, selaput (-).",
+        "B": "SALAH. Kistik higroma kurang tepat karena Benjolan pada leher, bukan punggung.",
+        "C": "BENAR. Meningocele merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Myelomeningocele kurang tepat karena Terdapat gangguan motoric.",
+        "E": "SALAH. Encephalocele kurang tepat karena Benjolan pada kepala."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi perempuan berusia 1 minggu dibawa oleh orang tuanya ke IGD karena anak tidak bangun sejak 3 hari lalu. Anak lahir secara pervaginam. Riwayat ibu pasien mengalami ketuban pecah dini saat hamil. Saat hamil ibu pasien memelihara kucing di rumah. Pemeriksaan tanda vital HR 120, RR 30, T 36,4. Pemeriksaan fisik anak tampak somnolen dan terdapat hidrosefalus. Pemeriksaan mata tampak adanya korioretinitis dan CT scan tampak kalsifikasi intracranial difus. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rubella",
+        "B": "Toxoplasmosis",
+        "C": "Cytomegalovirus",
+        "D": "Herpes simplex",
+        "E": "Sifilis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi baru lahir dengan penurunan kesadaran (somnolen), riwayat ibu memelihara kucing saat hamil, serta temuan trias klasik hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus pada CT scan merupakan gambaran toksoplasmosis kongenital. Infeksi transplasental oleh protozoa Toxoplasma gondii terjadi saat ibu mengalami infeksi primer selama kehamilan melalui paparan ookista dari kotoran kucing atau daging kurang matang. Tata laksana segera meliputi kombinasi pirimetamin, sulfadiazin, dan asam folinat selama minimal 12 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom rubela kongenital secara klasik ditandai oleh trias tuli sensorineural, katarak kongenital, serta kelainan jantung bawaan seperti duktus arteriosus persisten.",
+        "B": "BENAR. Riwayat ibu memelihara kucing selama kehamilan serta temuan trias klasik berupa hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus merupakan ciri khas toksoplasmosis kongenital.",
+        "C": "SALAH. Infeksi sitomegalovirus (CMV) kongenital lebih khas menampilkan kalsifikasi periventrikular, mikrosefali, hepatosplenomegali, dan tuli sensorineural.",
+        "D": "SALAH. Infeksi virus herpes simpleks neonatal umumnya menimbulkan lesi vesikel mukokutan, keratokonjungtivitis, dan ensefalitis tanpa pola kalsifikasi difus dan hidrosefalus khas.",
+        "E": "SALAH. Sifilis kongenital pada bayi baru lahir ditandai rinitis mukopurulen (snuffles), ruam makulopapular pada telapak tangan dan kaki, serta osteokondritis."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "No. 148 Seorang bayi usia 0 hari dibawa oleh keluarga ke IGD RS karena ususnya keluar dari tali pusat. Pasien merupakan anak pertama, lahir dibantu oleh dukun beranak, dan selama hamil ibu tidak pernah kontrol ke fasilitas kesehatan. Pemeriksaan fisik didapatkan BB 3,3 kg, PB 51 cm, N 135x/menit, RR 50x/menit, SpO2 95%. Status lokalis terdapat usus terburai dari umbilikus dan terbungkus selaput. Apa diagnosis yang sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gastroschisis",
+        "B": "Omphalitis",
+        "C": "Hernia umbilikalis",
+        "D": "Omphalocele",
+        "E": "Hirschprung disease"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Temuan klinis bayi baru lahir dengan usus keluar tepat melalui umbilikus dan terbungkus selaput membran menunjukkan diagnosis omfalokel. Kondisi ini terjadi akibat kegagalan penyatuan lipatan dinding abdomen lateral serta kegagalan kembalinya usus ke rongga abdomen setelah herniasi fisiologis pada minggu ke-10 hingga ke-12 gestasi. Tatalaksana awal mencakup stabilisasi jalan napas, perlindungan kantong menggunakan kasa steril lembap hangat untuk mencegah hipotermia dan dehidrasi, pemasangan pipa nasogastrik untuk dekompresi, serta rujukan bedah anak untuk penutupan defek secara primer atau bertahap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gastroskisis ditandai oleh herniasi visera abdomen melalui defek dinding perut di samping umbilikus (umumnya sisi kanan) tanpa disertai kantong membran pembungkus.",
+        "B": "SALAH. Omfalitis adalah infeksi bakteri pada puntung tali pusat yang ditandai dengan eritema, edema periumbilikal, dan sekret purulen atau berbau.",
+        "C": "SALAH. Hernia umbilikalis berupa penonjolan isi abdomen melalui cincin umbilikus yang masih tertutup utuh oleh kulit normal.",
+        "D": "BENAR. Omfalokel merupakan defek dinding abdomen kongenital pada cincin umbilikus tempat keluarnya organ abdomen yang masih terbungkus selaput membran peritoneum dan amnion.",
+        "E": "SALAH. Penyakit Hirschsprung merupakan kelainan kongenital berupa tidak adanya sel ganglion pleksus saraf di segmen kolon distal yang menyebabkan obstruksi usus fungsional dan keterlambatan keluarnya mekonium."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "By. A usia 2 hari dirujuk dari Puskesmas dengan keluhan terdapat benjolan di punggung. Bayi lahir pervaginam dengan berat lahir hanya 1800 gram, saat lahir gerakan minimal. Selama masa kehamilan ibu tidak pernah antenatal care dengan rutin. Riwayat ibu pasien pernah mengalami kejang tanpa sebab dan sempat diterapi hingga masa kehamilan. Pemeriksaan tanda vital dalam batas normal, pada pemeriksaan fisik didapatkan terbungkus selaput apapun, tungkai bawah massa setinggi L4-5 tidak lemah dan refleks fisiologis meningkat. Apa diagnosis yang paling mungkin pada bayi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Myelomeningocele",
+        "B": "Myelitis transversa",
+        "C": "Spina bifida occulta",
+        "D": "Meningocele",
+        "E": "Myeloschisis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi baru lahir dengan BBLR dan gerakan minimal memiliki massa pada segmen L4–L5 tanpa terbungkus selaput apapun, disertai riwayat ibu mengonsumsi obat antikejang selama kehamilan tanpa ANC rutin. Kondisi ini mengarah pada myeloschisis (rakiskisis), yaitu kegagalan penutupan tuba neuralis paling berat akibat gangguan metabolisme folat atau efek teratogenik obat antiepilepsi sehingga medula spinalis terbuka langsung tanpa pembungkus meningen maupun kulit. Tatalaksana utamanya adalah perawatan steril untuk mencegah infeksi SSP (meningitis) sambil merencanakan penutupan defek bedah saraf segera serta terapi suportif multidisiplin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Myelomeningocele adalah penonjolan medula spinalis dan cairan serebrospinal yang tetap terbungkus kantong selaput meningen, berbeda dengan defek yang tidak terbungkus selaput apapun.",
+        "B": "SALAH. Myelitis transversa adalah proses inflamasi akut pada segmen medula spinalis tanpa menyebabkan adanya massa atau defek tulang belakang yang menonjol keluar sejak lahir.",
+        "C": "SALAH. Spina bifida okulta merupakan defek arkus vertebra tertutup kulit tanpa penonjolan kantong meningen ataupun jaringan saraf di permukaan punggung.",
+        "D": "SALAH. Meningocele berupa kantong berisi cairan serebrospinal yang terbungkus selaput meningen tanpa melibatkan medula spinalis sehingga umumnya tidak menimbulkan gangguan gerak tungkai.",
+        "E": "BENAR. Myeloschisis merupakan defek tuba neuralis berat yang ditandai massa jaringan saraf terbuka di punggung tanpa terbungkus kulit maupun selaput meningen apapun, sering terkait paparan obat antiepilepsi selama kehamilan dan defisit gerak."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi baru berusia 2 hari dibawa ibunya ke RS karena terdapat benjolan pada punggungnya. Riwayat persalinan bayi lahir secara spontan, BBL 2600 gram. Riwayat ibu selama kehamilan tidak mengonsumsi tablet yang berisi Fe dan asam folat. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan massa di punggung bawah setinggi L2-L3 yang terbungkus dengan perabaan kenyal seperti gambar di bawah. Pada pemeriksaan neurologis, palmar grasp baik tetapi reflex primitive pada kaki tidak ada. Anggota gerak bawah juga tidak banyak bergerak. Pada bagian belakang kepala tidak didapatkan kelainan. Apakah kemungkinan diagnosis pasien diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningocele",
+        "B": "Myeloschisis",
+        "C": "Meningoencephalocele",
+        "D": "Meningomyelocele",
+        "E": "Spina bifida occulta"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Meningomyelocele). Ringkasan klinis: K L A S I F I K A S I Merupakan malformasi spinal cord yang disebabkan oleh defek dari neural tube. Penutupan neural tube berlangsung sejak usia gestasi 17 hari dan sudah menutup sempurna sebelum 30 hari. Sumber: WHO. 2009. Buku Saku Pelayanan Kesehatan Anak di Rumah Sakit. SPINA BIFIDA 2 NAFA0568 K L A S I F I K A S I FAKTOR RESIKO ;  Genetik ;  Lingkungan (radiasi, teratogen) ;  Nutrisi: defisiensi asam folat ;  DM tipe 2 dan DM gestasional ;  Obesitas maternal ;  Hipertermia ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningocele kurang tepat karena Benjolan tertutup selaput, tidak adakelainan neurologis.",
+        "B": "SALAH. Myeloschisis kurang tepat karena Benjolan yang tidak tertutup selaput, medulla spinalis terekspos.",
+        "C": "SALAH. Meningoencephalocele kurang tepat karena Terdapat benjolan di kepala.",
+        "D": "BENAR. Meningomyelocele merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Spina bifida occulta kurang tepat karena Tidak terdapat benjolan NAFA0568."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi berusia 9 bulan dibawa ibunya ke poli tumbuh kembang untuk skrining perkembangan. Bayi merupakan anak ke-5 dari 5 bersaudara, dan ibu sering memberikan anak gadget agar tidak rewel. Riwayat kehamilan dan persalinan bayi dalam batas normal. Bayi dites menggunakan Denver II, hasilnya pada bayi terdapat gangguan pada sektor bahasa, personal sosial, dan motorik halus. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan autisme",
+        "B": "Retardasi mental",
+        "C": "Global developmental delay",
+        "D": "Specific delay",
+        "E": "Gangguan pemusatan perhatian dan hiperaktivitas (GPPH)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Global developmental delay). Ringkasan klinis: DENVER II Terdiri dari 122 tugas, 4 sektor sosial sesuai fungsi Durasi pemeriksaan 30-45 menit Personal Sosial Interaksi dengan orang lain, kebutuhan personal Motorik Halus Koordinasi mata tangan, manipulasi objek kecil Motorik Kasar Duduk, jalan, lompat, gerakan otot Bahasa Mendengar, mengerti dan menggunakan bahasa DENVER II Dikatakan normal bila : Anak dapat melakukan semua kemampuan pada semua persentil yang masuk dalam garis umurnya Dicurigai ada gangguan bila : Ada 1 atau lebih ketidakmampuan pada persentil >.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan autisme kurang tepat karena Gangguan autism baru dicurigai setelahusia >18 bulan dengan kuesioner M-CHAT.",
+        "B": "SALAH. Retardasi mental kurang tepat karena Intelegensia yang rendah (IQ <70).",
+        "C": "BENAR. Global developmental delay merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Specific delay kurang tepat karena Gangguan perkembangan 1 sektor saja.",
+        "E": "SALAH. Gangguan pemusatan perhatian dan hiperaktivitas (GPPH) kurang tepat karena Skrining GPPH dilakukan pada usia >36 bulan dengan formulir ACRS."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi berusia 2 hari dibawa ibunya ke RS karena anak tampak kuning sejak 1 hari yang lalu. Anak lahir dari ibu dengan usia kehamilan 40 minggu secara pervaginam di puskesmas. Diketahui ibu bergolongan darah O rhesus (+), dan anak bergolongan darah B rhesus (+). Pemeriksaan tanda vital bayi dalam batas normal, pemeriksaan fisik ikterik Kramer 2. Pemeriksaan coombs direk (+). Apakah antibodi yang berperan dalam etiologi pada kasus pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "IgA",
+        "B": "IgD",
+        "C": "IgM",
+        "D": "IgG",
+        "E": "IgE"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (IgG). Ringkasan klinis: Sumber: Indrasanto et al. 2008. Protokol Asuhan Neonatal. INKOMPATIBILITAS RHESUS INKOMPATIBILITAS ABO ;  IBU Golongan Darah rhesus (-), ;  Anak rhesus (+) ;  Memerlukan proses sensitisasi oleh kehamilan pertama karena belum terbentuk antibodi anti-D. Anak selanjutnya dapat mengalami kelainan hemolitik ;  ANTIBODI ANTI – D ;  IBU Golongan Darah O, ;  Anak selain O ;  Tidak memerlukan proses sensitisasi oleh kehamilan pertama karena sdh terbentuk IgG. Dapat terjadi pada anak 1 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. IgA kurang tepat karena Tidak menembus plasenta, banyak disekresi di mukosa sistempencernaan, pernapasan, dan genitourinary.",
+        "B": "SALAH. IgD kurang tepat karena Tidak menembus plasenta, jumlahnya paling sedikit.",
+        "C": "SALAH. IgM kurang tepat karena Tidak menembus plasenta, antibodi yang pertama merespon antigen.",
+        "D": "BENAR. IgG merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. IgE kurang tepat karena Tidak menembus plasenta, berperan dalam infeksi parasite dan reaksialergi."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi baru lahir tampak kebiruan dan merintih. Bayi lahir dari ibu dengan kehamilan kedua dan usia kehamilan 40 minggu secara pervaginam. Setelah diberikan penanganan awal, bayi masih kebiruan. Kemudian dilakukan langkah resusitasi, bayi bernafas spontan, terdapat retraksi, dan terdengar suara merintih. Apakah skoring yang digunakan untuk menentukan derajat distress napas pada neonatus?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "APGAR score",
+        "B": "Quebec score",
+        "C": "Asphyxia score",
+        "D": "New Ballard score",
+        "E": "Down score"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Down score). Ringkasan klinis: DOWN SCORE Sumber: IDAI. 2008. Buku Ajar Neonatologi. ;  Merupakan pemeriksaan yang dilakukan pada bayi baru lahir. ;  Pemeriksaan ini bertujuan untuk mengetahui apakah bayi mengalami gawat nafas atau tidak. 0 1 2 Frekuensi Napas <60/menit 60-80/menit >80/menit Sianosis Tidak sianosis Sianosis hilang dengan O2 Sianosis menetap walaupun diberi O2 Retraksi Tidak ada retraksi Retraksi ringan Retraksi berat Air Entry Udara masuk bilateral baik Penurunan ringan udara masuk Tidak ada udara masuk Merintih Tidak merintih D.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. APGAR score kurang tepat karena Skoring yang menentukan apakah bayimengalami asfiksia atau tidak.",
+        "B": "SALAH. Quebec score kurang tepat karena Skoring untuk hipotiroid kongenital.",
+        "C": "SALAH. Asphyxia score kurang tepat karena Tidak ada skoring ini.",
+        "D": "SALAH. New Ballard score kurang tepat karena Skoring untuk menentukan usia gestasi padaneonatus.",
+        "E": "BENAR. Down score merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi perempuan berusia 1 minggu dibawa ke puskesmas karena bayi tiba-tiba tampak lemah dan malas minum sejak 2 hari yang lalu. Riwayat kehamilan normal dan persalinan secara pervaginam dibantu oleh dukun. Pemeriksaan fisik didapatkan tanda vital HR 136x/menit, RR 34x/menit, T 37.7 C, bayi letargis, mulut mecucu, perut keras seperti papan, dan kedua tangan dalam posisi mengepal. Apakah kemungkinan etiologi pada penyakit pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Clostridium tetani",
+        "B": "Clostridium botulinum",
+        "C": "Clostridium perfringens",
+        "D": "Staphylococcus epidermidis",
+        "E": "Klebsiella pneumonia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Clostridium tetani). Ringkasan klinis: FAKTOR RESIKO ;  Riwayat melahirkan di dukun beranak ;  Pemotongan tali pusar tidak steril → infeksi tali pusat Merupakan penyakit spastik paralitik akut Etiologi : Clostridium tetani (pora letak terminal) Menghasilkan toksin: hemolysin/ tetanolysin, neurotoksin/ tetanospasmin Sumber: IDAI. 2008. Buku Ajar Neonatologi. TETANUS NEONATORUM 3B MANIFESTASI KLINIS ;  Irritable, lemah ;  Tidak mau menyusu, mulut mencucu → carper mouth ;  Kekakuan otot masseter → trismus ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Clostridium tetani merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Clostridium botulinum kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Clostridium perfringens kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Staphylococcus epidermidis kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Klebsiella pneumonia kurang tepat karena Tidak tepat."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi baru lahir dirujuk dari Puskesmas ke IGD RS karena terlihat bengkak dan pucat. Bayi lahir cukup bulan, dengan berat badan lahir 3.400 gram. Dari anamnesis, diketahui bahwa bayi adalah anak kedua, dan tidak ada riwayat gejala yang sama pada kakak maupun anggota keluarga lainnya. Riwayat infeksi dan konsumsi obat-obatan selama kehamilan disangkal. Pada pemeriksaan fisik ditemukan konjungtiva anemis, sklera dan kulit ikterik, dan edema anasarka. Hasil pemeriksaan laboratorium didapatkan Hb 6 g/dL, HCT 19%, Leukosit 8.500/µl, Trombosit 320.000/µl, Bilirubin total 16 mg/dL. Golongan darah ibu A rhesus negatif dan golongan darah bayi B rhesus positif. Apakah kemungkinan diagnosis pada bayi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia hemolitik autoimun",
+        "B": "Inkompatibilitas ABO",
+        "C": "Inkompatibilitas rhesus",
+        "D": "Sepsis neonatorum",
+        "E": "Defisiensi G6PD"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Pediatri ini, jawaban yang paling tepat adalah C (Inkompatibilitas rhesus). Temuan klinis utama pada skenario secara langsung mendukung pilihan Inkompatibilitas rhesus dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anemia hemolitik autoimun kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Inkompatibilitas ABO kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Inkompatibilitas rhesus merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Sepsis neonatorum kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Defisiensi G6PD kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita berusia 26 tahun, G2P1A0, datang ke IGD dengan keluhan perdarahan dari jalan lahir sejak 2 hari lalu. Pasien sebelumnya terlambat haid selama 8 minggu. Perdarahan disertai nyeri perut bawah yang hilang timbul. Pada pemeriksaan fisik, didapat kan tekanan darah 110/70, nadi 88, dan suhu 36,8. Inspeksi pervaginam menunjukkan darah segar bercampur jaringan keluar dari serviks, yang tampak terbuka sekitar 2 cm. Hasil USG menunjukkan kavum uteri kosong dengan ketebalan endometrium 12 mm dan adanya sisa jaringan di rongga uterus. Apa diagnosis yang tepat untuk kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Abortus inkomplet",
+        "B": "Abortus komplet",
+        "C": "Missed abortus",
+        "D": "Abortus insipient",
+        "E": "Abortus iminens"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami abortus inkomplet, yaitu keluarnya sebagian hasil konsepsi pada usia kehamilan <20 minggu sementara sebagian jaringan masih tertinggal di dalam kavum uteri. Diagnosis ditegakkan melalui adanya perdarahan pervaginam aktif, nyeri perut bawah (kontraksi), ostium uteri yang terbuka disertai keluarnya jaringan, serta konfirmasi USG berupa sisa jaringan di rongga uterus. Prinsip tatalaksana adalah stabilisasi hemodinamik dan evakuasi sisa hasil konsepsi (aspirasi vakum manual, kuretase, atau misoprostol sesuai indikasi) guna menghentikan perdarahan dan mencegah infeksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Perdarahan jalan lahir pada usia kehamilan 8 minggu disertai nyeri perut bawah, serviks terbuka 2 cm dengan keluarnya darah serta jaringan, dan temuan USG adanya sisa jaringan di kavum uteri menegaskan diagnosis abortus inkomplet.",
+        "B": "SALAH. Pada abortus komplet seluruh hasil konsepsi telah keluar sehingga ostium uteri kembali menutup dan USG menunjukkan kavum uteri bersih tanpa sisa jaringan.",
+        "C": "SALAH. Missed abortion ditandai janin mati di dalam rahim dengan ostium uteri tetap tertutup dan tanpa keluarnya jaringan hasil konsepsi secara aktif.",
+        "D": "SALAH. Abortus insipiens menunjukkan ostium uteri sudah terbuka disertai perdarahan dan nyeri, tetapi belum ada jaringan hasil konsepsi yang keluar dari rongga uterus.",
+        "E": "SALAH. Abortus iminens adalah ancaman keguguran yang ditandai perdarahan bercak dengan ostium uteri masih tertutup dan hasil konsepsi masih utuh di dalam uterus."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi usia 0 hari dibawa oleh keluarga ke IGD RS karena ususnya keluar dari tali pusat. Pasien merupakan anak pertama, lahir dibantu oleh dukun beranak, dan selama hamil ibu tidak pernah kontrol ke fasilitas kesehatan. Pemeriksaan fisik didapatkan BB 3,3 kg, PB 51 cm, N 135x/menit, RR 50x/menit, SpO2 95%. Status lokalis terdapat usus terburai dari umbilikus dan terbungkus selaput. Apa diagnosis yang sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gastroschisis → usus tidak tertutup membran, umbilikus tampak di sebelah kiri",
+        "B": "Omphalitis → infeksi pada umbilikus",
+        "C": "Hernia umbilikalis → benjolan berasal dari umbilikus dan masih tertutup kulit",
+        "D": "Omphalocele",
+        "E": "Hirschprung disease → gangguan peristaltik usus kongenital akibat tidak adanya ganglion mesenterik pada bagian usus tertentu SKDI 3A DIAGNOSIS: Omphalocele"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Gambaran usus yang terburai dari umbilikus dan masih terbungkus oleh selaput membran pada bayi baru lahir menegakkan diagnosis omfalokel. Kelainan ini timbul karena kegagalan penutupan cincin umbilikus dan kegagalan kembalinya midgut ke rongga peritoneum selama perkembangan embrio, serta sering berkaitan dengan anomali kongenital lainnya. Penanganan awal berfokus pada resusitasi cairan, menjaga kehangatan, membungkus membran secara steril dan lembap, dekompresi lambung, serta konsultasi bedah anak untuk koreksi defek dinding abdomen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gastroskisis merupakan defek dinding abdomen paraumbilikal dengan herniasi usus yang terpapar langsung di luar rongga perut tanpa selaput membran penutup.",
+        "B": "SALAH. Omfalitis adalah proses infeksi akut pada tali pusat dengan tanda radang lokal seperti kemerahan, bengkak, dan keluarnya pus.",
+        "C": "SALAH. Hernia umbilikalis adalah penonjolan isi abdomen lewat umbilikus yang tetap dilapisi oleh kulit utuh.",
+        "D": "BENAR. Omfalokel ditandai oleh keluarnya organ intraabdomen melalui cincin umbilikus yang masih terlapisi kantong membran amnion dan peritoneum.",
+        "E": "SALAH. Penyakit Hirschsprung merupakan kelainan aganglionosis segmen usus distal yang menimbulkan gejala distensi abdomen dan konstipasi sejak lahir, bukan eviserasi usus."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 2 tahun datang dibawa ibunya ke poli anak dengan keluhan leher di area belakang muncul benjolan dan bertambah besar dalam 1 bulan terakhir. Ibu mengatakan benjolan tampak lebih besar saat bayi menangis. Anak merupakan anak pertama dan lahir spontan, tetapi ibu tidak pernah USG selama kehamilan. Pada pemeriksaan fisik anak tampak tenang, tanda vital normal, pada area posterior otot sternokleidomastoid terdapat massa konsistensi lunak, tidak nyeri uji transluminasi (+). Apa diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kista duktus tiroglosus",
+        "B": "Abses submandibula",
+        "C": "Abses bezold",
+        "D": "Higroma Kistik",
+        "E": "Goiter Tiroid"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Higroma Kistik). Ringkasan klinis: HIGROMA KISTIK 2 Definisi Malformasi dari sistem limfatik yang tampil sebagai kista membran berisi cairan, dibatasi oleh epitel yang terdapat di bagian anterolateral atau regio occipito-cervikalis. Merupakan kelainan massa leher yang paling sering terdeteksi sejak masa prenatal. Etiologi Kebanyakan kistik higroma dihubungkan dengan anomali kromosomal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kista duktus tiroglosus kurang tepat karena Letak di midline dan ikut bergerak saat menelan atau menjulurkan lidah, menempel pada os hyoid.",
+        "B": "SALAH. Abses submandibula kurang tepat karena Nyeri dan pembengkakan di bawah rahang, fluktuatif, trismus, sering diakibatkan infeksi pada gigi bawah.",
+        "C": "SALAH. Abses bezold kurang tepat karena Pembengkakan daerah belakang telinga sampai leher, demam, otalgia, otore..",
+        "D": "BENAR. Higroma Kistik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Goiter Tiroid kurang tepat karena Tidak berkaitan dengan massa leher kongenital."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 18 bulan dibawa ke puskesmas karena belum bisa berdiri sendiri. Ibu mengatakan anak baru bisa duduk sendiri pada usia 1 tahun. Riwayat kelahiran aterm dengan usia ibu saat hamil 38 tahun. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan bayi memiliki telinga letak rendah, lidah yang protrusi, epikantus, dan klinedaktili. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Turner",
+        "B": "Sindrom Marfan",
+        "C": "Sindrom Down",
+        "D": "Sindrom Klinefelter",
+        "E": "Sinrom Apert"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Sindrom Down). Ringkasan klinis: Down Syndrome Turner Syndrome Klinefelter Syndrome Marfan Syndrome Kelainan Trisomi 21 45 XO 47 XXY mutasi gen fibrillin-1 matriks ekstraseluler Klinis ;  Wajah khas: Low set ears, protrusi lidah, depressed nasal bridge, epicantal fold ;  Head lag ;  Simian palmar crease ;  Klinedaktili ;  Retardasi mental ;  Pendek ;  Amenorea ;  Tanda seks sekunder wanita tidak berkembang ;  Webbed neck ;  Madelung deformity ;  Tinggi ;  Tanda seks pria tidak berkembang ;  Ginekomastia ;  Infertil ;  Retardasi mental ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Turner kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Sindrom Marfan kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Sindrom Down merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Sindrom Klinefelter kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Sinrom Apert kurang tepat karena Sindrom Apert Mutasi gen FGFR-2, umum terdiagnosis pada bayi, gejala deformitas tulang kepala, sindaktili."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 20 bulan dibawa ke puskesmas karena belum bisa berdiri sendiri. Ibu mengatakan anak baru bisa duduk sendiri pada usia 1 tahun. Riwayat kelahiran aterm dengan usia ibu saat hamil 38 tahun. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan bayi memiliki telinga letak rendah, lidah yang protrusi, epikantus, dan klinedaktili. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Down",
+        "B": "Sindrom Marfan",
+        "C": "Sindrom Turner",
+        "D": "Sindrom Klinefelter",
+        "E": "Sinrom Apert"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Sindrom Down). Ringkasan klinis: Down Syndrome Turner Syndrome Klinefelter Syndrome Marfan Syndrome Kelainan Trisomi 21 45 XO 47 XXY mutasi gen fibrillin-1 matriks ekstraseluler Klinis ;  Wajah khas: Low set ears, protrusi lidah, depressed nasal bridge, epicantal fold ;  Head lag ;  Simian palmar crease ;  Klinedaktili ;  Retardasi mental ;  Pendek ;  Amenorea ;  Tanda seks sekunder wanita tidak berkembang ;  Webbed neck ;  Madelung deformity ;  Tinggi ;  Tanda seks pria tidak berkembang ;  Ginekomastia ;  Infertil ;  Retardasi mental ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sindrom Down merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Sindrom Marfan kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Sindrom Turner kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Sindrom Klinefelter kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Sinrom Apert kurang tepat karena Sindrom Apert Mutasi gen FGFR-2, umum terdiagnosis pada bayi, gejala deformitas tulang kepala, sindaktili."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi laki-laki berusia 1 minggu dibawa oleh orang tuanya ke IGD karena anak tidak bangun sejak 2 hari lalu. Anak lahir secara pervaginam. Riwayat ibu pasien mengalami demam saat hamil. Saat hamil ibu pasien memelihara kucing di rumah. Pemeriksaan tanda vital HR 100, RR 30, T 36,2. Pemeriksaan fisik anak tampak somnolen dan terdapat hidrosefalus. Pemeriksaan mata tampak adanya korioretinitis dan CT scan tampak kalsifikasi intrakranial. Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cytomegalovirus",
+        "B": "Rubella",
+        "C": "Toxoplasmosis",
+        "D": "Herpes simplex",
+        "E": "Sifilis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Toksoplasmosis Kongenital\nEtiologi: Toxoplasma gondiiEtiologi: Toxoplasma gondii\nTransmisi\n• Maternal: kotoran kucing, daging mentah, susu tanpa pasteurisasi\n• Fetus: transmisi transplasental\nManifestasi Klinis\n• Trimester I : meningkatkan risiko kelahiran prematur dan abortus spontan\n• Classic Triad: Chorioretinitis, Kalsifikasi Intrakranial, Hidrosefalus\n685\n3B\n\nToksoplasmosis Kongenital\n686\nTrias Toxoplasmosis\nKorioretinitis Hidrosefalus Kalsifikasi Intrakranial\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. korioretinitis, tuli sensorineural, mikrosefal",
+        "B": "SALAH. katarak, tuli sensorineural, penyakit jantung bawaan",
+        "C": "BENAR. Toxoplasmosis merupakan jawaban yang paling tepat.",
+        "D": "SALAH. lesi kulit dan mukosa (vesikel, keratokonjungtivitis, meningoensefalitis)",
+        "E": "SALAH. jaundice, hepatosplenomegali, ruam makulopapular 687"
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi perempuan berusia 3 hari dibawa oleh ibunya ke poliklinik karena setiap anak diberi asi selalu muntah. Muntah berisi asi disertai lendir. Riwayat kehamilan polihidramnion. Tanda vital dalam batas normal. Pemeriksaan fisik didapatkan perut distended, dan foto radiologi menunjukkan coiled NGT. Berdasarkan klasifikasi Gross, tipe manakah yang paling sering dijumpai pada kasus ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tipe A",
+        "B": "Tipe C",
+        "C": "Tipe B",
+        "D": "Tipe D",
+        "E": "Tipe E"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tipe C). Ringkasan klinis: DEFINISI ETIOLOGI Kelainan kongenital dari esofagus yang mengalami diskontinuitas sehingga menyebabkan obstruksi esofagus proksimal ;  Belum diketahui ;  50% terkait dgn abnormalitas lain 🡪 VACTERL syndrome (vertebral defect, anal atresia, cardiaccdefect, tracheoesophageal fistula, renal anomalies, limb abnormalities) ;  >90% terkait dengan trachoesophageal fistula (TEF) ATRESIA ESOFAGUS 2 Sumber : Townsend C, Beauchamp D, Evers M. Sabiston Textbook of Surgery. 20th edition. Philadelphia: Elsevier;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tipe A tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "BENAR. Tipe C merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Tipe B tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "SALAH. Tipe D tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. Tipe E tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "By. W usia 1 hari, dirujuk ke RS oleh bidan karena didapatkan lingkar kepala anak yang besar. Saat hamil, ibu sempat mengeluhkan demam tetapi tidak berobat. Ibu dan keluarga memiliki kucing peliharaan di rumah yang tidak divaksinasi. Tanda vital HR 110, RR 28, suhu 36.9. Pemeriksaan fisik didapatkan hidrocefalus disertai dengan korioretinitis. Pada pemeriksaan HCTS didapatkan adanya kalsifikasi intracranial. Diagnosis yang tepat pada kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Toxoplasma kongenital",
+        "B": "Rubeolla kongenital",
+        "C": "Rubella kongenital",
+        "D": "Sifilis kongenital",
+        "E": "CMV kongenital"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Bayi baru lahir dengan lingkar kepala besar yang menunjukkan hidrosefalus, korioretinitis, dan kalsifikasi intrakranial pada CT scan kepala memenuhi trias klasik toksoplasmosis kongenital. Faktor risiko penularan diperkuat oleh adanya riwayat demam ibu saat hamil serta kontak dengan kucing peliharaan yang tidak divaksinasi sebagai inang definitif Toxoplasma gondii. Kondisi ini memerlukan pemeriksaan serologi IgM/IgG anti-Toxoplasma dan terapi antiparasit kombinasi pirimetamin-sulfadiazin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Trias hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus disertai riwayat ibu terpapar kucing peliharaan merupakan gambaran khas toksoplasmosis kongenital.",
+        "B": "SALAH. Rubeola (campak) bukan merupakan bagian dari sindrom TORCH klasik yang menimbulkan trias hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus.",
+        "C": "SALAH. Rubella kongenital secara klasik memberikan trias katarak kongenital, kelainan jantung bawaan (PDA), dan tuli sensorineural.",
+        "D": "SALAH. Sifilis kongenital ditandai oleh rinitis hemoragik (snuffles), hepatosplenomegali, ruam makulopapular telapak tangan/kaki, serta kelainan tulang seperti osteokondritis.",
+        "E": "SALAH. Infeksi CMV kongenital umumnya menimbulkan mikrosefali, kalsifikasi intrakranial periventrikular, petekie, hepatosplenomegali, dan tuli sensorineural."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak perempuan usia 3 tahun dibawa orang tuanya ke IGD karena anak tampak lemas dan tertidur post kejang tadi pagi saat jalan-jalan pagi. Kejang seluruh tubuh sekitar 10 detik 15 menit yang lalu, kejang seluruh tubuh, mata mendelik ke atas. Pasien demam tinggi baru muncul tadi pagi saat mau kejang. Sebelumnya demam sumer-sumer, disertai dengan BAB cair sebanyak 3x/hari sejak kemarin. Berat badan 11 kg. Pemeriksaan fisik didapatkan HR 114 RR 22 Suhu 39.1, pemeriksaan fisik lain dan neurologis dalam batas normal. Diagnosa pada anak di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejang Demam kompleks",
+        "B": "TB anak",
+        "C": "Epilepsi",
+        "D": "Duchenne Muscular Distrofi",
+        "E": "Kejang demam sederhana"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kejang demam sederhana didefinisikan sebagai bangkitan kejang pada anak usia 6 bulan hingga 5 tahun yang disertai kenaikan suhu tubuh (>38°C) tanpa infeksi sistem saraf pusat, berlangsung singkat (<15 menit), berbentuk kejang umum tonik-klonik, tidak berulang dalam 24 jam, serta tanpa defisit neurologis pascakejang. Pada kasus ini durasi hanya 10 detik, bersifat umum, tunggal, dan pemeriksaan neurologis normal sehingga tergolong kejang demam sederhana. Tata laksana meliputi stabilisasi pascakejang, pemberian antipiretik, serta penanganan sumber infeksi ekstrakranial (diare akut).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejang demam kompleks ditandai oleh durasi kejang >15 menit, kejang fokal/parsial, atau kejang berulang lebih dari satu kali dalam 24 jam.",
+        "B": "SALAH. Tuberkulosis anak tidak bermanifestasi sebagai kejang demam tunggal yang pulih penuh dengan pemeriksaan neurologis normal tanpa gejala kronis atau tanda meningeal.",
+        "C": "SALAH. Epilepsi didefinisikan sebagai kejang berulang tanpa provokasi (afebril) minimal dua episode terpisah lebih dari 24 jam.",
+        "D": "SALAH. Duchenne muscular dystrophy merupakan kelainan genetik distrofi otot progresif yang ditandai kelemahan otot proksimal dan Gowers sign positif, bukan kejang akut akibat demam.",
+        "E": "BENAR. Pasien mengalami kejang umum singkat (10 detik, <15 menit), terjadi satu kali dalam 24 jam, dan dipicu demam tinggi (39,1°C) tanpa kelainan intrakranial maupun defisit neurologis pascakejang, yang memenuhi kriteria kejang demam sederhana."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 34 tahun datang ke RS dengan keluhan tidak menstruasi sejak 3 tahun lalu. Pasien sudah menikah dan memiliki 1 anak berusia 8 tahun, lahir normal dengan riwayat kuretase atas indikasi retensi sisa plasenta. Pasien memiliki siklus mens teratur 28 hari sejak usia 12 tahun hingga hamil anak pertama. Keluhan lain berupa kram perut tanpa disertai menstruasi. Pemeriksaan fisik TD 120/60 mmHg, HR 79 x/menit, RR 20 x/menit, T 36,4˚C, uterus tidak teraba. Pemeriksaan histrosalphyngography tampak adesi cavum uteri. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amenorrhea primer",
+        "B": "Plasenta akreta",
+        "C": "Endometriosis",
+        "D": "Endometritis",
+        "E": "Asherman Syndrome"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Plasenta akreta). Ringkasan klinis: ASHERMAN SYNDROME DEFINISI ;  Timbul jaringan parut pada Rahim atau cervix akibat dinding saling melengkat sehingga ukuran uterus tampak mengecil. ;  Disebut sebagai intrauterine adhesion atau sinekia uteri MANIFESTASI KLINIS ;  Hipomenorea, Amenorea, Kram perut, Gangguan fertilitas ;  Penunjang : USG, histerosalphingography dan hysteroscopy tampak adesi intra-uterin ETIOLOGI ;  Dilatasi kuretase (90% kasus), SC, Endometriosis, PID Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amenorrhea primer kurang tepat karena Belum pernah menstruasi hingga usia 15 tahun.",
+        "B": "BENAR. Plasenta akreta merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Endometriosis kurang tepat karena Penyebab AUB akibat pelengketan endometrium di luarcavum uteri.",
+        "D": "SALAH. Endometritis kurang tepat karena Infeksi endometrium pasca persalinan.",
+        "E": "SALAH. Asherman Syndrome kurang tepat karena Plasenta akreta Pelengketan plasenta mencapai superfisialmyometrium UCIT8483."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 25 tahun melahirkan anak pertamanya di puskesmas. Kemudian bayi dari wanita tersebut dirujuk ke Rumah Sakit karena setelah pengamatan 12 jam, bayi tampak kuning hingga telapak tangan dan kaki. Ibu tidak mengalami keluhan setelah melahirkan. Pemeriksaan penunjang menunjukan hasil Coomb test (+) . Apakah komplikasi berat yang dapat terjadi jika pasien hamil kembali?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hydrops fetalis",
+        "B": "Anensefali",
+        "C": "Ikterik neonatus fisiologis",
+        "D": "Spina bifida",
+        "E": "Hidrosefalus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Hydrops fetalis). Ringkasan klinis: INKOMPATIBILITAS ABO ;  Definisi: kondisi medis di mana golongan darah antara ibu dan bayi berbeda sewaktu kehamilan ;  Terdapat 4 jenis golongan darah ABO, yaitu golongan darah A, B, AB, dan O ;  Gejala dan Tanda: 1. Ikterus ;  Pemeriksaan: 1. Lab: Darah lengkap, urin lengkap 2. Crossmatch 3. Coomb’s test ;  Tatalaksana: Fototerapi, jemur matahari (bila ringan) ;  Patofisiologi: INKOMPATIBILITAS DARAH Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hydrops fetalis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Anensefali kurang tepat karena Komplikasi defisiensi asam folat saat hamil.",
+        "C": "SALAH. Ikterik neonatus fisiologis kurang tepat karena Akibat kekurangan ASI atau kadar enzim beta-glukoronidase berlebih di usus halus bayi.",
+        "D": "SALAH. Spina bifida kurang tepat karena Komplikasi defisiensi asam folat saat hamil.",
+        "E": "SALAH. Hidrosefalus kurang tepat karena Komplikasi toksoplasmosis pada kehamilan UCIT8483."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita berusia 29 tahun P2A0 datang dengan keluhan perut terasa kembung dan buang air besar tidak lancar setelah melahirkan 2 minggu yang lalu. Bayi lahir normal pervaginam dan plasenta lahir lengkap. Perut pasien masih telrihat besar seperti sedang hamil. Pada pemeriksaan fisik didapatkan TTV TD 120/80 mmHg, Nadi 86 x/menit, RR 21 x/menit, dan Suhu 36,5. Pemeriksaan obstetri didapatkan uterus lembek dan tinggi fundus uteri pertengahan antara simfisis pubis dan umbilikus. Pengeluaran pervaginam berupa lochia yang berwarna bening. Apakah diagnosis yang paling sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atonia uteri",
+        "B": "Endometriosis",
+        "C": "Endometritis",
+        "D": "Subinvolusio uteri WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "E": "Inersia uteri"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada masa nifas normal minggu kedua, uterus seharusnya sudah mengecil dan masuk ke rongga panggul sehingga tidak lagi teraba di atas simfisis pubis. Temuan TFU setinggi pertengahan simfisis-umbilikus dengan konsistensi lembek pada 2 minggu pascasalin tanpa demam maupun lochia berbau busuk mengarah kuat pada subinvolusio uteri. Kondisi ini dapat disebabkan oleh retensi sisa plasenta/selaput ketuban atau miometrium yang kurang berkontraksi, sehingga evaluasi USG dan pemberian uterotonika atau evakuasi sisa jaringan perlu dilakukan sesuai etiologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atonia uteri terjadi segera setelah persalinan pada kala IV dengan uterus lembek dan perdarahan pascasalin masif yang membahayakan hemodinamik.",
+        "B": "SALAH. Endometriosis merupakan pertumbuhan jaringan endometrium di luar kavum uteri yang biasanya bermanifestasi sebagai nyeri haid kronik dan infertilitas.",
+        "C": "SALAH. Endometritis pascasalin ditandai oleh demam, nyeri tekan uterus, serta lochia berbau busuk atau purulen, yang tidak dijumpai pada pasien ini.",
+        "D": "BENAR. Subinvolusio uteri ditandai oleh keterlambatan pengecilan ukuran uterus (TFU masih di antara simfisis-umbilikus pada minggu ke-2 nifas) dengan konsistensi lembek tanpa tanda infeksi.",
+        "E": "SALAH. Inersia uteri adalah kelainan his yang lemah atau jarang selama proses persalinan berlangsung, bukan kondisi masa nifas 2 minggu."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 43 tahun G4P3A0 UK 39 minggu dirujuk ke RS oleh bidan praktik mandiri dengan keluhan bayi tidak kunjung lahir. Pasien datang ke bidan sejak 30 jam yang lalu. Dipimpin persalinan sejak 2 jam lalu tapi bayi tidak kunjung lahir. Pasien Riwayat melahirkan SC tiga kali, anak terakhir berusia 7 tahun. Pemeriksaan fisik TD 110/70 mmHg, HR 89 x/menit, RR 20 x/menit, T 36,6˚C, TB 140 cm. Pemeriksaan dalam cervix pembukaan lengkap. Teraba Panjang konjugata diagonal pasien 10 cm. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Retensi plasenta",
+        "B": "Disproporsi kepala panggul",
+        "C": "Partus prematurus imminens",
+        "D": "Atonia uteri",
+        "E": "Prolaps uteri"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Disproporsi kepala panggul). Ringkasan klinis: K L A S I F I K A S I CEPHALOPELVIC DISPROPORTION (CPD) DEFINISI Hambatan persalinan karena ukura kepala janin dan pelvis maternal tidak sesuai FAKTOR RISIKO ;  Ibu dengan TB rendah ;  Usia tua ;  Bayi dengan kelainan kongenital (Makrosomia, Hidrosefalus, Makrosefali) Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia; 2013 CEPHALOPELVIC DISPROPORTION (CPD) 3B PEMERIKSAAN TATALAKSANA Pemeriksaan Pelvimetri → curiga CPD jika : ;  SC ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Retensi plasenta kurang tepat karena Plasenta tidak lahir dalam 30 menit kala III.",
+        "B": "BENAR. Disproporsi kepala panggul merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Partus prematurus imminens kurang tepat karena Partus prematurusimminens Persalinan pada UK preterm.",
+        "D": "SALAH. Atonia uteri kurang tepat karena His uterus lemah.",
+        "E": "SALAH. Prolaps uteri kurang tepat karena Turunnya organ uterus melalui jalan lahir."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi laki -laki berusia 7 hari datang dibawa oleh orang tuanya ke rumah sakit setelah dirujuk oleh bidan desa. Keluhan pasien tidak dapat menyusu karena terdapat kekakuan pada mulut dan badannya. Riwayat bayi lahir ditolong dukun beranak. Pemeriksaan tanda vital didapatkan HR 120, RR 60, T 39,4. Pada pemeriksaan fisik didapatkan trismus (+), tonus otot spasme (+) , mulut mencucu dan umbilikus terdapat pus yang berbau busuk. Etiologi yang menyebabkan kondisi pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Corynebacterium diphteria",
+        "B": "Streptococcus grup B",
+        "C": "Eschericia coli",
+        "D": "Clostridium tetani",
+        "E": "Haemophilus influenza"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bayi mengalami tetanus neonatorum akibat infeksi Clostridium tetani yang masuk melalui puntung tali pusat pada persalinan yang tidak steril. Toksin tetanospasmin menghambat pelepasan neurotransmiter inhibitorik (GABA dan glisin) pada sistem saraf pusat, sehingga memicu kontraksi dan spasme otot yang tidak terkendali berupa trismus, mulut mencucu, tidak dapat menyusu, dan kekakuan tubuh. Tatalaksana meliputi netralisasi toksin dengan HTIG (atau ATS), eradikasi kuman dengan metronidazol atau penisilin G intravena, pengendalian kejang/spasme dengan diazepam, perawatan tali pusat, serta dukungan jalan napas dan nutrisi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Corynebacterium diphtheriae menyebabkan infeksi saluran napas atas dengan pseudomembran kelabu yang mudah berdarah, bukan trismus dan kekakuan otot menyeluruh.",
+        "B": "SALAH. Streptococcus grup B merupakan penyebab umum sepsis dan meningitis neonatorum awitan dini tanpa gambaran khas trismus maupun mulut mencucu.",
+        "C": "SALAH. Escherichia coli sering menyebabkan sepsis neonatorum dan infeksi saluran cerna tanpa menimbulkan spasme otot atau mulut mencucu khas tetanus.",
+        "D": "BENAR. Clostridium tetani merupakan bakteri anaerob pembentuk spora penghasil eksotoksin tetanospasmin yang masuk melalui pemotongan tali pusat tidak steril oleh dukun beranak, sehingga menimbulkan tetanus neonatorum dengan gejala khas tidak dapat menyusu, trismus, mulut mencucu (carp mouth), spasme otot, dan omfalitis purulen berbau busuk.",
+        "E": "SALAH. Haemophilus influenzae menyebabkan infeksi saluran napas, epiglotitis, atau meningitis tanpa menimbulkan toksin neurospastik seperti tetanus."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 23 tahun G1P0A0 UK 31 minggu datang ke RS dengan keluhan pecah air ketuban sejak 1 jam yang lalu. Keluhan didahului kencang – kencang sejak 10 jam yang lalu. Kencang terasa 3-4 kali dalam 10 menit dan berlangsung 30 – 40 detik. Keluhan disertai flek lender darah dan sensasi ingin BAB. Pemeriksaan fisik TD 120/70 mmHg, HR 89 x/menit, RR 22 x/menit, T 36,8˚C, TFU 26 cm, dan DJJ 141 x/menit. Pemeriksaan dalam bukaan cervix 5 cm, kepala di Hodge 1 dengan STLD Positif. Apakah diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inpartu kala 1 fase aktif",
+        "B": "Partus prematurus imminens",
+        "C": "Inpartu kala 1 fase laten",
+        "D": "Korioamnionitis",
+        "E": "Ketuban pecah dini"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Partus prematurus imminens). Ringkasan klinis: PERSALINAN PRETERM DIAGNOSIS Persalinan yang berlangsung pada umur kehamilan 20 - <37 minggu dihitung dari hari pertama haid terakhir ;  Usia kehamilan <37 minggu ;  Terjadi kontraksi 4 kali dalam 20 menit atau 8 kali dalam 60 menit diikuti dengan perubahan serviks yang progresif ;  Pembukaan serviks ≥2 cm 3B Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia; 2013 PERSALINAN PRETERM FAKTOR RESIKO ;  Usia ibu <18 tahun atau >40 tahun ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inpartu kala 1 fase aktif kurang tepat karena Diagnosis partus aterm bukaan cervix 4-10 cm.",
+        "B": "BENAR. Partus prematurus imminens merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Inpartu kala 1 fase laten kurang tepat karena Diagnosis partus aterm bukaan cervix 1-3 cm.",
+        "D": "SALAH. Korioamnionitis kurang tepat karena Komplikasi KPD. Demam ibu > 38 dengan nyeri tekan fundus, air ketuban bau busuk, HR ibu > 100, DJJ > 160 dan leukositosis > 15.000.",
+        "E": "SALAH. Ketuban pecah dini kurang tepat karena Pecah air ketuban yang tidak diikuti oleh persalinan."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 12 bulan datang dibawa orang tuanya ke IGD karena anak tampak sesak. Keluhan lain terdapat batuk pilek sejak 3 hari yang lalu dan belum diberikan obat apapun. Riwayat keluhan serupa disangkal. Pada pemeriksaan tanda vital didapatkan HR 160, RR 60, T 38,5. Pemeriksaan fisik paru didapatkan wheezing (+/-), fine inspiratory crackles (+). Pemeriksaan foto toraks didapatkan gambaran air trapping (+) dan hiperaerasi (+). Etiologi yang tepat pada kondisi pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bordetella pertussis",
+        "B": "Respiratory syncytial virus",
+        "C": "Haemophilus influenza tipe b",
+        "D": "Parainfluenza virus",
+        "E": "Streptococcus pneumoniae 672"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bronkiolitis\n674\nDefinisi\n• Inflamasi bronkioli pada bayi < 2 tahun\nEtiologi\n• RSV (tersering)\n• Rhinovirus\n• Adenovirus\nFaktor Risiko\n• Sosioekonomi rendah, ortu perokok, prematuritas, PJB\nGejala Klinis\n• Demam (tidak terlalu tinggi)\n• Rhinorrhea, nasal discharge\n• Batuk kering dan mengi→khas\n3B\n\nBronkiolitis\n675\nPemeriksaan Fisik\n• Takipnea\n• Wheezing (+)\n• Retraksi dinding dada\n• Fine inspiratory crackles pada seluruh lapang paru\nPemeriksaan Penunjang\n• Saturasi oksigen : ≤ 92% → ruang intensif\n• Foto thorax : hiperaerasi, air trapping\nTatalaksana\nSuportif : oksigen, antipiretik, nebulisasi SABA\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kasus pertussis",
+        "B": "BENAR. Respiratory syncytial virus merupakan jawaban yang paling tepat.",
+        "C": "SALAH. kasus epiglottitis",
+        "D": "SALAH. kasus croup",
+        "E": "SALAH. kasus pneumonia 676"
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi baru lahir di rumah sakit dari ibu dengan usia kehamilan 37-38 minggu. Bayi lahir pervaginam, tidak langsung menangis, dengan BBL 2000 g. Selama hamil, ibu rutin kontrol dan selalu konsumsi vitamin yang diberikan oleh dokter. Setelah dilakukan tindakan resusitasi, bayi dilakukan pemeriksaan, didapatkan HR 110x/menit, RR 42x/menit, suhu 34.4 C, GDS 62 mg/dL Apakah diagnosis pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipoglikemia",
+        "B": "Hipotermia berat",
+        "C": "Hipoglikemia sedang",
+        "D": "Hipoglikemia berat",
+        "E": "Hipotermia sedang"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Hipotermia sedang). Ringkasan klinis: HIPOTERMIA NEONATUS Sumber: Buku Ajar Neonatologi. IDAI. 2008. Definisi: Hipotermia pada neonatus adalah suhu tubuh di bawah 36.5oC Suhu tubuh Hipotermia berat <32o C Hipotermia sedang 32-36o C Hipotermia ringan (cold stress) 36-36.4o C Normal 36.5-37.5o C Hipertermia >37.5o C Jika ekstremitas dingin, tubuh panas → pertimbangkan sepsis Suhu rektal vs aksilar? Suhu basal tubuh (rektal) antara 36.5-37.5o C; Suhu aksilar bisa 0.5- 1.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hipoglikemia kurang tepat karena Jika GDS 25-40 mg/dL.",
+        "B": "SALAH. Hipotermia berat kurang tepat karena Suhu <32 C.",
+        "C": "SALAH. Hipoglikemia sedang kurang tepat karena Jika GDS <25 mg/dL.",
+        "D": "SALAH. Hipoglikemia berat kurang tepat karena Hipotermia ringan Suhu antara 36 – 36.4 C.",
+        "E": "BENAR. Hipotermia sedang merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi perempuan usia 3 hari dibawa ibunya ke IGD karena napas terlihat sesak sejak lahir. Bayi lahir tanpa penolong persalinan, usia kehamilan aterm. Tidak ada riwayat batuk maupun demam. Tanda vital N 150x/m, RR 45x/m, Tax 36.5c. Pemeriksaan fisik tampak retraksi (+), pada auskultasi terdengar bising usus pada hemitoraks kiri, suara napas menurun, dan abdomen tampak cekung. Foto toraks menunjukkan gambaran usus di rongga toraks kiri. Apakah mekanisme yang mendasari kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kegagalan pembentukan arkus aorta",
+        "B": "Kegagalan rotasi midgut",
+        "C": "Kegagalan penutupan membran pleuroperitoneal",
+        "D": "Kegagalan penutupan duktus arteriosus",
+        "E": "Kegagalan fusi processus alveolaris"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Kegagalan penutupan membran pleuroperitoneal). Ringkasan klinis: K L A S I F I K A S I HERNIA DIAFRAGMATIKA DEFINISI KLASIFIKASI ;  Penonjolan isi intra-abdomen melalui defek/lubang di diafragma menuju ruang intratoraks ;  Kongenital ;  Adquired (Trauma) Sumber : Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC 2 Pada anak Lebih sering Lebih jarang Lebih jarang Lokasi Posterolateral, lebih sering sisi kiri Anterior, lebih sering sisi kanan Keluar dari lubang tempat esofagus menembus diafragma Klinis ;  Muncul lebih awal, ;  Cenderung simptomatik dan ukuran > morgagni ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kegagalan pembentukan arkus aorta kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Kegagalan rotasi midgut kurang tepat karena Kurang tepat.",
+        "C": "BENAR. Kegagalan penutupan membran pleuroperitoneal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Kegagalan penutupan duktus arteriosus kurang tepat karena Kurang tepat, diagnosis PDA.",
+        "E": "SALAH. Kegagalan fusi processus alveolaris kurang tepat karena Kurang tepat, diagnosis cleft palate."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 18 bulan datang dibawa orang tuanya ke IGD karena anak tampak sesak. Anak tampak tidak aktif berbeda dengan kondisi biasanya. Keluhan lain terdapat demam, batuk dan pilek sejak 3 hari yang lalu. Riwayat keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan HR 120, RR 60, T 39,2. Pemeriksaan fisik paru didapatkan wheezing (+/+). Pemeriksaan foto toraks didapatkan gambaran air trapping (+) dan hiperaerasi (+). Diagnosis yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asma bronkiale",
+        "B": "Bronkiolitis",
+        "C": "Pneumonia",
+        "D": "TB anak",
+        "E": "Laryngomalacia"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bronkiolitis\n668\nDefinisi\n• Inflamasi bronkioli pada bayi < 2 tahun\nEtiologi\n• RSV (tersering)\n• Rhinovirus\n• Adenovirus\nFaktor Risiko\n• Sosioekonomi rendah, ortu perokok, prematuritas, PJB\nGejala Klinis\n• Demam (tidak terlalu tinggi)\n• Rhinorrhea, nasal discharge\n• Batuk kering dan mengi→khas\n3B\n\nBronkiolitis\n669\nPemeriksaan Fisik\n• Takipnea\n• Wheezing (+)\n• Retraksi dinding dada\n• Fine inspiratory crackles pada seluruh lapang paru\nPemeriksaan Penunjang\n• Saturasi oksigen : ≤ 92% → ruang intensif\n• Foto thorax : hiperaerasi, air trapping\nTatalaksana\nSuportif : oksigen, antipiretik, nebulisasi SABA\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. demam (-), allergen (+), mengi, batuk kering",
+        "B": "BENAR. Bronkiolitis merupakan jawaban yang paling tepat.",
+        "C": "SALAH. batuk, napas cepat, demam, leukositosis (+), foto toraks infiltrat pada paru",
+        "D": "SALAH. batuk, demam, bb tidak naik > 2 minggu, TCM (+), tuberculin (+), riwayat kontak pasien TB",
+        "E": "SALAH. sesak napas, stridor (+), kelainan anatomi laring sejak kongenital, dapat mengalami resolusi 670"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 5 hari dibawa ibunya ke poliklinik rumah sakit dengan keluhan bayi tampak rewel dan belum buang air besar sejak lahir. Riwayat bersalin di dukun sebelumnya. Ibu memperhatikan perut anak tampak membesar. Pemeriksaan tanda vital HR 130x/menit, RR 34x/menit, suhu afebris. Pemeriksaan fisik tampak perut cembung, peristaltik meningkat, auskultasi terdengar suara metalik. pemeriksaan RT lumen rectum yang sempit. Pemeriksaan barium enema tampak gambaran sawtooth appearance. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia ani letak tinggi",
+        "B": "Atresia ani letak rendah",
+        "C": "Ileus obstruksi",
+        "D": "Volvulus tipe sigmoid",
+        "E": "Megacolon kongenital"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Megacolon kongenital). Ringkasan klinis: PATOFISIOLOGI GEJALA DAN TANDA KLINIS Tidak terbentuknya ganglion parasimpatik intramural pada kolon distal, tidak terbentuk sel ganglionik pada plexus myentericus (Auerbach) dan plexus submucosal (Meissner). 80% 🡪 rectosigmoid (short segment) ;  Mekoneum keluar terlambat (>24 jam) ;  Muntah hijau / billous ;  Distensi abdomen ;  Bising usus meningkat ;  Sulit BAB sehingga harus dibantu pencahar HIRSCHSPRUNG DISEASE = “ MEGACOLON CONGENITAL “ 2 Sumber : Buku ajar ilmu bedah,ed. Hidayat S, de Jong.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atresia ani letak tinggi kurang tepat karena Invertogram jarak > 1,5 cm.",
+        "B": "SALAH. Atresia ani letak rendah kurang tepat karena Invertogram jarak < 1,5 cm.",
+        "C": "SALAH. Ileus obstruksi kurang tepat karena Abdomen 3 posis tampak air fluid level.",
+        "D": "SALAH. Volvulus tipe sigmoid kurang tepat karena Foto polos tampak gambaran coffee bean sign.",
+        "E": "BENAR. Megacolon kongenital merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. P usia 25 tahun G2P1A0, hamil 12 minggu datang ke IGD dengan keluhan perdarahan dari jalan lahir sejak 8 jam yang lalu. Keluhan disertai keram pada perut. Pada pemeriksaan tanda-tanda vital didapatkan TD 110/70 mmHg, HR 90 x/m, RR 22 x/m, suhu 36,7 C. Pada pemeriksaan inspekulo, didapatkan adanya bercak perdarahan dan OUE tertutup. Dari pemeriksaan USG didapatkan adanya kantung kehamilan berisi janin, DJJ (+) 149 x/menit. Apakah diagnosis yang paling mungkin pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mola hidatidosa",
+        "B": "Abortus imminens",
+        "C": "Abortus komplit",
+        "D": "Abortus insipiens",
+        "E": "Abortus inkomplit Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis yang paling tepat adalah abortus imminens karena pasien mengalami perdarahan pervaginam dan kram perut pada usia kehamilan 12 minggu dengan kondisi ostium uteri eksternum masih tertutup serta janin tetap hidup pada pemeriksaan USG (DJJ 149 x/menit). Kondisi ini merupakan ancaman keguguran di mana hasil konsepsi masih utuh di dalam kavum uteri dan kehamilan masih berpotensi dipertahankan. Tatalaksana meliputi tirah baring relatif, menghindari hubungan seksual dan aktivitas berat sementara waktu, pemantauan tanda vital serta perdarahan, dan pemberian suplementasi progesteron bila diindikasikan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mola hidatidosa memberikan gambaran USG khas berupa badai salju (snowstorm appearance) atau vesikel multipel tanpa janin hidup, serta ukuran uterus lebih besar dari usia kehamilan.",
+        "B": "BENAR. Abortus imminens ditandai perdarahan pervaginam pada usia kehamilan <20 minggu dengan ostium uteri eksternum masih tertutup serta hasil USG menunjukkan kantung kehamilan berisi janin hidup (DJJ positif).",
+        "C": "SALAH. Abortus komplit ditandai riwayat keluarnya seluruh hasil konsepsi dan pada pemeriksaan USG tampak rongga uterus sudah kosong tanpa kantung kehamilan.",
+        "D": "SALAH. Abortus insipiens ditandai adanya perdarahan dan kram perut dengan ostium uteri eksternum yang sudah terbuka sebagai tanda keguguran tidak terelakkan.",
+        "E": "SALAH. Abortus inkomplit ditandai ostium uteri eksternum terbuka disertai keluarnya sebagian jaringan hasil konsepsi dan masih adanya sisa jaringan pada kavum uteri."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang ibu hamil melahirkan bayinya pada usia kehamilan 32 minggu secara SC di RS. Saat lahir, bayi tidak langsung menangis. Dilakukan resusitasi neonatus hingga bayi bernafas spontan dan HR 110x/menit. Beberapa jam setelahnya, bayi tampak sesak dengan RR 64x/menit, terdapat retraksi dinding dada, dan sianosis. Apakah kemungkinan diagnosis pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meconium aspiration syndrome",
+        "B": "Hyaline membrane disease",
+        "C": "Pneumonia neonatal",
+        "D": "Transient tachypnea of the newborn",
+        "E": "Displasia bronkopulmoner"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Meconium aspiration syndrome). Ringkasan klinis: Gangguan distres pernafasan yg sering ditemui pada bayi prematur, diakibatkan karena imaturitas struktur paru dan insufisiensi produksi surfaktan. Surfaktan biasanya didapatkan pada paru yang matur, sedangkan pada bayi prematur dimana sel pneumosit tipe II yang menghasilkan surfaktan kurang matur, produksi surfaktan juga berkurang. Defisiensi surfaktan ini akan mengakibatkan alveolus kolap dan daya berkembang paru kurang sehingga bayi akan mengalami sesak nafas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Meconium aspiration syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Hyaline membrane disease kurang tepat karena Ketebalan lesi pada CT Scan >15 mm Indikasi tindakan operatif.",
+        "C": "SALAH. Pneumonia neonatal kurang tepat karena Midline shift >5 mm Indikasi tindakan operatif.",
+        "D": "SALAH. Transient tachypnea of the newborn kurang tepat karena Volume passa EDH > 25 cc Indikasi tindakan operatif.",
+        "E": "SALAH. Displasia bronkopulmoner kurang tepat karena EDH yang bersifat akut Indikasi tindakan operatif."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang ibu hamil melahirkan bayinya pada usia kehamilan 31 minggu secara SC di RS. Saat lahir, bayi tidak langsung menangis. Dilakukan resusitasi neonatus hingga bayi bernafas spontan dan HR 120x/menit. Beberapa jam setelahnya, bayi tampak sesak dengan RR 68x/menit, terdapat retraksi dinding dada, dan sianosis. Apakah kemungkinan diagnosis pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Displasia bronkopulmoner",
+        "B": "Transient tachypnea of the newborn",
+        "C": "Pneumonia neonatal",
+        "D": "Meconium aspiration syndrome",
+        "E": "Hyalin membrane disease"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Hyalin membrane disease). Ringkasan klinis: Gangguan distres pernafasan yg sering ditemui pada bayi prematur, diakibatkan karena imaturitas struktur paru dan insufisiensi produksi surfaktan. Surfaktan biasanya didapatkan pada paru yang matur, sedangkan pada bayi prematur dimana sel pneumosit tipe II yang menghasilkan surfaktan kurang matur, produksi surfaktan juga berkurang. Defisiensi surfaktan ini akan mengakibatkan alveolus kolap dan daya berkembang paru kurang sehingga bayi akan mengalami sesak nafas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Displasia bronkopulmoner kurang tepat karena Umumnya terdapat faktor risikosuplementasi oksigen jangka Panjang.",
+        "B": "SALAH. Transient tachypnea of the newborn kurang tepat karena Pada bayi prematur, curigai HMD terlebih dahulu.",
+        "C": "SALAH. Pneumonia neonatal kurang tepat karena Faktor risiko ibu demam menjelangmelahirkan, KPD, bayi demam.",
+        "D": "SALAH. Meconium aspiration syndrome kurang tepat karena Pada bayi post term.",
+        "E": "BENAR. Hyalin membrane disease merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak perempuan 8 tahun dibawa oleh ibunya karena sering mengeluhkan nyeri saat buang air kecil, akibatnya pasien sering menahan buang air kecil. Riwayat demam sejak 2 hari ini. Keadaan umum pasien baik, TD 110/70 mmHg, nadi 100 kali/menit, RR 20 kali/menit, suhu 37.5 C. Dari pemeriksaan fisik dijumpai nyeri tekan daerah suprapubis (+). Pemeriksaan laboratorium urin didapatkan leukosit 10-15/lpb dan eritrosit 1-2 lpb. Pemeriksaan penunjang yang menjadi baku emas untuk mendiagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Urinalisa",
+        "B": "Darah rutin",
+        "C": "BNO-IVP",
+        "D": "USG ginjal dan saluran kemih",
+        "E": "Kultur urin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kultur urin). Ringkasan klinis: Gejala bervariasi dan tidak khas (asimptomatis s/d gejala sepsis berat) Neonatus s/d 2 bulan : demam, apatis, muntah, mencret, anoreksia, sianosis (gejala sepsis) Bayi : demam, anoreksia, BB sukar naik ANAK : ;  Pyelonefritis (ISK Atas) : demam, nyeri pinggang, BAK bau menyengat, nyeri ketok costovertebra (+) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Urinalisa kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Darah rutin kurang tepat karena Tidak tepat NAFA0568.",
+        "C": "SALAH. BNO-IVP kurang tepat karena Tidak tepat.",
+        "D": "SALAH. USG ginjal dan saluran kemih kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Kultur urin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "No. 18 Ny. B, 30 tahun, G3P2A0, UK 38 minggu dibawa ke IGD dengan keluhan nyeri perut hebat dan keluar darah segar dari kemaluan sejak 2 jam yang lalu di klinik bidan. Pasien mengatakan sudah merasakan perutnya kencang seperti mau melahirkan 3 hari lalu. Sejak 2 jam lalu pasien dipimpin persalinan oleh bidan setempat dan sudah diberikan oksitosin 5x. Pada 2 kehamilan sebelumnya pasien melahirkan dengan SC karena bayi letak lintang. Pemeriksaan TTV TD 100/75, HR 122, RR 24, T 37C, SpO2 98. Pemeriksaan leopold teraba bagian kecil-kecil, Bandl ring (+), DJJ (-). Diagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruptur serviks",
+        "B": "Ruptur uteri",
+        "C": "Solusio plasenta",
+        "D": "Abruptio plasenta",
+        "E": "Ruptur vasa previa"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien memiliki faktor risiko tinggi berupa riwayat seksio sesarea dua kali yang mendapatkan stimulasi oksitosin berulang selama persalinan. Munculnya nyeri perut hebat mendadak, takikardia ibu, lingkaran retraksi patologis (Bandl ring), hilangnya denyut jantung janin, serta terabanya bagian kecil janin langsung di bawah dinding abdomen menandakan robekan dinding uterus. Kondisi ini merupakan kegawatdaruratan obstetri berupa ruptur uteri yang memerlukan laparotomi segera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ruptur serviks menyebabkan perdarahan pascapersalinan setelah bayi lahir, sedangkan pada kasus ini janin belum dilahirkan.",
+        "B": "BENAR. Riwayat seksio sesarea dua kali disertai pemberian oksitosin berulang, nyeri perut hebat, cincin Bandl, bagian kecil janin mudah teraba di abdomen, dan hilangnya DJJ merupakan tanda khas ruptur uteri.",
+        "C": "SALAH. Solusio plasenta umumnya ditandai perdarahan berwarna merah gelap, uterus tegang seperti papan, dan tidak memunculkan bagian janin di bawah dinding perut.",
+        "D": "SALAH. Abruptio plasenta merupakan istilah lain dari solusio plasenta yang biasanya menimbulkan perdarahan gelap dan hipertonus uterus, bukan robekan dinding rahim dengan bagian janin bebas teraba.",
+        "E": "SALAH. Ruptur vasa previa menimbulkan perdarahan segera setelah ketuban pecah akibat robeknya pembuluh darah janin di selaput ketuban tanpa temuan cincin Bandl atau riwayat parut uterus."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 1 bulan dirujuk dari RS daerah karena distress napas yang tidak kunjung membaik. Riwayat persalinan bayi prematur 34 minggu, berat badan lahir 1000 g, tidak langsung menangis. Bayi didiagnosis dengan hyaline membrane disease dan hingga sekarang membutuhkan CPAP untuk bernapas. Tanpa suplementasi oksigen, bayi tampak sesak, terdapat retraksi dada, dan saturasi menurun. Pemeriksaan CT scan menunjukkan pola mosaic lung. Apakah kemungkinan diagnosis pada pasien sekarang?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Respiratory distress syndrome",
+        "B": "Surfactant deficiency",
+        "C": "Meconium aspiration syndrome",
+        "D": "Transient tachypneu of the newborn",
+        "E": "Displasia bronkopulmonar"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Displasia bronkopulmonar). Ringkasan klinis: Penyakit paru kronis pada neonatus preterm yang disebabkan karena penggunaan ventilasi/ suplementasi oksigen jangka panjang karena adanya gangguan pernafasan (RDS, HMD, MAS). Menyebabkan ketergantungan terhadap oksigen yang persisten hingga 28 hari pertama kehidupan Kombinasi hipoksia dan oxygen toxicity Sumber: Marcdante et al. 2014. Nelson Ilmu Kesehatan Anak Esensial. DISPLASIA BRONKOPULMONER 1 Sumber: Marcdante et al. 2014. Nelson Ilmu Kesehatan Anak Esensial. FAKTOR RESIKO ;  Prematur ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Respiratory distress syndrome kurang tepat karena Nama lain hyaline membrane disease.",
+        "B": "SALAH. Surfactant deficiency kurang tepat karena Etiologi dari hyaline membrane disease.",
+        "C": "SALAH. Meconium aspiration syndrome kurang tepat karena Faktor risiko lahir dari ibu post matur, ketubankehijauan.",
+        "D": "SALAH. Transient tachypneu of the newborn kurang tepat karena Gangguan pernapasan yang bersifatsementara (hilang dalam 24-72 jam).",
+        "E": "BENAR. Displasia bronkopulmonar merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 12 bulan dibawa ibunya ke RS karena kepala tampak besar dan belum bisa berjalan. Anak lahir secara pervaginam di bidan dengan BBL 2300 g dan PB 35 cm. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan antropometri didapat lingkar kepala >3 SD dan PB/U <-3 SD. Pemeriksaan fisik didapatkan hypoplasia wajah, ekstremitas proximal yang pendek, genu varum, dan jari-jari tangan seperti pada gambar. Apakah kemungkinan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Achondroplasia",
+        "B": "Thanatophoric dysplasia",
+        "C": "Kretinisme",
+        "D": "Sindrom Down",
+        "E": "Rickets"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Achondroplasia). Ringkasan klinis: K L A S I F I K A S I ACHONDROPLASIA 1 Sumber : Nelson’s Textbook of Pediatrics 21st Edition. 2020; https://www.ncbi.nlm.nih.gov/books/NBK559263/ DEFINISI Penyakit yang termasuk dalam kelompok chondroplasia: 1) Thanatophoric dysplasia → letal tersering 2) Achondroplasia → non-letal tersering 3) Hypochondroplasia ETIOLOGI Mutasi gen FGFR 3 pada kromosom 4 (reseptor transmembran) POLA HEREDITAS Autosomal dominan, 80% terjadi secara sporadic FAKTOR RISIKO Usia paternal tua K L A S I F I K A S I ACHONDROPLASIA 1 Sumber.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Achondroplasia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Thanatophoric dysplasia kurang tepat karena Umumnya letal saat perinatal. Tanda khas: cloverleaf skull (kleeblattschadel).",
+        "C": "SALAH. Kretinisme kurang tepat karena Terdapat hipotiroidisme yang berat.",
+        "D": "SALAH. Sindrom Down kurang tepat karena Manifestasi klinis bukan sindroma down.",
+        "E": "SALAH. Rickets kurang tepat karena Manifestasi klinis bukan akibat defisiensivitamin D."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 1,5 tahun datang dibawa ibunya ke poli anak karena tampak lebih pendek dari anak seusianya. Dari pemeriksaan tanda vital bayi dalam batas normal, namun pada pemeriksaan antropometri bayi tergolong pendek dan kurus untuk usianya. Dari pemeriksaan fisik didapatkan penonjolan pada sendi pergelangan tangan dan kaki, dan tungkai yang membengkok. Dari pemeriksaan X-Ray tampak gambaran Classic Rachitis Changes Apakah etiologi dari kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kekurangan energi protein",
+        "B": "Meningkatnya paparan sinar UV",
+        "C": "Defisiensi vitamin D",
+        "D": "Hiperfosfatemia",
+        "E": "Fraktur"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Defisiensi vitamin D). Ringkasan klinis: Gangguan mineralisasi matriks tulang osteoid Tulang mudah bengkok dan menyebabkan deformitas Etiologi: ;  Defisiensi vitamin D: kurang paparan sinar matahari, diet inadekuat ;  Hipofosfatemia ;  Penyakit ginjal kronik ;  Renal tubular asidosis Sumber : Nelson pediatric 21st ed, 2020 RICKETS (RAKHITIS) 1 RICKETS Pada tulang rawan di lempeng epifisis (sebelum fusi) Hanya ada pada anak OSTEOMALASIA Pada osteoid Dapat terjadi pada anak dan dewasa Sumber : Nelson pediatric 21st ed, 2020 RICKETS (RAKHITIS) Rickets vs.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kekurangan energi protein kurang tepat karena Kurang tepat, diagnosis mengarah kerickets.",
+        "B": "SALAH. Meningkatnya paparan sinar UV kurang tepat karena Kurang tepat, rickets justru akibatkekurangan paparan sinar matahari.",
+        "C": "BENAR. Defisiensi vitamin D merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Hiperfosfatemia kurang tepat karena Kurang tepat, rickets justru karenahipofosfatemia.",
+        "E": "SALAH. Fraktur kurang tepat karena Kurang tepat, tidak ada riwayat fraktur."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 27 tahun G1P0A0 usia kehamilan 12 minggu datang ke IGD dengan keluhan keluar darah sedikit dari jalan lahir sejak 2 hari yang lalu. Pasien tidak mengeluhkan nyeri perut ataupun jaringan yang keluar dari vagina. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 92 x/menit, RR 22 x/menit, T 36,9°C, DJJ (-). Tinggi fundus uteri teraba lebih kecil dibandingkan usia kehamilan berdasarkan HPHT. Pada pemeriksaan dalam portio tertutup. Apakah diagnosis yang paling sesuai pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Missed abortion",
+        "B": "Abortus insipiens",
+        "C": "Abortus inkomplet",
+        "D": "Abortus imminens",
+        "E": "Abortus komplit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Missed abortion). Ringkasan klinis: K L A S I F I K A S I NIAT BERANGKAT DI JALAN SAMPAI ABORTUS ABORTUS 4 TERAPI IMMINENS Penanganan Rawat Inap ;  Pertahankan kehamilan. ;  Progesteron pada populasi khusus. ;  Jangan melakukan aktivitas fisik berlebihan atau hubungan seksual. ;  Jika perdarahan berhenti, pantau kondisi ibu selanjutnya pada pemeriksaan antenatal → kadar Hb dan USG panggul serial setiap 4 minggu. Penilaian ulang bila perdarahan terjadi lagi. ;  Jika perdarahan tidak berhenti, nilai kondisi janin dengan USG.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Missed abortion merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Abortus insipiens kurang tepat karena Perdarahan disertai pembukaan serviks.",
+        "C": "SALAH. Abortus inkomplet kurang tepat karena Sebagian hasil konsepsi telah keluar, serviks umumnya terbuka.",
+        "D": "SALAH. Abortus imminens kurang tepat karena Perdarahan pada kehamilan dengan janin masih hidup dan serviks masih tertutup.",
+        "E": "SALAH. Abortus komplit kurang tepat karena Seluruh hasil konsepsi telah keluar dan ukuran uterus mengecil.."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang anak laki – laki berusia 9 tahun dibawa orang tuanya dengan keluhan utama sering berdebar dan nyeri dada. Keluhan juga datang disertai dengan keringat dingin. Ibu pasien mengaku bahwa Riwayat pasien lahir cukup bulan dan tidak ditemukan permasalahan selama kehamilan ataupun kelahiran. Pemeriksaan fisik menunjukkan TD 90/60 mmHg, HR 230x/menit, RR 30x/menit, S 36,5 derajat. Hasil laboratorium dalam batas normal. Pemeriksaan EKG menunjukkan gambaran di bawah ini. Kemungkinan diagnosis pada pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atrial fibrilasi",
+        "B": "Prematur AV blok",
+        "C": "Atrial flutter",
+        "D": "Sindrom WPW",
+        "E": "Sinus takikardia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Sindrom WPW). Ringkasan klinis: DISRITMIA ATRIAL Premature Atrial Complex (PAC) SVT Atrial Flutter Atrial Fibrillation WPW syndrome terdiri dari PREMATURE ATRIAL COMPLEX (PAC) KARAKTERISTIK PAC : ;  Laju : biasanya 60-100x/menit, jika >100x/menit disebut takikardi atrial ;  Gel. P : ukuran, bentuk, arah bisa berubah dari beat to beat ;  Durasi QRS : 0,10s atau kurang, kecuali ada perlambatan konduksi intraventrikel Sumber : Dharma S. Cara Mudah Membaca EKG. Jakarta: Penerbit Buku Kedokteran EGC; 2017.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atrial fibrilasi kurang tepat karena Gangguan irama atrium yang ditunjukkan dengan gambaran EKG di mana tidak ditemukan gelombang P dan jarak R-R ireguler.",
+        "B": "SALAH. Prematur AV blok kurang tepat karena Av blok adalah gangguan irama di mana ditemukan hambatan pada irama listrik dari atrium ke ventrikel akibat gangguan anatomis atau fungsional.",
+        "C": "SALAH. Atrial flutter kurang tepat karena Gambaran EKG yang khas adalah ditemukannya gelombang P dengan jarak R-R regular dan gambaran khas sawtooth appearance.",
+        "D": "BENAR. Sindrom WPW merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Sinus takikardia kurang tepat karena Tidak tepat."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Sepasang suami istri datang dengan keluhan belum memiliki anak dengan Usia pernikahan sudah 10 tahun. Suami dan istri belum pernah periksa kesuburan sebelumnya. Istri sering mengalami nyeri menstruasi disertai perdarahan hebat setiap siklus. Dokter ingin mencari kelainan anatomis organ reproduksi istri. Pemeriksaan penunjang yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Analisis sperma",
+        "B": "Kadar FSH LH",
+        "C": "Kadar Progesteron hari 21",
+        "D": "Histerosalfingografi",
+        "E": "Kadar prolaktin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Histerosalfingografi). Ringkasan klinis: DEFINISI ETIOLOGI ;  Kegagalan dalam konsepsi, mempertahankan kehamilan, atau melahirkan bayi hidup bagi pasangan suami istri yang telah melakukan hubungan seksual secara regular tanpa konsepsi setelah: 1. Usia <35 tahun → durasi >12 bulan 2. Usia >35 tahun → durasi >6 bulan ;  Klasifikasi: 1. Infertilitas primer Tidak pernah hamil sebelumnya 2. Infertilitas sekunder Pernah hamil sebelumnya, namun tidak hamil lagi ;  40% faktor istri 1.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Analisis sperma kurang tepat karena Menilai volume semen, volume sperma, motilitas dan morfologi sperma.",
+        "B": "SALAH. Kadar FSH LH kurang tepat karena Menilai kelainan ovulasi pasien.",
+        "C": "SALAH. Kadar Progesteron hari 21 kurang tepat karena Kadar progesterone hari 21 Menilai kelainan ovulasi pasien pada sikus mens normal.",
+        "D": "BENAR. Histerosalfingografi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Kadar prolaktin kurang tepat karena Menilai kelainan ovulasi pasien pada hiperprolaktinemia."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang anak laki -laki berusia 3 bulan dibawa ke poli oleh orang tuanya karena sering sesak. Pasien juga malas menyusu dan berat badannya sulit naik. Pada pemeriksaan fisik didapatkan TD HR 120, RR 30, T 36.5. Auskultasi bunyi jantung terdengar fixed split S2. Apakah mekanisme yang mendasari kasus pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gagalnya penutupan septum pada atrium",
+        "B": "Anomali kongenital yang menyebabkan stenosis pulmoner dan defek septum ventrikel",
+        "C": "Gagalnya penutupan duktus arteriosus pasca lahir",
+        "D": "Gagalnya penutupan septum pada ventrikel",
+        "E": "Abnormalitas perkembangan arkus aorta keempat dan keenam"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bayi berusia 3 bulan dengan keluhan sesak napas, kesulitan menyusu, dan berat badan sulit naik menunjukkan adanya gagal jantung kongestif akibat pirau kiri-ke-kanan pada penyakit jantung bawaan asianotik, yang paling sering disebabkan oleh gagalnya penutupan septum ventrikel (VSD). Pirau darah dari ventrikel kiri bertekanan tinggi ke ventrikel kanan menyebabkan hiperperfusi paru serta peningkatan kerja napas. Tatalaksana awal berupa terapi suportif gagal jantung (diuretik dan vasodilator/ACE-inhibitor) serta optimalisasi nutrisi sebelum tindakan penutupan defek definitif (catatan: meskipun temuan fixed split S2 secara klasik lebih sering dijumpai pada ASD, manifestasi gagal jantung dini pada usia bayi mengarahkan kunci pada VSD).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gagalnya penutupan septum atrium (ASD) umumnya baru menimbulkan gejala klinis pada masa anak lebih besar atau dewasa muda dan jarang menyebabkan gagal jantung berat sejak usia 3 bulan.",
+        "B": "SALAH. Tetralogy of Fallot merupakan penyakit jantung bawaan sianotik yang ditandai serangan sianotik (tet spells) dan bising ejeksi sistolik stenosis pulmonal, bukan gagal jantung asianotik dini semata.",
+        "C": "SALAH. Gagalnya penutupan duktus arteriosus (PDA) secara khas menimbulkan bising kontinu (machinery murmur) di area infraklavikula kiri.",
+        "D": "BENAR. Gagalnya penutupan septum ventrikel (VSD) menimbulkan pirau kiri-ke-kanan yang meningkatkan aliran darah pulmonal dan beban volume jantung sehingga bayi usia 3 bulan mengalami sesak napas, malas menyusu, dan gagal tumbuh.",
+        "E": "SALAH. Abnormalitas perkembangan arkus aorta keempat dan keenam berkaitan dengan kelainan pembuluh darah besar seperti koarktasio aorta yang menimbulkan perbedaan tekanan darah ekstremitas atas dan bawah."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang perempuan berusia 20 tahun datang ke puskesmas dengan keluhan perdarahan melalui jalan lahir selama 2 minggu. Dari anamnesis didapatkan riwayat terlambat haid 10 minggu, plano test positif dan belum menikah. Riwayat ke dukun dengan maksud mengakhiri kehamilannya dengan cara dimasukkan ramuan ke dalam vagina. Pada pemeriksaan didapatkan tekanan da rah 90/70, denyut nadi 112 x/menit, suhu 39, vaginal toucher fluxus (+), dan cairan berbau (+) Apakah diagnosis kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Abortus septik",
+        "B": "Abortus iminens",
+        "C": "Abortus insipient",
+        "D": "Abortus habitualis",
+        "E": "Abortus komplit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien menunjukkan tanda kehamilan muda (terlambat haid 10 minggu, plano test positif) yang mengalami komplikasi infeksi berat akibat tindakan abortus provokatus kriminalis menggunakan benda atau ramuan pervaginam. Manifestasi demam 39°C, takikardia, tekanan darah menurun (90/70 mmHg), dan fluxus berbau merupakan tanda khas abortus septik yang berpotensi berkembang menjadi syok septik. Prinsip penatalaksanaan utama meliputi stabilisasi hemodinamik, pemberian antibiotik spektrum luas intravena segera, serta evakuasi sisa hasil konsepsi setelah kondisi pasien stabil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Riwayat terminasi kehamilan tidak aman dengan memasukkan ramuan ke vagina disertai demam tinggi (39°C), takikardia, hipotensi, dan cairan berbau pada jalan lahir sangat khas untuk abortus septik.",
+        "B": "SALAH. Abortus iminens hanya berupa ancaman keguguran dengan perdarahan ringan dan ostium uteri masih tertutup tanpa tanda infeksi sistemik.",
+        "C": "SALAH. Abortus insipiens ditandai perdarahan disertai pembukaan serviks dan kontraksi uterus tanpa riwayat infeksi berat maupun sekret purulen berbau.",
+        "D": "SALAH. Abortus habitualis merujuk pada kejadian keguguran spontan berulang minimal tiga kali berturut-turut, bukan kondisi sepsis akut.",
+        "E": "SALAH. Abortus komplit terjadi apabila seluruh hasil konsepsi telah keluar dengan ostium uteri menutup serta tanpa demam atau sekret berbau."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Sepasang suami istri datang dengan keluhan belum memiliki anak. Usia pernikahan sudah 4 tahun. Tidak ada kelainan pada pemeriksaan istri. Pada pemeriksaan analisis sperma suami didapatkan hasil: volume 4 cc, jumlah sperma 20 juta/cc, motilitas 30%, morfologi sempurna 6%. Diagnosis yang tepat pada suami adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Teratozoospermia",
+        "B": "Astenozoospermia",
+        "C": "Oligozoospermia",
+        "D": "Oligoastenoteratozoospermia",
+        "E": "Aspermia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Oligoastenoteratozoospermia). Ringkasan klinis: K L A S I F I K A S I DEFINISI ETIOLOGI ;  Kegagalan dalam konsepsi, mempertahankan kehamilan, atau melahirkan bayi hidup bagi pasangan suami istri yang telah melakukan hubungan seksual secara regular tanpa konsepsi setelah: 1. Usia <35 tahun → durasi >12 bulan 2. Usia >35 tahun → durasi >6 bulan ;  Klasifikasi: 1. Infertilitas primer Tidak pernah hamil sebelumnya 2. Infertilitas sekunder Pernah hamil sebelumnya, namun tidak hamil lagi ;  40% faktor istri 1.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Teratozoospermia kurang tepat karena Konservatif Tatalaksana scoliosis ringan, Cobb angle <20°.",
+        "B": "SALAH. Astenozoospermia kurang tepat karena Vitamin D Kurang tepat.",
+        "C": "SALAH. Oligozoospermia kurang tepat karena Brace Milwaukee Tatalaksana scoliosis sedang, Cobb angle 20-40°.",
+        "D": "BENAR. Oligoastenoteratozoospermia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Aspermia kurang tepat karena Brace Boston Tatalaksana scoliosis sedang, Cobb angle 20-40° NAFA0568."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Perempuan, 20 tahun, datang ke puskesmas dengan keluhan perdarahan melalui jalan lahir sejak 2 hari terakhir ini. Setelah digali, diketahui pasien sempat terlambat haid selama sekitar 3 bulan dan melakukan tes kehamilan yang dibeli di apotek dengan hasil positif. Karena belum menikah, pasien mendatangi dukun dengan maksud mengakhiri kehamilannya. Pasien mengaku dimasukkan ramuan ke dalam vagina. Pada pemeriksaan didapatkan TD 90/70, N 112, RR 18, T 39, VT fluxus (+), portio terbuka teraba jaringan, dan keluar cairan berbau. Diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Abortus spontan",
+        "B": "Abortus imminens",
+        "C": "Abortus septik 35",
+        "D": "Abortus Provocatus Medicinalis",
+        "E": "Abortus inkomplit"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami abortus provokatus kriminalis akibat masuknya benda atau ramuan asing ke vagina yang memicu infeksi asendens hingga menimbulkan abortus septik. Tanda klinis khas meliputi portio terbuka teraba jaringan disertai demam tinggi, hipotensi, takikardia, dan duh vagina berbau busuk. Tatalaksana utama mencakup stabilisasi hemodinamik, pemberian antibiotik spektrum luas intravena segera, profilaksis tetanus, dan evakuasi sisa konsepsi setelah kondisi stabil atau antibiotik tercapai kadar adekuat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Abortus spontan terjadi secara alami tanpa adanya tindakan induksi atau manipulasi dari luar.",
+        "B": "SALAH. Abortus imminens ditandai perdarahan ringan dengan ostium uteri masih tertutup dan tanpa tanda infeksi sistemik.",
+        "C": "BENAR. Abortus septik ditandai tanda abortus disertai infeksi sistemik berat berupa demam tinggi (39°C), takikardia, hipotensi, dan cairan berbau busuk pasca manipulasi instrumen atau ramuan oleh dukun.",
+        "D": "SALAH. Abortus provokatus medisinalis adalah pengakhiran kehamilan yang dilakukan secara legal berdasarkan indikasi medis oleh tenaga kesehatan berwenang.",
+        "E": "SALAH. Meskipun pada pemeriksaan teraba jaringan dan portio terbuka, kondisi ini telah mengalami komplikasi infeksi berat pasca tindakan aborsi tidak aman sehingga lebih tepat disebut abortus septik."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Perempuan, usia 38 tahun, P4A0, datang ke RS dengan keluhan keluar cairan yang berbau dari vagina. Pasien juga mengeluh kemaluan selalu basah. Pasien baru saja melahirkan 1 bulan yang lalu dengan riwayat partus lama dengan BBL anak 4500 gram. Keluhan demam maupun nyeri perut disangkal. Pemeriksaan tanda vital TD 120/80, RR 16, N 70, T 36. Pemeriksaan metilen blue didapatkan hasil positif. Diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Endometritis",
+        "B": "Subinvolusio",
+        "C": "Fistula vesikovagina",
+        "D": "Fistula rektovagina",
+        "E": "Fistula ani 63"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Persalinan lama dengan janin makrosomia (4500 gram) dapat menyebabkan penekanan berkepanjangan antara kepala janin dan tulang panggul sehingga memicu iskemia dan nekrosis dinding antara vesika urinaria dan vagina. Kondisi ini membentuk fistula vesikovagina yang bermanifestasi sebagai keluarnya urin terus-menerus melalui vagina tanpa nyeri maupun demam, dan dikonfirmasi dengan keluarnya pewarna metilen blue dari vagina setelah dimasukkan ke kandung kemih. Tatalaksana definitif umumnya berupa perbaikan operatif (fistulorafi) setelah proses inflamasi jaringan mereda atau pemasangan kateter sementara pada fistula kecil yang baru terbentuk.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Endometritis pascapersalinan umumnya disertai demam, nyeri tekan uterus, dan lokia berbau tanpa keluarnya urin secara kontinu maupun hasil tes metilen blue positif.",
+        "B": "SALAH. Subinvolusio uteri ditandai kegagalan pengecilan ukuran uterus setelah melahirkan yang menyebabkan perdarahan nifas berkepanjangan, bukan keluarnya cairan urin dari vagina.",
+        "C": "BENAR. Fistula vesikovagina terjadi akibat nekrosis tekanan jaringan antara kandung kemih dan vagina pasca partus lama dengan bayi besar, ditandai kemaluan selalu basah dan uji metilen blue positif.",
+        "D": "SALAH. Fistula rektovagina menimbulkan keluhan keluarnya feses atau flatus melalui vagina, bukan rembesan urin pada uji metilen blue intravesika.",
+        "E": "SALAH. Fistula ani merupakan saluran abnormal antara kanalis ani dengan kulit perianal sehingga tidak menyebabkan keluarnya cairan urin lewat vagina."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 9 tahun datang bersama ibunya ke poli THT dengan keluhan pilek yang berulang sejak bayi. Keluhan disertai hidung tersumbat dan sulit bernafas sehingga pasien suka membuka mulutnya. Ibu juga mengeluhkan anaknya suka mendengkur saat tidur. Pemeriksaan fisik HR 84 x/menit, RR 20 x/menit, T 36,7˚C. kesan facies adenoid. Pemeriksaan hidung didapatkan secret mukopurulen pada cavum nasi. Pemeriksaan tenggorokan uvula di tengah, mukosa faring hiperemis (-), tonsil T1/T1 hiperemis (-), kripte tidak melebar, detritus (-). Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipertrofi Adenoid dengan Rhinitis",
+        "B": "Hipertrofi Tonsil dengan Rhinitis",
+        "C": "Rhinitis kronik",
+        "D": "Tonsilitis dengan Rhinitis",
+        "E": "Rhinosinusitis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Hipertrofi Adenoid dengan Rhinitis). Ringkasan klinis: HIPERTROFI ADENOID 2 Definisi ;  Adenoid merupakan massa yang terdiri dari jaringan limfoid pada dinding posterior nasofaring di atas batas palatum molle dan termasuk dalam cincin Waldeyer. ;  Secara fisiologik pada anak-anak, adenoid dan tonsil mengalami hipertrofi. Adenoid ini membesar pada anak usia 3 tahun dan kemudian mengecil dan menghilang sama sekali pada usia 14 tahun. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hipertrofi Adenoid dengan Rhinitis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Hipertrofi Tonsil dengan Rhinitis kurang tepat karena Adanya pembesaran tonsil (>T1/T1).",
+        "C": "SALAH. Rhinitis kronik kurang tepat karena Rhinitis lebih dari 2 minggu.",
+        "D": "SALAH. Tonsilitis dengan Rhinitis kurang tepat karena Tonsil hiperemis, membesar, terdapat detritus.",
+        "E": "SALAH. Rhinosinusitis kurang tepat karena Hidung tersumbat, nyeri wajah, secret purulent, sakitkepala, hyposmia/anosmia UCIT8483."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "No. 97 Seorang wanita 25 tahun datang ke IGD dengan keluhan keluar darah merah segar dari jalan lahir sejak 6 jam yang lalu. Pasien mengaku tidak menstruasi selama ±9 minggu. Nyeri perut ringan (+), tetapi tidak ada gumpalan atau jaringan yang keluar. Pada pemeriksaan ginekologi, ostium uteri eksternum tertutup, tidak tampak jaringan atau darah aktif. Hasil USG menunjukan kantung gestasi intrauterin dengan CRL sesuai 9 minggu dan denyut jantung janin (+). Tidak ditemukan hematoma retroplasenta. Diagnosis yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kehamilan normal trimester pertama",
+        "B": "Abortus spontan",
+        "C": "Abortus insipiens",
+        "D": "Abortus iminens",
+        "E": "Kehamilan ektopik tuba non-ruptur"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami perdarahan pervaginam pada usia kehamilan 9 minggu dengan nyeri ringan, ostium uteri eksternum tertutup, dan janin intrauterin masih hidup (DJJ positif), yang sesuai dengan abortus iminens. Kondisi ini merupakan ancaman keguguran akibat terlepasnya sebagian kecil desidua tanpa dilatasi serviks sehingga kehamilan masih berpeluang dipertahankan. Tatalaksana utama meliputi tirah baring relatif, menghindari hubungan seksual sementara, serta pemantauan perdarahan dan viabilitas janin berkala.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kehamilan normal trimester pertama tidak disertai perdarahan pervaginam aktif meskipun terdapat perubahan fisiologis serviks.",
+        "B": "SALAH. Abortus spontan umumnya merujuk pada keguguran yang telah disertai pengeluaran hasil konsepsi atau janin yang tidak lagi viabel.",
+        "C": "SALAH. Abortus insipiens ditandai oleh pembukaan ostium uteri eksternum dengan ketuban yang menonjol atau pecah, sedangkan pada pasien ini OUE masih tertutup.",
+        "D": "BENAR. Abortus iminens ditandai perdarahan pervaginam pada usia kehamilan kurang dari 20 minggu dengan OUE tertutup serta janin intrauterin yang masih hidup dan berkontraksi jantung positif.",
+        "E": "SALAH. Kehamilan ektopik tuba disingkirkan oleh temuan USG yang memperlihatkan kantung gestasi berada di dalam kavum uteri."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang anak perempuan berusia 1 tahun dibawa ibunya ke puskesmas dengan keluhan pada bibir anaknya tampak kelainan. Menurut ibunya kelainan tersebut tampak sejak lahir. Riwayat persalinan G1P0A0, cukup bulan, Riwayat ANC 2x di bidan dan tidak pernah melakukan pemeriksaan USG. Anak sering tersedak saat minum susu. Tanda vital dalam batas normal. Pada pemeriksaan didapatkan gambar sebagai berikut Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Labioschisis unilareral",
+        "B": "Labioschisis unilateral complete",
+        "C": "Labioschisis bilateral incomplete",
+        "D": "Labioschisis bilateral complete",
+        "E": "Labioschisis unilateral incomplete"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Labioschisis (bibir sumbing) merupakan kelainan kongenital akibat kegagalan penyatuan prosesus nasalis medialis dan prosesus maksilaris selama trimester pertama kehamilan. Apabila celah hanya terjadi pada satu sisi bibir dan tidak mencapai dasar lubang hidung (nasal sill), kelainan tersebut diklasifikasikan sebagai labioschisis unilateral incomplete, yang sering mengganggu proses mengisap sehingga anak rentan tersedak. Tata laksana definitif dilakukan melalui pembedahan labioplasti yang umumnya berpedoman pada \"Rule of Tens\" (usia ≥10 minggu, berat badan ≥10 pon/4,5 kg, dan kadar Hb ≥10 g/dL).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penyebutan labioschisis unilateral saja kurang lengkap secara klinis karena tidak merinci derajat keparahan celah apakah komplit atau inkomplit.",
+        "B": "SALAH. Pada labioschisis unilateral complete, celah pada satu sisi bibir memanjang secara penuh hingga menembus dasar atau lantai lubang hidung.",
+        "C": "SALAH. Labioschisis bilateral incomplete melibatkan celah pada kedua sisi bibir (kiri dan kanan), bukan hanya satu sisi saja.",
+        "D": "SALAH. Labioschisis bilateral complete mengenai kedua sisi bibir sekaligus dan menembus penuh hingga kedua dasar lubang hidung.",
+        "E": "BENAR. Labioschisis unilateral incomplete ditandai oleh adanya celah bawaan pada satu sisi bibir atas yang tidak meluas penuh hingga mencapai dasar lubang hidung."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Sepasang suami istri datang dengan keluhan belum memiliki anak dengan Usia pernikahan sudah 8 tahun. Pemeriksaan istri terdahulu menunjukan hasil normal. Pada pemeriksaan analisis sperma suami didapatkan hasil: volume 4 cc, jumlah sperma 10 sel/cc, motilitas 20%, morfologi sempurna 3%. Diagnosis yang tepat pada suami adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oligoastenoteratozoospermia",
+        "B": "Astenozoospermia",
+        "C": "Oligozoospermia",
+        "D": "Teratozoospermia",
+        "E": "Aspermia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Oligoastenoteratozoospermia). Ringkasan klinis: DEFINISI ETIOLOGI ;  Kegagalan dalam konsepsi, mempertahankan kehamilan, atau melahirkan bayi hidup bagi pasangan suami istri yang telah melakukan hubungan seksual secara regular tanpa konsepsi setelah: 1. Usia <35 tahun → durasi >12 bulan 2. Usia >35 tahun → durasi >6 bulan ;  Klasifikasi: 1. Infertilitas primer Tidak pernah hamil sebelumnya 2. Infertilitas sekunder Pernah hamil sebelumnya, namun tidak hamil lagi ;  40% faktor istri 1.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Oligoastenoteratozoospermia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Astenozoospermia kurang tepat karena Morfologi sperma <40%.",
+        "C": "SALAH. Oligozoospermia kurang tepat karena Jumlah sperma <15 juta/ml.",
+        "D": "SALAH. Teratozoospermia kurang tepat karena Morfologi sperma <4%.",
+        "E": "SALAH. Aspermia kurang tepat karena 0 sperma + 0 plasma semen."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "30 Seorang wanita usia 30 tahun, G4P3A0 UK 39 minggu, dibawa ke IGD rumah sakit karena mengeluarkan lendir darah yang diikuti dengan keluhan mulas yang makin sering sejak 1 jam yang lalu. Pasien mengaku memiliki riwayam DM gestasional pada kehamilan ini. Tanda- tanda vital TD 120/80 mmHg, nadi 106 kali/menit. Pada pemeriksaan dalam didapatkan pembukaan lengkap, kepala di hodge IV, ketuban negatif. Saat dipimpin persalinan, bidan mengatakan, bahwa kepala bayi sudah keluar, namun bahu belum dapat dilahirkan. Apakah diagnosis paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Solusio plasenta",
+        "B": "Placental abruption",
+        "C": "Ruptur uteri",
+        "D": "Plasenta previa",
+        "E": "Distosia bahu"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien dengan riwayat diabetes melitus gestasional berisiko tinggi melahirkan bayi makrosomia, yang pada saat kala II persalinan mengalami kondisi kepala sudah lahir tetapi bahu tidak dapat dilahirkan. Ketidakmampuan bahu anterior melewati batas bawah simfisis pubis ini merupakan gambaran klasik distosia bahu. Tatalaksana segera menggunakan manuver obstetri seperti manuver McRoberts, penekanan suprapubik, hingga manuver rotasi internal untuk membebaskan bahu tanpa mencederai pleksus brakialis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Solusio plasenta ditandai oleh perdarahan pervaginam yang disertai nyeri perut hebat terus-menerus dan uterus tegang sebelum janin lahir.",
+        "B": "SALAH. Placental abruption merupakan sinonim dari solusio plasenta yang gejalanya tidak sesuai dengan kondisi kepala bayi yang sudah lahir namun bahu tertahan.",
+        "C": "SALAH. Ruptur uteri ditandai oleh nyeri perut mendadak sangat hebat, syok hipovolemik, hilangnya his, dan bagian janin teraba di rongga abdomen.",
+        "D": "SALAH. Plasenta previa memberikan gejala perdarahan pervaginam merah segar tanpa nyeri pada kehamilan lanjut sebelum persalinan berlangsung.",
+        "E": "BENAR. Distosia bahu adalah kegawatdaruratan obstetri ketika kepala janin telah lahir tetapi bahu anterior gagal melewati simfisis pubis, dengan faktor risiko utama DM gestasional."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 18 bulan dirujuk dari posyandu ke puskesmas karena anak tampak lemah dan tidak mau menyusu. Anak juga mengalami penurunan nafsu makan. Sejak 2 bulan lalu anak dikatakan sering sakit. Pemeriksaan antropometri didapat PB/U antara 0 dan -2 SD, BB/U dan BB/PB antara -2 dan -3 SD. Pada pemeriksaan fisik anak tampak pucat dengan edema pitting pada kedua punggung kaki, rambut jagung (+), dan baggy pants. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Developmental delay",
+        "B": "Gizi kurang",
+        "C": "Gizi baik",
+        "D": "Stunted",
+        "E": "Gizi buruk"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Gizi buruk). Ringkasan klinis: KRITERIA DIAGNOSIS BB/TB < -3 SD atau <70% dari median (marasmus) BB/TB > -3 SD (kwashiorkor)atau BB/TB < -3 SD (marasmik-kwashiorkor) dengan edema pada kedua punggung kaki sampai seluruh tubuh LILA < 11,5 cm Sumber: Kemenkes. 2011. Buku Bagan Tatalaksana Anak Gizi Buruk. GIZI BURUK 4 GIZI BURUK 4 Sumber: Kemenkes. 2019. Pedoman Pencegahan dan Tatalaksana Gizi Buruk pada Balita. MARASMUS KWASHIORKOR MARASMIC - KWASHIORKOR MARASMUS ;  Wajah seperti orang tua (old man face) ;  Iga gambang/ prominen (piano sign) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Developmental delay kurang tepat karena Tidak ada data mengenai perkembangan pasien.",
+        "B": "SALAH. Gizi kurang kurang tepat karena Tidak tepat, pada anak terdapat edema pada keduapunggung kaki.",
+        "C": "SALAH. Gizi baik kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Stunted kurang tepat karena Stunted: PB/U antara -2 dan -3 Stunting: bagian dari stunted yang disebabkan kekurangan gizi kronik.",
+        "E": "BENAR. Gizi buruk merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 5 tahun datang diantar oleh ibunya ke IGD puskesmas dengan keluhan BAB cair sejak 2 hari yang lalu. BAB cair lebih dari 3 kali dalam sehari. Anak dikatakan rewel namun masih minum dengan lahap. Pada pemeriksaan tanda vital didapatkan KU tampak lemah, suhu 37.5 derajat C, RR : 25x/menit, N : 80x/m, SpO2 : 98%. Pemeriksaan fisik didapatkan cubitan kulit kembali lambat dan tampak kedua mata cowong. Apakah diagnosis yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diare akut dengan dehidrasi berat",
+        "B": "Diare akut dengan dehidrasi sedang berat",
+        "C": "Diare akut",
+        "D": "Diare akut dengan dehidrasi ringan sedang",
+        "E": "Diare akut tanpa dehidrasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Diare akut). Ringkasan klinis: BAB>= 3kali/haridengan konsistensicair Kandungan air pada feses > volume normal ;  Bayi :10g/kgbb/hari ;  Anak/remaja : 200g/hari Mekanisme : adanya gangguan absorbsi(osmotik) dan atau sekresi B R I S T O LS T O O LCHART Sumber : PPM IDAI,2011 Nelson pediatric 21sted, 2020 4ADIARE PADA ANAK NAFA0568 Bakteri Escherichia coli, Salmonella non typhoid, Vibrio cholera Virus Rotavirus, Enteric adenovirus Parasit Balantidium coli, Entamoeba hystolitica, Giardia lamblia, Strongyloides stercoralis, Trichuristrichiura Sumber.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diare akut dengan dehidrasi berat kurang tepat karena Kista berisi cairan denganjaringan fibrosa tebal Gambaran biopsi fibrokistik mammae.",
+        "B": "SALAH. Diare akut dengan dehidrasi sedang berat kurang tepat karena Leaf-like pattern Gambaran biopsi Phylloides Tumor.",
+        "C": "BENAR. Diare akut merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Diare akut dengan dehidrasi ringan sedang kurang tepat karena Sel-sel monomorfik terdispersimembentuk line-cord pattern Gambaran biopsi karsioma in lobular.",
+        "E": "SALAH. Diare akut tanpa dehidrasi kurang tepat karena Finger-like projection Gambaran biopsi papiloma NAFA0568."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi laki-laki usia kehamilan 41-42 minggu dilahirkan dari seorang ibu G2P1A0 secara section secara. Pada saat proses melahirkan didapatkan cairan ketuban yang keruh. Beberapa jam paska lahir dokter mendapatkan laporan bahwa bayi tersebut terlihat sesak napas. Pada pemeriksaan fisik didapatkan HR 150, RR 69, Suhu 36.9, saturasi oksigen dalam darah turun, retraksi intercostal +/+. Pada foto thorax didapatkan gambaran infiltrate kasar. Tatalaksana yang tepat sesuai etiologi untuk pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian surfaktan",
+        "B": "Continuous positive airway pressure",
+        "C": "Ventilasi tekanan positif",
+        "D": "Suction endotrakeal",
+        "E": "Oksigenasi nasal canul"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi lahir cukup/lewat bulan dengan riwayat ketuban keruh mekonium yang mengalami sesak napas beberapa jam pasca lahir, desaturasi, retraksi interkostal, dan infiltrat kasar pada foto toraks mengalami sindrom aspirasi mekonium (MAS). Aspirasi mekonium menyebabkan obstruksi jalan napas parsial maupun total, atelektasis, serta pneumonitis kimiawi dan inaktivasi surfaktan. Tatalaksana dukungan respirasi yang tepat pada bayi bernapas spontan dengan distres napas adalah pemberian CPAP disertai pemantauan oksigenasi ketat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian surfaktan merupakan terapi utama pada hyaline membrane disease (respiratory distress syndrome) akibat defisiensi surfaktan pada bayi prematur, meskipun dapat dipertimbangkan hanya pada sindrom aspirasi mekonium derajat berat.",
+        "B": "BENAR. Pada sindrom aspirasi mekonium dengan takipnea, retraksi, dan hipoksemia beberapa jam pasca lahir, pemberian CPAP menjadi dukungan napas non-invasif utama untuk mempertahankan volume paru, memperbaiki oksigenasi, dan mengatasi atelektasis akibat obstruksi maupun inaktivasi surfaktan oleh mekonium.",
+        "C": "SALAH. Ventilasi tekanan positif tidak menjadi pilihan awal pada bayi yang masih bernapas spontan karena tekanan positif berlebih meningkatkan risiko air leak atau pneumotoraks akibat mekanisme katup bola mekonium.",
+        "D": "SALAH. Pengisapan endotrakeal rutin tidak lagi direkomendasikan oleh pedoman resusitasi neonatus terkini dan tidak dapat mengatasi gangguan ventilasi-perfusi intrapulmoner pada bayi yang sudah beberapa jam pasca lahir.",
+        "E": "SALAH. Oksigenasi kanul nasal tidak memberikan tekanan jalan napas positif sehingga kurang adekuat pada bayi dengan retraksi interkostal dan desaturasi bermakna."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 7 bulan dibawa ibunya ke poliklinik rumah sakit dengan keluhan kelainan pada kedua kaki. Ibu memperhatikan keluhan ini sejak bayi lahir. Riwayat bersalin di rumah ditolong oleh bidan, tidak rutin ANC selama hamil. Bayi tampak tenang. Tanda vital dalam batas normal. Pemeriksaan fisik tampak fleksi pergelangan kaki, inversi dari tungkai, adduksi kaki depan dan rotasi media dari tibia seperti pada gambar. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Claw foot",
+        "B": "Drop foot",
+        "C": "Congenital talipes equinovarus",
+        "D": "Congenital talipes equinovalgus",
+        "E": "Displasia hip kongenital"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Congenital talipes equinovarus). Ringkasan klinis: CLUBFOOT / CTEV Sumber : Sanjay Meena dan Pankaj Sharma. 2014. Congenital Clubfoot. 2 DEFINISI ;  = Congenital talipes equino varus ;  Kelainan ditemukan di bagian anterior talus. Leher talus memendek. Bagian anterior talus berputar ke arah medial dan plantar, sehingga permukaan artikular tidak lagi menghadap ke depan. ;  Komponen: CAVE 1. Cavus High arch → lengkung kaki tinggi 2. Adductus kaki depan (mid & forefoot) adduksi 3. Varus kaki belakang (hindfoot) dalam keadaan varus 4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Claw foot kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Drop foot kurang tepat karena Akibat cedera N. Peroneus communis.",
+        "C": "BENAR. Congenital talipes equinovarus merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Congenital talipes equinovalgus kurang tepat karena Seharusnya varus.",
+        "E": "SALAH. Displasia hip kongenital kurang tepat karena Barlow-ortolani test (+)."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. D usia 28 tahun G1P0A0, hamil 10 minggu datang ke IGD dengan keluhan keluar darah dari jalan lahir disertai gumpalan sejak 8 jam SMRS. Keluhan disertai perut terasa mulas-mulas sejak 12 jam SMRS. Pada pemeriksaan tanda-tanda vital didapatkan TD 100/70 mmHg, HR 80 x/m, RR 20 x/m, suhu 36,8 C. Pada pemeriksaan inspekulo, tampak OUE terbuka, terdapat bercak darah dan gumpalan jaringan. Apa diagnosis yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Abortus imminens",
+        "B": "Abortus insipiens",
+        "C": "Abortus inkomplit",
+        "D": "Abortus komplit",
+        "E": "Missed abortion Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis yang tepat adalah abortus inkomplit karena pada kehamilan usia 10 minggu ditemukan perdarahan pervaginam disertai mulas, gumpalan jaringan, dan ostium uteri eksternum terbuka dengan sisa gumpalan jaringan pada pemeriksaan inspekulo. Kondisi ini terjadi ketika sebagian hasil konsepsi telah keluar dari kavum uteri sementara sebagian lainnya masih tertinggal sehingga menghalangi kontraksi uterus dan menimbulkan perdarahan berkelanjutan. Tatalaksana utama meliputi stabilisasi hemodinamik dan evakuasi sisa jaringan dengan aspirasi vakum manual atau kuretase serta pemberian uterotonika.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Abortus imminens ditandai perdarahan ringan tanpa ekspulsi jaringan dengan ostium uteri eksternum yang masih tertutup.",
+        "B": "SALAH. Abortus insipiens ditandai ostium uteri eksternum terbuka disertai nyeri perut, namun belum ada jaringan hasil konsepsi yang keluar.",
+        "C": "BENAR. Abortus inkomplit ditandai kehamilan di bawah 20 minggu dengan perdarahan disertai nyeri perut mulas, ostium uteri eksternum terbuka, dan masih terdapat sisa jaringan di ostium atau kavum uteri.",
+        "D": "SALAH. Abortus komplit terjadi apabila seluruh jaringan hasil konsepsi telah keluar sempurna sehingga ostium uteri kembali menutup dan perdarahan mereda.",
+        "E": "SALAH. Missed abortion ditandai kematian mudigah atau janin sebelum usia 20 minggu yang tetap tertahan di dalam uterus dengan ostium uteri tertutup."
+      },
+      "nomor": 60
+    }
+  ]
+}

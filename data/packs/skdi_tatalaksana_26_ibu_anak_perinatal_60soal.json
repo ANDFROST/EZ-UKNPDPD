@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-26-ibu-anak-perinatal",
+    "judul": "SKDI Tatalaksana Paket 26: Tatalaksana Obstetri, Ginekologi & Pediatri-Neonatologi (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Tatalaksana Obstetri, Ginekologi & Pediatri-Neonatologi) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Tumbuh Kembang & Pediatri Sosial",
+      "pertanyaan": "Seorang bayi laki-laki lahir melalui persalinan spontan pada usia gestasi 34 minggu dengan berat lahir 1.850 gram dalam kondisi bugar (skor Apgar 8/9). Ibu diketahui memiliki hasil skrining HBsAg positif saat menjelang persalinan dan belum sempat mendapat terapi antivirus selama kehamilan. Bagaimana tata laksana imunoprofilaksis hepatitis B yang paling tepat untuk bayi ini sesuai rekomendasi IDAI?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan HB-0 tanpa HBIg dalam 12 jam, ulangi pemeriksaan anti-HBs usia 6 bulan",
+        "B": "Tunda HB-0 hingga berat 2.000 gram, berikan HBIg tunggal dalam 12 jam lahir",
+        "C": "Berikan HB-0 dan HBIg dalam 12 jam, lanjutkan 2 dosis sesuai jadwal rutin",
+        "D": "Berikan HBIg saja saat lahir, mulai seri lengkap hepatitis B saat usia 2 bulan",
+        "E": "Berikan HB-0 dan HBIg dalam 12 jam, ulangi 3 dosis mulai usia 1 bulan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Menurut jadwal imunisasi IDAI dan rekomendasi AAP, bayi yang lahir dari ibu dengan status HBsAg positif harus segera mendapatkan vaksin hepatitis B (HB-0) dan imunoglobulin hepatitis B (HBIg) 0,5 mL dalam 12 jam pertama di lokasi anatomis yang berbeda. Pada bayi prematur atau berat lahir kurang dari 2.000 gram, respons pembentukan antibodi terhadap vaksin dosis lahir sering kali belum optimal. Oleh karena itu, dosis HB-0 tersebut tidak dihitung dalam rangkaian seri primer imunisasi hepatitis B. Seri 3 dosis vaksin hepatitis B tetap harus diberikan lengkap mulai usia kronologis 1 bulan (atau saat berat badan mencapai 2.000 gram), misalnya pada usia 1, 2, dan 6 bulan sehingga total menjadi 4 dosis, diikuti pemeriksaan serologi HBsAg dan anti-HBs pada usia 9–12 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bayi dari ibu HBsAg positif mutlak membutuhkan imunoprofilaksis pasif HBIg selain vaksin HB-0 dalam 12 jam pertama kelahiran untuk proteksi maksimal.",
+        "B": "SALAH. Menunda pemberian vaksin HB-0 pada bayi dari ibu HBsAg positif hingga berat mencapai 2.000 gram akan meningkatkan risiko transmisi vertikal hepatitis B secara bermakna.",
+        "C": "SALAH. Dosis HB-0 yang diberikan saat berat lahir <2.000 gram memiliki imunogenisitas suboptimal sehingga tidak boleh dihitung sebagai bagian dari 3 dosis seri primer.",
+        "D": "SALAH. Pemberian HBIg tunggal tanpa vaksinasi aktif HB-0 dalam 12 jam pertama hanya memberikan proteksi pasif sementara yang tidak memadai mencegah infeksi kronik.",
+        "E": "BENAR. Bayi berat lahir <2.000 gram dari ibu HBsAg positif wajib mendapat HB-0 dan HBIg dalam 12 jam pertama, lalu dosis awal tidak dihitung sehingga seri 3 dosis diulang mulai usia 1 bulan."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 27 tahun dirujuk ke RS dengan keluhan air ketuban rembes semenjak 30 jam yang lalu. Pasien datang ke dukun beranak sekitar 6 jam pasca air ketuban pecah. Setelah ditunggu, bayi pasien tidak kunjung lahir. Saat ini pasien hamil anak pertama dengan usia kehamilan 30 minggu, tidak ada riwayat keguguran sebelumnya. T erdapatair keruh dan berbau keluar dari jalan lahir. Pemeriksaan fisik TD 110/80 mmHg, HR 117 x/menit, RR 20 x/menit, T 38,6˚C, TFU 28 cm, DJJ (+) 190 x/menit. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "IV Metronidazole 750 mg/8 jam",
+        "B": "PO Metronidazole 2 gram single dose",
+        "C": "PO Eritromisin 250 mg/6 jam",
+        "D": "IV Ampisilin 2g/6 jam dan Gentamisin 5 mg/kgbb/24 jam",
+        "E": "IV Ampisilin 1g/8 jam dan Gentamisin 7,5 mg/kgbb/24 jam"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (IV Ampisilin 2g/6 jam dan Gentamisin 5 mg/kgbb/24 jam). Ringkasan klinis: K L A S I F I K A S I KORIOAMNIONITIS DEFINISI Infeksi pada korion dan amnion F AKTOR RISIKO ;  Persalinan prematur ;  Persalinan lama ;  Pemeriksaan dalam yang dilakukan berulang-ulang ;  Adanya bakteri patogen pada traktus genitalia ;  Ketuban pecah lama DIAGNOSIS DIAGNOSIS Ditemukan demam >38C dengan 2 atau lebih tanda berikut ini: ;  Leukositois >15.000 ;  DJJ >160x/menit ;  HR ibu >100x/menit ;  Nyeri tekan fundus saat berkontraksi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. IV Metronidazole 750 mg/8 jam kurang tepat karena Dosis tidak tepat, yang benar 500 mg/8 jam sampai 48 jam bebas demam pada terminasi kehamilankorioamnionitis dengan SC.",
+        "B": "SALAH. PO Metronidazole 2 gram single dose kurang tepat karena Tatalaksana bacterial vaginosis.",
+        "C": "SALAH. PO Eritromisin 250 mg/6 jam kurang tepat karena Terapi pencegahan infeksi pada KPD.",
+        "D": "BENAR. IV Ampisilin 2g/6 jam dan Gentamisin 5 mg/kgbb/24 jam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. IV Ampisilin 1g/8 jam dan Gentamisin 7,5 mg/kgbb/24 jam kurang tepat karena Dosis tidak tepat."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 30 tahun datang ke PKM diantar oleh bidan desa dengan hamil anak pertama. Pasien tidak memiliki Riwayat keguguran sebelumnya. Pasien berada pada usia kehamilan 39 minggu. Saat ini tidak ada keluhan. Belum pernah periksa kehamilan sebelumnya, dan belum pernah mendapatkan imunisasi kehamilan. Pasien ingin melahirkan di rumah karena takut dengan rumah sakit dan puskesmas. Apakah komplikasi yang dapat terjadi pada bayi terkait dengan status imunisasi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetanus neonatorum",
+        "B": "Jaundice neonatorum",
+        "C": "Hydrops fetalis",
+        "D": "Transient tachypnea of newborn",
+        "E": "Necrotizing enterocolitis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Tetanus neonatorum). Ringkasan klinis: K L A S I F I K A S I ANC dilakukan minimal sebanyak 6 kali (2-1-3) sesuai dengan trimesternya ;  Trimester 1 1. Dokter: kontak pertama, skrining adanya risiko atau komplikasi 2. Bidan ;  Trimester 2 3. Bidan ;  Trimester 3 4. Bidan 5. Dokter (UK 32-36 minggu): deteksi adanya faktori risiko persalinan dan perencanaan persalinan 6. Bidan Waktu pelaksanaan ANC Sumber: PEDOMAN PELAYANAN ANTENATAL TERPADU KEMENKES RI. 2020 ANTENATAL CARE (ANC) K L A S I F I K A S I 1. Timbang berat badan dan ukur tinggi badan 2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tetanus neonatorum merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Jaundice neonatorum kurang tepat karena Komplikasi inkomp. ABO dan/atau rhesus.",
+        "C": "SALAH. Hydrops fetalis kurang tepat karena Komplikasi inkompetensi rhesus pada kehamilan anakkedua dan setelahnya.",
+        "D": "SALAH. Transient tachypnea of newborn kurang tepat karena Komplikasi kelahiran SC.",
+        "E": "SALAH. Necrotizing enterocolitis kurang tepat karena Komplikasi prematuritas dan pengenalan sufor terlaludini."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi laki-laki berusia 9 bulan dibawa ibunya ke puskesmas dengan keluhan belum bisa merangkak dan hanya berguling. Riwayat persalinan bayi pada usia kehamilan 36 minggu, tidak langsung menangis. Skrining tumbuh kembang menggunakan KPSP didapatkan 5 jawaban “YA”. Dari pemeriksaan fisik didapatkan lingkar kepala kecil, ekstremitas bawah hipertonus, dan refleks fisiologis meningkat. Apakah tatalaksana terhadap pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meminta pasien untuk pemeriksaan ulang setelah 2 minggu",
+        "B": "Rujuk ke dokter spesialis anak",
+        "C": "Melakukan fisioterapi pada bayi",
+        "D": "Mengajarkan kepada ibu pasien cara stimulasi yang tepat",
+        "E": "Memberikan kortikosteroid oral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Rujuk ke dokter spesialis anak). Ringkasan klinis: K L A S I F I K A S I Merupakan suatu keadaan kerusakan jaringan otak yang menyebabkan gangguan motorik dan postural non-progresif Faktor resiko: ;  Kelahiran prematur ;  Asfiksia perinatal ;  Trauma ;  Malformasi intrakranial Sumber: Suharso. 2006. Cerebral Palsy Diagnosa dan Tatalaksana. CEREBRAL PALSY 2 MANIFESTASI KLINIS ;  Gangguan perkembangan motorik → keterlambatan tumbuh kembang seperti, tengkurap, merangkak, duduk, berdiri dan berjalan. ;  Abnormalitas tonus otot ;  Postur abnormal → Scissors gait ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meminta pasien untuk pemeriksaan ulang setelah 2 minggu kurang tepat karena Tidak tepat, dilakukan jika hasil skrining KPSP meragukan (7-8 jawaban “YA”).",
+        "B": "BENAR. Rujuk ke dokter spesialis anak merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Melakukan fisioterapi pada bayi kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Mengajarkan kepada ibu pasien cara stimulasi yang tepat kurang tepat karena Tidak tepat, anak perlu dirujuk.",
+        "E": "SALAH. Memberikan kortikosteroid oral kurang tepat karena Tidak tepat."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Nefrologi Anak",
+      "pertanyaan": "Seorang bayi laki-laki usia 5 bulan yang belum disirkumsisi dibawa ke IGD karena demam 39,0°C selama 3 hari tanpa gejala batuk, pilek, maupun diare. Dokter mencurigai adanya infeksi saluran kemih dan berencana mengambil sampel urin untuk pemeriksaan kultur definitif sebelum memulai antibiotik. Apabila aspirasi suprapubik tidak dilakukan, metode pengambilan sampel urin yang paling direkomendasikan pada bayi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan kateterisasi uretra transuretral secara aseptik dan steril",
+        "B": "Memeras kapas popok sekali pakai yang telah basah urin",
+        "C": "Menunggu sampel urin porsi tengah secara spontan tanpa bantuan",
+        "D": "Menampung urin menggunakan kantong penampung steril perineal",
+        "E": "Menunda pemeriksaan kultur hingga usia anak mencapai dua tahun"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penegakan diagnosis pasti ISK pada bayi dan anak di bawah usia 2 tahun yang mengalami demam tanpa fokus infeksi harus didasarkan pada hasil urinalisis disertai kultur urin positif dari spesimen yang tidak terkontaminasi. Pengambilan sampel menggunakan kantong penampung urin perineal (urine bag) memiliki tingkat hasil positif palsu yang sangat tinggi akibat kontaminasi bakteri komensal kulit dan prepusium, sehingga hanya dapat diandalkan bila hasilnya negatif. Oleh karena itu, sebelum memulai terapi antibiotik pada bayi dengan kecurigaan ISK, pedoman klinis mensyaratkan pengambilan urin melalui aspirasi suprapubik atau kateterisasi uretra transuretral secara aseptik. Metode kateterisasi lebih sering dipilih di IGD karena praktis dengan sensitivitas dan spesifisitas tinggi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada bayi yang belum dapat berkemih sesuai perintah, pengambilan sampel urin untuk kultur harus dilakukan secara steril melalui kateterisasi uretra transuretral atau aspirasi suprapubik.",
+        "B": "SALAH. Memeras urin dari popok atau kapas menyebabkan kontaminasi berat dan tidak memenuhi standar mikrobiologis untuk menegakkan diagnosis ISK.",
+        "C": "SALAH. Sampel urin porsi tengah spontan sangat sulit dikumpulkan secara bersih pada bayi usia 5 bulan dan berisiko tinggi mengalami kontaminasi.",
+        "D": "SALAH. Penggunaan kantong penampung perineal (urine bag) memiliki angka kontaminasi flora kulit dan perineum yang sangat tinggi (>50%), sehingga tidak sahih untuk kultur urin diagnostik.",
+        "E": "SALAH. Menunda kultur urin hingga anak berusia dua tahun akan menyebabkan misdiagnosis atau terapi antibiotik buta yang membahayakan fungsi ginjal bayi."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun datang dibawa oleh orang tuanya dengan keluhan lemas sejak 2 jam yang lalu. Riwayat orang tua pasien menderita diabetes mellitus dan sedang dalam pengobatan. Pemeriksaan tanda vital TD 90/60, HR 120, RR 30, T 36. Pada pemeriksaan fisik pasien tampak letargi. Kemudian dokter IGD melakukan pengecekan glukosa darah dan didapatkan hasil GDS 39 mg/dL. Tatalaksana yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan glukosa oral dan cek ulang 1 jam kemudian",
+        "B": "Berikan glukosa oral ditambah dengan glukosa 5% dan cek ulang 1 jam kemudian",
+        "C": "Bolus glukosa 25% 2 ml/kgBB IV dan cek ulang 1 jam kemudian",
+        "D": "Bolus glukosa 10% 2 ml/kgBB dan cek ulang 1 jam kemudian",
+        "E": "Bolus glukosa 50% 2 ml/kgBB IV dan cek ulang 1 jam kemudian"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hipoglikemia\nKondisi glukosa plasmaKondisi glukosa plasma\n• < 45 mg/dl pada bayi atau anak-anak, dengan atau tanpa gejala.\n• < 35 mg/dl pada neonatus aterm berusia <72 jam\n• < 25 mg/dl pada neonatus prematur dan KMK berusia < 1 minggu\nManifestasi Klinis\n• Berkeringat, tremor, jitterness, irritable\n• Kejang, koma\n• Letargi\n• High pitched cry atau lemah\n• Beberapa bayi asimtomatis\n662\n4A\n\nHipoglikemia\nTatalaksana Hipoglikemia pada Anak\nCari faktor kausatif\nGDS <40 mg/dl\nASIMPTOMATIS SIMPTOMATIS\nSADAR TIDAK\nGLUKOSA\nORAL\nPASANG AKSES INTRAVENA, BERI BOLUS GLUKOSA\n• Umur >12 tahun: Glukosa 50%; 2 ml/kgBB IV; maks 25 mg\n• Umur 2 – 12 tahun: Glukosa 25%; 2 ml/kgBB IV\n• Umur <2 tahun: Glukosa 10%; 2 ml/kgBB IV\nULANGI CEK GDs 1 JAM KEMUDIAN\n663\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pasien sadar dan asimtomatis",
+        "B": "SALAH. pasien simtomatis maka perlu bolus glukosa",
+        "C": "BENAR. Bolus glukosa 25% 2 ml/kgBB IV dan cek ulang 1 jam kemudian merupakan jawaban yang paling tepat.",
+        "D": "SALAH. simtomatis dengan usia < 2 tahun",
+        "E": "SALAH. simtomatis dengan usia > 12 tahun 664"
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak perempuan berusia 1 tahun datang dibawa oleh orang tuanya dengan keluhan lemas sejak 3 jam yang lalu. Riwayat orang tua pasien menderita Diabetes mellitus tidak rutin berobat. Riwayat keluhan serupa disangkal. Pemeriksaan tanda vital HR 120, RR 40, T 36,7. Pemeriksaan fisik pasien tampak lemas dan mengantuk. Pada pemeriksaan glukosa darah didapatkan hasil GDS 35 mg/dL. Tatalaksana yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bolus glukosa 10% 2 ml/kgBB dan cek ulang 1 jam kemudian",
+        "B": "Berikan glukosa oral ditambah dengan glukosa 5% dan cek ulang 1 jam kemudian",
+        "C": "Berikan glukosa oral dan cek ulang 1 jam kemudian",
+        "D": "Bolus glukosa 50% 2 ml/kgBB IV dan cek ulang 1 jam kemudian",
+        "E": "Bolus glukosa 25% 2 ml/kgBB IV dan cek ulang 1 jam kemudian"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Hipoglikemia\nKondisi glukosa plasmaKondisi glukosa plasma\n• < 45 mg/dl pada bayi atau anak-anak, dengan atau tanpa gejala.\n• < 35 mg/dl pada neonatus aterm berusia <72 jam\n• < 25 mg/dl pada neonatus prematur dan KMK berusia < 1 minggu\nManifestasi Klinis\n• Berkeringat, tremor, jitterness, irritable\n• Kejang, koma\n• Letargi\n• High pitched cry atau lemah\n• Beberapa bayi asimtomatis\n647\n4A\n\nHipoglikemia\nTatalaksana Hipoglikemia pada Anak\nCari faktor kausatif\nGDS <40 mg/dl\nASIMPTOMATIS SIMPTOMATIS\nSADAR TIDAK\nGLUKOSA\nORAL\nPASANG AKSES INTRAVENA, BERI BOLUS GLUKOSA\n• Umur >12 tahun: Glukosa 50%; 2 ml/kgBB IV; maks 25 mg\n• Umur 2 – 12 tahun: Glukosa 25%; 2 ml/kgBB IV\n• Umur <2 tahun: Glukosa 10%; 2 ml/kgBB IV\nULANGI CEK GDs 1 JAM KEMUDIAN\n648\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Bolus glukosa 10% 2 ml/kgBB dan cek ulang 1 jam kemudian merupakan jawaban yang paling tepat.",
+        "B": "SALAH. pasien simtomatis maka perlu bolus glukosa",
+        "C": "SALAH. pasien sadar dan asimtomatis",
+        "D": "SALAH. simtomatis dengan usia > 12 tahun",
+        "E": "SALAH. simtomatis dengan usia 2-12 tahun 649"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang wanita dengan TB aktif melahirkan anak laki-laki di sebuah puskesmas secara pervaginam dibantu oleh bidan dan dokter umum. Setelah lahir anak langsung menangis, tonus otot baik. Pemeriksaan tanda vital dan fisik bayi semua dalam batas normal. Diketahui selama kehamilan pasien rutin mengonsumsi OAT. Apa edukasi yang diberikan kepada pasien terkait imunisasi pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Imunisasi BCG ditunda hingga usia bayi 3 bulan",
+        "B": "Imunisasi BCG ditunda sampai terbukti bayi tidak terinfeksi TB",
+        "C": "Imunisasi BCG tidak perlu diberikan",
+        "D": "Imunisasi BCG diberikan saat bayi berusia 1 bulan",
+        "E": "Imunisasi BCG diberikan segera setelah bayi lahir"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Imunisasi BCG ditunda sampai terbukti bayi tidak terinfeksi TB). Ringkasan klinis: Bacille calmette guerin Live attenuated (virus yang dilemahkan) → Mycobacterium bovis Dosis → 0,05 cc, bila usia >1 tahun → 0,1 cc Optimal sebelum usia 1 bulan, bila >3 bulan → mantoux test dahulu ;  Mantoux (+) → berikan OAT ;  Mantoux (-) → berikan vaksin Bila ibu TB (+) → berikan bayi profilaksis INH 3 bulan, lalu: ;  mantoux test → (+) → berikan OAT ;  mantoux test → (-) → lanjutkan profilaksis sampai 6 bulan Sumber: IDAI. 2020. IMUNISASI BCG",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imunisasi BCG ditunda hingga usia bayi 3 bulan kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Imunisasi BCG ditunda sampai terbukti bayi tidak terinfeksi TB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Imunisasi BCG tidak perlu diberikan kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Imunisasi BCG diberikan saat bayi berusia 1 bulan kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Imunisasi BCG diberikan segera setelah bayi lahir kurang tepat karena Tidak tepat."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 9 bulan datang dibawa oleh orang tuanya dengan keluhan lemas sejak 3 jam yang lalu. Riwayat ibu pasien menderita diabetes mellitus dan sedang dalam pengobatan. Pemeriksaan tanda vital HR 120, RR 30, T 36,2. Pada pemeriksaan fisik pasien letargi dan tremor. Pemeriksaan GDS didapatkan hasil 35 mg/dL. Tatalaksana yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan glukosa oral dan cek ulang 1 jam kemudian",
+        "B": "Berikan glukosa oral ditambah dengan glukosa 5% dan cek ulang 1 jam kemudian",
+        "C": "Bolus glukosa 10% 2 ml/kgBB dan cek ulang 1 jam kemudian",
+        "D": "Bolus glukosa 25% 2 ml/kgBB IV dan cek ulang 1 jam kemudian",
+        "E": "Bolus glukosa 50% 2 ml/kgBB IV dan cek ulang 1 jam kemudian"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hipoglikemia\nKondisi glukosa plasmaKondisi glukosa plasma\n• < 45 mg/dl pada bayi atau anak-anak, dengan atau tanpa gejala.\n• < 35 mg/dl pada neonatus aterm berusia <72 jam\n• < 25 mg/dl pada neonatus prematur dan KMK berusia < 1 minggu\nManifestasi Klinis\n• Berkeringat, tremor, jitterness, irritable\n• Kejang, koma\n• Letargi\n• High pitched cry atau lemah\n• Beberapa bayi asimtomatis\n623\n4A\n\nHipoglikemia\nTatalaksana Hipoglikemia pada Anak\nCari faktor kausatif\nGDS <40 mg/dl\nASIMPTOMATIS SIMPTOMATIS\nSADAR TIDAK\nGLUKOSA\nORAL\nPASANG AKSES INTRAVENA, BERI BOLUS GLUKOSA\n• Umur >12 tahun: Glukosa 50%; 2 ml/kgBB IV; maks 25 mg\n• Umur 2 – 12 tahun: Glukosa 25%; 2 ml/kgBB IV\n• Umur <2 tahun: Glukosa 10%; 2 ml/kgBB IV\nULANGI CEK GDs 1 JAM KEMUDIAN\n624\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pasien sadar dan asimtomatis",
+        "B": "SALAH. pasien simtomatis maka perlu bolus glukosa",
+        "C": "BENAR. Bolus glukosa 10% 2 ml/kgBB dan cek ulang 1 jam kemudian merupakan jawaban yang paling tepat.",
+        "D": "SALAH. simtomatis dengan usia 2-12 tahun",
+        "E": "SALAH. simtomatis dengan usia > 12 tahun 625"
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang anak laki -laki berusia 4 hari datang dibawa oleh orang tuanya ke rumah sakit dengan keluhan demam. Keluhan lain terdapat pusar anak mengeluarkan bau busuk. Riwayat anak lahir dibantu oleh dukun beranak. Pemeriksaan tanda vital HR 140, RR 30, T 40. Pada pemeriksaan fisik dijumpai eritema pada umbilikus disertai adanya pus (+). Tatalaksana yang tepat untuk pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi dalam beberapa minggu",
+        "B": "Ampisilin 50 mg/kgBB 2x/hari + gentamisin 3 -5 mg/kgBB 1x/hari + rawat tali pusat",
+        "C": "Chlorhexidine 4% setiap hari + rawat tali pusat",
+        "D": "Povidone iodine setiap hari + rawat tali pusat",
+        "E": "Kloramfenikol 50-100 mg/kgbb 4x/hari + rawat tali pusat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi mengalami omfalitis akibat infeksi bakteri pada tali pusat yang dipicu oleh persalinan tidak steril, ditandai eritema sekitar umbilikus, pus berbau busuk, dan demam tinggi (40°C). Pada neonatus, infeksi lokal umbilikus dapat menyebar dengan cepat melalui pembuluh darah umbilikalis ke sirkulasi sistemik sehingga menimbulkan sepsis neonatorum. Tatalaksana segera meliputi perawatan rawat inap, pemberian antibiotik empiris intravena kombinasi ampisilin dan gentamisin, serta perawatan tali pusat yang bersih dan terbuka.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi saja berbahaya karena omfalitis dengan demam tinggi pada neonatus berisiko cepat berkembang menjadi sepsis neonatorum yang fatal.",
+        "B": "BENAR. Omfalitis pada neonatus dengan manifestasi infeksi sistemik (demam 40°C, eritema periumbilikal, dan pus berbau busuk pascapersalinan nonsteril) membutuhkan terapi antibiotik parenteral kombinasi spektrum luas berupa ampisilin 50 mg/kgBB 2x/hari dan gentamisin 3–5 mg/kgBB 1x/hari disertai perawatan tali pusat yang bersih dan kering.",
+        "C": "SALAH. Chlorhexidine 4% topikal berperan sebagai antiseptik pencegahan atau terapi lokal tambahan, namun tidak adekuat sebagai terapi tunggal untuk omfalitis dengan tanda sepsis/demam tinggi.",
+        "D": "SALAH. Povidone iodine tidak dianjurkan pada neonatus karena tidak mengatasi infeksi sistemik dan berisiko diserap kulit sehingga mengganggu fungsi tiroid bayi.",
+        "E": "SALAH. Kloramfenikol dikontraindikasikan pada neonatus karena imaturitas enzim glukuronil transferase hati yang berisiko memicu gray baby syndrome."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi baru lahir tampak kebiruan, tidak menangis dan tonus lemah. Anak lahir dari ibu dengan usia kehamilan 37 minggu di puskesmas. Bayi sudah diberikan langkah awal resusitasi. Setelah dilakukan evaluasi ulang, bayi tampak megap-megap, tonus masih lemah, HR 50x/menit, SpO2 : 92% room air. Apakah langkah penanganan selanjutnya terhadap bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengulangi langkah awal resusitasi",
+        "B": "Melakukan kompresi dada dan mempersiapkan intubasi",
+        "C": "Mulai ventilasi tekanan positif sambil melakukan kompresi dada",
+        "D": "Melakukan kompresi dada dan mempersiapkan epinefrin IV",
+        "E": "Mulai ventilasi tekanan positif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Melakukan kompresi dada dan mempersiapkan epinefrin IV). Ringkasan klinis: RESUSITASI NEONATUS Sumber: American Heart Association. 2015. Neonatal Resuscitation Algorithm. 1. Apakah bayi cukup bulan? ;  Usia gestasi ≥ 37 minggu 2. Apakah tonus bayi baik? ;  Ekstremitas fleksi 3. Apakah bayi bernafas atau menangis? ;  Menangis kuat, nafas tidak megap-megap Penilaian Bayi Segera setelah Lahir ;  KETIGANYA “YA” ➝ Bayi tidak dipisahkan dari ibu, langkah awal perawatan neonatus dilakukan di atas dada atau perut ibu ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengulangi langkah awal resusitasi kurang tepat karena Labiopalatoschizis unilateral complete Celah pada bibir dan palatum unilateral, melibatkan processus alveolaris dan mencapai Simmonart’s band.",
+        "B": "SALAH. Melakukan kompresi dada dan mempersiapkan intubasi kurang tepat karena Labiopalatoschizis unilateral incomplete Celah pada bibir dan palatum unilateral, melibatkan processus alveolaris, tidak mencapai Simmonart’s band.",
+        "C": "SALAH. Mulai ventilasi tekanan positif sambil melakukan kompresi dada kurang tepat karena Labiopalatoschizis bilateral complete Celah pada bibir dan palatum bilateral, melibatkan processus alveolaris dan mencapai Simmonart’s band.",
+        "D": "BENAR. Melakukan kompresi dada dan mempersiapkan epinefrin IV merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Mulai ventilasi tekanan positif kurang tepat karena Labioschizis unilateral incomplete Celah pada bibir salahsatu sisi, tidak mencapai Simmonart’s band (dasar cavum nasi)."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "© FDI2021 Wanita 29 tahun G3P2A0 hamil 38 minggu datang ke Rumah Sakit dengan keluhan keluar cairan jernih dari jalan lahir sejak 8 jam yang lalu. Belum ada kontraksi rahim, gerakan janin masih dirasakan kuat, lendir dan darah belum keluar. Riwayat persalinan kedua anaknya normal. Pemeriksaan tanda vital dalam batas normal. Janin tunggal, presentasi kepala, TFU 31 cm, DJJ 144. Inspekulo didapatkan portio belum ada pembukaan, tampak cairan jernih keluar dari OUE, tes lakmus (+). Tatalaksana yang tepat untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi persalinan",
+        "B": "Sectio caesaria NILA8482",
+        "C": "Pimpin persalinan",
+        "D": "Rehidrasi cairan isotonis",
+        "E": "Induksi persalinan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Induksi persalinan). Ringkasan klinis: B. Induksi persalinan Wanita 29 tahun G3P2A0 hamil 38 minggu datang ke Rumah Sakit dengan keluhan keluar cairan jernih dari jalan lahir sejak 8 jam yang lalu. Belum ada kontraksi rahim, gerakan janin masih dirasakan kuat, lendir dan darah belum keluar. Riwayat persalinan kedua anaknya normal. Pemeriksaan tanda vital dalam batas normal. Janin tunggal, presentasi kepala, TFU 31 cm, DJJ 144. Inspekulo didapatkan portio belum ada pembukaan, tampak cairan jernih keluar dari OUE, tes lakmus (+).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi persalinan kurang tepat karena tidak tepat, karena belum terdapat pembukaan sama sekali.",
+        "B": "SALAH. Sectio caesaria NILA8482 kurang tepat karena Sectio caesaria → tidak tepat, dilakukan bila ada kelainan obstetri (fetal distress, CPD, letak sungsang) atau gagal induksi NILA8482.",
+        "C": "SALAH. Pimpin persalinan kurang tepat karena tidak tepat, belum terdapat pembukaan lengkap pada pasien.",
+        "D": "SALAH. Rehidrasi cairan isotonis kurang tepat karena tidak tepat, pada soal didapatkan kondisi hemodinamik pasien stabil.",
+        "E": "BENAR. Induksi persalinan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita berusia 26 tahun G1P0A0 dengan usia kehamilan 39 minggu datang ke ruang bersalin dengan keluhan mules kuat disertai rasa ingin mengejan sejak 6 jam yang lalu. Air ketuban telah keluar sejak 2 jam yang lalu. Pasien telah dipimpin meneran selama 45 menit, tetapi bayi belum lahir. Pemeriksaan didapatkan TD 116/74 mmHg, nadi 98 kali/menit, RR 22 kali/menit, suhu 36,7°C, dan DJJ 150 kali/menit. Tampak turtle sign (+) pada saat meneran. Apakah tatalaksana yang paling tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Posisi knee chest",
+        "B": "Manuver Massanti",
+        "C": "Kompresi bimanual",
+        "D": "Pemberian oksitosin",
+        "E": "Manuver Kristeller"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Manuver Massanti). Ringkasan klinis: DISTOSIA BAHU 3B DEFINISI tertahannya bahu depan di atas Simfisis pubis, sehingga menyebabkan kesulitan melahirkan bahu pada persalinan normal FAKTOR RISIKO ;  Kehamilan postmatur ;  Obesitas pada ibu ;  Makrosomia ;  Riw distosia bahu sebelumnya ;  Persalinan lama ;  Diabetes tidak terkontro Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia; 2013 DISTOSIA BAHU 3B Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Posisi knee chest kurang tepat karena Tatalaksana prolaps tali pusar.",
+        "B": "BENAR. Manuver Massanti merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Kompresi bimanual kurang tepat karena Tatalaksana perdarahan pasca persalinan karenaatonia uteri.",
+        "D": "SALAH. Pemberian oksitosin kurang tepat karena Merangsang kontraksi uterus pada induksi atau augmentasi persalinan.",
+        "E": "SALAH. Manuver Kristeller kurang tepat karena Mendorong fundus uteri untuk membantu persalinan kala II, tidak direkomendasikan karena resiko rupture uteri."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 4 bulan dibawa oleh ibunya ke puskesmas untuk imunisasi dasar. Sebelumnya, bayi sudah diimunisasi lengkap, mulai dari vaksin hepatitis B saat lahir, vaksin BCG saat usia 1 bulan hingga vaksin pentabio ke-2 dan vaksin polio ke-3 bulan lalu. Saat ini anak sedang dalam pengobatan antibiotik untuk disentri. Pemeriksaan tanda vital T 37.5 C, HR 110x/menit, RR 26x/menit, bayi tampak aktif, tidak menderita penyakit lain. Apakah tindakan yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hanya memberikan vaksin hepatitis B, Hib, dan polio",
+        "B": "Memberikan vaksin yang diperlukan jika gejala disentri mereda",
+        "C": "Memberikan vaksin yang diperlukan jika sudah tidak mengonsumsi antibiotik",
+        "D": "T etap memberikan vaksin pentabio ke-3 dan vaksin polio ke-4",
+        "E": "Hanya memberikan vaksin pentabio ke-3"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (T etap memberikan vaksin pentabio ke-3 dan vaksin polio ke-4). Ringkasan klinis: Imunisasi pada pasien HIV ;  HIV (+), gejala belum signifikan muncul → imunisasi diberikan sesuai jadwal ;  HIV (+), gejala signifikan → jangan berikan BCG ;  Bila bayi <1 tahun, imunitas masih tinggi → berikan imunisasi sedini mungkin ;  T ambahan campak di bulan ke 6 (pertama) Imunisasi pada bayi prematur Vaksin pada usia 0 bulan → ditunda sampai usia 2 bulan atau BB minimal 2000 gram Imunisasi pada anak demam Y ang sering buat demam → DPT Kontraindikasi vaksin: ;  Hiperpireksia (suhu >40,5C) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hanya memberikan vaksin hepatitis B, Hib, dan polio kurang tepat karena Vaksin DPT tetap bisa diberikan.",
+        "B": "SALAH. Memberikan vaksin yang diperlukan jika gejala disentri mereda kurang tepat karena Disentri bukan kontraindikasi vaksin.",
+        "C": "SALAH. Memberikan vaksin yang diperlukan jika sudah tidak mengonsumsi antibiotik kurang tepat karena Antibiotik bukan kontraindikasi vaksin.",
+        "D": "BENAR. T etap memberikan vaksin pentabio ke-3 dan vaksin polio ke-4 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Hanya memberikan vaksin pentabio ke-3 kurang tepat karena Vaksin polio tetap bisa diberikan."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak perempuan usia 5 tahun dibawa ibunya ke puskesmas dengan keluhan mata kirinya tiba- tiba bewarna merah. Keluhan disertai demam dan batuk sudah seminggu. Pasien tidak pernah dibawa imunisasi oleh orangtua sejak bayi. Pemeriksaan fisik didapatkan nadi 100x/menit, RR 24x/menit, dan T 37,7˚C, whooping cough (+), oftalmologis OS: visus 6/6, sekret mata (-), dan terdapat perdarahan pada konjungtiva. Apa diagnosis dan tatalaksana yang tepat pada mata pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik topikal",
+        "B": "Pemberian NSAID topikal",
+        "C": "Observasi, cukup pengobatan untuk batuk",
+        "D": "Asam tranexamat oral",
+        "E": "Bebat mata selama masih batuk"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Observasi, cukup pengobatan untuk batuk). Ringkasan klinis: K L A S I F I K A S I 4APERDARAHAN SUBKONJUNGTIVA Sumber: Prof Sidarta Ilyas, Ilmu Penyakit Mata Edisi ke-5, hal.121 Dapat terjadi pada keadaan dimana pembuluh darah rapuh: ;  Usia ;  Hipertensi ;  Arteriosklerosis ;  Konjungtivitis hemoragik ;  Anemia ;  Pemakaian antikoagulan ;  Batuk rejan, trauma langsung dan tidak langsung PERDARAHAN SUBKONJUNGTIVA 4A Sumber: Prof Sidarta Ilyas, Ilmu Penyakit Mata Edisi ke-5, hal.121 Tatalaksana Biasanya tidak perlu pengobatan karena akan diserap spontan dalam waktu 1-3 minggu",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik topikal kurang tepat karena Tidak tepat, bukan akibat infeksi pada mata.",
+        "B": "SALAH. Pemberian NSAID topikal kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Observasi, cukup pengobatan untuk batuk merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Asam tranexamat oral kurang tepat karena Tidak ada indikasi.",
+        "E": "SALAH. Bebat mata selama masih batuk kurang tepat karena Tidak tepat."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Z usia 25 tahun, G2P1A0 hamil 40 minggu dibawa ke PONED Puskesmas dengan keluhan perut terasa kencang-kencang sejak 6 jam SMRS disertai dengan keluar lendir dan darah dari jalan lahir. Dari pemeriksaan tanda-tanda vital diketahui TD 100/70, HR 80, RR 20, suhu 36,8. Dari pemeriksaan dalam didapatkan pembukaan lengkap, hodge III, teraba UUK (+), His 4x/10’/30”. Dokter jaga pun segera memimpin persalinan. Setelah dipimpin mengejan selama 1 jam, bayi tidak kunjung lahir. Saat ini pasien masih berusaha untuk mengejan, his kuat. Apa tatalaksana yang tepat bagi kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ekstraksi dengan forceps",
+        "B": "Ekstraksi dengan vakum",
+        "C": "Induksi persalinan",
+        "D": "Pematangan serviks",
+        "E": "Posisi McRoberts"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada pasien multipara yang telah dipimpin mengejan selama 1 jam pada pembukaan lengkap namun bayi belum lahir, kondisi ini memenuhi kriteria kala II memanjang. Syarat tindakan ekstraksi vakum terpenuhi dengan lengkap karena pembukaan serviks sudah 10 cm, kepala janin sudah turun hingga Hodge III dengan presentasi belakang kepala (UUK), his adekuat, dan ibu masih mampu mengejan. Oleh karena itu, tatalaksana yang paling tepat adalah percepatan persalinan pervaginam dengan ekstraksi vakum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ekstraksi forceps lebih diindikasikan apabila ibu sudah mengalami kelelahan total sehingga tidak mampu mengejan atau terdapat gawat janin yang membutuhkan kelahiran sangat cepat.",
+        "B": "BENAR. Kala II memanjang pada multipara (>1 jam) dengan pembukaan lengkap, kepala di Hodge III, his kuat, dan ibu masih sanggup mengejan merupakan indikasi ekstraksi vakum.",
+        "C": "SALAH. Induksi persalinan bertujuan memulai kontraksi pada ibu yang belum inpartu, padahal pasien ini sudah berada pada kala II dengan his yang kuat.",
+        "D": "SALAH. Pematangan serviks dilakukan pada fase prapersalinan saat serviks belum matang atau belum membuka, sedangkan pasien sudah pembukaan lengkap.",
+        "E": "SALAH. Posisi McRoberts merupakan manuver khusus untuk menangani distosia bahu setelah kepala bayi lahir, bukan untuk kala II memanjang."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita 30 tahun, G2P1A0, usia kehamilan 35 minggu, datang ke IGD dengan keluhan nyeri kepala hebat sejak 1 hari yang lalu disertai pandangan kabur dan mual. Pemeriksaan didapatkan TD 170/110, edema tungkai (+), proteinuria +3. Diberikan terapi awal berupa MgSO4 dan antihipertensi. Enam jam kemudian, pasien tampak semakin lemas. TD 150/95, HR 88, RR 10, T 36.5, SpO2 93, refleks patella (-), produksi urine 15 cc/jam. Janin dalam kondisi baik berdasarkan KTG. Apakah tatalaksana selanjutnya yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan Ca glukonas intravena",
+        "B": "Menghentikan MgSO4 dan observasi",
+        "C": "Memberikan oksigen nasal kanula",
+        "D": "Melanjutkan MgSO4 dengan diturunkan setengah dosis",
+        "E": "Terminasi kehamilan segera"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Memberikan Ca glukonas intravena). Ringkasan klinis: Hipertensi dalam Kehamilan Hipertensi Gestasional Onset ≥ 20 Minggu, Proteinuria (-), Riwayat HT (-) kembali normal < 12 minggu pasca persalinan. Preeklamsia Onset ≥ 20 Minggu, HT (+), Proteinuria (+), Riwayat HT (-) Eklamsia Kejang-kejang saat hamil atau nifas Superimpose Preeklamsia HT (+), Riwayat HT (+), Proteinuria (+) Hipertensi Kronik HT (+), Riwayat HT (+) Terminologi ;  Tanpa gejala berat: hipertensi (>140/90 mmHg) + Proteinuria ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Memberikan Ca glukonas intravena merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "B": "SALAH. Menghentikan MgSO4 dan observasi kurang tepat pada kasus ini (tidak tepat, terjadi toksisitas magnesium dan membutuhkan antidotum).",
+        "C": "SALAH. Memberikan oksigen nasal kanula kurang tepat pada kasus ini (terapi simptomatik).",
+        "D": "SALAH. Melanjutkan MgSO4 dengan diturunkan setengah dosis kurang tepat pada kasus ini (tidak tepat, telah terjadi toksisitas magnesium).",
+        "E": "SALAH. Terminasi kehamilan segera kurang tepat pada kasus ini (tidak tepat, stabilisasi ibu lebih prioritas Jawaban Lainnya)."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "KEGIATAN UTAMA POSYANDU 1. Kesehatan Ibu dan Anak (KIA) Ibu Hamil Ibu Nifas dan Menyusui Bayi dan Anak Balita • BB, TB, LLA, TD, TFU • Imunisasi TT, T ablet besi • Konseling, F4K, KB pascasalin Kelas Ibu Hamil:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perawatan payudara dan pemberian ASI",
+        "B": "Penyuluhan: tanda bahaya pada ibu hamil, persiapan persalinan, persiapan menyusui, KB dan gizi",
+        "C": "Peragaan pola makan ibu hamil",
+        "D": "Peragaan perawatan bayi baru lahir",
+        "E": "Senam ibu hamil • Penyuluhan/konseling kesehatan, KB pascasalin, IMD, ASI eksklusif, dan gizi. • 2 kapsul vitamin A warna merah (200.000 IU) • Perawatan payudara. pemeriksaan payudara, TFU, dan lokia oleh petugas kesehatan • Penimbangan BB • Penentuan status pertumbuhan • Penyuluhan dan konseling • Jika ada tenaga kesehatan Puskesmas dilakukan pemeriksaan kesehatan, imunisasi dan deteksi dini tumbuh kembang 2. Keluarga Berencana (KB) 3. Imunisasi 4. Gizi 5. Pencegahan dan Penanggulangan DIare • Pemberian Kondom atau Pil ulangan (oleh kader) • KB suntik dan konseling (oleh tenkes Puskesmas) • IUD atau implant (oleh tenkes Puskesmas bila ada ruangan dan peralatan yang mumpuni) Hanya dilakukan oleh Te n kes Puskesmas • Penimbangan BB • Deteksi dini gangguan pertumbuhan • Penyuluhan dan konseling gizi • PMT lokal • Suplementasi vit.A dan tablet Fe Mendeteksi: Ibu hamil KEK, balita BB tidak naik 2x berturut-turut atau BGM • Penyuluhan PHBS • Penanggulangan: pemberian oralit • Zinc dapat diberikan oleh tenkes Puskesmas 145Sumber : Pedoman Umum Pengelolaan Posyandu 2011"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kegiatan utama Posyandu menurut Pedoman Umum Pengelolaan Posyandu (2011) meliputi KIA, KB, imunisasi, gizi, serta pencegahan dan penanggulangan diare. Pada pelayanan KIA untuk ibu hamil, Posyandu menyelenggarakan pemantauan BB, TB, LLA, TD, dan TFU, imunisasi TT, pemberian tablet besi, serta Kelas Ibu Hamil. Materi inti penyuluhan Kelas Ibu Hamil mencakup tanda bahaya kehamilan, persiapan persalinan, persiapan menyusui, KB, dan gizi ibu hamil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perawatan payudara dan pemberian ASI juga diajarkan dalam pendampingan ibu hamil maupun masa nifas, namun bukan butir penyuluhan komprehensif utama yang menjadi kunci jawaban soal ini.",
+        "B": "BENAR. Berdasarkan Pedoman Umum Pengelolaan Posyandu (2011), penyuluhan mengenai tanda bahaya pada ibu hamil, persiapan persalinan, persiapan menyusui, KB, dan gizi merupakan materi inti utama dalam penyelenggaraan Kelas Ibu Hamil pada kegiatan KIA Posyandu.",
+        "C": "SALAH. Peragaan pola makan ibu hamil merupakan bagian keterampilan praktik lanjutan di Kelas Ibu Hamil, bukan materi penyuluhan komprehensif yang menjadi kunci jawaban.",
+        "D": "SALAH. Peragaan perawatan bayi baru lahir merupakan sesi praktik keterampilan pendamping pada Kelas Ibu Hamil, bukan materi penyuluhan utama yang dimaksud kunci jawaban.",
+        "E": "SALAH. Senam ibu hamil merupakan aktivitas fisik penunjang dalam Kelas Ibu Hamil serta tergabung dengan rincian kegiatan ibu nifas dan balita pada teks rujukan, bukan materi penyuluhan utama yang menjadi jawaban kunci."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 7 hari dibawa oleh ibunya ke IGD RS dengan karena bayi malas minum. Jika disentuh, bayi menjadi kaku. Riwayat persalinan normal di dukun beranak. Selama dirumah, ayah mengatakan tali pusar diberikan daun-daun yang ditumbuk menjadi ramuan. Pemeriksaan fisik didapatkan bayi sadar, tampak lemah, mulut mencucu dengan boxing position dan wajah seperti setan . Apakah tatalaksana yang dapat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol 30 mg/kg/hari selama 7-10 hari",
+        "B": "Penicillin procain 100 IU/kg selama 10-14 hari",
+        "C": "Penicillin procain 1.000 IU/kg selama 7-10 hari",
+        "D": "Metronidazol 30 mg/kg/hari selama 10-14 hari",
+        "E": "Tetrasiklin 50 mg/kg/hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Metronidazol 30 mg/kg/hari selama 7-10 hari). Ringkasan klinis: K L A S I F I K A S I FAKTOR RESIKO ;  Riwayat melahirkan di dukun beranak ;  Pemotongan tali pusar tidak steril → infeksi tali pusat Merupakan penyakit spastik paralitik akut Etiologi : Clostridium tetani (pora letak terminal) Menghasilkan toksin: hemolysin/ tetanolysin, neurotoksin/ tetanospasmin Sumber: IDAI. 2008. Buku Ajar Neonatologi. TETANUS NEONATORUM 3B MANIFESTASI KLINIS ;  Irritable, lemah ;  Tidak mau menyusu, mulut mencucu → carper mouth ;  Kekakuan otot masseter → trismus ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metronidazol 30 mg/kg/hari selama 7-10 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Penicillin procain 100 IU/kg selama 10-14 hari kurang tepat karena Dosis seharusnya 100.000 IU/kg SD selama 7-10 hari.",
+        "C": "SALAH. Penicillin procain 1.000 IU/kg selama 7-10 hari kurang tepat karena Dosis seharusnya 100.000 IU/kg SD selama 7-10 hari.",
+        "D": "SALAH. Metronidazol 30 mg/kg/hari selama 10-14 hari kurang tepat karena Durasi seharusnya 7-10 hari saja.",
+        "E": "SALAH. Tetrasiklin 50 mg/kg/hari kurang tepat karena Jika pasien alergi penicillin dan berusia >8 tahun."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang wanita dengan hepatitis B aktif melahirkan bayi secara SC di sebuah rumah sakit. Bayi lahir aterm, langsung menangis, dengan tonus yang baik. Diketahui pasien rutin kontrol ke dokter kandungan selama kehamilannya dan mengonsumsi obat dan suplemen yang direkomendasikan dokter. Pada pemeriksaan fisik bayi semuanya dalam batas normal. Apakah edukasi yang diberikan kepada pasien terkait imunisasi pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bayi tidak perlu diberikan vaksin hepatitis B",
+        "B": "Vaksin hepatitis B ditunda sampai usia 1 bulan",
+        "C": "Bayi segera diberikan vaksin hepatitis B",
+        "D": "Bayi memerlukan hepatitis B immunoglobulin",
+        "E": "Bayi memerlukan vaksin hepatitis B dan HbIg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Bayi memerlukan vaksin hepatitis B dan HbIg). Ringkasan klinis: Inactivated Dosis: 0,5 cc disuntikkan IM di vastus lateralis, paling baik dalam 24 jam setelah lahir, didahului suntikan vitamin K minimal 30 menit sebelumnya Usia 0, 2, 3 , 4 bulan Bayi yang lahir dari ibu hepatitis B (+) → Imunoglobulin (HbIg) o,5 cc paha kanan + vaksin hepatitis B 0,5 cc paha kiri Bila status HBV ibu tidak diketahui → tetap diberikan vaksin hepatitis B, lalu periksakan status hep B ibu ;  Bila ibu (+) → berikan HbIg 0,5 cc IM sebelum bayi usia 7 hari Sumber: IDAI. 2020. IMUNISASI HEPATITIS B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bayi tidak perlu diberikan vaksin hepatitis B kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Vaksin hepatitis B ditunda sampai usia 1 bulan kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Bayi segera diberikan vaksin hepatitis B kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Bayi memerlukan hepatitis B immunoglobulin kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Bayi memerlukan vaksin hepatitis B dan HbIg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak perempuan berusia 2 tahun dibawa ibunya ke IGD RS karena kejang seluruh tubuh. Kejang selama 20 menit, kemudian kejang berhenti setelah diberikan tatalaksana awal di IGD. Sebelum kejang, pasien mengalami ruam merah seluruh tubuh. Saat kejang, suhu per rektal bayi adalah 38.5 C. Kakak pasien juga sering mengalami kejang saat kecil. Saat ini pasien dalam kondisi stabil dan direncanakan rawat jalan. Terapi yang dapat diberikan Adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam oral 0,3 mg/kg",
+        "B": "Diazepam rektal 0,5 mg/kg dan fenobarbital 3-4 mg/kg",
+        "C": "Fenobarbital 3-4 mg/kg dan asam valproat 15-40 mg/kg",
+        "D": "Diazepam oral 0,5 mg/kg dan asam valproat 15-40 mg/kg",
+        "E": "Fenobarbital 3-4 mg/kg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Diazepam rektal 0,5 mg/kg dan fenobarbital 3-4 mg/kg). Ringkasan klinis: K L A S I F I K A S I Klasifikasi : Kejang Demam Sederhana Kejang Demam Kompleks Durasi < 15 menit ≥ 15 menit Berulang dalam 24 jam (-) (+) Jenis kejang General Fokal atau fokal jadi general Sumber: IDI. 2017. Panduan Praktik Klinis Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer. KEJANG DEMAM 4 C 1. Pedoman Pelayanan Medis IDAI, 2011 2. Rekomendasi Penatalaksanaan Kejang Demam IDAI, 2016 KEJANG DEMAM 4 MENGHENTIKAN KEJANG 1. Pedoman Pelayanan Medis IDAI, 2011 2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diazepam oral 0,3 mg/kg kurang tepat karena Kurang profilaksis maintenance.",
+        "B": "BENAR. Diazepam rektal 0,5 mg/kg dan fenobarbital 3-4 mg/kg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Fenobarbital 3-4 mg/kg dan asam valproat 15-40 mg/kg kurang tepat karena Dua duanya merupakan profilaksismaintenance, kurang profilaksis intermitten.",
+        "D": "SALAH. Diazepam oral 0,5 mg/kg dan asam valproat 15-40 mg/kg kurang tepat karena Dosis diazepam oral adalah 0,3 mg/kg.",
+        "E": "SALAH. Fenobarbital 3-4 mg/kg kurang tepat karena Kurang profilaksis intermitten."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 7 bulan dibawa ibunya ke IGD RS karena kejang seluruh tubuh. Kejang selama 20 menit, kemudian kejang berhenti setelah diberikan tatalaksana awal di IGD. Sebelum kejang, pasien mengalami ruam merah seluruh tubuh. Saat kejang, suhu per rektal bayi adalah 38 C. Kakak pasien juga sering mengalami kejang saat kecil. Saat ini pasien dalam kondisi stabil dan direncanakan rawat jalan. Apa saja obat yang perlu diresepkan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam oral 0,3 mg/kg",
+        "B": "Fenobarbital 3-4 mg/kg",
+        "C": "Fenobarbital 3-4 mg/kg dan asam valproat 15-40 mg/kg",
+        "D": "Diazepam rektal 0,5 mg/kg dan fenobarbital 3-4 mg/kg",
+        "E": "Diazepam oral 0,5 mg/kg dan asam valproat 15-40 mg/kg"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Fenobarbital 3-4 mg/kg dan asam valproat 15-40 mg/kg). Ringkasan klinis: K L A S I F I K A S I Klasifikasi : Kejang Demam Sederhana Kejang Demam Kompleks Durasi < 15 menit ≥ 15 menit Berulang dalam 24 jam (-) (+) Jenis kejang General Fokal atau fokal jadi general Sumber: IDI. 2017. Panduan Praktik Klinis Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer. KEJANG DEMAM 4 C 1. Pedoman Pelayanan Medis IDAI, 2011 2. Rekomendasi Penatalaksanaan Kejang Demam IDAI, 2016 KEJANG DEMAM 4 MENGHENTIKAN KEJANG 1. Pedoman Pelayanan Medis IDAI, 2011 2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diazepam oral 0,3 mg/kg kurang tepat karena Mutasi gen BRAF Melanoma.",
+        "B": "SALAH. Fenobarbital 3-4 mg/kg kurang tepat karena Mutasi gen BRCA3 Kurang tepat.",
+        "C": "BENAR. Fenobarbital 3-4 mg/kg dan asam valproat 15-40 mg/kg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Diazepam rektal 0,5 mg/kg dan fenobarbital 3-4 mg/kg kurang tepat karena Mutasi gen BCR-ABL CML.",
+        "E": "SALAH. Diazepam oral 0,5 mg/kg dan asam valproat 15-40 mg/kg kurang tepat karena Mutasi gen APC Familial polyposis."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi laki-laki berusia 7 hari dibawa oleh ayahnya ke IGD RS dengan karena bayi malas minum. Jika disentuh, bayi menjadi kaku. Riwayat persalinan normal oleh dokter umum. Perawatan tali pusar pasien dengan membubuhkan daun-daun yang ditumbuk menjadi ramuan. Pemeriksaan fisik didapatkan bayi sadar, carper mouth, perut keras seperti papan, dan anggota gerak dalam posisi seperti petinju. Apakah tatalaksana yang dapat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol 30 mg/kg/hari selama 7-10 hari",
+        "B": "Penicillin procain 100 IU/kg selama 10-14 hari",
+        "C": "Penicillin procain 1.000 IU/kg selama 7-10 hari",
+        "D": "Tetrasiklin 50 mg/kg/hari",
+        "E": "Metronidazol 30 mg/kg/hari selama 10-14 hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Metronidazol 30 mg/kg/hari selama 7-10 hari). Ringkasan klinis: FAKTOR RESIKO ;  Riwayat melahirkan di dukun beranak ;  Pemotongan tali pusar tidak steril → infeksi tali pusat Merupakan penyakit spastik paralitik akut Etiologi : Clostridium tetani (pora letak terminal) Menghasilkan toksin: hemolysin/ tetanolysin, neurotoksin/ tetanospasmin Sumber: IDAI. 2008. Buku Ajar Neonatologi. TETANUS NEONATORUM 3B UCIT8483 MANIFESTASI KLINIS ;  Irritable, lemah ;  Tidak mau menyusu, mulut mencucu → carper mouth ;  Kekakuan otot masseter → trismus ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metronidazol 30 mg/kg/hari selama 7-10 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Penicillin procain 100 IU/kg selama 10-14 hari kurang tepat karena Dosis seharusnya 100.000 IU/kg SD selama 7-10 hari.",
+        "C": "SALAH. Penicillin procain 1.000 IU/kg selama 7-10 hari kurang tepat karena Dosis seharusnya 100.000 IU/kg SD selama 7-10 hari.",
+        "D": "SALAH. Tetrasiklin 50 mg/kg/hari kurang tepat karena Jika pasien alergi penicillin dan berusia >8 tahun.",
+        "E": "SALAH. Metronidazol 30 mg/kg/hari selama 10-14 hari kurang tepat karena Durasi seharusnya 7-10 hari saja UCIT8483."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Bayi berusia 14 hari dibawa ke IGD puskesmas karena tampak sesak, muntah banyak dan perut membesar. Riwayat persalinan bayi prematur 30 minggu. Pada pemeriksaan tanda vital HR 150x/menit, RR 50x/menit, T 38.5o C, abdomen distensi, teraba massa, terdengar murmur kontinyu pada auskultasi jantung. Pada pemeriksaan radiologis didapatkan pneumatosis intestinal. Apakah tatalaksana yang dilakukan terhadap pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rawat jalan dengan antibiotik oral",
+        "B": "Bolus IV glukosa 10%",
+        "C": "Beri ASI segera sebelum merujuk",
+        "D": "Rawat inap dengan antibiotik parenteral",
+        "E": "Pasang IV line dan NGT sebelum merujuk"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Pasang IV line dan NGT sebelum merujuk). Ringkasan klinis: Sumber: IDAI. 2008. Buku Ajar Neonatologi. Sindrom nekrosis intestinal akut pada neonatus yang ditandai oleh kerusakan intestinal berat akibat gabungan jejas vaskular, mukosa, dan metabolik (dan faktor lain yang belum diketahui) pada usus yang imatur. Patogen bakteri dan virus yang diduga berperan adalah E. coli, Klebsiella, S. epidermidis, Clostridium sp, coronavirus dan rotavirus FAKTOR RESIKO ;  Prematur (<28 minggu) ;  BBLSR atau BBLR ;  Diberikan susu formula NECROTIZING ENTEROCOLITIS 1 MANIFESTASI KLINIS ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rawat jalan dengan antibiotik oral kurang tepat karena Bayi tidak dapat dirawat jalan, perlu rujukan kebedah anak.",
+        "B": "SALAH. Bolus IV glukosa 10% kurang tepat karena Tatalaksana jika neonatus hipoglikemia.",
+        "C": "SALAH. Beri ASI segera sebelum merujuk kurang tepat karena Bayi harus dipuasakan.",
+        "D": "SALAH. Rawat inap dengan antibiotik parenteral kurang tepat karena Bayi tidak dapat dirawat inap di puskesmas, perlurujukan ke bedah anak.",
+        "E": "BENAR. Pasang IV line dan NGT sebelum merujuk merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Tumbuh Kembang & Pediatri Sosial",
+      "pertanyaan": "Seorang bayi berusia 4 bulan mengalami sesak napas mendadak, suara serak, biduran menyeluruh, serta penurunan tekanan darah 15 menit setelah menerima suntikan DPT-HB-Hib dosis kedua dan polio tetes. Pasien segera mendapat epinefrin intramuskular dan stabil setelah observasi di IGD. Bagaimana rencana kelanjutan imunisasi komponen DPT pasien pada kunjungan usia 6 bulan mendatang?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan pemberian DPT dengan premedikasi kortikosteroid dan antihistamin di klinik",
+        "B": "Mengganti vaksin DPT sel utuh menjadi DTaP aselular pada kunjungan berikut",
+        "C": "Menunda vaksinasi DPT selama tiga bulan sambil memantau kadar antibodi spesifik",
+        "D": "Menghentikan komponen DPT selanjutnya secara permanen akibat riwayat reaksi anafilaksis",
+        "E": "Memberikan vaksin DPT dalam dosis terbagi seperempat bagian tiap dua minggu"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Reaksi anafilaksis yang terjadi sesaat setelah pemberian vaksin merupakan kondisi kegawatdaruratan tipe I yang menjadi kontraindikasi absolut untuk pemberian dosis lanjutan vaksin yang sama. Pada kasus ini, bayi mengalami tanda anafilaksis klasik (sesak, suara serak/edema laring, urtikaria luas, dan hipotensi) 15 menit pasca-penyuntikan DPT-HB-Hib, sehingga komponen DPT tidak boleh diulang kembali di fasilitas pelayanan kesehatan mana pun. Berbeda dengan kejadian ikutan berupa demam tinggi >=40,5°C, menangis terus-menerus >=3 jam, atau episode hipotonik-hiporesponsif yang hanya berstatus peringatan (precaution), anafilaksis bersifat mutlak melarang paparan ulang. Jika komponen alergen spesifik belum teridentifikasi, vaksin lain seperti Hib atau hepatitis B dapat dievaluasi terpisah di pusat rujukan alergi imunologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian premedikasi kortikosteroid dan antihistamin tidak mampu mencegah reaksi anafilaksis berat yang diperantarai IgE terhadap komponen vaksin pada paparan ulang.",
+        "B": "SALAH. Baik DTwP maupun DTaP mengandung antigen pertusis, toksoid difteri, dan tetanus serta eksipien serupa sehingga tetap berisiko memicu anafilaksis ulang yang fatal.",
+        "C": "SALAH. Menunda vaksinasi beberapa bulan atau memantau kadar antibodi tidak menghilangkan sensitisasi alergi tipe I terhadap komponen vaksin tersebut.",
+        "D": "BENAR. Reaksi anafilaksis setelah vaksinasi DPT merupakan kontraindikasi absolut untuk pemberian dosis komponen DPT berikutnya secara permanen.",
+        "E": "SALAH. Teknik pemberian dosis terbagi tidak boleh dilakukan secara sembarangan di layanan primer pada pasien dengan riwayat anafilaksis karena berisiko tinggi menimbulkan syok ulang."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi baru lahir dari ibu dengan status HIV (+). Selama kehamilan ibu rutin mengonsumsi ARV dan memeriksakan kehamilannya. Persalinan dilakukan secara SC dan bayi lahir aterm. Setelah lahir bayi langsung menangis, tonus baik. Pemeriksaan fisik dan tanda vital tidak ditemukan kelainan. Ibu berencana memberikan susu formula kepada bayinya. Apakah tatalaksana yang diberikan kepada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tidak ada, ibu diedukasi untuk tetap mengonsumsi ARV",
+        "B": "Profilaksis zidovudine hingga usia 6 minggu",
+        "C": "Profilaksis zidovudine + nevirapine hingga usia 6 minggu",
+        "D": "Profilaksis kotrimoksazol 4-6 mg/kgBB",
+        "E": "Imunisasi hepatitis B dan OPV sebelum pasien pulang"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Profilaksis zidovudine hingga usia 6 minggu). Ringkasan klinis: FAKTOR RISIKO TRANSMISI ;  Jumlah virus, kadar CD4, infeksi penyerta, ketuban pecah dini, persalinan pervaginam, prematuritas, pemberian ASI, mixed feeding (ASI + susu formula bersama-sama) Sumber: Pelayanan Kesehatan Neonatal Esensial. Kemenkes. 2019. BAYI DARI IBU DENGAN HIV 3A DIAGNOSIS ;  Diagnosis pada bayi dilakukan dengan tes virologis sejak usia 6 minggu Risiko penularan HIV dari ibu ke bayi sebesar 5-10% selama kehamilan, 10-20% saat persalinan pervaginam, dan 5-20% melalui ASI PEMBERIAN ARV PROFILAKSIS ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tidak ada, ibu diedukasi untuk tetap mengonsumsi ARV kurang tepat karena Bayi tetap perlu profilaksis ARV.",
+        "B": "BENAR. Profilaksis zidovudine hingga usia 6 minggu merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Profilaksis zidovudine + nevirapine hingga usia 6 minggu kurang tepat karena Profilaksis dengan Nevirapine diberikan jikabayi diberi ASI.",
+        "D": "SALAH. Profilaksis kotrimoksazol 4-6 mg/kgBB kurang tepat karena Diberikan setelah usia 6 minggu.",
+        "E": "SALAH. Imunisasi hepatitis B dan OPV sebelum pasien pulang kurang tepat karena OPV merupakan live attenuated vaccine, untuk bayi HIV diberikan yang IPV."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi perempuan berusia 1 minggu datangg diantar orang tua ke IGD karena tangan menggenggam kaku dan sempat kejang. Pasien juga demam sejak 2 hari yang lalu sudah diberikan penurun panas. Bayi lahir di rumah dibantu oleh dukun di desa. Tidak pernah kontrol ke faskes sejak kehamilan. Pada pemeriksaan fisik didapatkan HR 120, RR 40, Suhu 38.9, eritema umbilicus, risus sardonicus, perut papan. Tatalaksana yang tepat untuk menetralisir toxin yang belum berikatan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HTIg 500 IU IM",
+        "B": "Metronidazole",
+        "C": "ATS 500 IU IM",
+        "D": "Diazepam IV",
+        "E": "Wound treatment"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Bayi usia 1 minggu dengan riwayat persalinan non-medis oleh dukun, eritema umbilikus, trismus/risus sardonicus, kejang, dan perut papan mengalami tetanus neonatorum akibat infeksi Clostridium tetani. Eksotoksin tetanospasmin menghambat pelepasan neurotransmiter inhibisi (GABA dan glisin) sehingga menimbulkan spasme otot generalisata. Untuk menetralisir toksin yang belum terikat jaringan saraf diberikan HTIg 500 IU IM, disertai metronidazol untuk eradikasi kuman, diazepam untuk mengatasi spasme, serta perawatan tali pusat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Human Tetanus Immunoglobulin (HTIg) dosis tunggal 500 IU IM merupakan terapi pilihan untuk mengikat dan menetralisir toksin tetanospasmin bebas sebelum berikatan secara ireversibel dengan sistem saraf pusat.",
+        "B": "SALAH. Metronidazol berfungsi mengeradikasi bakteri Clostridium tetani penghasil toksin, bukan menetralisir toksin bebas yang telah dilepaskan.",
+        "C": "SALAH. Dosis terapeutik anti-tetanus serum (ATS) pada tetanus neonatorum jauh lebih tinggi (umumnya 10.000 IU), bukan 500 IU, serta memiliki risiko reaksi hipersensitivitas lebih besar dibanding HTIg.",
+        "D": "SALAH. Diazepam intravena digunakan untuk mengontrol spasme otot dan kejang, bukan untuk menetralisir toksin tetanospasmin.",
+        "E": "SALAH. Perawatan luka tali pusat penting untuk membersihkan fokus infeksi lokal, tetapi tidak dapat menetralisir toksin tetanus yang sudah beredar di sirkulasi."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Pediatri - Gastroenterohepatologi",
+      "pertanyaan": "Seorang bayi laki-laki berusia 7 bulan dibawa ibunya karena diare cair menetap hingga hari ke-17 pasca episode gastroenteritis akut. Feses tampak berbusa, berbau asam, disertai kemerahan berat di area perianal yang memburuk tiap kali defekasi. Bayi masih mendapat ASI dan diselingi susu formula sejak sakit, tanpa demam maupun feses berdarah. Pemeriksaan feses rutin menunjukkan pH 5,0 dan uji zat pereduksi positif (+2), sedangkan leukosit feses negatif. Apakah tata laksana nutrisi yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan antibiotik metronidazol oral dan memuasakan bayi selama 24 jam",
+        "B": "Menghentikan ASI sementara dan memberikan susu formula terhidrolisis ekstensif",
+        "C": "Melanjutkan ASI dan mengganti susu formula dengan formula bebas laktosa sementara",
+        "D": "Mengganti seluruh asupan cairan dengan larutan glukosa-elektrolit intravena",
+        "E": "Menambahkan suplementasi enzim laktase rutin dengan formula tinggi laktosa"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diare persisten pasca-infeksi akut sering menyebabkan kerusakan brush border enterosit dan atrofi vili usus, sehingga produksi enzim laktase menurun dan memicu intoleransi laktosa sekunder. Fermentasi laktosa yang tidak terserap oleh bakteri kolon menghasilkan asam lemak rantai pendek dan gas hidrogen, yang secara klinis tampak sebagai feses berbusa, berbau asam, ruam popok perianal, pH feses <5,5, serta uji zat pereduksi positif. Pada kondisi ini, pemberian ASI tetap dilanjutkan karena mengandung faktor pertumbuhan epidermal dan imunoglobulin sekretorik untuk pemulihan mukosa, sementara susu formula diganti ke formula bebas laktosa selama 2–4 minggu disertai suplementasi zink.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diare persisten tanpa tanda infeksi invasif tidak memerlukan metronidazol empiris, dan pemuasaan justru memperberat atrofi mukosa usus.",
+        "B": "SALAH. Penghentian ASI tidak dibenarkan pada intoleransi laktosa sekunder karena ASI mengandung faktor trofik dan imunologis yang mempercepat regenerasi mukosa usus.",
+        "C": "BENAR. Intoleransi laktosa sekunder pasca-gastroenteritis ditatalaksana dengan melanjutkan ASI serta mengganti susu formula sapi dengan formula bebas laktosa sementara hingga vili usus pulih.",
+        "D": "SALAH. Nutrisi parenteral atau cairan intravena total tidak diindikasikan selama pasien masih mampu menerima asupan enteral tanpa dehidrasi berat.",
+        "E": "SALAH. Pemberian formula tinggi laktosa tetap memperberat diare osmotik dan ekskoriasi perianal sebelum aktivitas enzim laktase di brush border kembali adekuat."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi laki-laki baru dilahirkan UK 33-34 minggu dari seorang ibu G4P3A0 dengan preeklamsia berat secara section secarea. Pada saat dilahirkan bayi tidak menangis. Kemudian dengan sigap petugas melakukan langkah awal tehadap bayi baru lahir. Pada pemeriksaan fisik ulang didapatkan HR 40. Kemudian dilakukan VTP, setelah evalusi ulang denyut nadi tidak teraba, dilanjutkan dengan VTP dan pijat jantung. Kapan petugas dapat menghentikan resusitasi pada bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Jika detak jantung tetap tidak terdeteksi setelah resusitasi selama 5 menit",
+        "B": "Jika detak jantung tetap tidak terdeteksi setelah resusitasi selama 10 menit",
+        "C": "Jika detak jantung tetap tidak terdeteksi setelah resusitasi selama 15 menit",
+        "D": "Jika detak jantung tetap tidak terdeteksi setelah resusitasi selama 30 menit",
+        "E": "Jika detak jantung tetap tidak terdeteksi setelah resusitasi selama 20 menit"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi prematur yang tidak bernapas saat lahir dengan frekuensi jantung tetap di bawah 60 kali/menit memerlukan ventilasi tekanan positif yang dikombinasikan dengan kompresi dada. Sesuai pembaruan pedoman resusitasi neonatus AHA/NRP, jika seluruh langkah resusitasi adekuat telah dilakukan namun denyut jantung tetap tidak terdeteksi, tim medis dapat mempertimbangkan penghentian resusitasi pada menit ke-20 setelah lahir. Keputusan penghentian resusitasi harus dikomunikasikan secara jelas dan empatik bersama keluarga serta tim resusitasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lima menit belum cukup untuk mengevaluasi keberhasilan resusitasi kardiopulmoner neonatus yang terkoordinasi.",
+        "B": "SALAH. Batas waktu 10 menit merupakan rekomendasi pedoman resusitasi neonatus edisi lama sebelum pembaruan AHA 2020.",
+        "C": "SALAH. Lima belas menit bukan merupakan batas waktu standar yang ditetapkan dalam pedoman resusitasi neonatus.",
+        "D": "SALAH. Tiga puluh menit melampaui batas waktu rekomendasi standar resusitasi neonatus pada kondisi asistol menetap.",
+        "E": "BENAR. Berdasarkan pedoman resusitasi neonatus terkini (AHA/NRP edisi ke-8 dan pembaruan IDAI), penghentian resusitasi dapat dipertimbangkan setelah berdiskusi dengan tim dan keluarga apabila detak jantung tetap tidak terdeteksi setelah 20 menit upaya resusitasi yang adekuat."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Perinatologi & Ikterus Neonatorum",
+      "pertanyaan": "Bayi laki-laki lahir spontan pada usia gestasi 38 minggu dengan berat lahir 2.050 gram (kecil masa kehamilan) dan skor APGAR 8/9. Bayi tampak bugar, menangis kuat, tonus otot baik, serta tidak menunjukkan distress napas maupun kejang. Pemeriksaan skrining glukosa darah pada usia 2 jam setelah menyusu awal menunjukkan hasil 31 mg/dL. Langkah penatalaksanaan awal paling tepat sesuai panduan AAP/IDAI untuk pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan infus dekstrosa 12,5% melalui kateter vena umbilikalis tanpa menyusui",
+        "B": "Segera pasang akses vena dan berikan bolus dekstrosa 10% 2 mL/kgBB",
+        "C": "Segera beri minum ASI/formula atau gel dekstrosa 40% lalu cek ulang 1 jam",
+        "D": "Berikan injeksi glukagon intramuskular 0,2 mg/kgBB dan evaluasi 30 menit",
+        "E": "Observasi klinis saja selama 6 jam tanpa pemberian intervensi nutrisi tambahan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi kecil masa kehamilan (KMK/IUGR) memiliki cadangan glikogen hati dan jaringan lemak yang terbatas sehingga rentan mengalami hipoglikemia transisional pada jam-jam awal kehidupan. Pada usia 0–4 jam pertama, sesuai algoritma skrining dan tata laksana AAP/IDAI, bayi berisiko yang bugar dan asimtomatik dengan kadar glukosa darah antara 25 hingga <40 mg/dL tidak langsung memerlukan dekstrosa intravena. Langkah awal yang tepat adalah segera memberikan minum ASI atau susu formula (dapat didahului gel dekstrosa 40% bukal sesuai protokol modern) dan mengulang pemeriksaan glukosa darah 1 jam pascapemberian minum. Terapi dekstrosa intravena baru diberikan jika glukosa darah tetap di bawah ambang target setelah pemberian minum atau jika muncul gejala klinis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan kateter vena umbilikalis dengan dekstrosa konsentrasi tinggi tanpa indikasi kegagalan terapi enteral atau gejala neurologis merupakan tindakan invasif yang berlebihan.",
+        "B": "SALAH. Bolus dekstrosa intravena pada jam-jam pertama hanya diindikasikan bila bayi menunjukkan gejala klinis, kadar glukosa <25 mg/dL, atau gagal naik setelah pemberian minum awal.",
+        "C": "BENAR. Bayi berisiko usia <4 jam yang bugar dengan hipoglikemia asimtomatik (25–40 mg/dL) ditangani awal dengan pemberian minum segera (atau gel dekstrosa 40%) dan evaluasi ulang 1 jam kemudian.",
+        "D": "SALAH. Glukagon intramuskular hanya dipertimbangkan pada hipoglikemia refrakter atau hiperinsulinisme berat dengan akses vena sulit, dan kurang efektif pada bayi KMK yang cadangan glikogennya menipis.",
+        "E": "SALAH. Membiarkan bayi KMK dengan glukosa darah 31 mg/dL tanpa intervensi nutrisi selama 6 jam berisiko menyebabkan penurunan glukosa lebih lanjut hingga cedera otak."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi laki -laki berusia 5 hari dirujuk oleh bidan ke rumah sakit karena tidak dapat menyusu karena mengalami kekakuan pada mulut hingga badannya. Riwayat bayi lahir ditolong dukun beranak. Pemeriksaan tanda vital didapatkan HR 140, RR 40, T 37,6. Pada pemeriksaan fisik didapatkan tonus otot spasm (+), trismus (+) dan umbilikus bayi tercium bau busuk, pus (+). Tatalaksana yang paling tepat untuk pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam IV dalam 24 jam",
+        "B": "Pemberian spatula pada rahang pasien",
+        "C": "Resusitasi cairan",
+        "D": "Ventilator mekanik",
+        "E": "Pemberian antibiotik metronidazol"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi baru lahir dengan riwayat persalinan non-medis yang mengalami trismus, kekakuan umum, tidak bisa menyusu, serta tali pusat berbau busuk dan bernanah merupakan kasus tetanus neonatorum. Kondisi ini terjadi akibat kontaminasi spora Clostridium tetani pada luka tali pusat yang kemudian melepaskan neurotoksin tetanospasmin ke sistem saraf pusat. Tata laksana komprehensif mencakup netralisasi toksin dengan HTIG atau ATS, eradikasi bakteri dengan antibiotik lini pertama metronidazol intravena, pengendalian spasme dengan diazepam, serta perawatan tali pusat steril.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diazepam memang diperlukan untuk mengendalikan spasme otot pada tetanus, tetapi pemberiannya harus dititrasi secara hati-hati sesuai derajat kejang dan bukan merupakan terapi kausal terhadap bakteri penyebab.",
+        "B": "SALAH. Pemasangan benda atau spatula ke dalam mulut pasien tetanus sangat dikontraindikasikan karena dapat memicu spasme laring dan cedera rongga mulut.",
+        "C": "SALAH. Resusitasi atau rumatan cairan hanya berperan sebagai terapi suportif dan tidak dapat menghentikan produksi tetanospasmin oleh bakteri.",
+        "D": "SALAH. Ventilator mekanik hanya diindikasikan apabila terjadi gagal napas atau apneu akibat spasme otot pernapasan dan laring yang berat.",
+        "E": "BENAR. Metronidazol merupakan antibiotik pilihan utama pada tetanus neonatorum untuk mengeradikasi bakteri anaerob Clostridium tetani sebagai sumber penghasil toksin di tali pusat."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi baru lahir berusia 5 jam dibawa oleh orang tuanya ke IGD karena mengalami kejang dan lemas. Proses persalinan dibantu oleh bidan, cukup bulan, berat lahir 4000 g, skor APGAR 9/10. Pemeriksaan fisik menunjukkan kesadaran apatis, hipotoni, dan kadar gula darah bayi 35 mg/dl. Ibu memiliki riwayat diabetes mellitus. Tatalaksana yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "D10% 6 mg/kgBB → dosis tidak sesuai",
+        "B": "D10% 2cc/kgBB/menit → laju terlalu cepat",
+        "C": "D40% 2cc/kgBB → konsentrasi terlalu pekat",
+        "D": "D10% 2cc/kgBB",
+        "E": "D10% 6 mg/kgBB/menit → tidak sesuai protokol SKDI 3B Tatalaksana: D10% 2cc/kgBB"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis pasien adalah hipoglikemia neonatus simtomatik pada bayi besar untuk masa kehamilan akibat riwayat diabetes melitus maternal. Kelebihan sekresi insulin pankreas bayi menyebabkan penurunan cepat cadangan glukosa pasca lahir hingga menimbulkan kejang dan penurunan kesadaran. Penanganan awal segera diberikan melalui bolus intravena Dextrose 10% 2 cc/kgBB, diikuti terapi rumatan GIR dan evaluasi ulang kadar glukosa darah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Satuan 6 mg/kgBB bukan dosis bolus standar untuk mengatasi hipoglikemia akut pada neonatus.",
+        "B": "SALAH. Memberikan D10% dengan kecepatan 2 cc/kgBB per menit terlalu cepat dan berpotensi memicu fluktuasi glukosa serta osmolalitas darah yang berbahaya.",
+        "C": "SALAH. D40% terlalu hiperosmolar untuk neonatus dan dapat menyebabkan nekrosis vena perifer maupun perdarahan intraventrikular.",
+        "D": "BENAR. Bolus D10% dengan dosis 2 cc/kgBB intravena adalah tata laksana lini pertama pada hipoglikemia neonatus yang disertai gejala neurologis seperti kejang.",
+        "E": "SALAH. Angka 6 mg/kgBB/menit mengacu pada laju infus glukosa rumatan (GIR) pasca-bolus, bukan terapi inisial pada bayi kejang."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 23 tahun hamil G1P0A0 datang ke IGD dengan keluhan bayi belum lahir. Pasien sebelumnya sudah dipimpin persalinan oleh dukun sejak 3 jam yg lalu. Pasien datang ke dukun 26 jam yang lalu. Pasien saat ini merasa kelelahan untuk mengejan. Pemeriksaan fisik TD 110/70 mmHg, HR 84 x/menit, RR 20 x/menit, T 36,6 C, DJJ (+) 146 x/menit. Pada pemeriksaan dalam teraba cervix pembukaan lengkap dengan kepala di station +4. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ekstraksi forceps",
+        "B": "Ekstraksi vakum",
+        "C": "Pimpin persalinan",
+        "D": "Rehidrasi dan miring kiri",
+        "E": "Batang laminaria"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Ekstraksi forceps). Ringkasan klinis: K L A S I F I K A S I 3B Persalinan Patologis Persalinan Memanjang Persalinan Terhambat/Kasep Persalinan Macet Dilatasi Cervix Berhenti Fase Delselerasi Memanjang Penurunan Berhenti Fase Latern Memanjang Diatasi Cervix Fase Aktif Terhambat Penurunan Terhambat Persalinan Lama Kala II lama PERSALINAN PATOLOGIS Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ekstraksi forceps merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Ekstraksi vakum kurang tepat karena Jika ibu masih kuat mengejan.",
+        "C": "SALAH. Pimpin persalinan kurang tepat karena Tatalaksana kala II partus fisiologis.",
+        "D": "SALAH. Rehidrasi dan miring kiri kurang tepat karena Tatalaksana awal gawat janin.",
+        "E": "SALAH. Batang laminaria kurang tepat karena Pematangan cervix."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pediatri (Nutrisi & Penyakit Metabolik)",
+      "pertanyaan": "Seorang bayi laki-laki berusia 6 minggu yang lahir di rumah ditolong dukun beranak dan mendapat ASI eksklusif dibawa ke IGD akibat kejang umum serta muntah proyektil. Pemeriksaan menunjukkan bayi sangat pucat, ubun-ubun besar membonjol tegang, dan pupil anisokor dengan hasil laboratorium Hb 6,4 g/dL, trombosit 310.000/µL, PT 68 detik, aPTT 92 detik, dan fibrinogen normal. Tata laksana hemostatik segera yang paling tepat untuk kondisi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi vitamin K1 1 mg intramuskular tunggal sambil menunggu hasil pemeriksaan CT scan kepala",
+        "B": "Transfusi konsentrat trombosit 10 mL/kgBB segera untuk menghentikan perdarahan intrakranial yang sedang berlangsung",
+        "C": "Pemberian vitamin K1 1-2 mg intravena lambat disertai transfusi fresh frozen plasma 10-15 mL/kgBB",
+        "D": "Pemberian asam traneksamat intravena sebagai monoterapi sambil menunda pemberian produk darah beku",
+        "E": "Pemberian kriopresipitat 15 mL/kgBB segera karena kecurigaan defisiensi faktor VIII atau fibrinogen"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Perdarahan akibat Defisiensi Vitamin K (PDVK) tipe lambat muncul pada usia 2 minggu hingga 6 bulan, hampir selalu pada bayi ASI eksklusif yang tidak mendapat profilaksis injeksi vitamin K1 saat lahir karena kadar vitamin K dalam ASI sangat rendah. Gambaran koagulasi menunjukkan pemanjangan nyata PT dan aPTT dengan jumlah trombosit serta fibrinogen normal akibat defisiensi karboksilasi faktor II, VII, IX, dan X. Pada kasus yang sudah disertai perdarahan intrakranial, tata laksana darurat meliputi pemberian vitamin K1 1-2 mg intravena lambat (menghindari jalur intramuskular) disertai transfusi Fresh Frozen Plasma (FFP) 10-15 mL/kgBB untuk menyediakan faktor pembekuan aktif secara instan, serta transfusi PRC bila anemia berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Injeksi intramuskular dikontraindikasikan pada kondisi koagulopati berat karena berisiko menimbulkan hematoma otot masif, dan vitamin K1 tunggal memerlukan beberapa jam untuk mensintesis faktor pembekuan baru.",
+        "B": "SALAH. Jumlah trombosit pasien normal (310.000/µL) sehingga koagulopati tidak disebabkan oleh trombositopenia maupun gangguan hemostasis primer.",
+        "C": "BENAR. Perdarahan akibat defisiensi vitamin K (PDVK) tipe lambat dengan perdarahan intrakranial wajib segera diterapi dengan vitamin K1 1-2 mg intravena lambat disertai transfusi FFP 10-15 mL/kgBB.",
+        "D": "SALAH. Asam traneksamat hanya menghambat fibrinolisis dan tidak menggantikan defisiensi faktor pembekuan II, VII, IX, dan X yang bergantung pada vitamin K.",
+        "E": "SALAH. Kriopresipitat hanya kaya faktor VIII, faktor XIII, faktor von Willebrand, dan fibrinogen yang hasilnya normal pada pasien ini, bukan faktor koagulasi kompleks protrombin."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang bayi laki-laki lahir secara pervaginam dengan usia kehamilan 35 minggu di RS. Bayi lahir tidak menangis spontan dan tonus otot buruk. Berat badan bayi 2000 gram. Dokter telah melakukan penanganan awal. Kemudian dievaluasi, bayi tidak bernafas spontan, LDJ 90 x/menit, RR 70 x/menit, dan Suhu 36,7oC. Dan pada pemeriksaan fisik didapatkan retraksi interkostal (+). Tatalaksana berikutnya yang tepat untuk pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan VTP + epinefrin 0.2 mg IV",
+        "B": "Berikan oksigen aliran bebas",
+        "C": "Berikan CPAP dengan PEEP 7 cmH2O",
+        "D": "Melakukan VTP + kompresi dada",
+        "E": "Melakukan VTP"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Setelah langkah awal resusitasi neonatus pada bayi prematur (usia gestasi 35 minggu, BB 2000 gram), dilakukan evaluasi pernapasan dan laju denyut jantung (LDJ). Karena bayi belum bernapas spontan dan LDJ terukur 90 x/menit (<100 x/menit), indikasi mutlak tindakan selanjutnya adalah segera memulai Ventilasi Tekanan Positif (VTP). Pemberian CPAP hanya diperbolehkan bila LDJ ≥100 x/menit dengan napas spontan, sedangkan kompresi dada maupun epinefrin baru diindikasikan jika LDJ <60 x/menit pasca-VTP efektif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian epinefrin hanya diindikasikan apabila LDJ tetap <60 x/menit setelah dilakukan VTP efektif dan kompresi dada terkoordinasi, dengan dosis 0,01–0,03 mg/kgBB IV.",
+        "B": "SALAH. Oksigen aliran bebas hanya diberikan bila bayi bernapas spontan dengan LDJ ≥100 x/menit yang mengalami sianosis sentral menetap tanpa distress napas berat.",
+        "C": "SALAH. Pemberian CPAP hanya dibenarkan apabila bayi sudah bernapas spontan dengan LDJ ≥100 x/menit yang disertai usaha napas berat atau retraksi, sedangkan pasien ini memiliki LDJ 90 x/menit dan belum bernapas spontan.",
+        "D": "SALAH. Kompresi dada baru dimulai jika LDJ <60 x/menit meskipun telah diberikan VTP yang efektif selama 30 detik.",
+        "E": "BENAR. Setelah langkah awal resusitasi, bayi masih tidak bernapas spontan dan memiliki LDJ 90 x/menit (<100 x/menit), sehingga tindakan selanjutnya yang wajib segera dilakukan adalah Ventilasi Tekanan Positif (VTP)."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 40 tahun G5P3A1 UK 38+4 minggu dirujuk ke RS dengan keluhan bayi tidak kunjung lahir. Pasien datang ke dukun sejak 26 jam yang lalu. Dipimpin persalinan sejak 2 jam lalu tapi bayi tidak kunjung lahir. Pasien Riwayat melahirkan SC lima kali, anak terakhir berusia 2 tahun. Pemeriksaan fisik TD 110/70 mmHg, HR 87 x/menit, RR 20 x/menit, T 36,6˚C, TB 135 cm. Pemeriksaan dalam cervix pembukaan lengkap. Teraba Panjang konjugata diagonal pasien 9 cm. Apakah tatalaksana pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Membrane stripping",
+        "B": "Vakum",
+        "C": "Pimpin persalinan",
+        "D": "Forceps",
+        "E": "SC"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (SC). Ringkasan klinis: CEPHALOPELVIC DISPROPORTION (CPD) UCIT8483 CEPHALOPELVIC DISPROPORTION (CPD) DEFINISI Hambatan persalinan karena ukura kepala janin dan pelvis maternal tidak sesuai FAKTOR RISIKO ;  Ibu dengan TB rendah ;  Usia tua ;  Bayi dengan kelainan kongenital (Makrosomia, Hidrosefalus, Makrosefali) Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Membrane stripping kurang tepat karena Stimulasi persalinan, terutama pada postdate dan postterm.",
+        "B": "SALAH. Vakum kurang tepat karena Tatalaksana persalinan macet/lama tanpa DKP dengankemampuan mengejan ibu baik.",
+        "C": "SALAH. Pimpin persalinan kurang tepat karena Tatalaksana kala II partus fisiologis UCIT8483.",
+        "D": "SALAH. Forceps kurang tepat karena Tatalaksana persalinan macet/lama tanpa DKP dengankemampuan mengejan ibu buruk.",
+        "E": "BENAR. SC merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pediatri (Nutrisi & Penyakit Metabolik)",
+      "pertanyaan": "Seorang anak perempuan berusia 14 bulan dibawa dengan keluhan diare kronik selama satu bulan disertai ruam merah bersisik basah yang berbatas tegas di sekitar mulut, area perianal, dan ujung jari tangan maupun kaki. Kelainan kulit tersebut disertai kerontokan rambut difus serta iritabilitas dan tidak menunjukkan perbaikan setelah pemberian salep mikonazol selama dua minggu. Tata laksana spesifik yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian suplementasi seng elemental 1-3 mg/kgBB/hari secara oral dan evaluasi perbaikan klinis",
+        "B": "Penggantian antijamur topikal dengan salep flukonazol oral dosis tinggi selama empat minggu",
+        "C": "Pemberian kortikosteroid sistemik jangka pendek untuk menekan peradangan kulit perioral dan perianal",
+        "D": "Eliminasi total protein susu sapi dan pemberian susu formula hidrolisat ekstensif selama 6 bulan",
+        "E": "Pemberian antibiotik topikal mupirosin disertai suplementasi niasin untuk mengatasi dermatitis pelagra"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Akrodermatitis enteropatika (baik bentuk kongenital akibat mutasi transporter ZIP4 maupun defisiensi seng didapat akibat diare kronik atau malabsorpsi) bermanifestasi klinis dengan trias klasik berupa dermatitis simetris berbatas tegas pada area periorifisial (perioral, perianal, periokular) dan akral, alopesia, serta diare kronik. Pasien juga sering mengalami iritabilitas, penyembuhan luka lambat, dan rentan terhadap superinfeksi Candida atau bakteri pada lesi kulitnya sehingga kerap salah didiagnosis sebagai kandidiasis refrakter. Suplementasi seng elemental oral dengan dosis 1-3 mg/kgBB/hari menghasilkan perbaikan dramatis pada nafsu makan, perilaku, diare, dan penyembuhan lesi kulit dalam hitungan hari hingga minggu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Trias diare kronik, alopesia difus, dan lesi eritematosa-skuamosa simetris periorifisial dan akral yang gagal dengan antijamur mengarah pada defisiensi seng (akrodermatitis enteropatika) yang diterapi dengan seng elemental 1-3 mg/kgBB/hari.",
+        "B": "SALAH. Ruam akral dan perioral yang resisten terhadap antijamur topikal pada kasus ini bukan disebabkan oleh infeksi jamur sistemik sehingga flukonazol tidak akan mengatasi keluhan.",
+        "C": "SALAH. Kortikosteroid sistemik tidak mengoreksi defisiensi mikronutrien yang mendasari dan berisiko memperburuk infeksi sekunder pada lesi kulit yang terbuka.",
+        "D": "SALAH. Alergi protein susu sapi umumnya memicu proktokolitis atau dermatitis atopik pada lipatan fleksural, bukan lesi berbatas tegas periorifisial disertai alopesia akibat malabsorpsi seng.",
+        "E": "SALAH. Dermatitis pelagra akibat defisiensi niasin (vitamin B3) ditandai oleh ruam fotosensitif pada area terpapar matahari (seperti kalung Casal), bukan lesi periorifisial dan perianal pada bayi."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita 28 tahun, G2P1A0, usia kehamilan 32 minggu datang ke IGD dengan keluhan nyeri perut bagian bawah .keluar cairan bening maupun darah dari vagina disangkal . Pemeriksaan fisik menunjukkan kontraksi uterus 2 kali dalam 10 menit. Tanda vital Suh u tubuh 36,8, TD 110/70, denyut jantung janin 140 kali/menit. Pemeriksaan dalam menunjukkan pembukaan serviks 3 cm dan penipisan serviks 60%. Apakah tatalaksana awal kasus diatas??",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infus oksitoksin",
+        "B": "SC segera",
+        "C": "Menunggu persalinan secara alami",
+        "D": "Antibiotik dan lakukan persalinan pervaginam",
+        "E": "Tokolitik dan kortikosteroid"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami ancaman persalinan preterm (partus prematurus imminens) pada usia kehamilan 32 minggu yang ditandai kontraksi uterus teratur dan perubahan serviks (pembukaan 3 cm, pendataran 60%) dengan selaput ketuban utuh. Pemberian tokolitik (misalnya nifedipin) bertujuan menunda persalinan minimal 48 jam agar kortikosteroid (deksametason atau betametason) dapat bekerja optimal mematangkan surfaktan paru janin. Prinsip utama adalah stabilisasi ibu dan janin serta pemantauan ketat tanda infeksi atau kemajuan persalinan aktif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian oksitosin justru merangsang kontraksi uterus dan mempercepat persalinan prematur.",
+        "B": "SALAH. Seksio sesarea segera tidak diindikasikan karena kondisi ibu dan janin masih stabil tanpa gawat janin maupun kontraindikasi persalinan pervaginam.",
+        "C": "SALAH. Menunggu persalinan secara alami tanpa intervensi berisiko menyebabkan bayi lahir prematur dengan sindrom gawat napas neonatus.",
+        "D": "SALAH. Antibiotik tidak diindikasikan tanpa bukti ketuban pecah dini atau infeksi, serta persalinan tidak dipercepat sebelum pemberian pematangan paru.",
+        "E": "BENAR. Pada ancaman persalinan preterm di usia kehamilan 32 minggu (24–34 minggu) dengan pembukaan 3 cm dan ketuban utuh, tatalaksana awal adalah tokolitik untuk menunda persalinan dan kortikosteroid untuk pematangan paru janin."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 4 hari dibawa ibunya ke poli rumah sakit dengan keluhan bayi rewel dan belum BAB sejak lahir. Ibu memperhatikan perut anak tampak membesar, keluhan muntah 1x bewarna kehijauan. Pemeriksaan tanda vital HR 130x/menit, RR 34x/menit, suhu afebris. Pemeriksaan fisik tampak perut cembung dan tampak kontur usus, peristaltik meningkat, dan metallic sound (+). Pemeriksaan RT lumen rectum teraba sempit. Pemeriksaan barium enema tampak zona transisi segmen proximal yang lebar dan segmen distal yang menyempit. Apakah tatalaksana awal pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prosedur pembuatan stoma",
+        "B": "Pemberian laksatif oral",
+        "C": "Pemberian antibiotik oral & observasi",
+        "D": "Irigasi/evakuasi feses dengan saline melalui rektum",
+        "E": "Pemberian cairan & antiemetik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Irigasi/evakuasi feses dengan saline melalui rektum). Ringkasan klinis: K L A S I F I K A S I PATOFISIOLOGI GEJALA DAN TANDA KLINIS Tidak terbentuknya ganglion parasimpatik intramural pada kolon distal, tidak terbentuk sel ganglionik pada plexus myentericus (Auerbach) dan plexus submucosal (Meissner). 80% 🡪 rectosigmoid (short segment) ;  Mekoneum keluar terlambat (>24 jam) ;  Muntah hijau / billous ;  Distensi abdomen ;  Bising usus meningkat ;  Sulit BAB sehingga harus dibantu pencahar HIRSCHSPRUNG DISEASE = “ MEGACOLON CONGENITAL “ 2 Sumber : Buku ajar ilmu bedah,ed.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prosedur pembuatan stoma kurang tepat karena Bukan tatalaksana awal.",
+        "B": "SALAH. Pemberian laksatif oral kurang tepat karena Tidak tepat, pasien NPO.",
+        "C": "SALAH. Pemberian antibiotik oral & observasi kurang tepat karena Tidak tepat, pasien NPO.",
+        "D": "BENAR. Irigasi/evakuasi feses dengan saline melalui rektum merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pemberian cairan & antiemetik kurang tepat karena Kurang tepat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Neonatologi",
+      "pertanyaan": "Bayi perempuan lahir cukup bulan pada usia gestasi 40 minggu dengan cairan ketuban bercampur mekonium kental. Saat diletakkan di bawah pemancar panas, bayi tampak apneu, tonus otot lunglai, tidak berespons terhadap rangsangan, dan frekuensi jantung tercatat 78 kali/menit. Apakah pendekatan penanganan jalan napas yang sesuai dengan pedoman resusitasi terkini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera melakukan laringoskopi dan pengisapan trakea sebelum ventilasi",
+        "B": "Melakukan bilas bronkoalveolar dengan salin normal di ruang bersalin",
+        "C": "Membersihkan orofaring bila tersumbat lalu segera memulai ventilasi positif",
+        "D": "Memberikan kompresi dada terlebih dahulu selama tiga puluh detik awal",
+        "E": "Menunda bantuan napas hingga hasil foto toraks menyingkirkan aspirasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pedoman resusitasi neonatus terkini (NRP dan ILCOR) tidak lagi merekomendasikan laringoskopi serta pengisapan trakea rutin pada bayi tidak bugar yang lahir dari ketuban bercampur mekonium. Bukti klinis menunjukkan bahwa tindakan pengisapan trakea secara rutin menunda dimulainya ventilasi paru yang memadai tanpa memberikan manfaat dalam mencegah sindrom aspirasi mekonium atau menurunkan angka kematian. Bayi tetap diletakkan di bawah pemancar panas untuk menjalani langkah awal resusitasi, dan jika bayi tetap apneu atau frekuensi jantung di bawah 100 kali/menit, VTP harus segera dimulai dalam 60 detik pertama. Intubasi dan pengisapan trakea menggunakan aspirator mekonium hanya dipertimbangkan apabila selama VTP terdapat tanda sumbatan jalan napas mekanis yang jelas dan menghalangi pengembangan dada.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Laringoskopi langsung dan pengisapan trakea rutin sebelum VTP pada bayi tidak bugar telah dihapus dari pedoman resusitasi karena tidak menurunkan insidensi MAS maupun mortalitas.",
+        "B": "SALAH. Bilas bronkoalveolar dengan salin normal di ruang bersalin berisiko membilas sisa surfaktan endogen dan memperburuk hipoksemia akut.",
+        "C": "BENAR. Langkah awal dilanjutkan VTP segera tanpa pengisapan trakea rutin merupakan standar resusitasi bagi bayi tidak bugar dengan ketuban mekonium.",
+        "D": "SALAH. Kompresi dada belum diindikasikan pada frekuensi jantung 78 kali/menit sebelum paru berhasil diinflasi dengan VTP efektif.",
+        "E": "SALAH. Penundaan bantuan napas untuk menunggu pemeriksaan radiologi akan memperpanjang durasi hipoksia otak dan memicu bradikardia berat."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 10 hari dibawa ke puskesmas karena demam sejak 2 hari yang lalu. Bayi juga tampak lebih lemas dari biasanya. Riwayat persalinan di dukun beranak dengan BBL 2000 g. Dari pemeriksaan fisik bayi tampak lemah, malas menyusu, HR 140x/menit, RR 37x/menit, T 38,1 C, dan pada umbilicus keluar pus dan tampak kemerahan. Apakah antibiotik yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gentamycin",
+        "B": "Ampicillin dan gentamycin",
+        "C": "Ampicillin",
+        "D": "Ceftriaxon",
+        "E": "Cefixime"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ampicillin dan gentamycin). Ringkasan klinis: FAKTOR RISIKO ;  BBLR ;  PROM ;  Infeksi maternal ;  Kateterisasi umbilikus ;  Persalinan lama ;  Persalinan tidak steril ;  Persalinan di rumah ;  Perawatan tali pusar yang kurang tepat Sumber : Nelson pediatric 21st ed, 2020; https://www.ncbi.nlm.nih.gov/books/NBK513338/ OMPHALITIS 4 Definisi: Infeksi pada umbilicus dan kulit disekitarnya Tunggul tali pusar mengering dan perlahan-lahan lepas dalam 5-15 hari ETIOLOGI Gram positif ;  Staphylococcus aureus, Streptococcus pyogenes Gram negatif ;  E.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gentamycin kurang tepat karena Ampicillin Hanya menyerang bakteri gram positif.",
+        "B": "BENAR. Ampicillin dan gentamycin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Ampicillin kurang tepat karena Gentamycin Hanya menyerang bakteri gram negatif.",
+        "D": "SALAH. Ceftriaxon kurang tepat karena Merupakan golongan cephalosporin.",
+        "E": "SALAH. Cefixime kurang tepat karena Merupakan golongan cephalosporin."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pediatri (Nutrisi & Penyakit Metabolik)",
+      "pertanyaan": "Seorang anak perempuan berusia 2 tahun datang dengan keluhan diare cair profus 10 kali sehari sejak 2 hari tanpa darah. Berat badan pasien 6,4 kg dan tinggi badan 83 cm dengan gambaran klinis iga gambang serta baggy pants tanpa edema. Pasien tampak rewel dan kehausan, mata sangat cekung, turgor kulit kembali sangat lambat, namun nadi radialis teraba cukup kuat 124 kali/menit, akral hangat, dan pengisian kapiler kurang dari 2 detik. Tata laksana rehidrasi awal yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan ReSoMal 5 mL/kgBB per oral tiap 30 menit selama 2 jam pertama",
+        "B": "Memberikan infus ringer laktat 30 mL/kgBB cepat dalam waktu 30 menit pertama",
+        "C": "Memberikan cairan oralit standar WHO 75 mL/kgBB bertahap dalam 4 jam pertama",
+        "D": "Memberikan infus NaCl 0,9% 20 mL/kgBB bolus dalam 15 menit lalu evaluasi ulang",
+        "E": "Memberikan infus ringer laktat 70 mL/kgBB secara kontinu dalam 5 jam pertama"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penilaian status hidrasi pada anak gizi buruk sering menyulitkan karena turgor lambat dan mata cekung dapat terjadi akibat hilangnya lemak subkutan maupun jaringan retroorbital. Pada kondisi dehidrasi tanpa syok (nadi masih kuat, akral hangat, kesadaran baik), jalur enteral jauh lebih aman dibandingkan intravena karena otot jantung anak gizi buruk sangat rentan mengalami kelebihan beban cairan. ReSoMal memiliki kandungan natrium lebih rendah (45 mmol/L) serta kalium dan magnesium lebih tinggi daripada oralit standar, diberikan 5 mL/kgBB setiap 30 menit selama 2 jam pertama lalu dilanjutkan 5-10 mL/kgBB/jam berselang-seling dengan F-75 pada jam ke-3 hingga ke-10.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien gizi buruk dengan dehidrasi tanpa tanda syok direhidrasi secara oral atau nasogastrik menggunakan ReSoMal 5 mL/kgBB tiap 30 menit selama 2 jam pertama guna mencegah kelebihan cairan.",
+        "B": "SALAH. Resusitasi cairan intravena cepat dengan ringer laktat hanya diindikasikan apabila pasien gizi buruk jatuh dalam kondisi syok karena berisiko tinggi menimbulkan edema paru.",
+        "C": "SALAH. Oralit standar WHO mengandung kadar natrium terlalu tinggi (75 mEq/L) dan kalium terlalu rendah sehingga dapat memperburuk retensi natrium serta hipokalemia pada gizi buruk.",
+        "D": "SALAH. Pemberian bolus NaCl 0,9% intravena pada anak gizi buruk tanpa syok dapat memicu gagal jantung akibat kapasitas pompa miokard yang menurun.",
+        "E": "SALAH. Rehidrasi intravena 70 mL/kgBB dalam 5 jam merupakan protokol Plan C untuk anak gizi baik dengan dehidrasi berat dan dikontraindikasikan pada gizi buruk tanpa syok."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang bayi berusia 3 hari dirujuk ke poli RS karena tampak kuning dan tidak mau menyusu. Riwayat persalinan bayi pada usia kehamilan 38 minggu, diketahui ibu memiliki golongan darah Rh(-) dan bayi Rh(+). Sebelumnya, bayi tampak lemas dan sering mengantuk. Pada pemeriksaan tanda vital HR 120x/menit, HR 36x/menit, T 37.6 C. Pemeriksaan fisik bayi rewel, menangis melengking, ikterik Kramer 5, fontanella tidak membonjol, tonus keempat ekstremitas meningkat. Pemeriksaan bilirubin total 40 mg/dL. Apakah tatalaksana yang diperlukan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fototerapi",
+        "B": "IVIG",
+        "C": "Transfusi whole blood",
+        "D": "Transfusi tukar",
+        "E": "Menjemur bayi tiap pagi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Transfusi tukar). Ringkasan klinis: Nama lain : bilirubin encephalopathy Sindrom neurologis akibat deposisi bilirubin tak terkonjugasi (indirek) di ganglia basalis dan nucleus batang otak. Terjadi pada bayi dengan bilirubin> 20 mg / dL 90% di antaranya sebelumnya sehat, sebagian besar disusui, bayi cukup bulan dan semakin prematur bayi, semakin besar kerentanannya terhadap kern ikterus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fototerapi kurang tepat karena Kurang tepat, untuk kernikterus diperlukantransfusi tukar.",
+        "B": "SALAH. IVIG kurang tepat karena Kurang tepat, untuk kernikterus diperlukantransfusi tukar.",
+        "C": "SALAH. Transfusi whole blood kurang tepat karena Kurang tepat, untuk kernikterus diperlukantransfusi tukar.",
+        "D": "BENAR. Transfusi tukar merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Menjemur bayi tiap pagi kurang tepat karena Kurang tepat, untuk kernikterus diperlukantransfusi tukar."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang pasien wanita usia 20 tahun G1P0A0 UK 39+5 minggu datang dengan keluhan mules – mules, flek dan rembes air ketuban sejak sejak 10 jam yang lalu. Pemeriksaan fisik TD 110/70, HR 72, RR 20, T 36,7, His 3-4x/10‘’/30-40''. Tampak kepala bayi berulang kali keluar masuk jalan lahir saat mengejan. Apakah Langkah tatalaksana yang selanjutnya dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Angkat bokong dan kaki",
+        "B": "Disimpaksi bahu anterior",
+        "C": "Rotasi bahu posterior",
+        "D": "SC",
+        "E": "Episiotomi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Rotasi bahu posterior). Ringkasan klinis: DISTOSIA BAHU 3B DEFINISI tertahannya bahu depan di atas Simfisis pubis, sehingga menyebabkan kesulitan melahirkan bahu pada persalinan normal FAKTOR RISIKO ;  Kehamilan postmatur ;  Obesitas pada ibu ;  Makrosomia ;  Riw distosia bahu sebelumnya ;  Persalinan lama ;  Diabetes tidak terkontro Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan. 1st ed. Jakarta: Kementrian Kesehatan Republik Indonesia; 2013 DISTOSIA BAHU 3B Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Angkat bokong dan kaki kurang tepat karena Subcoronal hipospadia OUE berada pada sekitar corona glans.",
+        "B": "SALAH. Disimpaksi bahu anterior kurang tepat karena Midshaft hipospadia OUE berada pertengahan corpus penis.",
+        "C": "BENAR. Rotasi bahu posterior merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. SC kurang tepat karena Penoscrotal hipospadia OUE berada pada peralihan corpus penis dan skrotum.",
+        "E": "SALAH. Episiotomi kurang tepat karena Perineal hipospadia OUE berada pada perineum."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang balita 4 tahun datang dengan keluhan kemerahan di wajah sejak 1 minggu lalu. Bayi sering rewel dan tampak menggaruk di malam hari. Kulit kepala pasien juga terkelupas. Ibu pasien menggunakan bedak, sabun, dan sampo bayi yang sama sejak lahir. Riwayat asma pada ibu pasien. Tanda vital didapatkan HR 95, RR 24, T 36.5. Pemeriksaan lokalis menunjukkan UKK berupa papul eritema dengan erosi dan likenifikasi pada area scalp dan pipi. Apakah tatalaksana segera yang dapat diberikan pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Emolien",
+        "B": "Hidrokortison 2.5% salep",
+        "C": "Klobetasol propionat 0.05% salep",
+        "D": "Mometason furoat 0.1% salep",
+        "E": "Betametason dipropionat 0.05% salep"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan ruam gatal memberat di malam hari pada area pipi dan kulit kepala balita disertai erosi, likenifikasi, dan riwayat atopi keluarga (asma pada ibu) menegakkan diagnosis dermatitis atopik fase infantil/anak. Pilar utama tatalaksana segera dan jangka panjang pada semua derajat dermatitis atopik adalah pemberian emolien (pelembap) secara rutin untuk memulihkan fungsi sawar kulit yang rusak dan menekan kehilangan air transepidermal. Untuk meredakan inflamasi akut di area wajah anak, hanya kortikosteroid topikal potensi lemah (seperti hidrokortison 1%) atau inhibitor kalsineurin topikal yang boleh dipertimbangkan secara hati-hati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien balita mengalami dermatitis atopik (pruritus nokturnal, riwayat asma pada ibu, likenifikasi dan erosi di pipi serta kulit kepala), sehingga pemberian emolien segera merupakan terapi dasar esensial dan paling aman untuk memperbaiki sawar kulit serta mengurangi iritasi dan gatal.",
+        "B": "SALAH. Pada lesi wajah balita yang mengalami erosi akut, salep hidrokortison 2,5% bukan merupakan langkah segera yang paling aman dibandingkan hidrokortison 1% atau perbaikan sawar kulit dengan emolien terlebih dahulu.",
+        "C": "SALAH. Klobetasol propionat 0,05% adalah kortikosteroid potensi super tinggi yang tidak boleh digunakan pada wajah maupun populasi balita.",
+        "D": "SALAH. Mometason furoat 0,1% merupakan kortikosteroid potensi sedang-tinggi yang sebaiknya dihindari pada kulit wajah tipis dan area erosi balita.",
+        "E": "SALAH. Betametason dipropionat 0,05% termasuk kortikosteroid topikal potensi tinggi yang dikontraindikasikan pada area wajah dan anak kecil karena risiko atrofi kulit serta absorpsi sistemik."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "95*C Seorang wanita usia 30 tahun datang ke praktik dokter untuk berkonsultasi tentang KB. Ia mengatakan telah melahirkan anak pertama 3 bulan yang lalu , dan belum pernah menggunakan kontrasepsi sebelumnya. Pada pemeriksaan fisik keadaan umum baik, pasien memiliki riwayat hipertensi, dan tidak ingin menggunakan kontrasepsi hormonal . Pasien menyusul bayinya dengan diselingi susu formula. Apakah alat kontrasepsi yang cocok untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pil kombinasi",
+        "B": "IUD",
+        "C": "Suntik 3 bulanan",
+        "D": "Implant",
+        "E": "MAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien pascapersalinan 3 bulan memiliki riwayat hipertensi, menolak kontrasepsi hormonal, dan memberikan ASI diselingi susu formula. Karena menyusui tidak lagi eksklusif, Metode Amenore Laktasi (MAL) tidak dapat diandalkan, sedangkan metode hormonal dikontraindikasikan oleh hipertensi dan preferensi pasien. Pemasangan IUD (AKDR tembaga) menjadi pilihan terbaik karena bekerja secara mekanik dan lokal tanpa kandungan hormon sehingga aman bagi penderita hipertensi maupun kelancaran ASI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pil kombinasi merupakan kontrasepsi hormonal mengandung estrogen yang dikontraindikasikan pada pasien hipertensi dan dapat menurunkan produksi ASI.",
+        "B": "BENAR. IUD (AKDR tembaga) merupakan kontrasepsi non-hormonal yang sangat efektif, tidak memengaruhi tekanan darah maupun produksi ASI, dan sesuai untuk menjarangkan kehamilan.",
+        "C": "SALAH. Suntik 3 bulanan merupakan kontrasepsi hormonal progestin sehingga bertentangan dengan preferensi pasien yang menolak metode hormonal serta kurang optimal pada riwayat hipertensi.",
+        "D": "SALAH. Implan adalah kontrasepsi hormonal berisi progestin sehingga tidak sesuai dengan keinginan pasien yang menolak kontrasepsi hormonal.",
+        "E": "SALAH. Metode Amenore Laktasi (MAL) tidak efektif pada pasien ini karena menyusui sudah diselingi susu formula sehingga frekuensi isapan bayi tidak lagi cukup menekan ovulasi."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "95 Seorang wanita usia 30 tahun datang ke praktik dokter untuk berkonsultasi tentang KB. Ia mengatakan telah melahirkan anak pertama 3 bulan yang lalu, dan belum pernah menggunakan kontrasepsi sebelumnya. Pada pemeriksaan fisik keadaan umum baik, pasien memiliki riwayat hipertensi, dan tidak ingin menggunakan kontrasepsi hormonal. Pasien menyusul bayinya dengan diselingi susu formula. Apakah alat kontrasepsi yang cocok untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pil kombinasi",
+        "B": "Suntik 3 bulanan",
+        "C": "Implant",
+        "D": "IUD",
+        "E": "MAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien pascapersalinan 3 bulan memiliki riwayat hipertensi, menolak kontrasepsi hormonal, dan memberikan ASI diselingi susu formula. Karena menyusui tidak lagi eksklusif, Metode Amenore Laktasi (MAL) tidak dapat diandalkan, sedangkan metode hormonal dikontraindikasikan oleh hipertensi dan preferensi pasien. Pemasangan IUD (AKDR tembaga) menjadi pilihan terbaik karena bekerja secara mekanik dan lokal tanpa kandungan hormon sehingga aman bagi penderita hipertensi maupun kelancaran ASI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pil kombinasi merupakan kontrasepsi hormonal mengandung estrogen yang dikontraindikasikan pada pasien hipertensi dan dapat menurunkan produksi ASI.",
+        "B": "SALAH. Suntik 3 bulanan merupakan kontrasepsi hormonal progestin sehingga bertentangan dengan preferensi pasien yang menolak metode hormonal serta kurang optimal pada riwayat hipertensi.",
+        "C": "SALAH. Implan adalah kontrasepsi hormonal berisi progestin sehingga tidak sesuai dengan keinginan pasien yang menolak kontrasepsi hormonal.",
+        "D": "BENAR. IUD (AKDR tembaga) merupakan kontrasepsi non-hormonal yang sangat efektif, tidak memengaruhi tekanan darah maupun produksi ASI, dan sesuai untuk menjarangkan kehamilan.",
+        "E": "SALAH. Metode Amenore Laktasi (MAL) tidak efektif pada pasien ini karena menyusui sudah diselingi susu formula sehingga frekuensi isapan bayi tidak lagi cukup menekan ovulasi."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Wanita G1P0A0 dengan usia kehamilan 32 minggu dan riwayat hipertensi melahirkan di RS secara SC atas indikasi fetal distress. Saat lahir, bayi tidak langsung menangis. Dilakukan resusitasi neonatus hingga bayi bernafas spontan. Saat ini bayi masih tampak sesak dan merintih. Saat dilakukan babygram didapatkan gambaran ground glass. Apakah faktor risiko dari kondisi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Primigravida",
+        "B": "Hipertensi",
+        "C": "Persalinan SC",
+        "D": "Fetal distress",
+        "E": "Kelahiran prematur"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kelahiran prematur). Ringkasan klinis: K L A S I F I K A S I Gangguan distres pernafasan yg sering ditemui pada bayi prematur, diakibatkan karena imaturitas struktur paru dan insufisiensi produksi surfaktan. Surfaktan biasanya didapatkan pada paru yang matur, sedangkan pada bayi prematur dimana sel pneumosit tipe II yang menghasilkan surfaktan kurang matur, produksi surfaktan juga berkurang. Defisiensi surfaktan ini akan mengakibatkan alveolus kolap dan daya berkembang paru kurang sehingga bayi akan mengalami sesak nafas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Primigravida kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Hipertensi kurang tepat karena Kurang tepat Diagnosis pada kasus adalah hyaline membrane disease dengan faktor risiko utama prematuritas.",
+        "C": "SALAH. Persalinan SC kurang tepat karena Kurang tepat.",
+        "D": "SALAH. Fetal distress kurang tepat karena Kurang tepat.",
+        "E": "BENAR. Kelahiran prematur merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi perempuan berusia 10 bulan dibawa ibunya ke puskesmas karena diare sebanyak 3x/hari sejak 2 hari yang lalu. Feses tanpa darah, konsistensi cair. Vital sign HR 100x/menit, RR 30 x/menit, T 37.5 C, BB 10 kg Pemeriksaan fisik anak tampak rewel, mata cekung, namun masih mau minum dengan lahap. Apakah tatalaksana pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diberikan 100 mL oralit tiap BAB",
+        "B": "Diberikan 200 mL oralit tiap BAB",
+        "C": "Diberikan 75 mL/kgBB oralit habis secepatnya",
+        "D": "Diberikan 750 mL oralit dalam 3 jam pertama",
+        "E": "Diberikan 750 mL/kgBB oralit dalam 3 jam pertama"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Diberikan 750 mL oralit dalam 3 jam pertama). Ringkasan klinis: DIARE AKUT ;  Diare berlangsung <14 hari (umumnya 1 minggu) ;  Umumnya karena infeksi DIARE PERSISTEN ;  Diare berlangsung ≥14 hari atau lebih ;  Umumnya karena non-infeksi Sumber : PPM IDAI, 2011 Nelson pediatric 21st ed, 2020 DIARE PADA ANAK Sumber: WHO. 2009. Buku Saku Pelayanan Kesehatan Anak di Rumah Sakit. KLASIFIKASI TANDA-TANDA ATAU GEJALA PENGOBATAN Dehidrasi Berat Terdapat dua atau lebih dari tanda di bawah ini: ;  Letargis/tidak sadar ;  Mata cekung ;  Tidak bisa minum atau malas minum ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diberikan 100 mL oralit tiap BAB kurang tepat karena Terapi diare tanpa dehidrasi untuk anak <2 tahun.",
+        "B": "SALAH. Diberikan 200 mL oralit tiap BAB kurang tepat karena Terapi diare tanpa dehidrasi untuk anak >=2 tahun.",
+        "C": "SALAH. Diberikan 75 mL/kgBB oralit habis secepatnya kurang tepat karena Kurang tepat, seharusnya dihabiskan dalam 3 jam.",
+        "D": "BENAR. Diberikan 750 mL oralit dalam 3 jam pertama merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Diberikan 750 mL/kgBB oralit dalam 3 jam pertama kurang tepat karena Kurang tepat, dosis oralit 75 mL/kgBB."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 6 tahun dibawa ke IGD RS dengan keluhan demam sejak 3 hari, disertai nyeri menelan dan suara serak. Sejak 1 hari terakhir, ibu melihat adanya lapisan putih keabu-abuan di tenggorokan yang sulit dilepas dan mudah berdarah saat dicoba dibersihkan. Selain itu, leher anak tampak membengkak. Anak tampak lemah dan sulit makan. Riwayat imunisasi (-). Pemeriksaan tanda vital nadi 108x/menit, RR 26x/menit SpO2 99%, T 39,2˚C. Swab tenggorok menunjukkan hasil bakteri batang gram positif bergranula. Apa tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vaksinasi DPT",
+        "B": "Vaksin TT",
+        "C": "Insisi Drainase",
+        "D": "Pemberian gargarisma",
+        "E": "Serum antitoksin difteri"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Serum antitoksin difteri). Ringkasan klinis: DIFTERI 3B Definisi Difteri merupakan penyakit infeksi akut yang disebabkan oleh bakteri basil gram positif Corynebacterium diphteriae. Etiologi Corynebacterium diphteriae: bakteri basil gram positif anaerob Pemeriksaan Fisik ;  Membran putih-kebiruan dan meluas dengan ukuran bervariasi. ;  Pseudomembran berwarna hijau-keabuan atau hitam jika telah terjadi perdarahan. Mukosa sekitar pseudomembran tampak eritema. Pseudomembran yang luas dapat berakibat obstruksi saluran napas. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vaksinasi DPT kurang tepat karena Sebagai pencegahan dari difteri.",
+        "B": "SALAH. Vaksin TT kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Insisi Drainase kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Pemberian gargarisma kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Serum antitoksin difteri merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang ibu G3P2A0 berusia 31 tahun melahirkan bayi dengan usia kehamilan 39 minggu secara pervaginam pada sebuah puskesmas. Riwayat kehamilan ibu mengalami diabetes gestasional. Saat lahir, bayi lahir tidak menangis dengan tonus buruk. Setelah dilakukan penanganan awal, didapatkan bayi bernafas megap-megap dan HR terdengar 6x dalam 6 detik. Apakah langkah selanjutnya terhadap bayi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengulang langkah awal resusitasi",
+        "B": "Memberikan tekanan positif kontinyu",
+        "C": "Memberikan kompresi dan mempersiapkan intubasi",
+        "D": "Memberikan bayi kepada pendamping pasien",
+        "E": "Memberikan ventilasi tekanan positif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Memberikan bayi kepada pendamping pasien). Ringkasan klinis: RESUSITASI NEONATUS Sumber: American Heart Association. 2015. Neonatal Resuscitation Algorithm. 1. Apakah bayi cukup bulan? ;  Usia gestasi ≥ 37 minggu 2. Apakah tonus bayi baik? ;  Ekstremitas fleksi 3. Apakah bayi bernafas atau menangis? ;  Menangis kuat, nafas tidak megap-megap Penilaian Bayi Segera setelah Lahir ;  KETIGANYA “YA” ➝ Bayi tidak dipisahkan dari ibu, langkah awal perawatan neonatus dilakukan di atas dada atau perut ibu ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengulang langkah awal resusitasi kurang tepat karena Hernia inguinalis medial strangulata Benjolan teraba di jari tengah dan benjolan dirasakan nyeri serta tidak dapat masuk kembali.",
+        "B": "SALAH. Memberikan tekanan positif kontinyu kurang tepat karena Hernia inguinalis lateral strangulata Benjolan teraba di jari telunjuk dan benjolan dirasakan nyeri serta tidak dapat masuk kembali.",
+        "C": "SALAH. Memberikan kompresi dan mempersiapkan intubasi kurang tepat karena Hernia femoralis ireponibilis Benjolan teraba di jari manis dan tidak dapat masuk kembali (tanpa gangguan vascular).",
+        "D": "BENAR. Memberikan bayi kepada pendamping pasien merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Memberikan ventilasi tekanan positif kurang tepat karena Hernia femoralis reponibilis Benjolan teraba di jari manis dan masih dapat masuk kembali."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 30 tahun datang ke PKM diantar oleh bidan desa dengan hamil anak pertama. Belum pernah periksa kehamilan sebelumnya, dan belum pernah mendapatkan imunisasi kehamilan. Pasien ingin melahirkan di rumah. Apakah komplikasi yang dapat terjadi pada bayi terkait dengan status imunisasi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hydrops fetalis",
+        "B": "Tetanus neonatorum",
+        "C": "Jaundice neonatorum",
+        "D": "Transient tachypnea of newborn",
+        "E": "Necrotizing enterocolitis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tetanus neonatorum). Ringkasan klinis: USIA KEHAMILAN Usia kehamilan dihitung sejak HPHT (Hari Pertama Haid Terakhir) Klasifikasi Masa Kehamilan Trimester 1 : 0 – 13 6/7 weeks Trimester 2 : 14 0/7 – 27 6/7 weeks Trimester 3 : 28 0/7 - 40 6/7 weeks Klasifikasi UK Melahirkan Preterm : before 37 0/7 weeks Aterm ;  Early : 37 0/7 – 38 6/7 weeks ;  Full : 39 0/7 – 40 6/7 weeks ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hydrops fetalis kurang tepat karena Komplikasi inkompetensi rhesus pada kehamilan anakkedua dan setelahnya.",
+        "B": "BENAR. Tetanus neonatorum merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Jaundice neonatorum kurang tepat karena Komplikasi inkomp. ABO dan/atau rhesus.",
+        "D": "SALAH. Transient tachypnea of newborn kurang tepat karena Komplikasi kelahiran SC.",
+        "E": "SALAH. Necrotizing enterocolitis kurang tepat karena Komplikasi prematuritas dan pengenalan sufor terlaludini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang perempuan berusia 16 tahun dibawa ke IGD karena hampir membuat bayinya meninggal dengan membekapnya menggunakan bantal. Semenjak melahirkan dua minggu lalu, pasien tampak sangat ketakutan saat melihat bayinya. Ia mengatakan bahwa anaknya adalah titisan dajjal yang dilahirkan untuk menghancurkan dunia sehingga ia harus segera membunuh bayinya. Apakah tatalaksana yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alprazolam, dapat masih memberikan ASI",
+        "B": "Lithium dan pisahkan bayi",
+        "C": "Escitalopram dan pisahkan bayi",
+        "D": "Chlorphromazine, dapat masih memberikan pengasuhan",
+        "E": "Konseling"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gejala psikotik berat berupa waham bizar yang muncul dalam beberapa minggu pascapersalinan disertai tindakan membahayakan nyawa bayi merupakan psikosis postpartum. Kondisi ini merupakan kegawatdaruratan psikiatri yang sering berkaitan dengan spektrum gangguan bipolar atau episode psikotik akut pascamelahirkan. Prinsip tatalaksana utama adalah memisahkan bayi sementara waktu demi keselamatan, rawat inap psikiatri, serta pemberian farmakoterapi seperti antipsikotik atau penstabil mood (lithium).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alprazolam hanya mengurangi kecemasan sesaat tanpa mengatasi gejala psikotik dan tetap membiarkan ibu menyusui sangat berisiko membahayakan keselamatan bayi.",
+        "B": "BENAR. Pasien mengalami psikosis postpartum dengan waham bizar dan percobaan membunuh bayinya (infanticide) sehingga keselamatan bayi harus segera diamankan dengan memisahkan bayi serta memberikan terapi farmakologis psikiatri seperti lithium.",
+        "C": "SALAH. Escitalopram merupakan antidepresan SSRI untuk gangguan depresi atau cemas dan tidak efektif sebagai monoterapi untuk mengatasi waham psikotik akut.",
+        "D": "SALAH. Membiarkan ibu tetap mengasuh bayi di tengah waham psikotik yang mengancam nyawa bayi merupakan tindakan berisiko tinggi terhadap terjadinya infanticide.",
+        "E": "SALAH. Konseling saja tidak memadai untuk menangani kegawatdaruratan psikiatri berupa psikosis postpartum dengan ancaman langsung terhadap jiwa bayi."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 28 tahun, 2 minggu pasca melahirkan, datang ke puskesmas dengan keluhan kesulitan menyusui pada payudara kiri. Bayi sulit melekat saat menyusu. Pasien mengatakan sejak sebelum hamil, puting payudara kiri tampak masuk ke dalam. Pasien tidak mengeluhkan nyeri pada payudara ataupun demam. Pemeriksaan fisik terlihat puting payudara sinistra tampak masuk ke dalam, saat dilakukan penekanan ringan di sekitar areola, puting dapat keluar namun segera masuk kembali. Apa tatalaksana yang sesuai dengan kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penarikan dengan spoit 10 cc",
+        "B": "Lanjutkan menyusui pada payudara kanan saja",
+        "C": "Antibiotik oral",
+        "D": "Kompres hangat sebelum menyusui",
+        "E": "Pembedahan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Penarikan dengan spoit 10 cc). Ringkasan klinis: Pendek nya Duktus Laktiferus(kongenital) Derajat ;  Grade 1: puting susu kembali normal seiring waktu ;  Grade 2: puting susu kembali normal setelah diberi tekanan dengan jari ;  Grade 3: puting susu tetap terbenam walau diberi tekanan dengan jari Inverted Nipple Inverted Nipple Tatalaksana ;  Grade 1: ;  Penarikan puting manual dengan tangan ;  Grade 2: ;  Menggunakan spuit ukuran 10-20 ml. ;  Ujung spuit yang terdapat jarum dipotong dan penarik spuit dipindahkan ke sisi bekas potongan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Penarikan dengan spoit 10 cc merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "B": "SALAH. Lanjutkan menyusui pada payudara kanan saja kurang tepat pada kasus ini (tidak tepat, berisiko bendungan ASI).",
+        "C": "SALAH. Antibiotik oral kurang tepat pada kasus ini (tidak tepat, bukan causa infeksi bakteri).",
+        "D": "SALAH. Kompres hangat sebelum menyusui kurang tepat pada kasus ini (membantu aliran ASI, tapi tidak memperbaiki masalah puting yang masuk).",
+        "E": "SALAH. Pembedahan kurang tepat pada kasus ini (tatalaksana)."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. F usia 30 tahun P2A0, dibawa ke IGD oleh bidan desa dengan keluhan perdarahan dari jalan lahir. Diketahui bahwa pasien baru melahirkan bayinya 1 jam SMRS. Pemeriksaan tanda-tanda vital didapatkan TD 90/60 mmHg, HR 100 x/m, RR 18 x/m, suhu 36,5 C. Pada pemeriksaan status lokalis, area genitalia tampak tali pusat terjulur ke luar dari jalan lahir. Pasien telah diberikan injeksi oksitosin 10 IU dan telah dilakukan peregangan tali pusat terkendali. Apa tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Histerektomi",
+        "B": "Antibiotik profilaksis",
+        "C": "Peregangan tali pusat terkendali",
+        "D": "Manual plasenta",
+        "E": "Dilatasi dan kuretase Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami retensio plasenta yang ditandai belum lahirnya plasenta 1 jam setelah persalinan (melewati batas 30 menit kala III) disertai perdarahan jalan lahir dan tanda awal gangguan hemodinamik. Retensio plasenta terjadi akibat gangguan pelepasan plasenta dari desidua basalis atau inkarserasi plasenta sehingga kontraksi uterus tidak dapat menutup pembuluh darah uteroplasenta secara efektif. Tatalaksana utama yang harus segera dilakukan setelah gagalnya manajemen aktif kala III adalah tindakan manual plasenta di bawah perlindungan cairan infus, analgesik/anestesi, dan antibiotik profilaksis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Histerektomi merupakan tindakan bedah akhir apabila terjadi perdarahan masif yang tidak terkendali atau plasenta akreta yang gagal ditangani secara konservatif.",
+        "B": "SALAH. Antibiotik profilaksis dapat diberikan sebagai pendamping tindakan manual plasenta untuk mencegah endometritis, tetapi bukan tindakan utama untuk menghentikan perdarahan akibat plasenta yang belum lepas.",
+        "C": "SALAH. Peregangan tali pusat terkendali sudah dilakukan namun gagal melahirkan plasenta dalam 1 jam sehingga pengulangannya tidak lagi efektif dan berisiko menimbulkan inversio uteri.",
+        "D": "BENAR. Manual plasenta merupakan tatalaksana definitif yang tepat pada retensio plasenta ketika plasenta belum lahir lebih dari 30 menit pascapersalinan meskipun telah diberikan oksitosin dan peregangan tali pusat terkendali.",
+        "E": "SALAH. Dilatasi dan kuretase dilakukan untuk evakuasi sisa jaringan kecil atau abortus, bukan untuk mengeluarkan plasenta utuh segera setelah persalinan aterm."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Obstetri dan Ginekologi",
+      "pertanyaan": "Ny. Fiona, usia 32 tahun G2P1A0 hamil 34 minggu datang dengan keluhan keluar cairan dari jalan lahir sejak 2 hari yang lalu. Pasien juga merasakan mulas-mulas yang hilang timbul. Pemeriksaan tanda vital didapatkan TD 110/60 mmHg, HR 88x/menit, RR 22x/menit, suhu 37,0°C. Pemeriksaan VT didapatkan pembukaan 3 cm, efficiment 25%, ketuban merembes, presentasi kepala. Dokter memutuskan untuk melakukan pematangan paru pada janin selama 2 hari sebelum melakukan persalinan. Terapi yang tepat pada pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dexamethason 12 mg IM setiap 24 jam sebanyak 2x",
+        "B": "Dexametahson 6 mg IM setiap 12 jam sebanyak 4x",
+        "C": "Betamethason 3 mg IM setiap 12 jam sebanyak 4x Full Premium Bundling B… Dashboard Dashboard Tryout Daftar Program Baru Pengaturan & Bantuan Pengaturan Bantuan Putri_C2_Mediko PB 0.67 Tidak Terjawab 148",
+        "D": "Betamethason 6 mg IM setiap 24 jam sebanyak 2x",
+        "E": "Betamethason 12 mg IM setiap 12 jam sebanyak 4x"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Ibu hamil 34 minggu dengan ketuban pecah dini disertai pembukaan serviks 3 cm memerlukan terapi kortikosteroid antenatal untuk pematangan paru janin sebelum persalinan. Kortikosteroid melintasi sawar plasenta untuk merangsang pneumosit tipe II memproduksi surfaktan sehingga menurunkan kejadian Respiratory Distress Syndrome (RDS), perdarahan intraventrikular, dan mortalitas neonatus. Pada praktik klinis, regimen standar pematangan paru janin pada usia kehamilan 24–34 minggu adalah Betametason 12 mg IM tiap 24 jam sebanyak 2 dosis atau Deksametason 6 mg IM tiap 12 jam sebanyak 4 dosis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen deksametason untuk pematangan paru janin tidak menggunakan dosis 12 mg tiap 24 jam melainkan 6 mg tiap 12 jam; regimen 12 mg tiap 24 jam sebanyak 2 kali adalah dosis standar untuk betametason.",
+        "B": "SALAH. Deksametason 6 mg IM tiap 12 jam sebanyak 4 kali secara klinis merupakan salah satu regimen standar pematangan paru janin, namun tidak dipilih sebagai kunci jawaban pada soal ini (penulisan nama obat pada opsi juga kurang tepat).",
+        "C": "BENAR. Betametason merupakan kortikosteroid yang diindikasikan untuk akselerasi pematangan paru janin pada kehamilan preterm (24–34 minggu) guna menurunkan risiko sindrom gawat napas neonatus, dan opsi ini ditetapkan sebagai kunci jawaban resmi pada soal meskipun regimen klinis baku betametason umumnya adalah 12 mg IM tiap 24 jam sebanyak 2 kali.",
+        "D": "SALAH. Pemberian betametason 6 mg tiap 24 jam selama 2 hari tidak sesuai dengan dosis anjuran standar pematangan paru janin.",
+        "E": "SALAH. Pemberian betametason 12 mg setiap 12 jam sebanyak 4 kali melebihi dosis standar dan meningkatkan risiko efek samping kortikosteroid pada ibu dan janin."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang wanita usia 30 tahun G3P2A0 usia kehamilan 38 minggu 6 hari datang ke puskesmas dengan perut mulas sejak 12 jam terakhir. Pemeriksaan didapatkan TD 118/76 mmHg, nadi 92 x/menit, RR 22 x/menit, suhu 37,1°C. Setelah observasi 5 jam, pasien melahirkan bayi perempuan berat 3100 gram, dan plasenta lahir lengkap 15 menit kemudian. Saat ini tidak ada perdarahan aktif. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Masase fundus uteri",
+        "B": "Inisiasi menyusu dini",
+        "C": "Pimpin persalinan",
+        "D": "Pemberian oksitosin 10 IU IM",
+        "E": "Monitor tanda vital, kontraksi uterus dan perdarahan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Monitor tanda vital, kontraksi uterus dan perdarahan). Ringkasan klinis: ASUHAN PERSALINAN NORMAL KALA IV Setelah plasenta lahir sampai 2 jam post partum ;  Monitor tanda vital ;  Setiap 15 menit selama jam pertama ;  Setiap 30 menit selama jam kedua ;  Monitor kontraksi uterus ;  Perineorafi ;  Evaluasi dan estimasi jumlah perdarahan ;  Inisiasi menyusu dini Sumber: Sinopsis Obstetri Edisi Kedua Jilid 1 oleh Prof. Dr. Rustam Mochtar, MPH. 2013.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Masase fundus uteri kurang tepat karena Dilakukan untuk membantu kontraksi uterus dan mencegah atonia uteri..",
+        "B": "SALAH. Inisiasi menyusu dini kurang tepat karena Dilakukan untuk mendukung bonding dan merangsang kontraksi uterus.",
+        "C": "SALAH. Pimpin persalinan kurang tepat karena Tatalaksana kala II persalinan.",
+        "D": "SALAH. Pemberian oksitosin 10 IU IM kurang tepat karena Tatalaksana kala III persalinan.",
+        "E": "BENAR. Monitor tanda vital, kontraksi uterus dan perdarahan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Obsgyn",
+      "pertanyaan": "Seorang wanita berusia 35 tahun G3P2A0 usia kehamilan 40 minggu sedang berada dalam kala II persalinan. Riwayat dua persalinan sebelumnya secara SC. Saat dipimpin mengejan tiba – tiba pasien mengeluh nyeri perut yang sangat hebat. Hasil pemeriksaan fisik didapatkan TTV TD 80/60, HR 110, RR 22, T 36,3. Bagian janin mudah diraba dan teraba cairan bebas. DJJ (-). Bandl ring (+). Apakah penyebab dari kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Usia ibu",
+        "B": "Kontraksi berlebihan",
+        "C": "Riwayat SC",
+        "D": "Ketuban pecah dini",
+        "E": "Grande multipara"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Definisi Klasifikasi\n• Diskontinuitas dinding uterus secara total / parsial\nEtiologi Faktor ResikoEtiologi Faktor Resiko\n• Distensi uterus (Makrosomia dsb.)\n• Uterine Scar (Riwayat SC sebelumnya, miomektomi)\n• Trauma\n• Usia ibu >35 tahun\nRupture Uteri 2\n\nRupture Uteri\nKomplit Parsial\nRuptur uteri komplit menyebabkan hemoperitoneum\nKlasifikasi\n2\n\nRupture Uteri\n380\nTanda dan GejalaTanda dan Gejala\n• Nyeri perut hebat\n• Perdarahan pervaginam\n• Gangguan Hemodinamik → TD menurun\n• Penurunan bagian terbawah janin menghilang → Janin Kembali ke abdomen\n• Bagian janin mudah teraba\n• Ring Van Bandl\n2\nTatalaksana\n• Stabilisasi hemodinamik\n• Histerorafi dengan atau tanpa histerektomi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. usia >35 tahun",
+        "B": "SALAH. seharusnya distensi uterus berlebihan",
+        "C": "BENAR. Riwayat SC merupakan jawaban yang paling tepat.",
+        "D": "SALAH. bukan faktor risiko rupture uteri",
+        "E": "SALAH. pada kasus belum dikatakan grande multipara 381"
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 5 tahun dibawa ke poli anak oleh ibunya karena selalu tampak lemas. Anak dikatakan tidak aktif bermain seperti biasanya. Anak juga tampak lebih kurus dibandingkan teman sesusianya. Pemeriksaan tanda vital HR 120x/menit, HR 36x/menit, T 36.9 C. Pada grafik pertumbuhan, indeks berat badan dan tinggi badan terletak di bawah garis merah Pemeriksaan fisik bayi tampak iga gambang, rambut jagung, mata cekung (-), edema (-). Pemeriksaan glukosa darah 48 mg/dL. Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "IV kristaloid",
+        "B": "Resomal oral",
+        "C": "IV dextrose",
+        "D": "Glukosa oral",
+        "E": "F100"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Glukosa oral). Ringkasan klinis: MARASMUS KWASHIORKOR MARASMIC - KWASHIORKOR MARASMUS ;  Wajah seperti orang tua (old man face) ;  Iga gambang/ prominen (piano sign) ;  Tulang belakang menonjol dan kulit paha dan bokong berkeriput (baggy pants) ;  Otot hipotrofi ;  Irritable/ rewel ;  Nafsu makan baik ;  Respon baik terhadap pengobatan ;  Resiko rendah infeksi ;  Kurang energi kalori (karbohidrat) Sumber: Kemenkes. 2011. Buku Bagan Tatalaksana Anak Gizi Buruk. GIZI BURUK 4 MARASMUS KWASHIORKOR MARASMIC - KWASHIORKOR KWASHIORKOR ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. IV kristaloid kurang tepat karena Kurang tepat, atasi hipoglikemia terlebih dahulu.",
+        "B": "SALAH. Resomal oral kurang tepat karena Kurang tepat, pasien tidak dehidrasi.",
+        "C": "SALAH. IV dextrose kurang tepat karena Kurang tepat, pasien masih bisa minum.",
+        "D": "BENAR. Glukosa oral merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. F100 kurang tepat karena Kurang tepat, atasi hipoglikemia terlebih dahulu."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang bayi berusia 2 hari dirujuk oleh bidan ke RS karena bayi tampak kesulitan bernapas. Riwayat persalinan bayi prematur dan ibu infeksi intrauterin. Pemeriksaan tanda vital HR 140x/menit, RR 66x/menit, suhu tidak stabil. Pemeriksaan fisik bayi tampak rewel, inspeksi thoraks terdapat retraksi dinding dada. Bayi kemudian diberikan antibiotik kombinasi ampicillin dan gentamycin, namun setelah 2 hari tanda infeksi tidak berkurang. Apakah langkah yang sebaiknya dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan pemberian ampicillin, sedangkan gentamycin dilanjutkan",
+        "B": "Mengganti antibiotik menjadi kombinasi ampicillin + cefotaxime",
+        "C": "Mengganti antibiotik menjadi kombinasi cefotaxime + gentamycin",
+        "D": "Menghentikan pemberian gentamycin, sedangkan ampicillin dilanjutkan",
+        "E": "Mengganti antibiotik menjadi cefotaxime monoterapi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Mengganti antibiotik menjadi kombinasi cefotaxime + gentamycin). Ringkasan klinis: Suatu sindrom klinis penyakit sistemik akibat infeksi yang terjadi dalam satu bulan pertama kehidupan disebabkan oleh bakteri, virus, jamur dan protozoa. FAKTOR RESIKO ;  Riwayat ibu mengalami infeksi intrauterin, demam dengan kecurigaan infeksi berat atau ketuban pecah dini ;  Riwayat persalinan tindakan, penolong persalinan, lingkungan persalinan yang kurang higienis ;  Riwayat lahir asfiksia berat, bayi kurang bulan, berat lahir rendah ;  Riwayat air ketuban keruh, purulen atau bercampur mekonium ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan pemberian ampicillin, sedangkan gentamycin dilanjutkan kurang tepat karena Ampicillin diganti menjadicefotaxime.",
+        "B": "SALAH. Mengganti antibiotik menjadi kombinasi ampicillin + cefotaxime kurang tepat karena Ampicillin diganti menjadicefotaxime, gentamycin dilanjutkan.",
+        "C": "BENAR. Mengganti antibiotik menjadi kombinasi cefotaxime + gentamycin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Menghentikan pemberian gentamycin, sedangkan ampicillin dilanjutkan kurang tepat karena Ampicillin diganti menjadicefotaxime, gentamycin dilanjutkan.",
+        "E": "SALAH. Mengganti antibiotik menjadi cefotaxime monoterapi kurang tepat karena Gentamycin tetap dilanjutkan."
+      },
+      "nomor": 60
+    }
+  ]
+}

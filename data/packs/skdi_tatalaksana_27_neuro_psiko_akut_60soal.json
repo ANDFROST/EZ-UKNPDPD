@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-27-neuro-psiko-akut",
+    "judul": "SKDI Tatalaksana Paket 27: Tatalaksana Neurologi Akut & Psikiatri Klinis (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Tatalaksana Neurologi Akut & Psikiatri Klinis) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 48 tahun dengan epilepsi fokal lobus temporalis kanan masih mengalami 3–4 bangkitan dengan gangguan kesadaran per bulan meski telah menjalani monoterapi karbamazepin dosis optimal selama 1 tahun dan kombinasi lamotrigin plus levetirasetam dosis maksimal yang ditoleransi selama 18 bulan dengan kepatuhan terverifikasi. Pasien juga menyandang fibrilasi atrium non-valvular (skor CHA2DS2-VASc 3) dengan terapi rivaroksaban 20 mg/hari, namun mengalami stroke iskemik kardioemboli saat mengonsumsi karbamazepin bersama rivaroksaban. Evaluasi status epilepsi serta penjelasan interaksi obat yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Belum memenuhi kriteria epilepsi resisten obat karena harus gagal minimal tiga regimen simultan; karbamazepin menghambat CYP3A4 sehingga memicu trombosis paradoksikal",
+        "B": "Termasuk epilepsi resisten obat; namun wajib mencoba kombinasi empat OAE berbeda sebelum mengevaluasi kandidat bedah epilepsi",
+        "C": "Memenuhi definisi drug-resistant epilepsy (DRE) menurut ILAE sehingga diindikasikan evaluasi prabedah epilepsi; karbamazepin menginduksi kuat CYP3A4 dan P-glikoprotein sehingga menurunkan kadar rivaroksaban dan memicu kegagalan proteksi tromboemboli",
+        "D": "Kegagalan rivaroksaban disebabkan oleh levetirasetam yang menginduksi P-glikoprotein ginjal secara kuat sehingga mempercepat klirens rivaroksaban",
+        "E": "Memenuhi kriteria DRE akibat fenomena kindling; ganti rivaroksaban ke apiksaban dan tambahkan fenobarbital sebagai terapi adjuvan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "ILAE mendefinisikan Drug-Resistant Epilepsy (DRE) sebagai kegagalan mencapai bebas kejang berkelanjutan setelah uji coba adekuat dua jadwal OAE yang dipilih dan ditoleransi secara tepat (baik monoterapi maupun kombinasi). Karena pasien sudah gagal dengan monoterapi karbamazepin optimal serta kombinasi lamotrigin dan levetirasetam dosis maksimal, pasien memenuhi kriteria DRE dan berhak segera menjalani evaluasi prabedah epilepsi (video-EEG iktal, MRI protokol epilepsi resolusi tinggi, dan evaluasi neuropsikologi) daripada menunda dengan politerapi berlebih. Di samping itu, karbamazepin adalah induser poten enzim CYP3A4 dan transporter efluks P-glikoprotein yang menurunkan konsentrasi plasma seluruh DOAC (termasuk rivaroksaban dan apiksaban) secara signifikan sehingga menggagalkan pencegahan stroke kardioemboli pada fibrilasi atrium.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Definisi ILAE hanya mensyaratkan kegagalan 2 (bukan 3) regimen OAE yang adekuat dan dapat ditoleransi untuk mendiagnosis DRE; selain itu karbamazepin merupakan induser kuat CYP3A4, bukan inhibitor.",
+        "B": "SALAH. Setelah kegagalan dua regimen OAE yang adekuat, peluang bebas kejang dari penambahan OAE ketiga atau keempat turun di bawah 5%, sehingga pasien harus segera dirujuk untuk evaluasi prabedah epilepsi tanpa menunda bertahun-tahun.",
+        "C": "BENAR. Kegagalan dua regimen OAE yang tepat dan adekuat memenuhi definisi Drug-Resistant Epilepsy (DRE) menurut ILAE sehingga evaluasi prabedah epilepsi diindikasikan; selain itu, karbamazepin merupakan induser kuat CYP3A4 dan P-glikoprotein yang menurunkan kadar rivaroksaban secara drastis hingga memicu stroke kardioemboli.",
+        "D": "SALAH. Levetirasetam tidak memiliki efek induksi bermakna pada CYP3A4 maupun P-glikoprotein, sehingga tidak menyebabkan kegagalan efek antikoagulan rivaroksaban.",
+        "E": "SALAH. Fenobarbital juga merupakan induser kuat CYP3A4/P-gp sama seperti karbamazepin dan apiksaban dimetabolisme pula melalui jalur CYP3A4/P-gp, sehingga kombinasi tersebut akan kembali mengagalkan proteksi antikoagulasi."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 71 tahun yang dirawat hari ke-3 akibat stroke iskemik hemisfer kiri mengalami satu kali kejang umum tonik-klonik yang tampak berhenti setelah pemberian diazepam 10 mg intravena. Namun, hingga 3 jam pasca-kejang, kesadaran pasien tetap bertahan pada GCS E1V1M3, disertai kedutan ritmis yang sangat halus pada sudut mulut kanan serta nistagmus horizontal intermiten tanpa gerak klonik ekstremitas. Pemeriksaan laboratorium menunjukkan natrium 136 mEq/L, glukosa 128 mg/dL, dan CT scan kepala ulang tidak memperlihatkan transformasi hemoragik maupun pergeseran garis tengah baru. Kemungkinan kondisi yang terjadi dan langkah tata laksana paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fase pasca-iktal fisiologis pasca-pemberian diazepam; lakukan observasi ketat jalan napas selama 12 jam tanpa intervensi obat tambahan",
+        "B": "Status epileptikus non-konvulsif (NCSE); segera lakukan pemeriksaan EEG kontinu/darurat dan berikan obat antiepilepsi intravena lini kedua (levetirasetam atau asam valproat)",
+        "C": "Sindrom putus benzodiazepin dini; ulangi pemberian diazepam 10 mg IV tiap 15 menit hingga kedutan wajah hilang total",
+        "D": "Transformasi iskemik arteri basilaris baru yang belum terlihat pada CT non-kontras; segera mulai infus antikoagulan heparin penuh",
+        "E": "Edema serebri sitotoksik difus yang memerlukan terapi manitol 20% dan hiperventilasi mekanik agresif segera"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Status epileptikus non-konvulsif (NCSE) maupun subtle status epilepticus terjadi ketika aktivitas kejang konvulsif tampak mereda di permukaan namun bangkitan elektrografik terus berlangsung di korteks serebri. Kondisi ini harus selalu dicurigai pada pasien yang kesadarannya tidak kunjung pulih setelah terapi benzodiazepin awal, terutama bila disertai manifestasi motorik minimal seperti kedutan fokal halus pada wajah, deviasi mata, atau nistagmus intermiten, sementara CT kepala ulang dan profil metabolik tidak menjelaskan koma. Penanganan yang tepat adalah memberikan obat antiepilepsi intravena lini kedua (levetirasetam, valproat, atau fenitoin/fosfenitoin) sesegera mungkin bersamaan dengan konfirmasi elektroensefalografi (EEG).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejang fokal maupun umum jarang menyisakan koma dalam selama 3 jam disertai kedutan sudut mulut ritmis dan nistagmus intermiten; menganggapnya fase pasca-iktal biasa akan menunda penghentian status epileptikus dan memperluas kerusakan neuronal.",
+        "B": "BENAR. Kegagalan pemulihan kesadaran yang berkepanjangan setelah kejang disertai tanda motorik halus (subtle motor signs: kedutan sudut mulut ritmis, nistagmus halus) sangat mengarah ke status epileptikus non-konvulsif (NCSE). Konfirmasi diagnostik memerlukan pemeriksaan elektroensefalografi (EEG) segera, disertai eskalasi obat antiepilepsi intravena lini kedua (levetirasetam, asam valproat, atau fosfenitoin/fenitoin) tanpa menunda sambil menunggu pemasangan EEG.",
+        "C": "SALAH. Mengulang bolus diazepam berulang tanpa menambahkan obat antiepilepsi lini kedua berisiko menimbulkan depresi napas dan hipotensi berat sementara aktivitas kejang listrik otak terus berlangsung.",
+        "D": "SALAH. Stroke iskemik berulang jarang bermanifestasi mendadak dengan kedutan ritmis fokal dan nistagmus tanpa perubahan pada CT ulang atau korelasi metabolik, serta pemberian trombolitik/antiplatelet bukan penanganan kejang elektrografik yang sedang berlangsung.",
+        "E": "SALAH. Tidak ada bukti peningkatan tekanan intrakranial akibat edema baru maupun perdarahan pada CT kepala ulang, sehingga pemberian manitol atau hiperventilasi profilaksis tidak beralasan dan justru membahayakan perfusi jaringan otak iskemik."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak perempuan berusia 4 tahun dengan berat badan 16 kg dirawat di ruang perawatan intensif anak (PICU) karena status epileptikus konvulsif. Pasien telah menerima dua kali dosis diazepam intravena, dilanjutkan loading fenitoin intravena 20 mg/kg dan loading fenobarbital intravena 20 mg/kg sesuai protokol. Dua puluh menit setelah infus fenobarbital tuntas, kejang klinis tetap berlanjut disertai desaturasi hingga 91% meski sudah terpasang sungkup non-rebreathing 10 L/menit. Langkah tata laksana definitif yang paling tepat segera dilakukan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian ulang fenitoin intravena dosis setengah awal",
+        "B": "Infus kontinu fenobarbital tanpa pemasangan ventilator",
+        "C": "Pemberian diazepam rektal ulang sambil observasi ketat",
+        "D": "Intubasi endotrakeal disertai infus kontinu midazolam",
+        "E": "Pemberian karbamazepin suspensi melalui selang nasogastrik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Status epileptikus refraktori didefinisikan sebagai kejang yang terus berlangsung meskipun telah mendapat terapi lini pertama (benzodiazepin adekuat) dan sedikitnya satu hingga dua agen antiepilepsi lini kedua seperti fenitoin serta fenobarbital. Kondisi ini menuntut eskalasi cepat ke terapi lini ketiga menggunakan agen anestesi intravena kontinu seperti midazolam (bolus 0,2 mg/kg dilanjutkan infus 0,05–2 mg/kg/jam) untuk mencapai supresi kejang maupun pola burst-suppression pada EEG. Karena risiko depresi pernapasan, hipotensi, dan aspirasi sangat tinggi, pengamanan jalan napas definitif dengan intubasi endotrakeal serta dukungan ventilasi mekanis wajib dilakukan bersamaan. Pemantauan berkelanjutan di PICU juga diperlukan untuk menyingkirkan status epileptikus nonkonvulsif apabila aktivitas motorik berhenti namun kesadaran tidak pulih.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pengulangan fenitoin setelah dua obat lini kedua gagal menandakan kondisi telah memasuki status epileptikus refraktori yang memerlukan agen anestetik infus kontinu.",
+        "B": "SALAH. Agen anestetik atau barbiturat dosis tinggi secara kontinu menyebabkan depresi napas dan hilangnya refleks jalan napas sehingga tidak aman diberikan tanpa ventilator.",
+        "C": "SALAH. Diazepam rektal hanya digunakan sebagai terapi lini pertama pra-rumah sakit atau awal, dan tidak akan efektif pada status epileptikus yang sudah refrakter.",
+        "D": "BENAR. Status epileptikus yang tetap berlangsung setelah pemberian benzodiazepin, fenitoin, dan fenobarbital merupakan status epileptikus refraktori sehingga memerlukan intubasi endotrakeal serta infus kontinu midazolam di PICU.",
+        "E": "SALAH. Karbamazepin oral tidak memiliki tempat dalam penanganan status epileptikus refraktori dan justru dapat memperburuk beberapa tipe kejang generalisata."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 64 tahun mengalami kejang fokal motorik lengan kanan yang berkembang menjadi tonik-klonik umum selama 3 menit. Sepuluh bulan lalu pasien mengalami stroke iskemik luas di teritori arteri serebri media sinistra. Saat ini tidak ada demam, gangguan elektrolit, hipoglikemia, atau paparan toksin. MRI otak menunjukkan ensefalomalasia kortikal-subkortikal kronis di lobus frontoparietal sinistra tanpa lesi infark akut pada DWI, dan EEG memperlihatkan gelombang paku berkala pada sadapan F3-C3. Klasifikasi kejadian ini menurut definisi praktis epilepsi ILAE 2014 beserta tata laksana jangka panjangnya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Merupakan bangkitan refleks vaskular akibat insufisiensi hemodinamik; cukup kendalikan faktor risiko kardiovaskular tanpa OAE",
+        "B": "Merupakan bangkitan simtomatik akut pascastroke sehingga belum memenuhi definisi epilepsi; terapi OAE cukup diberikan 7 hari",
+        "C": "Belum memenuhi kriteria epilepsi karena baru terjadi satu kali bangkitan; tunda OAE hingga terjadi bangkitan kedua tanpa provokasi",
+        "D": "Memenuhi definisi epilepsi karena satu bangkitan tanpa provokasi disertai risiko rekurensi 10 tahun ≥60% akibat lesi struktural kronis; terapi OAE jangka panjang diindikasikan",
+        "E": "Memenuhi kriteria status epileptikus fokal dini; berikan fenitoin selama 3 bulan lalu hentikan bertahap"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Definisi klinis praktis epilepsi menurut ILAE (2014) mencakup terjadinya minimal dua bangkitan tanpa provokasi berjarak >24 jam, diagnosis sindrom epilepsi, ATAU satu bangkitan tanpa provokasi dengan probabilitas kekambuhan dalam 10 tahun ke depan setara risiko setelah dua bangkitan (≥60%). Bangkitan yang muncul lebih dari 7 hari pascastroke (di sini 10 bulan pascastroke) tidak lagi digolongkan sebagai bangkitan simtomatik akut, melainkan bangkitan tanpa provokasi awitan lambat akibat jaringan parut gliosis kortikal. Adanya lesi ensefalomalasia kortikal pada MRI dan gelombang paku fokal pada EEG menempatkan risiko rekurensi di atas ambang 60%, sehingga diagnosis epilepsi struktural tegak dan terapi OAE jangka panjang harus dimulai.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian ini bukan bangkitan refleks maupun sekadar gangguan vaskular akut karena sekuens DWI negatif dan fokus kortikal kronis sudah bersifat epileptogenik.",
+        "B": "SALAH. Bangkitan simtomatik akut pascastroke hanya berlaku bila terjadi dalam ≤7 hari sejak awitan stroke; kejadian 10 bulan pascastroke merupakan bangkitan tanpa provokasi awitan lambat (late post-stroke seizure).",
+        "C": "SALAH. Menunggu bangkitan kedua hanya berlaku pada kejang tunggal tanpa lesi struktural atau faktor risiko tinggi; pada jaringan parut kortikal pascastroke lambat, risiko rekurensi telah melampaui 60–70%.",
+        "D": "BENAR. Menurut definisi praktis ILAE 2014, satu bangkitan tanpa provokasi yang disertai risiko kekambuhan 10 tahun ≥60%—seperti lesi ensefalomalasia kortikal pascastroke kronis dengan gambaran paku epileptiform pada EEG—sudah memenuhi diagnosis epilepsi dan mengindikasikan terapi OAE jangka panjang.",
+        "E": "SALAH. Kejang berlangsung 3 menit dan berhenti spontan sehingga bukan status epileptikus, dan terapi jangka pendek 3 bulan tidak cukup untuk epilepsi struktural pascastroke."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 14 bulan sedang dirawat hari keempat karena meningitis bakterialis akibat Haemophilus influenzae tipe b dan mendapatkan seftriakson intravena. Setelah sempat membaik pada hari kedua, sejak semalam anak kembali demam, tampak gelisah, mengalami kejang fokal pada ekstremitas kiri, dan ubun-ubun besar kembali membonjol. Uji transiluminasi kepala menunjukkan pendaran cahaya melebar di regio frontoparietal kanan. Pencitraan CT scan kepala tanpa kontras memperlihatkan koleksi cairan hipodens berbentuk bulan sabit di ruang ekstra-aksial frontoparietal kanan yang menekan korteks di bawahnya. Komplikasi yang paling mungkin terjadi adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Abses serebri lobus frontalis",
+        "B": "Hidrosefalus obstruktif akut",
+        "C": "Trombosis sinus kavernosus",
+        "D": "Ventrikulitis bakterialis berat",
+        "E": "Efusi subdural ekstra-aksial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Efusi subdural terjadi pada sekitar 20–30% bayi dan anak kecil dengan meningitis bakterialis, terutama yang disebabkan oleh Haemophilus influenzae tipe b atau Streptococcus pneumoniae. Kondisi ini patut dicurigai apabila setelah perbaikan awal klinis muncul kembali demam menetap, iritabilitas, kejang fokal, muntah, atau ubun-ubun besar yang kembali membonjol pada hari ke-3 hingga ke-7 terapi antibiotik adekuat. Uji transiluminasi kepala yang positif asimetris dapat menjadi petunjuk awal di samping tempat tidur sebelum dikonfirmasi melalui USG transfontanel atau CT scan kepala yang menunjukkan koleksi cairan ekstra-aksial hipodens berbentuk bulan sabit. Sebagian besar efusi subdural bersifat steril dan akan teresorpsi spontan tanpa pembedahan, kecuali bila berkembang menjadi empiema subdural atau menimbulkan herniasi akibat efek massa berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Abses serebri tampak sebagai lesi fokal intra-aksial dengan penyangatan cincin pada parenkim otak, bukan kumpulan cairan ekstra-aksial dengan transiluminasi positif melebar.",
+        "B": "SALAH. Hidrosefalus obstruktif ditandai oleh dilatasi sistem ventrikel akibat sumbatan aliran LCS, bukan penumpukan cairan di ruang ekstra-aksial frontoparietal.",
+        "C": "SALAH. Trombosis sinus kavernosus menimbulkan gejala proptosis, kemosis, dan parese saraf kranial III, IV, VI, tanpa koleksi cairan ekstra-aksial pada konveksitas frontoparietal.",
+        "D": "SALAH. Ventrikulitis bermanifestasi sebagai debris intraventrikular dan penyangatan ependima ventrikel, bukan koleksi cairan hipodens di ruang subdural.",
+        "E": "BENAR. Kembalinya demam, kejang fokal, ubun-ubun membonjol, uji transiluminasi positif, dan cairan ekstra-aksial berbentuk kresen pada CT scan merupakan gambaran khas efusi subdural pascameningitis."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 53 tahun bekerja sebagai buruh tani dibawa ke IGD karena rahang terasa kaku dan mulut sulit dibuka sejak 2 hari yang lalu, disertai kejang kaku seluruh tubuh yang sering muncul mendadak bila ruangan terang atau ada suara keras. Sepuluh hari sebelumnya, telapak kaki kanan pasien tertusuk paku berkarat di sawah dan hanya dibalut kain tanpa dibersihkan. Pada pemeriksaan fisik, pasien sadar penuh, TD 145/90 mmHg, nadi 110 kali/menit, suhu 37,9°C, trismus 1 cm, tampak risus sardonikus, perut teraba keras seperti papan, serta punggung melengkung (opistotonus) saat diperiksa. Selain pengendalian spasme dengan diazepam dan perawatan luka, apakah kombinasi farmakologis utama yang paling tepat segera diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Human tetanus immunoglobulin (HTIG) dan metronidazol intravena",
+        "B": "Vaksin tetanus toksoid dan seftriakson intravena",
+        "C": "Vaksin tetanus toksoid dan penisilin G intravena",
+        "D": "Vaksin tetanus toksoid dan siprofloksasin intravena",
+        "E": "Asiklovir dan gentamisin intravena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tetanus disebabkan oleh eksotoksin tetanospasmin dari Clostridium tetani yang menghambat pelepasan neurotransmiter inhibisi (GABA dan glisin) di medula spinalis serta batang otak. Gejala klinis khas meliputi trismus, risus sardonikus, disfagia, perut papan, dan kejang spasme umum/opistotonus yang mudah tercetus oleh rangsang cahaya atau suara. Tata laksana utama meliputi netralisasi toksin bebas segera menggunakan Human Tetanus Immunoglobulin (HTIG) atau ATS, eradikasi bakteri dengan metronidazol intravena, kontrol kejang dengan diazepam, serta debridemen luka.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Human tetanus immunoglobulin (HTIG) menetralisasi toksin tetanospasmin bebas sebelum berikatan dengan sistem saraf, sedangkan metronidazol mengeradikasi kuman Clostridium tetani untuk menghentikan produksi toksin baru.",
+        "B": "SALAH. Seftriakson tidak menjadi pilihan antibiotik utama pada tetanus karena metronidazol lebih unggul dalam mengeradikasi Clostridium tetani anaerob dan tidak bersifat antagonis GABA.",
+        "C": "SALAH. Penisilin G bukan lagi pilihan utama dibandingkan metronidazol karena berpotensi bersifat antagonis reseptor GABA yang dapat memperburuk spasme otot, dan vaksin TT tidak dapat menetralisasi toksin yang sudah beredar.",
+        "D": "SALAH. Vaksinasi aktif tetanus toksoid saja tidak memberikan imunitas cepat untuk menetralisasi toksin yang telah terbentuk, sementara siprofloksasin tidak efektif terhadap bakteri anaerob.",
+        "E": "SALAH. Asiklovir adalah antivirus dan gentamisin hanya menargetkan kuman aerob gram negatif, sehingga keduanya tidak bekerja pada patogenesis tetanus."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun dirawat dengan perdarahan lobus temporoparietal kiri bervolume 20 mL. Pada jam ke-30 perawatan, CT scan ulang memastikan ukuran hematom stabil, elektrolit serum normal, dan pasien tidak mendapat obat sedatif. Namun, perawat melaporkan skor GCS pasien berfluktuasi secara tiba-tiba antara 14 dan 8 disertai deviasi bola mata halus ke kanan dan gerakan mengecap bibir berulang selama 20–30 detik. Apakah langkah diagnostik dan tata laksana kejang yang paling tepat berdasarkan pedoman terkini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan fenitoin intravena profilaksis sejak awal masuk pada seluruh pasien ICH meskipun tidak ada bukti kejang klinis maupun EEG",
+        "B": "Langsung memberikan fenobarbital dosis muat dan pelumpuh otot jangka panjang tanpa memerlukan pemeriksaan EEG",
+        "C": "Menyimpulkan fluktuasi kesadaran semata-mata akibat efek massa hematom dan menunda evaluasi elektrodiagnostik lebih lanjut",
+        "D": "Memberikan diazepam oral setiap 8 jam sebagai profilaksis kejang selama 3 bulan tanpa pemeriksaan penunjang tambahan",
+        "E": "Melakukan pemantauan *continuous EEG* (cEEG) untuk mendeteksi kejang atau status epileptikus non-konvulsif; jika terbukti, berikan terapi antiepilepsi seperti levetiracetam (hindari profilaksis fenitoin rutin)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kejang akut dan status epileptikus non-konvulsif relatif sering terjadi pada perdarahan intraserebral, terutama yang melibatkan korteks serebral atau berlokasi lobar. Pedoman AHA/ASA 2022 secara tegas tidak menganjurkan pemberian obat antiepilepsi profilaksis rutin pada pasien ICH tanpa bukti kejang karena tidak terbukti mencegah kejang jangka panjang maupun memperbaiki luaran, sementara penggunaan fenitoin profilaksis justru berhubungan dengan efek samping demam dan hasil fungsional lebih buruk. Apabila pasien mengalami perubahan kesadaran fluktuatif yang tidak dapat dijelaskan oleh ukuran hematom maupun pergeseran garis tengah pada CT kontrol, pemantauan *continuous EEG* (cEEG) menjadi langkah diagnostik esensial untuk menangkap aktivitas epileptiform subklinis. Jika kejang klinis atau elektrografik terkonfirmasi, terapi antikejang dengan profil efek samping dan interaksi obat lebih baik seperti levetiracetam direkomendasikan untuk segera dimulai.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian obat antiepilepsi profilaksis rutin (terutama fenitoin) pada pasien ICH tanpa kejang klinis maupun elektrografik tidak direkomendasikan karena tidak memperbaiki luaran fungsional, bahkan fenitoin dikaitkan dengan luaran kognitif lebih buruk dan peningkatan demam.",
+        "B": "SALAH. Pemberian fenobarbital dan relaksan otot jangka panjang tanpa evaluasi EEG akan menyamarkan aktivitas kejang maupun status neurologis serta memperpanjang ketergantungan ventilator.",
+        "C": "SALAH. Fluktuasi kesadaran tiba-tiba yang tidak proporsional dengan ukuran hematom yang stabil disertai automatisme halus dan deviasi mata sangat mencurigai aktivitas kejang non-konvulsif yang membutuhkan evaluasi EEG segera.",
+        "D": "SALAH. Diazepam oral bukan profilaksis jangka panjang yang efektif dan menyebabkan sedasi berkepanjangan tanpa menegakkan diagnosis etiologi fluktuasi kesadaran.",
+        "E": "BENAR. Pada penurunan atau fluktuasi kesadaran yang tidak proporsional dengan gambaran CT pada perdarahan lobar, *continuous EEG* (cEEG) diindikasikan untuk menyingkirkan status epileptikus non-konvulsif; obat antiepilepsi (lebih dipilih levetiracetam dibanding fenitoin) hanya diberikan jika kejang klinis atau elektrografik terbukti."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Anak laki-laki usia 8 tahun sejak usia 3 tahun mengalami berbagai tipe kejang refrakter: episode tubuh mendadak jatuh lemas ke lantai hingga sering mencederai dahi, episode tatapan kosong berdurasi 25 detik, serta kekakuan seluruh tubuh selama 15 detik berulang tiap malam saat tidur. Pasien menyandang disabilitas intelektual sedang. Rekaman video-EEG menunjukkan latar belakang melambat, kompleks paku-ombak lambat difus 1,5–2 Hz saat bangun, dan ledakan aktivitas cepat paroksismal (GPFA) 10–20 Hz selama tidur NREM. Diagnosis sindrom epilepsi beserta terapi adjuvan berbasis bukti yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epilepsi lena anak; berikan monoterapi etosuksimid sebagai terapi kuratif definitif",
+        "B": "Sindrom Doose (epilepsi mioklonik-atonik); terapi lini pertama dengan fenitoin dan vigabatrin",
+        "C": "Epilepsi mioklonik juvenil; berikan karbamazepin dosis tinggi untuk menekan aktivitas cepat nokturnal",
+        "D": "Sindrom Lennox-Gastaut; pertahankan asam valproat dan pertimbangkan kombinasi rufinamid, klobazam, lamotrigin, atau kanabidiol",
+        "E": "Ensefalopati perkembangan dengan gelombang paku-ombak kontinyu saat tidur (DEE-SWAS); berikan okskarbazepin dosis terbagi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sindrom Lennox-Gastaut (LGS) merupakan ensefalopati epileptik onset masa kanak yang ditandai trias klasik: beragam tipe bangkitan (kejang tonik terutama saat tidur, lena atipikal, dan kejang atonik/drop attacks yang berisiko cedera kepala), gangguan kognitif/perilaku, serta gambaran EEG berupa gelombang paku-ombak lambat difus (<2,5 Hz) saat terjaga dan ledakan aktivitas cepat paroksismal generalisata (GPFA) saat tidur NREM. Tata laksana bersifat multifarmakologis karena resistensi obat yang tinggi, dengan asam valproat sebagai tulang punggung yang dikombinasikan bersama agen terbukti pada uji klinis seperti rufinamid (sangat efektif untuk drop attacks), lamotrigin, klobazam, topiramat, kanabidiol, atau fenfluramin. Penghambat kanal natrium seperti karbamazepin dan okskarbazepin umumnya dihindari karena dapat memicu perburukan kejang lena atipikal dan drop attacks.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epilepsi lena anak memiliki kompleks paku-ombak 3 Hz teratur (bukan 1,5–2 Hz lambat) pada anak dengan perkembangan kognitif normal dan tanpa kejang tonik nokturnal maupun drop attacks.",
+        "B": "SALAH. Sindrom Doose (epilepsi mioklonik-atonik) umumnya tidak didominasi kejang tonik nokturnal dengan GPFA pada EEG dan vigabatrin bukan terapi lini pertamanya.",
+        "C": "SALAH. Epilepsi mioklonik juvenil muncul di usia remaja dengan perkembangan kognitif normal dan EEG 4–6 Hz polyspike-wave, serta karbamazepin akan memperburuk serangan.",
+        "D": "BENAR. Trias kejang multipel (khususnya kejang tonik nokturnal, atonik drop attacks, dan lena atipikal), disabilitas intelektual, serta pola EEG slow spike-and-wave (<2,5 Hz) dan GPFA saat tidur merupakan sindrom Lennox-Gastaut; terapi adjuvan berbasis bukti mencakup rufinamid, klobazam, lamotrigin, atau kanabidiol di samping asam valproat.",
+        "E": "SALAH. DEE-SWAS (CSWS) ditandai aktivasi gelombang paku-ombak hampir kontinyu (>85% tidur NREM) tanpa kejang tonik nokturnal maupun GPFA khas LGS, dan okskarbazepin justru berisiko menginduksi atau memperberat SWAS."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan 19 tahun mengeluhkan sentakan mendadak pada kedua bahu dan lengan atas setiap pagi saat menyikat gigi sejak 1 tahun lalu hingga sikat gigi kerap terlempar. Dalam 2 minggu terakhir muncul 2 kali kejang tonik-klonik umum yang didahului sentakan hebat. Setelah sebelumnya diresepkan karbamazepin, frekuensi sentakan meningkat drastis disertai episode melamun singkat berulang. EEG menunjukkan kompleks paku-ombak multipel (polyspike-and-wave) generalisata 4–6 Hz yang teraktivasi oleh stimulasi fotik. Pasien berencana menikah dan ingin segera hamil tahun depan. Mekanisme perburukan gejala akibat obat sebelumnya serta pilihan obat antiepilepsi lini pertama yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Blokade kanal natrium memperburuk osilasi sirkuit talamokortikal; ganti dengan levetirasetam",
+        "B": "Blokade kanal natrium menginduksi hipereksitabilitas interneuron; ganti dengan lamotrigin titrasi cepat",
+        "C": "Potensiasi inhibisi GABAergik paradoksikal di batang otak; ganti dengan fenitoin oral",
+        "D": "Blokade reseptor glutamat AMPA mencetuskan bangkitan mioklonik; ganti dengan okskarbazepin",
+        "E": "Blokade kanal kalsium tipe-T memicu hipersinkronisasi kortikal; ganti dengan asam valproat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trias sentakan mioklonik pagi hari, bangkitan tonik-klonik umum, episode lena, serta EEG paku-ombak multipel (polyspike-and-wave) 4–6 Hz dengan respons fotoparoksismal merupakan gambaran klasik Juvenile Myoclonic Epilepsy (JME). Obat penghambat kanal natrium klasik seperti karbamazepin, okskarbazepin, dan fenitoin dikontraindikasikan karena dapat memicu agravasasi berat berupa status mioklonik atau bangkitan lena akibat terganggunya mekanisme inhibisi talamokortikal. Meskipun asam valproat sangat efektif untuk JME, penggunaannya pada perempuan usia reproduktif yang berencana hamil dihindari karena risiko malformasi kongenital mayor (~10%) dan gangguan perkembangan saraf, sehingga levetirasetam menjadi pilihan lini pertama yang optimal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada Juvenile Myoclonic Epilepsy (JME), penghambat kanal natrium (karbamazepin) mengganggu fungsi interneuron inhibitorik dalam sirkuit talamokortikal sehingga memperparah mioklonus dan lena; levetirasetam merupakan lini pertama yang efektif dan jauh lebih aman bagi perempuan yang merencanakan kehamilan.",
+        "B": "SALAH. Meskipun blokade kanal natrium memang memperburuk JME, titrasi cepat lamotrigin memicu risiko sindrom Stevens-Johnson dan lamotrigin sendiri berpotensi memperberat bangkitan mioklonik pada sebagian pasien JME.",
+        "C": "SALAH. Fenitoin merupakan penghambat kanal natrium seperti karbamazepin yang justru mengagravasi bangkitan mioklonik dan lena pada sindrom epilepsi umum idiopatik.",
+        "D": "SALAH. Karbamazepin tidak bekerja melalui blokade reseptor AMPA, dan okskarbazepin memiliki mekanisme blokade kanal natrium serupa yang juga memperburuk bangkitan pada JME.",
+        "E": "SALAH. Karbamazepin bekerja memblokade kanal natrium berpagar voltase (bukan kanal kalsium tipe-T), dan asam valproat harus dihindari pada perempuan usia subur yang berencana hamil karena risiko teratogenisitas dan gangguan neurokognitif janin yang tinggi."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 68 tahun dirawat hari ke-4 pascaevakuasi hematoma subdural kronis mengalami penurunan kesadaran mendadak menjadi somnolen-sopor (GCS E2M4V2) selama 12 jam tanpa gerakan kejang yang tampak klinis. CT scan ulang menyingkirkan perdarahan baru atau herniasi, serta elektrolit dan fungsi ginjal normal. Rekaman EEG menunjukkan gelombang paku-ombak periodik dengan frekuensi 1,5 Hz yang menunjukkan perubahan morfologi dan penyebaran spasial progresif ke hemisfer kontralateral. Setelah pemberian diazepam 10 mg IV selama perekaman EEG, aktivitas epileptiform mereda dan pasien membuka mata spontan serta mulai mengikuti perintah. Interpretasi paling tepat berdasarkan kriteria konsensus Salzburg adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bukan NCSE karena frekuensi gelombang epileptiform pada EEG kurang dari 2,5 Hz",
+        "B": "Ensefalopati metabolik dengan pola gelombang trifasik yang responsif terhadap sedasi ringan benzodiazepin",
+        "C": "Kemungkinan NCSE (possible NCSE) karena tidak ditemukan gejala motorik halus seperti nistagmus atau automatisme wajah",
+        "D": "NCSE definitif karena memenuhi kriteria frekuensi ≤2,5 Hz disertai evolusi spatiotemporal dan respons klinis serta EEG terhadap antiepilepsi intravena",
+        "E": "Status epileptikus fokal tanpa gangguan kesadaran yang belum dapat dikonfirmasi sebelum pemantauan EEG 24 jam"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis status epileptikus non-konvulsif (NCSE) pada pasien dengan penurunan kesadaran tanpa tanda motorik mengacu pada kriteria konsensus Salzburg. Kriteria tersebut menyatakan bahwa pelepasan epileptiform dengan frekuensi >2,5 Hz langsung menegakkan NCSE definitif, sedangkan frekuensi ≤2,5 Hz tetap diklasifikasikan sebagai NCSE definitif apabila disertai minimal satu kriteria sekunder: evolusi spatiotemporal, gejala iktal halus, atau perbaikan baik klinis maupun EEG setelah pemberian obat antiepilepsi intravena. Pada pasien ini, ditemukan evolusi spasial progresif sekaligus respons perbaikan klinis dan elektrografik setelah diazepam intravena sehingga diagnosis NCSE definitif terpenuhi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meski frekuensi gelombang epileptiform <2,5 Hz, kriteria Salzburg tetap menegakkan diagnosis NCSE definitif bila disertai evolusi spatiotemporal atau respons perbaikan klinis dan EEG setelah obat antiepilepsi intravena.",
+        "B": "SALAH. Gelombang trifasik pada ensefalopati metabolik tidak menunjukkan evolusi spatiotemporal sejati dan pemberian benzodiazepin justru memperburuk kesadaran pada ensefalopati metabolik, bukan memperbaikinya.",
+        "C": "SALAH. Kategori \"possible NCSE\" digunakan bila perbaikan hanya tampak pada EEG tanpa perbaikan klinis atau pada pola ritmik delta tanpa evolusi; kasus ini memenuhi kriteria definitif karena perbaikan klinis dan EEG terjadi bersamaan disertai evolusi spatiotemporal.",
+        "D": "BENAR. Kriteria Salzburg menetapkan NCSE definitif pada rekaman dengan pelepasan epileptiform ≤2,5 Hz apabila terdapat evolusi spatiotemporal DAN/ATAU perbaikan klinis maupun elektrografik yang jelas setelah pemberian benzodiazepin intravena.",
+        "E": "SALAH. Kesadaran pasien mengalami penurunan bermakna (GCS E2M4V2) sehingga termasuk status epileptikus dengan gangguan kesadaran (NCSE), dan diagnosis telah tegak dari EEG saat ini tanpa harus menunggu rekaman 24 jam."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak perempuan berusia 2 tahun dibawa ke IGD karena demam tinggi sejak 2 hari, muntah proyektil, kejang umum satu kali, dan penurunan kesadaran (GCS 11). Pada pemeriksaan fisis didapatkan kaku kuduk positif dan tanda Brudzinski I positif. Analisis cairan serebrospinal menunjukkan cairan keruh, leukosit 2.200 sel/µL (90% neutrofil), protein 195 mg/dL, glukosa 22 mg/dL, dan pewarnaan Gram memperlihatkan diplokokus Gram-positif. Selain seftriakson intravena dosis meningeal, pemberian deksametason intravena pada awal terapi terutama ditujukan untuk menurunkan risiko komplikasi berupa...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Efusi perikardial purulen",
+        "B": "Diabetes insipidus sentral",
+        "C": "Kebutaan kortikal menetap",
+        "D": "Kardiomiopati dilatasi akut",
+        "E": "Tuli sensorineural bilateral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Lisis dinding sel bakteri akibat antibiotik bakterisidal pada meningitis bakterialis memicu kaskade sitokin proinflamasi di ruang subaraknoid yang berpotensi merusak koklea dan nervus vestibulokoklearis. Uji klinis dan meta-analisis membuktikan bahwa pemberian deksametason intravena dosis 0,15 mg/kg/kali setiap 6 jam selama 2–4 hari mampu menekan respons inflamasi tersebut dan menurunkan insidensi tuli sensorineural berat serta sekuele neurologis, terutama pada infeksi Haemophilus influenzae tipe b dan Streptococcus pneumoniae. Agar efektif, deksametason harus diberikan 10–20 menit sebelum atau selambat-lambatnya bersamaan dengan dosis pertama antibiotik intravena. Setiap penyintas meningitis bakterialis anak juga wajib menjalani skrining pendengaran objektif (OAE/BERA) sebelum dipulangkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Efusi perikardial purulen merupakan komplikasi ekstrakranial dari bakteremia atau pneumonia yang tidak dicegah oleh terapi adjuvan kortikosteroid pada meningitis.",
+        "B": "SALAH. Diabetes insipidus sentral dapat terjadi akibat keterlibatan hipotalamus-pituitari pada kasus berat, tetapi bukan target pencegahan utama pemberian deksametason adjuvan.",
+        "C": "SALAH. Kebutaan kortikal merupakan komplikasi infark lobus oksipital yang jarang dan bukan luaran primer yang terbukti menurun signifikan oleh pemberian deksametason.",
+        "D": "SALAH. Kardiomiopati dilatasi akut tidak berkaitan secara langsung dengan respons inflamasi ruang subaraknoid pada meningitis bakterialis.",
+        "E": "BENAR. Pemberian deksametason adjuvan sebelum atau bersamaan dosis pertama antibiotik pada meningitis akibat Streptococcus pneumoniae dan Haemophilus influenzae tipe b terbukti menurunkan risiko tuli sensorineural berat."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 18 bulan datang ke poliklinik untuk kontrol pascarawat inap kejang demam. Kemarin ia mengalami kejang tonik-klonik umum selama 4 menit saat suhu 38,7°C yang berhenti spontan dan tidak berulang dalam 24 jam. Ibu menyampaikan kakak kandung pasien memiliki riwayat kejang demam, dan pasien sendiri sudah mengalami empat kali episode kejang demam sederhana dalam 9 bulan terakhir. Pemeriksaan neurologis dan pencapaian tumbuh kembang saat ini sepenuhnya normal. Strategi pencegahan farmakologis yang paling tepat diberikan kepada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin oral setiap kali anak mengalami demam",
+        "B": "Fenobarbital oral rutin setiap hari selama satu tahun",
+        "C": "Asam valproat oral rutin selama dua tahun penuh",
+        "D": "Diazepam oral saat suhu tubuh mencapai ≥38,5°C",
+        "E": "Parasetamol profilaksis rutin tiap enam jam tanpa henti"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kejang demam sederhana yang berulang empat kali atau lebih dalam satu tahun merupakan indikasi utama pemberian profilaksis intermiten pada anak dengan perkembangan neurologis normal. Profilaksis intermiten menggunakan diazepam oral dosis 0,3 mg/kg/kali setiap 8 jam pada saat suhu tubuh mencapai ≥38,5°C selama 48 jam pertama demam, yang terbukti mampu menurunkan rekurensi tanpa paparan obat antiepilepsi jangka panjang. Orang tua perlu diedukasi mengenai potensi efek samping ringan seperti ataksia atau sedasi sementara serta tetap menyediakan diazepam rektal sebagai terapi penyelamatan di rumah. Penggunaan antipiretik secara rutin tidak terbukti mencegah timbulnya kejang demam, sedangkan profilaksis rumatan hanya diindikasikan pada kejang fokal, kejang lama, atau adanya defisit neurologis nyata.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbamazepin dan fenitoin tidak efektif mencegah kejang demam sehingga tidak pernah digunakan sebagai profilaksis kejang demam.",
+        "B": "SALAH. Fenobarbital harian merupakan profilaksis rumatan yang memiliki efek samping gangguan perilaku serta penurunan kognitif sehingga tidak diindikasikan pada kejang demam sederhana.",
+        "C": "SALAH. Asam valproat terus-menerus hanya dicadangkan untuk kejang demam kompleks tertentu atau kelainan neurologis nyata, bukan untuk kejang demam sederhana berulang tanpa defisit neurologis.",
+        "D": "BENAR. Diazepam oral dengan dosis 0,3 mg/kg/kali tiap 8 jam selama 48 jam pertama demam saat suhu mencapai ≥38,5°C efektif menurunkan risiko berulangnya kejang demam sederhana pada anak dengan frekuensi rekurensi tinggi.",
+        "E": "SALAH. Parasetamol dapat meredakan ketidaknyamanan akibat demam, tetapi berbagai uji klinis membuktikan antipiretik tidak mampu mencegah berulangnya kejang demam."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 3 tahun dibawa ke IGD karena mengalami kejang hanya pada sisi tubuh kiri selama 20 menit disertai demam 38,8°C. Di ruang resusitasi, kejang berhasil dihentikan dengan pemberian diazepam intravena. Dari anamnesis diketahui anak mengalami keterlambatan bicara serta motorik global sejak bayi, disertai perilaku hiperaktif. Pemeriksaan fisis memperlihatkan tonus otot ekstremitas kanan sedikit meningkat dibanding sisi kiri dengan refleks fisiologis yang lebih meningkat. Pilihan terapi profilaksis jangka panjang yang paling direkomendasikan untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin oral selama dua tahun",
+        "B": "Diazepam oral hanya ketika anak demam",
+        "C": "Asam valproat oral selama satu tahun",
+        "D": "Etosuksimid oral selama dua tahun penuh",
+        "E": "Fenitoin oral selama satu tahun penuh"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pengobatan rumatan terus-menerus pada kejang demam diindikasikan bila dijumpai kejang fokal, durasi kejang lebih dari 15 menit, atau adanya kelainan neurologis nyata sebelum maupun sesudah kejang seperti keterlambatan perkembangan global atau hemiparesis. Pada pasien ini terdapat kombinasi ketiga faktor risiko tersebut sehingga risiko terjadinya kejang demam berulang dan transisi menjadi epilepsi sangat tinggi. Asam valproat dengan dosis 15–40 mg/kg/hari dibagi dalam dua dosis merupakan obat pilihan utama yang diberikan selama 1 tahun bebas kejang, dengan pemantauan fungsi hati terutama pada anak berusia di bawah 2 tahun. Apabila masa pengobatan selama 1 tahun telah tercapai tanpa kekambuhan, obat pada kejang demam umumnya dapat dihentikan tanpa penurunan dosis bertahap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbamazepin tidak direkomendasikan sebagai profilaksis rumatan kejang demam kompleks karena efektivitasnya rendah dalam mencegah kejang yang dipicu demam.",
+        "B": "SALAH. Profilaksis intermiten diazepam saat demam kurang memadai untuk anak dengan kejang demam kompleks yang disertai kejang fokal lama dan defisit neurologis menetap.",
+        "C": "BENAR. Asam valproat oral selama 1 tahun bebas kejang merupakan pilihan utama profilaksis rumatan pada anak dengan kejang demam fokal berdurasi lebih dari 15 menit yang disertai kelainan neurologis nyata.",
+        "D": "SALAH. Etosuksimid hanya spesifik untuk bangkitan lena (absence) dan tidak memiliki efek protektif terhadap kejang fokal maupun kejang demam.",
+        "E": "SALAH. Fenitoin tidak efektif untuk pencegahan kejang demam berulang dan jarang dipilih sebagai terapi rumatan lini pertama pada kelompok usia ini."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 42 tahun (BB 70 kg) dibawa ke IGD akibat kejang tonik-klonik umum terus-menerus sejak 20 menit sebelum tiba tanpa pemulihan kesadaran. Jalan napas dipatenkan dengan oksigen aliran tinggi, akses IV terpasang, dan glukosa darah sewaktu 118 mg/dL. Setelah diberikan diazepam 10 mg IV bolus lambat, kejang masih berlangsung aktif 7 menit kemudian. Catatan medis menunjukkan pasien memiliki riwayat blok atrioventrikular (AV block) derajat II tipe Mobitz II dan bradikardia intermiten. Tata laksana lini kedua intravena yang paling tepat berdasarkan efikasi uji klinis dan profil keamanan kardiovaskular pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenitoin 20 mg/kgBB IV dengan kecepatan maksimal 50 mg/menit",
+        "B": "Levetirasetam 60 mg/kgBB IV (maksimal 4.500 mg) habis dalam 10 menit",
+        "C": "Asam valproat 40 mg/kgBB IV secara bolus cepat dalam 2 menit",
+        "D": "Fenobarbital 20 mg/kgBB IV tanpa perlu titrasi ulang lini kedua",
+        "E": "Midazolam 0,2 mg/kgBB infus kontinyu sebagai induksi anestesi awal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada status epileptikus konvulsif yang menetap setelah pemberian benzodiazepin adekuat (fase II/benzodiazepine-refractory), uji klinis ESETT membuktikan bahwa levetirasetam (60 mg/kgBB, maks 4.500 mg), fosfenitoin (20 mg PE/kgBB), dan asam valproat (40 mg/kgBB) memiliki angka penghentian kejang setara sekitar 45–47%. Pemilihan agen lini kedua harus mempertimbangkan komorbiditas pasien; adanya AV block derajat II tipe Mobitz II merupakan kontraindikasi relatif-kuat terhadap fenitoin atau fosfenitoin karena efek blokade kanal natrium miokard dapat memicu blok jantung total atau bradiasistol. Levetirasetam intravena menawarkan profil keamanan kardiovaskular dan hemodinamik terbaik tanpa mendepresi konduksi jantung maupun pernapasan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenitoin merupakan penghambat kanal natrium kelas Ib yang dapat memperburuk gangguan konduksi atrioventrikular pada AV block Mobitz II serta mencetuskan hipotensi berat dan aritmia.",
+        "B": "BENAR. Menurut uji klinis ESETT, levetirasetam 60 mg/kgBB IV (maksimal 4.500 mg), fosfenitoin, dan valproat memiliki efikasi setara pada status epileptikus refrakter benzodiazepin, dan levetirasetam paling aman karena tidak mengganggu konduksi AV maupun hemodinamik.",
+        "C": "SALAH. Asam valproat diberikan 40 mg/kgBB IV selama 5–10 menit (bukan bolus cepat 2 menit yang berisiko hipotensi/iritasi vena) serta memiliki pertimbangan efek metabolik tambahan dibandingkan levetirasetam pada kasus aritmia/risiko interaksi.",
+        "D": "SALAH. Fenobarbital memiliki risiko tinggi depresi napas berat dan hipotensi berkepanjangan, sehingga bukan pilihan utama lini kedua jika tersedia agen ESETT yang aman secara kardiorespirasi.",
+        "E": "SALAH. Infus kontinyu midazolam merupakan terapi lini ketiga untuk status epileptikus refrakter setelah kegagalan obat lini kedua, bukan sebagai pengganti lini kedua tanpa pemberian terapi fase II terlebih dahulu."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak perempuan berusia 11 tahun dirawat karena perubahan kepribadian progresif sejak 2 minggu lalu, bermula dari insomnia dan kecemasan hebat yang berkembang menjadi halusinasi, mutisme, serta gerakan mulut mengecap berulang (orofacial dyskinesia) dan gerakan koreoatetosis pada ekstremitas. Selama observasi pasien mengalami kejang fokal dan instabilitas otonom berupa takikardia serta tekanan darah yang fluktuatif. Pemeriksaan MRI otak normal dan analisis cairan serebrospinal hanya menunjukkan pleositosis limfositik ringan dengan hasil panel PCR virus negatif. Pemeriksaan penunjang konfirmatif dan terapi lini pertama yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi otak terbuka dan siklofosfamid intravena",
+        "B": "Antibodi anti-NMDAR LCS dan metilprednisolon pulse",
+        "C": "Kultur bakteri darah dan seftriakson dosis tinggi",
+        "D": "Panel PCR enterovirus dan asiklovir intravena",
+        "E": "Kadar seruloplasmin serum dan penisilamin oral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Ensefalitis reseptor anti-N-methyl-D-aspartate (anti-NMDAR) merupakan ensefalitis autoimun tersering pada anak dan remaja yang sering menyerupai gangguan psikiatri akut pada tahap awal. Perjalanan penyakitnya khas berkembang dari gejala prodromal menyerupai infeksi virus menjadi psikosis, gangguan tidur, mutisme, kejang, lalu diikuti gangguan gerak khas seperti diskinesia orofasial serta koreoatetosis dan instabilitas otonom berat. Sekitar separuh kasus memiliki MRI otak awal yang normal sementara LCS menunjukkan pleositosis limfositik ringan dengan PCR patogen infeksi negatif. Pengujian antibodi IgG terhadap subunit GluN1 reseptor NMDA dari cairan serebrospinal memiliki sensitivitas lebih tinggi daripada serum, dan imunoterapi lini pertama (kortikosteroid pulse dosis tinggi, IVIG, atau plasmaferesis) harus segera diberikan setelah infeksi disingkirkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi otak merupakan tindakan invasif yang tidak diperlukan untuk menegakkan diagnosis ensefalitis autoimun, dan siklofosfamid merupakan imunoterapi lini kedua.",
+        "B": "BENAR. Diagnosis ensefalitis anti-NMDAR dikonfirmasi melalui deteksi antibodi anti-NMDAR pada LCS dan ditata laksana segera dengan imunoterapi lini pertama berupa metilprednisolon pulse atau IVIG.",
+        "C": "SALAH. Panel LCS hanya menunjukkan pleositosis ringan dan gejala psikosis progresif disertai diskinesia orofasial serta disotonomia lebih mengarah ke proses autoimun dibanding bakteremia.",
+        "D": "SALAH. Enterovirus dan asiklovir tidak menjelaskan sindrom subakut dengan gangguan gerak koreoatetoid, psikosis berat, serta instabilitas otonom setelah panel PCR virus terbukti negatif.",
+        "E": "SALAH. Pemeriksaan seruloplasmin dan penisilamin ditujukan untuk penyakit Wilson yang bermanifestasi sebagai gangguan hati kronik dan cincin Kayser-Fleischer tanpa pleositosis LCS akut."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang remaja perempuan berusia 15 tahun dibawa ke poliklinik karena sering mendadak menjatuhkan gelas atau ponsel setiap pagi tak lama setelah bangun tidur akibat sentakan singkat kedua lengan sejak 6 bulan terakhir. Pagi ini pasien mengalami kejang tonik-klonik umum selama 3 menit setelah semalam begadang belajar. Pemeriksaan EEG menunjukkan pelepasan kompleks poli-paku-ombak generalisata dengan frekuensi 4–6 Hz. Mempertimbangkan status pasien sebagai perempuan usia subur, pilihan obat antiepilepsi lini pertama yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin oral dosis rumatan",
+        "B": "Asam valproat oral jangka panjang",
+        "C": "Fenitoin oral setiap malam hari",
+        "D": "Etosuksimid oral dosis bertahap",
+        "E": "Levetirasetam oral dosis terbagi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Juvenile Myoclonic Epilepsy (JME) muncul pada masa remaja dengan trias tipe kejang berupa hentakan mioklonik bilateral terutama pada pagi hari setelah bangun tidur, kejang tonik-klonik umum yang dipicu kurang tidur atau fotostimulusi, serta kadang disertai bangkitan lena. Rekaman EEG umumnya memperlihatkan kompleks poli-paku-ombak generalisata cepat berfrekuensi 4–6 Hz. Walaupun asam valproat memiliki efikasi tertinggi pada JME, penggunaannya pada remaja putri dan perempuan usia subur dibatasi ketat karena tingginya risiko malformasi kongenital mayor serta defisit kognitif pada janin. Oleh sebab itu, levetirasetam menjadi obat antiepilepsi lini pertama yang lebih direkomendasikan karena mampu mengatasi mioklonus dan kejang umum dengan risiko teratogenik yang rendah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbamazepin sering memicu eksaserbasi bangkitan mioklonik serta kejang umum pada pasien epilepsi generalisata idiopatik seperti JME.",
+        "B": "SALAH. Meski asam valproat paling efektif untuk JME, obat ini harus dihindari sebagai pilihan awal pada perempuan usia subur karena risiko teratogenik berat dan gangguan perkembangan saraf janin.",
+        "C": "SALAH. Fenitoin memperburuk bangkitan mioklonik dan tidak sesuai untuk sindrom epilepsi generalisata genetik.",
+        "D": "SALAH. Etosuksimid hanya efektif terhadap bangkitan absence dan gagal melindungi pasien dari kejang tonik-klonik umum maupun mioklonus.",
+        "E": "BENAR. Levetirasetam efektif mengendalikan bangkitan mioklonik sekaligus tonik-klonik umum pada Juvenile Myoclonic Epilepsy serta memiliki profil keamanan reproduktif jauh lebih baik bagi perempuan usia subur."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 70 tahun sedang menjalani infus alteplase intravena (dosis sudah masuk sekitar 65%) untuk stroke iskemik arteri serebri media kanan. Tiba-tiba pasien mengeluh nyeri kepala hebat, muntah proyektil, kesadaran menurun dari GCS E4M6V5 menjadi E2M4V2, pupil kanan melebar 5 mm dengan refleks cahaya melambat, dan tekanan darah melonjak ke 210/115 mmHg. Infus alteplase segera dihentikan dan CT scan kepala cito memperlihatkan perdarahan intraserebral lobaris kanan bervolume 45 mL dengan pergeseran garis tengah 6 mm. Hasil laboratorium darurat menunjukkan fibrinogen 95 mg/dL, PT 18 detik, aPTT 42 detik, dan trombosit 160.000/µL. Agen hemostatik lini pertama yang paling tepat segera diberikan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vitamin K 10 mg intravena dikombinasikan dengan konsentrat kompleks protrombin (PCC) 4-faktor",
+        "B": "Protamin sulfat 50 mg intravena secara bolus lambat selama 10 menit",
+        "C": "Kriopresipitat 10 unit intravena dikombinasikan dengan asam traneksamat 1.000 mg intravena",
+        "D": "Idarusizumab 5 gram intravena terbagi dalam dua vial berturut-turut",
+        "E": "Transfusi konsentrat trombosit 6 unit tanpa disertai koreksi fibrinogen"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Transformasi hemoragik simptomatik (sICH) merupakan komplikasi paling berbahaya dari trombolisis intravena dan harus dicurigai bila terjadi penurunan kesadaran akut, nyeri kepala hebat, muntah, atau lonjakan tekanan darah mendadak selama atau setelah infus alteplase. Setelah menghentikan infus alteplase dan mengonfirmasi perdarahan melalui CT scan kepala cito, protokol AHA/ASA merekomendasikan pemulihan kadar fibrinogen menuju target ≥150 mg/dL menggunakan kriopresipitat 10 unit intravena serta pemberian agen antifibrinolitik seperti asam traneksamat 1.000 mg IV (atau asam aminokaproat 4–5 g IV). Selain koreksi koagulopati, tata laksana suportif mencakup pengendalian tekanan darah secara terukur dan konsultasi bedah saraf bila terdapat herniasi atau efek massa signifikan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vitamin K dan konsentrat kompleks protrombin (PCC) digunakan untuk membalikkan efek antagonis vitamin K seperti warfarin, bukan fibrinolitik seperti alteplase.",
+        "B": "SALAH. Protamin sulfat merupakan antidotum spesifik untuk unfractionated heparin dan tidak memiliki mekanisme kerja terhadap fibrinolisis akibat rt-PA atau deplesi fibrinogen.",
+        "C": "BENAR. Pada perdarahan intraserebral simptomatik pasca-rt-PA dengan fibrinogen rendah (<150 mg/dL), kriopresipitat 10 unit IV (untuk menggantikan fibrinogen) dikombinasikan dengan agen antifibrinolitik seperti asam traneksamat IV merupakan terapi hemostatik lini pertama.",
+        "D": "SALAH. Idarusizumab adalah fragmen antibodi monoklonal yang hanya menetralkan dabigatran secara spesifik dan tidak efektif untuk membalikkan efek alteplase.",
+        "E": "SALAH. Transfusi trombosit hanya diindikasikan bila terdapat trombositopenia bermakna (<100.000/µL) atau disfungsi trombosit berat akibat antiplatelet tertentu, sedangkan masalah utama di sini adalah hipofibrinogenemia pasca-trombolisis."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak perempuan berusia 6 tahun dibawa ke IGD karena demam tinggi sejak 3 hari disertai perubahan perilaku mendadak menjadi agresif dan berhalusinasi sejak kemarin, diikuti kejang fokal pada wajah serta lengan kiri hingga terjadi penurunan kesadaran (GCS 9). Analisis cairan serebrospinal menunjukkan eritrosit 150 sel/µL, leukosit 95 sel/µL (limfosit 80%), protein 78 mg/dL, dan glukosa 62 mg/dL (glukosa darah sewaktu 98 mg/dL). Pemeriksaan MRI otak memperlihatkan lesi hiperintens pada lobus temporalis medialis dan korteks insular bilateral asimetris dengan tanda perdarahan ringan. Terapi spesifik yang harus segera dimulai sambil menunggu hasil PCR adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oseltamivir oral dosis ganda",
+        "B": "Gansiklovir oral dosis tunggal",
+        "C": "Asiklovir intravena dosis tinggi",
+        "D": "Ribavirin oral jangka pendek",
+        "E": "Imunoglobulin intravena dosis penuh"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Ensefalitis Herpes Simpleks (HSV-1 pada anak yang lebih besar) memiliki predileksi klasik pada sistem limbik, khususnya lobus temporalis medialis dan korteks insular, sehingga sering bermanifestasi sebagai perubahan perilaku akut, halusinasi, afasia, dan kejang fokal disertai demam. Adanya eritrosit pada cairan serebrospinal mencerminkan proses nekrosis hemoragik parenkim otak yang menjadi ciri khas infeksi ini, sedangkan MRI otak jauh lebih sensitif dibanding CT scan dalam mendeteksi lesi temporal dini. Pemberian asiklovir intravena dosis tinggi (10–20 mg/kg/kali setiap 8 jam selama 14–21 hari) wajib segera dimulai pada saat kecurigaan klinis muncul tanpa menunggu konfirmasi PCR LCS. Penundaan inisiasi asiklovir lebih dari 24–48 jam berkorelasi kuat dengan tingginya mortalitas serta sekuele neurologis berat yang menetap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Oseltamivir digunakan untuk infeksi virus influenza dan tidak memiliki aktivitas antivirus terhadap virus Herpes Simpleks.",
+        "B": "SALAH. Gansiklovir merupakan terapi pilihan untuk infeksi sitomegalovirus (CMV), bukan untuk ensefalitis HSV-1, dan bentuk oral tidak memiliki penetrasi SSP yang adekuat pada fase akut.",
+        "C": "BENAR. Asiklovir intravena dosis tinggi (10–20 mg/kg/kali tiap 8 jam) harus diberikan segera secara empiris pada kecurigaan ensefalitis Herpes Simpleks karena penundaan terapi memperburuk prognosis secara drastis.",
+        "D": "SALAH. Ribavirin tidak efektif untuk ensefalitis HSV dan sediaan oral tidak diindikasikan pada infeksi SSP akut yang mengancam nyawa.",
+        "E": "SALAH. Imunoglobulin intravena tanpa antivirus tidak menghentikan replikasi virus HSV di parenkim otak dan hanya berperan pada ensefalitis pascainfeksi atau autoimun."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 56 tahun bangun tidur pukul 06.00 dengan kelemahan anggota gerak kanan dan afasia global, setelah sebelumnya terakhir terlihat normal saat hendak tidur pukul 22.30 malam sebelumnya. Pasien tiba di IGD pukul 07.00 dengan skor NIHSS 11 dan tidak memiliki riwayat penggunaan antikoagulan maupun perdarahan. MRI otak darurat menunjukkan lesi hiperintens terbatas pada korteks insular dan operkulum frontal kiri pada sekuens DWI, namun tidak tampak perubahan hiperintens pada lokasi yang sama di sekuens FLAIR. Pemeriksaan MRA tidak memperlihatkan oklusi arteri karotis interna maupun segmen M1–M2, melainkan hanya penyumbatan cabang distal M3 kiri. Keputusan tata laksana reperfusi yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunda reperfusi dan hanya memberikan aspirin monoterapi karena awitan melewati 4,5 jam",
+        "B": "Melakukan trombektomi mekanik endovaskular langsung pada cabang distal M3 kiri",
+        "C": "Memberikan trombolisis intravena menggunakan alteplase 0,9 mg/kgBB segera",
+        "D": "Memberikan dosis muatan antiplatelet ganda (aspirin dan klopidogrel) selama 21 hari",
+        "E": "Memulai infus unfractionated heparin intravena dengan target aPTT 1,5–2 kali kontrol"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada pasien wake-up stroke atau awitan yang tidak diketahui (unknown onset) dengan waktu terakhir terlihat normal >4,5 jam, penentuan kelayakan trombolisis intravena dapat dipandu oleh MRI otak menggunakan paradigma DWI-FLAIR mismatch sesuai uji klinis WAKE-UP. Perubahan hiperintens pada sekuens Diffusion-Weighted Imaging (DWI) muncul dalam hitungan menit pasca-iskemia akibat edema sitotoksik, sedangkan hiperintensitas pada Fluid-Attenuated Inversion Recovery (FLAIR) baru tampak setelah 4,5 jam seiring terjadinya edema vasogenik dan kerusakan sawar darah-otak. Dengan adanya DWI-FLAIR mismatch positif dan tidak ditemukannya oklusi pembuluh besar proksimal pada MRA, pasien memenuhi syarat untuk segera menerima trombolisis intravena alteplase 0,9 mg/kgBB.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menolak reperfusi hanya karena waktu sejak terakhir terlihat normal >4,5 jam akan menyia-nyiakan jaringan penumbra yang masih viabel dan terbukti secara pencitraan MRI sebagai infark sangat dini.",
+        "B": "SALAH. Trombektomi mekanik tidak direkomendasikan sebagai pilihan utama pada oklusi cabang distal M3 tanpa oklusi pembuluh besar proksimal (ICA, M1, atau M2 dominan) dan disertai risiko komplikasi vaskular distal yang lebih tinggi.",
+        "C": "BENAR. Adanya lesi hiperintens pada DWI tanpa padanan hiperintensitas pada FLAIR (DWI-FLAIR mismatch) menandakan onset biologis stroke kurang dari 4,5 jam (kriteria uji klinis WAKE-UP) sehingga trombolisis intravena dengan alteplase diindikasikan.",
+        "D": "SALAH. Pemberian antiplatelet ganda merupakan terapi alternatif bila trombolisis dikontraindikasikan, namun pada pasien dengan DWI-FLAIR mismatch positif tanpa oklusi pembuluh besar, manfaat reperfusi alteplase jauh lebih superior.",
+        "E": "SALAH. Heparinisasi intravena pada stroke iskemik akut non-kardioemboli tidak meningkatkan luaran fungsional dan justru meningkatkan risiko transformasi hemoragik secara bermakna."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 34 tahun dengan riwayat astrocytoma lobus frontalis kiri dibawa ke IGD karena kejang tonik-klonik umum terus-menerus selama 25 menit. Pasien telah mendapatkan dua dosis lorazepam intravena 4 mg dan dosis muat levetiracetam intravena 60 mg/kg (total 4.200 mg), namun pada menit ke-40 kejang motorik masih terlihat sesekali dan pasien belum sadar. Pasien segera diintubasi, dan pemasangan EEG kontinyu menunjukkan aktivitas iktal elektrografik persisten di hemisfer kiri yang menyebar bilateral. Manakah langkah eskalasi tata laksana lini ketiga yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mulai infus anestesi intravena kontinyu (seperti midazolam, propofol, atau ketamin) dengan target supresi kejang atau pola burst-suppression pada pemantauan EEG kontinyu selama 24–48 jam sambil tetap melanjutkan obat anti-kejang rumatan",
+        "B": "Berikan bolus lorazepam 4 mg berulang setiap 15 menit hingga maksimal 6 kali tanpa memulai infus anestesi kontinyu agar evaluasi kesadaran tetap terjaga",
+        "C": "Hentikan levetiracetam karena telah gagal, lalu ganti dengan dosis muat levetiracetam ulang 120 mg/kg sebelum mempertimbangkan obat anestesi intravena",
+        "D": "Mulai infus propofol tanpa pemantauan EEG, kemudian hentikan infus setiap 2 jam sekali untuk menilai kembalinya refleks batang otak",
+        "E": "Observasi selama 12 jam dengan terapi oksigenasi dan koreksi elektrolit sambil menunggu efek puncak levetiracetam bekerja di jaringan otak"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Status epileptikus refrakter (RSE) didefinisikan sebagai kejang klinis maupun elektrografik yang terus berlanjut meskipun telah mendapatkan terapi adekuat lini pertama (benzodiazepin) dan setidaknya satu obat anti-kejang lini kedua intravena (seperti levetiracetam, fosfenitoin, atau asam valproat). Pada fase ini, internalisasi reseptor GABA-A pasca-sinaptik dan peningkatan ekspresi reseptor NMDA menurunkan efektivitas benzodiazepin, sehingga diperlukan eskalasi cepat ke terapi lini ketiga berupa infus anestesi umum kontinyu (midazolam, propofol, atau ketamin). Pemantauan EEG kontinyu di ruang perawatan intensif wajib dilakukan untuk memastikan tercapainya supresi kejang elektrografik atau pola burst-suppression selama 24–48 jam sebelum dilakukan penyapihan bertahap. Selama infus anestesi berjalan, obat anti-kejang rumatan tetap dilanjutkan untuk mencegah kejang berulang saat penyapihan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien berada dalam status epileptikus refrakter (gagal merespons benzodiazepin dan satu agen anti-kejang lini kedua adekuat); tata laksana lini ketiga yang direkomendasikan adalah infus anestesi intravena kontinyu (midazolam, propofol, atau ketamin) yang dititrasi hingga tercapai supresi kejang atau pola burst-suppression pada EEG kontinyu selama 24–48 jam sembari mempertahankan agen rumatan.",
+        "B": "SALAH. Menambah bolus benzodiazepin berulang setelah kegagalan lini pertama dan kedua berisiko tinggi memicu depresi kardiovaskular tanpa menghentikan aktivitas epileptiform refrakter di tingkat reseptor GABA.",
+        "C": "SALAH. Menghentikan seluruh obat anti-kejang rumatan akan memicu relaps kejang hebat saat anestesi diturunkan, sementara levetiracetam dosis 60 mg/kg sudah berada pada batas dosis muat maksimal.",
+        "D": "SALAH. Menurunkan dosis infus anestesi setiap 2 jam tanpa periode stabilisasi 24–48 jam menyebabkan kekambuhan status epileptikus secara cepat.",
+        "E": "SALAH. Menunggu 12 jam tanpa intervensi lini ketiga saat pasien masih mengalami kejang elektrografik pada EEG akan menyebabkan kerusakan eksitotoksik neuron yang ireversibel."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Bayi usia 3 minggu dibawa ke IGD dengan keluhan kejang di rumah selama 3 menit, kejang berulang sebanyak 2 kali dalam satu hari. Keluhan didahului riwayat demam dan batuk pilek sejak 1 minggu ini. Sejak 3 hari ini pasien tampak lemas, sangat rewel, dan malas minum. Saat di IGD didapatkam pasien kejang seluruh tubuh dan setelah kejang pasien tidak sadar. Pemeriksaan fisik GCS apatis, nadi 150 kali/menit, laju napas 40 kali/menit, Tax 39⁰C, UUB menonjol, defisit neurologis fokal (+). Hasil lumbal pungsi neutrofil meningkat, protein meningkat, glukosa turun. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam valproat 15-40 mg/kgbb/hari dibagi 2 dosis dalam 1 tahun",
+        "B": "Antibiotik b) Vitamin",
+        "C": "Suportif d) Antiviral",
+        "D": "Diazepam rektal 5 mg suppositoria tiap kejang",
+        "E": "Vaksin Hepatitis A 4/27/25, 10:09 AM Pediatri Batch Mei Tahun 2025 (Post Test) | Quizizz https://quizizz.com/print/quiz/66f6394bce4dcbccd0b09c8a 12/21"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi usia 3 minggu dengan demam tinggi, kejang berulang, letargi, ubun-ubun besar menonjol, defisit neurologis fokal, serta hasil pungsi lumbal berupa pleositosis neutrofil, hiperproteinorakia, dan hipoglikorakia didiagnosis sebagai meningitis bakterialis neonatus. Infeksi bakteri pada ruang subaraknoid memicu inflamasi meningen berat dan peningkatan tekanan intrakranial yang berisiko tinggi menimbulkan sekuele neurologis atau kematian bila terlambat ditangani. Tatalaksana utama adalah pemberian antibiotik empiris intravena dosis meningitis sesegera mungkin (kombinasi ampisilin + sefotaksim atau aminoglikosida) bersama stabilisasi jalan napas, kontrol kejang, dan terapi suportif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam valproat oral selama 1 tahun merupakan terapi rumatan epilepsi atau kejang demam tertentu, bukan tatalaksana akut meningitis bakterialis neonatus.",
+        "B": "BENAR. Antibiotik empiris intravena (seperti ampisilin ditambah sefotaksim atau gentamisin untuk neonatus usia 3 minggu) merupakan tatalaksana definitif utama pada meningitis bakterialis yang ditandai demam, kejang, UUB menonjol, serta LCS dengan neutrofil meningkat, protein meningkat, dan glukosa turun.",
+        "C": "SALAH. Terapi suportif dan antiviral tidak mengatasi infeksi bakteri penyebab meningitis purulenta pada neonatus.",
+        "D": "SALAH. Diazepam rektal hanya berfungsi menghentikan kejang akut sementara dan tidak mengobati infeksi bakteri intrakranial yang mendasarinya.",
+        "E": "SALAH. Vaksin Hepatitis A bersifat pencegahan imunisasi jangka panjang (diberikan pada usia >=12 bulan) dan tidak berperan pada terapi meningitis akut."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Anak laki-laki usia 18 bulan dibawa ke IGD karena status epileptikus hemiklonik sisi kiri selama 35 menit yang dicetuskan demam 37,9°C pascaimunisasi. Sejak usia 6 bulan, pasien telah 4 kali mengalami status epileptikus hemiklonik yang berganti-ganti sisi tiap kali demam atau setelah mandi air hangat. Perkembangan awalnya normal lalu mulai mengalami perlambatan dan ataksia ringan. Pemberian karbamazepin dan lamotrigin sebelumnya justru meningkatkan frekuensi kejang secara drastis. Uji genetik menemukan mutasi loss-of-function de novo pada gen SCN1A. Mekanisme molekuler yang mendasari serta terapi rumatan yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hiperaktivasi kanal natrium Nav1.1 pada neuron piramidalis eksitatorik; berikan fenitoin dan okskarbazepin",
+        "B": "Disfungsi kanal natrium Nav1.1 pada interneuron GABAergik inhibitorik; berikan asam valproat atau klobazam dengan opsi eskalasi stiripentol atau fenfluramin",
+        "C": "Mutasi gain-of-function kanal kalsium tipe-T talamokortikal; berikan karbamazepin dan pregabalin",
+        "D": "Disfungsi reseptor GABA-A akibat mutasi gen GABRG2; berikan vigabatrin dan kortikosteroid dosis tinggi",
+        "E": "Defisiensi transporter glukosa GLUT1 di sawar darah otak; berikan etosuksimid dan asetazolamid"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sindrom Dravet merupakan ensefalopati epileptik perkembangan berat yang sebagian besar disebabkan oleh mutasi de novo loss-of-function pada gen SCN1A pengkode subunit alfa kanal natrium Nav1.1. Karena kanal Nav1.1 terutama diekspresikan pada interneuron inhibitorik GABAergik parvalbumin, berkurangnya arus natrium menyebabkan kegagalan inhibisi dan hipereksitabilitas jaringan yang sangat sensitif terhadap hipertermia (demam atau mandi air hangat), bermanifestasi sebagai status epileptikus hemiklonik berganti sisi sejak usia bayi. Pemberian penghambat kanal natrium seperti karbamazepin, lamotrigin, atau fenitoin semakin menekan interneuron inhibitorik dan memperburuk kejang, sehingga terapi rumatan bertumpu pada asam valproat dan klobazam sebagai lini pertama serta stiripentol, fenfluramin, atau kanabidiol sebagai terapi adjuvan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mutasi SCN1A pada sindrom Dravet bersifat loss-of-function (bukan hiperaktivasi) di interneuron inhibitorik; fenitoin dan okskarbazepin justru merupakan penghambat kanal natrium yang memperburuk kejang secara berbahaya.",
+        "B": "BENAR. Pada sindrom Dravet, mutasi loss-of-function SCN1A melumpuhkan kanal natrium Nav1.1 yang dominan berada di interneuron GABAergik inhibitorik sehingga menimbulkan hipereksitabilitas; obat kanal natrium dikontraindikasikan, sedangkan asam valproat/klobazam (lini pertama) dan stiripentol/fenfluramin (lini lanjut) efektif mengendalikan kejang.",
+        "C": "SALAH. Sindrom Dravet disebabkan hilangnya fungsi kanal natrium Nav1.1, bukan gain-of-function kanal kalsium tipe-T, dan karbamazepin merupakan kontraindikasi utama.",
+        "D": "SALAH. Meskipun terdapat spektrum epilepsi genetik terkait GABRG2, temuan genetik pasien secara spesifik adalah mutasi SCN1A dan vigabatrin bukan pilihan standar sindrom Dravet.",
+        "E": "SALAH. Defisiensi GLUT1 menyebabkan bangkitan yang merespons diet ketogenik dan terkait hipoglikorakhia, bukan mutasi SCN1A dengan riwayat kejang hemiklonik berganti sisi terpicu panas."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 29 tahun dengan riwayat Tetralogy of Fallot yang belum pernah dikoreksi datang dengan keluhan nyeri kepala berdenyut sisi kanan yang memberat sejak 2 minggu, demam 38,2°C, kejang fokal motorik kiri, dan hemiparesis sinistra. CT kepala dengan kontras menunjukkan dua lesi hipodens berbatas tegas dengan penyangatan cincin reguler (diameter 3,2 cm dan 2,4 cm) di lobus frontoparietal dekstra disertai edema perifokal dan pergeseran garis tengah 6 mm. Mekanisme patofisiologi utama serta langkah manajemen awal yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Embolisasi septik dari katup pulmonal yang rusak; lakukan pungsi lumbal segera dan berikan vankomisin plus sefepim IV",
+        "B": "Pirau kanan-ke-kiri yang memintas filtrasi kapiler paru; hindari pungsi lumbal, berikan seftriakson plus metronidazol IV, dan rujuk untuk aspirasi stereotaktik",
+        "C": "Trombosis sinus kavernosus sekunder; mulai antikoagulan heparin segera dan berikan siprofloksasin plus ampisilin IV",
+        "D": "Infeksi oportunistik akibat hipoksia kronik; berikan klindamisin plus gentamisin IV tanpa tindakan bedah karena lesi multipel",
+        "E": "Penyebaran perkontinuitatum dari sinus paranasalis; lakukan pungsi lumbal setelah manitol dan berikan meropenem plus linezolid IV"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penyakit jantung bawaan sianotik seperti Tetralogy of Fallot (TOF) yang belum terkoreksi merupakan salah satu faktor predisposisi klasik abses serebri hematogen. Darah vena yang mengandung bakteremia transien dari rongga mulut atau saluran cerna (terutama kelompok Streptococcus anginosus/viridans dan anaerob) langsung masuk ke sirkulasi arteri sistemik melalui pirau kanan-ke-kiri tanpa melewati penyaringan fagositik di kapiler paru, diperberat oleh hipoksia kronik dan polisitemia yang memicu mikrotrombosis lokal otak. Pada gambaran CT adanya lesi menyangat cincin dengan efek massa dan pergeseran garis tengah 6 mm, pungsi lumbal sangat berbahaya dan dikontraindikasikan karena risiko herniasi transtentorial atau foramen magnum. Tata laksana mencakup kombinasi antibiotik empiris penetrasi tinggi (seftriakson dan metronidazol) serta konsultasi bedah saraf untuk aspirasi stereotaktik diagnostik dan dekompresif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pungsi lumbal dikontraindikasikan pada abses serebri dengan efek massa dan pergeseran garis tengah karena berisiko tinggi memicu herniasi serebri dan hasil kulturnya sering negatif.",
+        "B": "BENAR. Pirau kanan-ke-kiri pada Tetralogy of Fallot meloloskan bakteri rongga mulut dari filtrasi makrofag dan kapiler paru langsung ke sirkulasi serebral yang juga mengalami hipoksemia/polisitemia; pungsi lumbal harus dihindari, dan terapi meliputi seftriakson plus metronidazol IV serta aspirasi stereotaktik bedah saraf.",
+        "C": "SALAH. Pada penyakit jantung sianotik, fokus utama mekanisme adalah tidak tersaringnya bakteri di sirkulasi kapiler paru akibat pirau kanan-ke-kiri, sedangkan siprofloksasin tidak memberikan cakupan anaerob maupun streptokokus yang adekuat.",
+        "D": "SALAH. Abses serebri akibat pirau jantung sianotik didominasi oleh Streptococcus viridans/anginosus dan bakteri anaerob, sehingga klindamisin dengan penetrasi LCS buruk serta gentamisin tidak adekuat dan pemberian tanpa evakuasi/drainase lesi berdiameter besar (>2,5 cm) sering gagal.",
+        "E": "SALAH. Penyakit jantung bawaan sianotik pada pasien tanpa katup prostetik menyebabkan abses komunitas melalui pirau kanan-ke-kiri, bukan abses pasca-bedah; meropenem dan vankomisin tidak menjadi pilihan lini pertama komunitas dan pungsi lumbal tetap berbahaya."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 26 tahun dibawa ke IGD RS karena tiba-tiba kejang saat bekerja. Tipe kejang tonik- klonik selama 15 menit. Kejang berlangsung 1x dalam 24 jam. Tidak ada keluhan demam, mual muntah, dan nyeri kepala sebelumnya. Pasien saat ini sedang dalam pengobatan ARV. Pemeriksaan tanda vital GCS E1V2M5, TD 130/80 mmHg, HR 116x/menit, RR 24x/menit, dan suhu 37 C. Pemeriksaan neurologis kekuatan motoric 5555/4444, refleks fisiologis +2/+2, refleks patologis (-), didapatkan ptosis dextra, parese N.VII, dan kaku kuduk (-). Pemeriksaan CT scan kesan hipodens tunggal, tanpa kalsifikasi, berukuran 3 cm. Pasien sudah diberikan diazepam dan dexamethasone IV. Apakah tata laksana selanjutnya yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian cextriaxone IV selama 2-4  minggu",
+        "B": "Konsultasi bedah untuk dilakukan operasi drainase",
+        "C": "Pemberian kombinasi sulfadiazine dan pyrimethamine",
+        "D": "Pemberian manitol dan antikejang rumatan",
+        "E": "Pemberian kortikosteroid selama 2 minggu"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Konsultasi bedah untuk dilakukan operasi drainase). Ringkasan klinis: ABSES OTAK 2 PERDOSSI. 2016. Panduan Praktik Klinis Neurologi KRITERIA DIAGNOSIS ;  Gambaran klinisnya tidak khas. Kriteria terdapat gejala infeksi seperti demam; peningkatan tanda TIK (sakit kepala yang semakin memberat, muntah proyektil, penurunan kesadaran), dan tanda neurologis fokal. ;  Pemeriksaan darah rutin: 50-60% didapati leukositosis, 70-95% LED meningkat. ;  Ditemukan fokus seperti otitis media, sinusitis, endokarditis, pneumonia, selulitis. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian cextriaxone IV selama 2-4  minggu kurang tepat karena Pemberian cextriaxone IV selama 2-4 minggu Tata laksana konservatif. Lesi pada kasus ini >2,5 cmmerupakan indikasi bedah.",
+        "B": "BENAR. Konsultasi bedah untuk dilakukan operasi drainase merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pemberian kombinasi sulfadiazine dan pyrimethamine kurang tepat karena Tata laksana utama pada kasus toxoplasma cerebri.",
+        "D": "SALAH. Pemberian manitol dan antikejang rumatan kurang tepat karena Tata laksana simtomatis.",
+        "E": "SALAH. Pemberian kortikosteroid selama 2 minggu kurang tepat karena Tata laksana simtomatis."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dengan berat badan 20 kg dibawa ke IGD dalam kondisi kejang tonik-klonik umum terus-menerus sejak 20 menit yang lalu. Saat masih di rumah, orang tua telah memasukkan diazepam rektal 10 mg satu kali namun kejang tidak berhenti. Setibanya di IGD, akses intravena segera terpasang dengan kadar glukosa darah sewaktu 98 mg/dL, lalu pasien diberi diazepam intravena 0,3 mg/kg. Lima menit pascapemberian, kejang generalisata masih berlangsung. Tindakan farmakoterapi berikutnya yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengulang pemberian diazepam intravena untuk ketiga kalinya",
+        "B": "Memberikan bolus larutan dekstrosa sepuluh persen intravena",
+        "C": "Memulai infus kontinu midazolam tanpa intubasi jalan napas",
+        "D": "Memberikan loading fenitoin intravena dua puluh mg/kg",
+        "E": "Memberikan asam valproat sirup melalui pipa nasogastrik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tata laksana status epileptikus konvulsif pada anak mengikuti algoritma berbasis waktu yang ketat untuk mencegah kerusakan neuron ireversibel. Diazepam rektal yang diberikan di rumah tetap dihitung sebagai satu dosis benzodiazepin lini pertama, sehingga satu kali pemberian diazepam intravena di IGD melengkapi batas maksimal dua dosis benzodiazepin. Apabila kejang menetap 5–10 menit setelah dosis kedua benzodiazepin, dokter wajib segera melanjutkan ke terapi lini kedua seperti fenitoin intravena 20 mg/kg (maksimal 1.000 mg) yang diencerkan dalam NaCl 0,9% dengan kecepatan maksimal 1 mg/kg/menit. Selama infus fenitoin berlangsung, pemantauan EKG dan tekanan darah mutlak diperlukan guna mewaspadai risiko aritmia maupun hipotensi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian benzodiazepin tidak boleh diulang lebih dari dua dosis pada tata laksana awal status epileptikus karena meningkatkan risiko depresi napas tanpa menambah angka keberhasilan.",
+        "B": "SALAH. Pemberian dekstrosa hanya diindikasikan bila terbukti terdapat hipoglikemia, sedangkan kadar glukosa darah pasien ini normal (98 mg/dL).",
+        "C": "SALAH. Infus kontinu midazolam merupakan terapi lini ketiga untuk status epileptikus refraktori dan membutuhkan perlindungan jalan napas melalui intubasi endotrakeal.",
+        "D": "BENAR. Setelah gagal dengan dua dosis benzodiazepin (rektal pra-rumah sakit dan intravena di IGD), pasien harus segera naik ke obat antiepilepsi lini kedua berupa loading fenitoin intravena 20 mg/kg dalam NaCl 0,9%.",
+        "E": "SALAH. Pemberian asam valproat melalui pipa nasogastrik terlalu lambat dan tidak adekuat untuk menghentikan status epileptikus konvulsif akut di ruang gawat darurat."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun dengan riwayat adenokarsinoma paru yang terkontrol baik datang dengan keluhan nyeri kepala ringan yang memberat pada pagi hari sejak 1 minggu terakhir. Pasien tidak pernah mengalami kejang, status performa KPS 90, dan tidak ditemukan defisit motorik fokal pada pemeriksaan neurologis. MRI otak dengan kontras memperlihatkan dua lesi metastasis intrakranial berbatas tegas di lobus parietalis kanan (diameter 1,6 cm) dan lobus frontalis kiri (diameter 2,0 cm) dengan edema vasogenik perilesional derajat ringan hingga sedang tanpa pergeseran garis tengah. Manakah kombinasi tata laksana berbasis bukti yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan deksametason intravena, mulai fenitoin profilaksis untuk mencegah kejang pertama, dan pilih whole-brain radiotherapy (WBRT) sebagai terapi lokal utama",
+        "B": "Berikan deksametason oral, mulai levetiracetam profilaksis secara rutin, dan lakukan WBRT untuk menjangkau mikrometastasis okultik",
+        "C": "Berikan deksametason dosis terendah yang efektif untuk mengontrol edema, lakukan stereotactic radiosurgery (SRS) dibanding WBRT, dan jangan berikan obat antiepilepsi profilaksis",
+        "D": "Tunda pemberian kortikosteroid sepenuhnya agar tidak memicu imunosupresi, berikan levetiracetam profilaksis, dan rujuk untuk SRS segera",
+        "E": "Berikan manitol intravena berkala tanpa kortikosteroid, mulai fenitoin profilaksis, dan lakukan stereotactic radiosurgery (SRS) pada kedua lesi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada pasien dengan metastasis otak terbatas (oligometastasis, umumnya 1–4 lesi berukuran <3 cm) dan status performa baik, stereotactic radiosurgery (SRS) menawarkan kontrol lokal yang tinggi dan kesintasan sebanding dengan whole-brain radiotherapy (WBRT), tetapi dengan penurunan fungsi neurokognitif yang jauh lebih minimal. Untuk edema vasogenik simtomatik ringan akibat metastasis otak, deksametason merupakan terapi pilihan utama dengan prinsip dosis efektif terendah dan penurunan bertahap (tapering) sesuai respons klinis. Sementara itu, berbagai uji klinis acak dan konsensus SNO/AAN menegaskan bahwa pemberian obat antiepilepsi profilaksis tidak bermanfaat mencegah kejang awitan pertama pada pasien tumor otak yang belum pernah kejang, melainkan hanya menambah toksisitas dan interaksi obat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Seluruh pasien dengan lesi intrakranial tanpa riwayat kejang tidak dianjurkan mendapat antikonvulsan profilaksis, dan radioterapi seluruh otak (WBRT) memberi toksisitas neurokognitif lebih tinggi tanpa keunggulan kesintasan pada oligometastasis.",
+        "B": "SALAH. Pemberian antikonvulsan profilaksis tidak menurunkan insidensi kejang pertama pada tumor otak dan justru meningkatkan risiko efek samping obat, sedangkan WBRT tidak lagi menjadi pilihan utama untuk 2 lesi kecil.",
+        "C": "BENAR. Panduan neuro-onkologi (SNO/ASCO/EANO) merekomendasikan deksametason dosis terendah yang efektif untuk edema simtomatik, memilih stereotactic radiosurgery (SRS) pada oligometastasis (1–4 lesi kecil) demi mempertahankan fungsi neurokognitif dibanding WBRT, serta tidak memberikan obat antiepilepsi profilaksis pada pasien tumor otak yang tidak pernah mengalami kejang.",
+        "D": "SALAH. Tanpa kortikosteroid untuk menekan edema vasogenik sebelum radiasi, pasien berisiko mengalami perburukan gejala akibat edema pasca-radiasi akut, dan levetiracetam profilaksis tetap tidak direkomendasikan bila tidak pernah kejang.",
+        "E": "SALAH. Manitol tidak diindikasikan sebagai terapi rumatan untuk edema vasogenik ringan tanpa ancaman herniasi akut, dan profilaksis fenitoin berisiko menginduksi enzim hepatik yang mengganggu metabolisme terapi sistemik kanker."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 36 tahun keturunan Tionghoa-Indonesia baru didiagnosis epilepsi fokal struktural akibat kavernoma kortikal di lobus frontalis dekstra dan direncanakan terapi awal obat antiepilepsi. Tidak ada riwayat alergi obat, namun saudara kandungnya pernah dirawat di ICU akibat nekrolisis epidermal toksik setelah mengonsumsi obat antikejang. Sebelum meresepkan penghambat kanal natrium aromatik seperti karbamazepin, dokter melakukan penapisan farmakogenomik. Alel genetik yang harus diperiksa beserta implikasi klinis jika hasilnya positif adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HLA-B*57:01; berisiko sindrom hipersensitivitas abakavir, namun aman mengganti karbamazepin langsung ke okskarbazepin",
+        "B": "CYP2C19*2; memprediksi toksisitas serebelar fenitoin, cukup turunkan dosis awal karbamazepin sebesar 50%",
+        "C": "HLA-B*15:02; berisiko sangat tinggi mengalami SJS/TEN sehingga karbamazepin, okskarbazepin, dan fenitoin harus dihindari",
+        "D": "HLA-DRB1*15:01; memprediksi hepatotoksisitas fulminan akibat valproat dan lamotrigin",
+        "E": "POLG1 homozigot; berisiko reaksi alergi mukokutan berat terhadap seluruh obat antiepilepsi kecuali topiramat"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Populasi keturunan Tionghoa dan Asia Tenggara (termasuk Indonesia) memiliki prevalensi tinggi alel HLA-B*15:02 yang secara langsung mempresentasikan karbamazepin kepada reseptor sel T sitotoksik CD8+, memicu sindrom Stevens-Johnson (SJS) dan nekrolisis epidermal toksik (TEN) yang fatal. Pedoman CPIC dan FDA merekomendasikan penapisan genetik HLA-B*15:02 sebelum memulai karbamazepin pada populasi berisiko tersebut. Apabila hasil pemeriksaan HLA-B*15:02 positif, karbamazepin tidak boleh diberikan dan obat penghambat kanal natrium aromatik lain seperti okskarbazepin serta fenitoin juga harus dihindari karena risiko reaktivitas silang yang signifikan, sehingga dipilih agen non-aromatik seperti levetirasetam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. HLA-B*57:01 berkaitan dengan reaksi hipersensitivitas abakavir (bukan karbamazepin), dan okskarbazepin justru memiliki reaktivitas silang bermakna pada pembawa alel risiko karbamazepin.",
+        "B": "SALAH. CYP2C19*2 memang memengaruhi metabolisme fenitoin menjadi toksisitas serebelar, namun penapisan alergi kulit fatal sebelum pemberian karbamazepin pada populasi Asia Tenggara berfokus pada alel HLA-B*15:02 dan tidak dapat diatasi sekadar menurunkan dosis 50%.",
+        "C": "BENAR. Alel HLA-B*15:02 berasosiasi sangat kuat dengan kejadian SJS/TEN akibat karbamazepin pada populasi Tionghoa dan Asia Tenggara; hasil positif mengharuskan penghindaran karbamazepin maupun penghambat kanal natrium aromatik terkait seperti okskarbazepin dan fenitoin.",
+        "D": "SALAH. HLA-DRB1*15:01 tidak memprediksi hepatotoksisitas fulminan akibat valproat dan bukan biomarker skrining SCAR akibat karbamazepin.",
+        "E": "SALAH. Mutasi gen POLG merupakan kontraindikasi absolut asam valproat karena risiko gagal hati fulminan (sindrom Alpers-Huttenlocher), bukan penanda risiko reaksi mukokutan terhadap seluruh OAE."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan 27 tahun penyandang epilepsi umum idiopatik sedang hamil 22 minggu. Sebelum hamil, pasien bebas kejang selama 3 tahun dengan monoterapi lamotrigin 200 mg/hari (kadar serum prahamil 6,5 µg/mL) dan rutin mengonsumsi asam folat. Dalam 2 minggu terakhir, pasien mengalami 2 kali bangkitan tonik-klonik umum meskipun tidak pernah lupa minum obat. Pemeriksaan kadar lamotrigin serum saat ini turun menjadi 2,1 µg/mL dengan fungsi hati dan ginjal normal. Mekanisme farmakokinetik penyebab kekambuhan serta langkah tata laksana yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Induksi enzim UGT1A4 oleh estrogen meningkatkan klirens lamotrigin; naikkan dosis lamotrigin bertahap berpandu kadar serum dan siapkan penurunan dosis pascapersalinan",
+        "B": "Dilusi volume plasma trimester kedua menurunkan fraksi bebas obat; ganti lamotrigin segera dengan asam valproat dosis rendah",
+        "C": "Peningkatan ikatan albumin plasenta menurunkan bioavailabilitas lamotrigin; pertahankan dosis dan tambahkan levetirasetam profilaksis",
+        "D": "Penurunan absorpsi saluran cerna akibat progesteron; alihkan terapi ke karbamazepin lepas lambat",
+        "E": "Induksi sitokrom CYP3A4 hati mempercepat eliminasi lamotrigin; pertahankan dosis saat ini dan tambahkan klonazepam malam hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Selama kehamilan, lonjakan hormon estrogen menginduksi aktivitas enzim uridin difosfat glukuronosiltransferase (UGT1A4) di hati yang merupakan jalur eliminasi utama lamotrigin. Akibatnya, klirens lamotrigin dapat meningkat 200–300% pada trimester kedua dan ketiga, menurunkan kadar serum obat secara drastis dan mencetuskan bangkitan ulangan meskipun kepatuhan pasien baik. Tata laksana ideal adalah menaikkan dosis lamotrigin secara bertahap berdasarkan pemantauan kadar serum (therapeutic drug monitoring) menuju kadar target prahamil, lalu menurunkannya kembali dalam beberapa hari hingga minggu pertama pascapersalinan saat kadar estrogen turun agar terhindar dari toksisitas lamotrigin pada ibu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peningkatan kadar estrogen selama kehamilan menginduksi enzim glukuronidasi hati UGT1A4 sehingga klirens lamotrigin meningkat hingga 2–3 kali lipat; penyesuaian naik dosis berpandu kadar serum serta rencana penurunan dosis pascapersalinan mencegah kekambuhan maupun toksisitas nifas.",
+        "B": "SALAH. Asam valproat sangat teratogenik dan merupakan pilihan terburuk untuk digantikan selama kehamilan karena tingginya risiko defek tuba neuralis dan penurunan IQ janin.",
+        "C": "SALAH. Peningkatan klirens lamotrigin terutama disebabkan oleh induksi glukuronidasi UGT1A4 oleh estrogen, bukan peningkatan ikatan albumin (albumin justru menurun selama kehamilan).",
+        "D": "SALAH. Karbamazepin memiliki risiko teratogenisitas lebih tinggi dibanding lamotrigin dan tidak diperlukan mengganti regimen jika sebelumnya pasien terkontrol baik pada kadar serum terapeutik.",
+        "E": "SALAH. Lamotrigin hampir seluruhnya dimetabolisme melalui glukuronidasi (UGT1A4), bukan oksidasi CYP3A4, dan mempertahankan dosis suboptimal hanya akan memicu status epileptikus dalam kehamilan."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 31 tahun yang sedang menjalani pengobatan OAT kategori 1 dibawa ke IGD dalam status epileptikus tonik-klonik umum selama 40 menit. Keluarga menemukan dua botol tablet isoniazid 300 mg kosong di kamar pasien 2 jam sebelumnya. Analisis gas darah menunjukkan pH 6,98, anion gap 26 mEq/L, dan laktat 14 mmol/L. Kejang sama sekali tidak merespons pemberian diazepam 20 mg IV kumulatif maupun pemuatan levetirasetam 3.000 mg IV. Antidotum spesifik beserta rasional biokimia yang paling tepat segera diberikan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Flumazenil IV untuk membalikkan desensitisasi reseptor GABA-A pada celah sinaps",
+        "B": "Natrium bikarbonat IV sebagai terapi tunggal untuk menetralkan blokade kanal natrium oleh isoniazid",
+        "C": "Metilen biru IV untuk mengatasi methemoglobinemia serebral akibat metabolit hidrazin",
+        "D": "N-asetilsistein dosis muat IV untuk mencegah nekrosis hepatoseluler dan ensefalopati amonia",
+        "E": "Piridoksin (vitamin B6) dosis tinggi IV gram-per-gram setara dosis isoniazid yang tertelan untuk memulihkan sintesis GABA oleh glutamat dekarboksilase"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Overdosis isoniazid (INH) secara klasik menimbulkan trias status epileptikus refrakter, asidosis laktat dengan anion gap tinggi berat, dan koma. Secara biokimia, hidrazid metabolit isoniazid menghambat enzim piridoksin fosfokinase dan membentuk kompleks tidak aktif dengan piridoksal-5'-fosfat (PLP/vitamin B6 aktif), sehingga terjadi deplesi PLP berat. Karena PLP merupakan kofaktor mutlak bagi enzim glutamat dekarboksilase (GAD) untuk mengubah glutamat menjadi GABA, kadar GABA sinaptik anjlok drastis dan membuat benzodiazepin (yang membutuhkan GABA endogen) gagal menghentikan kejang; antidotum spesifiknya adalah piridoksin intravena gram-per-gram setara jumlah INH yang tertelan (atau 5 g IV empiris bila dosis tidak diketahui).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Flumazenil dapat memicu kejang lebih berat pada intoksikasi campuran dan tidak memulihkan sintesis GABA yang terhenti akibat deplesi kofaktor piridoksal fosfat.",
+        "B": "SALAH. Natrium bikarbonat merupakan terapi suportif opsional untuk asidosis ekstrem namun tidak memperbaiki blokade sintesis GABA, dan isoniazid tidak bekerja dengan memblokade kanal natrium jantung seperti antidepresan trisiklik.",
+        "C": "SALAH. Metilen biru digunakan untuk methemoglobinemia (misalnya akibat dapson/nitrit), bukan mekanisme toksisitas sentral isoniazid.",
+        "D": "SALAH. N-asetilsistein adalah antidotum intoksikasi parasetamol, bukan antidotum untuk menghentikan status epileptikus refrakter akibat isoniazid.",
+        "E": "BENAR. Metabolit isoniazid mengikat dan mendeplesi piridoksal-5'-fosfat (vitamin B6 aktif) yang merupakan kofaktor esensial enzim glutamat dekarboksilase untuk membentuk GABA; tanpa GABA endogen, benzodiazepin tidak bekerja, sehingga pemberian piridoksin IV gram-per-gram wajib segera diberikan."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 32 tahun yang baru terdiagnosis HIV (CD4 42 sel/µL, belum pernah mendapat ARV) dirawat dengan keluhan demam subfebris 3 minggu, nyeri kepala makin berat, pandangan ganda akibat paresis N. VI bilateral, kaku kuduk (+), dan GCS 12. Pungsi lumbal menunjukkan tekanan pembukaan 28 cmH2O, cairan xantokrom, leukosit 210 sel/µL (85% limfosit), protein 280 mg/dL, glukosa LCS 22 mg/dL (glukosa darah 110 mg/dL), serta uji Xpert MTB/RIF LCS positif Mycobacterium tuberculosis sensitif rifampisin. Kapan waktu inisiasi terapi antiretroviral (ARV) yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulai OAT, deksametason IV, dan ARV secara bersamaan pada hari pertama perawatan untuk mempercepat pemulihan imun seluler",
+        "B": "Memulai OAT dan deksametason IV segera, lalu menginisiasi ARV dalam 7 hari pertama setelah kondisi hemodinamik stabil",
+        "C": "Memulai OAT tanpa kortikosteroid terlebih dahulu agar tidak memicu replikasi HIV, lalu memulai ARV setelah fase intensif 2 bulan selesai",
+        "D": "Memulai OAT dan deksametason IV segera, kemudian menunda inisiasi ARV hingga 4–8 minggu setelah terapi OAT berjalan",
+        "E": "Menyelesaikan seluruh regimen OAT selama 9–12 bulan hingga klinis dan LCS steril sebelum memulai ARV pertama kali"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berbeda dengan tuberkulosis paru berat dengan CD4 <50 sel/µL yang memerlukan inisiasi ARV dini dalam 2 minggu, meningitis tuberkulosis pada pasien HIV-naif memiliki dinamika inflamasi kompartemen SSP yang sempit dan sensitif terhadap pembengkakan. Uji klinis acak menunjukkan bahwa memulai ARV segera pada meningitis TB justru meningkatkan kejadian reaksi paradoksikal dan Immune Reconstitution Inflammatory Syndrome (IRIS) SSP yang menyebabkan hidrosefalus, edema serebri, dan herniasi fatal tanpa memperbaiki angka kesintasan. Oleh karena itu, terapi lini awal berfokus pada pemberian segera OAT (dengan penetrasi LCS optimal) bersama deksametason ajuvan dosis tappering, sementara inisiasi ARV ditunda hingga minggu ke-4 sampai ke-8. Pemantauan ketat efek samping hepatotoksisitas dan interaksi rifampisin-ARV juga perlu disiapkan menjelang inisiasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memulai ARV bersamaan dengan OAT pada hari pertama secara bermakna meningkatkan risiko kejadian simpang derajat berat dan sindrom pulih imun (IRIS) SSP yang fatal tanpa menurunkan mortalitas.",
+        "B": "SALAH. Inisiasi ARV dalam minggu pertama pada meningitis TB dengan CD4 sangat rendah masih membawa risiko tinggi eksaserbasi inflamasi intrakranial akibat IRIS.",
+        "C": "SALAH. Meskipun fase intensif berlangsung 2 bulan, pasien yang mengalami perbaikan klinis dapat memulai ARV antara minggu ke-4 hingga ke-8; menunda terlalu lama di atas 8 minggu meningkatkan risiko infeksi oportunistik lain akibat imunosupresi berkepanjangan.",
+        "D": "BENAR. Pedoman tata laksana ko-infeksi HIV dan meningitis TB merekomendasikan pemberian OAT dan kortikosteroid ajuvan (deksametason) segera, sedangkan inisiasi ARV ditunda 4–8 minggu untuk menurunkan risiko IRIS SSP yang berpotensi mematikan.",
+        "E": "SALAH. Menunda ARV hingga OAT tuntas (9–12 bulan) pada pasien dengan CD4 42 sel/µL sangat berbahaya karena meningkatkan mortalitas akibat komplikasi HIV lanjut lainnya."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 61 tahun datang ke IGD 14 jam setelah mengalami bicara pelo ringan dan kelemahan ringan pada tangan kanan yang masih menetap (skor NIHSS 2). CT scan kepala non-kontras tidak menunjukkan perdarahan maupun lesi hipodens luas. Pemeriksaan USG karotis tidak menemukan stenosis bermakna (<50%), EKG menunjukkan irama sinus, dan ekokardiografi menyingkirkan sumber trombus kardioemboli. Pasien tidak mendapatkan alteplase karena melewati jendela waktu dan defisit tergolong ringan. Strategi pemberian antiplatelet yang paling sesuai dengan bukti uji klinis terkini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aspirin monoterapi 160 mg segera dilanjutkan 80 mg/hari jangka panjang tanpa tambahan klopidogrel",
+        "B": "Dosis muatan aspirin dan klopidogrel dilanjutkan terapi ganda (DAPT) selama 21 hari, lalu monoterapi antiplatelet jangka panjang",
+        "C": "Kombinasi aspirin 80 mg dengan rivaroksaban 15 mg sekali sehari sejak hari pertama",
+        "D": "Tikagrelor tunggal 90 mg dua kali sehari selama 90 hari diikuti penghentian seluruh antiplatelet",
+        "E": "Dosis muatan aspirin dan klopidogrel dilanjutkan kombinasi keduanya secara permanen seumur hidup"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada pasien dengan stroke iskemik minor (skor NIHSS ≤3) atau TIA risiko tinggi (ABCD2 ≥4) non-kardioemboli yang datang dalam 24 jam pasca-awitan dan tidak menjalani trombolisis, bukti gabungan uji klinis CHANCE dan POINT menunjukkan keunggulan signifikan terapi antiplatelet ganda (DAPT) dini dalam menekan risiko stroke berulang. Regimen yang direkomendasikan adalah dosis muatan aspirin (160–325 mg) dan klopidogrel (300–600 mg), dilanjutkan aspirin 75–100 mg dan klopidogrel 75 mg sekali sehari selama tepat 21 hari. Pembatasan durasi DAPT hingga 21 hari sangat penting karena analisis waktu-kejadian membuktikan manfaat pencegahan iskemik terkonsentrasi pada tiga minggu pertama, sementara setelah hari ke-21 risiko perdarahan mayor justru melebihi tambahan manfaat perlindungannya sehingga terapi harus diturunkan menjadi monoterapi antiplatelet.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian aspirin monoterapi sejak hari pertama kurang efektif dalam mencegah stroke berulang dini pada pasien stroke iskemik minor non-kardioemboli dibandingkan terapi antiplatelet ganda jangka pendek.",
+        "B": "BENAR. Sesuai hasil gabungan uji klinis CHANCE dan POINT, stroke iskemik minor (NIHSS ≤3) non-kardioemboli dalam 24 jam awal diterapi dengan loading aspirin plus klopidogrel dilanjutkan DAPT selama 21 hari, lalu beralih ke monoterapi antiplatelet jangka panjang.",
+        "C": "SALAH. Penambahan antikoagulan rivaroksaban dosis rendah atau penuh bersama aspirin tidak direkomendasikan untuk pencegahan sekunder dini stroke iskemik non-kardioemboli tanpa indikasi fibrilasi atrium atau trombosis vaskular perifer khusus.",
+        "D": "SALAH. Pemberian tikagrelor tunggal atau kombinasi jangka panjang tanpa evaluasi indikasi spesifik tidak lebih unggul dan berisiko perdarahan lebih tinggi dibanding regimen DAPT berbasis klopidogrel selama 21 hari pada stroke minor.",
+        "E": "SALAH. Penggunaan kombinasi aspirin dan klopidogrel secara terus-menerus selama 90 hari atau seumur hidup pada stroke lakunar/minor tanpa stenosis intrakranial berat meningkatkan risiko perdarahan mayor ekstrakranial dan intrakranial melebihi manfaat proteksinya."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun datang kontrol rutin dengan riwayat epilepsi fokal struktural akibat ensefalomalasia lobus temporalis kiri pascaensefalitis saat usia 3 tahun. Saat ini pasien telah bebas kejang sepenuhnya selama 2 tahun dengan monoterapi karbamazepin dan tidak ada keluhan efek samping obat. Namun, hasil pemeriksaan EEG evaluasi terakhir masih memperlihatkan pelepasan gelombang paku-ombak fokal yang persisten di area temporal kiri. Keputusan tata laksana yang paling tepat untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan karbamazepin karena risiko rekurensi tinggi",
+        "B": "Menghentikan karbamazepin seketika hari ini",
+        "C": "Mengganti karbamazepin dengan fenobarbital jangka panjang",
+        "D": "Menurunkan dosis karbamazepin hingga habis dua minggu",
+        "E": "Menambahkan asam valproat sebagai terapi kombinasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penghentian obat antiepilepsi (OAE) pada anak umumnya baru dipertimbangkan apabila pasien telah bebas kejang sekurang-kurangnya selama 2 tahun berturut-turut. Sebelum melakukan penurunan dosis bertahap (tapering off), dokter harus mengevaluasi faktor risiko kekambuhan yang meliputi etiologi struktural atau simtomatik, status neurologis abnormal, usia awitan, serta hasil rekaman EEG kontrol. Pasien dengan kerusakan struktural seperti ensefalomalasia dan gambaran gelombang epileptiform persisten memiliki probabilitas rekurensi di atas 60–70% bila obat dihentikan. Pada situasi tersebut, melanjutkan monoterapi karbamazepin yang sudah terbukti efektif dan ditoleransi baik merupakan keputusan klinis yang paling aman.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adanya lesi struktural otak berupa ensefalomalasia yang disertai aktivitas epileptiform persisten pada EEG menandakan risiko relaps sangat tinggi sehingga terapi obat antiepilepsi tetap dilanjutkan.",
+        "B": "SALAH. Penghentian mendadak obat antiepilepsi merupakan kontraindikasi mutlak karena dapat memicu kejang ulang yang berat hingga status epileptikus.",
+        "C": "SALAH. Mengganti karbamazepin yang sudah berhasil mempertahankan bebas kejang selama 2 tahun dengan fenobarbital tidak berdasar dan menambah risiko efek samping sedatif.",
+        "D": "SALAH. Penurunan dosis secara cepat hingga habis dalam 2 minggu terlalu singkat dan tidak dibenarkan ketika hasil EEG masih menunjukkan fokus epileptiform aktif.",
+        "E": "SALAH. Penambahan asam valproat sebagai politerapi tidak diperlukan karena pasien sudah bebas kejang selama 2 tahun dengan monoterapi karbamazepin."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 65 tahun tiba di IGD 6 jam setelah mengalami kelemahan mendadak sisi tubuh kiri (NIHSS 8). CT scan kepala non-kontras hanya memperlihatkan hipodensitas samar pada nukleus lentiformis kanan tanpa perdarahan, sedangkan CT angiografi menunjukkan oklusi cabang distal M3 tanpa oklusi pembuluh besar proksimal sehingga pasien tidak menjadi kandidat trombolisis maupun trombektomi. Tekanan darah saat masuk terukur 205/110 mmHg tanpa tanda diseksi aorta, nyeri dada iskemik, edema paru akut, maupun ensefalopati hipertensif. Manajemen tekanan darah yang paling tepat selama 24 jam pertama adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menurunkan tekanan darah secara cepat menuju target <140/90 mmHg menggunakan furosemid intravena",
+        "B": "Memberikan nifedipin 10 mg sublingual segera untuk mencegah risiko perdarahan sekunder",
+        "C": "Memulai titrasi nikardipin intravena dengan target tekanan darah <185/110 mmHg segera",
+        "D": "Tidak memberikan obat antihipertensi agresif (pertahankan permissive hypertension) sambil memantau klinis ketat",
+        "E": "Menurunkan tekanan darah sebesar 25% dalam 1 jam pertama menggunakan labetalol intravena bolus berulang"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada fase akut stroke iskemik, autoregulasi serebral di area penumbra mengalami gangguan sehingga aliran darah otak menjadi sangat bergantung secara pasif pada tekanan perfusi serebral dan tekanan arteri rata-rata sistemik. Oleh sebab itu, pedoman AHA/ASA menganut prinsip permissive hypertension pada pasien yang tidak mendapatkan terapi reperfusi trombolisis intravena maupun trombektomi mekanik. Obat antihipertensi baru diindikasikan apabila tekanan darah mencapai ≥220/120 mmHg (dengan target penurunan bertahap tidak lebih dari 15% dalam 24 jam pertama) atau bila terdapat kondisi komorbid emergensi seperti diseksi aorta, infark miokard akut, edema paru akut, atau ensefalopati hipertensif; pada tekanan darah 205/110 mmHg tanpa komplikasi organ target, penurunan tekanan darah aktif justru merugikan perfusi otak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penurunan tekanan darah secara cepat menuju normotensi (<140/90 mmHg) pada fase akut stroke iskemik menghilangkan mekanisme autoregulasi kompensatorik dan dapat memperluas inti infark karena hipoperfusi penumbra.",
+        "B": "SALAH. Pemberian nifedipin sublingual sangat berbahaya dan dikontraindikasikan karena menurunkan tekanan darah secara drastis dan tidak terprediksi sehingga mencetuskan iskemia serebral sekunder.",
+        "C": "SALAH. Titrasi nikardipin untuk mencapai target di bawah 185/110 mmHg hanya diwajibkan bagi pasien yang akan menjalani atau telah mendapatkan trombolisis intravena atau trombektomi mekanik, bukan pada pasien yang diterapi konservatif.",
+        "D": "BENAR. Pada stroke iskemik akut yang tidak menerima trombolisis atau trombektomi, berlaku prinsip permissive hypertension sehingga tekanan darah <220/120 mmHg tanpa kerusakan organ target akut tidak diturunkan secara agresif dalam 24 jam pertama.",
+        "E": "SALAH. Loading clopidogrel tidak menurunkan tekanan darah, sedangkan menurunkan tekanan darah 25% dalam 1 jam hanya diterapkan pada kondisi emergensi hipertensi sistemik berat seperti diseksi aorta atau ensefalopati hipertensif, bukan stroke iskemik stabil."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 31 tahun dari daerah pedesaan Papua datang ke poli saraf setelah mengalami kejang tonik-klonik umum awitan baru. MRI otak dengan kontras menunjukkan tiga lesi kistik berdinding tipis di regio kortiko-subkortikal dengan gambaran scolex eksentrik di dalamnya dan edema vasogenik ringan di sekitar salah satu lesi yang menyangat cincin (fase koloidal-vesikular), tanpa lesi intraventrikular maupun hidrosefalus. Sebelum memulai terapi definitif albendazol, langkah skrining wajib dan tata laksana pendamping manakah yang paling tepat dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aspirasi bedah terbuka kista terbesar dan pemberian metronidazol IV selama 14 hari",
+        "B": "Pemberian prazikuantel dosis tunggal segera tanpa kortikosteroid agar respons imun host membantu mengeradikasi larva",
+        "C": "Pemeriksaan funduskopi/oftalmologis untuk menyingkirkan sistiserkosis okular serta pemberian kortikosteroid dan antikonvulsan sebelum atau bersamaan dengan albendazol",
+        "D": "Pemeriksaan USG abdomen dan penundaan obat antikonvulsan hingga siklus albendazol selesai",
+        "E": "Pungsi lumbal untuk pemeriksaan eosinofil LCS serta pemberian amfoterisin B intravena selama 2 minggu"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Neurosistiserkosis parenkimal pada stadium vesikular hingga koloidal ditandai oleh adanya kista berisi scolex disertai reaksi inflamasi dan edema perilesi saat parasit mulai mengalami degenerasi. Terapi antiparasit dengan albendazol (atau kombinasi albendazol-prazikuantel bila kista >2) mempercepat kematian parasit yang dapat memicu lonjakan sitokin inflamasi, memperburuk edema serebri, dan mencetuskan status epileptikus. Oleh karena itu, kortikosteroid (deksametason atau prednison) wajib dimulai sebelum atau bersamaan dengan antiparasit di samping obat antikonvulsan yang adekuat. Selain itu, pemeriksaan funduskopi/oftalmologis sebelum memulai terapi antiparasit sangat krusial untuk menyingkirkan sistiserkosis intraokular, sebab kematian larva di dalam bola mata akibat obat dapat menyebabkan inflamasi vitreoretina berat hingga kebutaan permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pengambilan cairan kista secara bedah terbuka tidak diperlukan pada neurosistiserkosis parenkimal multipel tanpa hidrosefalus, dan tidak menggantikan skrining okular.",
+        "B": "SALAH. Pemberian prazikuantel tanpa steroid justru dapat memicu reaksi inflamasi hebat dan memperberat edema otak serta kejang refrakter saat parasit mengalami degenerasi.",
+        "C": "BENAR. Sebelum memberikan albendazol pada neurosistiserkosis parenkimal dengan lesi hidup/degeneratif, pemeriksaan funduskopi wajib dilakukan untuk menyingkirkan sistiserkosis okular yang berisiko memicu uveitis/kebutaan saat parasit mati, serta diberikan kortikosteroid (deksametason/prednison) dan antikonvulsan untuk menekan edema inflamasi akibat terapi antiparasit.",
+        "D": "SALAH. Menunda antikonvulsan berbahaya karena fase koloidal-vesikular bersifat sangat epileptogenik, sedangkan USG abdomen tidak relevan untuk menilai komplikasi fatal terapi albendazol pada mata.",
+        "E": "SALAH. Amfoterisin B adalah antijamur dan tidak memiliki aktivitas terhadap Taenia solium; selain itu pungsi lumbal bukan prioritas sebelum menyingkirkan lesi mata dan memberikan steroid."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 46 tahun penerima transplantasi ginjal (rutin mengonsumsi takrolimus, mikofenolat mofetil, dan prednison) dirawat karena ensefalitis HSV-1 terkonfirmasi PCR LCS dan lesi hiperintens lobus temporal medial kanan pada MRI. Setelah mendapat asiklovir IV 10 mg/kgBB setiap 8 jam selama 10 hari, pasien justru mengalami demam berulang, kejang fokal menetap, dan disorientasi memberat. Evaluasi ulang PCR LCS tetap positif HSV-1 dengan kecurigaan mutasi gen timidin kinase, sementara eGFR saat ini tercatat 52 mL/menit/1,73 m². Pilihan terapi antivirus lini kedua yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menaikkan dosis asiklovir IV menjadi 20 mg/kgBB setiap 8 jam untuk menembus ambang resistensi relatif di LCS",
+        "B": "Mengganti asiklovir IV dengan gansiklovir IV dosis induksi karena spektrum anti-herpesvirusnya lebih luas",
+        "C": "Mengonversi terapi ke valasiklovir oral dosis tinggi guna mencapai bioavailabilitas yang stabil tanpa memperberat fungsi ginjal",
+        "D": "Menghentikan antivirus dan memberikan metilprednisolon IV dosis tinggi karena perburukan dianggap murni reaksi inflamasi pascainfeksi",
+        "E": "Mengganti asiklovir dengan foskarnet IV disertai hidrasi adekuat serta pemantauan ketat fungsi ginjal dan elektrolit serum"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien imunokompromais (seperti penerima transplantasi organ dengan imunosupresan) berisiko mengalami mutasi pada gen timidin kinase (UL23) HSV-1 selama paparan asiklovir, yang menyebabkan kegagalan fosforilasi asiklovir menjadi asiklovir monofosfat. Kegagalan perbaikan klinis disertai persistensi PCR HSV-1 positif pada hari ke-10 terapi menandakan kemungkinan kuat resistensi asiklovir. Foskarnet (analog pirofosfat) menginhibisi langsung DNA polimerase virus tanpa membutuhkan fosforilasi oleh timidin kinase virus, sehingga efektif mengatasi galur HSV resisten asiklovir. Karena pasien memiliki eGFR 52 mL/menit/1,73 m² serta menggunakan takrolimus, dosis foskarnet harus disesuaikan dengan klirens kreatinin sambil menjaga hidrasi dan memantau kalsium, magnesium, serta kalium serum secara berkala.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peningkatan dosis asiklovir tidak mengatasi mekanisme resistensi akibat mutasi timidin kinase virus dan justru meningkatkan risiko nefrotoksisitas kristal serta neurotoksisitas asiklovir.",
+        "B": "SALAH. Gansiklovir juga bergantung pada enzim timidin kinase virus HSV untuk fosforilasi awal menjadi bentuk aktif sehingga terjadi resistensi silang dengan asiklovir.",
+        "C": "SALAH. Valasiklovir adalah prodrug dari asiklovir; agen ini tidak efektif pada galur HSV-1 yang sudah mengalami mutasi resisten asiklovir dan tidak adekuat menggantikan terapi intravena pada ensefalitis berat.",
+        "D": "SALAH. Menghentikan antivirus pada pasien transplantasi yang masih memiliki replikasi HSV aktif di LCS akan menyebabkan nekrosis hemoragik lobus temporal yang fatal.",
+        "E": "BENAR. Foskarnet bekerja langsung menghambat DNA polimerase virus tanpa memerlukan aktivasi oleh timidin kinase virus, sehingga menjadi terapi lini kedua pilihan untuk ensefalitis HSV resisten asiklovir dengan pemantauan fungsi ginjal dan elektrolit ketat."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 72 tahun dengan riwayat fibrilasi atrium non-valvular yang belum pernah mendapat antikoagulan dirawat pada hari ke-3 pasca-stroke iskemik di hemisfer kanan dengan skor NIHSS 16. CT scan kepala evaluasi pada hari ke-3 memperlihatkan infark iskemik luas yang mencakup lebih dari sepertiga teritori arteri serebri media kanan tanpa adanya transformasi hemoragik. Kondisi klinis pasien saat ini stabil dan direncanakan pencegahan sekunder menggunakan apiksaban. Pengaturan waktu dan strategi terapi antitrombotik yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera memulai apiksaban 5 mg dua kali sehari pada hari ke-3 didahului bridging enoksaparin dosis terapeutik",
+        "B": "Memulai warfarin oral pada hari ke-3 sambil mengejar target INR 2,5–3,5 sebelum beralih ke apiksaban",
+        "C": "Memberikan kombinasi aspirin, klopidogrel, dan apiksaban dosis penuh secara bersamaan mulai hari ke-3",
+        "D": "Menunda seluruh obat antitrombotik baik antiplatelet maupun antikoagulan sama sekali hingga hari ke-21 pasca-awitan",
+        "E": "Memberikan aspirin monoterapi segera, mengulang pencitraan otak sebelum hari ke-12–14, lalu memulai apiksaban pada hari ke-12–14 bila tidak ada perdarahan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penentuan waktu inisiasi antikoagulan oral setelah stroke iskemik kardioemboli akibat fibrilasi atrium harus menyeimbangkan risiko emboli berulang terhadap bahaya transformasi hemoragik pada jaringan otak yang mengalami nekrosis dan gangguan sawar darah-otak. Berdasarkan kaidah klinis praktis \"1-3-6-12\" (pedoman EHRA/ESC) dan pertimbangan ukuran infark, antikoagulan pada infark luas (NIHSS ≥16 atau melibatkan >1/3 teritori MCA) sebaiknya ditunda hingga hari ke-12 sampai ke-14 setelah dilakukan pencitraan otak ulang untuk menyingkirkan transformasi hemoragik. Selama masa tunggu tersebut, pasien diberikan monoterapi aspirin segera sebagai proteksi sementara, dan pemberian heparin atau LMWH dosis penuh sebagai terapi jembatan (bridging) harus dihindari karena terbukti meningkatkan komplikasi perdarahan intrakranial.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memulai antikoagulan dosis terapeutik atau melakukan bridging dengan enoksaparin pada hari ke-3 pada infark serebral luas (>1/3 teritori MCA) meningkatkan risiko transformasi hemoragik masif yang fatal.",
+        "B": "SALAH. Warfarin tidak lebih aman dibanding DOAC untuk inisiasi sangat dini pada hari ke-3 pasca-infark luas, justru memiliki jendela terapeutik sempit dan risiko perdarahan intrakranial lebih tinggi daripada apiksaban.",
+        "C": "SALAH. Kombinasi antiplatelet ganda bersama DOAC secara bersamaan sangat meningkatkan risiko perdarahan intrakranial dan gastrointestinal tanpa indikasi sindrom koroner akut atau pemasangan stent terkini.",
+        "D": "SALAH. Membiarkan pasien tanpa terapi antitrombotik apa pun (tidak diberi aspirin maupun antikoagulan) selama dua minggu penuh akan meningkatkan risiko tromboemboli berulang dan trombosis vena dalam; aspirin tunggal aman diberikan sementara menunggu waktu mulai DOAC.",
+        "E": "BENAR. Pada infark luas (NIHSS ≥16 atau >1/3 teritori MCA) tanpa transformasi hemoragik pada hari ke-3, antikoagulan oral sebaiknya ditunda hingga sekitar hari ke-12–14 setelah pencitraan ulang memastikan tidak ada perdarahan, sambil memberikan aspirin sebagai terapi jembatan sementara."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun dengan riwayat depresi dan insomnia dibawa ke IGD dalam keadaan tidak sadar setelah ditemukan tergeletak di kamarnya bersama beberapa kemasan obat kosong tanpa label. Pada pemeriksaan didapatkan GCS 7 (E1V2M4), tekanan darah 84/52 mmHg, nadi 136 kali/menit, suhu 38,5°C, kulit teraba kering dan hangat, bising usus menghilang, serta kedua pupil midriasis 7 mm dengan refleks cahaya melambat. Rekaman EKG 12 sadapan memperlihatkan sinus takikardia dengan durasi kompleks QRS 140 ms dan gelombang R prominen (>3 mm) pada sadapan aVR. Intervensi farmakologis emergensi yang paling tepat serta agen yang wajib dihindari pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan flumazenil intravena segera sebagai antidot empiris mengingat pasien memiliki riwayat insomnia",
+        "B": "Memberikan bolus natrium bikarbonat intravena dan menghindari keras pemberian flumazenil maupun fisostigmin",
+        "C": "Memberikan nalokson intravena dosis tinggi diikuti fisostigmin untuk membalikkan gejala antikolinergik sentral",
+        "D": "Memberikan prokainamid intravena atau amiodaron profilaksis untuk mempersempit durasi kompleks QRS yang melebar",
+        "E": "Menunda pemberian terapi medikamentosa dan segera mempersiapkan hemodialisis emergensi guna klirens obat dari sirkulasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penurunan kesadaran yang disertai tanda antikolinergik (hipertermia, takikardia, kulit kering kemerahan, hilangnya bising usus, dan midriasis) bersama pelebaran kompleks QRS >= 100 ms serta gelombang R prominen (>3 mm) pada sadapan aVR merupakan manifestasi klasik intoksikasi antidepresan trisiklik (TCA). Pelebaran QRS terjadi akibat blokade kanal natrium cepat pada miokard dan merupakan prediktor kuat terjadinya kejang serta aritmia ventrikel fatal. Terapi penyelamat nyawa lini pertama adalah pemberian bolus natrium bikarbonat intravena (1–2 mEq/kgBB, target pH serum 7,45–7,55), sementara flumazenil maupun fisostigmin dikontraindikasikan mutlak karena dapat memicu kejang refrakter dan asistole.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian flumazenil pada pasien dengan dugaan overdosis antidepresan trisiklik (atau ko-ingesti dengan benzodiazepin) merupakan kontraindikasi absolut karena hilangnya efek protektif antikonvulsan benzodiazepin akan memicu status epileptikus yang mematikan.",
+        "B": "BENAR. Kombinasi toksidrom antikolinergik (midriasis, takikardia, kulit kering panas, ileus) dengan pelebaran kompleks QRS (>= 100–120 ms) dan gelombang R prominen di sadapan aVR sangat khas untuk intoksikasi antidepresan trisiklik (TCA) akibat blokade kanal natrium jantung. Natrium bikarbonat IV merupakan terapi utama untuk mengatasi blokade kanal Na+ melalui beban natrium dan alkalinisasi serum, sedangkan flumazenil harus dihindari keras karena risiko memicu kejang refrakter.",
+        "C": "SALAH. Nalokson tidak berkhasiat pada keracunan TCA (khas intoksikasi opioid ditandai miosis pinpoint dan depresi napas berat, bukan midriasis dan takikardia). Fisostigmin juga dikontraindikasikan pada overdosis TCA karena dapat memperberat gangguan konduksi jantung dan menyebabkan asistol.",
+        "D": "SALAH. Antiaritmia kelas Ia (prokainamid) maupun kelas Ic memiliki mekanisme blokade kanal natrium yang sama dengan TCA sehingga bersifat aditif dan sangat memperburuk toksisitas miokard serta memicu aritmia ventrikular fatal.",
+        "E": "SALAH. Hemodialisis emergensi tidak efektif untuk mengeliminasi TCA karena obat ini memiliki volume distribusi jaringan yang sangat besar dan ikatan protein plasma yang tinggi."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 65 tahun datang ke IGD RS dengan kondisi gelisah karena kesakitan pada kepalanya. Keluarga yang mengantar mengatakan bahwa ibu nya menderita tumor otak sejak 1 tahun yang lalu tapi ibunya tidak mengetahui penyakitnya tersebut. Keluarga meminta dokter agar dapat memberikan obat yang kuat untuk meredakan nyeri kepalanya. Dokter menjelaskan bahwa dapat diberikan morfin, tapi dapat berakibat penurunan kesadaran dan depresi nafas nantinya sehingga pasien berhak mengetahuinya. Keluarga menyetujui pemberian morfin karena tidak mau melihat ibunya tersiksa tapi meminta dokter tidak memberitahukan kondisi tersebut kepada ibunya karena takut makin gelisah. Apa tindakan dokter selanjutnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengikuti permintaan keluarga pasien",
+        "B": "Edukasi keluarga bahwa ibunya berhak tahu WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "C": "Memberitahukan kondisi sebenarnya kepada pasien",
+        "D": "Menolak permintaan keluarga karena risiko tidak sadar",
+        "E": "Memberitahukan perihal pemberian obatnya saja"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kasus ini merupakan dilema etika berupa family collusion, di mana keluarga meminta dokter menyembunyikan diagnosis tumor otak dari pasien dewasa yang kompeten padahal pemberian morfin memiliki risiko serius seperti depresi napas dan penurunan kesadaran. Berdasarkan kaidah bioetika otonomi dan peraturan persetujuan tindakan kedokteran, pasien berhak mengetahui kondisi medis serta risiko pengobatan yang akan diterimanya. Tindakan dokter yang tepat adalah menggali kekhawatiran keluarga secara empatik lalu mengedukasi keluarga bahwa pasien berhak mengetahui kondisinya sehingga informasi dapat disampaikan dengan tepat dan terapi antinyeri tetap berjalan optimal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Langsung mengikuti permintaan keluarga untuk menyembunyikan informasi dari pasien yang kompeten melanggar prinsip otonomi dan hak pasien atas informed consent.",
+        "B": "BENAR. Menghadapi permintaan keluarga untuk merahasiakan diagnosis (collusion) pada pasien kompeten, langkah etis dokter adalah mengedukasi keluarga mengenai hak otonomi pasien untuk mengetahui kondisinya dan risiko terapi morfin.",
+        "C": "SALAH. Menyampaikan diagnosis secara mendadak kepada pasien tanpa terlebih dahulu berdiskusi dan mengedukasi keluarga dapat memicu konflik dan memperburuk kondisi psikologis pasien.",
+        "D": "SALAH. Menolak memberikan analgesik kuat yang dibutuhkan untuk mengatasi nyeri berat pasien bertentangan dengan prinsip beneficence dalam meredakan penderitaan pasien.",
+        "E": "SALAH. Memberitahukan pemberian obat tanpa menjelaskan indikasi atau kondisi medis sebenarnya tetap menyalahi keterbukaan informasi medis kepada pasien yang sadar."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang anak perempuan berusia 9 tahun dibawa ibunya ke poliklinik karena sering melamun mendadak saat di sekolah sejak 3 bulan terakhir. Menurut gurunya, keluhan terjadi belasan kali sehari selama sekitar 10 detik, disertai mata berkedip-kedip cepat, namun anak langsung melanjutkan menulis seperti biasa tanpa tampak bingung setelahnya. Pada pemeriksaan fisik dan neurologis antarserangan tidak ditemukan kelainan, tanda vital dalam batas normal. Hasil pemeriksaan EEG menunjukkan kompleks paku-ombak (spike-and-wave) simetris dengan frekuensi 3 Hz. Apakah terapi antiepilepsi lini pertama yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Okskarbazepin",
+        "B": "Karbamazepin",
+        "C": "Fenitoin",
+        "D": "Gabapentin",
+        "E": "Etosuksimid"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Epilepsi absans tipikal (petit mal) pada anak bermanifestasi sebagai episode bengong mendadak berdurasi singkat (5–15 detik) disertai kedipan mata berulang tanpa hilangnya tonus postural dan tanpa kebingungan pascakejang. Gambaran elektroensefalografi (EEG) patognomonik berupa kompleks paku-ombak (spike-and-wave) 3 Hz generalisata dan simetris. Etosuksimid merupakan obat pilihan lini pertama untuk kejang absans murni, sedangkan penghambat kanal natrium seperti karbamazepin dan fenitoin harus dihindari karena dapat memperburuk kejang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Okskarbazepin bekerja menghambat kanal natrium untuk kejang fokal dan seperti karbamazepin dapat memperberat kejang absans.",
+        "B": "SALAH. Karbamazepin efektif untuk kejang fokal, tetapi dapat memicu eksaserbasi atau memperburuk frekuensi kejang pada epilepsi absans tipikal.",
+        "C": "SALAH. Fenitoin merupakan obat antiepilepsi untuk kejang fokal atau tonik-klonik umum dan kontraindikasi relatif karena dapat memperparah kejang absans.",
+        "D": "SALAH. Gabapentin ditujukan sebagai terapi tambahan kejang fokal dan terbukti tidak efektif serta berpotensi memperburuk kejang absans.",
+        "E": "BENAR. Etosuksimid merupakan terapi lini pertama yang spesifik dan efektif untuk kejang absans tipikal pada anak tanpa efek sedasi atau hepatotoksisitas berat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang bayi laki-laki berusia 10 hari dibawa ke IGD karena tampak lemah, malas menyusu, demam 38,6°C, dan mengalami kedutan berulang pada lengan kanan sejak 4 jam lalu. Pemeriksaan fisis memperlihatkan ubun-ubun besar membonjol, sklera ikterik ringan, dan waktu pengisian kapiler 3 detik. Analisis cairan serebrospinal menunjukkan leukosit 1.450 sel/µL dengan dominasi polimorfonuklear 88%, glukosa 18 mg/dL (glukosa darah sewaktu 85 mg/dL), dan protein 240 mg/dL. Regimen antibiotik empiris intravena yang paling tepat segera diberikan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ampisilin dan sefotaksim intravena",
+        "B": "Meropenem dan amikasin intravena",
+        "C": "Seftriakson dan vankomisin intravena",
+        "D": "Kloramfenikol dan penisilin intravena",
+        "E": "Siprofloksasin dan metronidazol intravena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Patogen tersering penyebab meningitis bakterialis pada periode neonatus (<28 hari) adalah Streptococcus agalactiae (grup B), Escherichia coli, dan Listeria monocytogenes. Oleh karena itu, regimen antibiotik empiris yang harus segera diberikan adalah kombinasi ampisilin (untuk mengeradikasi Listeria dan Streptococcus grup B) bersama sefotaksim intravena (sefalosporin generasi ketiga yang menembus sawar darah-otak dengan sangat baik terhadap bakteri Gram-negatif). Berbeda dengan anak yang lebih besar, penggunaan seftriakson pada neonatus—terlebih bila terdapat ikterus—dihindari karena risiko hiperbilirubinemia bebas serta pengendapan garam kalsium di paru maupun ginjal. Penyesuaian dosis dilakukan berdasarkan usia kronologis dan usia gestasi serta dievaluasi ulang setelah hasil kultur LCS tersedia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kombinasi ampisilin dan sefotaksim merupakan regimen empiris standar meningitis bakterialis neonatus untuk mengeradikasi Streptococcus grup B, Listeria monocytogenes, dan basil Gram-negatif enterik dengan penetrasi SSP optimal.",
+        "B": "SALAH. Meropenem dan amikasin bukan terapi empiris lini pertama meningitis neonatus karena penetrasi aminoglikosida ke ruang cairan serebrospinal buruk dan meropenem dicadangkan untuk kuman resisten.",
+        "C": "SALAH. Seftriakson dikontraindikasikan pada neonatus terutama yang mengalami ikterus karena mendesak ikatan bilirubin-albumin sehingga memicu kernikterus serta berisiko presipitasi kalsium-seftriakson.",
+        "D": "SALAH. Kloramfenikol sangat dihindari pada neonatus karena imaturitas glukuronidasi hati yang dapat memicu sindrom bayi kelabu (gray baby syndrome).",
+        "E": "SALAH. Siprofloksasin dan metronidazol tidak mencakup spektrum patogen utama penyebab meningitis bakterialis neonatus."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun, datang dibawa suaminya ke RS dengan keluhan mengurung diri di kamar sejak 1 bulan terakhir, pasien tampak lesu, tidak bertenaga, dan tidak mau melakukan pekerjaan rumah sejak 4 bulan yang lalu, pasien pernah merasa sangat bersemangat dan didapati belanja baju hingga ratusan juta.Pada pemeriksaan status mental, riwayat melihat hal yang ganjil, mendengar suara aneh, maupun mendapat ide untuk mengakhiri hidupnya disangkal oleh pasien. Apakah tatalaksana yang tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol 2 x 5 mg PO dan Fluoksetin 1 x 40 mg PO",
+        "B": "Sertralin 1 x 50 mg PO dan Litium karbonat 2 x 90 mg PO",
+        "C": "Sertraline 1x50 mg PO dan litium karbonat 2 x 400 mg PO",
+        "D": "Fluoksetin 1 x 20 mg PO dan Litium karbonat 2 x 600 mg PO",
+        "E": "Haloperidol 2 x 5 mg PO dan Litium karbonat 2 x 500 mg PO"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Riwayat episode mania di masa lalu (sangat bersemangat dan belanja ratusan juta) yang kini diikuti episode depresi (mengurung diri, lesu, tidak bertenaga selama 1 bulan) tanpa gejala psikotik menegakkan diagnosis gangguan afektif bipolar episode kini depresi. Penggunaan antidepresan tunggal pada gangguan bipolar dikontraindikasikan karena berisiko memicu pergeseran ke episode mania (manic switch). Oleh karena itu, tatalaksana yang tepat adalah kombinasi mood stabilizer (litium karbonat 2 x 400 mg PO dengan pemantauan kadar serum dan fungsi ginjal/tiroid) bersama antidepresan golongan SSRI (sertralin 1 x 50 mg PO).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kombinasi haloperidol dan fluoksetin tidak menyertakan mood stabilizer sebagai terapi utama gangguan bipolar serta tidak diperlukan antipsikotik karena tidak ada gejala psikotik atau mania akut.",
+        "B": "SALAH. Dosis litium karbonat 2 x 90 mg terlalu rendah di bawah rentang dosis terapeutik harian yang efektif untuk stabilisasi mood.",
+        "C": "BENAR. Pasien mengalami gangguan afektif bipolar episode kini depresi tanpa gejala psikotik, sehingga tatalaksana yang tepat adalah kombinasi mood stabilizer litium karbonat dosis terapeutik awal (2 x 400 mg) dan antidepresan SSRI sertralin (1 x 50 mg).",
+        "D": "SALAH. Pemberian dosis awal litium karbonat 2 x 600 mg (1.200 mg/hari) terlalu tinggi untuk inisiasi awal dan berisiko menimbulkan toksisitas litium.",
+        "E": "SALAH. Kombinasi haloperidol dan litium karbonat ditujukan untuk episode mania atau bipolar dengan gejala psikotik, bukan episode depresi tanpa psikotik."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 6 tahun dengan BB 20 kg dibawa ke IGD dalam kondisi kejang kelojotan seluruh tubuh yang belum berhenti sejak 20 menit sebelum masuk rumah sakit. Riwayat demam disangkal, namun pasien pernah putus obat antiepilepsi. Pada pemeriksaan di IGD pasien masih mengalami kejang tonik-klonik, jalan napas lapang dengan oksigen sungkup terpasang, SpO2 97%, N 132x/menit, suhu 36,9°C, GDS 104 mg/dL, dan akses vena perifer sudah terpasang paten. Terapi antikonvulsan lini pertama yang paling tepat segera diberikan melalui akses intravena adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenitoin intravena 20 mg/kgBB",
+        "B": "Fenobarbital intravena 20 mg/kgBB",
+        "C": "Diazepam intravena 0,2–0,5 mg/kgBB",
+        "D": "Asam valproat intravena 20 mg/kgBB",
+        "E": "Levetirasetam intravena 40 mg/kgBB"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kejang tonik-klonik yang berlangsung terus-menerus lebih dari 5 menit (dalam kasus ini sudah 20 menit) memenuhi kriteria status epileptikus konvulsif yang mengancam jiwa. Setelah memastikan jalan napas, pernapasan, sirkulasi, serta menyingkirkan hipoglikemia, tatalaksana farmakologis lini pertama segera bila akses vena sudah tersedia adalah benzodiazepin intravena seperti diazepam. Apabila kejang masih berlanjut setelah pengulangan benzodiazepin sesuai protokol, barulah diberikan antikonvulsan lini kedua seperti fenitoin, asam valproat, atau levetirasetam intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenitoin intravena diberikan sebagai terapi lini kedua apabila kejang tetap berlangsung setelah pemberian benzodiazepin lini pertama gagal menghentikan kejang.",
+        "B": "SALAH. Fenobarbital intravena digunakan sebagai alternatif lini kedua atau lini ketiga bila benzodiazepin dan fenitoin tidak menghentikan kejang.",
+        "C": "BENAR. Benzodiazepin kerja cepat seperti diazepam intravena merupakan terapi lini pertama pada status epileptikus konvulsif karena bekerja cepat mempotensiasi reseptor GABA-A untuk menghentikan bangkitan akut.",
+        "D": "SALAH. Asam valproat intravena merupakan opsi lini kedua pada status epileptikus setelah kegagalan terapi benzodiazepin.",
+        "E": "SALAH. Levetirasetam intravena adalah terapi antikonvulsan lini kedua yang diberikan setelah fase benzodiazepin emergensi."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria berusia 23 tahun di ruang pemulihan pasca-operasi apendektomi mengalami kejang otot mendadak 3 jam setelah menerima injeksi metoklopramid intravena untuk mual muntah. Pasien tampak sangat cemas dengan kedua bola mata terputar menetap ke arah atas (krisis okulogirik), rahang mengatup kaku, leher tertarik ke kanan, dan mulai terdengar suara stridor inspiratorik ringan. Pemeriksaan tanda vital menunjukkan suhu tubuh 37,0°C, tekanan darah 128/78 mmHg, laju nadi 106 kali/menit, saturasi oksigen 95%, serta kadar kreatin kinase (CK) serum normal. Intervensi darurat yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian dantrolen intravena dan bromokriptin oral karena pasien mengalami sindrom neuroleptik maligna akut",
+        "B": "Injeksi difenhidramin atau benztropin intravena segera sambil memantau patensi jalan napas dan menghentikan metoklopramid",
+        "C": "Pemberian diazepam intravena berulang sebagai satu-satunya terapi spesifik untuk relaksasi otot laring",
+        "D": "Injeksi serum anti-tetanus (ATS) dan metronidazol intravena untuk menyingkirkan tetanus sefalik akut",
+        "E": "Observasi ketat saja setelah menghentikan metoklopramid karena gejala akan menghilang spontan dalam 48 jam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Reaksi distonia akut merupakan efek samping ekstrapiramidal dini akibat blokade reseptor dopamin D2 striatal oleh antipsikotik atau antiemetik seperti metoklopramid, yang menimbulkan dominasi relatif aktivitas kolinergik. Kondisi ini paling sering menyerang pasien dewasa muda dan bermanifestasi sebagai krisis okulogirik (deviasi mata ke atas), tortikolis, trismus, atau distonia laring yang berpotensi mengancam nyawa akibat obstruksi jalan napas. Berbeda dengan sindrom neuroleptik maligna yang disertai demam tinggi dan peningkatan kreatin kinase, reaksi distonia akut berespons sangat cepat dalam hitungan menit terhadap pemberian antikolinergik parenteral (difenhidramin 25–50 mg IV atau benztropin 1–2 mg IV).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian dantrolen dan bromokriptin ditujukan untuk sindrom neuroleptik maligna (NMS) yang ditandai demam tinggi, rigiditas 'lead-pipe', disotonomia berat, dan peningkatan CK masif.",
+        "B": "BENAR. Manifestasi krisis okulogirik, tortikolis, dan distonia laring akut beberapa jam pasca-pemberian antagonis D2 metoklopramid tanpa demam atau peningkatan CK merupakan reaksi distonia akut, yang segera teratasi dengan antikolinergik intravena (difenhidramin atau benztropin).",
+        "C": "SALAH. Diazepam dosis tunggal bukan terapi spesifik lini pertama dan tidak mengatasi ketidakseimbangan dopaminergik-kolinergik striatal secepat antagonis muskarinik.",
+        "D": "SALAH. Pemberian ATS dan metronidazol adalah tata laksana tetanus yang inkubasinya berlangsung lebih lama pasca-luka dan tidak membaik seketika dengan blokade kolinergik pasca-metoklopramid.",
+        "E": "SALAH. Menghentikan metoklopramid saja tanpa memberikan antikolinergik intravena berbahaya pada pasien yang sudah mengalami stridor inspiratorik akibat distonia laring akut."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Neurologi Anak",
+      "pertanyaan": "Seorang anak perempuan berusia 7 tahun dibawa orang tuanya setelah guru melaporkan pasien sering mendadak \"melamun\" di kelas sejak 3 bulan terakhir. Setiap episode berlangsung 10–15 detik hingga belasan kali sehari, disertai kedipan kelopak mata cepat tanpa pernah terjatuh, lalu pasien langsung melanjutkan menulis seolah tidak terjadi apa-apa. Ketika diminta bernapas dalam dan cepat selama 3 menit di poliklinik, serangan serupa langsung muncul kembali. Pemeriksaan neurologis interiktal normal. Terapi lini pertama yang paling tepat diberikan untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin oral dosis terbagi",
+        "B": "Okskarbazepin oral dua kali sehari",
+        "C": "Fenitoin oral satu kali setiap malam",
+        "D": "Etosuksimid oral sebagai monoterapi awal",
+        "E": "Vigabatrin oral dosis bertahap mingguan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Childhood Absence Epilepsy (CAE) merupakan sindrom epilepsi generalisata idiopatik yang khas muncul pada usia 4–10 tahun berupa episode hilangnya kesadaran mendadak berdurasi singkat (10–20 detik) disertai kedipan mata tanpa fase postiktal. Hiperventilasi selama 3 menit merupakan provokasi klinis yang sangat sensitif dan akan memunculkan gambaran klasik kompleks paku-ombak generalisata 3 Hz pada EEG. Etosuksimid bekerja spesifik menghambat kanal kalsium tipe-T di talamus dan menjadi pilihan utama pada CAE murni karena efektivitasnya setara asam valproat namun dengan gangguan atensi yang jauh lebih minimal. Sebaliknya, obat penghambat kanal natrium seperti karbamazepin, okskarbazepin, dan fenitoin harus dihindari karena sering memperberat bangkitan lena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbamazepin sebagai penghambat kanal natrium merupakan kontraindikasi relatif karena justru memicu dan memperberat frekuensi bangkitan lena (absence).",
+        "B": "SALAH. Okskarbazepin memiliki mekanisme kerja serupa karbamazepin sehingga dapat memperburuk bangkitan absence maupun memicu status absence.",
+        "C": "SALAH. Fenitoin tidak efektif mengendalikan bangkitan lena dan berisiko memicu eksaserbasi bangkitan generalisata tipe absence.",
+        "D": "BENAR. Etosuksimid merupakan terapi lini pertama paling efektif dengan profil efek samping kognitif lebih baik dibanding asam valproat pada Childhood Absence Epilepsy murni tanpa kejang tonik-klonik.",
+        "E": "SALAH. Vigabatrin tidak digunakan untuk epilepsi lena karena dapat memperburuk bangkitan absence dan berisiko menyebabkan penyempitan lapang pandang permanen."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun dibawa keluarganya ke poliklinik karena keluhan kejang berulang. Pasien mengalami kejang hingga 7 kali. Serangan diawali dengan bengong kemudian diikuti dengan gerakan mengecap dan tangan kanan bergerak tanpa tujuan. Serangan berlangsung selama 5 menit tiap serangan. Setelah kejang, pasien bisa melanjutkan aktivitas seperti biasa. Pemeriksaan tanda vital didapatkan tekanan darah 120/80 mmHg, HR 70x/menit, RR 16x/menit, dan suhu afebris. Tidak didapatkan adanya defisit neurologis. Pasien direncanakan akan dilakukan EEG. Obat antiepilepsi apa yang tepat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenobarbital",
+        "B": "Carbamazepine",
+        "C": "Oxycarbazepine",
+        "D": "Diazepam",
+        "E": "Asam Valproat"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Asam Valproat). Ringkasan klinis: EPILEPSI PERDOSSI., 2014. Pedoman Tatalaksana Epilepsi. Edisi 5. Surabaya: Airlangga University Press 3A ;  Epilepsi → keadaan yang ditandai oleh bangkitan epilepsi berulang berselang lebih dari 24 jam yang timbul tanpa provokasi. ;  Bangkitan epilepsi → manifestasi klinis yang disebabkan oleh aktivitas listrik yang abnormal dan berlebihan dari sekelompok neuron di otak. EPILEPSI Fisher RS, Acevedo C, Arzimanoglou A, Bocagz A, Cross JH, Elger CE, dkk.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenobarbital kurang tepat karena Sag Test Ruptur PCL.",
+        "B": "SALAH. Carbamazepine kurang tepat karena Valgus stress test Ruptur MCL.",
+        "C": "SALAH. Oxycarbazepine kurang tepat karena Pivot test Ruptur ACL.",
+        "D": "SALAH. Diazepam kurang tepat karena Varus stress test Ruptur LCL.",
+        "E": "BENAR. Asam Valproat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang anak perempuan berusia 8 tahun dibawa ibunya ke poliklinik karena sering tampak bengong mendadak selama sekitar 10 detik hingga belasan kali sehari sejak 2 bulan terakhir, terutama saat berada di kelas. Selama episode tersebut mata pasien berkedip-kedip dan ia tidak merespons panggilan, lalu langsung melanjutkan aktivitas seperti biasa tanpa rasa bingung. Uji hiperventilasi di klinik memicu serangan serupa, dan pemeriksaan EEG menunjukkan kompleks spike-and-wave generalisata berfrekuensi 3 Hz. Obat antiepilepsi pilihan utama yang paling tepat untuk kondisi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin",
+        "B": "Fenitoin",
+        "C": "Etosuksimid",
+        "D": "Fenobarbital",
+        "E": "Gabapentin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Episode bengong singkat berulang dengan hilangnya kesadaran sesaat, otomatisme kelopak mata, pemulihan langsung tanpa kebingungan pascakejang, serta pemicu hiperventilasi dan gambaran EEG spike-and-wave 3 Hz sangat khas untuk epilepsi absans tipikal pada anak. Etosuksimid merupakan obat antiepilepsi pilihan utama (bersama asam valproat) karena selektif memblokade kanal kalsium tipe-T talamokortikal. Obat penghambat kanal natrium seperti karbamazepin dan fenitoin harus dihindari karena justru dapat memperberat serangan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karbamazepin bekerja memblokade kanal natrium sehingga efektif untuk kejang fokal, namun dapat memperburuk frekuensi serangan bangkitan absans.",
+        "B": "SALAH. Fenitoin merupakan penghambat kanal natrium yang tidak efektif dan berpotensi memicu eksaserbasi pada bangkitan absans.",
+        "C": "BENAR. Etosuksimid menghambat kanal kalsium tipe-T di neuron talamus yang berperan langsung dalam membangkitkan irama spike-and-wave 3 Hz pada epilepsi absans tipikal anak.",
+        "D": "SALAH. Fenobarbital bukan pilihan utama pada epilepsi absans karena efektivitasnya rendah terhadap bangkitan lena serta memiliki efek sedasi dan gangguan kognitif pada anak.",
+        "E": "SALAH. Gabapentin ditujukan untuk kejang fokal atau nyeri neuropatik dan dapat memperburuk bangkitan umum absans maupun mioklonik."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria berusia 64 tahun dibawa ke IGD dengan demam tinggi (39,3°C), nyeri kepala hebat, penurunan kesadaran (GCS E3V3M5), dan kaku kuduk sejak 12 jam terakhir. Keluarga melaporkan bahwa pasien memiliki riwayat syok anafilaksis dan bronkospasme berat setelah mendapat injeksi ampisilin dan sefotaksim dua tahun lalu. Pada pemeriksaan fisik tidak ditemukan defisit fokal maupun papiledema, sehingga direncanakan pungsi lumbal dan terapi empiris segera. Regimen antibiotik intravena empiris manakah yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Linezolid + Siprofloksasin + Klindamisin",
+        "B": "Vankomisin + Aztreonam + Ampisilin",
+        "C": "Vankomisin + Levofloksasin + Metronidazol",
+        "D": "Vankomisin + Moksifloksasin + Trimetoprim-sulfametoksazol",
+        "E": "Daptomisin + Aztreonam + Gentamisin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien usia >50 tahun dengan kecurigaan meningitis bakterial akut berisiko tinggi terinfeksi Streptococcus pneumoniae, Neisseria meningitidis, basil Gram negatif aerob, dan Listeria monocytogenes. Karena pasien memiliki riwayat syok anafilaksis akibat beta-laktam, seluruh agen penisilin dan sefalosporin harus dihindari. Regimen alternatif non-beta-laktam yang adekuat adalah kombinasi vankomisin untuk pneumokokus resisten penisilin/sefalosporin, moksifloksasin yang memiliki penetrasi LCS dan aktivitas pneumokokus serta Gram negatif yang baik, ditambah trimetoprim-sulfametoksazol (kotrimoksazol) intravena sebagai pengganti ampisilin untuk eradikasi Listeria. Pemberian deksametason tetap dianjurkan sebelum atau bersamaan dengan dosis pertama antibiotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Siprofloksasin memiliki penetrasi LCS dan aktivitas terhadap S. pneumoniae yang suboptimal, sementara klindamisin tidak menembus sawar darah otak secara adekuat untuk meningitis.",
+        "B": "SALAH. Ampisilin adalah antibiotik golongan beta-laktam (aminopenisilin) sehingga dikontraindikasikan mutlak pada pasien dengan riwayat anafilaksis berat terhadap penisilin.",
+        "C": "SALAH. Metronidazol hanya mencakup bakteri anaerob dan tidak memiliki aktivitas terhadap Listeria monocytogenes yang krusial dicakup pada pasien usia >50 tahun, sedangkan levofloksasin memiliki aktivitas antipneumokokus yang lebih lemah dibanding moksifloksasin.",
+        "D": "BENAR. Pada pasien usia lanjut (>50 tahun) dengan anafilaksis berat terhadap beta-laktam (penisilin dan sefalosporin), rejimen empiris tanpa beta-laktam yang direkomendasikan adalah vankomisin (cakupan S. pneumoniae resisten penisilin), moksifloksasin (cakupan S. pneumoniae dan Gram negatif dengan penetrasi LCS baik), serta trimetoprim-sulfametoksazol (cakupan Listeria monocytogenes).",
+        "E": "SALAH. Daptomisin memiliki penetrasi LCS yang sangat buruk pada meningitis, dan kombinasi aztreonam serta gentamisin tidak mencakup Listeria monocytogenes maupun S. pneumoniae."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 74 tahun diantar keluarganya ke poliklinik geriatri karena daya ingat menurun progresif sejak 2 tahun terakhir; pasien sering lupa sudah makan, berulang kali menanyakan pertanyaan yang sama, dan baru-baru ini tersesat saat berjalan pulang dari warung dekat rumahnya. Pasien kini kesulitan mengatur keuangan dan memilih pakaian, tanpa riwayat stroke, hipertensi, maupun trauma kepala. Pada pemeriksaan fisik didapatkan TD 122/78 mmHg, N 72x/menit, pemeriksaan motorik dan sensorik simetris tanpa defisit fokal, serta skor MMSE 17/30. Terapi farmakologis lini pertama yang paling tepat untuk memperlambat perburukan fungsi kognitif pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Levodopa",
+        "C": "Amitriptilin",
+        "D": "Asam valproat",
+        "E": "Donepezil"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penurunan fungsi memori jangka pendek yang progresif secara bertahap hingga mengganggu aktivitas instrumental sehari-hari (tersesat, tidak mampu mengatur uang) tanpa faktor risiko vaskular maupun defisit motorik fokal pada lansia sangat mengarah pada demensia penyakit Alzheimer. Patologi penyakit ini berkaitan dengan akumulasi plak amiloid-beta, kekusutan neurofibrilar tau, dan hilangnya neuron kolinergik di hipokampus serta nukleus basalis Meynert. Penghambat asetilkolinesterase seperti donepezil (atau rivastigmin/galantamin) merupakan terapi lini pertama untuk mempertahankan transmisi kolinergik dan fungsi kognitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol adalah antipsikotik yang hanya dipakai secara sangat selektif untuk agitasi atau psikosis berat, bukan terapi kognitif utama demensia, dan meningkatkan risiko efek ekstrapiramidal serta mortalitas pada lansia.",
+        "B": "SALAH. Levodopa digunakan untuk defisit motorik penyakit Parkinson akibat kekurangan dopamin nigrostriatal dan tidak memperbaiki defisit memori Alzheimer.",
+        "C": "SALAH. Amitriptilin memiliki efek antikolinergik kuat yang justru memperburuk disfungsi memori dan memicu delirium pada pasien demensia Alzheimer.",
+        "D": "SALAH. Asam valproat adalah antikonvulsan dan penstabil suasana hati yang tidak efektif memperlambat penurunan kognitif pada demensia Alzheimer.",
+        "E": "BENAR. Donepezil adalah penghambat enzim asetilkolinesterase yang meningkatkan kadar asetilkolin di sinaps kortikal dan hipokampus sehingga menjadi terapi lini pertama penyakit Alzheimer derajat ringan hingga berat."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan berusia 42 tahun, dibawa ke IGD RS dengan keluhan kejang, nyeri kepala dan penurunan kesadaran. Pasien tampak mengalami agitasi, delirium dan hydrophobia. Pada pemeriksaan fisik dijumpai kesadaran somnolen, suhu badan 38,5°C, tekanan darah 140/60 mmHg, denyut nadi 100 kali/menit, GCS E2V2M4, Kaku kuduk (-). Pada pemeriksaan laboratorium didapatkan hasil jumlah leukosit normal. Pada pemeriksaan laboratorium didapatkan kadar glukosa normal disertai dengan peningkatan protein. Berapakah dosis VAR yang harus di berikan di hari ke-7?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "1x0,5 cc IM",
+        "B": "2x0,5 cc IM",
+        "C": "1x1 cc IV",
+        "D": "2x 0,5 cc IV",
+        "E": "1x0,5 cc IV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (1x0,5 cc IM). Ringkasan klinis: B. 1x0,5 cc IM Keyword: perempuan 42 tahun, dengan keluhan kejang, nyeri kepala dan penurunan kesadaran. Pasien tampak mengalami agitasi, delirium dan hydrophobia. Pemeriksaan fisik dijumpai kesadaran somnolen, suhu badan 38,5°C, Kaku kuduk (-). Pada pemeriksaan laboratorium didapatkan kadar glukosa normal disertai dengan peningkatan protein. Berapakah Dx: rabies dosis VAR yang harus di berikan di hari ke-7…. RABIES ;  Definisi: penyakit infeksi akut sistem saraf pusat ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 1x0,5 cc IM merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. 2x0,5 cc IM kurang tepat karena tidak tepat.",
+        "C": "SALAH. 1x1 cc IV kurang tepat karena tidak tepat.",
+        "D": "SALAH. 2x 0,5 cc IV kurang tepat karena tidak tepat.",
+        "E": "SALAH. 1x0,5 cc IV kurang tepat karena tidak tepat."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 54 tahun menjalani kraniotomi reseksi meningioma 9 hari lalu dan masih terpasang External Ventricular Drain (EVD). Hari ini pasien mengalami demam 38,9°C, penurunan kesadaran, dan cairan LCS dari selang EVD tampak keruh. Pemeriksaan LCS dari port EVD menunjukkan leukosit 1.850 sel/µL (90% PMN), protein 240 mg/dL, dan glukosa 18 mg/dL (glukosa darah 120 mg/dL). Regimen antibiotik empiris intravena dan manajemen perangkat EVD manakah yang paling tepat segera dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vankomisin + Sefepim (atau Meropenem) IV disertai pelepasan/eksternalisasi ulang kateter EVD yang terinfeksi",
+        "B": "Seftriakson + Ampisilin IV sambil mempertahankan EVD yang sama dengan pemantauan kultur harian",
+        "C": "Vankomisin + Metronidazol IV dengan mempertahankan EVD dan menambahkan irigasi antibiotik intraventrikular saja",
+        "D": "Sefazolin + Gentamisin IV disertai pembilasan selang EVD menggunakan NaCl 0,9% steril tiap 12 jam",
+        "E": "Vankomisin + Seftriakson + Flukonazol IV tanpa mengganti EVD selama aliran LCS masih lancar"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Ventrikulitis atau meningitis bakterial nosokomial pasca-kraniotomi yang berkaitan dengan pemasangan External Ventricular Drain (EVD) memiliki spektrum mikrobiologi berbeda dari meningitis komunitas. Patogen tersering meliputi flora kulit pembentuk biofilm (Staphylococcus epidermidis dan Staphylococcus aureus termasuk MRSA) serta basil Gram negatif nosokomial (Pseudomonas aeruginosa, Enterobacterales penghasil ESBL, dan Acinetobacter). Oleh karena itu, regimen empiris standar wajib mengombinasikan vankomisin IV (mempertahankan kadar palung 15–20 µg/mL) dengan sefepim, seftazidim, atau meropenem IV. Karena bakteri membentuk biofilm pada permukaan kateter, terapi antibiotik saja sering gagal tanpa pelepasan dan penggantian kateter EVD pada lokasi baru bila drainase masih diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Infeksi terkait EVD pasca-kraniotomi umumnya disebabkan oleh Staphylococcus koagulase-negatif/MRSA serta basil Gram negatif nosokomial termasuk Pseudomonas aeruginosa, sehingga memerlukan kombinasi vankomisin plus beta-laktam anti-pseudomonas (sefepim/meropenem) serta pelepasan atau penggantian kateter EVD.",
+        "B": "SALAH. Seftriakson dan ampisilin tidak mencakup Pseudomonas aeruginosa maupun MRSA/Staphylococcus epidermidis resisten metisilin yang mendominasi infeksi terkait pirau atau EVD pasca-kraniotomi.",
+        "C": "SALAH. Metronidazol tidak mencakup patogen Gram negatif aerob nosokomial seperti Pseudomonas aeruginosa atau Klebsiella ESBL, dan mempertahankan kateter EVD yang terkolonisasi biofilm hampir pasti menyebabkan kegagalan eradikasi.",
+        "D": "SALAH. Sefazolin memiliki penetrasi LCS yang buruk dan tidak mencakup MRSA maupun Pseudomonas; irigasi EVD justru berisiko menyebarkan bakteri dan memicu peningkatan tekanan intrakranial.",
+        "E": "SALAH. Meskipun seftriakson ditambah vankomisin baik untuk meningitis komunitas, spektrum seftriakson tidak mencakup Pseudomonas aeruginosa dan tidak disertai pengangkatan sumber biofilm pada EVD."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 25 tahun dibawa ke IGD puskesmas dengan keluhan kejang 3 jam yang lalu. Ketika kejang badan pasien kaku kelojotan dengan mata mendelik ke atas. Kejang terjadi sebanyak 2 kali dan pasien tidak sadar di antara periode kejang. Pasien diketahui memiliki riwayat epilepsy dan rutin meminum obat fenitoin. Ketika di IGD, pasien kembali kejang. Pasien sudah diberikan tata laksana awal, tetapi kejang tetap berulang. Apa tindakan selanjutnya yang harus dilakukan pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Merujuk pasien ke RS terdekat",
+        "B": "Melakukan perawatan rawat inap dan memberikan diazepam injeksi",
+        "C": "Melakukan perawatan rawat inap dan memberikan fenitoin injeksi",
+        "D": "Melakukan perawatan rawat inap dan memberikan fenobarbital injeksi",
+        "E": "Memberikan diazepam suppositoria ulang"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Merujuk pasien ke RS terdekat). Ringkasan klinis: K L A S I F I K A S I EPILEPSI PERDOSSI., 2014. Pedoman Tatalaksana Epilepsi. Edisi 5. Surabaya: Airlangga University Press 3A ;  Epilepsi → keadaan yang ditandai oleh bangkitan epilepsi berulang berselang lebih dari 24 jam yang timbul tanpa provokasi. ;  Bangkitan epilepsi → manifestasi klinis yang disebabkan oleh aktivitas listrik yang abnormal dan berlebihan dari sekelompok neuron di otak. NAFA0568 K L A S I F I K A S I KLASIFIKASI Fisher RS, Acevedo C, Arzimanoglou A, Bocagz A, Cross JH, Elger CE, dkk.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Merujuk pasien ke RS terdekat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Melakukan perawatan rawat inap dan memberikan diazepam injeksi kurang tepat karena Perawatan rawat inap pada kasus ini tidak bisa dilakukan pada faskes pertama.",
+        "C": "SALAH. Melakukan perawatan rawat inap dan memberikan fenitoin injeksi kurang tepat karena Perawatan rawat inap pada kasus ini tidak bisa dilakukan pada faskes pertama.",
+        "D": "SALAH. Melakukan perawatan rawat inap dan memberikan fenobarbital injeksi kurang tepat karena Perawatan rawat inap pada kasus ini tidak bisa dilakukan pada faskes pertama NAFA0568.",
+        "E": "SALAH. Memberikan diazepam suppositoria ulang kurang tepat karena Tata laksana awal."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 52 tahun dengan riwayat fibrilasi atrium yang tidak rutin minum obat dibawa ke IGD karena tiba-tiba bicara pelo dan anggota gerak sisi kanan lumpuh total sejak 1,5 jam yang lalu. Pada pemeriksaan fisik, kesadaran kompos mentis, TD 165/95 mmHg, nadi 104 kali/menit ireguler, frekuensi napas 20 kali/menit, suhu 36,7°C, GDS 118 mg/dL, kekuatan motorik ekstremitas kanan 0/0 dan kiri 5/5. Pemeriksaan CT scan kepala non-kontras segera tidak menunjukkan adanya lesi hiperdens maupun tanda infark luas, dan pemeriksaan koagulasi dalam batas normal. Apakah tata laksana definitif segera yang paling tepat dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penurunan tekanan darah segera dengan nikardipin intravena",
+        "B": "Trombolisis intravena dengan alteplase (r-TPA)",
+        "C": "Pemberian infus manitol 20% bolus intravena",
+        "D": "Pemberian aspirin 320 mg oral segera",
+        "E": "Kraniotomi dekompresi emergensi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Stroke iskemik akut akibat kardioemboli (seperti pada fibrilasi atrium) menimbulkan defisit neurologis fokal mendadak, dan evaluasi cepat dengan CT scan kepala non-kontras bertujuan menyingkirkan perdarahan intrakranial. Pasien yang datang dalam jendela waktu ≤4,5 jam sejak awitan, memiliki tekanan darah <185/110 mmHg, dan tidak memiliki kontraindikasi perdarahan memenuhi syarat untuk terapi reperfusi trombolitik intravena dengan alteplase (r-TPA). Pemberian antiplatelet seperti aspirin ditunda hingga 24 jam setelah selesai trombolisis apabila CT scan kontrol tidak menunjukkan transformasi hemoragik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nikardipin intravena untuk menurunkan tekanan darah agresif hanya diperlukan bila TD >185/110 mmHg sebelum trombolisis; TD pasien saat ini (165/95 mmHg) memenuhi syarat trombolisis langsung.",
+        "B": "BENAR. Trombolisis intravena menggunakan alteplase (r-TPA) merupakan terapi reperfusi definitif standar pada stroke iskemik akut yang datang dalam jendela waktu ≤4,5 jam tanpa kontraindikasi perdarahan.",
+        "C": "SALAH. Manitol 20% diindikasikan bila terdapat tanda peningkatan tekanan intrakranial atau herniasi serebri, bukan sebagai terapi reperfusi stroke iskemik akut.",
+        "D": "SALAH. Aspirin diberikan sebagai antiplatelet pada stroke iskemik yang tidak menjalani trombolisis atau ditunda 24 jam pascatrombolisis untuk mencegah perdarahan.",
+        "E": "SALAH. Kraniotomi dekompresi dilakukan pada infark serebri masif (malignant MCA infarction) atau hematoma besar yang mengancam herniasi, bukan tata laksana awal stroke iskemik jendela awal."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "No. 55 An. B laki-laki usia 5 tahun, dengan berat badan 20 kg dibawa ke IGD karena kejang disertai demam tinggi. Kejang bersifat umum tonik-klonik, berlangsung selama 5 menit, kemudian berhenti sesaat dan kambuh kembali, sehingga total terjadi 2 kali kejang dalam 1 jam. Di IGD pasien sudah mendapatkan diazepam intravena 10 mg, namun kejang masih berlanjut. Jalan napas telah dipastikan paten, pasien telah diberikan oksigen, dan jalur intravena terpasang. Apakah tatalaksana selanjutnya paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam valproat oral sebagai profilaksis",
+        "B": "Fenobarbital oral 3-5 mg/Kg/hari dibagi 2 dosis",
+        "C": "Diazepam rektal ulang 10 mg",
+        "D": "Fenitoin intravena 20 mg/kgBB",
+        "E": "Observasi ketat tanpa obat antikejang tambahan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak usia 5 tahun dengan kejang demam berulang dalam 1 jam (kejang demam kompleks) yang tetap kejang setelah pemberian diazepam intravena 10 mg memerlukan eskalasi terapi antikonvulsan lini kedua. Sesuai algoritma tatalaksana kejang akut pada anak, setelah jalan napas, oksigenasi, dan akses intravena aman, obat lini kedua yang diberikan adalah fenitoin intravena dosis loading 20 mg/kgBB (atau fenobarbital intravena). Penghentian kejang segera sangat penting untuk mencegah cedera otak hipoksik-iskemik dan gangguan metabolik sistemik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam valproat oral digunakan sebagai terapi rumatan jangka panjang, bukan untuk tatalaksana kegawatdaruratan kejang akut yang sedang berlangsung.",
+        "B": "SALAH. Fenobarbital oral bukan pilihan untuk menghentikan status kejang akut karena awitan kerjanya lambat dan dosisnya ditujukan untuk terapi rumatan.",
+        "C": "SALAH. Pemberian diazepam rektal ulang tidak tepat karena jalur intravena sudah terpasang dan dosis awal diazepam IV 10 mg telah gagal menghentikan kejang sehingga harus naik ke lini kedua.",
+        "D": "BENAR. Fenitoin intravena dosis 20 mg/kgBB merupakan antikonvulsan lini kedua yang tepat ketika kejang tetap berlanjut setelah pemberian benzodiazepin intravena.",
+        "E": "SALAH. Observasi tanpa antikejang tambahan tidak dibenarkan karena kejang yang menetap meningkatkan risiko kerusakan neuron dan status epileptikus refrakter."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 58 tahun datang ke IGD dengan demam tinggi 39,5°C, nyeri kepala progresif sejak 2 hari, diikuti penurunan kesadaran (GCS E2V2M4) sejak 4 jam lalu. Pemeriksaan fisik menunjukkan kaku kuduk positif, hemiparesis dekstra ringan, dan papiledema bilateral pada funduskopi. Alur tindakan diagnostik dan tata laksana awal manakah yang paling tepat dilakukan segera?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengambil dua set kultur darah segera, memberikan deksametason IV diikuti seftriakson, vankomisin, dan ampisilin IV, baru melakukan CT-scan kepala sebelum pungsi lumbal",
+        "B": "Melakukan CT-scan kepala non-kontras terlebih dahulu, kemudian pungsi lumbal bila tidak ada herniasi, lalu memberikan seftriakson dan vankomisin IV",
+        "C": "Memberikan manitol 20% IV dan antikonvulsan profilaksis, segera melakukan CT-scan kepala, kemudian memulai antibiotik empiris setelah gambar CT dinilai aman",
+        "D": "Melakukan pungsi lumbal segera dengan jarum kaliber kecil untuk dekompresi diagnostik, diikuti pemberian seftriakson dan deksametason IV sambil menunggu CT kepala",
+        "E": "Memeriksa prokalsitonin dan kultur darah, melakukan CT-scan kepala dengan kontras, lalu memulai meropenem dan asiklovir IV hanya bila hasil analisis LCS menunjukkan pleositosis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kecurigaan meningitis bakterial akut, adanya papiledema, defisit neurologis fokal (hemiparesis), atau penurunan kesadaran berat (GCS <10) merupakan kontraindikasi relatif pungsi lumbal langsung karena tingginya risiko herniasi unkal atau tonsilar akibat gradien tekanan intrakranial. Oleh sebab itu, CT-scan kepala wajib dilakukan terlebih dahulu sebelum pungsi lumbal. Namun, proses pencitraan tidak boleh menunda pemberian terapi empiris: kultur darah harus segera diambil, dilanjutkan pemberian deksametason (sebelum atau bersamaan dosis pertama antibiotik) serta antibiotik spektrum luas (seftriakson + vankomisin, ditambah ampisilin untuk pasien usia >50 tahun atau imunokompromais) sebelum pasien dikirim ke unit radiologi. Pungsi lumbal kemudian dikerjakan hanya bila CT kepala tidak menunjukkan lesi desak ruang atau pergeseran garis tengah yang bermakna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adanya penurunan kesadaran berat (GCS <10), defisit neurologis fokal, dan papiledema merupakan indikasi mutlak CT kepala sebelum pungsi lumbal guna mencegah herniasi otak, namun kultur darah, deksametason, dan antibiotik empiris (termasuk ampisilin pada usia >50 tahun) harus diberikan segera sebelum pasien menuju ruang CT.",
+        "B": "SALAH. Menunda pemberian antibiotik hingga CT kepala dan pungsi lumbal selesai akan meningkatkan mortalitas secara bermakna pada meningitis bakterial akut.",
+        "C": "SALAH. Pemberian manitol saja tanpa memulai antibiotik dan deksametason sebelum pencitraan menunda eradikasi patogen yang memicu edema serebri progresif, dan penundaan antibiotik pasca-CT tidak dapat dibenarkan.",
+        "D": "SALAH. Melakukan pungsi lumbal langsung pada pasien dengan papiledema dan hemiparesis berisiko tinggi memicu herniasi serebri yang fatal sebelum etiologi massa disingkirkan.",
+        "E": "SALAH. Meskipun ampisilin ditambahkan untuk Listeria, menunda pemberian seluruh antimikroba hingga hasil LCS keluar setelah pencitraan tetap merupakan kesalahan tata laksana kritis yang memperburuk prognosis."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki usia 50 tahun dibawa istrinya ke poliklinik mengeluhkan adanya perubahan perilaku pada suaminya. Sejak 1 bulan lalu pasien tidak pernah tidur, selalu bersemangat dan aktif dan sering membelanjakan uangnya untuk membeli jas dengan harga mahal. Hal ini terjadi semenjak pasien mengaku mendapatkan telfon dari Barack Obama bahwa ia diundang untuk datang ke White House. Pemeriksaan fisik dalam batas normal. Terapi yang tepat pada kondisi tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aripriprazol PO",
+        "B": "Litium IM",
+        "C": "Haloperidol PO",
+        "D": "Sertraline PO",
+        "E": "Diazepam PO"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Haloperidol PO). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOAFEKTIF DEFINISI Skizofrenia dan gangguan afektif sama-sama menonjol pada saat yang bersamaan (simultaneously), atau dalam beberapa hari yang satu sesudah yang lain, dalam satu episode penyakit yang sama. 3A TIPE MANIK TIPE DEPRESIF TIPE CAMPURAN ;  Episode tipe manik yang tunggal atau berulang ;  Afek meningkat secara menonjol + iritabilitas ;  Ada episode depresi yang tunggal atau berulang ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Aripriprazol PO kurang tepat karena Obat benar, sediaan salah.",
+        "B": "SALAH. Litium IM kurang tepat karena Obat benar, sediaan salah.",
+        "C": "BENAR. Haloperidol PO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Sertraline PO kurang tepat karena Obat salah, sediaan benar.",
+        "E": "SALAH. Diazepam PO kurang tepat karena Obat benar, sediaan salah."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 45 tahun dibawa ke IGD RS karena tidak sadarkan diri sejak 2 jam yang lalu. Pasien sempat mengalami kejang sebanyak 2 kali sebelumnya. Awalnya pasien tampak mengantuk dan bingung, lalu kemudian berteriak gelisah. Tujuh hari yang lalu pasien mengalami demam mengigil yang hilang timbul. Diketahui bahwa pasien baru saja pulang dinas dari papua 12 hari yang lalu. Pemeriksaan fisik didapatkan GCS E2V3M4, tekanan darah 90/60 mmHg, HR 121x/menit, RR 23x/menit, dan suhu 39 C. Pemeriksaan neurologis refleks fisiologis meningkat, refleks Babinski (+), dan terdapat black water fever. Tata laksana yang tepat pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Artesunat IV 2,4 mg/kgBB pada jam ke-0, jam ke-12, jam ke-24, dan jam ke-48",
+        "B": "Artesunat oral 2,4 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24",
+        "C": "Artesunat IV 3 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24",
+        "D": "Artesunat IV 3 mg/kgBB pada jam ke-0, jam ke-12, jam ke-24, dan jam ke-48",
+        "E": "Artesunat oral 3 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Artesunat IV 2,4 mg/kgBB pada jam ke-0, jam ke-12, jam ke-24, dan jam ke-48). Ringkasan klinis: Komplikasi infeksi dari Plasmodium falciparum Pasien dengan malaria Serebral biasanya ditandai oleh 1. Trias malaria (menggigil, demam, berkeringat) 2. Penurunan kesadaran berat 3. Disertai kejang MALARIA SEREBRAL 3B Ikatan Dokter Indonesia. 2014. Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer. Jakarta: Ikatan Dokter Indonesia DIAGNOSIS 3B Ikatan Dokter Indonesia. 2014. Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Artesunat IV 2,4 mg/kgBB pada jam ke-0, jam ke-12, jam ke-24, dan jam ke-48 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Artesunat oral 2,4 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24 kurang tepat karena Pada jam ke-0, jam ke-12, jamke-24, dan jam ke-48.",
+        "C": "SALAH. Artesunat IV 3 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24 kurang tepat karena Dosis 2,4 mg/kgBB, pada jamke-0, jam ke-12, jam ke-24, danjam ke-48.",
+        "D": "SALAH. Artesunat IV 3 mg/kgBB pada jam ke-0, jam ke-12, jam ke-24, dan jam ke-48 kurang tepat karena Dosis 2,4 mg/kgBB.",
+        "E": "SALAH. Artesunat oral 3 mg/kgBB pada jam ke-0, jam ke-6, jam ke-12, dan jam ke-24 kurang tepat karena Dosis 2,4 mg/kgBB, pada jamke-0, jam ke-12, jam ke-24, danjam ke-48."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun bekerja sebagai petani dibawa ke IGD karena rahang terasa kaku dan sulit membuka mulut sejak 1 hari lalu, disertai kaku pada leher dan punggung. Sepuluh hari sebelumnya telapak kaki kiri pasien tertusuk potongan bambu di sawah dan hanya dibalut kain tanpa dibersihkan. Pada pemeriksaan fisik didapatkan TD 145/90 mmHg, N 104x/menit, suhu 37,8°C, trismus 2 cm, wajah risus sardonicus, otot abdomen kaku seperti papan, dan spasme otot punggung (opistotonus) saat dirangsang suara. Kombinasi antibiotik untuk eradikasi kuman dan imunoterapi netralisasi toksin yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol intravena dan Human Tetanus Immunoglobulin (HTIG)",
+        "B": "Siprofloksasin oral dan vaksin DPT booster",
+        "C": "Seftriakson intravena dan serum antirabies (SAR)",
+        "D": "Klindamisin oral dan imunoglobulin intravena (IVIg)",
+        "E": "Amoksisilin intravena dan vaksin tetanus toksoid saja"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trismus, risus sardonicus, kekakuan otot abdomen, dan opistotonus pascacedera luka tusuk kotor mengonfirmasi diagnosis tetanus generalisata akibat eksotoksin tetanospasmin dari Clostridium tetani yang menghambat pelepasan neurotransmiter inhibisi (GABA dan glisin). Prinsip tatalaksana meliputi netralisasi toksin bebas segera menggunakan HTIG, eradikasi kuman anaerob di jaringan dengan metronidazol intravena, perawatan luka, serta pengendalian spasme dengan diazepam. Vaksinasi tetanus toksoid tetap diberikan terpisah dari lokasi HTIG untuk membangun kekebalan aktif karena infeksi tetanus tidak memicu imunitas alamiah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metronidazol intravena merupakan antibiotik pilihan pertama untuk mengeradikasi Clostridium tetani anaerob, sedangkan HTIG menetralisir tetanospasmin bebas yang belum berikatan dengan jaringan saraf.",
+        "B": "SALAH. Siprofloksasin tidak memiliki aktivitas anaerob yang adekuat terhadap Clostridium tetani dan vaksin DPT tidak mampu menetralisir toksin yang sudah beredar akut.",
+        "C": "SALAH. Seftriakson tidak spesifik untuk bakteri anaerob penyebab tetanus dan serum antirabies ditujukan untuk profilaksis virus rabies, bukan tetanospasmin.",
+        "D": "SALAH. Imunoglobulin intravena (IVIg) digunakan pada penyakit autoimun seperti SGB atau krisis miastenia, bukan untuk menetralisir eksotoksin tetanus secara spesifik.",
+        "E": "SALAH. Vaksin tetanus toksoid merangsang imunitas aktif jangka panjang dan tidak dapat langsung menetralisir toksin aktif pada fase akut tanpa pemberian HTIG."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 25 tahun dibawa keluarganya ke poliklinik karena terlihat sangat bersemangat selama 1 bulan terakhir. Pasien tidak tidur ketika malam hari karena mau memperisapkan pesta pernikahannya dengan idol korea. Pasien menghabiskan semua uangnya untuk mempersiapkan acara tersebut. Pasien mengaku idol tersebut menyatakan cintanya melalui radio yang ia dengarkan. Pemeriksaan fisik dalam batas normal. Terapi yang tepat pada kondisi tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aripriprazol PO",
+        "B": "Litium IM",
+        "C": "Sertraline PO",
+        "D": "Haloperidol PO",
+        "E": "Diazepam PO"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Haloperidol PO). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOAFEKTIF DEFINISI Skizofrenia dan gangguan afektif sama-sama menonjol pada saat yang bersamaan (simultaneously), atau dalam beberapa hari yang satu sesudah yang lain, dalam satu episode penyakit yang sama. 3A TIPE MANIK TIPE DEPRESIF TIPE CAMPURAN ;  Episode tipe manik yang tunggal atau berulang ;  Afek meningkat secara menonjol + iritabilitas ;  Ada episode depresi yang tunggal atau berulang ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Aripriprazol PO kurang tepat karena Obat benar, sediaan salah.",
+        "B": "SALAH. Litium IM kurang tepat karena Obat benar, sediaan salah.",
+        "C": "SALAH. Sertraline PO kurang tepat karena Obat salah, sediaan benar.",
+        "D": "BENAR. Haloperidol PO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Diazepam PO kurang tepat karena Obat benar, sediaan salah."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "No. 102 Tn. Supardi, 66 tahun, datang dibawa oleh keluarga dengan keluhan badan sisi kiri tiba-tiba lemas sejak 1 jam yang lalu. Pasien awalnya sedang duduk-duduk santai di teras dan tiba-tiba merasa lemas. Tangan dan kaki kiri tidak dapat diangkat, pasien bicaranya seperti cadel, dan mulutnya mencong ke kanan. Pasien baru saja tiba dari ibadah haji. Pemeriksaan fisik didapatkan GCS E4M6V5, TD 150/110, N 110, RR 18, S 36.8. Kekuatan motorik ekstremitas atas 5/3, ekstremitas bawah 5/3, sudut nasolabial kiri (-), kerutan dahi kiri (-). Tungkai kanan pasien tampak merah mengkilap, pitting edema (+). Apa tatalaksana awal yang tepat dilakukan oleh dokter IGD?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium, CT scan kepala dengan kontras",
+        "B": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium",
+        "C": "Cek CT scan kepala non kontras",
+        "D": "Cek laboratorium dan CT scan kepala non kontras",
+        "E": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium, CT scan kepala non kontras"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien laki-laki 66 tahun mengalami hemiparesis sinistra mendadak, disartria, dan paresis nervus fasialis sentral kiri setelah perjalanan jauh yang disertai tanda trombosis vena dalam (DVT) pada tungkai kanan. Kondisi ini mengarah pada stroke iskemik akut akibat emboli yang memerlukan penegakan jenis stroke secepatnya sebelum terapi definitif diberikan. Penanganan awal di IGD mencakup stabilisasi ABC, elevasi kepala 30 derajat, pemeriksaan laboratorium (termasuk gula darah dan hemostasis), serta CT scan kepala non-kontras untuk menyingkirkan perdarahan intrakranial.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. CT scan kepala dengan kontras tidak diperlukan pada evaluasi awal stroke akut karena justru memperlambat diagnosis dan berisiko menutupi gambaran perdarahan akut.",
+        "B": "SALAH. Stabilisasi dan pemeriksaan laboratorium tanpa pencitraan CT scan kepala non-kontras belum dapat membedakan stroke iskemik dari stroke hemoragik untuk menentukan terapi trombolitik atau antikoagulan.",
+        "C": "SALAH. Hanya melakukan CT scan kepala tanpa stabilisasi awal dan pemeriksaan laboratorium (termasuk glukosa darah dan koagulasi) merupakan penanganan emergensi yang tidak lengkap.",
+        "D": "SALAH. Pemeriksaan penunjang tidak boleh mendahului stabilisasi jalan napas, pernapasan, sirkulasi, serta pengaturan posisi kepala pasien di IGD.",
+        "E": "BENAR. Tata laksana awal di IGD pada pasien stroke akut adalah stabilisasi ABC, elevasi kepala 30 derajat untuk menjaga perfusi dan tekanan intrakranial, pemeriksaan laboratorium dasar, serta CT scan kepala non-kontras guna membedakan jenis stroke."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun datang ke puskesmas diantar oleh suaminya dua minggu setelah melahirkan anak pertamanya. Suami menyampaikan bahwa sejak melahirkan, pasien menjadi pendiam, tampak sering melamun, dan kehilangan minat untuk merawat bayinya. Ia lebih sering menarik diri, tidak berbicara banyak, dan beberapa kali terlihat menangis tanpa sebab yang jelas. Pasien mengaku merasa tidak pantas menjadi ibu dan tidak sanggup mengurus anaknya. Nafsu makan menurun, dan pasien lebih banyak tidur sepanjang hari. Apakah tatalaksana farmakoterapi yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Diazepam",
+        "C": "Risperidone",
+        "D": "Alprazolam",
+        "E": "Sertraline"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Gangguan Kejiwaan Pasca Kehamilan\nDefinisi\n• Gangguan mood depresif yang terjadi pada wanita post-partum dengan onset\nbeberapa hari post-partum dan dapat menetap hingga 4-6 minggu.\nKlasifikasi\n• Sindrom baby blues\n• Depresi post-partum\n• Psikosis post-partum\n3A\n\nGangguan Kejiwaan Pasca Kehamilan\nDiagnosis Baby Blues Syndrome Depresi Post Partum Psikosis Post Partum\nOnset 0 – 7 haripost-partum 0 – 4 minggu post-partum 0 – 3 minggu post-partum\nManifestasi Masih mau merawat anak Tidak mau merawat anak Keinginan membunuh anak(waham/halusinasi)\nTerapi Swasirna; edukasi & konseling Konseling + SSRI Rawat inap, pisahkan bayi;Litium + Antipsikotik+ Benzodiazepin\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. antipsikotik",
+        "B": "SALAH. benzodiazepin",
+        "C": "SALAH. antipsikotik 912",
+        "D": "SALAH. benzodiazepin",
+        "E": "BENAR. Sertraline merupakan jawaban yang paling tepat."
+      },
+      "nomor": 60
+    }
+  ]
+}

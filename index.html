@@ -72,6 +72,16 @@
           </button>
 
           <!-- Dark Mode Toggle -->
+          <button type="button" id="btn-open-progress" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold px-2.5 sm:px-3 py-2 transition cursor-pointer flex items-center gap-1.5" title="Lihat & Kelola Progres Belajar">
+            <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            <span class="hidden sm:inline">Progres</span>
+          </button>
+
+          <button type="button" id="btn-open-tutorial" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold px-2.5 sm:px-3 py-2 transition cursor-pointer flex items-center gap-1.5" title="Panduan Penggunaan & Tutorial Fitur">
+            <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            <span class="hidden sm:inline">Panduan</span>
+          </button>
+
           <button type="button" id="btn-toggle-theme" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2 transition cursor-pointer" title="Mode Terang / Gelap">
             <svg id="icon-sun" class="hidden w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
             <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
@@ -298,6 +308,10 @@
             <button type="button" id="btn-toggle-flag" class="hidden lg:inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer">
               <span>&#9873;</span> <span id="flag-label">Ragu</span>
             </button>
+            <button type="button" id="btn-exam-learn-gemini" class="hidden rounded-lg border border-indigo-200 dark:border-indigo-700 bg-gradient-to-r from-indigo-500 via-blue-500 to-teal-500 hover:from-indigo-600 hover:via-blue-600 hover:to-teal-600 text-white text-xs font-bold px-2.5 sm:px-3 py-1.5 transition cursor-pointer items-center gap-1.5 shadow-xs" title="Buka Gemini Tutor di samping soal & salin format belajar otomatis">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+              <span>Learn</span>
+            </button>
             <button type="button" id="btn-exam-edit-q" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-teal-50 dark:hover:bg-teal-950/40 text-slate-600 dark:text-slate-300 hover:text-teal-700 dark:hover:text-teal-300 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer flex items-center gap-1" title="Edit teks atau gambar soal ini">
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
               <span class="hidden sm:inline">Edit</span>
@@ -413,7 +427,112 @@
 
         <div id="mobile-exam-nav-grid" class="nav-grid grid grid-cols-6 sm:grid-cols-8 gap-2 overflow-y-auto pb-2"></div>
       </div>
-    </div>
+    <!-- Gemini Learn Sidebar (Slide-over Companion Panel — Mode Belajar, Zero API) -->
+    <aside id="gemini-learn-sidebar" class="hidden fixed inset-y-0 right-0 z-50 w-full sm:w-[420px] max-w-full bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 shadow-2xl flex flex-col">
+      <!-- Sidebar Header -->
+      <div class="flex items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 dark:border-slate-800 bg-gradient-to-r from-indigo-50/90 via-blue-50/70 to-teal-50/80 dark:from-indigo-950/50 dark:via-slate-900 dark:to-teal-950/40">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-500 via-blue-500 to-teal-500 text-white flex items-center justify-center shadow-xs shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+          </div>
+          <div class="min-w-0">
+            <h3 class="text-sm font-extrabold text-slate-900 dark:text-white truncate">Learn with Gemini</h3>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Tanpa API &bull; Pakai akun Gemini Anda</p>
+          </div>
+        </div>
+        <button type="button" id="btn-close-gemini-sidebar" class="rounded-lg p-1.5 text-slate-500 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-slate-800 transition cursor-pointer" title="Tutup panel">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Sidebar Body -->
+      <div class="flex-1 overflow-y-auto p-4 space-y-4">
+        <!-- Quick Status Banner -->
+        <div id="gemini-copy-status" class="rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50/80 dark:bg-emerald-950/40 px-3.5 py-2.5 text-xs text-emerald-800 dark:text-emerald-200 flex items-start gap-2">
+          <span class="font-bold text-emerald-600 dark:text-emerald-400 mt-0.5">&#10003;</span>
+          <div>
+            <div class="font-bold">Prompt pembelajaran otomatis disalin!</div>
+            <p class="text-[11px] text-emerald-700/90 dark:text-emerald-300/90 mt-0.5">Klik tombol <strong>Buka Gemini di Samping</strong> di bawah, lalu tekan <kbd class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 font-mono text-[10px]">Ctrl+V</kbd> dan <kbd class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 font-mono text-[10px]">Enter</kbd>.</p>
+          </div>
+        </div>
+
+        <!-- Extension Setup Banner (Shown automatically when Chrome Extension is NOT installed) -->
+        <div id="gemini-ext-setup-card" class="rounded-2xl border border-amber-200 dark:border-amber-800/80 bg-amber-50/80 dark:bg-amber-950/30 p-3.5 space-y-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="text-xs font-extrabold text-amber-900 dark:text-amber-200">Pasang Ekstensi Mini (Auto-Paste ke Gemini)</div>
+              <p class="text-[11px] text-amber-800/90 dark:text-amber-300/90 mt-0.5 leading-relaxed">
+                Ekstensi belum terdeteksi. Pasang sekali (30 detik, tanpa API) agar tombol <strong>Learn</strong> otomatis membuka Gemini di samping soal &amp; langsung mengirim prompt.
+              </p>
+            </div>
+          </div>
+
+          <a href="data/UKMPPD_Learn_Gemini_Extension.zip" download="UKMPPD_Learn_Gemini_Extension.zip" id="btn-download-gemini-ext" class="w-full rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold px-3 py-2 transition flex items-center justify-center gap-1.5 shadow-2xs">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Unduh File Ekstensi (.zip)</span>
+          </a>
+
+          <ol class="text-[11px] text-amber-900/90 dark:text-amber-200/90 space-y-1 list-decimal list-inside leading-relaxed pt-1 border-t border-amber-200/70 dark:border-amber-800/60">
+            <li>Ekstrak file <code class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 font-mono text-[10px]">UKMPPD_Learn_Gemini_Extension.zip</code>.</li>
+            <li>Buka tab Chrome baru, ketik <code class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 font-mono text-[10px]">chrome://extensions</code> lalu Enter.</li>
+            <li>Aktifkan <strong>Developer mode</strong> (kanan atas).</li>
+            <li>Klik <strong>Load unpacked</strong> &rarr; pilih folder <code class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 font-mono text-[10px]">chrome_extension_gemini</code>.</li>
+            <li>Refresh halaman ini (<kbd class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 border border-amber-300 dark:border-amber-700 font-mono text-[10px]">Ctrl+F5</kbd>) &amp; klik <strong>Learn</strong> lagi!</li>
+          </ol>
+        </div>
+
+        <!-- Learning Style Selector -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Gaya Bimbingan Tutor</label>
+          <div id="gemini-style-pills" class="grid grid-cols-2 gap-1.5">
+            <button type="button" data-style="socratic" class="gemini-style-btn rounded-xl border border-indigo-500 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-200 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer">
+              1. Tutor Bertahap
+              <span class="block text-[10px] font-normal opacity-80">Bedah kata kunci &amp; alur pikir</span>
+            </button>
+            <button type="button" data-style="deep" class="gemini-style-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer">
+              2. Kupas Tuntas
+              <span class="block text-[10px] font-normal opacity-80">Patofisiologi, DDx &amp; eliminasi A-E</span>
+            </button>
+            <button type="button" data-style="bridge" class="gemini-style-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer">
+              3. Jembatan Keledai
+              <span class="block text-[10px] font-normal opacity-80">Mnemonik &amp; pembeda cepat</span>
+            </button>
+            <button type="button" data-style="clinical" class="gemini-style-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer">
+              4. Cek Guideline
+              <span class="block text-[10px] font-normal opacity-80">Tatalaksana lini 1-2 &amp; dosis</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Action Buttons -->
+        <div class="space-y-2">
+          <button type="button" id="btn-gemini-open-side" class="w-full rounded-xl bg-gradient-to-r from-indigo-600 via-blue-600 to-teal-600 hover:from-indigo-700 hover:via-blue-700 hover:to-teal-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 shadow-sm transition cursor-pointer flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+            <span>Buka Gemini di Samping + Salin Prompt</span>
+          </button>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" id="btn-gemini-copy-only" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 transition cursor-pointer">
+              Salin Ulang Prompt
+            </button>
+            <button type="button" id="btn-gemini-open-tab" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 transition cursor-pointer">
+              Buka di Tab Baru &nearr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Prompt Preview / Editable -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="gemini-prompt-preview" class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Format Prompt Soal Ini</label>
+            <span id="gemini-q-ref" class="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400">Soal #1</span>
+          </div>
+          <textarea id="gemini-prompt-preview" rows="11" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-800 dark:text-slate-100 text-xs leading-relaxed p-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 font-sans"></textarea>
+          <p class="text-[11px] text-slate-400 dark:text-slate-500 mt-1.5">
+            Anda bisa menambah pertanyaan khusus di akhir teks sebelum menekan salin/buka Gemini. Saat berpindah soal, prompt di sidebar otomatis diperbarui.
+          </p>
+        </div>
+      </div>
+    </aside>
   </section>
 
   <!-- ==================== VIEW 3: FASE PEMBAHASAN & HASIL ==================== -->
@@ -1108,6 +1227,127 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
           </div>
           <button type="button" id="btn-download-csv-template" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3.5 py-2 cursor-pointer shrink-0">Unduh CSV</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PANDUAN & TUTORIAL LENGKAP ==================== -->
+  <div id="modal-tutorial" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden animate-fade-in">
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-slate-100 dark:border-slate-800 bg-gradient-to-r from-indigo-50/80 via-blue-50/60 to-teal-50/70 dark:from-indigo-950/40 dark:via-slate-900 dark:to-teal-950/30">
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">Panduan &amp; Tutorial UKMPPD CBT App</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Cara penggunaan, ringkasan seluruh fitur, dan step-by-step fitur Learn with Gemini.</p>
+        </div>
+        <button type="button" data-close-modal="modal-tutorial" class="w-8 h-8 rounded-full bg-white/80 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-200 font-bold text-lg flex items-center justify-center cursor-pointer">&times;</button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+        <!-- Section 1: Cara Mulai -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-4 space-y-2">
+          <h4 class="text-sm font-extrabold text-teal-700 dark:text-teal-400">1. Cara Mulai Latihan (Dashboard)</h4>
+          <ul class="list-disc list-inside space-y-1">
+            <li><strong>Filter Sumber &amp; Tipe</strong>: Gunakan kolom pencarian atau pil filter untuk memilih sumber bimbel (Medsense, FDI, Mediko, Ingenio, Sejawat, UKDI Corner, AKTAPRO, <strong>SKDI Tatalaksana</strong>, <strong>SKDI Diagnosis</strong>, dll).</li>
+            <li><strong>Mode Ujian CBT vs Mode Belajar</strong>:
+              <span class="block pl-4 text-xs text-slate-500 dark:text-slate-400">&bull; <em>Ujian CBT</em>: Simulasi ujian asli dengan timer hitung mundur, pembahasan muncul di akhir.</span>
+              <span class="block pl-4 text-xs text-slate-500 dark:text-slate-400">&bull; <em>Mode Belajar</em>: Tanpa tekanan waktu, pembahasan instan muncul setiap menjawab, dan tombol <strong>✦ Learn</strong> (Gemini Tutor) aktif.</span>
+            </li>
+            <li><strong>Acak Soal &amp; Opsi A–E</strong>: Aktifkan untuk melatih pemahaman konsep tanpa menghafal urutan jawaban.</li>
+          </ul>
+        </div>
+
+        <!-- Section 2: Step-by-Step Fitur Learn with Gemini -->
+        <div class="rounded-2xl border border-indigo-200 dark:border-indigo-800/80 bg-indigo-50/60 dark:bg-indigo-950/30 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h4 class="text-sm font-extrabold text-indigo-800 dark:text-indigo-300">2. Step-by-Step Fitur ✦ Learn with Gemini (Tanpa API)</h4>
+            <a href="data/UKMPPD_Learn_Gemini_Extension.zip" download="UKMPPD_Learn_Gemini_Extension.zip" class="rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 transition">Unduh Ekstensi (.zip)</a>
+          </div>
+          <ol class="list-decimal list-inside space-y-1.5">
+            <li><strong>Pasang Ekstensi Mini (cukup sekali, 30 detik)</strong>: Unduh <code class="px-1 py-0.5 rounded bg-white dark:bg-slate-800 font-mono text-[11px]">UKMPPD_Learn_Gemini_Extension.zip</code> lalu ekstrak foldernya.</li>
+            <li>Buka tab baru di Chrome, ketik <code class="px-1 py-0.5 rounded bg-white dark:bg-slate-800 font-mono text-[11px]">chrome://extensions</code>, aktifkan <strong>Developer mode</strong> (kanan atas), klik <strong>Load unpacked</strong>, lalu pilih folder <code class="px-1 py-0.5 rounded bg-white dark:bg-slate-800 font-mono text-[11px]">chrome_extension_gemini</code>.</li>
+            <li>Refresh halaman UKMPPD App (<kbd class="px-1 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-[11px]">Ctrl+F5</kbd>).</li>
+            <li>Masuk ke paket soal menggunakan <strong>Mode Belajar</strong>, lalu klik tombol <strong>✦ Learn</strong> di pojok kanan atas soal.</li>
+            <li>Jendela <strong>Gemini</strong> pribadi Anda akan terbuka di sisi kanan layar (hanya 1 jendela tetap, tidak membuka tab ganda) dan <strong>otomatis menempelkan serta mengirim</strong> format pembelajaran soal tersebut!</li>
+            <li>Di sidebar <em>Learn with Gemini</em>, Anda dapat mengganti <strong>4 gaya tutor</strong>: <em>Tutor Bertahap</em>, <em>Kupas Tuntas (Patofisiologi &amp; DDx)</em>, <em>Jembatan Keledai (Mnemonik)</em>, atau <em>Cek Guideline &amp; Dosis</em>.</li>
+          </ol>
+        </div>
+
+        <!-- Section 3: Fitur-Fitur Utama Lainnya -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-4 space-y-2">
+          <h4 class="text-sm font-extrabold text-teal-700 dark:text-teal-400">3. Seluruh Fitur di Aplikasi Ini</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700">
+              <strong class="text-slate-900 dark:text-white">⊘ Eliminasi Opsi &amp; Pintasan Keyboard</strong>
+              <p class="text-slate-500 dark:text-slate-400 mt-0.5">Klik kanan atau ketuk ikon ⊘ untuk mencoret distraktor. Tekan <code>A–E</code> pilih, <code>F</code> tandai ragu, <code>←/→</code> pindah soal.</p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700">
+              <strong class="text-slate-900 dark:text-white">Nilai Normal Lab &amp; Kalkulator Klinis</strong>
+              <p class="text-slate-500 dark:text-slate-400 mt-0.5">Tersedia langsung di dalam ujian (tombol <em>Lab</em> &amp; <em>Kalk</em>) untuk cek rujukan lab, BMI, eGFR, Parkland, dan dosis anak.</p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700">
+              <strong class="text-slate-900 dark:text-white">Editor Soal, Gambar &amp; Impor/Merge</strong>
+              <p class="text-slate-500 dark:text-slate-400 mt-0.5">Edit teks/kunci soal langsung, tempel gambar (Ctrl+V, kompres otomatis &lt;200KB), impor JSON/Excel/CSV, dan gabung paket.</p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700">
+              <strong class="text-slate-900 dark:text-white">Auto-Save, Review &amp; Latih Soal Salah</strong>
+              <p class="text-slate-500 dark:text-slate-400 mt-0.5">Sesi ujian tersimpan otomatis bila browser tertutup. Di akhir ujian tersedia analisis per bidang, cetak PDF, dan tombol <em>Latih Soal Salah</em>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PROGRES & RIWAYAT BELAJAR ==================== -->
+  <div id="modal-progress" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden animate-fade-in">
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">Progres &amp; Riwayat Belajar</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Pantau paket yang sudah dikerjakan, skor kelulusan, serta hapus progres satuan atau keseluruhan.</p>
+        </div>
+        <button type="button" data-close-modal="modal-progress" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-200 font-bold text-lg flex items-center justify-center cursor-pointer">&times;</button>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-4 flex-1 overflow-y-auto">
+        <!-- Summary Metrics -->
+        <div class="grid grid-cols-3 gap-3">
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 p-3 text-center">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Paket Selesai</div>
+            <div id="prog-completed-count" class="text-xl font-black text-slate-900 dark:text-white tabular-nums mt-0.5">0</div>
+          </div>
+          <div class="rounded-2xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/70 dark:bg-emerald-950/30 p-3 text-center">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Lulus (&ge;66%)</div>
+            <div id="prog-passed-count" class="text-xl font-black text-emerald-700 dark:text-emerald-400 tabular-nums mt-0.5">0</div>
+          </div>
+          <div class="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/30 p-3 text-center">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">Rata-Rata Skor</div>
+            <div id="prog-avg-score" class="text-xl font-black text-blue-700 dark:text-blue-400 tabular-nums mt-0.5">-</div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div>
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1.5">
+            <span>Cakupan Penyelesaian Bank Soal</span>
+            <span id="prog-coverage-pct" class="tabular-nums text-teal-600 dark:text-teal-400">0%</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+            <div id="prog-coverage-bar" class="h-full bg-gradient-to-r from-teal-500 to-blue-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- List of Completed Packs -->
+        <div id="prog-list-container" class="space-y-2"></div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-3.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" id="btn-clear-all-progress" class="rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-700 dark:text-rose-300 text-xs font-bold px-3.5 py-2 transition cursor-pointer">
+          Hapus Semua Progres &amp; Sesi
+        </button>
+        <button type="button" data-close-modal="modal-progress" class="rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2 transition cursor-pointer">
+          Tutup
+        </button>
       </div>
     </div>
   </div>

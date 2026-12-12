@@ -195,29 +195,6 @@
     {
       "nomor": 9,
       "bidang": "Dermatovenerologi",
-      "pertanyaan": "Seorang wanita usia 60 tahun datang ke dokter mengeluhkan muncul plenting- plenting pada area perut kanan sejak 2 hari yang lalu. Lesi kulit terasa seperti terbakar, nyeri, dan gatal. Pasien belum pernah mengalami keluhan yang sama sebelumnya. Pada pemeriksaan fisik didapatkan vesikel bergerombol sesuai dermatom unilateral. Apakah diagnosis yang tepat untuk pasien?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Herpes zoster",
-        "B": "Varisela zoster (Virus penyebab varisela)",
-        "C": "Impetigo bulosa (Infeksi bakteri dengan gambaran bula hipopion",
-        "D": "Herpes simpleks (Vesikel berkelompok, ditemukan di orofacial atau genital)",
-        "E": "Varisella (Demam, nyeri kepala, dan lesu, lesi kulit bentuk vesikel; ditemukan lesi kulit di berbagai stadium) Soal 8"
-      },
-      "kunci_jawaban": "A",
-      "pembahasan_umum": "Keluhan vesikel bergerombol unilateral yang terbatas pada satu dermatom abdomen kanan disertai sensasi terbakar pada wanita usia lanjut mengarah pada diagnosis herpes zoster. Reaktivasi laten Varicella-Zoster Virus di ganglion dorsalis memicu inflamasi saraf dan erupsi kulit dermatomal. Pemberian antivirus sistemik (asiklovir 5x800 mg/hari selama 7 hari) secepatnya bertujuan mempercepat penyembuhan lesi dan menurunkan risiko neuralgia pascaherpes.",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "BENAR. Herpes zoster ditandai munculnya vesikel berkelompok unilateral sepanjang dermatom akibat reaktivasi virus Varicella-Zoster, disertai rasa nyeri terbakar pada lesi.",
-        "B": "SALAH. Varisela zoster adalah nama agen virus penyebabnya, bukan diagnosis klinis erupsi vesikular dermatomal.",
-        "C": "SALAH. Impetigo bulosa merupakan infeksi bakteri dengan bula kendur berisi cairan jernih hingga keruh (hipopion) yang tidak tersusun menurut dermatom unilateral.",
-        "D": "SALAH. Herpes simpleks menimbulkan vesikel bergerombol terutama di daerah mukokutan orofasial atau genital dan tidak mengikuti pola dermatomal abdomen.",
-        "E": "SALAH. Varisela bermanifestasi sebagai vesikel generalisata di berbagai stadium perkembangan (dewdrop on a rose petal) disertai demam, bukan vesikel bergerombol unilateral dermatomal."
-      }
-    },
-    {
-      "nomor": 10,
-      "bidang": "Dermatovenerologi",
       "pertanyaan": "Ny. W usia 50 tahun datang dengan keluhan adanya bercak kecoklatan di dahi dan pipi kanan sejak 1 bulan terakhir. Pasien adalah pengguna kontrasepsi implant. Saat usia lebih muda, pasien mengatakan kulit wajahnya tidak pernah bermasalah. Tanda vital dalam batas normal. Status lokalis berupa plak hiperpigmentasi berbentuk numular hingga plakat multipel. Apa tatalaksana yang sesuai untuk pasien ini?",
       "gambar_soal": null,
       "opsi": {
@@ -239,7 +216,7 @@
       }
     },
     {
-      "nomor": 11,
+      "nomor": 10,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Anak usia 1 tahun dibawa ke Puskesmas dengan keluhan muncul bintik-bintik kecil pada dada dan perut sejak 1 minggu yang lalu. Menurut ibu anak tidak demam maupun rewel, dan anak tidak pernah dipakaikan lotion atau bedak. Pada pemeriksaan tanda tanda vital didapatkan hasil normal, dan pada pemeriksaan dermatologi ditemukan lesi papul vesikel yang berisi cairan jernih, eritema (-). Apakah diagnosis yang sesuai untuk kasus ini?",
       "gambar_soal": null,
@@ -262,7 +239,7 @@
       }
     },
     {
-      "nomor": 12,
+      "nomor": 11,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Seorang wanita usia 47 tahun datang dengan keluhan timbul bercak coklat-kehitaman pada pipi sejak 2 tahun yang lalu. Bercak tidak menghilang ataupun berubah warna, gatal dan nyeri disangkal. Pasien sehari-hari bekerja sebagai nelayan. Dari pemeriksaan dermatologi didapatkan lesi seperti gambar di bawah ini. Apakah diagnosis yang paling mungkin untuk kasus ini?",
       "gambar_soal": null,
@@ -285,7 +262,7 @@
       }
     },
     {
-      "nomor": 13,
+      "nomor": 12,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Nn. M usia 28 tahun datang ke Puskesmas dengan keluhan muncul plenting-plenting di atas bibir. Keluhan diawali dengan rasa nyeri dan mati rasa pada bibir, lalu muncul plenting-plenting yang lama-lama bertambah banyak dan bergerombol. Saat ini pada lesi terasa nyeri dan kadang gatal. Sebelumnya pasien pernah mengalami keluhan serupa. Pada pemeriksaan didapatkan temuan seperti di gambar. Apa pilihan terapi farmakologi yang bisa diberikan?",
       "gambar_soal": "data/images/d_mediko_akbar_agu24_p44_13.webp",
@@ -308,7 +285,7 @@
       }
     },
     {
-      "nomor": 14,
+      "nomor": 13,
       "bidang": "Neurologi",
       "pertanyaan": "Seorang pria usia 35 tahun dibawa ke IGD RS post KLL dengan penurunan kesadaran. Dari pemeriksaan didapatkan snoring (+), GCS E2M5V2, terdapat hematom pada frontoparietal dextra Apa tatalaksana yang tepat pada pasien ini?",
       "gambar_soal": null,
@@ -331,7 +308,7 @@
       }
     },
     {
-      "nomor": 15,
+      "nomor": 14,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang pria berusia 30 tahun mengalami kecelakaan lalu lintas dan terjadi perdarahan aktif. Saat dilakukan pemeriksaan didapatkan kesadaran menurun, tekanan darah 60/palpasi, nadi 123x/menit, napas 32x/menit. Akral teraba dingin, berkeringat, dan pucat. Berdasarkan skenario di atas, termasuk kelas berapakah klasifikasi perkiraan kehilangan darah pada pasien ini?",
       "gambar_soal": null,
@@ -354,7 +331,7 @@
       }
     },
     {
-      "nomor": 16,
+      "nomor": 15,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang pria berusia 55 tahun dengan keadaan tidak sadarkan diri sejak 3 jam yang lalu setelah terlibat kecelakaan lalu lintas. Didapatkan TD 80/50, nadi 90x/menit, RR tidak jelas dan ireguler, suhu 37˚C, dan tipe napas ataxic. Di mana letak lesi pada keadaan pasien ini?",
       "gambar_soal": null,
@@ -377,7 +354,7 @@
       }
     },
     {
-      "nomor": 17,
+      "nomor": 16,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang pria berusia 55 tahun dengan keadaan tidak sadarkan diri sejak 2 jam yang lalu setelah terlibat kecelakaan lalu lintas. Didapatkan TD 90/60, nadi 84x/menit, RR tidak jelas dan ireguler, suhu 37˚C, dan tipe napas ataxic. Di mana letak lesi pada keadaan pasien ini?",
       "gambar_soal": null,
@@ -400,7 +377,7 @@
       }
     },
     {
-      "nomor": 18,
+      "nomor": 17,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang pria berusia 38 tahun dibawa ke UGD setelah mengalami kecelakaan saat mengendarai mobil. Pasien pingsan selama 15 menit. Tanda vital TD 140/100 mmHg, Nadi 92x/menit, RR 20x/menit. Dari pemeriksaan CT-scan kepala didapatkan gambaran salt and pepper appearance. Diagnosa yang mungkin pada pasien ini adalah?",
       "gambar_soal": null,
@@ -423,7 +400,7 @@
       }
     },
     {
-      "nomor": 19,
+      "nomor": 18,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Anak laki-laki usia 3 tahun diantar ibunya ke RS karena kesulitan saat kencing dan nyeri. Alat kelamin pasien tampak bengkak. Dari pemeriksaan fisik didapatkan pembengkakan alat kelamin, preputium tidak dapat kembali ke depan. Ibu pasien mengatakan 6 bulan lalu dokter menyarankan agar dilakukan tindakan operasi. Komplikasi apa yang bisa terjadi pada pasien tersebut?",
       "gambar_soal": null,
@@ -446,7 +423,7 @@
       }
     },
     {
-      "nomor": 20,
+      "nomor": 19,
       "bidang": "Pulmonologi & Respirasi",
       "pertanyaan": "Tn. Bayu, 50 tahun, dilarikan ke IGD RS dengan keluhan sesak napas paska kecelakaan lalu lintas 30 menit yang lalu. Pasien mengalami kecelakaan dan terjatuh dengan posisi dada membentur trotoar. Pada pemeriksaan didapatkan TD 90/60 mmHg, HR 120x/menit, RR 36x/menit, suhu afebris. Pada pemeriksaan fisik didapatkan TVJ meningkat, terdapat jejas pada hemithoraks dekstra, perkusi hipersonor, auskultasi suara napas menghilang. Dari hasil pemeriksaan foto thorax didapatkan gambaran hiperlusen avaskular,deviasi trakea kontralateral. Apakah diagnosa yang tepat pada pasien ini?",
       "gambar_soal": null,
@@ -469,7 +446,7 @@
       }
     },
     {
-      "nomor": 21,
+      "nomor": 20,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Tn. Wowo usia 63 tahun datang ke IGD RS dengan keluhan BAK berdarah. Keluhan dirasakan sejak 1 bulan yang lalu, dan tidak disertai rasa nyeri. Keadaan umum pasien tampak lemas dan pucat. Tanda vital TD 130/80 mmHg, Nadi 80x/menit, RR 18x/menit, dan suhu afebris. Dokter melakukan Rectal Toucher dengan hasil didapatkan prostat membesar, teraba keras, berbenjol-benjol, dan nyeri tekan (-). Pemeriksaan PSA 10. Dimana lokasi tersering penyakit tersebut?",
       "gambar_soal": null,
@@ -492,7 +469,7 @@
       }
     },
     {
-      "nomor": 22,
+      "nomor": 21,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Anak laki-laki usia 8 tahun diantar ibunya ke RS karena karena nyeri ketika BAK. Keluhan disertai ujung penis agak menggembung saat BAK. Pada pemeriksaan fisik didapatkan keadaan umum: compos mentis, nadi 100x/menit, RR 22x/menit, suhu 37,4˚C. Pada hasil pemeriksaan inspeksi tampak OUE hiperemis dan terdapat smegma, preputium tidak dapat ditarik. Apa tatalaksana yang tepat pada kasus di atas?",
       "gambar_soal": null,
@@ -515,7 +492,7 @@
       }
     },
     {
-      "nomor": 23,
+      "nomor": 22,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Seorang bayi laki-laki berusia 3 hari rewel dan dikeluhkan belum BAB sejak lahir. Keluhan disertai muntah kehijauan dan perut membesar. Pada pemeriksaan fisik didapatkan bayi rewel, distensi abdomen (+), pada pemeriksaan RT didapatkan lubang ani (+), BAB menyemprot. Apakah gold standard pemeriksaan pada pasien tersebut?",
       "gambar_soal": null,
@@ -538,7 +515,7 @@
       }
     },
     {
-      "nomor": 24,
+      "nomor": 23,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Bayi usia 5 hari datang dibawa ibunya karena tampak lemas. Menurut orang tua, pasien tidak mau menyusu. Orang tua pasien juga mengatakan bahwa pasien sempat muntah kehijauan. Pada pemeriksaan fisik didapatkan distensi abdomen. Pada pemeriksaan foto polos didapatkan gambaran double bubble. Diagnosis yang tepat adalah?",
       "gambar_soal": null,
@@ -561,7 +538,7 @@
       }
     },
     {
-      "nomor": 25,
+      "nomor": 24,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Tn. Ali usia 40 tahun dibawa ke UGD setelah mengalami kecelakaan lalu lintas. Pasien mengeluh adanya nyeri dan sesak napas. Pada pemeriksaan fisik TD 90/60 mmHg, HR 130x/menit, RR 40x/menit. Pada dada kanan didapatkan gerak napas paradoksal dan bunyi napas melemah. Pada foto thorax menunjukkan gambaran radiolusen paru kanan dan fraktur iga 3-6 kanan. Apa tatalaksana definitif untuk pasien ini?",
       "gambar_soal": null,
@@ -584,7 +561,7 @@
       }
     },
     {
-      "nomor": 26,
+      "nomor": 25,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Seorang bayi usia 8 bulan dibawa ke IGD dengan keluhan BAB cair bercampur lendir dan darah seperti selai strawberry. Pada pemeriksaan fisik teraba massa di kuadran kiri dan tengah abdomen. Pada pemeriksaan rectal toucher ditemukan portio like sign. Pemeriksaan penunjang awal yang dapat dilakukan pada pasien adalah?",
       "gambar_soal": null,
@@ -607,7 +584,7 @@
       }
     },
     {
-      "nomor": 27,
+      "nomor": 26,
       "bidang": "THT-KL",
       "pertanyaan": "Seorang anak perempuan usia 6 tahun dibawa oleh orang tuanya ke puskesmas dikeluhkan sering mengorok saat tidur. Orang tuanya juga mengatakan pertumbuhan anaknya tampak lebih lambat dibandingkan anak tetangga seusianya. Sejak usia 3 tahun pasien sering mengalami bersin-bersn, hidung tersumbat dan lemas tetapi hilang timbul. Pemeriksaan fisik didapatkan tonsil T1/T1, faring dan laring dalam batas normal, tampak hidung kecil dan arkus faring tinggi. Pada pemeriksaan digital didapatkan adenoid membesar. Diagnosis yang paling mungkin pada pasien tersebut adalah ?",
       "gambar_soal": null,
@@ -630,7 +607,7 @@
       }
     },
     {
-      "nomor": 28,
+      "nomor": 27,
       "bidang": "THT-KL",
       "pertanyaan": "Seorang anak laki-laki usia 8 tahun datang diantar oleh orang tuanya dengan keluhan penurunan pendengaran telinga kiri. Pasien juga merasa telinga kirinya penuh. Pasien merupakan atlet renang yang berlatih setiap hari. Pada pemeriksaan fisik tidak didapatkan nyeri tarik tragus dan tidak ada sekret. Dari otoskopi didapatkan massa bergumpal warna coklat pada liang telinga kiri, membrane timpani sulit dievalusia. Dari pemeriksaan garpu tala didapatkan kesan tuli konduksi. Tatalaksana yang tepat untuk kasus tersebut adalah ?",
       "gambar_soal": null,
@@ -653,7 +630,7 @@
       }
     },
     {
-      "nomor": 29,
+      "nomor": 28,
       "bidang": "THT-KL",
       "pertanyaan": "Perempuan usia 35 tahun datang ke poliklinik dengan keluhan hidung tersumbat sejak 2 bulan yang lalu. Keluhan disertai keluarnya sekret yang bening hingga purulent dari hidung. Terkadang pasien juga merasa pusing. Pasien sering bernapas melalui mulut untuk meringankan keluhan. Pasien dan Ibunya memiliki riwayat alergi seafood. Tanda vital dalam batas normal. Pada pemeriksaan rinoskopi anterior terlihat masa bertangkai berasal dari meatus media yang berwarna pucat memenuhi seluruh rongga hidung kanan dan mudah digerakkan. Stadium penyakit yang dialami pasien adalah ?",
       "gambar_soal": null,
@@ -676,7 +653,7 @@
       }
     },
     {
-      "nomor": 30,
+      "nomor": 29,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien anak perempuan usia 10 tahun dibawa orang tuanya ke IGD dengan keluhan nyeri telinga kanan yang menjalar ke leher sejak 2 minggu, disertai dengan keluhan demam, telinga berdenging dan keluarnya cairan dari telinga kanan. Pasien juga dikeluhkan sering tidak mendengar saat diajak bicara. Enam bulan yang lalu pasien memiliki riwayat nyeri dan keluar cairan dari telinga kanan. Pemeriksaan suhu didapatkan 39oC. Otoskopi telinga kiri normal sedangkan pada telinga kanan didapatkan sekret mukopurulen, membrane timpani perforasi total. Terdapat pembengkakan pada belakang telinga yang menjalar hingga ke leher, fluktuasi (+). Diagnosis yang tepat adalah ?",
       "gambar_soal": null,
@@ -699,7 +676,7 @@
       }
     },
     {
-      "nomor": 31,
+      "nomor": 30,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien perempuan usia 28 tahun datang ke poliklinik RS dengan keluhan keluar cairan hijau berbau dari hidung sejak 6 hari yang lalu. Keluhan disertai dengan rasa nyeri pada pipi kiri saat ditekan dan hidung tersumbat. Pada pemeriksaan fisik didapatkan nyeri ketok pada pipi kiri. Dari rinoskopi ditemukan konka edema, pus purulent, post nasal drip (+). Hasil transluminasi didapatkan redup di pipi kiri. Pemeriksaan gold standard untuk menegakkan diagnosis pasien adalah ?",
       "gambar_soal": null,
@@ -722,7 +699,7 @@
       }
     },
     {
-      "nomor": 32,
+      "nomor": 31,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien laki-laki usia 28 tahun datang ke puskesmas dengan keluhan gatal pada telinga kiri sejak 10 hari yang lalu. Pasien sudah menggunakan obat tetes telinga yang dibelinya sendiri namun keluhan tidak membaik. Saat ini keluhan disertai penurunan pendengaran, telinga kiri yang terasa penuh dan kadang berdenging. Dari otoskopi telinga kiri didapatkan liang telinga hiperemis dipenuhi debris putih kehitaman sampa ke membran timpani. Tatalaksana yang paling sesuai untuk mengatasi kondisi pasien adalah ?",
       "gambar_soal": null,
@@ -745,7 +722,7 @@
       }
     },
     {
-      "nomor": 33,
+      "nomor": 32,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien anak perempuan usia 8 tahun datang ke dokter diantar orang tuanya dengan keluhan nyeri pada telinga kiri sejak 5 minggu yang lalu. Keluhan disertai demam dan penurunan nafsu makan. Anak sebelumnya mengalami batuk dan pilek satu minggu yang lalu namun sudah membaik. Tanda vital suhu 38,7oC. Pada pemeriksaan fisik tidak ditemukan nyeri tekan tragus, daun telinga tidak hiperemis. Pada otoskopi telinga kiri didadapatkan membran timpani intak, hiperemis, dan menonjol. Terapi yang tepat untuk pasien adalah ?",
       "gambar_soal": null,
@@ -768,7 +745,7 @@
       }
     },
     {
-      "nomor": 34,
+      "nomor": 33,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien laki-laki usia 24 tahun datang ke puskesmas dengan keluhan penurunan kemampuan menghidu sejak 4 bulan lalu. Keluhan disertai keluarnya sekret berwarna hijau dan sakit kepala. Orang disekitar pasien mengeluhkan bahwa napas pasien berbau. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan rongga hidung lapang, atrofi konka inferior dan media, sekret purulent, dan krusta kehijauan. Tatalaksana yang tepat untuk pasien adalah ?",
       "gambar_soal": null,
@@ -791,7 +768,7 @@
       }
     },
     {
-      "nomor": 35,
+      "nomor": 34,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien perempuan usia 52 tahun datang dengan keluhan keluar darah dari kedua lubang hidung. Pasien memiliki riwayat hipertensi sejak 5 tahun yang lalu. Hasil pemeriksaan tanda-tanda vital didapatkan TD 180/90 mmHg, nadi 92x/menit, suhu 36,5oC, RR 22x/menit. Pada pemeriksaan rhinoskopi anterior ditemukan adanya post nasal bleeding dari kedua hidung. Arteri yang mengalami cedera adalah?",
       "gambar_soal": null,
@@ -814,7 +791,7 @@
       }
     },
     {
-      "nomor": 36,
+      "nomor": 35,
       "bidang": "Neurologi",
       "pertanyaan": "Pasien laki-laki usia 35 tahun datang ke UGD RS dengan keluhan sesak napas sejak tadi malam. Keluhan diawali dengan nyeri tenggorok dan leher, namun pasien tidak berobat, kemudian menjadi bengkak pada dasar mulut. Pasien memiliki riwayat sakit gigi sejak 1 tahun yang lalu, hilang timbul dan tidak diobati ke dokter. Tanda vital didapatkan TD 140/90 mmHg, RR 34x/menit, suhu 39oC, nadi 88x/menit. Pada inspeksi dan palpasi ditemukan pembengkakan ekstraoral pada rahang bawah bilateral simetris, teraba keras dan lidah tampak terangkat. Terdapat trismus 2 jari. Komplikasi yang mungkin terjadi apabila pasien tidak segera ditangani adalah ?",
       "gambar_soal": null,
@@ -837,7 +814,7 @@
       }
     },
     {
-      "nomor": 37,
+      "nomor": 36,
       "bidang": "THT-KL",
       "pertanyaan": "Pasien anak laki-laki usia 7 tahun datang ke puskesmas diantar oleh orang tuanya dengan keluhan telinga kanan terasa nyeri dan gatal yang hilang timbul sejak tadi malam. Keluhan tersebut muncul setelah pasien tertidur di lantai di rumah saudaranya. Pasien juga merasa ada yang bergerak-gerak di dalam telinga kanannya. Pada pemeriksaan telinga kanan tampak serangga yang masih bergerak. Komplikasi yang paling mungkin terjadi bila tidak segera ditangani adalah ?",
       "gambar_soal": null,
@@ -860,7 +837,7 @@
       }
     },
     {
-      "nomor": 38,
+      "nomor": 37,
       "bidang": "Oftalmologi (Mata)",
       "pertanyaan": "Seorang anak perempuan berusia 15 tahun dibawa ibunya ke puskesmas karena mata sering berkedip kedip sendiri. Gerakan berulang, cepat, dan dialami sudah lama sejak kecil. Karena hal ini pasien jadi sering diejek teman-temannya. Pasien merasa sedih dan malu, serta jadi akhirnya tidak mau sekolah serta aktivitas keluar rumah. Apakah tatalaksana yang sesuai diberikan pada pasien kasus diatas?",
       "gambar_soal": null,
@@ -883,7 +860,7 @@
       }
     },
     {
-      "nomor": 39,
+      "nomor": 38,
       "bidang": "Umum",
       "pertanyaan": "Pada sebuah pesta dimana berbagai obat-obatan illegal digunakan, seorang perempuan berusia 24 tahun yang sebelumnya sehat, tiba-tiba tidak sadarkan diri. Pasien langsung dibawa ke IGD RS oleh temannya, tindakan resusitasi dilakukan. Pada waktu masuk, tanda vital menunjukkan suhu 40C, frekuensi napas 36 x/menit, denyut jantung 110x/menit, dan tekanan darah 175/90 mmHg. Pupil dilatasi. Apakah obat yang paling mungkin sebagai penyebab pasien ini?",
       "gambar_soal": null,
@@ -906,7 +883,7 @@
       }
     },
     {
-      "nomor": 40,
+      "nomor": 39,
       "bidang": "Umum",
       "pertanyaan": "Seorang laki laki berusia 26 tahun datang bersama dengan istrinya ke klinik dokter untuk berkonsultasi mengenai masalah seksualnya. Pasien mengatakan bahwa dirinya sulit mencapai gairah seksual Ketika berhubungan berdua dengan istrinya. Namun, dirinya mengaku bahwa gairah seksualnya akan sangat meningkat apabila saat berhubungan badan dengan istrinya, ia juga melihat istrinya disetubuhi oleh lelaki lain. Apakah diagnosis yang tepat pada pasien ini?",
       "gambar_soal": null,
@@ -929,7 +906,7 @@
       }
     },
     {
-      "nomor": 41,
+      "nomor": 40,
       "bidang": "Forensik, Medikolegal & IKM",
       "pertanyaan": "Seorang pasien perempuan berusia 22 tahun datang ke puskesmas dengan keluhan sering mengecek pintu rumah walaupun sudah terkunci. Pasien mengaku bahwa keluhan tarsebut sudah dirasakan beberapa tahun yang lalu dan semakin lama semakin dirasakan mengganggu. Pasien juga sering pulang kerumah untuk mengecek kompor apakah sudah mati saat jam kantor, pasien sadar bahwa kebiasaan tersebut mengganggu karena melakukan kegiatan ini berulangulang. Apakah diagnosis yang tepat untuk kasus diatas?",
       "gambar_soal": null,
@@ -952,7 +929,7 @@
       }
     },
     {
-      "nomor": 42,
+      "nomor": 41,
       "bidang": "Psikiatri",
       "pertanyaan": "Seorang perempuan berusia 23 tahun datang berobat ke klinik dokter dengan keluhan sering berdebar-debar dan takut mati secara tiba-tiba. Keluhan terkadang disertai dengan nyeri dada dan sesak sampai tercekik. Gejala hilang dan timbul secara mendadak seringkali selama beberapa menit. Keluhan muncul setiap kali pasien keluar rumah sendirian sehingga pasien tidak mau berpergian sendiri keluar rumah. Apakah diagnosis yang tepat pada pasien ini?",
       "gambar_soal": null,
@@ -975,7 +952,7 @@
       }
     },
     {
-      "nomor": 43,
+      "nomor": 42,
       "bidang": "Umum",
       "pertanyaan": "Seorang perempuan berusia 25 tahun merupakan seorang atlet basket terbaik datang ke klinik dokter untuk melakukan konseling. Ketika ditanya mengenai riwayat masa kecilnya ternyata diketahui bahwa saat kecil pasien sering ditegur oleh orang tua dan gurunya karena sering melempar barang ke orang lain, bahkan sampai menyebabkan temannya terluka. Namun pada saat dewasa hal tersebut justru membuatnya semakin termotivasi untuk menggunakan keahliannya melempar tersebut. Apakah mekanisme pertahanan terjadap stress yang dilakukan oleh pasien?",
       "gambar_soal": null,
@@ -998,7 +975,7 @@
       }
     },
     {
-      "nomor": 44,
+      "nomor": 43,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Seorang anak perempuan berusia 9 tahun dibawa ibunya berobat ke klinik dokter karena mengeluh sakit perut dan muntah-muntah sejak 1 hari lalu. Ibu pasien mengaku bahwa sejak 2 tahun lalu, pasien sering makan rambut, kertas, tanah liat, batu bata dan serpihan sekrup. Pasien sangat senang mengonsumsi benda tersebut. Ibu pasien mangatakan bahwa tidak ada riwayat stressor psikis sebelumnya pada pasien. Apakah kemungkinan etiologi gangguan yang terjadi pada pasien?",
       "gambar_soal": null,
@@ -1021,7 +998,7 @@
       }
     },
     {
-      "nomor": 45,
+      "nomor": 44,
       "bidang": "Neurologi",
       "pertanyaan": "Seorang laki-laki berusia 21 tahun diantar oleh ibunya ke IGD RS karena mengalami kejang beberapa menit yang lalu. Sebelum kejang, ibu pasien mengatakan bahwa pasien sangat sensitif dan sering marah-marah. Ibu pasien tahu bahwa sebelumnya pasien mengkonsumsi kokain yang diberikan temannya untuk menghibur karena ia putus cinta ditinggal pacarnya. Apa tatalaksana yang paling tepat untuk kondisi pasien saat ini?",
       "gambar_soal": null,
@@ -1044,7 +1021,7 @@
       }
     },
     {
-      "nomor": 46,
+      "nomor": 45,
       "bidang": "Psikiatri",
       "pertanyaan": "Seorang laki-laki berusia 35 tahun dibawa keluarganya ke puskesmas dengan keluhan dada kadang berdebar sejak 6 bulan lalu. Keluhan disertai dengan pusing, kedua telapak tangan berkeringat, dan cemas. Keluhan hampir dirasakan setiap hari sehingga mengganggu pekerjaan dan aktivitas setiap hari. Pasien mengatakan bahwa dirinya takut terkena musibah di masa depan. Riwayat konsumsi zat tertentu disangkal. Pemeriksaan fisik dan penunjang dalam batas normal. Apakah diagnosis yang tepat pada pasien ini?",
       "gambar_soal": null,
@@ -1067,7 +1044,7 @@
       }
     },
     {
-      "nomor": 47,
+      "nomor": 46,
       "bidang": "Psikiatri",
       "pertanyaan": "Seorang laki-laki berusia 31 tahun datang ke klinik dokter dengan keluhan nyeri dada dan otot sering kaku. Keluhan ini sering muncul sejak 3 bulan terakhir dan memberat setiap pasien teringat pekerjaan kantor. 4 bulan yang lalu pasien dipindah tugaskan dari kantor tempat sebelumnya ia bekerja. Pasien merasa cukup tertekan dengan tuntutan kerja yang besar di tempat barunya. Apakah diagnosis yang tepat pada pasien?",
       "gambar_soal": null,
@@ -1090,7 +1067,7 @@
       }
     },
     {
-      "nomor": 48,
+      "nomor": 47,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang wanita berusia 53 tahun datang ke puskesmas dengan keluhan gangguan tidur dalam beberapa minggu yang lalu karena setiap mendengar suara keras, pasien selalu terbayang kecelakaan yang dialaminya 2 minggu yang lalu. Pada kecelakaan itu anak dan istrinya meninggal di tempat. Hal tersebut membuat pasien sering merasa sedih dan tidak berminat melakukan hal-hal yang dulunya menyenangkan baginya. Apakah tatalaksana yang tepat diberikan pada pasien?",
       "gambar_soal": null,
@@ -1113,7 +1090,7 @@
       }
     },
     {
-      "nomor": 49,
+      "nomor": 48,
       "bidang": "Psikiatri",
       "pertanyaan": "Seorang laki-laki berusia 18 tahun datang ke dokter diantar orang tuanya dengan keluhan sering sedih tanpa alasan jelas. Ketika ditanya pasien juga tidak tahu mengapa selalu merasakan rasa sedih yang berkepanjangan. Pasien mengaku bahwa dirinya susah Bahagia. Keluhan ini sudah berlangsung selama 2 tahun, namun pasien masih bisa menjalankan aktivitasnya sebagai seorang mahasiswa. Apakah kemungkinana diagnosis pada pasien?",
       "gambar_soal": null,
@@ -1136,7 +1113,7 @@
       }
     },
     {
-      "nomor": 50,
+      "nomor": 49,
       "bidang": "Obstetri & Ginekologi",
       "pertanyaan": "Ny. Y 27 tahun G2P1A0 hamil 15 minggu datang ke puskesmas untuk memeriksa kehamilannya. Pasien belum pernah melakukan USG. Pada pemeriksaan leopold didapatkan TFU lebih besar dibandingkan usia kehamilannya, teraba dua ballottement, dan terdengar 2 DJJ yang jelas. Apa yang bukan menjadi komplikasi ibu pada kasus tersebut …",
       "gambar_soal": null,
@@ -1159,7 +1136,7 @@
       }
     },
     {
-      "nomor": 51,
+      "nomor": 50,
       "bidang": "Obstetri & Ginekologi",
       "pertanyaan": "Ny. S 27 tahun G2P1A0 hamil 36 minggu, pasien mengaku hamil kembar. Ia datang ke poliklnik untuk memeriksa kehamilannya. Pasien belum merakan mulas-mulas dan menyangkal keluarnya air-air dan lender bercampur darah. Pemeriksaan TTV ibu dbn. Bagian terbawah janin pertama teraba bulat, keras, melenting. Sedangkan janin kedua teraba bulat, lunak, kurang melenting. TBJ janin pertama lebih besar dibandingkan anak kedua. DJJ 145x/m dan 149x/m. Pasien bertanya apakah memungknkan jika ia melahirkan pervaginam. Edukasi yang tepat adalah …",
       "gambar_soal": null,
@@ -1182,7 +1159,7 @@
       }
     },
     {
-      "nomor": 52,
+      "nomor": 51,
       "bidang": "Obstetri & Ginekologi",
       "pertanyaan": "Ny. Y, 30 tahun, G3P2A0 hamil 36 minggu datang ke IGD dengan keluhan perut mulas. Pada pemeriksaan fisik TTV dalam batas normal. Leopold 1 teraba bulat, keras, melenting. Leopold 2 teraba tahanan memanjang di sisi kiri ibu dengan bagian kecil jani di sisi kanan ibu. Leopold 3 teraba bulat, lunak, kurang melenting. Pemeriksaan dalam didapatkan ketuban (+), teraba tali pusat berdenyut. Diagnosis sesuai kasus tersebut adalah …",
       "gambar_soal": null,
@@ -1205,7 +1182,7 @@
       }
     },
     {
-      "nomor": 53,
+      "nomor": 52,
       "bidang": "Neurologi",
       "pertanyaan": "Seorang dokter merasa nyeri kepala hebat. Dokter tersebut menduga keluhan migrainnya sedang kambuh. Dokter tersebut meminum obat dan tetap pergi ke tempat praktek untuk menemui pasien yang telah membuat janji di hari-hari sebelumnya. Saat praktek, dokter hendak menyuntik pasien. Namun karena sakit kepala, dokter tidak dapat berkonsentrasi dengan baik dan hampir salah menyuktikkan obat ke pasien. Dokter menyadari obat yang hendak disuntikkan salah sehingga tidak jadi menyuntik dan segera mengganti dengan obat yang benar. Apa insiden keselamatan pasien pada kasus tersebut?",
       "gambar_soal": null,
@@ -1228,7 +1205,7 @@
       }
     },
     {
-      "nomor": 54,
+      "nomor": 53,
       "bidang": "Pulmonologi & Respirasi",
       "pertanyaan": "Sekelompok dokter paru dan rehabilitasi medik menyusun program rehabilitasi untuk pasien-pasien PPOK. Kegiatan tersebut terdiri dari program fisioterapi dan modifikasi gaya hidup yang ditujukan untuk pasien PPOK agar dapat memaksimalkan fungsi parunya. Apa tingkat pencegahan yang dilakukan dokter pada kasus di atas?",
       "gambar_soal": null,
@@ -1251,7 +1228,7 @@
       }
     },
     {
-      "nomor": 55,
+      "nomor": 54,
       "bidang": "Umum",
       "pertanyaan": "Seorang pasien laki-laki berusia 70 tahun, menjalani tindakan operasi pengangkatan tumor pada kulit di sebuah rumah sakit tipe D. Setelah dilakukan operasi, dokter meminta agar tumor dapat dilakukan pemeriksaan histopatologi. Di rumah sakit tersebut tidak terdapat fasilitas pemeriksaan histopatologi, sehingga spesimen tumor harus dikirimkan ke rumah sakit tipe B untuk diperiksa. Termasuk dalam rujukan apakah kasus tersebut?",
       "gambar_soal": null,
@@ -1274,7 +1251,7 @@
       }
     },
     {
-      "nomor": 56,
+      "nomor": 55,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Sebuah Posyandu di sebuah desa memiliki 4 orang kader. Kegiatan posyandu dilakukan dilakukan setiap 3 bulan sekali. Saat ini kegiatan posyandu terbatas pada penimbangan saja. Desa belum dapat mendukung segi pendanaan posyandu karena dana masih dialihkan untuk kepentingan desa yang lain. Apa tipe posyandu tersebut?",
       "gambar_soal": null,
@@ -1297,7 +1274,7 @@
       }
     },
     {
-      "nomor": 57,
+      "nomor": 56,
       "bidang": "Gastroenterohepatologi",
       "pertanyaan": "Seorang dokter melakukan penelitian mengenai efek obat antivirus baru untuk penanganan hepatitis C. Dokter menginginkan jumlah sampel sebesar 50, dengan 25 akan diberikan antivirus baru dan 25 akan diberikan antivirus lama. Dokter kemudian mengambil sampel dari pasien hepatitis yang datang ke poli hingga jumlah sampel pada masing-masing kelompok terpenuhi. Apa teknik sampling yang dilakukan oleh dokter tersebut?",
       "gambar_soal": null,
@@ -1320,7 +1297,7 @@
       }
     },
     {
-      "nomor": 58,
+      "nomor": 57,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Seorang perempuan berusia 30 tahun baru saja terdampak PHK dari tempatnya bekerja. Setelah mencari pekerjaan yang baru selama 7 bulan, ia tidak kunjung mendapatkan pekerjaan baru. Ia merupakan anggota JKN. Karena kondisi finansialnya, ia tidak mampu membayar iuran BPJS. Berapa iuran yang wajib dibayarkan perempuan tersebut pada kasus diatas?",
       "gambar_soal": null,
@@ -1343,7 +1320,7 @@
       }
     },
     {
-      "nomor": 59,
+      "nomor": 58,
       "bidang": "Dermatovenerologi",
       "pertanyaan": "Seorang dokter melakukan penelitian mengenai uji toksisitas obat anti tuberkulosis regimen terbaru. Dokter membagi sampel menjadi 3 kelompok berdasarkan dosis obat yaitu dosis rendah, sedang, dan tinggi. Setelah pemberian obat selama 1 bulan, dokter melakukan pemeriksaan fungsi ginjal pasien dengan mengukur kadar ureum dengan satuan mg/dL. Uji normalitas memiliki nilai p = 0.7. Apa jenis uji hipotesis yang tepat dilakukan oleh dokter?",
       "gambar_soal": null,
@@ -1366,7 +1343,7 @@
       }
     },
     {
-      "nomor": 60,
+      "nomor": 59,
       "bidang": "Kardiologi & Vaskular",
       "pertanyaan": "Seorang laki - Laki usia 24 tahun mengeluh sering merasa sesak nafas saat beraktifitas. Pasien juga mengeluh bila tidur harus dengan 3 tumpuk bantal. Pada pemeriksaan fisik didapatkan murmur pansistolik pada sela iga 3/4 linea parasternal sinistra. Diagnosis yang tepat adalah….",
       "gambar_soal": null,
@@ -1389,7 +1366,7 @@
       }
     },
     {
-      "nomor": 61,
+      "nomor": 60,
       "bidang": "Ilmu Bedah & Ortopedi",
       "pertanyaan": "Seorang pria 25 tahun datang dengan keluhan nyeri pada lengan kanan setelah jatuh saat mencuci mobil dengan posisi tangan menahan badan. Pasien mengeluhkan nyeri dan sulit menggerakkan tangannya. Pasien sudah berobat ke ahli urut dan disarankan ke IGD untuk melakukan foto rontgen. Pada foto rontgen didapatkan hasil sebagai berikut. Apa diagnosis dan penanganan awal yang tepat?",
       "gambar_soal": "data/images/d_mediko_akbar_agu24_p131_61.webp",
@@ -1412,7 +1389,7 @@
       }
     },
     {
-      "nomor": 62,
+      "nomor": 61,
       "bidang": "Umum",
       "pertanyaan": "Ny. K, 36 tahun, dibawa adiknya ke IGD karena tidak bisa BAK sejak 12 jam yang lalu. Keluhan seperti ini baru dialami pertama kali. Sebelumnya pasien sempat arisan di restoran bersama teman-temannya dan sempat makan semur jengkol. Teman pasien yang memakan hidangan yang sama juga memiliki keluhan serupa. Mekanisme yang mendasari keluhan di atas adalah...",
       "gambar_soal": null,
@@ -1435,7 +1412,7 @@
       }
     },
     {
-      "nomor": 63,
+      "nomor": 62,
       "bidang": "Oftalmologi (Mata)",
       "pertanyaan": "Seorang laki-laki berusia 52tahundatanguntukkontrolpenyakithipertensidan diabetes yangsudah dialamisejak10 tahunlalu.Pasiensering lupa mengkonsumsi obat dan tidak rutin control. Saat ini pasien mengeluhsangatlemasdantidak dapat beraktifitassejak1minggulalu.Padapemeriksaan tanda vital didapatkanTD 150/90, HR80x/m,RR20x/m. Pada pemeriksaan fisik tampakkonjungtiva anemis+/+.Dokter melakukan pemeriksaanlaboratorium dan didapatkan hasilHb7.2 g/dl,MCV85,eGFR 25. Kemungkinan hasil pemeriksaan serum iron, transferrin, saturasi transferrin, dan ferritin adalah?",
       "gambar_soal": null,
@@ -1458,7 +1435,7 @@
       }
     },
     {
-      "nomor": 64,
+      "nomor": 63,
       "bidang": "Kesehatan Anak (Pediatri)",
       "pertanyaan": "Seorang anak laki-laki usia 7 tahun dibawa ibunya ke dokter karena BAB berdarah sejak 4x hari ini. Anak berkata nyeri perut bila hendak BAB namun setelah BAB membaik. Tidak ada tanda-tanda dehidrasi. Ibu khawatir karena nafsu makan anak menurun dan anak sering bermain-main di lumpur. Pada pemeriksaan tinja ditemukan mikroorganisme berbentuk tempayan. Komplikasi yang dapat terjadi pada pasien adalah…",
       "gambar_soal": null,
@@ -1481,7 +1458,7 @@
       }
     },
     {
-      "nomor": 65,
+      "nomor": 64,
       "bidang": "Umum",
       "pertanyaan": "Seorang wanita usia 32 tahun datang ke klinik Pratama dengan keluhan terdapat benjolan yang nyeri pada leher kirinya, benjolan dirasakan sejak 2 minggu yang lalu, tidak terdapat riwayat keluhan demam, penurunan nafsu makan dan penurunan berat badan. Dari pemeriksaan fisik didapatkan benjolan ukuran 2x3x3 cm di regio colli sinistra, nyeri tekan (+), teraba lunak, mobile dapat digerakkan, hiperemis (+). Tatalaksana yang tepat untuk pasien ini adalah…",
       "gambar_soal": null,
@@ -1504,7 +1481,7 @@
       }
     },
     {
-      "nomor": 66,
+      "nomor": 65,
       "bidang": "Umum",
       "pertanyaan": "Seorang perempuan usia 44 tahun datang ke dokter dengan keluhan telapak tangan kanannya bengkak. Keluhan disertai benjolan dan keropeng warna kehitaman. Dari anamnesis didapatkan bahwa pasien telah bekerja di peternakan kambing selama 10 tahun. Pada pemeriksaan mikroskopis dijumpai bakteri berbentuk batang, gram positif, spora (+), aerob. Apakah penyebab dari kasus ini yang paling mungkin?",
       "gambar_soal": null,
@@ -1527,7 +1504,7 @@
       }
     },
     {
-      "nomor": 67,
+      "nomor": 66,
       "bidang": "Oftalmologi (Mata)",
       "pertanyaan": "Tn. Paijo usia 46 tahun datang ke klinik Pratama dengan keluhan BAB cair. Keluhan dirasakan sudah sejak 3 hari yang lalu. Keluhan disertai dengan perut terasa keram dan mual. Dari anamnesis didapatkan riwayat pasien sering mengkonsumsi daging sapi setengah matang. Dari pemeriksaan feses didapatkan gambaran sebagai berikut: Diagnosis yang tepat pada pasien adalah..",
       "gambar_soal": "data/images/d_mediko_akbar_agu24_p48_67.webp",
@@ -1550,7 +1527,7 @@
       }
     },
     {
-      "nomor": 68,
+      "nomor": 67,
       "bidang": "Forensik, Medikolegal & IKM",
       "pertanyaan": "An. Mala umur 7 tahun dibawa oleh ibunya ke Puskesmas dengan keluhan utama keluar cacing berwarna putih kekuningan dengan panjang kurang lebih 20 cm pada saat BAB. Anak merasa lemah, nafsu makan berkurang, dan perut buncit. Pada pemeriksaan feses didapatkan gambaran sebagai berikut. Tatalaksana yang tepat diberikan kepada pasien adalah..",
       "gambar_soal": "data/images/d_mediko_akbar_agu24_p52_68.webp",
@@ -1573,7 +1550,7 @@
       }
     },
     {
-      "nomor": 69,
+      "nomor": 68,
       "bidang": "Neurologi",
       "pertanyaan": "Nn. Kania usia 22 tahun datang ke IGD RSU diantar keluarganya dengan keluhan kejang. Keluhan disertai dengan mulut yang tidak dapat membuka dan perut tampak tegang sejak kemarin. Dari alloanamnesis dengan keluarga didapatkan riwayat 2 hari sebelumnya pasien pernah menginjak paku. Pada pemeriksaan fisik didapatkan trismus (+) dan opistotonus (+). Apakah tatalaksana yang tepat untuk diberikan pada pasien?",
       "gambar_soal": null,
@@ -1596,7 +1573,7 @@
       }
     },
     {
-      "nomor": 70,
+      "nomor": 69,
       "bidang": "Neurologi",
       "pertanyaan": "Nn. Kania usia 27 tahun datang ke IGD RSU diantar keluarganya dengan keluhan kejang. Keluhan disertai dengan mulut yang tidak dapat membuka dan perut tampak tegang sejak kemarin. Dari alloanamnesis dengan keluarga didapatkan riwayat 2 hari sebelumnya pasien pernah menginjak paku. Pada pemeriksaan fisik didapatkan trismus (+) dan opistotonus (+). Apakah tatalaksana yang tepat untuk diberikan pada pasien?",
       "gambar_soal": null,
@@ -1619,7 +1596,7 @@
       }
     },
     {
-      "nomor": 71,
+      "nomor": 70,
       "bidang": "Gastroenterohepatologi",
       "pertanyaan": "Seorang perempuan usia 22 tahun datang ke IGD RSUD dengan keluhan diare sebanyak 10 kali selama 4 hari. Diare berlendir, berdarah namun tidak berbau amis. Pasien mengeluhkan nyeri pada perut kiri bawah. Pemeriksaan fisik didapatkan TD 110/80 mmHg Nadi 90 x/menit RR 18 x/menit. Pemeriksaan feses didapatkan eritrosit (+) sel PMN (+). Terapi yang tepat pada pasien ini adalah…",
       "gambar_soal": null,
@@ -1642,7 +1619,7 @@
       }
     },
     {
-      "nomor": 72,
+      "nomor": 71,
       "bidang": "Neurologi",
       "pertanyaan": "Tn T berusia 31 tahun datang diantar keluarga ke IGD RS karena penurunan kesadaran sejak 2 hari yang lalu. Sebelumnya pasien sempat mengalami demam tinggi dan bicara meracau. Riwayat trauma, hipertensi dan diabetes mellitus disangkal. Dari pemeriksaan fisik didapat TD 123/78, Nadi 92x/menit, RR 22 x/menit, suhu 38,9oC, GCS E3V2M5, kaku kuduk (+) kernig sign (+). Diagnosis yang paling tepat adalah?",
       "gambar_soal": null,
@@ -1665,7 +1642,7 @@
       }
     },
     {
-      "nomor": 73,
+      "nomor": 72,
       "bidang": "Neurologi",
       "pertanyaan": "Tn J berusia 34 tahun diantar ke IGD RS dengan keluhan kelemahan empat ekstremitas. Awalnya pasien mengalami kesemutan pada tungkai bawah kemudian terjadi kelemahan tungkai bawah sejak 5 hari yang lalu. Kelemahan kemudian juga dirasakan pada kedua lengan sejak kemarin. Pasien memiliki riwayat flu 2 minggu lalu dan membaik tanpa pengobatan. Pemeriksaan tanda vital dalam batas normal. Kekuatan motorik tungkai dan lengan +3, refleks fisiologis menurun, dan refleks patologis (-). Apakah diagnosis pasien ini?",
       "gambar_soal": null,
@@ -1688,7 +1665,7 @@
       }
     },
     {
-      "nomor": 74,
+      "nomor": 73,
       "bidang": "Neurologi",
       "pertanyaan": "Tn E usia 27 tahun datang dengan keluhan nyeri dan rasa kesemutan pada jari jempol, telunjuk, jari tengah tangan kanan. Pada pemeriksaan fisik ditemukan tinnel sign +, Apakah nervus yang terlibat pada kelainan ini?",
       "gambar_soal": null,
@@ -1711,7 +1688,7 @@
       }
     },
     {
-      "nomor": 75,
+      "nomor": 74,
       "bidang": "Umum",
       "pertanyaan": "Tn K berusia 64 th datang ke klinik dengan keluhan nyeri di wajah kanan seperti tersetrum sejak 5 hari yang lalu. Nyeri dirasakan tajam dan hilang timbul dengan durasi 30-50 detik saat serangan. Keluhan memberat saat pasien sikat gigi atau terkena angin. Pemeriksaan tanda vital dan pemeriksaan neurologis dalam batas normal. Apakah saraf yang mengalami gangguan pada pasien tersebut?",
       "gambar_soal": null,
@@ -1734,7 +1711,7 @@
       }
     },
     {
-      "nomor": 76,
+      "nomor": 75,
       "bidang": "Kardiologi & Vaskular",
       "pertanyaan": "Ny Y usia 36 tahun datang ke dokter mengeluh wajahnya tampak perot sejak 3 hari yang lalu. Pasien mengatakan sudut bibir kanan tampak terjatuh. Kelemahan anggota gerak dan penglihatan dobel disangkal. Tidak ada riwayat hipertensi dan diabetes. Pasien memiliki kebiasaan menggunakan kipas angin saat tidur malam. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis didapatkan wajah asimetris, sudut bibir kanan lebih rendah, serta pasien tidak mampu mengangkat alis dan mengerutkan dahi kanan. Kelainan saraf pada pasien tersebut adalah?",
       "gambar_soal": null,

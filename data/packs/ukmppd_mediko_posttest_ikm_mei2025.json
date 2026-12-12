@@ -1,0 +1,1369 @@
+{
+  "pack_info": {
+    "id": "ukmppd-mediko-pt-ikm-mei2025",
+    "judul": "Post Test IKM & Biostatistik — Mediko (Mei 2025)",
+    "sumber": "Mediko",
+    "tipe": "UKMPPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Post Test IKM & Biostatistik — Mediko (Mei 2025) hasil ekstraksi Quizizz Mediko lengkap dengan kunci jawaban resmi, pembahasan klinis, dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter muda dari stase Ilmu Kesehatan Masyarakat (IKM) ingin meneliti hubungan pengetahuan remaja putri terhadap kejadian anemia. Lokasi penelitian yang dipilih adalah sebuah desa di Sumedang. Dokter muda tersebut tidak mengetahui total remaja putri di tempat tersebut. Jumlah sampel yang ditetapkan adalah 50 remaja putri. Dokter muda bersama tim memilih remaja putri untuk menjadi responden sampai jumlah yang diinginkan terpenuhi. Teknik pengambil sampel yang tepat disebut sebagai apa?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Simple Random Sampling",
+        "B": "Snowball Sampling",
+        "C": "Quota Sampling",
+        "D": "Purposive Sampling",
+        "E": "Accidental Sampling"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Quota Sampling). Temuan klinis utama pada skenario secara langsung mendukung pilihan Quota Sampling dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Simple Random Sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Snowball Sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Quota Sampling merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Purposive Sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Accidental Sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pada tahun 2023, Kabupaten Zotero terdiri dari 3.200.000 jiwa (2.400.000 Wanita dan 800.000 Pria). Terdapat 320.000 ibu hamil. Sebanyak 1.600 ibu hamil meninggal karena kecelakaan, 1.700 meninggal saat hamil, 1.800 meninggal saat masa nifas, 1.900 meninggal saat melahirkan, dan 2.000 meninggal tanpa diketahui penyebabnya. Apabila diketahui Angka Kematian Infant sebesar 320/100.000 kelahiran hidup, berapa besar angka kematian ibu?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "(1.900 + 1.800 + 1.700)/100.000 jumlah semua kelahiran",
+        "B": "(1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah perempuan hamil",
+        "C": "(2.000 + 1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah semua kelahiran",
+        "D": "(1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah seluruh penduduk",
+        "E": "(1.900 + 1.800 + 1.700)/100.000 jumlah kelahiran hidup"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E ((1.900 + 1.800 + 1.700)/100.000 jumlah kelahiran hidup). Temuan klinis utama pada skenario secara langsung mendukung pilihan (1.900 + 1.800 + 1.700)/100.000 jumlah kelahiran hidup dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. (1.900 + 1.800 + 1.700)/100.000 jumlah semua kelahiran kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. (1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah perempuan hamil kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. (2.000 + 1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah semua kelahiran kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. (1.900 + 1.800 + 1.700 + 1.600)/100.000 jumlah seluruh penduduk kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. (1.900 + 1.800 + 1.700)/100.000 jumlah kelahiran hidup merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sebuah posyandu diketahui memiliki 8 kader dengan kegiatan penimbangan rutin setiap bulan. Cakupan rerata D/S diketahui 70%, cakupan KIA 80%, cakupan KB 80%, dan cakupan imunisasi 90%. Kepesertaan dana sehat mencapai 40% dari keseluruhan KK. Apakah strata posyandu tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Madya",
+        "B": "Purnama",
+        "C": "Swadaya",
+        "D": "Mandiri",
+        "E": "Pratama"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Purnama). Temuan klinis utama pada skenario secara langsung mendukung pilihan Purnama dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Madya kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Purnama merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Swadaya kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Mandiri kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Pratama kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Dinas kesehatan kabupaten X melaksanakan program imunisasi polio serentak di kabupaten X sesuai jadwal yang ditentukan. Apakah program imunisasi yang tepat untuk dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PIN",
+        "B": "Outbreak Response Immunization",
+        "C": "Backlog fighting",
+        "D": "Sub-PIN",
+        "E": "Crash program"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Sub-PIN). Temuan klinis utama pada skenario secara langsung mendukung pilihan Sub-PIN dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. PIN kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Outbreak Response Immunization kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Backlog fighting kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Sub-PIN merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Crash program kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang peneliti melakukan penelitian terhadap 600 pasien suspek glomeruloneferitis akut post streptokokal. 200 di antaranya mempunyai hasil titer ASTO (+) yang dianggap baku emas. Dengan alat uji diagnostik baru didapatkan temuan 160 hasil positif pada kelompok ASTO (+). Sementara pada subjek dengan ASTO (-), alat baru tersebut memberikan hasil negatif sebesar 360 subjek. Berapa PPV alat baru tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "160/200",
+        "B": "40/200",
+        "C": "160/360",
+        "D": "40/400",
+        "E": "360/400"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (160/200). Temuan klinis utama pada skenario secara langsung mendukung pilihan 160/200 dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 160/200 merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. 40/200 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. 160/360 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. 40/400 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 360/400 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Memasuki musim hujan, beberapa daerah di Jakarta mengalami banjir. Bersamaan dengan ini terjadi lonjakan kasus leptospirosis. Pada suatu kecamatan, minggu pertama ada 5 kasus, namun 0 kematian. Minggu kedua ada 8 kasus, namun 0 kematian. Minggu ketiga ada 8 kasus, 0 kematian. Minggu keempat ada 6 kasus, 0 kematian. Minggu kelima ada 6 kasus, 2 kematian. Peristiwa ini termasuk ke dalam apa?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Outbreak",
+        "B": "Epidemi",
+        "C": "Pandemi",
+        "D": "Sporadik",
+        "E": "Endemi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Outbreak). Temuan klinis utama pada skenario secara langsung mendukung pilihan Outbreak dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Outbreak merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Epidemi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Pandemi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Sporadik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Endemi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Wania usia 43 tahun dilarikan ke UGD RS di salah satu Kota Banyuwangi karena mengalami patah tulang akibat kecelakaan lalu lintas. Rumah Sakit tersebut memiliki 4 dokter spesialis utama seperti penyakit dalam, anak, kandungan dan kebidanan, bedah umum. Rumah Sakit tersebut juga dilengkapi pelayanan penunjang seperti laboratorium dan radiologi. Tetapi pasien tidak bisa dioperasi di RS tersebut karena belum memiliki spesialis anestesi. Apakah tipe RS, Berdasarkan peraturan Menkes RI No 56 tahun 2014?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "RS tipe D",
+        "B": "RS tipe A",
+        "C": "RS tipe C",
+        "D": "RS tipe D pratama",
+        "E": "RS tipe B"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (RS tipe D). Temuan klinis utama pada skenario secara langsung mendukung pilihan RS tipe D dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. RS tipe D merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. RS tipe A kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. RS tipe C kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. RS tipe D pratama kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. RS tipe B kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sekumpulan dokter internsip pedalaman diberi fasilitas rumah dinas oleh RS setempat. Terdapat 6 orang dalam kelompok tersebut yang berasal dari berbagai daerah. Sebelum memulai hari pertama tinggal di rumah dinas, mereka menyusun jadwal untuk bersih-bersih rumah, belanja, dan membayar tagihan sehingga semua anggota merasa adil dan tidak dirugikan. Termasuk jenis apakah keluarga ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Common law",
+        "B": "Blended",
+        "C": "Commune",
+        "D": "Extended",
+        "E": "Serial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Commune). Temuan klinis utama pada skenario secara langsung mendukung pilihan Commune dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Common law kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Blended kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Commune merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Extended kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Serial kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter hendak membandingkan efektivitas sefiksim oral, seftriakson injeksi dan kanamisin injeksi untuk penatalaksanaan urethritis gonore. Setelah dilakukan review pada beberapa literatur didapatkan hasil berikut : Bagaimanakah interpretasi hasil penelitian tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sefiksim oral lebih aman dibandingkan kanamisin injeksi",
+        "B": "Seftriakson injeksi lebih aman dibandingkan kanamisin injeksi",
+        "C": "Kanamisin injeksi adalah obat yang paling aman",
+        "D": "Sefiksim oral adalah obat yang paling aman",
+        "E": "Seftriakson injeksi adalah obat yang paling aman"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Kanamisin injeksi adalah obat yang paling aman). Temuan klinis utama pada skenario secara langsung mendukung pilihan Kanamisin injeksi adalah obat yang paling aman dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sefiksim oral lebih aman dibandingkan kanamisin injeksi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Seftriakson injeksi lebih aman dibandingkan kanamisin injeksi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Kanamisin injeksi adalah obat yang paling aman merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Sefiksim oral adalah obat yang paling aman kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Seftriakson injeksi adalah obat yang paling aman kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "BPJS dapat digunakan di penanganan kesehatan darurat meskipun kota yang terdaftar di BPJS berbeda dengan kota domisili saat ini. Apakah prinsip BPJS yang digunakan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Portabilitas",
+        "B": "Keterbukaan",
+        "C": "Dana amanat",
+        "D": "Akuntabilitas",
+        "E": "Keanggotaan wajib"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Portabilitas). Temuan klinis utama pada skenario secara langsung mendukung pilihan Portabilitas dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Portabilitas merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Keterbukaan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Dana amanat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Akuntabilitas kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Keanggotaan wajib kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter ingin menguji sensitivitas dari uji saliva dalam mendiagnosis COVID-19 terhadap uji baku emasnya yaitu PCR nasofaring. Sebanyak 500 pasien COVID-19 gejala ringan dikumpulkan untuk menjadi subjek penelitian. Dari jumlah tersebut, 300 orang ditemukan memiliki hasil RT PCR nasofaring positif. Dari jumlah tersebut, terdapat 250 orang yang juga memiliki hasil uji saliva (+). Berapakah sensitivitas alat diagnosis COVID-19 berbasis saliva tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "250/500",
+        "B": "50/500",
+        "C": "250/300",
+        "D": "30/50",
+        "E": "50/300"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (250/300). Temuan klinis utama pada skenario secara langsung mendukung pilihan 250/300 dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 250/500 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. 50/500 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. 250/300 merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. 30/50 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 50/300 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter di suatu puskesmas ingin mengetahui persentase bayi yang mengalami tetanus neonatorum dan diare. Dari data yang didapatkan 1000 anak lahir hidup. Didapatkan 20 diantaranya terkena infeksi tetanus neonatorum, dan 15 diantaranya meninggal dunia. Sebelum usia 1 tahun diantara anak-anak tersebut 100 anak terkena diare 25 diantaranya meninggal dunia, 50 anak lainnya meninggal karena sebab lain. Berapakah Case fatality rate penyakit tetanus neonatorum?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "20/25",
+        "B": "15/20",
+        "C": "25/1000",
+        "D": "25/100",
+        "E": "15/1000"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (15/20). Temuan klinis utama pada skenario secara langsung mendukung pilihan 15/20 dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 20/25 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. 15/20 merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. 25/1000 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. 25/100 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 15/1000 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang wanita usia 28 tahun datang ke puskesmas dengan keluhan demam dan diare sejak 5 hari lalu. Dokter menyarankan pasien untuk dirawat inap. Pasien merupakan pegawai BUMN dan menjadi anggota BPJS dengan iuran sebesar % dari gaji per bulan. Iuran BPJS tidak dibayar semua oleh pasien, sebagian dibayar oleh pemberi kerja. Berapakah proporsi iuran BPJS yang harus dibayar pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "1%",
+        "B": "3%",
+        "C": "4%",
+        "D": "2%",
+        "E": "5%"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (1%). Temuan klinis utama pada skenario secara langsung mendukung pilihan 1% dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 1% merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. 3% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. 4% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. 2% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 5% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pada awal tahun 2024 di beberapa daerah di Indonesia terdapat peningkatan kasus Demam Berdarah Dengue. Dokter di Puskesmas melaporkan peningkatan kasus ini ke Dinas Kesehatan dengan formulir W1. Berdasarkan Azas Rujukan, termasuk ke tipe rujukan apa kondisi ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan spesimen (rujukan medis)",
+        "B": "Rujukan sarana dan logistik (rujukan kesehatan)",
+        "C": "Rujukan operasional (rujukan kesehatan)",
+        "D": "Rujukan pasien/kasus (rujukan medis)",
+        "E": "Rujukan tenaga ahli (rujukan kesehatan)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Rujukan operasional (rujukan kesehatan)). Temuan klinis utama pada skenario secara langsung mendukung pilihan Rujukan operasional (rujukan kesehatan) dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rujukan spesimen (rujukan medis) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Rujukan sarana dan logistik (rujukan kesehatan) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Rujukan operasional (rujukan kesehatan) merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Rujukan pasien/kasus (rujukan medis) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Rujukan tenaga ahli (rujukan kesehatan) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Suatu perusahaan swasta mengalami peningkatan kasus NIHL pada pekerja divisi pemotongan kayu. Kasus tersebut mengakibatkan terkendalanya komunikasi dalam bekerja. Setelah dilakukan penyelidikan, ternyata mesin memiliki kebisingan 90 dB selama 8 jam. Pemilik perusahaan memutuskan untuk mengganti mesin pemotong tersebut dengan yang baru, tingkat kebisingan lebih rendah. Termasuk hierarki pengendalian apakah yang diterapkan oleh pemilik perusahaan tersebut!",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eliminasi",
+        "B": "Substitusi",
+        "C": "Alat Pelindung Diri",
+        "D": "Administrasi",
+        "E": "Perancangan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Substitusi). Temuan klinis utama pada skenario secara langsung mendukung pilihan Substitusi dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eliminasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Substitusi merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Alat Pelindung Diri kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Administrasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Perancangan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang pria usia 55 tahun datang ke IGD dengan keluhan nyeri pada lutut sejak 1 minggu lalu. Dokter mendiagnosis pasien dengan osteoartritis dan diberikan anti nyeri. Pasien kemudian marah ke dokter karena tidak diberikan antibiotik. Dokter pun memberikan antibiotik kepada pasien karena takut pasien marah lalu dokter tersebut diviralkan di sosial media. Apakah tipe hubungan dokter-pasien yang tercermin dalam kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Paternalistik",
+        "B": "Parasitisme",
+        "C": "Default",
+        "D": "Mutualisme",
+        "E": "Konsumeristik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Konsumeristik). Temuan klinis utama pada skenario secara langsung mendukung pilihan Konsumeristik dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Paternalistik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Parasitisme kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Default kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Mutualisme kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Konsumeristik merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter spesialis kandungan laki-laki baru berpindah tugas di kota A. Sesampainya di kota A, dokter tersebut membuka praktek. Namun, prakteknya sepi karena banyak ibu hamil yang tidak mau diperiksa dokter laki-laki dengan alasan malu dan bukan muhrim, sehingga ibu-ibu hamil di kota A lebih memilih pergi ke dokter kandungan perempuan. Apakah jenis penghalang komunikasi dokter-pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Interpersonal barrier",
+        "B": "Emotional barrier",
+        "C": "Semantic barrier",
+        "D": "Physical barrier",
+        "E": "Gender barrier"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Gender barrier). Temuan klinis utama pada skenario secara langsung mendukung pilihan Gender barrier dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Interpersonal barrier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Emotional barrier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Semantic barrier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Physical barrier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Gender barrier merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pasien diabetes melitus, datang dengan ulkus diabetik ke IGD. Keluarga pasien mengeluh kaki pasien sudah menghitam dan mengeluarkan bau. Setelah diperiksa oleh dokter yang bertugas, diputuskan untuk dilakukan amputasi kaki. Berdasarkan tingkat pencegahan, tindakan apa yang dilakukan oleh dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Health promotion",
+        "B": "Disability limitation",
+        "C": "Rehabilitation",
+        "D": "Specific protection",
+        "E": "Prompt treatment"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Disability limitation). Temuan klinis utama pada skenario secara langsung mendukung pilihan Disability limitation dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Health promotion kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Disability limitation merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Rehabilitation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Specific protection kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Prompt treatment kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter melakukan penelitian mengenai hubungan antara kadar hemoglobin tubuh dengan tekanan parsial karbondioksida. Kemudian dokter melakukan analisis dari data yang diperoleh selama penelitian dan didapatkan bahwa kadar hemoglobin tubuh berbanding terbalik dengan tekanan parsial karbondioksida dengan nilai r sebesar 0.89. Bagaimanakah interpretasi hubungan variable yang tepat pada penelitian tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sangat Kuat",
+        "B": "Sangat lemah",
+        "C": "Kuat",
+        "D": "Cukup",
+        "E": "Lemah"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Sangat Kuat). Temuan klinis utama pada skenario secara langsung mendukung pilihan Sangat Kuat dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sangat Kuat merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Sangat lemah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Kuat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Cukup kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Lemah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Dokter akan melakukan penyuluhan pada suatu desa mengingat angka kejadian stunting di desa tersebut masih tinggi. Sasaran penyuluhan tersebut adalah ibu dari balita yang mengalami stunting. Penyuluhan ini termasuk salah satu promosi kesehatan. Manakah yang merupakan sasaran promosi kesehatan tersier?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perangkat desa",
+        "B": "Tokoh masyarakat",
+        "C": "Dinas kesehatan",
+        "D": "Ibu PKK",
+        "E": "Kader posyandu"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Perangkat desa). Temuan klinis utama pada skenario secara langsung mendukung pilihan Perangkat desa dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Perangkat desa merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Tokoh masyarakat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Dinas kesehatan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Ibu PKK kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Kader posyandu kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Masyarakat puskesmas desa A masih belum sadar akan pentingnya perilaku hidup bersih dan sehat. Tingkat kesadaran PHBS masyarakat masih 20%. Dinas kesehatan setempat pun menempatkan dokter baru di puskesmas desa A dengan program utama berupa edukasi dan mengembangkan berbagai program kerja di masyarakat agar masyarakat sadar akan PHBS. Semenjak itu, tingkat kesadaran PHBS masyarakat melonjak menjadi 60%. Apa fungsi dokter dalam kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manager",
+        "B": "Care provider",
+        "C": "Decision maker",
+        "D": "Community leader",
+        "E": "Communicator"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Community leader). Temuan klinis utama pada skenario secara langsung mendukung pilihan Community leader dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manager kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Care provider kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Decision maker kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Community leader merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Communicator kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang pria berusia 25 tahun dibawa oleh keluarganya ke klinik rehabilitasi NAPZA dan metadon akibat kecanduan narkoba. Dokter menganjurkan untuk melakukan rehabilitasi dan mengunjungi poli klinik rehabilitasi NAPZA secara rutin. Pasien terdaftar sebagai anggota BPJS kesehatan. Bagaimana proses pembayaran rehabilitasi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non INA-CBG",
+        "B": "INA-CBG",
+        "C": "Kapitasi",
+        "D": "Membayar sendiri",
+        "E": "Reimbursement"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Membayar sendiri). Temuan klinis utama pada skenario secara langsung mendukung pilihan Membayar sendiri dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Non INA-CBG kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. INA-CBG kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Kapitasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Membayar sendiri merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Reimbursement kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sepasang suami istri pergi mengunjungi dokter kandungan untuk berkonsultasi karena sudah 5 tahun belum memiliki keturunan. Sebelumnya pasangan ini merasa tidak ada kelainan yang terjadi pada mereka. Selain dari pemeriksaan, dokter juga menyarankan pasien agar memulai hidup sehat. Pada hari selanjutnya, pasien datang kembali untuk mengambil hasil pemeriksaan dan pasien sudah melakukan apa yang disarankan dokter. Tahapan perubahan perilaku apa yang sesuai dengan kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pre contemplation",
+        "B": "Action",
+        "C": "Contemplation",
+        "D": "Preparation",
+        "E": "Maintenance"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Action). Temuan klinis utama pada skenario secara langsung mendukung pilihan Action dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pre contemplation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Action merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Contemplation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Preparation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Maintenance kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Suatu daerah di Kalimantan mengalami peningkatan kasus demam berdarah dalam 2 bulan terakhir. Sehingga puskesmas setempat berencena ingin melakukan survey jentik nyamuk di rumah-rumah pada wilayah kerja puskesmas tersebut. Pada survey 1000 rumah dan diambil sampel air sebanyak 2000 kontainer. Dari hasil survey didapatkan 100 rumah positif jentik pada 250 kontainer. Berapakah house index jentik pada ilustrasi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "25%",
+        "B": "30%",
+        "C": "12.5%",
+        "D": "10%",
+        "E": "20%"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (10%). Temuan klinis utama pada skenario secara langsung mendukung pilihan 10% dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 25% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. 30% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. 12.5% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. 10% merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. 20% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pada sebuah penelitian terhadap suatu penyakit didapatkan 40 responden. Sebanyak 22 pasien dirujuk untuk dilakukan pembedahan sebagai terapi utama. 18 pasien dilakukan terapi farmakologis sebagai terapi utama. Ternyata hasil terapi kedua kelompok tersebut menunjukkan hasil pembedahan sedikit lebih baik daripada farmakologis. Selain itu, yang mendapat terapi pembedahan usia pasiennya lebih muda daripada yang mendapat terapi farmakologis. Pada kasus ini akan terjadi bias pada perlakuan sampel. Apakah bias yang terjadi pada penelitian di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Loss to follow bias",
+        "B": "Measurement bias",
+        "C": "Selection bias",
+        "D": "Observer bias",
+        "E": "Ascertainment bias"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Selection bias). Temuan klinis utama pada skenario secara langsung mendukung pilihan Selection bias dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Loss to follow bias kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Measurement bias kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Selection bias merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Observer bias kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Ascertainment bias kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter ingin membuat penelitian tentang pengaruh pemberian glukosamin tablet jangka panjang terhadap angka kejadian DM tipe II pada wanita usia lanjut. Ternyata setelah dilakukan penelitian tersebut didapatkan angka Relative Risk sebesar 1.00. Apakah kesimpulan yang tepat terkait penelitian dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian glukosamin merupakan faktor protektif terhadap kejadian DM tipe II",
+        "B": "Pemberian glukosamin dan DM tipe II memiliki hubungan sebab akibat yang kuat",
+        "C": "Pemberian glukosamin dan DM tipe II memiliki hubungan sebab akibat yang lemah",
+        "D": "Pemberian glukosamin tidak berpengaruh terhadap kejadian DM tipe II",
+        "E": "Pemberian glukosamin merupakan faktor pencetus DM tipe II"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Pemberian glukosamin tidak berpengaruh terhadap kejadian DM tipe II). Temuan klinis utama pada skenario secara langsung mendukung pilihan Pemberian glukosamin tidak berpengaruh terhadap kejadian DM tipe II dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian glukosamin merupakan faktor protektif terhadap kejadian DM tipe II kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Pemberian glukosamin dan DM tipe II memiliki hubungan sebab akibat yang kuat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Pemberian glukosamin dan DM tipe II memiliki hubungan sebab akibat yang lemah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Pemberian glukosamin tidak berpengaruh terhadap kejadian DM tipe II merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Pemberian glukosamin merupakan faktor pencetus DM tipe II kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Suatu wilayah dengan jumlah penduduk 100 orang mengalami peningkatan kasus hepatitis akut dimana didapatkan ada 25 anak yang terjangkit. Setelah satu minggu kemudian jumlah pasien penyakit hepatitis akut bertambah menjadi 35 orang. Dinas Kesehatan setempat segera mengambil Langkah cepat agar tidak menjadi wabah di daerah tersebut. Berapakah angka secondary attack rate kejadian penyakit hepatitis akut di wilayah tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "10/75",
+        "B": "25/75",
+        "C": "35/75",
+        "D": "25/100",
+        "E": "35/100"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (10/75). Temuan klinis utama pada skenario secara langsung mendukung pilihan 10/75 dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 10/75 merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. 25/75 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. 35/75 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. 25/100 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 35/100 kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter hendak melakukan penelitian tentang hubungan penggunaan masker dengan kejadian penularan Tuberkulosis. Design studi yang digunakan adalah Kohort. Variabel penggunaan masker dikategorikan menjadi menggunakan masker dan tidak, sedangkan variabel penularan Tuberkulosis dikategorikan menjadi tertular dan tidak. Didapatkan jumlah sampel 36 orang. Setelah semua data diperoleh, dibuat tabel kontingensi 2x2. Terdapat 1 sel dengan nilai expected count kurang dari 5. Uji apakah yang dapat digunakan peneliti untuk analisis statistik?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Uji Kruskal Wallis",
+        "B": "Uji Fisher",
+        "C": "Uji Kolmogorov-Smirnov",
+        "D": "Uji Kappa",
+        "E": "Uji Chi-Square"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Uji Fisher). Temuan klinis utama pada skenario secara langsung mendukung pilihan Uji Fisher dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Uji Kruskal Wallis kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Uji Fisher merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Uji Kolmogorov-Smirnov kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Uji Kappa kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Uji Chi-Square kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang peneliti berencana melakukan penelitian yang bertujuan untuk menilai hubungan antara pemberian ASI ekslusif terhadap tingkat intelegensi anak. Sampel penelitian ini adalah semua anak SD di desa Maju Terus kelas 6, dimana total siswanya adalah 36 orang. Tingkat intelegensi diukur dalam bentuk skoring tanpa penggolongan. Apa uji hipotesis yang tepat pada penelitian diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mann Whitney",
+        "B": "Uji T berpasangan",
+        "C": "One Way Anova",
+        "D": "Uji T tidak berpasangan",
+        "E": "Chi Square"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Uji T tidak berpasangan). Temuan klinis utama pada skenario secara langsung mendukung pilihan Uji T tidak berpasangan dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mann Whitney kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Uji T berpasangan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. One Way Anova kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Uji T tidak berpasangan merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Chi Square kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang peneliti berencana melakukan penelitian yang bertujuan untuk menilai hubungan antara tingkat ekonomi dengan kejadian otitis media supurasi kronik (OMSK). Pada penelitian tersebut untuk variable tingkat ekonomi dibagi menjadi rendah, sedang, tinggi sedangkan untuk OMSK dibagi menjadi tubotimpani dan atikoantral. Apakah skala variabel independent yang tepat pada penelitian di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Interval",
+        "B": "Nominal",
+        "C": "Kategorikal",
+        "D": "Ratio",
+        "E": "Ordinal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Ordinal). Temuan klinis utama pada skenario secara langsung mendukung pilihan Ordinal dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Interval kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Nominal kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Kategorikal kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Ratio kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Ordinal merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang pria berusia 44 tahun didiagnosis dokter dengan kanker paru stadium akhir. Setelah mengetahui penyakitnya, pasien berusaha mengikuti semua pengobatan yang disarankan oleh dokter. Pasien menjadi lebih religius dan sering beribadah. Menurut stages of terminal ilness, pada tahap berapakah pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Depression",
+        "B": "Bargaining",
+        "C": "Acceptance",
+        "D": "Anger",
+        "E": "Denial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Acceptance). Temuan klinis utama pada skenario secara langsung mendukung pilihan Acceptance dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Depression kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Bargaining kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Acceptance merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Anger kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Denial kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter akan meneliti tentang factor predictor plasenta previa pada ibu hamil. Beberapa factor yang diteliti memperoleh hasil sebagai berikut : Usia ibu 95% CI = 0,45-0,98 Multiparitas 95% CI = 0,87 – 0,90 Riw. perdarahan 95% CI = 1,05 – 1,25 Riw. Kuretase 95% CI = 0,97 – 1,56 Apakah factor predictor yang dianggap bermakna pada penelitian di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Multiparitas dan Riwayat perdarahan",
+        "B": "Usia ibu dan multiparitas",
+        "C": "Multiparitas dan Riwayat kuretase",
+        "D": "Usia ibu dan Riwayat perdarahan",
+        "E": "Riwayat perdarahan and Riwayat kuretase"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Usia ibu dan multiparitas). Temuan klinis utama pada skenario secara langsung mendukung pilihan Usia ibu dan multiparitas dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Multiparitas dan Riwayat perdarahan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Usia ibu dan multiparitas merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Multiparitas dan Riwayat kuretase kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Usia ibu dan Riwayat perdarahan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Riwayat perdarahan and Riwayat kuretase kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Peserta BPJS Kesehatan yang termasuk ke dalam PPU dan mengalami Pemutusan Hubungan Kerja (PHK), bagaimana status kepesertaannya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Langsung tidak aktif",
+        "B": "Masih aktif, namun berubah menjadi mandiri karena pemberi kerja sudah tidak membayarkan",
+        "C": "Masih aktif, namun pemerintah yang membayar iuran sampai peserta mendapat pekerjaan Kembali",
+        "D": "Masih aktif, namun jika Pegawai Negeri Sipil (PNS)",
+        "E": "Masih aktif sampai 6 bulan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Masih aktif sampai 6 bulan). Temuan klinis utama pada skenario secara langsung mendukung pilihan Masih aktif sampai 6 bulan dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Langsung tidak aktif kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Masih aktif, namun berubah menjadi mandiri karena pemberi kerja sudah tidak membayarkan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Masih aktif, namun pemerintah yang membayar iuran sampai peserta mendapat pekerjaan Kembali kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Masih aktif, namun jika Pegawai Negeri Sipil (PNS) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Masih aktif sampai 6 bulan merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Puskesmas A mendapatkan penghargaan puskesmas terbaik sekabupaten. Puskesmas A telah menjalankan prinsip kedokteran keluarga dengan baik yang mencakup promotif, preventif, kuratif, dan rehabilitatif. Apakah unsur kedokteran keluarga yang dimaksud?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Holistik",
+        "B": "Komprehensif",
+        "C": "Berkesinambungan",
+        "D": "Kolaboratif",
+        "E": "Koordinatif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Komprehensif). Temuan klinis utama pada skenario secara langsung mendukung pilihan Komprehensif dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Holistik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Komprehensif merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Berkesinambungan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Kolaboratif kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Koordinatif kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Kasus MERS tahun 2012 membuat pemerintah waspada. Setiap WNI yang baru saja pulang dari Arab Saudi atau daerah Timur Tengah lainnya wajib melakukan karantina selama 7 hari. Apakah jenis surveilans yang dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Surveilans sindromik",
+        "B": "Surveilans laboratorium",
+        "C": "Surveilans individu",
+        "D": "Surveilans penyakit",
+        "E": "Surveilans terpadu"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Surveilans individu). Temuan klinis utama pada skenario secara langsung mendukung pilihan Surveilans individu dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Surveilans sindromik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Surveilans laboratorium kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Surveilans individu merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Surveilans penyakit kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Surveilans terpadu kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Rumah Sakit Kota Bandung mendapatkan instruksi dari Pemerintah Provinsi Jawa Barat untuk menyiapkan ruangan khusus isolasi pasien COVID-19. Hal ini dilakukan mengingat angka kasus positif semakin meningkat. Apakah upaya kesehatan yang dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Upaya kesehatan masyarakat sekunder",
+        "B": "Upaya kesehatan masyarakat tersier",
+        "C": "Upaya kesehatan perorangan tersier",
+        "D": "Upaya kesehatan perorangan sekunder",
+        "E": "Upaya kesehatan perorangan primer"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Upaya kesehatan perorangan sekunder). Temuan klinis utama pada skenario secara langsung mendukung pilihan Upaya kesehatan perorangan sekunder dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Upaya kesehatan masyarakat sekunder kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Upaya kesehatan masyarakat tersier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Upaya kesehatan perorangan tersier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Upaya kesehatan perorangan sekunder merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Upaya kesehatan perorangan primer kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Dokter puskesmas hendak melakukan program penyuluhan tentang pentingnya PHBS pada anak-anak di sekolah dasar. Dokter beserta pemegang program yang ada di puskesmas mengumpulkan semua kader masyarakat yang nantinya akan dilibatkan. Semua anggota dikumpulkan dan dibuatkan tugas untuk masing-masing anggota yang terlibat. Sehingga program PHBS ini bisa berjalan dengan lancar. Apakah tindakan yang dilakukan oleh dokter puskesmas tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Controlling",
+        "B": "Evaluating",
+        "C": "Organizing",
+        "D": "Actuating",
+        "E": "Planning"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Organizing). Temuan klinis utama pada skenario secara langsung mendukung pilihan Organizing dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Controlling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Evaluating kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Organizing merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Actuating kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Planning kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang wanita berusia 30 tahun datang ke IGD RS dengan keluhan perut kiri bawah terasa nyeri hebat. Dilakukan beberapa pemeriksaan sampai dokter mendiagnosis pasien dengan kehamilan ektopik terganggu dan membutuhkan operasi segera. Pasien ragu karena 3 bulan ini pasien lupa membayar BPJS. Informasi apakah yang dapat diberikan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasien melunasi tunggakan 3x24 jam dan membayar denda 5% dari biaya pelayanan kesehatan dikali bulan menunggak",
+        "B": "Pasien membayar denda dua kali lipat biaya tertunggak",
+        "C": "Pasien melunasi tunggakan 3x24 jam dan membayar denda 2.5% dari biaya pelayanan kesehatan dikali bulan menunggak",
+        "D": "Pasien membayar dengan metode reimbursements",
+        "E": "Pasien membayar dengan skema fee of service"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Pasien melunasi tunggakan 3x24 jam dan membayar denda 5% dari biaya pelayanan kesehatan dikali bulan menunggak). Temuan klinis utama pada skenario secara langsung mendukung pilihan Pasien melunasi tunggakan 3x24 jam dan membayar denda 5% dari biaya pelayanan kesehatan dikali bulan menunggak dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien melunasi tunggakan 3x24 jam dan membayar denda 5% dari biaya pelayanan kesehatan dikali bulan menunggak merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Pasien membayar denda dua kali lipat biaya tertunggak kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Pasien melunasi tunggakan 3x24 jam dan membayar denda 2.5% dari biaya pelayanan kesehatan dikali bulan menunggak kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Pasien membayar dengan metode reimbursements kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Pasien membayar dengan skema fee of service kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang pria berusia 70 tahun datang ke IGD dengan keluhan kelemahan anggota gerak kiri. Pasien memiliki riwayat darah tinggi sebelumnya. Pasien merupakan veteran perang di Indonesia. Pasien belum menjadi peserta BPJS kesehatan. Jika pasien bermaksud untuk menjadi peserta BPJS kesehatan, tipe BPJS apa yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "BPJS non-PBI, PPU",
+        "B": "BPJS PBI, PPU",
+        "C": "BPJS non-PBI, non-PPU",
+        "D": "BPJS non-PBI, bukan pekerja",
+        "E": "BPJS PBI, non-PPU"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (BPJS non-PBI, bukan pekerja). Temuan klinis utama pada skenario secara langsung mendukung pilihan BPJS non-PBI, bukan pekerja dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BPJS non-PBI, PPU kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. BPJS PBI, PPU kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. BPJS non-PBI, non-PPU kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. BPJS non-PBI, bukan pekerja merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. BPJS PBI, non-PPU kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter ingin melakukan sebuah penelitian. Dokter ingin melihat hubungan antara kepatuhan berobat pada pasien hipertensi dengan tingkat pengetahuan mengenai hipertensi. Dalam jangka waktu 5 tahun ke depan, dokter akan mengikuti perjalanan pengobatan pasien. Apakah parameter yang dapat digunakan untuk mengukur hubungan kausal penelitian tersebut ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Positive predictive value",
+        "B": "Relative risk",
+        "C": "Negative predictive value",
+        "D": "Odds ratio",
+        "E": "Prevalence risk"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Relative risk). Temuan klinis utama pada skenario secara langsung mendukung pilihan Relative risk dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Positive predictive value kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Relative risk merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Negative predictive value kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Odds ratio kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Prevalence risk kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang wanita 40 tahun datang dengan keluhan jari-jarinya kaku, nyeri, dan sulit digerakkan. Pasien merupakan pembatik tulis yang sudah membatik sejak 20 tahun lalu. Pasien mengaku bahwa dokter sebelumnya telah menyarankan pasien untuk melakukan terapi rehabilitasi medik, namun pasien belum mendapat izin libur dari bosnya. Bahaya potensial apa yang terjadi pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biologi",
+        "B": "Psikososial",
+        "C": "Kimia",
+        "D": "Ergonomi",
+        "E": "Fisik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Ergonomi). Temuan klinis utama pada skenario secara langsung mendukung pilihan Ergonomi dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Biologi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Psikososial kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Kimia kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Ergonomi merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Fisik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Anak laki-laki berumur 10 tahun datang ke puskesmas dibawa ibunya dengan keluhan bengkak seluruh tubuh sejak 3 hari lalu. Ibu pasien mengatakan bahwa pasien pipis sangat sedikit selama 3 hari ini. Hasil lab urin rutin puskesmas digunakan RBC dipstick +3, leukosit (-). Dokter puskesmas kemudian mengatakan ibu pasien untuk rencana rujuk ke spesialis anak untuk tatalaksana lanjutan. Apakah tipe rujukan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Split referral",
+        "B": "Cross referral",
+        "C": "Colateral referral",
+        "D": "Bilateral referral",
+        "E": "Interval referral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Cross referral). Temuan klinis utama pada skenario secara langsung mendukung pilihan Cross referral dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Split referral kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Cross referral merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Colateral referral kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Bilateral referral kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Interval referral kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Puskesmas Pucangsawit sedang melakukan kegiatan pendataan keluarga yang tinggal bersama dalam satu rumah dengan pasien TB. Bagi keluarga yang kontak erat akan dilakukan pemeriksaan TCM dan bila hasilnya positif maka terapi OAT akan diberikan. Apakah upaya kesehatan wajib yang dilakukan puskesmas tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Promosi Kesehatan",
+        "B": "Gizi masyarakat",
+        "C": "P2PM",
+        "D": "KIA-KB",
+        "E": "Balai pengobatan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (P2PM). Temuan klinis utama pada skenario secara langsung mendukung pilihan P2PM dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Promosi Kesehatan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Gizi masyarakat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. P2PM merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. KIA-KB kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Balai pengobatan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 44,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Semua perilaku kesehatan yang dilakukan karena kesadaran pribadi sehingga keluarga dan seluruh anggotanya mampu menolong diri sendiri pada bidang kesehatan serta memiliki peran aktif dalam aktivitas masyarakat. Dikenal sebagai apa perilaku kesehatan ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Indeks Keluarga Sehat",
+        "B": "Pencegahan dan Pengendalian Penyakit Menular (P2P)",
+        "C": "Program Indonesia Sehat dengan Pendekatan Keluarga (PIS-PK)",
+        "D": "Perilaku Bersih dan Sehat (PHBS)",
+        "E": "Gerakan Masyarakat Hidup Sehat (GERMAS)"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Perilaku Bersih dan Sehat (PHBS)). Temuan klinis utama pada skenario secara langsung mendukung pilihan Perilaku Bersih dan Sehat (PHBS) dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Indeks Keluarga Sehat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Pencegahan dan Pengendalian Penyakit Menular (P2P) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Program Indonesia Sehat dengan Pendekatan Keluarga (PIS-PK) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Perilaku Bersih dan Sehat (PHBS) merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Gerakan Masyarakat Hidup Sehat (GERMAS) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 45,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang pasien telah dilakukan operasi debridement ulkus diabetikum di RS. Dokter spesialis kemudian merujuk pasien kembali ke puskesmas untuk penanganan diabetes mellitus pasien. Apakah jenis rujukan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan bahan",
+        "B": "Rujukan horizontal",
+        "C": "Rujukan tenaga",
+        "D": "Rujukan sarana",
+        "E": "Rujukan vertikal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Rujukan vertikal). Temuan klinis utama pada skenario secara langsung mendukung pilihan Rujukan vertikal dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rujukan bahan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Rujukan horizontal kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Rujukan tenaga kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Rujukan sarana kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Rujukan vertikal merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 46,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Perilaku Hidup Bersih dan Sehat (PHBS) harus diterapkan di lima tatanan. Salah satunya adalah tatanan rumah tangga. Manakah di bawah yang tidak termasuk indicator dalam tatanan rumah tangga?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberi bayi ASI eksklusif",
+        "B": "Menimbang balita setiap bulan",
+        "C": "Memberantas jentik nyamuk",
+        "D": "Terdapat larangan untuk tidak konsumsi NAPZA",
+        "E": "Persalinan ditolong oleh tenaga Kesehatan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Terdapat larangan untuk tidak konsumsi NAPZA). Temuan klinis utama pada skenario secara langsung mendukung pilihan Terdapat larangan untuk tidak konsumsi NAPZA dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memberi bayi ASI eksklusif kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Menimbang balita setiap bulan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Memberantas jentik nyamuk kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Terdapat larangan untuk tidak konsumsi NAPZA merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Persalinan ditolong oleh tenaga Kesehatan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 47,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang remaja putri berusia 17 tahun datang ke Puskesmas untuk berobat. Kepesertaan BPJS Kesehatan pasien masih gabung dengan kedua orangtua yang bekerja sebagai pegawai swasta. Kantor orangtua pasien selalu rutin membayar iuran setiap bulan. Pendapatan ayah pasien di atas Upah Minimum Regional (UMR) Kota Jakarta. Diagnosa yang ditegakkan oleh dokter yang bertugas adalah Akne Vulgaris. Apa mekanisme pembayaran pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non INA-CBGS",
+        "B": "Non Kapitasi",
+        "C": "INA-CBGS",
+        "D": "Fee for service",
+        "E": "Kapitasi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Kapitasi). Temuan klinis utama pada skenario secara langsung mendukung pilihan Kapitasi dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Non INA-CBGS kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Non Kapitasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. INA-CBGS kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Fee for service kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Kapitasi merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 48,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang laki – laki berusia 60 tahun dibawa oleh keluarganya ke IGD Rumah Sakit Kelas D Pratama terkait dugaan akan pembesaran kelenjar prostat, karena pasien mendadak tidak bisa buang air kecil. Dokter yang bertugas sudah memasang kateter, sehingga pasien bisa dirujuk ke dokter spesialis urologi yang bertugas di Rumah Sakit Tipe B. Apa fasilitas Kesehatan yang kali pertama menerima pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fasilitas Kesehatan tersier",
+        "B": "Upaya Kesehatan Primer Masyarakat",
+        "C": "Upaya Kesehatan Primer Perseorangan",
+        "D": "Fasilitas Kesehatan primer",
+        "E": "Fasilitas Kesehatan sekunder"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Fasilitas Kesehatan primer). Temuan klinis utama pada skenario secara langsung mendukung pilihan Fasilitas Kesehatan primer dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fasilitas Kesehatan tersier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Upaya Kesehatan Primer Masyarakat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Upaya Kesehatan Primer Perseorangan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Fasilitas Kesehatan primer merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Fasilitas Kesehatan sekunder kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 49,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pasien datang ke Puskesmas Sungai Kerawang dengan keluhan muncul ruam berwarna putih di lengan dan tungkai bawah sejak 6 bulan terakhir, keluhan disertai rasa kebas pada lesi tersebut. Dokter curiga pasien terkena penyakit Lepra. Dokter lalu mengambil sampel kerok kulit pasien dan sampel dikirim ke puskesmas lain yang lebih besar untuk pemeriksaan lebih lanjut. Apakah rujukan yang dilakukan pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan spesimen",
+        "B": "Rujukan kesehatan",
+        "C": "Rujukan pasien",
+        "D": "Rujukan sarana",
+        "E": "Rujukan medis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Rujukan spesimen). Temuan klinis utama pada skenario secara langsung mendukung pilihan Rujukan spesimen dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Rujukan spesimen merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Rujukan kesehatan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Rujukan pasien kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Rujukan sarana kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Rujukan medis kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 50,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Dokter puskesmas ingin memberikan informasi tentang cara menyusui kepada ibu-ibu muda yang buta huruf. Apakah metode promosi kesehatan yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Film",
+        "B": "Booklet",
+        "C": "Flyer",
+        "D": "Poster",
+        "E": "Leaflet"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Film). Temuan klinis utama pada skenario secara langsung mendukung pilihan Film dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Film merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Booklet kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Flyer kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Poster kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Leaflet kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 51,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Dokter ingin tahu hubungan antara pemakaian kontrasepsi IUD dan perdarahan uterus abnormal (PUA). Dari 300 orang yang PUA 100 di antaranya adalah pengguna IUD dan 75 orang yang tidak PUA hanya 10 orang pengguna IUD. Apakah metode penelitian yang dilakukan oleh dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Potong lintang",
+        "B": "Studi survei",
+        "C": "Kasus kontrol",
+        "D": "Kohort",
+        "E": "Experimental"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Kasus kontrol). Temuan klinis utama pada skenario secara langsung mendukung pilihan Kasus kontrol dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Potong lintang kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Studi survei kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Kasus kontrol merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Kohort kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Experimental kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 52,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sekelompok tim peneliti mempelajari efek pemberian suplemen zat besi terhadap kadar Hb remaja putri. Dinilai kadar Hb sebelum pemberian dan setelah pemberian suplemen. Hasil penilaian distribusi data adalah 0.0005. Apa uji hipotesa yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Independent t-test",
+        "B": "Korelasi Pearson",
+        "C": "One way anova",
+        "D": "Wilcoxon",
+        "E": "Aired T-test"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah D (Wilcoxon). Temuan klinis utama pada skenario secara langsung mendukung pilihan Wilcoxon dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Independent t-test kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Korelasi Pearson kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. One way anova kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Wilcoxon merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Aired T-test kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 53,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter bekerja di perusahaan tour and travel yang mengelola dan mempersiapkan ratusan calon jamaah umroh dalam sebuah kabupaten. Dokter tersebut bertugas melakukan vaksin meningitis yang diwajibkan untuk setiap jamaah umroh oleh pemerintah sebelum berangkat ke tanah suci. Termasuk apakah jenis pencegahan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Early diagnosis and prompt treatment",
+        "B": "Disability limitation",
+        "C": "Specific protection",
+        "D": "Health promotion",
+        "E": "Rehabilitation"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Specific protection). Temuan klinis utama pada skenario secara langsung mendukung pilihan Specific protection dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Early diagnosis and prompt treatment kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Disability limitation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Specific protection merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Health promotion kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Rehabilitation kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 54,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Tim peneliti hendak membuat studi yang melibatkan satu kabupaten sebagai populasinya. Tim tersebut memilih beberapa kecamatan. Dari beberapa kecamatan yang sudah dipilih, peneliti memilih beberapa desa. Dari beberapa desa yang sudah dipiliih, peneliti memilih beberapa Rukun Warga (RW). Begitu juga dengan tingkatan Rukun Tetangga (RT). Rukun Tetangga yang sudah didapat, tim peneliti memilih secara acak kepala keluarga yang dijadikan sampel. Apa Teknik pengambilan sampel yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Multistage sampling",
+        "B": "Cluster sampling",
+        "C": "Stratified sampling",
+        "D": "Quota sampling",
+        "E": "Simple random sampling"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah A (Multistage sampling). Temuan klinis utama pada skenario secara langsung mendukung pilihan Multistage sampling dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Multistage sampling merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Cluster sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Stratified sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Quota sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Simple random sampling kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 55,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang tim peneliti membuat riset terkait factor – factor yang berkaitan dengan stunting di Desa Cilembu, Kabupaten Sumedang. Uji hipotesa yang digunakan adalah chi square untuk setiap variable. Berikut adalah hasil penelitian tersebut. Dari semua variable independen yang dinilai, setelah dilakukan Analisa statistik manakah variable yang berperan sebagai factor risiko dari stunting?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berat badan lahir rendah, Tingkat Pendidikan ibu, dan paparan asap rokok saat hamil",
+        "B": "Paparan asap rokok saat hamil dan Tingkat Pendidikan ibu",
+        "C": "Paparan asap rokok saat hamil",
+        "D": "Usia ibu saat menikah",
+        "E": "Berat badan lahir rendah"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah B (Paparan asap rokok saat hamil dan Tingkat Pendidikan ibu). Temuan klinis utama pada skenario secara langsung mendukung pilihan Paparan asap rokok saat hamil dan Tingkat Pendidikan ibu dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berat badan lahir rendah, Tingkat Pendidikan ibu, dan paparan asap rokok saat hamil kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Paparan asap rokok saat hamil dan Tingkat Pendidikan ibu merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Paparan asap rokok saat hamil kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Usia ibu saat menikah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Berat badan lahir rendah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 56,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter bertugas sebagai ketua program pencegahan diare di suatu puskesmas. Dokter tersebut ingin melihat profil kesehatan puskesmas terkait kasus diare. Pada data 2021 didapatkan jumlah kasus baru diare sebanyak 300 orang. Sedangkan data pada tahun 2019- 2020 jumlah kasus diare sebesar 500 orang. Diketahui dari data bahwa daerah tersebut memiliki jumlah penduduk 3.000 orang. Berapakah insedensi kumulatif kasus diare pada tahun 2021 di wilayah tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "15%",
+        "B": "20%",
+        "C": "10%",
+        "D": "25%",
+        "E": "5%"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (10%). Temuan klinis utama pada skenario secara langsung mendukung pilihan 10% dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 15% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. 20% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. 10% merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. 25% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 5% kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 57,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Telah terjadi peningkatan angka kejadian DBD di sekitar wilayah kerja puskesmas A. Menanggapi masalah tersebut, dokter puskesmas berencana melakukan pemberantasan sarang nyamuk (PSN) dengan memberi bubuk pada bak mandi-bak mandi setiap rumah warga. Termasuk apakah jenis tindakan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Upaya kesehatan perseorangan tersier",
+        "B": "Upaya kesehatan perseorangan sekunder",
+        "C": "Upaya kesehatan masyarakat primer",
+        "D": "Upaya kesehatan masyarakat sekunder",
+        "E": "Upaya kesehatan perseorangan primer"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah C (Upaya kesehatan masyarakat primer). Temuan klinis utama pada skenario secara langsung mendukung pilihan Upaya kesehatan masyarakat primer dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Upaya kesehatan perseorangan tersier kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Upaya kesehatan perseorangan sekunder kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Upaya kesehatan masyarakat primer merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Upaya kesehatan masyarakat sekunder kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Upaya kesehatan perseorangan primer kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 58,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Kasus Anencephaly merupakan kelainan kongenital yang terjadi akibat kurangnya asam folat pada ibu hamil. Dokter spesialis kandungan dan dokter spesialis anak hendak meneliti factor – factor lain yang mempengaruhinya, karena sekalipun kasus ini jarang terjadi, namun memberikan dampak yang cukup berarti. Desain studi apakah yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kasus control",
+        "B": "Uji klinis",
+        "C": "Potong lintang",
+        "D": "Kohort",
+        "E": "Laporan kasus"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Laporan kasus). Temuan klinis utama pada skenario secara langsung mendukung pilihan Laporan kasus dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kasus control kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Uji klinis kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Potong lintang kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Kohort kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Laporan kasus merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    },
+    {
+      "nomor": 59,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Penyakit Avian Influenza bermula di suatu provinsi di Cina pada September 2004. Angka kejadian Avian Influenza meningkat lebih dari 2 kali lipat dalam 1 bulan dan menginfeksi 3 provinsi yang berbeda di Cina. Dalam 3 bulan Avian Influenza menyebar ke Negara Hongkong, Taiwan, Vietnam, Bangkok, Thailand, dan Indonesia. Jumlah kasus mencapai 1750 dalam waktu 3 bulan. Apakah kejadian epidemiologi yang sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epidemik",
+        "B": "Kejadian Luar Biasa (KLB)",
+        "C": "Endemik",
+        "D": "Outbreak",
+        "E": "Pandemik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus IKM & Biostatistik ini, jawaban yang paling tepat adalah E (Pandemik). Temuan klinis utama pada skenario secara langsung mendukung pilihan Pandemik dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epidemik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Kejadian Luar Biasa (KLB) kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Endemik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Outbreak kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Pandemik merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      }
+    }
+  ]
+}

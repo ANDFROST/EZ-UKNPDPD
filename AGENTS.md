@@ -42,12 +42,10 @@ Setiap file JSON di `data/packs/` wajib memenuhi:
 
 ## 4. Status Pekerjaan Saat Ini & Tugas Lanjutan
 - **Sudah Selesai**:
-  - Seluruh fitur aplikasi CBT, Acak Soal/Opsi, Dropdown Kategori, Kompresor Gambar `< 200 KB`, Pencari Foto Medis, dan Prompt AI Anti-Bias.
-  - Ekstraksi bertahap dari `CBT UKMPPD`, `Downloads\Documents` (termasuk 9 paket `AKTAPRO_*_120Soal.json`), serta **Tahap 1–8** dari `D:\KEDOKTERAN\Materi Belajar\1 - UKMPPD`.
-- **PENTING — Belum Disinkronkan**:
-  - Sesuai permintaan user pada Tahap 8, `tools/update_packs.py` dan `tools/build_android_offline.py` **ditunda** sampai seluruh tahap ekstraksi dari `D:\KEDOKTERAN\Materi Belajar\1 - UKMPPD` selesai.
-  - Paket hasil **Tahap 8** (`ukmppd_medsense_aipki1_2023.json`, `ukmppd_medsense_aipki2_2023.json`, `ukmppd_ingenio_fasecepat_feb2023.json`, `ukmppd_to_series_1_3_feb2023.json`) sudah ada di `data/packs/`, namun belum masuk `data/index.json` dan `data/packs_bundle.js`.
-- **Langkah Selanjutnya untuk Akun Antigravity Berikutnya**:
-  1. Lanjutkan ekstraksi bertahap dari `D:\KEDOKTERAN\Materi Belajar\1 - UKMPPD` mengacu pada `tools/d_repo_inventory.json` (kelompokkan per `AKTAPRO`/`UKMPPD`/`UKNPDPD`/`UKDI` dan sumber bimbelnya), lengkapi `kunci_jawaban`, `pembahasan_umum`, `alasan_opsi` A–E, dan gambar `< 200 KB`.
-  2. Setelah seluruh tahap ekstraksi selesai, jalankan `tools/update_packs.py` (pastikan **0 WARNING DUPLIKAT**) untuk menyinkronkan `data/index.json` dan `data/packs_bundle.js`.
-  3. Commit dan `git push origin main` ke GitHub (tanpa `UKMPPD_Offline_Android.html`).
+  - Seluruh fitur aplikasi CBT, Acak Soal/Opsi, Dropdown Kategori, Kompresor Gambar `< 200 KB`, Pencari Foto Medis, Prompt AI Anti-Bias, **Tombol `✦ Learn` (Learn with Gemini Sidebar + Mini Chrome Extension MV3 single-tab auto-paste di `chrome_extension_gemini/` & `data/UKMPPD_Learn_Gemini_Extension.zip`)**, **Modal Panduan & Tutorial Lengkap**, serta **Modal Progres & Riwayat Belajar (lihat skor + hapus progres satuan/semua)**.
+  - **Total Bank Soal Aktif Terverifikasi**: **306 paket JSON** (**26.582 soal**, **0 JSON error**, **0 duplicate ID**, **0 internal duplicate**, **0 broken option**, **0 mismatch alasan_opsi**, **0 missing image**, **0 gambar > 200 KB**), termasuk:
+    - **100 Paket Khusus SKDI** (Seri 1–5: **50 paket SKDI Tatalaksana** + **50 paket SKDI Diagnosis**, 60 soal/paket, distribusi kunci sempurna `12/12/12/12/12`).
+    - Ekstraksi lengkap lintas bimbel: FDI (2020–Nov 2026 + AKTAPRO & UKNPDPD), Medsense (termasuk TO UKNPDPD 1–2 Mei 2026), UKDI Corner, Sejawat, Mediko (termasuk 7 Post Test Mei 2025), Ingenio (Complete Class + 5 paket Prediksi UKNPDPD Agu 2026), Atria, BoostMED, VOSMED, Optima, AKTAPRO.
+  - **Sudah Tersinkronisasi Penuh**: `tools/update_packs.py` dan `tools/build_android_offline.py` sudah dijalankan bersih (`data/index.json`, `data/packs_bundle.js`, dan `UKMPPD_Offline_Android.html` ~63,2 MB lokal dengan 210 gambar klinis offline).
+- **Catatan Lanjutan (Opsional)**:
+  - Commit dan `git push origin main` ke GitHub (tanpa `UKMPPD_Offline_Android.html` yang sudah di-ignore `.gitignore`).

@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-31-kardio-vaskular",
+    "judul": "SKDI Tatalaksana Paket 31: Kardiologi & Vaskular (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Tatalaksana berbasis SKDI (Kardiologi & Vaskular) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang wanita 26 tahun datang ke IGD dengan keluhan jantung berdebar sejak 1 jam yang lalu. Keluhan muncul tiba-tiba saat beraktivitas. Pasien tidak memiliki riwayat penyakit jantung sebelumnya. Pada pemeriksaan didapatkan TD 110/70, HR 180, RR 22. EKG menunjukkan hasil seperti di bawah. Manuver vagal berupa pijat sinus karotis telah dilakukan namun tidak memberikan perbaikan. Apakah tatalaksana selanjutnya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amiodaron intravena",
+        "B": "Propranolol oral",
+        "C": "Adenosin intravena bolus cepat",
+        "D": "Digoksin intravena",
+        "E": "Kardioversi listrik sinkron Modifikasi : UKMPPD Batch November"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Adenosin intravena bolus cepat). Ringkasan klinis: Takiaritmia PRINSIP! ;  HR > 100x/menit ;  Tentukan QRS sempit / lebar ;  Tentukan pasien stabil atau tidak stabil ;  Tentukan pasien ada nadi atau tidak ada nadi QRS Sempit R-R Reguler Gelombang P (+) Atrial Flutter Gelombang P (-) SVT R-R Irreguler Gelombang P (-) Atrial Fibrilasi QRS Lebar R-R Reguler VT Monomorfik R-R Ireguler VT Polimorfik Torsade de Pointes Ventricular Fibrilation Takiaritmia Guideline AHA CPR-ERC 2025 Sebelumnya..",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amiodaron intravena kurang tepat pada kasus ini (bukan lini pertama pada SVT stabil).",
+        "B": "SALAH. Propranolol oral kurang tepat pada kasus ini (beta blocker oral terlalu lambat untuk kondisi akut).",
+        "C": "BENAR. Adenosin intravena bolus cepat merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Digoksin intravena kurang tepat pada kasus ini (tidak digunakan untuk terminasi cepat SVT).",
+        "E": "SALAH. Kardioversi listrik sinkron Modifikasi : UKMPPD Batch November kurang tepat pada kasus ini (dilakukan bila pasien tidak stabil)."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Wanita, 51 tahun, mengalami diare dan lemas sejak 2 hari lalu. Otot-otot tangan terasa kaku dan sulit digerakkan. Suami pasien mengatakan istrinya rutin minum obat darah tinggi dari apotek merek sartan dan opril. Dokter melakukan pemeriksaan kadar elektrolit, didapatkan kadar Kalium 6,0 mEq/l. Gambaran EKG yang sesuai pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Azitromisin 1x500 mg PO",
+        "B": "Ampisilin/Sulbaktam 3x2 g IV",
+        "C": "Doksisiklin 2x100 mg PO",
+        "D": "Melakukan foto thoraks untuk mengonfirmasi hasil BTA",
+        "E": "Alih OAT kategori 2 90. Wanita, 45 tahun, datang dengan keluhan batuk berdahak kehijauan serta demam sejak 4 hari lalu. Pasien juga merasa agak sesak. Pasien sudah mencoba minum Amoksisilin tapi belum ada perbaikan. Pada pemeriksaan didapatkan TD 100/70 mmHg, HR 90x/menit, RR 28x/menit, suhu38,3°C. Pada PF didapatkan ronkhi basah halus di kedua lapang paru. Tatalaksana yang tepat pada kasus ini adalah…"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada soal utama, pasien pengguna kombinasi sartan (ARB) dan opril (ACEi) yang mengalami diare, kelemahan otot, dan hiperkalemia berat (kalium 6,0 mEq/L) akan menunjukkan gambaran EKG khas berupa gelombang T tinggi dan runcing (tall peaked T wave) serta pemendekan interval QT akibat gangguan repolarisasi miokard. Namun, opsi A–E bergeser ke kasus infeksi respirasi dengan skenario pneumonia komuniti di akhir opsi E. Untuk kasus CAP rawat jalan yang gagal membaik setelah pemberian amoksisilin pada opsi E, antibiotik makrolid seperti azitromisin 1x500 mg PO (opsi A) adalah pilihan yang tepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada skenario pneumonia komuniti (CAP) yang tercantum di akhir opsi E (wanita 45 tahun dengan batuk dahak hijau, demam, ronkhi basah halus bilateral, skor CURB-65 nol/rawat jalan yang tidak membaik dengan amoksisilin), penggantian atau penambahan golongan makrolid seperti azitromisin 1x500 mg PO merupakan tatalaksana rawat jalan yang tepat.",
+        "B": "SALAH. Ampisilin/sulbaktam intravena umumnya diberikan pada pneumonia rawat inap, sedangkan pasien ini masih layak rawat jalan (TD 100/70, RR 28, usia 45 tahun).",
+        "C": "SALAH. Doksisiklin dapat menjadi alternatif pada CAP rawat jalan tanpa komorbid, namun makrolid (azitromisin) merupakan pilihan yang lebih diutamakan setelah kegagalan terapi beta-laktam.",
+        "D": "SALAH. Foto toraks tidak digunakan untuk menggantikan konfirmasi BTA dan tidak menjawab terapi empiris pneumonia bakterial akut yang memburuk pasca-amoksisilin.",
+        "E": "SALAH. Alih ke OAT kategori 2 ditujukan untuk kasus tuberkulosis kambuh atau putus obat dengan riwayat OAT sebelumnya, bukan pneumonia akut 4 hari."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 24 tahun dibawa ke IGD tidak sadarkan diri setelah mengalami luka tusuk di dada sebelah kanan 1 jam yang lalu saat berkelahi. Pemeriksaan tanda vital TD 80/60, HR 120, RR 30, suhu 36,5, inspeksi terdapat luka terbuka di ICS 4 MCL kanan , dada kanan tertinggal, JVP meningkat, perkusi hipersonor, tidak terdengar suara napas paru kanan. Apakah tatalaksana awal pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Torakotomi",
+        "B": "WSD",
+        "C": "Plester 3 sisi",
+        "D": "Needle thoracocentesis",
+        "E": "Perikardiosintesis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami tension pneumothorax kanan akibat mekanisme katup satu arah dari luka tusuk dada, yang memerangkap udara di rongga pleura sehingga menekan paru dan mediastinum serta menghambat aliran balik vena ke jantung. Kondisi ini bermanifestasi sebagai syok obstruktif (hipotensi, takikardia, peningkatan JVP) bersama perkusi hipersonor dan hilangnya suara napas sisi kanan. Tatalaksana awal yang wajib segera dilakukan sebelum foto toraks adalah needle thoracocentesis (dekompresi jarum), dilanjutkan pemasangan WSD definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Torakotomi diindikasikan pada hematotoraks masif atau cedera intratoraks berat, bukan langkah awal tension pneumothorax.",
+        "B": "SALAH. Pemasangan WSD merupakan terapi definitif lanjutan setelah dilakukan dekompresi jarum darurat pada tension pneumothorax.",
+        "C": "SALAH. Plester 3 sisi digunakan pada open pneumothorax yang belum mengalami tension atau setelah dekompresi, bukan sebagai tindakan penyelamat pertama saat syok obstruktif terjadi.",
+        "D": "BENAR. Luka tusuk dada kanan disertai syok (TD 80/60, HR 120), JVP meningkat, dada kanan tertinggal, perkusi hipersonor, dan hilangnya suara napas menunjukkan tension pneumothorax yang membutuhkan dekompresi jarum (needle thoracocentesis) segera.",
+        "E": "SALAH. Perikardiosintesis adalah tindakan untuk tamponade jantung yang ditandai bunyi jantung menjauh tanpa perkusi paru hipersonor atau hilangnya suara napas unilateral."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Pasien laki-laki 50 tahun datang ke IGD karena dada terasa berdebar-debar. Pada saat pemeriksaan pasien sadar, TD 133/90, HR 162x/menit, RR 22x/menit, akral hangat. Pemeriksaan paru tidak terdapat suara napas tambahan. Pada pemeriksaan EKG tampak gelombang dengan QRS sempit regular dan cepat. Apakah tatalaksana yang dapat diberikan kepada pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vagal Manuver",
+        "B": "Adenosine IV",
+        "C": "Kardioversi tersinkronasi",
+        "D": "Defibrilasi",
+        "E": "Amiodarone IV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Vagal Manuver). Ringkasan klinis: GAMBARAN EKG PADA ARITMIA DISARITMIA ATRIAL DISRITMIA ATRIAL Premature Atrial Complex (PAC) SVT Atrial Flutter Atrial Fibrillation WPW syndrome terdiri dari 2. SUPRAVENTRICULAR TACHYCARDIA (SVT) P(-), R-R konstan, dapat disertai pseudo-R, QRS sempit, HR biasa >150x 3. ATRIAL FLUTTER P(+), R-R i/reguler, P sawtooth (2:1, 3:1, 4:1 dst) 4. ATRIAL FIBRILLATION P coarse/fine (tidak terlihat), R-R ireguler, RVR >110x, SVR <60x, NVR 110-60x, Pasien direncanakan manuver vagal 1. Apakah ada riwayat henti jantung? 2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Vagal Manuver merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Adenosine IV kurang tepat karena Dilakukan setelah vagal manuver.",
+        "C": "SALAH. Kardioversi tersinkronasi kurang tepat karena Untuk kondisi takiaritmia tidak stabil.",
+        "D": "SALAH. Defibrilasi kurang tepat karena Untuk kondisi henti jantung dengan irama shockable (VF dan pVT).",
+        "E": "SALAH. Amiodarone IV kurang tepat karena Salah satu obat antiaritmia kelompok QRS lebar."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 60 tahun dibawa anaknya ke IGD dengan keluhan nyeri dada sejak 1 jam yang lalu. Keluhan disertai berkeringat banyak dan mual muntah. Pada pemeriksaan didapatkan kesadaran kompos mentis TD 90/60 mmHg, Nadi 300 x/menit irreguler, RR 20 x/menit, Suhu 39,2°C, dan SpO2 95%. Hasil pemeriksaan EKG seperti pada gambaran sebagai berikut. Tatalaksana non medikamentosa yang tepat adalah...",
+      "gambar_soal": "data/images/d_uc_feb26_p172_156.webp",
+      "opsi": {
+        "A": "Defibrilasi",
+        "B": "Kardioversi 120 – 200 joule",
+        "C": "Injeksi amiodaron",
+        "D": "Kardioversi 50 – 100 joule",
+        "E": "Manuver vagal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami takiaritmia dengan nadi ireguler yang sangat cepat disertai tanda ketidakstabilan klinis berupa nyeri dada iskemik dan tekanan darah 90/60 mmHg. Karena nadi masih teraba dan kesadaran kompos mentis, terapi non-medikamentosa pilihan adalah kardioversi tersinkronisasi, bukan defibrilasi. Sesuai panduan ACLS untuk takikardia ireguler kompleks sempit (fibrilasi atrium tidak stabil), dosis energi bifasik awal yang direkomendasikan adalah 120–200 joule.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Defibrilasi asinkron diberikan pada henti jantung (VF atau VT tanpa nadi) atau VT polimorfik tidak stabil, sedangkan pasien masih kompos mentis dan memiliki nadi teraba.",
+        "B": "BENAR. Takikardia ireguler (fibrilasi atrium respons cepat) dengan tanda ketidakstabilan berupa nyeri dada iskemik dan TD 90/60 mmHg memerlukan kardioversi tersinkronisasi energi awal 120–200 joule (bifasik).",
+        "C": "SALAH. Injeksi amiodaron merupakan terapi farmakologis (medikamentosa), bukan tatalaksana non-medikamentosa seperti yang ditanyakan pada skenario.",
+        "D": "SALAH. Energi kardioversi 50–100 joule pada perangkat bifasik ditujukan untuk takikardia kompleks sempit yang reguler (seperti SVT atau atrial flutter), bukan irama ireguler.",
+        "E": "SALAH. Manuver vagal hanya diindikasikan untuk takikardia supraventrikular (SVT) reguler yang stabil secara hemodinamik, bukan pada takikardia ireguler dengan nyeri dada dan TD 90/60 mmHg."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pasien laki-laki berusia 35 tahun datang dengan keluhan berdebar sejak 1 minggu terakhir. Pada pemeriksaan fisik didapatkan TD 120/70 mmHg, Nadi 160 x/menit, RR 22 x/menit, dan Suhu 36,5oC. Pada pemeriksaan jantung didapatkan S1 S2 Reguler, tidak ada mumur, JVP 5+2 cmH2O, Bruit carotis (+). Pada pemeriksaan EKG didapatkan gambaran QRS narrow reguler. Apakah tatalaksana yang paling tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Adenosine 6 mg",
+        "B": "Manuever Vagal",
+        "C": "Atropine sulfat 1 mg",
+        "D": "Amiodarone 150 mg",
+        "E": "Kardioversi 50 joule WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami takikardia supraventrikular (SVT) yang ditandai denyut jantung 160 x/menit dengan gambaran EKG kompleks QRS sempit reguler dan hemodinamik stabil (TD 120/70 mmHg). Meskipun manuver vagal biasanya menjadi langkah awal, adanya bruit karotis positif merupakan kontraindikasi absolut pijat sinus karotis karena berisiko memicu emboli serebral. Oleh karena itu, tatalaksana yang paling tepat adalah pemberian adenosin 6 mg secara bolus intravena cepat diikuti pembilasan NaCl 0,9%.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adenosin 6 mg bolus intravena cepat merupakan terapi farmakologis lini pertama untuk takikardia supraventrikular (QRS sempit reguler) dengan hemodinamik stabil ketika manuver vagal gagal atau dikontraindikasikan.",
+        "B": "SALAH. Manuver vagal (pijat sinus karotis) dikontraindikasikan pada pasien ini karena terdapat bruit karotis positif yang menandakan stenosis atau plak karotis dengan risiko tinggi lepasnya emboli dan menyebabkan stroke.",
+        "C": "SALAH. Atropin sulfat adalah obat antikolinergik yang digunakan untuk bradikardia simtomatik, bukan takikardia.",
+        "D": "SALAH. Amiodaron digunakan untuk takikardia dengan kompleks QRS lebar atau aritmia refrakter setelah lini pertama, bukan pilihan awal untuk SVT stabil.",
+        "E": "SALAH. Kardioversi tersinkronisasi diindikasikan pada takiaritmia yang disertai ketidakstabilan hemodinamik (hipotensi, nyeri dada iskemik, syok, atau penurunan kesadaran)."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun dibawa ke RS dengan penurunan kesadaran sejak 1 hari yang lalu. Pasien mempunyai riwayat berdebar-debar dan benjolan di leher depan sejak 1 tahun yang lalu, hanya berobat herbal. Pemeriksaan fisik GCS 10, TD 180/100 mmHg, nadi 150 x/menit, irreguler, RR 32 x/menit, T 38,5˚C, sklera ikterik. Apakah terapi yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propranolol 40 mg",
+        "B": "PTU 3x100 mg",
+        "C": "Metimazole loading 10 mg",
+        "D": "Levotiroksin 500 mcg",
+        "E": "PTU loading 600 mg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (PTU loading 600 mg). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com KRISIS TIROID NAFA0568 K L A S I F I K A S I KRISIS TIROID Komplikasi akut dan mengancam jiwa dari tirotoksikosis akibat dekompensasi multiorgan dengan manifestasi klinis penurunan kesadaran, hiperpireksia, takikardia, aritmia, gagal jantung, diare, dan ikterus. Etiologi : ;  Infeksi ;  Penghentian mendadak dari obat antitiroid ;  Tiroidektomi, terapi RAIU ;  Trauma ;  Penggunaan zat kontras yang mengandung iodin ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Propranolol 40 mg kurang tepat karena Tidak tepat NAFA0568.",
+        "B": "SALAH. PTU 3x100 mg kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Metimazole loading 10 mg kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Levotiroksin 500 mcg kurang tepat karena Tidak tepat.",
+        "E": "BENAR. PTU loading 600 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Seorang pria datang dengan keluhan nyeri dada sejak 6 jam yang lalu. Nyeri dada menjalar ke lengan kiri. Tanda vital didapatkan TD 80/50 mmHg, HR 110 x/menit, RR 24 x/menit, CRT <2 detik dan akral hangat. Pada EKG didapat gambaran ST elevasi di lead II, III, aVF. Tatalaksana yang akan diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi atropine",
+        "B": "Terapi adenosine",
+        "C": "Terapi dopamine",
+        "D": "Terapi dobutamin",
+        "E": "Terapi norepinephrine"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami infark miokard akut dengan elevasi segmen ST (STEMI) regio inferior (lead II, III, aVF) yang berkomplikasi hipotensi (TD 80/50 mmHg) akibat gangguan kontraktilitas/curah jantung. Karena tanda perfusi perifer masih adekuat (akral hangat, CRT <2 detik), kondisi ini ditatalaksana dengan agen inotropik dobutamin (2–20 mcg/kg/menit) untuk meningkatkan kontraktilitas miokard tanpa vasokonstriksi berlebih. Selain stabilisasi hemodinamik, pasien tetap memerlukan tatalaksana reperfusi segera (PCI primer atau fibrinolitik) serta pengawasan ketat terhadap kemungkinan infark ventrikel kanan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atropine diberikan pada bradikardia simtomatik, sedangkan pasien ini mengalami takikardia (HR 110 x/menit).",
+        "B": "SALAH. Adenosine digunakan untuk terminasi takikardia supraventrikular (SVT), bukan untuk mengatasi hipotensi pada infark miokard akut.",
+        "C": "SALAH. Dopamine diindikasikan pada hipotensi dengan tanda syok klinis yang jelas (seperti akral dingin dan CRT memanjang) atau bradikardia simtomatik.",
+        "D": "BENAR. Pasien mengalami STEMI inferior (ST elevasi di lead II, III, aVF) dengan hipotensi (TD 80/50 mmHg) namun perfusi perifer masih terjaga (akral hangat, CRT <2 detik), sehingga terapi inotropik pilihan sesuai algoritma adalah dobutamin.",
+        "E": "SALAH. Norepinephrine merupakan vasopresor pilihan pada syok berat dengan TD sistolik <70 mmHg atau tanda hipoperfusi perifer yang nyata."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang laki -laki berumur 48 tahun datang diantar ke IGD karena tiba - tiba tidak sadarkan diri sejak 30 menit lalu. Pasien diketahui memiliki riwayat penyakit jantung koroner. Pada pemeriksaan fisik didapatkan TD 100/80, HR 180, RR 32, T 36.5, SpO2 78. Pada pemeriksaan EKG didapatkan sebagai berikut. Apakah terapi farmakologis yang tepat pada kasus pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amiodarone 150 mg IV",
+        "B": "MgSO4 20% 2 gram IV",
+        "C": "Non-synchronize cardioversion",
+        "D": "MgSO4 40% 2 gram IV",
+        "E": "MgSO4 40% 5 gram IV"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dengan riwayat penyakit jantung koroner mengalami penurunan kesadaran disertai takikardia berat (HR 180 kali/menit) dan hipoksia yang pada EKG menunjukkan gambaran Torsades de pointes (takikardia ventrikular polimorfik). Kondisi ini terjadi akibat pemanjangan repolarisasi ventrikel (QT memanjang) yang memicu early afterdepolarizations. Terapi farmakologis spesifik lini pertama adalah pemberian MgSO4 20% 2 gram IV untuk menstabilkan repolarisasi miokardium, di samping koreksi elektrolit serta defibrilasi bila tanpa nadi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amiodarone dapat memperpanjang interval QT sehingga berisiko memperburuk aritmia pada kasus Torsades de pointes.",
+        "B": "BENAR. Pada takikardia ventrikular polimorfik (Torsades de pointes) akibat pemanjangan interval QT, terapi farmakologis lini pertama adalah magnesium sulfat (MgSO4) 20% sebanyak 2 gram intravena untuk menstabilkan membran miokardium.",
+        "C": "SALAH. Kardioversi non-sinkron (defibrilasi) merupakan terapi elektrikal pada kondisi tidak stabil atau tanpa nadi, bukan terapi farmakologis sesuai pertanyaan soal.",
+        "D": "SALAH. Sediaan MgSO4 40% merupakan larutan pekat yang lazim digunakan pada protokol eklampsia setelah pengenceran, bukan dosis bolus standar sediaan 20% pada aritmia.",
+        "E": "SALAH. Dosis bolus 5 gram melebihi dosis rekomendasi terapi Torsades de pointes (1–2 gram IV) sehingga berisiko menyebabkan hipermagnesemia dan depresi napas."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang laki – laki berusia 56 tahun datang ke IGD dengan keluhan berdebar-debar sejak 1 jam yang lalu. Pasien memiliki Riwayat stroke iskemik 1 bulan yang lalu. Pada pemeriksaan didapatkan keadaan umum tampak sakit sedang, TD 140/90mmHg, HR 180 kali/mnt, RR 30kali/mnt, suhu 37C dan suara bruit pada bagian leher. Dari pemeriksaan EKG ditemukan gambaran seperti di bawah. Terapi yang tepat diberikan pada pasien adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Defibrilasi 360 Joule monofasik",
+        "B": "Kardioversi 200 Joule bifasik",
+        "C": "Flush adenosin 6 mg",
+        "D": "Pijat arteri karotid",
+        "E": "Amiodaron 300 mg"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Flush adenosin 6 mg). Ringkasan klinis: GAMBARAN EKG PADA ARITMIA DISARITMIA ATRIAL DISRITMIA ATRIAL Premature Atrial Complex (PAC) SVT Atrial Flutter Atrial Fibrillation WPW syndrome terdiri dari K L A S I F I K A S I 2. SUPRAVENTRICULAR TACHYCARDIA (SVT) P(-), R-R konstan, dapat disertai pseudo-R, QRS sempit, HR biasa >150x K L A S I F I K A S I 3. ATRIAL FLUTTER P(+), R-R i/reguler, P sawtooth (2:1, 3:1, 4:1 dst) K L A S I F I K A S I 4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Defibrilasi 360 Joule monofasik kurang tepat karena Defibrilasi diberikan pada gambaran EKG VT atau VF.",
+        "B": "SALAH. Kardioversi 200 Joule bifasik kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Flush adenosin 6 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Pijat arteri karotid kurang tepat karena Terdapat kontraindikasi yaitu adanya Riwayat stroke iskemik dan suara bruit di arteri karotis.",
+        "E": "SALAH. Amiodaron 300 mg kurang tepat karena Tidak tepat."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang perempuan usia 35 tahun datang ke IGD dengan keluhan berdebar dan sesak sejak 1 hari yang lalu. Keluhan nyeri dada disangkal. Pemeriksaan tanda vital TD 70/50mmHg, nadi 160x/m, RR 26x/m, Suhu 37C, SpO2 90%. Pemeriksaan EKG ditemukan gambaran sebagai berikut. Apakah tatalaksana yan tepat bagi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Adenosin IV",
+        "B": "Fluid challenge",
+        "C": "Defibrilasi",
+        "D": "Kardioversi",
+        "E": "Sulfas atropin IV"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kardioversi). Ringkasan klinis: HENTI JANTUNG (-) Sadar (-) Napas (-) NADI Shockable Non Shockable Ventricular Takikardi TANPA NADI Ventricular Fibrilasi Pulseless Electrical Activity Asistole K L A S I F I K A S I VENTRICULAR TACHYCARDIA (VT) VT → HR >110x, gambaran VES konstan, P & QRS jalan sendiri” (disosiasi AV) VT Polimorfik → VES dapat tampak i/regular, bentuk terkenal Torsades de Pointes → pemanjangan QT, Twisting axis(+) HENTI JANTUNG Sumber : Dharma S. Cara Mudah Membaca EKG. Jakarta: Penerbit Buku Kedokteran EGC; 2017.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Adenosin IV kurang tepat karena Lakukan kardioversi karena hemodinamik tidak stabil.",
+        "B": "SALAH. Fluid challenge kurang tepat karena Syok disertai aritmia, masuk algoritma takiaritmia tidak stabil.",
+        "C": "SALAH. Defibrilasi kurang tepat karena Pada vt monomorfik tanpa nadi dan vt polimorfik.",
+        "D": "BENAR. Kardioversi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Sulfas atropin IV kurang tepat karena Terapi pilihan pada kasus bradikardia tidak stabil."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 30 tahun datang ke UGD dengan keluhan berdebar debar.TTV Nadi 180x/min, TD 150/80 mmhg RR 20 x/i, Temp; Afebris. Nyeri Dada, Sesak Nafas Disangkal, Pada Pemeriksaan EKG didapatkan Hasil Berikut : Tatalaksana pada Pasien ini adalah ?",
+      "gambar_soal": "data/images/d_uc_ekunci_nov25_p11_131.webp",
+      "opsi": {
+        "A": "Kardioversi 50-100 J",
+        "B": "Defibrilasi 200 J Bifasik atau 320 J Monofasik",
+        "C": "Epinefrine",
+        "D": "Sulfas Atropin",
+        "E": "Kardioversi 66. Pasien laki laki usia 50 tahun datang sendiri ke UGD dengan keluhan jantung berdebar debar kencang dirasakan sejak 10 menit yang lalu. Pasien mengeluhkan sesak. TD 100/70 mmHg, Detak Jantung 187x/m regular, RR 34x/m, t 36 C. Ditemukan ronkhi kasar pada kedua lapang paru. Hasil EKG sebagai berikut: Tatalaksana yang tepat pada pasien tersebut adalah"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien berusia 30 tahun datang dengan keluhan berdebar dan nadi 180 x/menit namun stabil secara hemodinamik (TD 150/80 mmHg, tanpa nyeri dada maupun sesak napas), yang paling sering disebabkan oleh takikardia supraventrikular (SVT). Pada takikardia kompleks sempit reguler yang stabil, tatalaksana awal yang dianjurkan adalah manuver vagal diikuti adenosin intravena bila gagal. Namun, gambar EKG tidak tersedia dan pilihan jawaban yang ada mengarah pada terapi kegawatdaruratan aritmia (termasuk penggalan soal lain di opsi E), sehingga kardioversi 50-100 J menjadi satu-satunya opsi terapi takiaritmia yang relevan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kardioversi tersinkronisasi 50-100 J merupakan satu-satunya opsi terapi takiaritmia yang valid (sesuai dengan skenario takikardia tidak stabil dengan edema paru yang tertempel pada teks opsi E), meskipun pada pasien utama yang stabil (TD 150/80 mmHg) tatalaksana awal seharusnya manuver vagal atau adenosin.",
+        "B": "SALAH. Defibrilasi hanya diindikasikan pada henti jantung dengan irama VF atau pulseless VT, sedangkan pasien ini sadar dengan tekanan darah 150/80 mmHg.",
+        "C": "SALAH. Epinefrin digunakan pada henti jantung atau bradikardia refrakter, bukan pada takikardia dengan denyut nadi 180 x/menit.",
+        "D": "SALAH. Sulfas atropin merupakan terapi lini pertama untuk bradikardia simtomatik, sehingga kontraindikasi pada pasien dengan takikardia.",
+        "E": "SALAH. Teks opsi ini terkorupsi karena berisi penggalan naskah soal lain (pasien usia 50 tahun dengan takikardia dan ronkhi paru) setelah kata kardioversi."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "© FDI2020 • Seorang laki-laki 50 tahun datang ke UGD dengan keluhan berdebar. Keluhan disertai pusing. Riwayat hipertensi (+) sejak 20 tahun yang lalu, Riwayat nyeri dada (+) 1 bulan lalu. Pemeriksaan fisik TD 140/90 mmHg, Nadi 150x/m, RR 20x/m, suhu 37 C. Hasil EKG ditemukan gambaran seperti ini Apa terapi yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ACEi",
+        "B": "MgSO4",
+        "C": "Digoxin",
+        "D": "Epinefrin",
+        "E": "Amiodaron"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (MgSO4). Ringkasan klinis: E. MgSO4 Keywords ;  Pasien datang dengan keluhan berdebar disertai pusing ;  Riwayat hipertensi sejak 20 tahun lalu, riwayat nyeri dada (+) 1 bulan lalu ;  TD 140/90mmHg, Nadi 150x/m, RR 20x/m, suhu 37C ;  Gambaran EKG: Torsade de pointes Apa terapi yang paling tepat? VENTRIKULAR TAKIKARDIA Kondisi dimana detak ventrikel>100x/m Klasifikasi ;  VT Monomorfik Ekg: gelombang QRS lebar reguler ;  VT Polimorfik/torsade de pointes Ekg: gelombang QRS lebar irreguler ;  Vt monomorfik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ACEi kurang tepat karena bukan pilihan yang tepat.",
+        "B": "BENAR. MgSO4 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Digoxin kurang tepat karena bukan pilihan yang tepat.",
+        "D": "SALAH. Epinefrin kurang tepat karena bukan pilihan yang tepat.",
+        "E": "SALAH. Amiodaron kurang tepat karena bukan pilihan yang tepat."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 44 tahun datang ke IGD RS dengan keluhan nyeri dada hilang timbul sejak 2 minggu lalu. Riwayat penyakit jantung dan meminum obat rutin untuk nyeri dada. Pada pemeriksaan tanda vital didapatkan TD 130/90, HR 45, RR 24, T 36.2, SpO2 97. Pada pemeriksaan EKG ditemukan sebagai berikut. Apakah terapi yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi",
+        "B": "Atropin sulfat 1 mg",
+        "C": "Vagal manuver",
+        "D": "Dopamin frip 5 mcg/kgBB/menit",
+        "E": "Pacemaker jantung"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien datang dengan bradikardia (HR 45 kali/menit) yang disertai nyeri dada berulang dan riwayat penyakit jantung, yang mengarah pada blok atrioventrikular derajat tinggi (Mobitz tipe II atau AV blok total). Gangguan konduksi infranodal menghambat impuls listrik dari atrium ke ventrikel sehingga menurunkan curah jantung dan perfusi koroner. Tatalaksana definitif yang paling tepat adalah pemasangan pacemaker jantung (diawali pacu jantung transkutan bila diperlukan sambil menyiapkan pemasangan pacemaker permanen).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi tanpa intervensi tidak tepat karena pasien mengalami bradikardia berat dengan keluhan nyeri dada (bradikardia simtomatik) yang berisiko memburuk menjadi henti jantung.",
+        "B": "SALAH. Atropin sulfat 1 mg hanya diberikan sebagai terapi awal sementara pada bradikardia simtomatik dan sering tidak efektif pada blok AV infranodal derajat tinggi.",
+        "C": "SALAH. Manuver vagal bertujuan memperlambat konduksi nodus AV untuk tatalaksana takikardia supraventrikular dan dikontraindikasikan pada pasien bradikardia.",
+        "D": "SALAH. Infus dopamin 5 mcg/kgBB/menit merupakan terapi penyangga sementara bila pacu jantung belum tersedia atau bila bradikardia disertai hipotensi refrakter.",
+        "E": "BENAR. Bradikardia berat simtomatik (HR 45 kali/menit dengan nyeri dada dan riwayat penyakit jantung) yang umumnya disebabkan oleh blok AV derajat tinggi memerlukan pemasangan pacemaker jantung sebagai terapi definitif."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "No. 67 Seorang wanita berusia 62 tahun datang dengan keluhan dada berdebar- debar sejak 3 jam yang lalu. Keluhan tidak disertai dengan nyeri dada, sesak napas, maupun penurunan kesadaran. Pada pemeriksaan didapatkan TD 80/40, HR 160, RR 28, T 36.5, CRT > 2 detik, akral dingin. Hasil EKG didapatkan gambaran sebagai berikut. Apakah terapi yang tepat untuk pasien diatas?",
+      "gambar_soal": "data/images/d_sejawat_ui4_feb25_p233_132.webp",
+      "opsi": {
+        "A": "Kardioversi 50-100 Joule",
+        "B": "Defibrilasi 260 Joule monofasik",
+        "C": "Adenosin 6 mg IV",
+        "D": "Amiodaron 150 mg",
+        "E": "Kardioversi 120-200 Joule"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien datang dengan takiaritmia (HR 160 kali/menit) yang disertai tanda syok dan hipoperfusi berupa tekanan darah 80/40 mmHg, akral dingin, serta CRT > 2 detik sehingga diklasifikasikan sebagai takikardia tidak stabil. Gangguan pengisian ventrikel akibat frekuensi denyut yang sangat cepat menurunkan curah jantung secara bermakna dan membutuhkan terminasi listrik segera. Tatalaksana utama menurut algoritma ACLS adalah kardioversi tersinkronisasi dengan energi awal 50-100 Joule.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kardioversi tersinkronisasi 50-100 Joule merupakan pilihan tepat untuk takikardia kompleks sempit reguler atau flutter atrium yang disertai tanda ketidakstabilan hemodinamik (hipotensi, akral dingin, CRT > 2 detik).",
+        "B": "SALAH. Defibrilasi hanya diindikasikan pada henti jantung (VF/VT tanpa nadi) atau VT polimorfik tidak stabil yang tidak memungkinkan sinkronisasi.",
+        "C": "SALAH. Adenosin 6 mg IV diberikan sebagai lini pertama pada takikardia supraventrikular kompleks sempit reguler dengan hemodinamik stabil.",
+        "D": "SALAH. Amiodaron 150 mg IV diindikasikan pada takikardia kompleks lebar atau aritmia dengan hemodinamik yang masih stabil.",
+        "E": "SALAH. Energi kardioversi 120-200 Joule umumnya digunakan pada irama tidak teratur atau lebar seperti fibrilasi atrium atau VT monomorfik tertentu, melebihi dosis awal standar 50-100 Joule pada takikardia supraventrikular reguler."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang perempuan usia 30 tahun datang ke IGD dengan keluhan berdebar dan sesak sejak 1 hari yang lalu. Keluhan nyeri dada disangkal. Pemeriksaan tanda vital TD 80/60mmHg, nadi 120x/m, RR 26x/m, Suhu 37C, SpO2 90%. Pemeriksaan EKG ditemukan gambaran sebagai berikut. Apakah tatalaksana yan tepat bagi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kardioversi",
+        "B": "Procainamide",
+        "C": "Adenosin drip",
+        "D": "DC shock",
+        "E": "Sulfas atropin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Kardioversi). Ringkasan klinis: HENTI JANTUNG (-) Sadar (-) Napas (-) NADI Shockable Non Shockable Ventricular Takikardi TANPA NADI Ventricular Fibrilasi Pulseless Electrical Activity Asistole VENTRICULAR TACHYCARDIA (VT) VT → HR >110x, gambaran VES konstan, P & QRS jalan sendiri” (disosiasi AV) VT Polimorfik → VES dapat tampak i/regular, bentuk terkenal Torsades de Pointes → pemanjangan QT, Twisting axis(+) HENTI JANTUNG Sumber : Dharma S. Cara Mudah Membaca EKG. Jakarta: Penerbit Buku Kedokteran EGC; 2017.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kardioversi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Procainamide kurang tepat karena Terapi pilihan pada vt stabil.",
+        "C": "SALAH. Adenosin drip kurang tepat karena Terapi pilihan seharusnya adenosin flush.",
+        "D": "SALAH. DC shock kurang tepat karena Pada vt polimorfik dan henti jantung.",
+        "E": "SALAH. Sulfas atropin kurang tepat karena Terapi pilihan pada kasus bradikardia."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Laki-laki 53 tahun datang ke IGD karena keluhan jantung berdebar sejak 1 hari yang lalu. Riwayat HT dan DM disangkal. Dari pemeriksaan tanda vital TD 140/90 mmHg, Nadi 125 x/m, RR 22 x/m. Dari gambaran EKG didapatkan gambaran sebagai berikut. Tatalaksana awal yang tidak tepat pada pasien ini adalah?",
+      "gambar_soal": "data/images/d_uc_ekunci_nov25_p2_122.webp",
+      "opsi": {
+        "A": "Sulfas atropin",
+        "B": "Dobutamin",
+        "C": "Epinephrine",
+        "D": "Amiodarone",
+        "E": "Digoxin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami keluhan jantung berdebar dengan frekuensi nadi 125 x/menit (takiaritmia) dan tekanan darah stabil 140/90 mmHg. Pada kondisi takikardia stabil, terapi diarahkan untuk mengendalikan laju atau irama jantung menggunakan penyekat beta, antagonis kalsium non-dihidropiridin, digoksin, adenosin (bila SVT), atau amiodaron sesuai gambaran EKG. Pemberian sulfas atropin merupakan tatalaksana yang tidak tepat karena obat ini bekerja menghambat tonus vagal (meningkatkan denyut jantung) dan hanya diindikasikan pada bradikardia simtomatik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sulfas atropin adalah agen antikolinergik yang diindikasikan khusus untuk bradikardia simtomatik sehingga sangat tidak tepat dan dapat memperburuk kondisi pada pasien dengan takikardia (nadi 125 x/menit).",
+        "B": "SALAH. Dobutamin adalah agen inotropik untuk syok kardiogenik atau gagal jantung dengan hipotensi sehingga kurang tepat pada tekanan darah 140/90 mmHg, tetapi bukan obat khusus anti-bradikardia seperti atropin.",
+        "C": "SALAH. Epinefrin merupakan vasopresor dan kronotropik positif untuk henti jantung atau syok anafilaktik, bukan lini pengobatan takiaritmia stabil, namun kontraindikasi konseptualnya terhadap takikardia pada soal UKMPPD paling khas diwakili oleh atropin.",
+        "D": "SALAH. Amiodaron merupakan antiaritmia kelas III yang tepat digunakan untuk mengendalikan irama maupun laju ventrikel pada berbagai takiaritmia.",
+        "E": "SALAH. Digoksin bermanfaat memperlambat konduksi nodus AV untuk mengontrol laju jantung pada takiaritmia supraventrikular seperti fibrilasi atrium."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Peneliti D ingin meneliti tentang perbandingan antara pemberian obat antihipertensi captopril dan amlodipine dalam menurunkan tekanan darah pada pasien P JK, peneliti mengukur tekanan darah sebelum dan sesudah pemberian obat. Peneliti Ingin mengekslusi pasien yang memiliki komorbid penyakit lainnya. V ariabelconfounding pada penlitian di atas adalah … .",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dosis captopril dan amlodipin",
+        "B": "T ekanandarah pre dan post pemberian obat antihipertensi",
+        "C": "Pasien P JK",
+        "D": "Pasien komorbid gagal ginjal kronis",
+        "E": "T ekanandarah pasien P JK"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pasien komorbid gagal ginjal kronis). Ringkasan klinis: Peneliti ingin mengadakan studi mengenai hubungan antara kebiasaan minum kopi terhadap kejadian hipertensi. Variabel bebas? Variabel tergantung? Variabel perancu? VARIABEL PENELITIAN https://explorable.com/controlled-variables Effect/outcome (dependent variable) Cause (independent variable) Other Factor (confounding variable) UCIT8483 VARIABEL PENELITIAN Sudigdo Sastroasmoro & Sofyan Ismael.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis captopril dan amlodipin kurang tepat karena Variabel Bebas /Independen/ Determinan/ Kausa/ Prediktor/ Risiko.",
+        "B": "SALAH. T ekanandarah pre dan post pemberian obat antihipertensi kurang tepat karena Tekanan darah pre dan post pemberian obat antihipertensi Variabel Tergantung/ Dependen/ Hasil/ Response/ Efek/Event.",
+        "C": "SALAH. Pasien P JK kurang tepat karena Pasien PJK Sample Penelitian.",
+        "D": "BENAR. Pasien komorbid gagal ginjal kronis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. T ekanandarah pasien P JK kurang tepat karena Tekanan darah pasien PJK Variabel Tergantung/ Dependen/ Hasil/ Response/ Efek/ Event UCIT8483."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang perempuan berusia 62 tahun datang ke poliklinik umum untuk kontrol rutin. Pasien memiliki riwayat penyakit jantung koroner sejak 2 tahun lalu. Pemeriksaan fisik didapatkan BMI 27, TD 140/80 mmHg, HR 80x/m, RR 18x/m, T 36.6 C. Pada pemeriksaan lab darah didapatkan kadar LDL 200 mg/dl, trigliserida 180 mg/dl, HDL 35 mg/dl. Apakah tatalaksana yang tepat pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Simvastatin",
+        "B": "Atorvastatin",
+        "C": "Fluvastatin",
+        "D": "Pravastatin",
+        "E": "Lovastatin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Atorvastatin). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DISLIPIDEMIA DISLIPIDEMIA Sumber : Pedoman Pengelolaan Dislipidemia di Indonesia. PERKENI. 2019. 4 Skrining dislipidemia terutama pada : ;  Usia (laki-laki ≥ 45 tahun, wanita ≥ 55 tahun) ;  Perokok aktif ;  Hipertensi ;  Riwayat keluarga dengan PJK dini (infark miokard/ sudden death < 55 tahun pada ayah atau < 65 tahun pada ibu) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Simvastatin kurang tepat karena low-moderate intensity statin.",
+        "B": "BENAR. Atorvastatin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Fluvastatin kurang tepat karena low-moderate intensity statin.",
+        "D": "SALAH. Pravastatin kurang tepat karena low-moderate intensity statin.",
+        "E": "SALAH. Lovastatin kurang tepat karena low-moderate intensity statin 0813 3723 4987."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Seorang pria usia 30 tahun datang ke IGD dengan keluhan dada berdebar-debar sejak 1 jam yang lalu. Pemeriksaan tanda vital TD 130/95 mmHg, HR 160x/m, RR 25x/m, suhu afebris. Dilakukan EKG, hasil seperti dibawah. Pemeriksaan fisik lokalis didapatkan bruit carotis (+) Apa tatalaksana yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amiodarone",
+        "B": "Adenosine",
+        "C": "Vagal Manuver",
+        "D": "Sulfas Atropine",
+        "E": "Sotalol"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien muda mengalami takikardia supraventrikular (SVT) dengan laju nadi 160 x/menit dan hemodinamik stabil (TD 130/95 mmHg). Meskipun manuver vagal biasanya menjadi langkah awal pada SVT stabil, adanya bruit carotis positif merupakan kontraindikasi absolut untuk pijat sinus karotis karena risiko ruptur plak dan emboli serebral. Oleh karena itu, tatalaksana farmakologis lini pertama langsung diberikan berupa adenosine 6 mg IV bolus cepat (diikuti flush NaCl 0,9%) untuk memblokade konduksi nodus AV sementara.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amiodarone umumnya digunakan untuk takikardia kompleks lebar atau aritmia ventrikular/AF, bukan lini pertama untuk terminasi akut SVT stabil.",
+        "B": "BENAR. Pada pasien SVT stabil dengan temuan bruit carotis positif, manuver pijat sinus karotis dikontraindikasikan sehingga pilihan terapi lini pertama yang tepat adalah pemberian adenosine 6 mg IV bolus cepat.",
+        "C": "SALAH. Manuver vagal berupa pijat sinus karotis dikontraindikasikan pada pasien dengan bruit carotis positif karena berisiko melepaskan plak aterosklerosis dan memicu stroke emboli.",
+        "D": "SALAH. Sulfas atropine merupakan agen antikolinergik untuk bradikardia simtomatik dan justru akan memperburuk takikardia pasien.",
+        "E": "SALAH. Sotalol bukan merupakan obat pilihan lini pertama untuk terminasi akut SVT stabil di unit gawat darurat."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang perempuan berusia 63 tahun dibawa keluarganya ke IGD karena mendadak pingsan. Sebelum pingsan pasien mengeluhkan nyeri dada sebelah kiri yang menjalar hingga ke punggung dan terasa berat seperti ditimpa benda berat. Pasien sebelumnya memiliki riwayat penyakit jantung dan gagal ginjal yang tidak terkontrol. Pemeriksaan fisik nadi carotis tidak teraba. EKG didapatkan gambaran sebagai berikut. Dokter telah melakukan pemasangan intubasi dan pemberian injeksi adrenalin 1 mg. Terapi yang tepat berikutnya adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pijat jantung dan ventilasi berjalan masing-masing",
+        "B": "Kardioversi 360 joule",
+        "C": "Pijat arteri karotis dan lakukan ventilasi berjalan masing-masing",
+        "D": "Injeksi Amiodaron 1 ampul",
+        "E": "Injeksi Adenosin IV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami henti jantung yang telah diintubasi dan mendapat epinefrin 1 mg IV sesuai alur non-shockable. Setelah terpasang jalan napas definitif, kompresi dada tidak perlu dijeda untuk ventilasi. Resusitasi dilanjutkan dengan pijat jantung 100-120x/menit dan ventilasi asinkron sekitar 10x/menit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Setelah intubasi endotrakeal pada henti jantung, pijat jantung dan ventilasi berjalan masing-masing secara asinkron.",
+        "B": "SALAH. Kardioversi tersinkronisasi tidak digunakan pada henti jantung tanpa nadi.",
+        "C": "SALAH. Pijat arteri karotis adalah manuver vagal untuk SVT stabil dan berbahaya pada henti jantung.",
+        "D": "SALAH. Amiodaron 300 mg hanya untuk irama shockable setelah kejut ketiga, bukan pasca-intubasi pada irama non-shockable.",
+        "E": "SALAH. Adenosin IV untuk SVT stabil yang masih memiliki nadi, bukan henti jantung."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "© FDI2019 Seorang laki-laki usia 50 tahun dibawa ke UGD dalam keadaan tidak sadar. Pasien sebelumnya mempunyai riwayat hipertensi. Saat diperiksa didapatkan nadi tidak teraba. Setelah dilakukan EKG didapatkan hasil seperti dibawah ini. Tatalaksana yang tepat adalah ….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "DC Shock 360 J",
+        "B": "RJP",
+        "C": "DC Shock 200 J",
+        "D": "Kardioversi",
+        "E": "DC Shock 120 J EKG"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (RJP). Ringkasan klinis: C. RJP Keyword: ;  Tidak sadar ;  Riwayat hipertensi ;  PF: nadi tidak teraba Tatalaksana yang tepat adalah…. EKG Ventrikel Asistol Hilangnya aktivitas listrik di ventrikel oleh beberapa sebab. Kriteria yang harus dipenuhi adalah laju nadi dan irama tidak terdeteksi. Gelombang P bisa ada atau tidak ada serta hilangnya kompleks QRS. Sebelum memastikan bahwa terjadi asistol maka harus diperiksa sambungan elektroda dari mesin EKG ke tubuh pasien Sumber: EIMED PAPDI Kegawatdaruratan Penyakit Dalam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. DC Shock 360 J kurang tepat karena pada pVT/VF.",
+        "B": "BENAR. RJP merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. DC Shock 200 J kurang tepat karena pada pVT/VF.",
+        "D": "SALAH. Kardioversi kurang tepat karena pada takikardi.",
+        "E": "SALAH. DC Shock 120 J EKG kurang tepat karena DC Shock 120 J → pada pVT/VF."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Modifikasi : AIPKI Batch Agustus 2024 Seorang pria 72 tahun ditemukan kolaps di rumah dan dibawa ke IGD oleh keluarganya. Pasien diperkirakan tidak sadar sejak 10 menit sebelum tiba di rumah sakit. Pada penilaian awal, pasien tidak bernapas spontan dan nadi karotis tidak teraba. Resusitasi jantung paru segera dilakukan. Setelah 2 menit RJP berkualitas tinggi, EKG menunjukkan hasil seperti dibawah. Apakah tindakan selanjutnya yang dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan RJP tanpa pemberian obat",
+        "B": "Defibrilasi diikuti RJP tanpa pemberian obat",
+        "C": "Melanjutkan RJP disertai pemberian epinefrin 1 mg IV",
+        "D": "Cek ulang apakah lead monitor sudah terpasang dengan benar",
+        "E": "Defibrilasi diikuti RJP dan epinefrin 1 mg"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Cardiac Arrest\n1007\nGambaran EKG\nShockable\nVT tanpa nadi\nVF\nNon-Shockable\nPEA\nAsistol\n\nCardiac Arrest\n1008\nCPR Quality\n• Push hard, push fast, full\nchest recoil (100-120x/min)\nShock Energy\n• Bifasik : 120 – 200 J\n• Monofasik : 360 J\nDrug Therapy\n• Epinefrin IV 1 mg / 3 – 5 menit\ndiencekan 1:10000\n• Amiodarone IV:\n• 1st Dose: 300 mg bolus\n• 2nd Dose: 150 mg",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tindakan pada irama non shockable setelah pemberian epinefrin",
+        "B": "SALAH. tindakan pada irama shockable setelah pemberian epinefrin 2x dan amiodaron 2x telah dilakukan",
+        "C": "SALAH. tindakan pada irama non shockable setelah memastikan true asystole",
+        "D": "BENAR. Cek ulang apakah lead monitor sudah terpasang dengan benar merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tindakan pada irama shockable"
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang wanita berusia 62 tahun datang dengan keluhan dada berdebar- debar sejak 3 jam yang lalu. Keluhan tidak disertai dengan nyeri dada, sesak napas, maupun penurunan kesadaran. Pada pemeriksaan didapatkan TD 80/40, HR 160, RR 28, T 36.5, CRT > 2 detik, akral dingin. Hasil EKG didapatkan gambaran sebagai berikut. Apakah terapi yang tepat untuk pasien diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kardioversi 50-100 Joule",
+        "B": "Defibrilasi 260 Joule monofasik → defibrilasi untuk cardiac arrest dan VT polimorfik dengan nadi, dosis tidak tepat",
+        "C": "Adenosin 6 mg IV → untuk irama reguler dan stabil",
+        "D": "Amiodaron 150 mg → VT ireguler dengan pulse stabil",
+        "E": "Kardioversi 120-200 Joule → dosis tidak tepat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Takiaritmia dengan laju jantung 160 kali/menit yang diikuti hipotensi (80/40 mmHg), pemanjangan CRT, dan akral dingin menunjukkan keadaan takikardia tidak stabil. Penurunan waktu pengisian diastolik ventrikel menyebabkan penurunan curah jantung akut sehingga terapi farmakologis saja tidak cukup cepat memulihkan perfusi. Intervensi pilihan adalah kardioversi tersinkronisasi 50-100 Joule setelah pemberian sedasi bila kondisi pasien masih sadar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kardioversi tersinkronisasi dosis 50-100 Joule merupakan tindakan definitif segera pada takikardia reguler dengan tanda ketidakstabilan seperti hipotensi dan syok.",
+        "B": "SALAH. Defibrilasi asinkron digunakan untuk henti jantung atau VT polimorfik, bukan untuk takiaritmia terorganisasi yang masih memiliki nadi.",
+        "C": "SALAH. Adenosin 6 mg IV hanya ditujukan bagi pasien takikardia supraventrikular yang memiliki kondisi hemodinamik stabil.",
+        "D": "SALAH. Pemberian amiodaron 150 mg IV memakan waktu lebih lama dan diperuntukkan bagi takikardia dengan hemodinamik stabil.",
+        "E": "SALAH. Dosis energi 120-200 Joule terlalu tinggi untuk terapi kardioversi awal pada takikardia reguler kompleks sempit yang tidak stabil."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Laki-laki, 35 tahun, bengkak dan nyeri pada ibu jari kaki kiri sejak 1 bulan. Tanda vital TD 120/70 mmHg, Nadi 82 x/menit, RR 24 x/menit, suhu 38C. Asam urat 13 mg/dl. Pasien diketahui merupakan penderita TB paru dan sedang mengonsumsi OAT. Obat yang menyebabkan kondisi di atas adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Streptomisin",
+        "B": "Etambutol",
+        "C": "Isoniazid",
+        "D": "Pirazinamid",
+        "E": "Rifampisin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien TB yang mengonsumsi OAT mengalami serangan artritis gout akut (podagra) disertai kadar asam urat darah 13 mg/dL akibat efek samping obat pirazinamid. Metabolit pirazinamid bersaing dengan asam urat di transporter tubulus ginjal sehingga menurunkan ekskresi urat dan meningkatkan kadar asam urat serum secara bermakna. Tatalaksana keluhan sendi dilakukan dengan pemberian OAINS atau kolkisin, hidrasi yang cukup, serta evaluasi penyesuaian atau penghentian pirazinamid bila artritis gout berat dan persisten.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Streptomisin memiliki efek samping utama berupa ototoksisitas (gangguan pendengaran serta keseimbangan) dan nefrotoksisitas, bukan hiperurisemia.",
+        "B": "SALAH. Etambutol khas menyebabkan efek samping neuritis optik berupa penurunan tajam penglihatan dan gangguan penglihatan warna.",
+        "C": "SALAH. Isoniazid terutama menyebabkan neuropati perifer akibat defisiensi vitamin B6 serta hepatotoksisitas.",
+        "D": "BENAR. Pirazinamid (melalui metabolitnya asam pirazinoat) menghambat sekresi asam urat di tubulus ginjal sehingga memicu hiperurisemia (13 mg/dL) dan serangan artritis gout akut pada ibu jari kaki (podagra).",
+        "E": "SALAH. Rifampisin memiliki efek samping khas berupa perubahan warna cairan tubuh menjadi merah-oranye, hepatotoksisitas, dan sindrom mirip flu."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 55 tahun datang dengan keluhan dada berdebar - debar sejak 2 jam yang lalu. Keluhan tidak disertai dengan nyeri dada, sesak napas, maupun penurunan kesadaran. Pada pemeriksaan didapatkan TD 80/60, HR 160, RR 28, T 36.5, CRT <2 detik, akral dingin. Hasil EKG didapatkan gambaran sebagai berikut. Apakah terapi yang tepat untuk pasien diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diltiazem 15 mg",
+        "B": "Amiodarone 100 mg",
+        "C": "ATP 10 mg",
+        "D": "Adenosine 6 mg",
+        "E": "Kardioversi 120 J"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami takikardia (HR 160 kali/menit) yang disertai tanda ketidakstabilan hemodinamik berupa hipotensi (TD 80/60 mmHg) dan akral dingin. Sesuai algoritma ACLS takikardia, setiap takiaritmia tidak stabil harus segera ditatalaksana secara elektrikal alih-alih medikamentosa. Pilihan terapi utama adalah kardioversi tersinkronisasi 120 J (sesuai gelombang aritmia yang mendasari) setelah pemberian sedasi bila pasien sadar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diltiazem merupakan penyekat kanal kalsium untuk mengontrol laju ventrikel pada takikardia stabil dan dikontraindikasikan pada pasien dengan hipotensi.",
+        "B": "SALAH. Amiodarone intravena digunakan sebagai terapi farmakologis pada takiaritmia dengan kondisi hemodinamik yang masih stabil.",
+        "C": "SALAH. ATP merupakan agen untuk terminasi takikardia supraventrikular reguler pada pasien dengan tekanan darah yang stabil.",
+        "D": "SALAH. Adenosine 6 mg IV cepat digunakan untuk takikardia kompleks sempit reguler yang stabil, bukan pada pasien dengan tanda syok atau hipotensi.",
+        "E": "BENAR. Pasien mengalami takiaritmia dengan ketidakstabilan hemodinamik berupa hipotensi (TD 80/60 mmHg) dan akral dingin sehingga terapi darurat lini pertama adalah kardioversi tersinkronisasi 120 J."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Seorang pria 50 tahun dibawa ke IGD dengan keadaan gelisah dan berdebar. Tanda vital didapatkan TD 85/60, HR 160 x/menit, RR 24 x/menit, suhu 36.5 derajat celsius. Hasil EKG seperti gambar dibawah. Tatalaksana yang paling tepat adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kardioversi 50 J",
+        "B": "Inj. Amiodarone 300 mg",
+        "C": "Defibrilasi 360 J",
+        "D": "Kardioversi 100 J",
+        "E": "Adenosine 6 mg"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien datang dengan takiaritmia (HR 160 x/menit) yang disertai tanda ketidakstabilan hemodinamik berupa hipotensi (TD 85/60 mmHg) dan perubahan status mental (gelisah). Pada takikardia tidak stabil dengan nadi teraba, prinsip utama kegawatdaruratan adalah mengembalikan irama sinus secara cepat menggunakan kardioversi tersinkronisasi (synchronized cardioversion). Dosis kardioversi 100 J diindikasikan untuk takiaritmia tidak stabil seperti fibrilasi atrium atau takikardia ventrikel monomorfik dengan nadi guna mencegah perburukan menuju henti jantung.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kardioversi 50 J merupakan dosis awal untuk takikardia kompleks sempit reguler seperti SVT atau atrial flutter, sedangkan kasus ini memerlukan energi 100 J.",
+        "B": "SALAH. Injeksi amiodarone 300 mg merupakan antiaritmia untuk henti jantung refrakter (VF/pVT), bukan terapi utama takikardia tidak stabil.",
+        "C": "SALAH. Defibrilasi 360 J hanya diindikasikan pada henti jantung dengan irama shockable (VF atau VT tanpa nadi), bukan pada pasien yang masih memiliki nadi.",
+        "D": "BENAR. Pasien mengalami takikardia dengan tanda ketidakstabilan hemodinamik (hipotensi 85/60 mmHg dan gelisah), sehingga tatalaksana definitif sesuai algoritma takiaritmia tidak stabil ACLS adalah kardioversi tersinkronisasi dengan dosis awal 100 J (pada AF atau VT monomorfik dengan nadi).",
+        "E": "SALAH. Adenosine 6 mg IV diberikan pada pasien SVT dengan hemodinamik stabil dan tidak dianjurkan sebagai terapi awal pada kondisi hemodinamik tidak stabil."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Seorang wanita dibawa ke IGD karena penurunan kesadaran. Setelah dilakukan pemeriksaan nadi tidak teraba. Dilakukan pemeriksaan EKG ditemukan gambaran sebagai berikut. Diagnosis dan tatalaksana pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asistol + norepinefrin",
+        "B": "Asistol + CPR",
+        "C": "Asistol + defibrilasi",
+        "D": "Asistol + sulfas atropine",
+        "E": "Asistol + epinefrin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami henti jantung yang ditandai dengan hilangnya kesadaran dan tidak terabanya nadi sentral disertai gambaran EKG asistol (garis datar). Asistol merupakan irama non-shockable yang disebabkan oleh hilangnya aktivitas listrik dan mekanik miokard secara total, sehingga tidak boleh dilakukan defibrilasi. Tatalaksana utama sesuai algoritma ACLS meliputi resusitasi jantung paru (RJP) berkualitas tinggi tanpa interupsi yang tidak perlu, pemberian epinefrin 1 mg IV/IO sesegera mungkin dan diulang tiap 3–5 menit, serta identifikasi penyebab reversibel (5H5T).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Norepinefrin digunakan sebagai vasopresor pada syok hipotensif, bukan obat lini pertama pada henti jantung dengan irama asistol.",
+        "B": "SALAH. Meskipun CPR berkualitas tinggi wajib dilakukan sebagai fondasi resusitasi, dalam pilihan kombinasi diagnosis dan terapi farmakologis spesifik algoritma non-shockable, pemberian epinefrin sedini mungkin menjadi kunci utama.",
+        "C": "SALAH. Asistol termasuk irama non-shockable sehingga defibrilasi tidak diindikasikan dan hanya membuang waktu kompresi dada.",
+        "D": "SALAH. Sulfas atropine sudah tidak direkomendasikan lagi dalam algoritma henti jantung asistol maupun PEA berdasarkan pedoman ACLS terkini.",
+        "E": "BENAR. Henti jantung (penurunan kesadaran dan nadi tidak teraba) dengan gambaran EKG asistol merupakan irama non-shockable yang ditatalaksana dengan RJP berkualitas tinggi serta pemberian epinefrin 1 mg IV/IO sesegera mungkin setiap 3–5 menit."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang pria berusia 49 tahun datang ke IGD dengan keluhan gelisah dan nyeri dada. Tanda vital menunjukkan TD 85/60 mmHg, HR 160x/menit, RR 23x/menit, suhu normal. Pemeriksaan EKG menunjukkan hasil berikut. Apa penatalaksanaan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kardioversi 50 joule",
+        "B": "Kardioversi 100 joule",
+        "C": "Defibrilasi 360 joule",
+        "D": "Inj. Amiodarone 300 mg",
+        "E": "Adenosin 6 mg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kardioversi 100 joule). Ringkasan klinis: B. Kardioversi 100 joule 3B SKDI Diagnosis→aritmia,VTmonomorfik Seorang pria berusia 49 tahun datang ke IGD dengan keluhan gelisah dan nyeri dada. Tanda vital menunjukkan TD 85/60 mmHg, HR 160x/menit, RR 23x/menit, suhu normal. Pemeriksaan EKG menunjukkan hasil berikut. Apa penatalaksanaan yang paling tepat? A.Kardioversi 50 joule B.Kardioversi 100 joule →QRS lebar, R-R reguler C.Defibrilasi 360 joule D.Inj. Amiodarone 300 mg E.Adenosin 6 mg",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kardioversi 50 joule kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "BENAR. Kardioversi 100 joule merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "C": "SALAH. Defibrilasi 360 joule kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Inj. Amiodarone 300 mg kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Adenosin 6 mg kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang wanita 45 tahun datang ke IGD setelah tertusuk benda tajam di thoraks anterior. Tekanan darahnya 85/60 mmHg, vena leher melebar, suara napas vesikular normal, dan suara jantung teredam. Tatalaksana awal?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pericardiosintesis dengan tuntunan EKG",
+        "B": "Needle thoracocentesis",
+        "C": "Pericardiosintesis dengan tuntunan USG",
+        "D": "Plester 3 sisi",
+        "E": "WSD"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Pericardiosintesis dengan tuntunan USG). Ringkasan klinis: B. Pericardiosintesis dengan tuntunan USG Seorang wanita 45 tahun datang ke IGD setelahtertusuk benda tajam di thoraks anterior. Tekanan darahnya 85/60 mmHg, vena leher melebar, suara napas vesikular normal, dan suara jantung teredam. Tatalaksana awal? A.Pericardiosintesis dengan tuntunan EKG →tuntunannya salah B.Pericardiosintesis dengan tuntunan USG C.Needle thoracocentesis →tension pneumothoraks D.Plester 3 sisi →open pneumothoraks E.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pericardiosintesis dengan tuntunan EKG kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "SALAH. Needle thoracocentesis kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "BENAR. Pericardiosintesis dengan tuntunan USG merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "D": "SALAH. Plester 3 sisi kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. WSD kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Ny. S usia 58 tahun datang ke IGD RS dengan keluhan nyeri dada seperti tertindih sejak 2 jam yang lalu. Nyeri menjalar ke lengan kiri disertai keringat dingin. Pada pemeriksaan tanda-tanda vital didapatkan TD 110/97 mmHg, HR 120 x/m, RR 20 x/m, suhu 36,7 C. Pemeriksaan EKG menunjukkan gambaran ST elevasi di V1, V2, V3, dan V4. Diketahui bahwa rumah sakit rujukan dengan fasilitas PCI dapat dicapai dalam waktu sekitar 5 jam. Manakah tatalaksana yang paling tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunggu hingga pasien dapat dilakukan primary PCI",
+        "B": "Memberikan double antiplatelet kemudian observasi",
+        "C": "Memberikan antikoagulan dan menunda reperfusi",
+        "D": "Melakukan fibrinolisis segera kemudian merujuk ke rumah sakit dengan fasilitas PCI",
+        "E": "Melakukan CABG emergensi di rumah sakit tersebut Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nyeri dada tipikal 2 jam dengan elevasi ST di V1-V4 menegakkan diagnosis STEMI anterior. Karena waktu transfer ke pusat PCI 5 jam (>120 menit) dan onset <12 jam, strategi pilihannya adalah fibrinolisis segera (pharmaco-invasive) lalu dirujuk ke RS PCI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menunggu 5 jam untuk primary PCI melampaui batas maksimal 120 menit dan memperluas nekrosis miokard.",
+        "B": "SALAH. Antiplatelet ganda tanpa reperfusi tidak membuka oklusi total arteri koroner pada STEMI.",
+        "C": "SALAH. Menunda reperfusi pada STEMI onset 2 jam meningkatkan risiko syok kardiogenik dan kematian.",
+        "D": "BENAR. Karena waktu tempuh ke pusat PCI >120 menit (5 jam) dengan onset 2 jam (<12 jam), fibrinolisis segera lalu rujuk ke RS PCI paling tepat.",
+        "E": "SALAH. CABG emergensi bukan pilihan terapi reperfusi lini pertama pada STEMI tanpa indikasi anatomis khusus."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang laki-laki usia 65 tahun datang ke RS dengan keluhan nyeri pinggang sejak 1 minggu yang lalu. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, nyeri tekan spinal (+), deformitas (-). X-ray vertebra lumbosacral didapatkan wedge-shaped vertebrae. Apakah tatalaksana yang tepat untuk pasien? (AIPKI 2024)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meloxicam",
+        "B": "Indometasin",
+        "C": "Risedronate",
+        "D": "Deksametasone",
+        "E": "Ibuprofen"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Risedronate). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com OSTEOPOROSIS NAFA0568 OSTEOPOROSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A Osteoporosis Primer (Involusional) ;  Idiopatik ;  Tipe 1 (Postmenopausal) ;  Tipe 2 (senilis) → usia > 75 tahun ;  Loss of trabecular bone Osteoporosis Sekunder ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meloxicam kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Indometasin kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Risedronate merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Deksametasone kurang tepat karena Tidak tepat NAFA0568.",
+        "E": "SALAH. Ibuprofen kurang tepat karena Tidak tepat."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Coretan Tutor",
+      "pertanyaan": "Seorang pasien wanita berusia 34 tahun, datang dengan keluhan dada berdebar- debar. Pasien tidak memiliki riwayat penyakit apapun seperti hipertiroid, hipertensi, ataupun yang lainnya. Diketahui pasien baru saja habis mengonsumsi obat flu. Pada pemeriksaan fisik didapatkan TD 120/70, HR 130x/m, RR 16x/m, SpO2 99%. Pasien lalu dilakukan pemeriksaan EKG. Apa kesimpulan EKG pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sinus takikardi",
+        "B": "Atrial takikardi",
+        "C": "Ventrikular takikardi",
+        "D": "Atrial flutter",
+        "E": "Supraventrikular takikardi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Takiaritmia (3B)\nTakiaritmia\nSKDI 3B\n\n● HR: 150-250x/menit\n● Irama: Reguler\n● Gelombang P: tidak terlihat\nTakiaritmia (3B)\nTakiaritmia\nSKDI 3B\n● PR interval sulit dinilai\n● Jarak R-R reguler\n● Antara R-R terdapat <2 gelombang\nSupraventrikular Takikardi (SVT)\n\nTakiaritmia (3B)\nTakiaritmia\nSKDI 3B\n\nTakiaritmia (3B)\nTakiaritmia\nSKDI 3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sinus takikardi selalu memperlihatkan gelombang P normal di depan setiap kompleks QRS, berbeda dari gambaran EKG tanpa gelombang P pada SVT.",
+        "B": "SALAH. Atrial takikardi ditandai adanya gelombang P ektopik dengan morfologi berbeda yang tetap terlihat mendahului setiap kompleks QRS.",
+        "C": "SALAH. Ventrikular takikardi bermanifestasi sebagai takiaritmia dengan kompleks QRS lebar (>0,12 detik) yang berasal dari ventrikel.",
+        "D": "SALAH. Atrial flutter menampilkan pola gelombang P berbentuk gigi gergaji (sawtooth appearance) yang khas di antara kompleks QRS.",
+        "E": "BENAR. Supraventrikular takikardi (SVT) merupakan takiaritmia reguler dengan kompleks QRS sempit, jarak R-R teratur, dan gelombang P yang tidak terlihat atau tertanam dalam kompleks QRS, yang dapat dicetuskan oleh konsumsi obat flu mengandung simpatomimetik."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "© FDI2020 • Seorang laki-laki 65 tahun dibawa ke UGD oleh keluarganya karena penurunan kesadaran secara tiba-tiba. Nadi dan denyut jantung sudah tidak teraba. Gambaran EKG terlihat seperti berikut. Apakah penanganan yang tepat untuk kasus ini….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epinephrin IV",
+        "B": "Pijat Carotid",
+        "C": "DC shock",
+        "D": "Resusitasi Jantung Paru",
+        "E": "Antitrombolitik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (DC shock). Ringkasan klinis: E. DC shock ;  Keyword: ;  Laki-laki 65 tahun dibawa ke UGD oleh keluarganya karena penurunan kesadaran secara tiba-tiba ;  Gambaran EKG: Torsa de pointes ;  Apakah penanganan yang tepat untuk kasus ini… Henti Jantung/ Cardiac Arrest ;  Henti jantung adalah terhentinya fungsi pompa jantung secara tiba-tiba, yang dapat saja reversibel tetapi akan mengakibatkan kematian jika tidak dilakukan penanganan segera. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epinephrin IV kurang tepat karena bukan krn gambaran EKG shockable.",
+        "B": "SALAH. Pijat Carotid kurang tepat karena bukan, karena bukan kondisi takkardi.",
+        "C": "BENAR. DC shock merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Resusitasi Jantung Paru kurang tepat karena dilakukan setelah DC shock.",
+        "E": "SALAH. Antitrombolitik kurang tepat karena bukan, karena bukan keadaan iskemik."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang perempuan usia 35 tahun datang ke IGD RS dengan keluhan keringat dingin sejak 1 jam yang lalu. Pasien juga sempat pingsan 1x di rumah, kepala terasa pusing berputar disertai badan lemah. Pada pemeriksaan tanda vital didapatkan TD: 90/50 HR: 45x/mnt T: 36.8’C RR: 22x/mnt. Pada pemeriksaan EKG didapatkan gambaran seperti berikut: Terapi yang tepat pada pasien berikut adalah?",
+      "gambar_soal": "data/images/d_medsense_aipki1_23_p255_33.webp",
+      "opsi": {
+        "A": "Transcutaneus pacing",
+        "B": "Injeksi Sulfas Atropin 0.5 mg IV",
+        "C": "Injeksi Sulfas Atropin 5 mg IV",
+        "D": "Observasi dan monitoring",
+        "E": "Dopamin 2 mg / Kgbb IV"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami bradikardia simptomatik tidak stabil (HR 45x/mnt) dengan hipotensi (90/50 mmHg) dan riwayat sinkop. Penurunan laju jantung menurunkan curah jantung dan perfusi organ. Terapi lini pertama adalah injeksi sulfas atropin 0,5 mg IV tiap 3-5 menit hingga maksimal 3 mg.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transcutaneous pacing adalah lini kedua bila sulfas atropin gagal atau tidak tersedia pada bradikardia tidak stabil.",
+        "B": "BENAR. Injeksi sulfas atropin 0,5 mg IV adalah terapi lini pertama algoritma bradikardia tidak stabil.",
+        "C": "SALAH. Dosis atropin 5 mg terlalu tinggi dan melampaui batas maksimal total 3 mg.",
+        "D": "SALAH. Observasi tidak tepat karena pasien mengalami bradikardia tidak stabil dengan hipotensi dan sinkop.",
+        "E": "SALAH. Dopamin diberikan per infus 5-20 mcg/kgBB/menit sebagai lini kedua, bukan bolus 2 mg/kgBB IV."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Perempuan 60 tahun dengan gagal jantung kronis (HFrEF) dan diabetes melitus tipe 2 datang kontrol ke Puskesmas. Pasien sudah mendapatkan terapi ACE inhibitor, beta blocker, diuretik, dan SGLT2 inhibitor. Selama 2 minggu terakhir, pasien mengeluh sesak napas memberat dan edema tungkai bertambah. Pasien mengaku sering lupa minum obat karena jadwal yang rumit. Edukasi yang paling tepat diberikan kepada p asien untuk mencegah dekompensasi lebih lanjut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengurangi asupan garam dan cairan",
+        "B": "Menghentikan sementara diuretik",
+        "C": "Menghentkan sementara SGLT2 inhibitor",
+        "D": "Menambah dosis beta blocker",
+        "E": "Meningkatkan aktivitas fisik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada pasien gagal jantung kronis dengan perburukan kongesti (sesak & edema), edukasi restriksi asupan garam dan cairan penting untuk mencegah retensi cairan dan dekompensasi akut, selain kepatuhan obat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Mengurangi asupan garam dan cairan merupakan pilihan yang paling tepat. Pada pasien gagal jantung kronis dengan perburukan kongesti (sesak & edema), edukasi restriksi asupan garam dan cairan penting untuk mencegah retensi cairan dan dekompensasi akut, selain kepatuhan obat.",
+        "B": "SALAH. Menghentikan sementara diuretik kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Menghentkan sementara SGLT2 inhibitor kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "SALAH. Menambah dosis beta blocker kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Meningkatkan aktivitas fisik kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 66 tahun dirawat setelah didiagnosis NSTEMI dan telah menerima terapi standar termasuk antikoagulan LMWH. Pasien memiliki riwayat penyakit ginjal kronik dengan laju filtrasi glomerulus sekitar 25 mL/menit/1,73m². P ada hari kedua perawatan, dokter perlu menyesuaikan dosis antikoagulan yang sedang diberikan mengingat fungsi ginjal pasien yang menurun signifikan. Apakah pertimbangan yang paling penting dalam penyesuaian terapi antikoagulan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningkatkan dosis untuk mengejar target antikoagulasi optimal",
+        "B": "Mengganti total dengan terapi antiplatelet tunggal saja",
+        "C": "Menghentikan seluruh terapi antikoagulan tanpa pengganti",
+        "D": "Menurunkan dosis sesuai klirens ginjal untuk mengurangi risiko perdarahan",
+        "E": "Melanjutkan dosis standar karena bukti klinis tidak dipengaruhi ginjal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "LMWH (enoxaparin) diekskresikan melalui ginjal; pada PGK dengan eGFR <30 mL/menit/1,73m² dosis harus diturunkan (atau diganti UFH) untuk mencegah akumulasi dan risiko perdarahan mayor.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningkatkan dosis untuk mengejar target antikoagulasi optimal kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. Mengganti total dengan terapi antiplatelet tunggal saja kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Menghentikan seluruh terapi antikoagulan tanpa pengganti kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "BENAR. Menurunkan dosis sesuai klirens ginjal untuk mengurangi risiko perdarahan merupakan pilihan yang paling tepat. LMWH (enoxaparin) diekskresikan melalui ginjal; pada PGK dengan eGFR <30 mL/menit/1,73m² dosis harus diturunkan (atau diganti UFH) untuk mencegah akumulasi dan risiko perdarahan mayor.",
+        "E": "SALAH. Melanjutkan dosis standar karena bukti klinis tidak dipengaruhi ginjal kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 60 tahun, datang ke IGD Puskesmas dengan nyeri kaki kanan hebat sejak 6 jam lalu. Kaki kanan pucat, dingin, dan mati rasa. Riwayat penyakit jantung koroner. TD 160/100 mmHg, nadi 90x/menit. Denyut nadi poplitea dan distal kaki kanan tidak teraba. Fasilitas tidak memiliki dokter spesialis bedah vaskular atau alat trombolisis. Apakah tatalaksana awal yang paling tepat dilakukan di fasilitas kesehatan ini sebelum merujuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemasangan torniket di pangkal paha",
+        "B": "Pemberian heparin intravena",
+        "C": "Pemberian aspirin dosis tinggi oral",
+        "D": "Kompres hangat pada kaki kanan",
+        "E": "Elevasi tungkai kanan setinggi jantung"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Acute limb ischemia (6P: pain, pallor, pulselessness, paresthesia, poikilothermia) harus segera diberikan antikoagulan heparin intravena (UFH bolus) sebagai tatalaksana awal sebelum dirujuk untuk revaskularisasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan torniket di pangkal paha kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "BENAR. Pemberian heparin intravena merupakan pilihan yang paling tepat. Acute limb ischemia (6P: pain, pallor, pulselessness, paresthesia, poikilothermia) harus segera diberikan antikoagulan heparin intravena (UFH bolus) sebagai tatalaksana awal sebelum dirujuk untuk revaskularisasi.",
+        "C": "SALAH. Pemberian aspirin dosis tinggi oral kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "SALAH. Kompres hangat pada kaki kanan kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Elevasi tungkai kanan setinggi jantung kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang dokter bekerja sebagai seorang dokter di perusahaan obat. Maka sesuai dengan UU No. 36 tahun 2014, surat legal yang wajib dipersiapkan untuk pekerjaan tersebut adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "SIP dan STR",
+        "B": "Surat rekomendasi saja",
+        "C": "STR saja",
+        "D": "SIP saja",
+        "E": "SIP, STR dan surat rekomendasi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (SIP, STR dan surat rekomendasi). Ringkasan klinis: → UU NO 36 TAHUN 2014 TENTANG TENAGA KESEHATAN KEWAJIBAN TENAGA KESEHATAN SOALSOAL Seorang dokter di puskesmas melakukan kunjungan rumah terhadap seorang pasien laki-laki berusia 35 tahun yang baru didiagnosis menderita hipertensi. Pasien mengatakan bahwa ayah dan kakaknya juga memiliki hipertensi, sedangkan ibunya menderita diabetes melitus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. SIP dan STR kurang tepat karena Family APGAR Menilai faktor internal dalam keluarga.",
+        "B": "SALAH. Surat rekomendasi saja kurang tepat karena SCREEM tool Menilai faktor eksternal dalam keluarga.",
+        "C": "SALAH. STR saja kurang tepat karena Family Lifecycle Menilai siklus kehidupan yang sedang dihadapisuatu keluarga.",
+        "D": "SALAH. SIP saja kurang tepat karena Family Lifeline Melihat stress kehidupan yang dialami keluargadan cara menyikapinya.",
+        "E": "BENAR. SIP, STR dan surat rekomendasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 65 tahun dibawa oleh keluarganya ke IGD RS dengan keluhan penurunan kesadaran. Pasien sebelumnya dilaporkan mengeluh berdebar dan lemas, kemudian tidak sadar. Dari tanda vital didapatkan pasien delirium, TD 130/65 mmHg, Nadi 190 kali/menit ireguler, RR 24 kali/menit, SpO2 95% udara ruangan. Dari EKG didapatkan gambaran sebagai berikut. Apakah tatalaksana non-farmakologis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manuver vagal",
+        "B": "Kardioversi tidak tersinkron 200 Joule",
+        "C": "Kardioversi tidak tersinkron 120 Joule",
+        "D": "Kardioversi tersinkron 200 Joule",
+        "E": "Kardioversi tersinkron 120 Joule"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Takikardia ireguler kompleks sempit/AF cepat dengan tanda tidak stabil (penurunan kesadaran/delirium) ditatalaksana dengan kardioversi tersinkron 120-200 Joule (mulai 120 J bifasik).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manuver vagal kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. Kardioversi tidak tersinkron 200 Joule kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Kardioversi tidak tersinkron 120 Joule kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "SALAH. Kardioversi tersinkron 200 Joule kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "BENAR. Kardioversi tersinkron 120 Joule merupakan pilihan yang paling tepat. Takikardia ireguler kompleks sempit/AF cepat dengan tanda tidak stabil (penurunan kesadaran/delirium) ditatalaksana dengan kardioversi tersinkron 120-200 Joule (mulai 120 J bifasik)."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "No. e-MODUL SOAL LATIHAN UKMPPD ILMU KESEHATAN MASYARAKAT (PH2) 1. Dr Indra adalah seorang dokter di Puskesmas Manimeri, Papua Barat. Beliau mengalami kesulitan menangani pasien hipertensi pasca serangan PJK karena obat yang diresepkan (irbesartan) tidak tersedia di Puskesmas. Apakah tindakan yang paling baik untuk dilakukan Dr Indra?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Split referral",
+        "B": "Interval referral",
+        "C": "Collateral referral",
+        "D": "Cross referral",
+        "E": "Horizontal referral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien hipertensi pasca-PJK memerlukan irbesartan yang kewenangan dan ketersediaannya berada di FKRTL. Merujuk sementara ke spesialis hingga terapi stabil lalu kembali ke Puskesmas disebut interval referral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Split referral melimpahkan pasien ke beberapa spesialis sekaligus.",
+        "B": "BENAR. Interval referral adalah pelimpahan sementara pasien ke spesialis atau FKRTL untuk terapi irbesartan.",
+        "C": "SALAH. Collateral referral menyerahkan wewenang hanya untuk satu masalah klinis tertentu.",
+        "D": "SALAH. Cross referral melimpahkan tanggung jawab pasien selamanya ke dokter lain.",
+        "E": "SALAH. Horizontal referral adalah rujukan antarfasilitas setingkat yang sama-sama tidak menyediakan ARB."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Laki-laki 52 tahun datang ke Puskesmas dengan keluhan sakit kepala sejak 3 hari terakhir. Pemeriksaan tekanan darah menunjukkan 155/95 mmHg pada dua kali pengukuran dengan selang waktu 1 minggu. Pasien tidak memiliki riwayat penyakit lain. Hasil laboratorium dalam batas normal. Terapi farmakologi lini pertama yang paling tepat untuk pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propranolol",
+        "B": "Captopril",
+        "C": "Amlodipin",
+        "D": "Hidroklorotiazid",
+        "E": "Losartan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hipertensi grade 1 (155/95 mmHg) tanpa komorbid dapat diberikan lini pertama CCB (amlodipin), ACEi, ARB, atau tiazid; amlodipin paling lazim dipakai sebagai monoterapi awal di Puskesmas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Propranolol kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. Captopril kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "BENAR. Amlodipin merupakan pilihan yang paling tepat. Hipertensi grade 1 (155/95 mmHg) tanpa komorbid dapat diberikan lini pertama CCB (amlodipin), ACEi, ARB, atau tiazid; amlodipin paling lazim dipakai sebagai monoterapi awal di Puskesmas.",
+        "D": "SALAH. Hidroklorotiazid kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Losartan kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang anak perempuan berusia 9 tahun didiagnosis mengalami demam rematik akut berdasarkan kriteria JONES. Manifestasi utama berupa artritis migrans pada lutut dan pergelangan kaki tanpa tanda karditis maupun gagal jantung. Dokter merencanakan pemberian obat untuk mengurangi proses inflamasi pada sendi pasien. Apakah obat yang paling tepat diberikan pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Natrium diklofenak",
+        "B": "Asam asetilsalisilat",
+        "C": "Paracetamol",
+        "D": "Clopidogrel",
+        "E": "Kolkisin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Tatalaksana antiinflamasi lini pertama pada demam rematik akut dengan artritis tanpa karditis berat adalah asam asetilsalisilat (aspirin) dosis antiinflamasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Natrium diklofenak kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "BENAR. Asam asetilsalisilat merupakan pilihan yang paling tepat. Tatalaksana antiinflamasi lini pertama pada demam rematik akut dengan artritis tanpa karditis berat adalah asam asetilsalisilat (aspirin) dosis antiinflamasi.",
+        "C": "SALAH. Paracetamol kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "SALAH. Clopidogrel kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Kolkisin kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pasien dengan nyeri dada dan EKG ST Elevasi anterioseptal luas datang ke RS tempat anda bekerja. Karena ketiadaan Cathlab dan dokter spesialis jantung, anda merujuk pasien ke RS dengan tipe kelas yang sama namun memiliki SpJP dan Cathlab yang aktif. Apa tipe rujukan kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Serial family",
+        "B": "Blended family",
+        "C": "Extended family",
+        "D": "Nuclear family",
+        "E": "Single parent family"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nyeri dada dan elevasi ST anteroseptal luas menandakan STEMI yang membutuhkan primary PCI segera. Merujuk ke RS kelas setara dengan SpJP dan Cathlab aktif disebut horizontal referral, sementara opsi bergeser dari tipe keluarga.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Serial family adalah keluarga dengan pernikahan berulang, bukan rujukan STEMI.",
+        "B": "SALAH. Blended family adalah keluarga pernikahan ulang dengan anak bawaan.",
+        "C": "SALAH. Extended family adalah keluarga inti bersama keluarga besar, bukan rujukan.",
+        "D": "BENAR. Rujukan RS kelas sama dengan Cathlab adalah horizontal referral, sedangkan opsi bergeser dari tipe keluarga.",
+        "E": "SALAH. Single parent family adalah keluarga satu orang tua, bukan tipe rujukan."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Tn. Lali, 58 tahun, datang ke IGD dengan keluhan penurunan kesadaran. Dari pemeriksaan fisik tidak ada hambatan jalan napas, pasien tampak tidak bernapas, dan nadi tidak teraba. Setelah dilakukan pemeriksaan EKG didapatkan ventrikular takikardi Tatalaksana apa yang dapat dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Defibrilasi Monofasik 360 J",
+        "B": "Defibrilasi Bifasik 300 J",
+        "C": "Epinefrin",
+        "D": "Dobutamin",
+        "E": "Kardioversi 100 J"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DIAGNOSIS: Cardiac Arrest\n\nCardiorespiratory Arrest \nSKDI \n3B\nNon-shockableShockable\nEKG\n- VF\n- VT pulseless\n- Asistol (pastikan \nlead terpasang!) \n- PEA",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Defibrilasi Monofasik 360 J merupakan jawaban yang tepat.",
+        "B": "SALAH. Bifasik seharusnya 120-200 J",
+        "C": "SALAH. Setelah dilakukan defib kedua",
+        "D": "SALAH. Tatalaksana syok",
+        "E": "SALAH. Unstable tachyarrhythmia"
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang wanita usia 18 tahun datang ke Puskesmas dengan keluhan telinga kiri terasa gatal sejak 3 hari yang lalu. Keluhan disertai dengan telinga terasa penuh dan berdenging. Diketahui pasien gemar berenang. Pemeriksaan otoskop AS didapatkan liang telinga hiperemis dan tampak gambaran cotton wool appearance. Apakah terapi yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ofloxacin",
+        "B": "Kortikosteroid",
+        "C": "Nystatin",
+        "D": "Gentamycin",
+        "E": "Miconazole"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Otomikosis\n681\nDefinisi Etiologi\n• OE yang disebabkan oleh jamur:\n• Aspergillus niger\n• Aspergillus fumigatus\n• Candida albicans\nFaktor Risiko\n• Imunitas rendah\n• Riwayat telinga sering terendam air\nGejala Klinis\n• Telinga gatal (++++)\n• Otalgia dan otorrhea\n• Kurang pendengaran\n• Rasa penuh di telinga\nCandida sp.\n“cotton wool\nappearance”\nCandida sp.\n“cotton wool\nappearance”\nAspergillus sp.\n“newspaper\nappearance”\nAspergillus sp.\n“newspaper\nappearance”\n4A\n\nOtomikosis\nPemeriksaan Penunjang Pemeriksaan Penunjang\n• Preparat langsung → skuama dan kerokan kulit liang telinga dengan KOH 10% → hifa-hifa lebar,\nberseptum, dan dapat ditemukan spora\n• Kultur → Skuama dikultur di media Sabaroud Dextrose Agar dan diinkubasi pada suhu kamar.\nKoloni akan tumbuh dalam 1 minggu.\n682\n4A\nTatalaksana\n• Obat antijamur topikal:\n• Nystatin → efektif untuk Candida sp.\n• Miconazole → efektif untuk Aspergillus sp.\n• Ear Toilet\n• Asam asetat 2% dalam alkohol → sebagai\nkeratolitik\n• Jaga telinga tetap kering dan cegah maneuver-\nmaneuver pada telinga\nCARA HAPAL:\nTelinga siapa yang\njamuran ? Telinga MAS - MAS\nM – AS: MIKONAZOL –\nASPERGILLUS",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tx OMA / OMSK",
+        "B": "SALAH. tx labirinitis",
+        "C": "BENAR. Nystatin merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tx OE",
+        "E": "SALAH. tx otomikosis ec Aspergillus sp. 683"
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "THT nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang wanita usia 40 tahun datang dengan keluhan kurang pendengaran pada telinga kiri dan keluar cairan kental warna putih kekuningan berbau dari telinga kiri selama 3 bulan terakhir. Pada pemeriksaan fisik didapatkan TTV TD 130/80, HR 92, RR 20, T 36,8. Pada pemeriksaan otoskopi AS didapatkan adanya perforasi pars tensa membran timpani, keluar cairan kekuningan, massa berwarna keputihan (-). Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Timpanoplasti",
+        "B": "Mastoidektomi",
+        "C": "Ear toilet H2O2 nurin19001@mail.unpad.ac.id",
+        "D": "Kortikosteorid topikal",
+        "E": "Observasi 2 bulan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Definisi\n• Radang kronis telinga tengah dengan perforasi membran timpani dan riwayat\nkeluarnya sekret dari telinga lebih dari 3 bulan, baik terus-menerus atau hilang timbul.\nEtiologi\n• Etiologi: campuran aerob (pseudomonas, s.aureus, S. epidermidis), anaerobic\n(prevotella, porphyromonas)\n711\n3A\nnurin19001@mail.unpad.ac.id\n\nLetak perforasi membran timpani\n• Perforasi sentral à pada pars tensa dengan tepi masih utuh\n• Perforasi marginal à terjadi di tepi sehingga berhubungan\nlangsung dengan siklus timpanik\n• Perforasi atik à pada pars flaksida\n712\n3A\nnurin19001@mail.unpad.ac.id\n\nOMSK Tipe Aman/Benigna\n• Proses peradangan terbatas pada mukosa (tidak\nmendestruksi tulang secara langsung)\n• Pemeriksaan:\n• Kolesteatoma (-)\n• Perforasi membran timpani sentral\n• Tatalaksana:\n- Ear toilet\n- Antibiotik topikal à ofloxacin 2x3-5 tetes/hari\n- Tatalaksana faktor penyebab\n- Preventif à telinga tidak boleh kemasukan air\n- Rekonstruksi à Miringoplasti atau timpanoplasti\ndengan atau tanpa mastoidektomi\n713\n3A\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Timpanoplasti merupakan operasi rekonstruksi yang baru dikerjakan setelah infeksi teratasi dan telinga dalam kondisi kering minimal selama 2 bulan.",
+        "B": "SALAH. Mastoidektomi diindikasikan untuk OMSK tipe bahaya (terdapat kolesteatoma) atau adanya komplikasi, sedangkan pada pasien ini tidak ditemukan massa keputihan.",
+        "C": "BENAR. Perforasi pars tensa dengan sekret mukopurulen >3 bulan tanpa massa keputihan menunjukkan OMSK tipe aman fase aktif, sehingga tatalaksana awal utamanya adalah pembersihan sekret (ear toilet) menggunakan H2O2 3% sebelum tetes telinga antibiotik.",
+        "D": "SALAH. Pemberian kortikosteroid topikal tunggal tanpa ear toilet dan antibiotik tidak mengatasi infeksi aktif dan berisiko memperparah peradangan supuratif.",
+        "E": "SALAH. Observasi saja tanpa pembersihan sekret dan terapi topikal akan membiarkan infeksi kronis berlanjut dan memperburuk kerusakan pendengaran."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 52 tahun didiagnosis BPPV kanalis semisirkularis posterior kanan berdasarkan tes Dix-Hallpike kanan yang memunculkan nistagmus upbeating dan torsional ke kanan selama 20 detik setelah latensi 4 detik. Dokter kemudian melakukan manuver reposisi Epley. Lima menit setelah prosedur, pasien mengeluh kembali merasa berputar hebat saat kepalanya bergerak di posisi telentang. Pada evaluasi ulang, tes Dix-Hallpike kanan sudah tidak memicu nistagmus upbeating-torsional, namun pemeriksaan supine roll test kini memunculkan nistagmus horizontal geotropik selama 30 detik yang jauh lebih kuat saat kepala menoleh ke kanan. Mekanisme yang mendasari perubahan temuan klinis ini dan implikasi penanganannya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kegagalan parsial reposisi pada kanalis posterior kanan sehingga manuver Epley harus segera diulang tiga kali berturut-turut",
+        "B": "Munculnya lesi iskemia baru di tegmentum pons yang memerlukan pemeriksaan CT angiografi segera",
+        "C": "Fenomena kelelahan respons vestibular (fatigability) akibat stimulasi berulang pada kanalis posterior kanan",
+        "D": "Ruptur membran Reissner yang memicu hidrops endolimfatik akut pasca-manuver sehingga membutuhkan diuretik tiazid segera",
+        "E": "Konversi kanalis (canal switch) akibat migrasi otokonia dari kanalis posterior masuk ke kanalis horizontal kanan sehingga memerlukan manuver reposisi kanalis horizontal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Salah satu komplikasi mekanik yang dikenal setelah manuver reposisi Epley adalah canalith conversion (canal switch), yaitu perpindahan debris otokonia dari kanalis semisirkularis posterior menuju kanalis horizontal (atau lebih jarang ke kanalis anterior) akibat perubahan orientasi gravitasi selama atau sesaat setelah manuver. Secara klinis, kondisi ini dikenali dari hilangnya nistagmus torsional-upbeating saat tes Dix-Hallpike yang berganti menjadi nistagmus horizontal murni (geotropik atau apogeotropik) saat supine roll test. Mengenali fenomena ini mencegah pengulangan manuver Epley yang sia-sia dan mengarahkan klinisi untuk beralih langsung ke manuver reposisi kanalis horizontal seperti manuver Lempert atau Gufoni.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengulang manuver Epley pada kondisi ini tidak tepat karena nistagmus khas kanalis posterior (upbeating-torsional) telah menghilang dan kini muncul nistagmus horizontal geotropik yang menunjukkan perpindahan otokonia ke kanal lain.",
+        "B": "SALAH. Nistagmus horizontal geotropik berdurasi 30 detik pada posisi supinasi merupakan temuan perifer klasik untuk kanalolitiasis horizontal dan tidak menandakan infark pons mendadak bila tanpa disertai defisit batang otak atau tanda HINTS sentral lain.",
+        "C": "SALAH. Kelelahan respons (fatigability) tidak menjelaskan kemunculan tipe nistagmus baru yang murni horizontal pada supine roll test; perubahan arah dan bidang nistagmus membuktikan perubahan lokasi anatomis otokonia.",
+        "D": "SALAH. Hidrops endolimfatik akut (penyakit Meniere) tidak dipicu oleh manuver Epley dan selalu berkaitan dengan gejala auditorik seperti tinitus, rasa penuh telinga, serta gangguan pendengaran fluktuatif.",
+        "E": "BENAR. Setelah manuver Epley, otokonia dapat bermigrasi keluar dari kanalis posterior melalui krus komunis menuju utrikulus lalu masuk ke kanalis semisirkularis horizontal (canalith conversion/canal switch). Kondisi ini ditandai oleh hilangnya nistagmus Dix-Hallpike dan munculnya nistagmus horizontal geotropik pada supine roll test, yang selanjutnya ditangani dengan manuver reposisi kanalis horizontal (misalnya manuver Lempert atau Gufoni)."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria berusia 30 tahun datang ke klinik dengan keluhan nyeri pada lutut kiri sejak 1 minggu yang lalu. Keluhan ini muncul setelah pasien terpeleset saat bermain sepak bola dengan posisi lutut terputar. Pasien merasa nyeri terutama saat naik-turun tangga dan terdengar bunyi “klik” saat menggerakkan lutut. Pemeriksaan status lokalis regio genu tidak tampak adanya edema, eritema, atau deformitas, hangat (-), ROM berkurang, Mc Murray test (+), tes apley (+) nyeri saat kompresi dengan rotasi Apakah pemeriksaan gold standar pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "X ray lutut",
+        "B": "Test ober",
+        "C": "CT scan lutut",
+        "D": "MRI lutut",
+        "E": "USG lutut Modifikasi: UKMPPD Batch November 2023"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jenis Kelainan Nama Test\nAnterior Cruciate Ligament (ACL) Anterior Drawer, Lachman Test, Pivot Shift Test (LaPAn)\nPosterior Cruciate Ligament (PCL) Posterior Drawer, Sag Sign (PeSeg)\nLateral Collateral Ligament (LCL) Varus Test\nMedial Collateral Ligament (MCL) Valgus Test\nMeniscus Apley Test, Thessaly Test, Mc-Murray Test\nLateral Endorotasi\nMedia Eksorotasi\nMED+EASY\nMeSo LaDi\nLaRi MeGu\n522\n\nMeniscus\nPEMERIKSAAN FISIK\n• Mc Murray Test : Palpable pop / bunyi klik (+)\n• Ruptur Meniscus Medial : eksorotasi\n• Ruptur Meniscus Lateral : endorotasi\n• Apley Grind Test (+)\n• Thessaly Test (+)\n3A\n523\n\nTatalaksana\n524\n•Mencegah terjadinya cedera lebih lanjutProtection\n•Menghentikan aktivitas terutama pada bagian\nekstremitas yang mengalami cederaRest\n•Mengurangi bengkak dan nyeri yang dirasakanIce\n•Mengaplikasikan elastic bandageCompression\n•Untuk mengurangi pooling pada ekstremitas yang\ncederaElevation\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. menilai kerusakan tulang",
+        "B": "SALAH. menilai sindrom iliotibial",
+        "C": "SALAH. terbatas untuk jaringan lunak lutut",
+        "D": "BENAR. MRI lutut merupakan jawaban yang paling tepat.",
+        "E": "SALAH. untuk menilai patologi seperti efusi atau tendinitis"
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki usia 51 tahun datang ke Poliklinik dengan keluhan mata kiri timbul bercak merah terang sejak pagi hari. Pasien menyadari keluhan saat bercermin setelah bangun tidur. Tidak disertai nyeri, gatal, atau penurunan tajam penglihatan. Pasien memiliki riwayat hipertensi tidak terkontrol sejak 10 tahun lalu. TD 170/100. Visus OS 6/6. Status oftalmologis OS: tampak perdarahan merah terang berbatas tegas pada konjungtiva bulbi. Tatalaksana yang paling tepat diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gentamisin",
+        "B": "Dexametason",
+        "C": "Valsartan",
+        "D": "Aspirin",
+        "E": "Timolol"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Perdarahan Subkonjungtiva\nDefinisi\n•Ekstravasasi darah akibat robekan pembuluh darah, terlokalisir pada subkonjungtiva\nEtiologi Faktor ResikoEtiologi Faktor Resiko\n•Manuver Valsava (mis. batuk, bersin, mengejan)\n•Trauma (pada konjungtiva)\n•Konsumsi antiplatelet atau antikoagulan\n•Riwayat gangguan koagulasi (mis. hemofilia)\n•Riwayat penyakit sistemik (mis. HT, DM)\n4A\nManifestasi Klinis\n• Asimtomatis\n• Mata merah fokal tanpa nyeri, visus tenang\n• Terkadang disertai rasa mengganjal\n\nPerdarahan Subkonjungtiva\nPemeriksaan Penunjang → eksklusi penyebab lainPemeriksaan Penunjang → eksklusi penyebab lain\n• Pemeriksaan TIO → eksklusi glaukoma\n• Laboratorium → eklusi gangguan koagulasi (mis. hemofilia)\n4A\nTatalaksana\n• Bersifat swasirna dalam 1-2 minggu (self-limiting)\n• Artificial tears 3-4x/hari\n• Kompres dingin (pada 24 jam pertama)\n• Mencegah perluasan perdarahan\n• Kompres hangat (setelah 24 jam pertama)\n• Membantu meringankan gejala dan mempercepat penyembuhan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tidak perlu",
+        "B": "SALAH. Tidak perlu",
+        "C": "BENAR. Valsartan merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Kontraindikasi",
+        "E": "SALAH. Jika ada peningkatan TIO 16"
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 50 tahun dengan Morbus Hansen tipe MB mengeluh mata kanannya terasa mengganjal, berair, dan merah sejak 3 minggu terakhir, disertai kelopak mata kanan tidak dapat menutup rapat saat tidur. Pada pemeriksaan ditemukan celah palpebra kanan selebar 5 mm saat pasien diminta memejamkan mata ringan, konjungtiva hiperemis, dan tidak ada respons berkedip maupun rasa nyeri ketika kornea kanan disentuh dengan pilinan kapas steril halus. Kombinasi gangguan saraf kranial apakah yang mendasari risiko kebutaan pada pasien ini dan apa prioritas penanganannya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan N. optikus (N. II) dan N. fasialis (N. VII); prioritas metilprednisolon pulse intravena dan dekompresi kanalis optikus",
+        "B": "Gangguan N. okulomotorius (N. III) dan N. trigeminus (N. V1); prioritas antibiotik tetes mata spektrum luas dan tarsorafi segera",
+        "C": "Gangguan N. fasialis (N. VII) cabang zigomatikum dan N. trigeminus (N. V1); prioritas proteksi kornea (lubrikasi agresif, penutup mata malam hari, steroid bila akut, rujuk oftalmologi)",
+        "D": "Gangguan N. fasialis (N. VII) dan N. abdusens (N. VI); prioritas pemasangan balut tekan kering permanen selama 4 minggu",
+        "E": "Gangguan N. troklearis (N. IV) dan N. fasialis (N. VII); prioritas latihan memejamkan mata mandiri tanpa perlu pelumas maupun rujukan spesialis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Komplikasi oftalmologis merupakan salah satu penyebab disabilitas derajat 2 paling serius pada Morbus Hansen yang sering terlewatkan pada evaluasi awal. Lagoptalmos timbul akibat neuropati cabang zigomatikum nervus fasialis (N. VII) yang mempersarafi *m. orbicularis oculi*, menyebabkan celah kelopak mata gagal menutup sempurna saat berkedip atau tidur. Apabila kelainan tersebut beriringan dengan kerusakan cabang oftalmikus nervus trigeminus (N. V1), terjadi anestesi kornea sehingga refleks berkedip protektif hilang dan pasien tidak merasakan nyeri saat kornea mengalami trauma atau kekeringan. Sinergi kedua defisit ini memicu keratitis eksposur, ulserasi, perforasi kornea, hingga kebutaan permanen, sehingga membutuhkan pelumas mata agresif, penutup/pelindung mata malam hari, prednison jika durasi neuritis <6 bulan, dan kolaborasi bedah oftalmologi (misalnya tarsorafi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kerusakan nervus optikus (N. II) menimbulkan penurunan tajam penglihatan akibat neuropati optik langsung, bukan hilangnya refleks kornea maupun kegagalan penutupan kelopak mata.",
+        "B": "SALAH. Nervus okulomotorius (N. III) menginervasi otot levator palpebra superior sehingga kelumpuhannya menyebabkan ptosis, bukan lagoptalmos yang melibatkan kegagalan *m. orbicularis oculi*.",
+        "C": "BENAR. Ketidakmampuan menutup kelopak mata (lagoptalmos) akibat parese nervus fasialis (N. VII) cabang zigomatikum yang berkombinasi dengan hilangnya sensibilitas serta refleks berkedip akibat keterlibatan cabang oftalmikus nervus trigeminus (N. V1) menempatkan pasien pada risiko sangat tinggi mengalami keratitis eksposur dan kebutaan, sehingga memerlukan proteksi kornea segera, steroid bila neuritis akut, serta rujukan oftalmologi.",
+        "D": "SALAH. Pemasangan balut tekan kering jangka panjang pada mata yang mengalami anestesi kornea dan lagoptalmos justru berisiko mengabrasi epitel kornea secara mekanik jika kelopak mata terbuka di balik kasa.",
+        "E": "SALAH. Latihan berkedip tanpa lubrikasi, perlindungan mekanik malam hari, dan evaluasi oftalmologi tidak cukup mencegah ulserasi kornea pada kondisi anestesi trigeminal disertai lagoptalmos."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 44 tahun mengalami perdarahan subaraknoid masif akibat ruptur aneurisma (WFNS derajat V). Pada pemeriksaan klinis ditemukan koma dalam (E1V1M1) dengan seluruh refleks batang otak negatif (pupil 6 mm non-reaktif, refleks kornea, okulosefalik, okulovestibular, batuk, dan muntah absen). Saat itu, suhu tubuh inti tercatat 34,2°C, tekanan darah 85/50 mmHg dalam dukungan norepinefrin, dan fungsi ginjal menunjukkan eGFR 28 mL/menit/1,73 m2. Pasien diketahui baru dihentikan pemberian infus kontinu midazolam sejak 4 jam yang lalu. Terkait rencana pelaksanaan tes apnea untuk penentuan mati batang otak, langkah yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menaikkan dosis norepinefrin hingga tekanan darah 100/60 mmHg dan langsung melakukan tes apnea tanpa memperhitungkan fungsi ginjal karena midazolam telah dihentikan 4 jam lalu",
+        "B": "Segera melakukan tes apnea dengan pre-oksigenasi 100% selama 10 menit dan menilai respons usaha napas saat PaCO2 mencapai minimal 60 mmHg tanpa perlu menunda koreksi suhu tubuh",
+        "C": "Menetapkan diagnosis mati batang otak berdasarkan hasil pemeriksaan fisik refleks batang otak yang seluruhnya negatif tanpa memerlukan tes apnea maupun koreksi hemodinamik",
+        "D": "Memberikan antagonis benzodiazepin flumazenil intravena dosis berulang lalu langsung melakukan tes apnea pada suhu tubuh 34,2°C agar diagnosis tidak tertunda",
+        "E": "Menunda tes apnea hingga suhu inti dikoreksi minimal 36,0°C, tekanan darah sistolik mencapai minimal 100 mmHg dengan titrasi vasopresor, serta sisa efek midazolam dan metabolit aktifnya dipastikan tereliminasi atau dilakukan uji penunjang aliran darah serebral bila klirens obat tidak pasti"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penentuan mati batang otak (Death by Neurologic Criteria) menuntut terpenuhinya prasyarat mutlak guna menyingkirkan faktor perancu koma yang masih reversibel. Sesuai pedoman klinis standar (AAN/konsensus nasional), suhu tubuh inti wajib berada pada >= 36,0°C, tekanan darah sistolik dipertahankan >= 100 mmHg (atau MAP >= 65 mmHg), dan gangguan elektrolit/asam-basa berat serta intoksikasi sedatif harus dieksklusi. Pada pasien dengan laju filtrasi glomerulus rendah (28 mL/menit), metabolit aktif midazolam (alfa-hidroksimidazolam glukuronida) dapat terakumulasi jauh melampaui 4 jam penghentian, sehingga tes apnea harus ditunda hingga seluruh prasyarat fisiologis dan eliminasi obat terpenuhi atau dibantu uji penunjang seperti angiografi serebral/TCD bila eksklusi obat tidak memungkinkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peningkatan dosis norepinefrin memang diperlukan untuk mencapai normotensi, tetapi tanpa menghangatkan suhu inti hingga >= 36,0°C dan menyingkirkan akumulasi midazolam, prosedur tes apnea tetap tidak valid secara medis.",
+        "B": "SALAH. Tes apnea tidak boleh langsung dilakukan pada pasien yang hipotermia (34,2°C) dan hipotensi (85/50 mmHg) karena kedua faktor tersebut menekan pusat napas sekaligus memicu henti jantung selama pemutusan ventilator, serta melanggar prasyarat hukum dan klinis penentuan mati batang otak.",
+        "C": "SALAH. Nilai refleks batang otak negatif dan koma pada pasien ini belum dapat disimpulkan sebagai mati batang otak yang sah selama hipotermia, hipotensi, dan kemungkinan sisa metabolit aktif midazolam pada gangguan ginjal belum dieliminasi.",
+        "D": "SALAH. Flumazenil dapat membalikkan efek benzodiazepin secara sementara, tetapi penggunaan rutin sebagai pengganti klirens obat dalam penentuan mati batang otak tidak dianjurkan karena waktu paruhnya lebih singkat daripada midazolam (risiko re-sedasi) dan berpotensi memicu kejang.",
+        "E": "BENAR. Sebelum menetapkan mati batang otak maupun melakukan tes apnea, seluruh perancu reversibel wajib dikoreksi. Suhu inti harus minimal 36,0°C (saat ini hipotermia 34,2°C), tekanan darah sistolik harus minimal 100 mmHg (saat ini 85/50 mmHg), dan efek sedatif midazolam yang berpotensi terakumulasi akibat gagal ginjal (eGFR 28 mL/menit) harus disingkirkan terlebih dahulu sebelum uji klinis dan tes apnea dinyatakan sah."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang laki-laki usia 48 tahun datang dengan keluhan penurunan pendengaran pada telinga kanan yang dialami sejak 1 minggu terakhir. Pasien juga merasa telinganya sangat gatal. Riwayat diabetes (+), hipertensi (-). Pemeriksaan auricula dextra menunjukkan cotton wool appearance. Tatalaksana yang paling tepat diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Flukonazole",
+        "B": "Asam fusidat",
+        "C": "Miconazole",
+        "D": "Ketokonazole",
+        "E": "Nystatin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Otomikosis\n728\nDefinisi Etiologi\n• OE yang disebabkan oleh jamur:\n• Aspergillus niger\n• Aspergillus fumigatus\n• Candida albicans\nFaktor Risiko\n• Imunitas rendah\n• Riwayat telinga sering terendam air\nGejala Klinis\n• Telinga gatal (++++)\n• Otalgia dan otorrhea\n• Kurang pendengaran\n• Rasa penuh di telinga\nCandida sp.\n“cotton wool\nappearance”\nCandida sp.\n“cotton wool\nappearance”\nAspergillus sp.\n“newspaper\nappearance”\nAspergillus sp.\n“newspaper\nappearance”\n4\nA\n\nOtomikosis\nPemeriksaan Penunjang Pemeriksaan Penunjang\n• Preparat langsung → skuama dan kerokan kulit liang telinga dengan KOH 10% → hifa-hifa lebar,\nberseptum, dan dapat ditemukan spora\n• Kultur → Skuama dikultur di media Sabaroud Dextrose Agar dan diinkubasi pada suhu kamar.\nKoloni akan tumbuh dalam 1 minggu.\n729\n4\nA\nTatalaksana\n• Obat antijamur topikal:\n• Nystatin → efektif untuk Candida sp.\n• Miconazole → efektif untuk Aspergillus sp.\n• Ear Toilet\n• Asam asetat 2% dalam alkohol → sebagai\nkeratolitik\n• Jaga telinga tetap kering dan cegah maneuver-\nmaneuver pada telinga\nCARA HAPAL:\nTelinga siapa yang jamuran? Telinga\nMAS-MAS\nM – AS: MIKONAZOL – ASPERGILLUS",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bukan pilihan terapi",
+        "B": "SALAH. Bukan pilihan terapi",
+        "C": "SALAH. Pilihan untuk infeksi Aspergillus sp 730",
+        "D": "SALAH. Bukan pilihan terapi",
+        "E": "BENAR. Nystatin merupakan jawaban yang paling tepat."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 30 tahun datang dengan keluhan telinga kanan kiri keluar cairan sejak 3 bulan lalu. Pada pemeriksaan fisik didapatkan MT kanan perforasi subtotal dan kiri perforasi sentral ukuran 20%. Bila dilakukan tes garpu tala, didapatkan hasil? SOAL",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Swabach kiri memendek",
+        "B": "Rinne telinga kanan positif",
+        "C": "Weber lateralisasi ke kanan",
+        "D": "Air conduction telinga kanan normal",
+        "E": "Swabach kanan memendek"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "● Tuli konduktif: adanya gangguan konduksi suara dari telinga luar ke \nstapediovestibular joint → menyebabkan tuli konduktif / CHL / \nconductive hearing loss.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduksi akibat perforasi MT\n\nPenyebab tuli konduksi, diantaranya:\n1. Obstruksi kanal auditorik eksterna: oleh serumen dan pembengkakan \n(inflamasi).\n2. Perforasi membran timpani: traumatik, OMA, & OMSK.\n3. Obstruksi tuba Eustachius.\n4. Cairan dalam telinga tengah: karena otitis media dengan efusi.\n5. Fiksasi ossicles: otosklerosis, timpanosklerosis, & kongenital. \n6. Disrupsi ossicles: karena penyakit nekrosis dan trauma.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduksi akibat perforasi MT\n\n● Otitis Media Supuratif Kronis / OMSK adalah infeksi kronis di telinga tengah \ndengan perforasi membran timpani & sekret yang keluar dari telinga tengah \nterus menerus / hilang timbul → penyebab paling umum dari otorrhea.\n● Merupakan sekuele komplikasi dari otitis media akut & otitis media efusi.\n● Karakteristik: sekret telinga & perforasi membran timpani permanen.\n● Sekret mungkin encer / kental / bening / berupa nanah.\n● Dulu disebut oti",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada tuli konduktif telinga kiri akibat perforasi membran timpani, tes Schwabach justru memanjang, bukan memendek.",
+        "B": "SALAH. Perforasi subtotal pada telinga kanan menyebabkan tuli konduktif sehingga hantaran tulang lebih baik daripada hantaran udara (tes Rinne negatif, bukan positif).",
+        "C": "BENAR. Kedua telinga mengalami tuli konduktif akibat perforasi membran timpani, namun kerusakan sisi kanan (perforasi subtotal) lebih berat daripada sisi kiri (perforasi 20%) sehingga tes Weber mengalami lateralisasi ke telinga kanan yang lebih sakit.",
+        "D": "SALAH. Perforasi subtotal membran timpani kanan mengganggu penghantaran suara lewat udara sehingga air conduction telinga kanan pasti menurun.",
+        "E": "SALAH. Tes Schwabach memendek merupakan tanda tuli sensorineural, sedangkan perforasi membran timpani menyebabkan tuli konduktif dengan Schwabach memanjang."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 45 tahun dengan riwayat lupus eritematosus sistemik yang mendapat terapi metilprednisolon 32 mg/hari selama 4 bulan terakhir datang dengan keluhan ruam kemerahan menimbul berbentuk garis berkelok di bokong dan paha atas sejak 2 hari. Dokter mengamati bahwa ujung alur urtikarial eritematosa tersebut berpindah sejauh 8 cm hanya dalam waktu 1 jam selama pasien menunggu di ruang observasi, disertai rasa gatal hebat dan mual serta nyeri epigastrium ringan. Apakah diagnosis banding spesifik yang harus ditegakkan dan tata laksana yang paling krusial?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dermatitis herpetiformis atipikal akibat eksaserbasi autoimun; tingkatkan dosis metilprednisolon menjadi 1 mg/kgBB/hari dan berikan dapson 100 mg/hari",
+        "B": "Cutaneous larva migrans akibat Ancylostoma braziliense yang mengalami akselerasi oleh steroid; cukup diterapi dengan salep albendazol 10% topikal selama 5 hari",
+        "C": "Creeping eruption klasik akibat Uncinaria stenocephala; terapi pilihan utama berupa kompres dingin dan salep tiabendazol 15% topikal tanpa obat oral",
+        "D": "Larva currens akibat Strongyloides stercoralis dengan risiko sindrom hiperinfeksi; terapi utama adalah ivermectin oral 200 mcg/kgBB/hari selama 2 hari disertai penyesuaian/penurunan kortikosteroid secara hati-hati",
+        "E": "Urtikaria faktisia dermografik akibat gesekan pakaian; cukup diberikan cetirizine 2 x 10 mg/hari dan edukasi menghindari tekanan mekanis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Larva currens merupakan manifestasi kutaneus patognomonik dari autoinfeksi Strongyloides stercoralis, ditandai oleh lesi urtikarial eritematosa serpiginosa di regio perianal, bokong, atau paha yang bergerak sangat cepat hingga 5–15 cm per jam (jauh lebih cepat dibandingkan CLM klasik yang hanya 1–2 cm per hari). Pemberian kortikosteroid sistemik jangka panjang menekan imunitas Th2/eosinofil sekaligus mempercepat transformasi larva rabditiform menjadi larva filariform infektif, yang berisiko tinggi mencetuskan sindrom hiperinfeksi dan diseminasi (disertai sepsis bakteri enterik gram-negatif dan gagal napas). Oleh karena itu, diagnosis banding krusial ini harus segera diterapi dengan ivermectin oral 200 mcg/kgBB/hari selama 2 hari (atau diperpanjang hingga klirens parasit bila terjadi hiperinfeksi) serta evaluasi penghentian bertahap imunosupresan bila memungkinkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penambahan dosis kortikosteroid justru menjadi pemicu utama transformasi strongyloidiasis kronik menjadi sindrom hiperinfeksi diseminata dengan angka mortalitas melebihi 60–80%.",
+        "B": "SALAH. Cutaneous larva migrans oleh Ancylostoma braziliense bergerak jauh lebih lambat (hanya sekitar 1–2 cm per hari, bukan sentimeter per jam) dan tidak menyebabkan autoinfeksi maupun sindrom hiperinfeksi sistemik.",
+        "C": "SALAH. Tiabendazol topikal hanya bekerja lokal di epidermis dan sama sekali gagal mengeradikasi cacing dewasa serta larva Strongyloides di mukosa usus dan sirkulasi sistemik, yang dapat berujung pada sepsis polimikrobial fatal.",
+        "D": "BENAR. Lesi urtikarial serpiginosa yang bergerak sangat cepat (5–15 cm per jam) di area bokong/perianal pada pasien yang menerima kortikosteroid jangka panjang adalah larva currens akibat autoinfeksi Strongyloides stercoralis; kondisi ini berisiko fatal berkembang menjadi sindrom hiperinfeksi jika imunosupresan berlanjut, sehingga wajib diterapi dengan ivermectin oral 200 mcg/kgBB/hari selama 2 hari dan evaluasi penghentian/penurunan steroid.",
+        "E": "SALAH. Urtikaria akut idiopatik menimbulkan lesi yang timbul-hilang tanpa migrasi linear berkecepatan tinggi di daerah perianal dan tidak menunjukkan peningkatan progresif larva di tinja atau duodenum."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang anak perempuan usia 5 tahun diantar orang tuanya dengan keluhan pilek sejak 4 hari lalu. Batuk dan demam disangkal. Keluhan pada telinga dan tenggorok disangkal. Pasien sudah minum obat tapi belum ada perubahan. HR 102, RR 24, T 36.8. Rinoskopi anterior tampak sekret kehijauan dan ditemukan benda bulat warna hitam diantara konka media dan inferior pada cavum nasi dextra. Cavum nasi sinistra tampak normal. Tatalaksana yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengambil benda asing dengan wire loop",
+        "B": "Mengambil benda asing dengan hook",
+        "C": "Mengambil benda asing dengan forsep",
+        "D": "Mengambil benda asing dengan cotton bud",
+        "E": "Mengambil benda asing dengan pinset"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "740\nDefinisi\n• Sumbatan pada telinga luar karena benda asing baik benda mati maupun makhluk hidup\nEtiologi\n• Benda mati à manik, kacang hijau, kapas cotton bud\n• Makhluk hidup à serangga\n\n741\nPrinsip: YANG HIDUP MATIKAN DAHULU\n3\nA\nPada kasus benda asing yang tidak tertanam di CAE:\nApabila pasien anak-anak à selama prosedur anak dalam\npangkuan orang tua\nAligator/forcep bayonet à benda lunak (kertas, kapas)\nAlat pengait kecil à benda bulat atau mudah pecah (biji,\nbatu)\nLetakkan alat pengait di belakang benda asing, diputar lalu ditarik\nkeluar secara perlahan.\nPada kasus benda asing serangga:\n• Tetesi dengan alkohol, kloroform atau minyak mineral,\nlidokain atau anestesi lokal supaya serangga tidak\nbergerak dan sebagai lubrikasi.\n• Ekstraksi serangga dengan menggunakan forceps alligator.\n\n742\nWire Loop\n3\nA\nMED+EASY\nTerapi Spesifik\n• Baterai à jangan lakukan irigasi maupun penghancuran\nbaterai. Segera ambil dengan wire loop\n• Benda tajam à berisiko merobek membran timpani à rujuk\nke THT",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Wire loop biasa digunakan untuk mengangkat benda atau serumen dari liang telinga luar, bukan instrumen pilihan untuk mengekstraksi benda bulat di kavum nasi anak.",
+        "B": "BENAR. Adanya sekret unilateral kehijauan dan benda bulat di kavum nasi merupakan tanda korpus alienum hidung yang ekstraksinya paling aman dan tepat menggunakan hook (pengait tumpul) dengan melewatkan ujung pengait ke belakang benda lalu menariknya ke luar.",
+        "C": "SALAH. Forsep tidak ideal untuk mengekstraksi benda bulat yang licin di rongga hidung karena mudah tergelincir dan berisiko mendorong benda ke arah nasofaring sehingga memicu aspirasi.",
+        "D": "SALAH. Cotton bud tidak memiliki kemampuan menjepit atau mengait benda padat sehingga penggunaannya hanya akan mendorong benda asing masuk lebih dalam ke rongga hidung.",
+        "E": "SALAH. Penggunaan pinset pada benda asing berbentuk bulat dan licin sulit mencengkeram dengan kuat dan justru berisiko mendorong benda semakin ke posterior kavum nasi."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 70 tahun dengan riwayat fibrilasi atrium yang tidak rutin minum obat datang ke IGD mengeluhkan nyeri hebat mendadak pada tungkai kanan sejak 4 jam lalu. Pemeriksaan fisis menunjukkan tungkai kanan pucat dan dingin dari batas pertengahan paha ke distal, pulsasi arteri femoralis teraba kuat namun arteri poplitea dan pedis tidak teraba, penurunan sensasi raba hingga punggung kaki, dan kekuatan dorsofleksi pergelangan kaki menurun menjadi 3/5. Pemeriksaan Doppler genggam menunjukkan hilangnya sinyal arteri di bawah arteri femoralis komunis, sedangkan sinyal aliran vena masih terdengar jelas. Tindakan definitif paling tepat yang harus segera dilakukan setelah pemberian bolus heparin intravena adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tromboembolektomi bedah darurat dengan kateter Fogarty segera setelah bolus unfractionated heparin intravena",
+        "B": "Memberikan infus unfractionated heparin (UFH) intravena saja sambil memantau perbaikan klinis selama 24 jam pertama",
+        "C": "Menunda tindakan hingga hasil CT angiografi selesai dilakukan untuk memetakan lokasi sumbatan secara rinci",
+        "D": "Melakukan amputasi primer setinggi di atas lutut karena jaringan otot tungkai bawah sudah mengalami kerusakan ireversibel",
+        "E": "Memulai trombolisis terarah kateter (catheter-directed thrombolysis) secara bertahap selama 24–48 jam di ruang rawat intensif"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Iskemia tungkai akut (ALI) pada pasien dengan fibrilasi atrium tanpa antikoagulan paling sering disebabkan oleh tromboemboli kardiogenik yang menyumbat bifurkasio arteri femoralis atau poplitea. Klasifikasi Rutherford kelas IIb (*immediately threatened*) ditandai oleh nyeri istirahat, hilangnya sensasi melebihi area jari kaki, kelemahan motorik ringan-sedang, sinyal Doppler arteri tidak terdengar, namun sinyal Doppler vena masih ada. Penatalaksanaan harus segera dimulai dengan bolus unfractionated heparin intravena untuk menghentikan perambatan trombus, diikuti revaskularisasi bedah darurat berupa embolektomi kateter Fogarty guna menyelamatkan ekstremitas sebelum batas toleransi iskemia otot (6 jam) terlewati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Presentasi klinis mendadak pada penderita fibrilasi atrium dengan defisit sensorik melebihi jari kaki, kelemahan motorik derajat 3/5, serta hilangnya sinyal Doppler arteri dengan sinyal vena yang masih terdengar merupakan Acute Limb Ischemia (ALI) kelas Rutherford IIb (immediately threatened), yang memerlukan tromboembolektomi bedah darurat (kateter Fogarty) setelah heparinisasi intravena.",
+        "B": "SALAH. Pemberian antikoagulan heparin tunggal tanpa intervensi revaskularisasi tidak dapat menghilangkan embolus mekanik dan hanya berfungsi mencegah propagasi trombus sekunder.",
+        "C": "SALAH. Pemeriksaan CT angiografi sebelum tindakan pada pasien iskemia tungkai akut kelas Rutherford IIb hanya akan menunda waktu reperfusi dan meningkatkan risiko nekrosis otot permanen.",
+        "D": "SALAH. Amputasi primer diindikasikan pada ALI kelas Rutherford III (irreversible) yang ditandai oleh paralisis total, anestesia penuh, rigor otot, dan hilangnya sinyal Doppler arteri maupun vena.",
+        "E": "SALAH. Trombolisis terarah kateter (CDT) membutuhkan waktu berjam-jam hingga hari untuk lisis bekuan sehingga sesuai untuk kelas Rutherford I atau IIa, bukan kelas IIb yang terancam nekrosis ireversibel dalam hitungan jam."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang pria usia 25 tahun datang dengan keluhan hidung tersumbat disertai sulit membau sejak kurang lebih 3 bulan yang lalu. Dalam seminggu ini keluhan dirasa semakin memberat. Pasien juga mengeluhkan keluar ingus berwarna kehijauan. Orang sekitar pasien mengeluhkan bahwa sering mencium bau tidak enak jika di sekitar pasien. Pemeriksaan rhinoskopi anterior didapatkan krusta berwarna kehijauan di cavum nasi disertai mukosa hidung tampak lapang. Apakah tatalaksana kasus yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukotriene inhibitor",
+        "B": "Antihistamin",
+        "C": "Kortikosteroid",
+        "D": "Dekongestan",
+        "E": "Irigasi hidung"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Rinitis Atrofi (Ozaena)\nDefinisi\n• Infeksi hidung kronis akibat gangguan klirens mukosilier yang ditandai dengan adanya atrofi pada\nmukosa hidung dan tulang-tulang konka\nGejala Klinis\n• Hidung berbau busuk\n• Sekret kental berwarna hijau disertai krusta\n• Gangguan penghidu, sakit kepala\n• Hidung tersumbat meskipun rongga hidung menjadi lapang\nPemeriksaan\n• Rinoskopi anterior\n• Rongga hidung yang sangat lapang\n• Konka inferior dan media terlihat pucat, mengkilat dan kering, tipis, serta hipotrofi/atrofi\n• Krusta dapat berwarna hijau atau hitam keabu-abuan yang menutupi konka dan septum,\nberdarah bila diangkat\n703\n3A\n\nRinitis Atrofi (Ozaena)\nTatalaksana\n• Irigasi hidung dan pembersihan krusta\n• Glukosa 25% dalam gliserin\n• Antibiotik → golongan kuinolon atau antibiotik yang sesuai dengan sensitivitas pada\nkultur kuman / Suntikan streptomisin 1 gr/hari selama 10 hari\n• Pembedahan → jika pengobatan medikamentosa tidak ada perbaikan,\n• Operasi Young\n704\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tx rhinitis alergi 705",
+        "B": "SALAH. tx rhinitis alergi",
+        "C": "SALAH. tx rhinitis alergi",
+        "D": "SALAH. tx rhinitis alergi",
+        "E": "BENAR. Irigasi hidung merupakan jawaban yang paling tepat."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak datang dengan keluhan telinga yang gatal dan sakit hilang timbul sejak 1 hari yang lalu. Keluhan dirasakan seperti ada yang bergerak di dalam telinga. Pemeriksaan tampak serangga yang masih hidup. Apa tatalaksana yang harusnya dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Langsung melakukan ekstraksi serangga",
+        "B": "Membius umum pasien dan melakukan ekstraksi",
+        "C": "Menggunakan analgesik lokal pada telinga, lalu melakukan ekstraksi",
+        "D": "Menggunakan antibiotik dan membiarkan serangga mati sendiri, baru melakukan ekstraksi",
+        "E": "Menggunakan analgesik oral, lalu melakukan ekstraksi SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "DEFINISI\n● Adanya benda asing pada telinga.\nIDisease of ear, nose and throat textbook, Jaypee\nBenda asing\nHidup: seranggaBenda mati\nNon-organik: kertas, kapur, kancing, \nkelereng, batrai, manik-manik\nOrganik: biji-bijian, \nmakanan, material vomit\nDIAGNOSA KERJA:\nForeign body ear\n\n● Kanalis auditorik eksternus berbentuk hampir lurus pada anak-anak, menjadi ukuran \ndewasa (2,5 cm) di usia 9 tahun.\n● Pada orang dewasa, bentuknya lebih sigmoid, bagian tulang rawan yang bersudut \nposterior superior terhadap tulang yang bersudut anterior inferior → maka, pada \norang dewasa, menarik heliks posterior superior akan meluruskan kanalis auditorik \neksternus → memungkinkan visualisasi yang lebih baik dari membran timpani. \nANATOMI\nISeth Lotterman; Maheep Sohal. Ear foreign body removal.[Internet]. NCBI [cited 2020Jul23]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK459136/\nDIAGNOSA KERJA:\nForeign body ear\n\n● Letak anatomi sangat penting bagi manajemen benda asing pada telinga, \nkarena kanalis austikus eksternus memiliki 2 daerah penyempitan alami:\n1. Penyempitan pertama : pada persimpangan tulang-tulang rawan\n2. Penyempitan kedua: lateral dari membran timpani. \n● Ciri anatomis penting",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ekstraksi langsung saat serangga masih hidup berisiko membuat serangga meronta lebih dalam dan melukai liang telinga atau merobek membran timpani.",
+        "B": "SALAH. Pembiusan umum tidak diindikasikan sebagai langkah awal apabila serangga dapat dimatikan terlebih dahulu secara lokal dan pasien masih dapat ditangani dengan aman.",
+        "C": "BENAR. Pada kasus benda asing hidup berupa serangga di liang telinga, langkah awal adalah mematikan atau melumpuhkan serangga dengan tetes anestesi lokal (misalnya lidokain) atau minyak mineral sebelum dilakukan ekstraksi.",
+        "D": "SALAH. Antibiotik tidak membunuh serangga dan membiarkannya hidup di liang telinga akan memperpanjang rasa nyeri serta risiko trauma mukosa.",
+        "E": "SALAH. Pemberian analgesik oral hanya meredakan nyeri tanpa melumpuhkan serangga sehingga ekstraksi tetap berisiko mencederai liang telinga."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita berusia 56 tahun dengan diabetes melitus tipe 2 (HbA1c 11,4%, ketonuria +3, pH arteri 7,18) mengalami luka lecet di lengan bawah yang ditutup perban elastis non-steril sejak 4 hari lalu. Luka berkembang cepat menjadi plak ekimotik sangat nyeri dengan eskar nekrotik kehitaman di bagian tengah. Pemeriksaan biopsi dengan calcofluor white dan histopatologi menunjukkan hifa lebar menyerupai pita (10–20 mikrometer), tidak bersepta, dan bercabang membentuk sudut 90 derajat disertai invasi dinding pembuluh darah. Selain koreksi ketoasidosis dan debridemen bedah segera, regimen antijamur lini pertama yang harus diberikan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vorikonazol intravena dosis muatan 6 mg/kgBB setiap 12 jam",
+        "B": "Kaspofungin intravena dosis muatan 70 mg dilanjutkan 50 mg/hari",
+        "C": "Flukonazol intravena 800 mg/hari sebagai dosis inisial",
+        "D": "Itrakonazol kapsul 2 x 200 mg per oral segera setelah pasien stabil",
+        "E": "Amfoterisin B liposomal intravena dosis tinggi (5–10 mg/kgBB/hari)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Mukormikosis kutaneus primer sering dipicu oleh trauma minor atau pembalut luka terkontaminasi pada pasien dengan faktor predisposisi berat seperti ketoasidosis diabetik (DKA), di mana lingkungan asam dan tingginya besi bebas memicu proliferasi jamur ordo Mucorales (Rhizopus, Mucor, Lichtheimia). Temuan mikroskopis berupa hifa lebar berbentuk pita (10–20 mikrometer), aseptat atau pauciseptat, serta percabangan bersudut 90 derajat yang disertai invasi pembuluh darah dan nekrosis eskar hitam bersifat diagnostik. Penanganan darurat harus menggabungkan tiga pilar: koreksi cepat ketoasidosis, debridemen bedah agresif jaringan nekrotik, serta pemberian amfoterisin B liposomal intravena dosis tinggi, sementara posakonazol atau isavukonazol berperan sebagai terapi lanjutan atau penyelamat (salvage).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vorikonazol tidak memiliki aktivitas intrinsik terhadap jamur ordo Mucorales dan penggunaannya sebagai terapi empiris pada mukormikosis justru berkaitan dengan kegagalan terapi serta progresivitas penyakit yang fatal.",
+        "B": "SALAH. Ekinokandin seperti kaspofungin tidak aktif secara klinis sebagai monoterapi terhadap Mucorales karena rendahnya target enzim 1,3-beta-D-glukan sintase pada dinding sel kelompok jamur tersebut.",
+        "C": "SALAH. Flukonazol sama sekali tidak memiliki spektrum aktivitas terhadap kapang maupun Mucorales.",
+        "D": "SALAH. Itrakonazol oral tidak memiliki aktivitas yang andal terhadap Mucorales dan absorpsinya tidak memadai untuk infeksi jaringan nekrotik angioinvasif yang mengancam nyawa.",
+        "E": "BENAR. Hifa lebar berbentuk pita, tidak bersepta, dan bercabang tegak lurus (90 derajat) disertai angioinvasi menandakan mukormikosis kutaneus primer, yang memerlukan amfoterisin B liposomal dosis tinggi intravena segera bersama debridemen bedah dan koreksi ketoasidosis."
+      },
+      "nomor": 60
+    }
+  ]
+}

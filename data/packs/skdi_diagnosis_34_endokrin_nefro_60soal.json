@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-34-endokrin-nefro",
+    "judul": "SKDI Diagnosis Paket 34: Endokrin, Metabolik & Nefrologi (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Diagnosis berbasis SKDI (Endokrin, Metabolik & Nefrologi) tingkat kesulitan UKNPDPD, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Endokrin",
+      "pertanyaan": "Pasien laki-laki berusia 7 tahun dibawa oleh ibunya ke poliklinik anak karena suaranya mulai terdengar lebih berat dan tumbuh rambut halus di sekitar kemaluan dan atas bibir. Ibu pasien juga menyebut anaknya tampak lebih tinggi dari teman-teman sebayanya dan mengalami perubahan emosi menjadi lebih mudah marah dan impulsif. Pemeriksaan fisik menunjukkan TD 110/85, HR 90, RR 20, T 36, TB/U lebih dari persentil 97th, pertumbuhan rambut pubis Tanner II, serta volume testis yang sesuai dengan pubertas awal. Pemeriksaan hormonal sedang direncanakan. Apakah diagnosis pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suspected hypergonadotropic hypogonadism",
+        "B": "Suspected hypogonadotropic hypogonadism",
+        "C": "Hipotiroidisme kongenital",
+        "D": "Pubertas prekoks",
+        "E": "Hiperplasia adrenal kongenital"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pubertas Prekoks\nDefinisi\n• Timbulnya tanda perkembangan seksual sekunder sebelum waktunya\n• Perempuan : < 8 tahun\n• Laki-Laki : < 9 tahun\nLaki - Laki Perempuan\nOnset (tahun) 12,5 (9,5 – 13,5) 11,5 (8 – 10)\nPerkembangan\n• Peningkatan\nvolume testis\n• Tanner stage\nIII\n• Breast budding\n• Tanner stage II\n2\n\nPubertas Prekoks\nKlasifikasi\n2\nSentral\n(GnRH Dependent)\nPerifer\n(GnRH Independent)\nEtiologi\nIdiopatik\nLesi SSP (Tumor, dll)\nTerkait obesitas\nHiperplasia Adrenal\nKongenital\nDysgerminoma, dll\nEstradiol /\nTestosterone ↑\nLH, FSH ↑ ↓\nTatalaksana GnRH Agonis (Leuprolide) Bedah Tumor",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, di kasus ini justru mengalami pubertas terlalu cepat dan bukan hipogonad (biasanya hipogonad menjadi pubertas terlambat)",
+        "B": "SALAH. tidak tepat, di kasus ini justru mengalami pubertas terlalu cepat dan bukan hipogonad (biasanya hipogonad menjadi pubertas terlambat)",
+        "C": "SALAH. tidak tepat, justru menyebabkan pubertas terlambat dan pertumbuhan lambat.",
+        "D": "BENAR. Pubertas prekoks merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak tepat, tidak ada tanda hiperkortisolisme seperti moon face, bufalo hump, striae, dll. 364"
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Tn. B usia 59 tahun dibawa ke IGD RS dengan keluhan tidak sadar sejak 3 jam yang lalu. Pasien memiliki riwayat diabetes melitus sejak 3 tahun yang lalu dan rutin mengonsumsi Glibenclamid, Metformin, dan Novorapid. Namun, pada 5 hari terakhir pasien kehabisan obat. Dari pemeriksaan fisik didapatkan TD 70/50, HR 100x/menit, RR 40x/menit cepat dan dalam, suhu 36 C. Pada pemeriksaan lab didapatlan GDA 700, pH 7,2, HCO3 13, keton urin (+), osmolaritas darah 340. Apa kemungkinan diagnosis pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "KAD-HHS",
+        "B": "HHS",
+        "C": "Hiperglikemia",
+        "D": "Syok hiperglikemia",
+        "E": "KAD"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien diabetes melitus yang putus obat datang dengan syok, pernapasan Kussmaul, GDA 700 mg/dL, pH 7,2, bikarbonat 13 mEq/L, keton urin positif, dan osmolaritas darah 340 mOsm/kg, yang menunjukkan kondisi tumpang tindih (overlap) KAD-HHS. Defisiensi insulin berat memicu lipolisis dan ketogenesis sehingga timbul asidosis metabolik (komponen KAD), sementara diuresis osmotik berkepanjangan menyebabkan dehidrasi berat dan hiperosmolaritas >320 mOsm/kg (komponen HHS). Penatalaksanaan darurat mengutamakan resusitasi cairan isotonis untuk mengatasi syok dan hiperosmolaritas, diikuti insulin reguler intravena kontinu dan koreksi elektrolit terutama kalium.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien memenuhi kriteria tumpang tindih KAD-HHS karena memiliki asidosis metabolik (pH 7,2, HCO3 13 mEq/L, napas Kussmaul, keton urin positif) sekaligus hiperglikemia ekstrem (700 mg/dL) dan hiperosmolaritas (340 mOsm/kg).",
+        "B": "SALAH. HHS murni ditandai hiperglikemia berat dan hiperosmolaritas (>320 mOsm/kg) tanpa disertai ketoasidosis bermakna (pH umumnya >7,3 dan keton negatif/minimal).",
+        "C": "SALAH. Istilah hiperglikemia saja tidak menggambarkan kegawatan metabolik berupa asidosis, ketosis, syok, dan hiperosmolaritas yang terjadi pada pasien.",
+        "D": "SALAH. Syok hiperglikemia bukan merupakan entitas diagnosis krisis hiperglikemia standar untuk membedakan KAD dan HHS.",
+        "E": "SALAH. KAD klasik umumnya memiliki kadar glukosa >250 mg/dL dengan osmolaritas efektif <320 mOsm/kg, sedangkan pada kasus ini osmolaritas sudah mencapai 340 mOsm/kg disertai GDA 700 mg/dL."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Nefrologi dan Urologi",
+      "pertanyaan": "Seorang perempuan berusia 15 tahun datang ke klinik dokter umum untuk melakukan pemeriksaan tekanan darah. Pasien mengaku bahwa baru kali ini melakukan pemeriksaan tekanan darah di fasilitas kesehatan. Hasil pemeriksaan TDS/TDD adalah 165/90 mmHg. Setelah 1 minggu dari pemeriksaan pertema pasien melakukan control dengan hasil TDS/TDD 166/80 mmHg. Pada PF pasien Nampak pucat. Pasien mengeluh sering cemas, berkeringat dan dada berdebar. Pasien mengaku pernah didiagnosis memiliki tumor pada kelenjar adrenal 1 tahun lalu. Diagnosis pasien adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipertensi gestasional",
+        "B": "Hipertensi primer",
+        "C": "Hipertensi esensial",
+        "D": "Hipertensi sekunder",
+        "E": "Hipertensi maligna"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Remaja berusia 15 tahun dengan tekanan darah 165/90 mmHg (lalu 166/80 mmHg) disertai keluhan pucat, cemas, berkeringat, berdebar, dan riwayat tumor adrenal merupakan manifestasi klasik hipertensi sekunder akibat feokromositoma. Tumor medula adrenal ini menghasilkan katekolamin (epinefrin dan norepinefrin) secara berlebihan dan episodik sehingga memicu vasokonstriksi berat serta aktivasi simpatis berlebih. Penatalaksanaan definitif adalah reseksi bedah tumor setelah blokade reseptor alfa-adrenergik (misalnya fenoksibenzamin) diikuti blokade beta-adrenergik untuk mencegah krisis hipertensi intraoperatif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hipertensi gestasional adalah peningkatan tekanan darah yang baru muncul pada usia kehamilan >=20 minggu tanpa proteinuria pada wanita hamil.",
+        "B": "SALAH. Hipertensi primer terjadi tanpa penyebab spesifik yang dapat diidentifikasi dan jarang bermanifestasi bersama trias gejala simpatis pada usia remaja.",
+        "C": "SALAH. Hipertensi esensial merupakan istilah lain untuk hipertensi primer/idiopatik yang tidak disebabkan oleh tumor kelenjar adrenal.",
+        "D": "BENAR. Peningkatan tekanan darah berat pada usia muda (15 tahun) disertai pucat, cemas, berkeringat, berdebar, dan riwayat tumor kelenjar adrenal (feokromositoma) merupakan hipertensi sekunder akibat sekresi katekolamin berlebih.",
+        "E": "SALAH. Hipertensi maligna merupakan kegawatdaruratan hipertensi berat yang disertai kerusakan organ target akut seperti papiledema, yang tidak digambarkan pada kasus ini."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang ke IGD dengan keluhan bengkak pada wajah dan kedua tungkai sejak 1 minggu terakhir. Pasien juga mengeluhkan urin berwarna gelap seperti teh dan jumlahnya berkurang. Sejak 3 hari terakhir, pasien mengeluhkan sesak napas dan penurunan jumlah urin yang semakin berat. Pada pemeriksaan fisik didapatkan TD 170/110, HR 96, RR 24, T 36,7, edema tungkai dan wajah (+). Pemeriksaan laboratorium menunjukkan Cr 3,5 mg/dL, urinalisis didapatkan hematuria (+) dan proteinuria (+). Pemeriksaan penunjang apa yang perlu dilakukan untuk memastikan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi ginjal",
+        "B": "USG ginjal",
+        "C": "Pemeriksaan komplemen C3",
+        "D": "Urinalisis",
+        "E": "Foto rontgen thoraks"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Biopsi ginjal). Ringkasan klinis: DefinisiDefinisi ;  Sindrom klinis yang ditandai dengan: ;  Penurunan progresif fungsi ginjal secara cepat (minggu-bulan) ;  Extensive glomerular crescentic formation Sindrom Nefritik Rapid Progressive Glomerulonephritis (RPGN)Rapid Progressive Glomerulonephritis (RPGN) Klasifikasi Berdasarkan Mekanisme PenyebabKlasifikasi Berdasarkan Mekanisme Penyebab ;  Anti-GBM antibody disease ;  Immune complex-mediated injury ;  Pauci-immune necrotizing and crescentic GN PatofisiologiPatofisiologi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Biopsi ginjal merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "B": "SALAH. USG ginjal kurang tepat pada kasus ini (Hanya menilai struktur ginjal).",
+        "C": "SALAH. Pemeriksaan komplemen C3 kurang tepat pada kasus ini (Membantu etiologi, bukan gold standard definitif).",
+        "D": "SALAH. Urinalisis kurang tepat pada kasus ini (Bukan gold standard konfirmasi diagnosis sindrom nefritik).",
+        "E": "SALAH. Foto rontgen thoraks kurang tepat pada kasus ini (Tidak relevan)."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Pasien perempuan usia 34 tahun datang dengan keluhan lemas. Pasien juga mengeluh sering buang air kecil dan sering merasa haus. Riwayat sering merasa lapar dan penurunan berat badan disangkal. Riwayat penyakit kencing manis dalam keluarga disangkal. Pemeriksaan fisik menunjukkan TD 120/70 mmHg, nadi 92x/menit, RR 20x/menit, suhu 36,6°C, mata cekung (+), turgor kulit menurun. Hasil lab menunjukkan GDP 80 mg/dL dan GDS 142 mg/dL. Pemeriksaan urin menunjukkan glukosa urin (-) dan berat jenis urin rendah. Pemeriksaan penunjang lain yang perlu dilakukan untuk menegakkan diagnosis adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Water deprivation test",
+        "B": "Autoantibodi IAA dan IA2",
+        "C": "C peptide",
+        "D": "Dexamethasone suppression test",
+        "E": "Cosyntropin test"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Water deprivation test). Ringkasan klinis: C. Water deprivation test 2 SKDI Diagnosis→diabetesinsipidus Pasien perempuan usia 34 tahun datang dengan keluhanlemas. Pasien juga mengeluh sering buang air kecil dan sering merasa haus. Riwayat sering merasa lapar dan penurunan berat badan disangkal. Riwayat penyakit kencing manis dalam keluarga disangkal. Pemeriksaan fisik menunjukkan TD 120/70 mmHg, nadi 92x/menit, RR 20x/menit, suhu 36,6°C, mata cekung (+), turgor kulit menurun. Hasil lab menunjukkan GDP 80 mg/dL dan GDS 142 mg/dL.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Water deprivation test merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "B": "SALAH. Autoantibodi IAA dan IA2 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. C peptide kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Dexamethasone suppression test kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Cosyntropin test kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang wanita, usia 35 tahun, datang ke poli dengan keluhan demam naik turun sejak 3 hari yang lalu. Keluhan disertai dengan kedua tangan sering gemetar, lemas, muncul benjolan di leher, dan sering berkeringat dalam 1 minggu terakhir. Dalam 2 bulan terakhir ini, BB turun 10 kg sedangkan nafsu makan bertambah. Tidak ada keluhan serupa di keluarga. Pemeriksaan fisik didapat TD 125/80 mmHg, N 145x/menit, RR 20x/menit, SpO2 98%. Status lokalis terdapat struma difus pada leher yang bergerak ke atas saat menelan, eksoftalmus (+), tremor pada manus bilateral +. Hasil laboratorium didapat THS <0,05, FT4 50. Apa diagnosis yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Grave’s Disease",
+        "B": "Tiroiditis subakut → struma terasa nyeri dan demam, dipicu oleh ISPA",
+        "C": "Goiter endemik → mengenai suatu populasi yang tinggal di pegunungan",
+        "D": "Adenoma hipofisis → hasil lab menunjukan TSH normal atau meningkat serta FT4 meningkat",
+        "E": "Tiroiditis de Quervain → istilah lain dari tiroiditis subakut SKDI 3A DIAGNOSIS: Grave’s Disease"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Grave's disease merupakan penyakit autoimun di mana autoantibodi berikatan dengan reseptor TSH pada folikel tiroid sehingga memicu sintesis dan sekresi hormon tiroid secara berlebihan tanpa kendali umpan balik. Hal ini bermanifestasi sebagai struma difus, peningkatan FT4 dengan supresi TSH, serta aktivasi fibroblas retroorbital yang menimbulkan eksoftalmus. Terapi lini pertama adalah obat antitiroid golongan tionamid (metimazol atau PTU) disertai propranolol untuk meredakan takikardia dan tremor.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Grave's disease adalah penyebab tersering tirotoksikosis yang ditandai oleh trias klinis hipertiroidisme, struma difus, dan eksoftalmus dengan profil TSH sangat rendah serta FT4 meningkat.",
+        "B": "SALAH. Tiroiditis subakut memiliki gejala khas berupa nyeri leher yang menjalar ke telinga setelah riwayat infeksi saluran napas atas, bukan struma difus tanpa nyeri disertai eksoftalmus.",
+        "C": "SALAH. Goiter endemik muncul akibat kekurangan asupan iodium pada populasi daerah pegunungan dan tidak menimbulkan gambaran eksoftalmus maupun tirotoksikosis berat.",
+        "D": "SALAH. Adenoma hipofisis tipe tirotropinoma menyebabkan hipertiroidisme sekunder yang ditandai dengan kadar TSH tetap normal atau tinggi bersamaan dengan peningkatan FT4.",
+        "E": "SALAH. Tiroiditis de Quervain merupakan nama lain dari tiroiditis subakut granulomatosa yang selalu menonjolkan keluhan nyeri tekan pada kelenjar tiroid."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Perempuan berusia 30 tahun datang ke poliklinik RS mengeluhkan nyeri sendi tangan sejak 2 bulan yang lalu. Nyeri dirasakan hilang timbul pada kedua tangan. Pasien juga memiliki sariawan yang tidak kunjung sembuh. Pada pemeriksaan fisik didapatkan tanda vital dalam batas normal dengan konjungtiva anemis dan terdapat ruam kemerahan di pipi pasien. Hal pemeriksaan laboratorium didapatkan Hb 8.5 mg/dL, Ur 120 mg/dL, Cr 2.5 mg/dL. Hasil urinalisis didapatkan proteinuria (++) dan hematuria (+). Pemeriksaan di bawah ini yang paling spesifik untuk menegakkan diagnosis pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rheumatoid Factor",
+        "B": "Anti-CCP",
+        "C": "ANA test",
+        "D": "Foto X-Ray Manus",
+        "E": "Anti dsDNA test"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Anti dsDNA test). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SLE SLE SLE → Penyakit autoimun dengan etiologi yang belum jelas dimana sistem imun menyerang jaringan tubuh sendiri dan menyebabkan kerusakan organ sistemik. Faktor risiko: ;  Perempuan usia 20-50 tahun ;  Ras Afrika-Amerika ;  Merokok ;  Paparan sinar UV ;  Obat 3A Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 0813 3723 4987 DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rheumatoid Factor kurang tepat karena Reumatoid Factor Reumatoid arthritis.",
+        "B": "SALAH. Anti-CCP kurang tepat karena Reumatoid arthritis.",
+        "C": "SALAH. ANA test kurang tepat karena Pemeriksaan untuk SLE. ANA test memiliki sensitivitas yang tinggi untuk mendiagnosis SLE sehingga digunakan sebagai pemeriksaan skrining. Spesifisitas ANA test lebih rendah dibandingkan dsDNA test.",
+        "D": "SALAH. Foto X-Ray Manus kurang tepat karena X-Ray Osteoarthiritis 0813 3723 4987.",
+        "E": "BENAR. Anti dsDNA test merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Tn. P usia 37 tahun dibawa keluarganya ke IGD RS karena bicara meracau dan cenderung mengamuk sejak 3 jam yang lalu. Keluarga mengatakan pasien memiliki riwayat penyakit multipel myeloma yang didiagnosis 6 bulan lalu. Sejak 7 hari ini, pasien enggan mengonsumsi obat rutinnya karena masih belum menerima penyakitnya dan cenderung murung. Hasil pemeriksaan fisik kesadaran somnolen, GCS 12, TD 80/60, HR 110, RR 22, suhu 35.7. Pada pemeriksaan laboratorium didapatkan GDS 40 mg/dL. ACTH rendah. Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Insufisiensi adrenal",
+        "B": "Koma miksedem Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "C": "Krisis tiroid",
+        "D": "Sindrom Cushing",
+        "E": "Krisis adrenal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien dengan riwayat multipel myeloma yang menghentikan obat rutinnya (kortikosteroid) selama 7 hari datang dengan penurunan kesadaran, hipotensi (TD 80/60 mmHg), hipoglikemia (GDS 40 mg/dL), dan kadar ACTH rendah yang merupakan diagnosis krisis adrenal sekunder. Penggunaan steroid dosis tinggi kronik menekan aksis hipotalamus-hipofisis-adrenal sehingga penghentian mendadak menyebabkan defisiensi akut kortisol. Tatalaksana emergensi meliputi injeksi hidrokortison 100 mg IV bolus segera (dilanjutkan 200 mg/24 jam), resusitasi cairan NaCl 0,9%, dan koreksi hipoglikemia dengan dekstrosa intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Insufisiensi adrenal merupakan istilah umum kondisi kronis, sedangkan pasien sudah berada dalam kegawatdaruratan akut berupa syok, hipoglikemia, dan penurunan kesadaran.",
+        "B": "SALAH. Koma miksedem adalah komplikasi berat hipotiroidisme dengan bradikardia, hipotermia berat, dan riwayat kelainan tiroid, bukan supresi ACTH pascahenti steroid.",
+        "C": "SALAH. Krisis tiroid ditandai oleh demam tinggi, takikardia berat, dan riwayat hipertiroidisme dengan peningkatan suhu tubuh, berlawanan dengan hipotermia ringan pada pasien ini.",
+        "D": "SALAH. Sindrom Cushing merupakan kondisi kelebihan glukokortikoid dengan hipertensi, obesitas sentral, dan hiperglikemia, bukan hipotensi dan hipoglikemia.",
+        "E": "BENAR. Penghentian mendadak terapi steroid jangka panjang pada pasien multipel myeloma memicu krisis adrenal sekunder yang bermanifestasi sebagai syok hipotensif (TD 80/60), hipoglikemia berat (GDS 40 mg/dL), penurunan kesadaran, dan kadar ACTH rendah."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Ny. Y usia 30 tahun datang ke poliklinik RS dengan keluhan berdebar dan tangan berkeringat. Pasien juga mengeluh adanya benjolan pada leher sejak 1 tahun yang lalu dan semakin membesar. Pasien juga mengeluh BB menurun namun nafsu makan meningkat, siklus menstruasi tidak teratur. Pemeriksaan fisik didapatkan TD 110/70 mmHg, nadi 100 x/menit, RR 20 x/menit, suhu 37 C, eksoftalmus (+), benjolan di leher difus, konsistensi kenyal, ikut bergerak saat menelan, tanda inflamasi (-), nyeri tekan (-). Apakah pemeriksaan penunjang yang penting dilakukan pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anti TPO",
+        "B": "Antibodi TSH",
+        "C": "Triiodotironin",
+        "D": "Antibodi TSHr",
+        "E": "Hormon tiroksin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Wanita usia produktif dengan gejala hipermetabolik (berdebar, berkeringat, BB turun meski nafsu makan naik, gangguan menstruasi), struma difus tidak nyeri, dan eksoftalmus sangat mengarah pada penyakit Graves. Untuk memastikan etiologi autoimun spesifik penyakit Graves yang membedakannya dari nodul toksik atau tiroiditis, pemeriksaan antibodi terhadap reseptor TSH (TSHrAb atau TRAb) memiliki nilai diagnostik tinggi. Setelah diagnosis tegak, pasien diberikan obat antitiroid (metimazol, atau PTU pada kehamilan trimester pertama) disertai kontrol gejala adrenergik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anti-TPO (antibodi tiroid peroksidase) lebih khas dan penting untuk menegakkan diagnosis tiroiditis Hashimoto sebagai penyebab hipotiroidisme autoimun.",
+        "B": "SALAH. Antibodi yang berperan patogenik pada penyakit Graves tidak menargetkan hormon TSH secara langsung, melainkan menargetkan reseptornya.",
+        "C": "SALAH. Triiodotironin (T3) hanya mengukur status kelebihan hormon tiroid secara umum dan tidak membedakan etiologi penyakit Graves dari penyebab tirotoksikosis lainnya.",
+        "D": "BENAR. Pasien menunjukkan gambaran klinis khas penyakit Graves (struma difus, tirotoksikosis, dan eksoftalmus), sehingga pemeriksaan antibodi reseptor TSH (Antibodi TSHr/TRAb) penting untuk memastikan etiologi autoimunnya.",
+        "E": "SALAH. Hormon tiroksin (T4) berguna untuk mengonfirmasi status hipertiroidisme secara biokimiawi, namun tidak mengidentifikasi penyebab autoimun spesifik seperti antibodi reseptor TSH."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang wanita usia 50 tahun datang ke dokter poliklinik dengan keluhan buta mendadak pada mata kiri ketika bangun pagi hari. Keluhan mata nyeri, mata merah, dan keluhan serupa sebelumnya disangkal. Pasien merupakan penderita diabetes dengan pengobatan tidak terkontrol. Pada pemeriksaan fisik didapatkan TTV TD 120/80, HR 89, RR 16, T 36,7. Pemeriskaan segmen anterior ODS kesan tenang. F unduskopi OS terdapat cherry red spot (+). GDS 250 mg/dL. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Retinopati diabetikum",
+        "B": "Oklusi vena retina sentral",
+        "C": "Oklusi arteri retina sentral",
+        "D": "Retinopati hipertensi",
+        "E": "Ablasio retina"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami oklusi arteri retina sentral (Central Retinal Artery Occlusion/CRAO) yang dipicu faktor risiko aterosklerosis/emboli akibat diabetes melitus tidak terkontrol. Sumbatan mendadak arteri retina sentral menyebabkan iskemia akut lapisan retina dalam sehingga muncul kebutaan mendadak tanpa nyeri dan mata tenang, sementara area foveola tampak merah terang di tengah retina yang pucat (cherry red spot) karena masih mendapat suplai dari sirkulasi koroid. Kondisi ini merupakan kegawatdaruratan oftalmologi yang memerlukan rujukan segera dalam golden period untuk upaya penurunan TIO (masase okular, asetazolamid) dan evaluasi faktor risiko sistemik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Retinopati diabetikum bersifat progresif kronis dengan gambaran mikroaneurisma, eksudat keras, perdarahan dot-blot, atau neovaskularisasi, bukan kebutaan mendadak dengan cherry red spot.",
+        "B": "SALAH. Oklusi vena retina sentral pada funduskopi memberikan gambaran flame-shaped hemorrhage di keempat kuadran, dilatasi/tortuositas vena, dan cotton wool spots (blood and thunder appearance), bukan cherry red spot.",
+        "C": "BENAR. Penurunan visus mendadak tanpa nyeri dan tanpa mata merah disertai gambaran cherry red spot pada funduskopi akibat iskemia retina difus dengan makula yang masih mendapat perfusi koroid sangat khas untuk oklusi arteri retina sentral (CRAO).",
+        "D": "SALAH. Retinopati hipertensi ditandai penyempitan arteriol, AV nicking, copper/silver wiring, serta papiledema pada derajat berat, bukan cherry red spot akut.",
+        "E": "SALAH. Ablasio retina menyebabkan keluhan tirai menutupi penglihatan dengan gambaran retina terangkat berwarna keabuan dan berlipat pada funduskopi."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang perempuan berusia 35 tahun, datang ke praktek dokter karena sering merasa berdebar tanpa sebab yang jelas. Keluhan disertai sulit tidur, serta berkeringat. Pada pemeriksaan tanda vital didapati TD 130/90, HR 110, RR 21, T 37,6. Tampak exopthalmus (+). Teraba adanya massa pada anterior leher, difus, ikut bergerak ketika menelan, kenyal tanpa nyeri tekan. Apakah kemungkinan temuan pemeriksaan penunjang pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Didapati adanya RAIU 131 meningkat nodular",
+        "B": "Didapati adanya RAIU 131 meningkat difus",
+        "C": "Didapatkan dari histologi multinucleated giant cell",
+        "D": "Didapatkan peningkatan TSH dan FT4",
+        "E": "Didapati peningkatan TSH sementara FT4 normal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien perempuan usia produktif menunjukkan gejala klasik penyakit Graves berupa tirotoksikosis (berdebar, takikardia, berkeringat, sulit tidur), struma difus kenyal tanpa nyeri tekan, serta tanda patognomonik eksoftalmos. Patofisiologi penyakit Graves disebabkan oleh autoantibodi perangsang reseptor TSH (TRAb/TSI) yang menstimulasi seluruh kelenjar tiroid secara difus untuk memproduksi hormon tiroid berlebihan, sehingga hasil RAIU I-131 meningkat secara difus dan kadar TSH tersupresi dengan FT4 meningkat. Tatalaksana utamanya menggunakan obat antitiroid (metimazol atau PTU), penyekat beta (propranolol) untuk gejala simpatis, serta terapi definitif radioiodin atau tiroidektomi bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peningkatan RAIU I-131 yang bersifat nodular atau fokal ditemukan pada adenoma toksik maupun struma multinodular toksik, bukan pada penyakit Graves.",
+        "B": "BENAR. Gejala tirotoksikosis yang disertai eksoftalmos dan struma difus tidak nyeri tekan khas untuk penyakit Graves, yang pada pemeriksaan ambilan iodium radioaktif (RAIU I-131) menunjukkan peningkatan secara difus.",
+        "C": "SALAH. Temuan multinucleated giant cell merupakan gambaran histopatologi khas pada tiroiditis subakut (De Quervain), yang secara klinis selalu disertai nyeri tekan hebat pada tiroid.",
+        "D": "SALAH. Pada hipertiroidisme primer seperti penyakit Graves, tingginya kadar hormon tiroid (FT4) akan menekan hipofisis melalui umpan balik negatif sehingga kadar TSH justru menurun.",
+        "E": "SALAH. Peningkatan kadar TSH dengan FT4 normal merupakan gambaran laboratorium hipotiroidisme subklinis, bukan tirotoksikosis akibat penyakit Graves."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang perempuan berusia 58 tahun datang ke tempat praktek dokter untuk memeriksakan kesehatannya. Pasien selama ini tidak mengatur makanannya dan sangat gemar mengonsumsi minuman manis dan makan makanan bersantan. Pasien mengaku sering BAK saat malam. Dari pemeriksaan fisik didapatkan BB 87, LP 100, TB 155, TD 140/90, HR 82, RR 21, T 36,8. Hasil pemeriksaan lab GDP : 220, kolesterol total 320, Trigliserida 160. Apakah diagnosis yang paling tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "DM Tipe 2",
+        "B": "Dislipidemia Very High Risk",
+        "C": "DM Tipe 2 + Dislipidemia",
+        "D": "Hipertensi Stage 1",
+        "E": "Sindroma metabolik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami sindroma metabolik karena memenuhi empat dari lima kriteria diagnosis menurut NCEP ATP III (modifikasi Asia): obesitas sentral (LP 100 cm), hipertensi (TD 140/90 mmHg), hiperglikemia/DM (GDP 220 mg/dL), dan hipertrigliseridemia (TG 160 mg/dL). Patofisiologi utama yang mendasari klaster kelainan ini adalah resistensi insulin dan adipositas viseral yang meningkatkan risiko penyakit kardiovaskular aterosklerotik serta DM tipe 2. Tatalaksana komprehensif mencakup perubahan gaya hidup intensif (diet rendah gula/lemak jenuh, aktivitas fisik, penurunan berat badan) serta terapi farmakologis untuk kendali glikemik, tekanan darah, dan profil lipid.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diagnosis DM tipe 2 saja tidak mencakup temuan obesitas sentral, hipertensi, dan dislipidemia yang menyertainya pada pasien ini.",
+        "B": "SALAH. Dislipidemia very high risk hanya menggambarkan profil lipid dan risiko kardiovaskular tanpa merangkum keseluruhan komponen sindrom metabolik pasien.",
+        "C": "SALAH. Diagnosis DM tipe 2 disertai dislipidemia belum mengakomodasi temuan hipertensi (140/90 mmHg) dan obesitas sentral (lingkar pinggang 100 cm).",
+        "D": "SALAH. Hipertensi hanya merupakan salah satu dari empat komponen gangguan kardiometabolik yang ditemukan pada pasien.",
+        "E": "BENAR. Pasien memenuhi kriteria NCEP ATP III untuk sindroma metabolik (≥3 dari 5 kriteria), yakni lingkar pinggang 100 cm (≥80 cm pada wanita Asia), TD 140/90 mmHg (≥130/85 mmHg), GDP 220 mg/dL (≥100 mg/dL), dan trigliserida 160 mg/dL (≥150 mg/dL)."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Pasien laki-laki 18 tahun, dibawa dengan keluhan bengkak seluruh tubuh sejak bangun di pagi hari. Pada awalnya pasien mengalami bengkak pada kemaluan dan buah zakar sejak 3 hari yang lalu. Keluhan nyeri saat berkemih disangkal. Dalam setahun ini, pasien sudah 3x mengalami keluhan yang sama. Pada pemeriksaan fisik didapatkan TD 100/70, denyut nadi 96x/menit, suhu 36C. Pemeriksaan laboratorium didapatkan Hb 11,5 g/dL, lekosit 6000/uL, trombosit 242.000, kolesterol total 478 mg, albumin 2,15 g/dl, proteinuria +4. Diagnosa yang tepat pada kasus ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindroma nefrotik relaps jarang",
+        "B": "Penyakit ginjal kronis",
+        "C": "Sindroma nefrotik relaps sering",
+        "D": "Sindroma nefrotik dependen steroid",
+        "E": "Sindroma nefritik No. 62"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Temuan edema anasarka, proteinuria masif (+4), hipoalbuminemia (2,15 g/dL), dan hiperkolesterolemia (478 mg/dL) menegakkan diagnosis sindrom nefrotik akibat peningkatan permeabilitas membran filtrasi glomerulus terhadap protein. Berdasarkan frekuensi kekambuhan menurut kriteria KDIGO/IDAI, terjadinya <4 kali relaps dalam periode 12 bulan (pada kasus ini 3 kali dalam setahun) termasuk sindrom nefrotik relaps jarang. Tatalaksana utama meliputi pemberian kortikosteroid (prednison), restriksi garam, diuretik bila edema berat, serta pemantauan respons proteinuria.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien memenuhi trias sindrom nefrotik (edema anasarka, hipoalbuminemia 2,15 g/dL, proteinuria +4, hiperkolesterolemia 478 mg/dL) dengan riwayat 3 kali episode dalam setahun (<4 kali dalam 12 bulan), sehingga diklasifikasikan sebagai sindrom nefrotik relaps jarang.",
+        "B": "SALAH. Penyakit ginjal kronis ditandai penurunan fungsi ginjal persisten >=3 bulan, bukan kekambuhan akut sindrom nefrotik dengan edema anasarka berulang.",
+        "C": "SALAH. Sindrom nefrotik relaps sering didefinisikan sebagai relaps >=2 kali dalam 6 bulan pertama setelah respons awal atau >=4 kali dalam periode 12 bulan.",
+        "D": "SALAH. Sindrom nefrotik dependen steroid ditegakkan apabila relaps terjadi dua kali berturut-turut saat penurunan dosis steroid atau dalam 14 hari setelah steroid dihentikan, yang tidak dijelaskan pada kasus.",
+        "E": "SALAH. Sindrom nefritik umumnya bermanifestasi sebagai hematuria, hipertensi, dan edema ringan akibat inflamasi glomerulus, bukan proteinuria masif +4 dan hiperkolesterolemia berat."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang anak laki-laki usia 8 tahun dibawa oleh ibunya ke puskesmas dengan keluhan bengkak pada wajah sejak 3 hari yang lalu. Keluhan dirasakan terutama saat bangun pagi. Pasien juga mengeluhkan urin berwarna seperti teh dan jumlahnya sedikit. Dua minggu sebelumnya, pasien mengalami sakit tenggorokan disertai demam namun tidak berobat. Pemeriksaan fisik didapatkan TD 140/90, HR 90, RR 20, T 37, edema periorbital (+/+). Pemeriksaan urinalisis menunjukkan hematuria (+) dan proteinuria (+1). Apakah etiologi yang paling mungkin pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Staphylococcus aureus",
+        "B": "Escherichia coli",
+        "C": "Klebsiella pneumoniae",
+        "D": "Hepatitis B virus",
+        "E": "Streptococcus pyogenes"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Streptococcus pyogenes). Ringkasan klinis: Terjadi 1—30 hari pasca infeksi grup A beta hemolitikus Streptococcus (GABHS) ;  Infeksi rongga mulut dan tenggorokan seperti tonsilitis, faringitis ;  Infeksi kulit dan jaringan lunak seperti impetigo, erysipelas Sindrom Nefritik Glomerulonefitis Akut Post Streptococal Manifestasi Klinis ;  Edema pitting : tidak separah sindroma nefrotik ;  Hematuria : urin kemerahan seperti air cucian daging atau cola ;  Proteinuria < 3.5 g/hari ;  Hipertensi ;  Oliguria ;  Azotemia Pemeriksaan Penunjang Khas ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Staphylococcus aureus kurang tepat pada kasus ini (Lebih sering infeksi kulit).",
+        "B": "SALAH. Escherichia coli kurang tepat pada kasus ini (Penyebab tersering ISK).",
+        "C": "SALAH. Klebsiella pneumoniae kurang tepat pada kasus ini (Infeksi).",
+        "D": "SALAH. Hepatitis B virus kurang tepat pada kasus ini (Bisa menyebabkan glomerulonephritis, tapi bukan akut).",
+        "E": "BENAR. Streptococcus pyogenes merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang pria berusia 50 tahun datang untuk melakukan medical check up rutin. Pasien saat ini mengeluhkan sering BAK pada malam hari hingga 4-5x. Pasien juga mengeluhkan mudah haus dan lapar. Pada pemeriksaan fisik dijumpai lingkar perut 103 cm, tanda vital didapatkan TD 150/90. Dari pemeriksaan lab didapatkan GDS 250; GDP 140, Chol total 260; TG 180; HDL 30; LDL 180. Pemeriksaan laboratorium yang dijadikan dasar untuk menegakkan diagnosa Sindrom metabolik berdasarkan kriteria NCEP: ATP III adalah :",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Glukosa puasa, kolesterol total dan trigliserida",
+        "B": "Glukosa ad random, kolesterol LDL dan trigliserida",
+        "C": "Glukosa puasa dan kolesterol HDL dan trigliserida",
+        "D": "Glukosa ad random, kolesterol total dan trigliserida",
+        "E": "Glukosa puasa dan kolesterol LDL dan trigliserida"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien memiliki obesitas sentral (lingkar perut 103 cm), hipertensi (TD 150/90 mmHg), GDP 140 mg/dL, trigliserida 180 mg/dL, dan HDL 30 mg/dL sehingga memenuhi seluruh lima kriteria sindrom metabolik menurut NCEP ATP III. Kriteria laboratorium NCEP ATP III hanya menilai glukosa darah puasa (>= 110 mg/dL atau >= 100 mg/dL pada revisi AHA), trigliserida (>= 150 mg/dL), dan kolesterol HDL rendah (< 40 mg/dL pada pria atau < 50 mg/dL pada wanita). Tatalaksana mencakup modifikasi gaya hidup intensif serta pengendalian faktor risiko diabetes, hipertensi, dan dislipidemia untuk mencegah penyakit kardiovaskular.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kolesterol total tidak termasuk dalam lima komponen kriteria NCEP ATP III karena profil lipid yang dinilai adalah trigliserida dan kolesterol HDL.",
+        "B": "SALAH. Kriteria NCEP ATP III tidak menggunakan glukosa darah sewaktu (ad random) maupun kolesterol LDL sebagai komponen diagnosis sindrom metabolik.",
+        "C": "BENAR. Berdasarkan kriteria NCEP ATP III, tiga parameter laboratorium yang digunakan untuk menegakkan sindrom metabolik adalah kadar glukosa darah puasa, kolesterol HDL, dan trigliserida (ditambah dua parameter klinis yaitu lingkar pinggang dan tekanan darah).",
+        "D": "SALAH. Glukosa ad random dan kolesterol total bukan bagian dari kriteria diagnostik sindrom metabolik menurut NCEP ATP III.",
+        "E": "SALAH. Kolesterol LDL tidak digunakan dalam kriteria NCEP ATP III meskipun sering meningkat pada pasien dengan risiko kardiovaskular tinggi."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang anak laki -laki berusia 6 bulan datang dibawa oleh orang tuanya ke rumah sakit karena anak tidak mau minum ASI sejak lahir karena kesulitan untuk minum ASI. Selain itu jika menangis didapatkan suara serak. Saat ini pasien hanya bisa mengangkat kepalanya. Pemeriksaan tanda vital didapatkan TD 80/60, HR 100, RR 48, T 36,2. Pemeriksaan fisik dijumpai makroglosia, wajah dismorfik, skin mottling serta hernia umbilikalis. Pemeriksaan penunjang awal yang dapat dilakukan untuk pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "fT3",
+        "B": "fT4",
+        "C": "TSH",
+        "D": "LH",
+        "E": "FSH"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi berusia 6 bulan dengan riwayat sulit minum sejak lahir, suara tangis serak, keterlambatan perkembangan motorik, makroglosia, wajah dismorfik, *skin mottling*, dan hernia umbilikalis menunjukkan gambaran klasik hipotiroid kongenital. Kekurangan hormon tiroid sejak masa janin/neonatus menghambat metabolisme basal serta maturasi sistem saraf pusat dan muskuloskeletal. Pemeriksaan penunjang awal yang paling sensitif adalah pengukuran kadar *Thyroid-Stimulating Hormone* (TSH) serum (yang akan meningkat tinggi pada hipotiroid primer, disertai fT4 rendah) agar terapi sulih levotiroksin dapat segera dimulai.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kadar fT3 sering kali masih bertahan normal pada fase awal hipotiroidisme sehingga kurang sensitif sebagai pemeriksaan skrining awal.",
+        "B": "SALAH. Pemeriksaan fT4 umumnya digunakan untuk konfirmasi setelah atau bersamaan dengan pemeriksaan TSH guna membedakan hipotiroid primer dan sentral.",
+        "C": "BENAR. Gambaran klinis kesulitan menyusu, suara serak, makroglosia, *skin mottling*, hernia umbilikalis, dan keterlambatan motorik khas untuk hipotiroid kongenital, dengan pemeriksaan awal paling sensitif berupa kadar TSH serum.",
+        "D": "SALAH. LH (*Luteinizing Hormone*) merupakan hormon gonadotropin untuk evaluasi gangguan pubertas dan aksis reproduksi, bukan untuk skrining tiroid.",
+        "E": "SALAH. FSH (*Follicle-Stimulating Hormone*) berfungsi menilai fungsi gonad dan hipofisis dalam sistem reproduksi sehingga tidak relevan pada kecurigaan hipotiroid kongenital."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang pria berusia 60 tahun diantar ke poliklinik puskesmas karena sulit untuk buang air kecil sejak 2 minggu yang lalu dan memberat dalam 3 hari terakhir. Pasien merasa kencing nya bercabang dan kadang nyeri. Ada riwayat kencing seperti nanah namun tidak berobat yang dialami 2 bulan yang lalu. Tanda vital dalam batas normal. Pemeriksaan fisik tidak ada nyeri tekan suprapubik, tidak ada deformitas pada penis. Saat hendak dipasangkan kateter urin, kateter seperti tertahan dan tidak dapat dipasang. Apakah kemungkinan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "BPH",
+        "B": "Striktur uretra",
+        "C": "Ca Prostat",
+        "D": "Ruptur uretra anterior",
+        "E": "Urethrolithiasis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Striktur uretra). Ringkasan klinis: STRIKTUR URETHRA 2 DEFINISI GEJALA : LUTS(DOMINAN OBSTRUKTIF) ;  Penyempitan lumen uretra akibat fibrosis ;  Faktor risiko: 1. Riwayat trauma 2. Riwayat pemakaian kateter 3. Riwayat infeksi (urethritis, ISK, IMS, kencing nanah) ;  Urin bercabang ;  Pancaran urin melemah ;  Urin menetes pada akhir miksi (dribbling) ;  Disuria ;  Sulit BAK ;  Retensi urin ;  Sulit dipasang kateter Sumber : Smith Urology. 2013. 18th edition PEMERIKSAAN PENUNJANG TATALAKSANA KOMPLIKASI ;  Urinary flow rate ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BPH kurang tepat karena Pembesaran jinak prostat.",
+        "B": "BENAR. Striktur uretra merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Ca Prostat kurang tepat karena Kegansasan pada prostat.",
+        "D": "SALAH. Ruptur uretra anterior kurang tepat karena Biasanya akibat trauma, ruptur fascia buck. Khas butterfly hematom.",
+        "E": "SALAH. Urethrolithiasis kurang tepat karena Batu pada uretra, nyeri BAK, miksi tiba-tiba berhenti, nyeri di ujung kemaluan, BAK kadang perlu mengedan Pasien memiliki riwayat kencing seperti nanah namun tidak berobat. Keadaan ini kemungkinan besar adalah urethritis gonore. Komplikasi tersering yaitu striktur uretra pada pria dengan gejala klinis seperti yang dialami pasien."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Tn. Y usia 48 tahun datang ke poliklinik karena ingin konsultasi mengenai berat badan. Pasien mengaku banyak makan dan jarang berolahraga. Pada pemeriksaan tanda-tanda vital didapatkan TD 130/90 mmHg, HR 80x/menit, RR 22x/menit, suhu 37 C. Pemeriksaan fisik TB 150 cm, BB 90 kg, LP 105 cm. Pemeriksaan laboratorium menunjukkan hasil GDP 140 mg/dL, GD2JPP 160 mg/dL, HbA1c 6,1 %, kolesterol 345 mg/dL, HDL 35 mg/dL, trigliserida 250 mg/dL. Apa kemungkinan diagnosis pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diabetes mellitus tipe 1",
+        "B": "Diabetes mellitus tipe 2",
+        "C": "Sindroma metabolik",
+        "D": "Dislipidemia",
+        "E": "Obesitas"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien menunjukkan kumpulan faktor risiko kardiometabolik berupa obesitas sentral (LP 105 cm), hipertensi derajat awal (130/90 mmHg), dislipidemia aterogenik (trigliserida 250 mg/dL, HDL 35 mg/dL), dan gangguan glukosa darah puasa (140 mg/dL), yang menegakkan diagnosis sindroma metabolik. Resistensi insulin dan adipositas viseral berperan sebagai mekanisme sentral yang menghubungkan disfungsi endotel, dislipidemia, dan hiperglikemia. Tatalaksana utama berupa modifikasi gaya hidup intensif (diet rendah kalori seimbang dan peningkatan aktivitas fisik) disertai kontrol tekanan darah, profil lipid, dan glukosa darah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. DM tipe 1 disebabkan destruksi sel beta pankreas autoimun yang umumnya muncul pada usia muda dengan ketergantungan insulin dan tanpa gambaran obesitas sentral serta dislipidemia menonjol.",
+        "B": "SALAH. Nilai GDP 140 mg/dL tanpa gejala klasik DM belum memenuhi kriteria lengkap diagnosis DM tipe 2 tanpa konfirmasi ulang (HbA1c 6,1% dan GD2JPP 160 mg/dL masih rentang prediabetes) dan tidak merangkum dislipidemia serta hipertensi pasien.",
+        "C": "BENAR. Pasien memenuhi seluruh lima kriteria sindroma metabolik, yaitu lingkar perut 105 cm (>=90 cm), trigliserida 250 mg/dL (>=150 mg/dL), HDL 35 mg/dL (<40 mg/dL), tekanan darah 130/90 mmHg (>=130/85 mmHg), dan GDP 140 mg/dL (>=100 mg/dL).",
+        "D": "SALAH. Dislipidemia hanya menggambarkan kelainan profil lipid dan belum mencakup obesitas sentral, peningkatan tekanan darah, serta gangguan regulasi glukosa.",
+        "E": "SALAH. Obesitas berdasarkan IMT maupun lingkar perut hanyalah salah satu komponen penyerta dan bukan diagnosis keseluruhan kondisi kardiometabolik pasien."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang pria usia 39 tahun datang ke poli penyakit dalam dengan keluhan BAK menjadi semakin sering sejak 5 bulan lalu dan dirasa makin memberat sejak bulan ini. Pasien mengatakan dirinya sering menjadi sering haus dan lapar padahal baru saja makan dan minum banyak. Diketahui ibu pasien memiliki riwayat DM. Pemeriksaan fisik didapatkan IMT 21.0, TD 110/80 mmHg, HR 92x/menit, RR 20x/menit, T 37 C. Pemeriksaan laboratorium didapatkan GDP 152 mg/dL, GD2PP 235 mg/dL, GADA (+), dan C-Peptide (-). Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MODY",
+        "B": "DM Tipe 2",
+        "C": "DM Tipe 1",
+        "D": "DM Tipe 1.5",
+        "E": "DM Gestasional"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (DM Tipe 1.5). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DIABETES MELITUS TIPE LAIN K L A S I F I K A S I DM TIPE LAIN 3A 0813 3723 4987 DIAGNOSIS Sumber : Kreider KE. The Diagnosis and Management of Atypical Types of Diabetes. JNP. 2019. 0813 3723 4987 Onset usia Etiologi Diagnosis Tatalaksana DM tipe 2 > 25 tahun Genetik HbA1c ≥ 6,5GDP ≥ 126 GD2PP ≥ 200 GDS ≥ 200 + gejala klasik DM C-peptide rendah (DM tipe 1) OHO Insulin DM tipe 1 < 25 tahun Autoimun Insulin DM tipe 1,5 (LADA) > 18 tahun Autoimun Autoantibodi +.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MODY kurang tepat karena pada anak, C-peptide +/meningkat, autoantibodi (-).",
+        "B": "SALAH. DM Tipe 2 kurang tepat karena C-peptide +/meningkat, autoantibodi (-).",
+        "C": "SALAH. DM Tipe 1 kurang tepat karena pada anak, C-peptide (-), autoantibodi (+).",
+        "D": "BENAR. DM Tipe 1.5 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. DM Gestasional kurang tepat karena DM pada wanita hamil 0813 3723 4987."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Ny. H usia 35 tahun datang ke dokter dengan keluhan sering BAK dan haus. Dalam sehari pasien dapat minum lebih dari 3 L air dan kencing sampai 20x/hari. Penurunan berat badan disangkal. Pemeriksaan GDS 150 mg/dl, hasil pemeriksaan osmolaritas urin 230 mOsm/kg, setelah dilakukan water deprivation test, osmolaritas urin meningkat menjadi 250 mOsm/kg, dan setelah dilakukan vasopressin test osmolaritas urin menjadi 290 mOsm/kg. Apa kemungkinan diagnosis pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "DM tipe 2",
+        "B": "DM tipe 1",
+        "C": "Polidipsi psikogenik",
+        "D": "Diabetes insipidus nefrogenik",
+        "E": "Diabetes insipidus sentral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami poliuria dan polidipsia berat tanpa hiperglikemia (GDS 150 mg/dL) dengan osmolaritas urin basal rendah (230 mOsm/kg) yang gagal memekat setelah restriksi cairan (250 mOsm/kg) lalu meningkat setelah uji vasopresin (290 mOsm/kg), sesuai dengan diabetes insipidus sentral. Defisiensi sekresi hormon antidiuretik (ADH/vasopresin) dari hipofisis posterior mencegah reabsorpsi air di duktus koligens ginjal, namun reseptor V2 ginjal tetap responsif terhadap vasopresin eksogen. Tatalaksana utama berupa penggantian hormon dengan desmopresin (DDAVP) disertai pencarian penyebab sentral seperti lesi hipotalamus-hipofisis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. DM tipe 2 ditandai hiperglikemia bermakna (GDS >=200 mg/dL dengan gejala klasik), sedangkan GDS pasien hanya 150 mg/dL.",
+        "B": "SALAH. DM tipe 1 umumnya muncul dengan hiperglikemia berat dan ketosis akibat defisiensi insulin absolut, bukan gula darah sewaktu 150 mg/dL dan urin encer persisten setelah restriksi cairan.",
+        "C": "SALAH. Pada polidipsia psikogenik, fungsi sekresi ADH dan ginjal tetap utuh sehingga osmolaritas urin akan meningkat tajam (>600 mOsm/kg) hanya dengan water deprivation test.",
+        "D": "SALAH. Pada diabetes insipidus nefrogenik, ginjal resisten terhadap ADH sehingga pemberian tes vasopresin tidak akan meningkatkan osmolaritas urin secara bermakna.",
+        "E": "BENAR. Pada diabetes insipidus sentral, urin gagal memekat saat water deprivation test (250 mOsm/kg) akibat kurangnya produksi ADH hipofisis, namun osmolaritas urin meningkat setelah diberikan vasopresin eksogen (290 mOsm/kg)."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Ny. Jones , 45 tahun , datang dengan keluhan nyeri tajam pada daerah pinggang sebelah kanan yang menjalar ke arah selangkangan sejak 2 hari yang lalu . Pasien juga mengeluhkan mual, muntah, dan nyeri saat berkemih. Pada pemeriksaan fisik, ditemukan tekanan darah 140/90 mmHg, denyut nadi 110 kali per menit, laju pernapasan 20 kali per menit, dan suhu 37,5°C. Pemeriksaan urine menunjukkan adanya hematuria. Nyeri ketok CVA (-). Apa kemungkinan diagnosis pada Ny. Jones?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nefrolitiasis",
+        "B": "Hidronefrosis",
+        "C": "Batu uretra",
+        "D": "Vesikolitiasis",
+        "E": "Batu ureter"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DIAGNOSIS: Batu Saluran Kemih\n\nBatu Saluran Kemih\nSKDI\n3A\nGinjal:\n● Nyeri flank, \nnyeri \ntumpul\n● Hematuria\n● Kencing \nkeruh\n● Kencing \nberkurang\n● Gejala \nobstruksi\n● Dapat \nteraba \nmassa di \nflank\nUreter:\n● Nyeri tajam, nyeri \nkolik, menjalar \n○ Proksimal: \npinggang \nhingga pusar \n(T10)\n○ Media: medial \npaha, \ninguinal, \nskrotum \n(L1-3)\n○ Distal: ujung \npenis (S2-3)\nBladder:\n● Nyeri \nsuprapubik\n● BAK \ndipengaruhi \nperubahan \nposisi\n● Disuria\n● Retensi urin\n● Hematuria \nterminal\nUrethra:\n● Teraba \nmassa di \npenis\n● Aliran urin \nintermitten\n● Hematuria\nJenis Batu:\nRadioopak: kalsium, struvit\nRadiolusen: asam urat, sistin",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nyeri ketok CVA (+)",
+        "B": "SALAH. Ballotement (+)",
+        "C": "SALAH. Nyeri menjalar (-), urun terputus-putus, teraba massa di penis",
+        "D": "SALAH. Aliran urin dipengaruhi perubahan posisi, nyeri suprapubik (+)",
+        "E": "BENAR. Batu ureter merupakan jawaban yang tepat."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang wanita berusia 53 tahun datang ke poliklinik RS dengan keluhan benjolan pada leher sejak 4 bulan lalu. Keluhan disertai lebih suka di tempat yang panas, BB bertambah walaupun nafsu makan berkurang, dan benjolan tidak disertai nyeri. Pasien tinggal di daerah pegunungan. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 66 x/menit, RR 18 x/menit, T 36.5C, teraba benjolan difus pada leher yang bergerak saat menelan, nyeri tekan(-). Pemeriksaan lab didapatkan TSH meningkat, FT4 menurun. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Graves Disease",
+        "B": "Tiroiditis Hashimoto",
+        "C": "Endemik Goiter",
+        "D": "Tiroiditis Subakut",
+        "E": "Krisis Tiroid"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Endemik Goiter). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HIPOTIROID HIPOTIROID Sumber : Harrison’s Principles of Internal Medicine, 18th ed. 20142 3A Hipotiroid : keadaan dimana tubuh kekurangan hormon tiroid sehingga metabolisme tubuh menurun. BILLEWICZ SCORE Skor ≥ 25 → Hipotiroid Skor ≤ -30 → Bukan Hipertiroid DIAGNOSIS ;  Anamnesis: tanda dan gejala hipotiroid, riwayat pengobatan tiroid (obat, bedah, iodin radioaktif), konsumsi obat lain yang mempengaruhi fungsi kelenjar tiroid (amiodarone, litium). ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Graves Disease kurang tepat karena Gejala hipertiroid, eksoftalmus(+/+).",
+        "B": "SALAH. Tiroiditis Hashimoto kurang tepat karena Gejala hipotiroid, struma difus & tidak nyeri, anti TPO(+).",
+        "C": "BENAR. Endemik Goiter merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Tiroiditis Subakut kurang tepat karena Gejala hipertiroid, struma nyeri.",
+        "E": "SALAH. Krisis Tiroid kurang tepat karena Hipertiroid dengan penurunan kesadaran, demam, dan kolaps kardiovaskuler."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang perempuan usia 26 tahun datang ke IGD dengan keluhan sesak napas dan muntah sejak 2 hari yang lalu. Pasien memiliki riwayat diabetes mellitus sejak 6 tahun yang lalu dan disuntik insulin basal 20 unit/hari. Pasien tidak menyuntikkan insulin sejak kemarin karena muntah. Pemeriksaan fisik menunjukkan TD 130/85 mmHg, nadi 115x/menit, RR 32x/menit cepat dan dalam. Hasil pemeriksaan penunjang menunjukkan leukositosis, GDS 460 mg/dL, urinalisis menunjukkan glukosa +1, protein +2, keton +2. Analisa gas darah menunjukkan pH 7,1, PCO2 38, PO2 88, HCO3 8. Diagnosis yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diabetes mellitus tipe 1",
+        "B": "Ketoasidosis diabetikum",
+        "C": "Diabetes mellitus tipe lain(MODY)",
+        "D": "Diabetes mellitus tipe 2",
+        "E": "Hiperglikemik hyperosmolar state"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ketoasidosis diabetikum). Ringkasan klinis: D. Ketoasidosis diabetikum 3B SKDI Diagnosis→hipotiroidkongenital Seorang perempuan usia 26 tahun datang ke IGD dengan keluhan sesak napas dan muntah sejak 2 hari yang lalu. Pasien memiliki riwayat diabetes mellitus sejak 6 tahun yang lalu dan disuntik insulin basal 20 unit/hari. Pasien tidak menyuntikkan insulin sejak kemarin karena muntah.Pemeriksaan fisik menunjukkan TD 130/85 mmHg, nadi 115x/menit, RR 32x/menit cepat dan dalam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diabetes mellitus tipe 1 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "BENAR. Ketoasidosis diabetikum merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "C": "SALAH. Diabetes mellitus tipe lain(MODY) kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Diabetes mellitus tipe 2 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Hiperglikemik hyperosmolar state kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Endokrin",
+      "pertanyaan": "Pasien perempuan berusia 16 tahun dibawa orang tuanya ke poliklinik Anak karena tubuhnya lebih pendek dibanding teman sebayanya. Ia juga mengatakan belum menstruasi. Riwayat tumbuh kembang diakui baik, dapat mengikuti pelajaran di sekolah. Pemeriksaan fisik TD 110/70, HR 88, RR 20, T 36, BB/U dan TB/U kesan kurang dari persentil 5th, tidak tampak dismorfik wajah, kesan payudara dan rambut pubis tanner stage 1. Hasil pemeriksaan hormon didapatkan FSH dan estradiol sangat rendah. Apakah diagnosis pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hypergonadotropic hypogonadism",
+        "B": "Anoreksia nervosa",
+        "C": "Curiga turner syndrome",
+        "D": "Hypogonadotropic hypogonadism",
+        "E": "Varian normal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Delayed Puberty\nDefinisi\n• Tidak ada / terhambatnya perkembangan karakteristik seks sekunder:\n• Laki-laki : 14 tahun\n• Perempuan : 13 tahun\nLaki - Laki Perempuan\nOnset (tahun) 12,5 (9,5 – 13,5) 11,5 (8 – 10)\nPerkembangan\n• Peningkatan\nvolume testis\n• Tanner stage\nIII\n• Breast budding\n• Tanner stage II\n2\n\nDelayed Puberty\nKlasifikasi\nKlasifikasi\nPrimer\nHipergonadotropic Hipogonadism\nSekunder\nHipogonadotropic Hipogonadism\n•Sindrom turner\n•Sindrom Klinefelter\n•Radiasi, infeksi, dll\n•Sindrom kallman\n•Sindrom prader-willi\n•Lesi hipofisis\n•Gangguan makan,\npenggunaan opioid, dll\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, seharusnya FSH tinggi",
+        "B": "SALAH. tidak tepat, biasanya berat badan turun drastis namun TB/U sesuai usia dan di kasus ini tidak menyebutkan asupan kalori atau citra tubuh",
+        "C": "SALAH. tidak tepat, umumnya ada dismorfik (low-set ears, webbed neck), dan FSH biasanya meningkat",
+        "D": "BENAR. Hypogonadotropic hypogonadism merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak tepat, sebab tidak ada perkembangan ciri seks sekunder yang seharusnya sudah muncul 377"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Tn. Strike, berusia 38 tahun, diantar ke IGD setelah mengalami kecelakaan lalu lintas. Paha kanan pasien tertimpa motor. Pasien tidak bisa BAK dan mengeluh nyeri jika ingin BAK. Pada pemeriksaan didapatkan tekanan darah 110/80 mmHg, laju nadi 90 kali per menit, laju napas 20 kali per menit, dan suhu 37C. Pada Pemeriksaan didapatkan darah pada meatus uretra eksterna, jejas multiple pada paha dan panggul, pelvis teraba tidak stabil, floating prostate. Diagnosis yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kehr sign",
+        "B": "Finger test",
+        "C": "Transluminasi test",
+        "D": "Digital rectal examination",
+        "E": "USG  Doppler"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien trauma panggul dengan pelvis tidak stabil, tidak dapat berkemih, darah pada meatus uretra eksterna, dan floating prostate mengalami ruptur uretra posterior. Meskipun kalimat akhir menanyakan diagnosis, pilihan A-E seluruhnya berupa prosedur pemeriksaan fisik/penunjang, di mana digital rectal examination (colok dubur) merupakan pemeriksaan yang menemukan floating prostate akibat terputusnya ligamentum puboprostatikum dan terbentuknya hematom pelvis. Tatalaksana awal adalah menghindari pemasangan kateter uretra secara paksa dan melakukan diversi urin dengan sistostomi suprapubik serta uretrogram retrograd.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kehr sign merupakan nyeri alih bahu kiri akibat iritasi diafragma pada ruptur limpa, bukan pemeriksaan trauma uretra.",
+        "B": "SALAH. Finger test digunakan untuk membedakan hernia inguinalis lateralis dan medialis melalui pemeriksaan kanalis inguinalis.",
+        "C": "SALAH. Tes transiluminasi dilakukan pada skrotum untuk membedakan massa berisi cairan bening (hidrokel) dari massa padat atau hernia.",
+        "D": "BENAR. Temuan khas floating prostate (prostat melayang ke kranial) pada pasien trauma pelvis dengan perdarahan meatus uretra eksterna dan retensi urin diperoleh melalui pemeriksaan colok dubur (digital rectal examination).",
+        "E": "SALAH. USG Doppler merupakan pemeriksaan pilihan untuk mengevaluasi aliran darah testis pada kecurigaan torsio testis akut."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke IGD dengan keluhan bengkak pada seluruh tubuh sejak 3 hari lalu. Bengkak terdapat pada wajah, perut, dan keempat ekstremitas. Pasien memiliki riwayat DM tipe 1 sejak kecil. Pemeriksaan fisik didapatkan TD 120/80mmHg, HR 78x/menit, RR 20x/menit, T 36.7C , wajah: puffy face(+), abdomen: shifting dullness(+), ekstremitas: pitting edema(+/+). Pemeriksaan laboratorium didapatkan albumin 1.69 g/dL, proteinuria, hiperkolesterolemia. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindroma Nefritik",
+        "B": "Sindroma Nefrotik Primer",
+        "C": "Gagal Ginjal Akut",
+        "D": "Penyakit Ginjal Kronik",
+        "E": "Sindroma Nefrotik Sekunder"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Sindroma Nefrotik Sekunder). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SINDROM NEFROTIK SINDROM NEFROTIK 3A Penyakit glomerular yang ditandai dengan : ;  Edema anasarka ;  Proteinuria masif > 3,5 g/hari ;  Hipoalbuminemia < 2,5 g/dL ;  Hiperkolesterolemia ;  Lipiduria ETIOLOGI ;  Primer/idiopatik ;  Sekunder : infeksi, autoimun (SLE, RA), keganasan, obat, toksin, penyakit sistemik (DM, amiloidosis) 0813 3723 4987 PEMERIKSAAN PENUNJANG ;  Urinalisis ;  Protein urin kuantitatif ;  Albumin serum ;  Profil lipid ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindroma Nefritik kurang tepat karena Edema, hematuria, hipertensi, proteinuria, Riwayat infeksi.",
+        "B": "SALAH. Sindroma Nefrotik Primer kurang tepat karena Etio: idiopatik.",
+        "C": "SALAH. Gagal Ginjal Akut kurang tepat karena Kelainan fungsi &/structural ginjal dalam 48 jam (RIFLE/AKIN) 0813 3723 4987.",
+        "D": "SALAH. Penyakit Ginjal Kronik kurang tepat karena Kelainan fungsi &/structural ginjal > 3 bulan.",
+        "E": "BENAR. Sindroma Nefrotik Sekunder merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang wanita usia 54 tahun datang ke puskesmas dengan keluhan nyeri lutut dan jari-jari tangan sejak 2 bulan yang lalu. Pasien juga mengeluhkan kekakuan pada sendinya terutama pada pagi hari. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20x/menit, T 37,0˚C, kedua jari tangan bengkak dan kaku, deviasi ulnar (+). Pemeriksaan lab didapatkan peningkatan CRP. Apa patofisiologi yang mendasari pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Autoimun",
+        "B": "Degeneratif",
+        "C": "Akumulasi kristal monosodium urat di sendi",
+        "D": "Infeksi",
+        "E": "Trauma"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gambaran klinis wanita paruh baya dengan poliartritis simetris pada jari-jari tangan dan lutut, kekakuan sendi pada pagi hari, deformitas deviasi ulnar, serta peningkatan penanda inflamasi CRP khas untuk rheumatoid arthritis (RA). RA merupakan penyakit inflamasi kronis yang dimediasi mekanisme autoimun, di mana autoantibodi dan sel T menyerang membran sinovium sehingga menyebabkan sinovitis proliferatif (pannus) yang merusak tulang rawan dan tulang subkondral. Tatalaksana utama meliputi pemberian Disease-Modifying Antirheumatic Drugs (DMARDs) seperti metotreksat sedini mungkin, disertai kontrol gejala akut menggunakan kortikosteroid jangka pendek atau OAINS.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan nyeri dan bengkak sendi kecil tangan simetris, kaku pagi hari, deviasi ulnar, serta peningkatan CRP menunjukkan rheumatoid arthritis yang didasari mekanisme autoimun.",
+        "B": "SALAH. Proses degeneratif mendasari osteoartritis yang memperberat nyeri saat beraktivitas, menimbulkan kaku pagi singkat (<30 menit), dan tidak menimbulkan deviasi ulnar maupun inflamasi sistemik tinggi.",
+        "C": "SALAH. Akumulasi kristal monosodium urat merupakan patofisiologi artritis gout yang khas menyebabkan serangan monoartritis akut pada sendi metatarsophalangeal-1, bukan poliartritis simetris dengan deviasi ulnar.",
+        "D": "SALAH. Infeksi mendasari artritis septik yang umumnya bermanifestasi sebagai monoartritis akut dengan tanda infeksi sistemik berat seperti demam tinggi.",
+        "E": "SALAH. Trauma memicu cedera mekanis lokal akut pada jaringan sendi atau tulang, bukan poliartritis kronis progresif bilateral."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Pasien perempuan usia 36 tahun datang dengan keluhan lemas dan gemetar sejak 1 tahun terakhir. Pasien juga mengeluhkan dada berdebar yang memburuk dalam 1 bulan terakhir. Keluhan disertai diare, penurunan berat badan, dan sering merasa lapar. Pemeriksaan fisik menunjukkan TD 150/100 mmHg, frekuensi nadi 95x/menit, frekuensi napas 20x/menit, suhu aksila 37,2°C, eksoftalmus (+/+), telapak tangan dan kulit lembab. Hasil lab menunjukkan peningkatan kadar FT4, penurunan kadar TSH, dan autoantibody TSHR (+). Diagnosis yang paling sesuai adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Thyroiditis de Quervain",
+        "B": "Hipotiroidisme",
+        "C": "Goiter endemik",
+        "D": "Graves disease",
+        "E": "Hashimoto tiroiditis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Graves disease). Ringkasan klinis: B. Graves disease 3A SKDI Diagnosis→hipotiroidkongenital Pasien perempuan usia 36 tahun datang dengan keluhanlemas dan gemetar sejak 1 tahun terakhir.Pasien juga mengeluhkan dada berdebar yang memburuk dalam 1 bulan terakhir. Keluhan disertai diare, penurunan berat badan, dan sering merasa lapar. Pemeriksaan fisik menunjukkan TD 150/100 mmHg, frekuensi nadi 95x/menit, frekuensi napas 20x/menit, suhu aksila 37,2°C, eksoftalmus (+/+),telapak tangan dan kulit lembab.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Thyroiditis de Quervain kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "SALAH. Hipotiroidisme kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. Goiter endemik kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "BENAR. Graves disease merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "E": "SALAH. Hashimoto tiroiditis kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Seorang wanita usia 60 tahun datang ke praktek dokter untuk konsultasi hasil laboratorium. Dari pemeriksaan antropometri didapatkan BB 80 kg, TB 157 cm, lingkar perut 100 cm. Dari pemeriksaan fisik didapatkan TD 150/80, HR 80x/menit, RR 16x/menit, suhu afebris. Dari pemeriksaan laboratorium didapatkan GDS 230 mg/dL, kolesterol total 250 mg/dL, LDL 200 mg/dL, TG 250 mg/dL, HDL 20 mg/dL, asam urat 9.8 mg/dL. Kriteria yang tidak sesuai dengan diagnosis sindrom metabolik pada pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dislipidemia >= 150 mg/dL",
+        "B": "Lingkar perut >90 cm",
+        "C": "HDL <50 mg/dL",
+        "D": "TD >=130/85 mmHg",
+        "E": "GDP >= 100 mg/dL No. 76"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien wanita ini memenuhi kriteria sindrom metabolik berupa obesitas sentral (lingkar perut 100 cm), hipertensi (TD 150/80 mmHg), hipertrigliseridemia (250 mg/dL), HDL rendah (20 mg/dL), dan hiperglikemia (GDS 230 mg/dL). Pada wanita Asia, batas lingkar perut untuk kriteria obesitas sentral sindrom metabolik adalah >=80 cm, sedangkan nilai >90 cm merupakan ambang batas untuk laki-laki sehingga pernyataan pada opsi A tidak sesuai. Tata laksana komprehensif meliputi penurunan berat badan, modifikasi gaya hidup, serta kontrol tekanan darah, glukosa darah, dan profil lipid.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kadar trigliserida >=150 mg/dL merupakan salah satu kriteria dislipidemia yang valid dalam penegakan diagnosis sindrom metabolik.",
+        "B": "BENAR. Kriteria obesitas sentral sindrom metabolik untuk wanita Asia menurut IDF/NCEP ATP III modifikasi adalah lingkar perut >=80 cm, sedangkan batas >90 cm merupakan patokan untuk pria.",
+        "C": "SALAH. Kadar HDL <50 mg/dL pada wanita (dan <40 mg/dL pada pria) merupakan kriteria baku sindrom metabolik yang terpenuhi pada pasien ini (HDL 20 mg/dL).",
+        "D": "SALAH. Tekanan darah >=130/85 mmHg sesuai dengan kriteria sindrom metabolik dan terpenuhi pada pasien dengan TD 150/80 mmHg.",
+        "E": "SALAH. Glukosa darah puasa >=100 mg/dL termasuk dalam kriteria gangguan toleransi glukosa pada sindrom metabolik."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Tn. J usia 40 tahun dibawa ke IGD RS dengan keluhan sesak sejak 2 jam yang lalu. Sebelumnya pasien juga mengeluhkan mual, muntah, dan nyeri perut. Pasien memiliki riwayat penyakit diabetes mellitus namun tidak rutin minum obat. Pada pemeriksaan fisik didapatkan kesadaran apatis, TD 90/60 mmHg, nadi 116 x/menit, suhu 37 C, RR 38 x/menit, nafas cepat dan dalam. Pemeriksaan GDS didapatkan 420 mg/dl. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Krisis adrenal",
+        "B": "Hiperglikemia",
+        "C": "Ketoasidosis diabetikum",
+        "D": "Diabetes mellitus",
+        "E": "Status hiperglikemi hiperosmolar"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Ketoasidosis diabetikum (KAD) merupakan komplikasi akut diabetes melitus akibat defisiensi insulin absolut atau relatif disertai peningkatan hormon kontra-regulator, yang memicu lipolisis masif dan produksi badan keton hingga terjadi asidosis metabolik. Temuan klinis khas meliputi hiperglikemia (umumnya >250 mg/dL), mual, muntah, nyeri perut, dehidrasi/hipotensi, penurunan kesadaran, serta pernapasan Kussmaul (cepat dan dalam) sebagai kompensasi respiratorik asidosis. Prinsip tatalaksana kegawatan KAD adalah rehidrasi cairan NaCl 0,9%, koreksi kalium bila perlu, dan pemberian insulin kerja pendek intravena kontinyu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Krisis adrenal umumnya disertai hipoglikemia dan riwayat penghentian steroid atau insufisiensi adrenal, bukan hiperglikemia berat 420 mg/dL dengan napas Kussmaul.",
+        "B": "SALAH. Hiperglikemia sederhana tidak menjelaskan adanya gangguan kesadaran, tanda syok/dehidrasi, nyeri perut, dan pernapasan Kussmaul akibat asidosis metabolik.",
+        "C": "BENAR. Pasien DM tidak terkontrol yang datang dengan penurunan kesadaran, hiperglikemia (GDS 420 mg/dL), gejala gastrointestinal (mual, muntah, nyeri perut), serta napas cepat dan dalam (Kussmaul) akibat asidosis metabolik khas untuk ketoasidosis diabetikum.",
+        "D": "SALAH. Diabetes melitus merupakan penyakit dasar pasien, bukan diagnosis kegawatan akut yang sedang mengancam nyawa saat ini.",
+        "E": "SALAH. Status hiperglikemi hiperosmolar (SHH) umumnya terjadi pada DM tipe 2 dengan GDS sangat tinggi (>600 mg/dL) dan dehidrasi berat tanpa asidosis bermakna atau napas Kussmaul."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "No. 16 Seorang laki-laki usia 25 tahun datang ke puskesmas dengan keluhan keluar cairan dari uretra sejak 5 hari terakhir. Cairan berwarna putih kekuningan, kental, dan tidak berbau. Pasien mengeluhkan rasa perih saat berkemih. Ia mengaku sering berganti pasangan seksual dan jarang menggunakan kondom. Pada pemeriksaan fisik tampak discharge uretra purulen. Tidak ditemukan ulkus pada genital. Pemeriksaan laboratorium menunjukkan dari pewarnaan Gram sekret uretra tidak ditemukan diplokokus intraseluler gram negatif. Apakah etiologi paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Neisseria gonorrhoeae",
+        "B": "Chlamydia trachomatis",
+        "C": "Treponema pallidum",
+        "D": "Haemophilus ducreyi",
+        "E": "Trichomonas vaginalis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan keluar cairan uretra disertai disuria pada pria dengan riwayat hubungan seksual berisiko tanpa ulkus dan tanpa ditemukannya diplokokus gram negatif intraseluler (DGNI) mengarah pada uretritis non-gonore (UNG). Patogen intraseluler obligat tersering yang memicu inflamasi mukosa uretra pada UNG adalah Chlamydia trachomatis. Tatalaksana lini pertama yang direkomendasikan adalah azitromisin 1 gram dosis tunggal oral atau doksisiklin 2×100 mg per hari selama 7 hari disertai pengobatan pasangan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi Neisseria gonorrhoeae khas menunjukkan diplokokus gram negatif intraseluler (DGNI) pada pemeriksaan mikroskopis sekret uretra.",
+        "B": "BENAR. Chlamydia trachomatis merupakan etiologi tersering uretritis non-gonore yang ditandai discharge uretra dengan hasil pewarnaan Gram tanpa DGNI.",
+        "C": "SALAH. Treponema pallidum menyebabkan sifilis dengan manifestasi ulkus durum tidak nyeri, bukan uretritis purulen sebagai gejala utama.",
+        "D": "SALAH. Haemophilus ducreyi merupakan penyebab chancroid (ulkus molle) yang bermanifestasi sebagai ulkus genital multipel yang sangat nyeri.",
+        "E": "SALAH. Trichomonas vaginalis lebih sering menimbulkan vaginitis dengan duh tubuh kuning kehijauan berbusa pada perempuan."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang laki – laki berusia 60 tahun datang ke rumah sakit dengan keluhan utama pusing berputar yang dirasakan sejak 3 hari yang lalu. Keluhan diperberat dengan perubahan posisi kepala. Pasien memiliki Riwayat kelemahan separuh badan sebelah kiri yang berlangsung hanya 1 hari. Pemeriksaan fisik ditemukan bruit pada supraklavikular. Dari hasil pemeriksaan ultrasound ditemukan retrograde flow yang menuju arteri subclavia sinistra. Apakah kemungkinan diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Subclavian Steal Syndrome",
+        "B": "Transient Ischemic Attack",
+        "C": "Atrial Septal Defect",
+        "D": "Patent Ductus Arteriosus",
+        "E": "Transposition of Great Artery"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Subclavian Steal Syndrome). Ringkasan klinis: K L A S I F I K A S I SSS-SUBCLAVIAN STEAL SYNDROME Stenosis/oklusi a. subklavia proksimal 🡪 aliran darah retrograde di a. vertebralis ipsilateral FR : ;  Atherosclerosis ;  T akayasu arteritis ;  Kelainan kongenital ;  Kompresi a. subklavia pada outlet toraks Pemeriksaan Penunjang : ;  Gold Standard 🡪 Digital Subtraction Angiography T anda dan Gejala : ;  Asimptomatik ;  Gejala iskemia ekstremitas atas 🡪 Nyeri, Mati rasa, Parestesia ;  Gejala neurologis verterobasilar : ;  Pusing ;  Vertigo ;  Sinkop ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Subclavian Steal Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Transient Ischemic Attack kurang tepat karena Gejala penyumbatan atau stroke yang berlangsung ringan.",
+        "C": "SALAH. Atrial Septal Defect kurang tepat karena Defek pada katup atrium.",
+        "D": "SALAH. Patent Ductus Arteriosus kurang tepat karena Patensi persisten antara arteri pulmonal dan aorta desenden.",
+        "E": "SALAH. Transposition of Great Artery kurang tepat karena Kelainan penyerta yang terdiri dari defek septum ventrikel (DSV), defek septum atrium (DSA), paten duktus arteriousus (DAP), dan left ventricular outflow tract obstruction UCIT8483."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Perempuan, usia 70 tahun, dibawa oleh keluarganya ke puskesmas dengan keluhan sering merasa gelisah sejak 8 bulan terakhir. Pasien sering lupa makan, salah menyebut nama anaknya, tidak mengenali cucu kesayangannya. Menurut keluarganya, pasien tampak mengurung diri dan menjadi pendiam, tapi di lain waktu bisa sangat senang dan sering mondar-mandir. Tidak terdapat riwayat stroke, diabetes mellitus, dan dislipidemia. Pemeriksaan tanda vital didapatkan tekanan darah 120/80 mmHg, HR 80x/menit, RR 16x/menit, dan suhu 36 C. Pemeriksaan fisik lain normal. Apakah kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Demensia Vaskular",
+        "B": "Demensia Frontotemporal",
+        "C": "Pick’s Disease",
+        "D": "Demensia Lewy Body",
+        "E": "Demensia Alzheimer"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Demensia Alzheimer). Ringkasan klinis: DEMENSIA Pengurus Besar Ikatan Dokter Indonesia. 2017. Panduan Praktik Klinis Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, Edisi I 3A ;  Sindrom akibat penyakit otak yang bersifat kronik progresif, ditandai dengan kemunduran fungsi kognitif multipel, termasuk daya ingat (memori), daya pikir, daya tangkap (komprehensi), kemampuan belajar, orientasi, kalkulasi, visuospasial, bahasa, dan daya nilai. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Demensia Vaskular kurang tepat karena Mempunyai riwayat kelainan vaskular: aterosklerosis,stroke, hipertensi.",
+        "B": "SALAH. Demensia Frontotemporal kurang tepat karena Mengenai lobus frontal dan temporalGangguan memori, perilaku, bicara.",
+        "C": "SALAH. Pick’s Disease kurang tepat karena Nama lain dari demensia frontotemporal.",
+        "D": "SALAH. Demensia Lewy Body kurang tepat karena Demensia idiopatik yang progresif Biasanya ada gangguan motorik dan halusinasi visual Histologi: Badan Lewi.",
+        "E": "BENAR. Demensia Alzheimer merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Anak laki-laki usia 5 tahun dibawa orang tuanya ke poliklinik karena kesulitan berjalan. Cara berjalan pasien berubah sejak 5 bulan yang lalu. Pemeriksaan fisik ditemukan otot proksimal mengecil dan pembesaran otot gastrocnemius. Pemeriksaan laboratorium ditemukan serum protein kinase 15.000 U/L. Patofisiologi yang mendasari keluhan tersebut adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Keganasan",
+        "B": "Reseptor asetilkolin berkurang",
+        "C": "Autoimun",
+        "D": "Kelainan genetik",
+        "E": "Infeksi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Gambaran klinis anak laki-laki usia 5 tahun dengan kesulitan berjalan progresif, atrofi otot proksimal, pseudohipertrofi otot gastrocnemius, serta peningkatan sangat tinggi enzim otot (kreatin kinase 15.000 U/L) mengarah pada Duchenne muscular dystrophy (DMD). Penyakit ini disebabkan oleh mutasi genetik terpaut kromosom X (X-linked recessive) pada gen penyandi protein distrofin, sehingga membran sel otot menjadi rapuh, mengalami degenerasi progresif, dan digantikan oleh jaringan lemak serta fibrosa. Tatalaksana berfokus pada terapi suportif multidisiplin, fisioterapi, serta pemberian kortikosteroid (prednison atau deflazakort) untuk memperlambat penurunan kekuatan otot dan mempertahankan fungsi ambulasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Keganasan pada anak tidak menimbulkan pembesaran otot gastrocnemius bilateral disertai peningkatan sangat tinggi enzim otot kreatin kinase.",
+        "B": "SALAH. Berkurangnya reseptor asetilkolin merupakan patofisiologi miastenia gravis yang bermanifestasi sebagai kelemahan otot fluktuatif yang memburuk dengan aktivitas, bukan atrofi proksimal dan pseudohipertrofi betis.",
+        "C": "SALAH. Penyakit autoimun seperti polimiositis/dermatomiositis jarang terjadi pada balita dengan pseudohipertrofi gastrocnemius progresif dan riwayat gangguan berjalan khas distrofi muskular.",
+        "D": "BENAR. Anak laki-laki dengan kelemahan/atrofi otot proksimal, pseudohipertrofi otot gastrocnemius, dan peningkatan masif enzim otot (15.000 U/L) khas untuk Duchenne muscular dystrophy yang disebabkan kelainan genetik resesif terpaut kromosom X pada gen distrofin.",
+        "E": "SALAH. Infeksi neuromuskular seperti poliomielitis menyebabkan paralisis flaksid asimetris akut tanpa pseudohipertrofi betis atau peningkatan masif kreatin kinase kronis."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang perempuan usia 25 tahun datang ke IGD RS dengan keluhan bengkak pada wajah dan kedua kaki sejak sehari lalu. Keluhan tersebut sudah berulang kali dialami pasien sejak masih anak-anak. Pasien tidak mempunyai riwayat penyakit lain. Pemeriksaan fisik didapatkan TD 120/80mmHg, HR 90x/menit, RR 18x/menit, T 36.8 C, periorbital edema(+), pretibial edema(+/+). Pemeriksaan laboratorium didapatkan proteinuria, hipoalbuminemia, hiperkolesterolemia. Apakah etiologi yang dapat menyebabkan kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Keganasan",
+        "B": "Idiopatik",
+        "C": "Toksin",
+        "D": "Diabetes Melitus",
+        "E": "Amiloidosis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Idiopatik). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SINDROM NEFROTIK SINDROM NEFROTIK 3A Penyakit glomerular yang ditandai dengan : ;  Edema anasarka ;  Proteinuria masif > 3,5 g/hari ;  Hipoalbuminemia < 2,5 g/dL ;  Hiperkolesterolemia ;  Lipiduria ETIOLOGI ;  Primer/idiopatik ;  Sekunder : infeksi, autoimun (SLE, RA), keganasan, obat, toksin, penyakit sistemik (DM, amiloidosis) 0813 3723 4987 PEMERIKSAAN PENUNJANG ;  Urinalisis ;  Protein urin kuantitatif ;  Albumin serum ;  Profil lipid ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Keganasan kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Idiopatik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Toksin kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Diabetes Melitus kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Amiloidosis kurang tepat karena Tidak tepat 0813 3723 4987."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang laki – laki berusia 40 tahun datang ke rumah sakit dengan keluhan utama mudah Lelah yang diasakan sudah sejak 3 bulan terakhir. Istri pasien juga mengaku terkadang pasien mendengkur keras di saat malam hari dan sering terbangun malam hari karena tersedak. Pasien sering makan makanan manis dan memiliki Riwayat penyakit diabetes. Pemeriksaan fisik ditemukan BMI pasien 32 kg/m2, TD 150/87 mmHg, nadi 80x/m, RR 30x/m, suhu 37 C, Dari pemeriksaan auskultasi ditemukan suara S2 pada katup pulmonal lebih keras dibandingkan pada katup aorta. Dari pemeriksaan BGA ditemukan hasil asidosis respiratorik Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis paru",
+        "B": "Gagal jantung",
+        "C": "Sindroma hipoventilasi obesitas",
+        "D": "Hipertensi pulmonal",
+        "E": "Pneumonia aspirasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Sindroma hipoventilasi obesitas). Ringkasan klinis: DEFINISI PATOFISIOLOGI Sindrom hipoventilasi obesitas adalah pasien obesitas (BMI ≥ 30 kg/m2) yang mengalami hiperkapnia (PaCO2 > 45 mmHg) tanpa ditemukan kelainan lain yang mendasari terjadinya hipoventilasi Obesitas berat menyebabkan : ;  Peningkatan beban sistem pernapasan ;  Kelemahan otot-otot pernapasan ;  Resistensi leptin ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis paru kurang tepat karena Infeksi kronis pada paru.",
+        "B": "SALAH. Gagal jantung kurang tepat karena Ketidakmampuan jantung untuk memompa darh ke seluruh tubuh.",
+        "C": "BENAR. Sindroma hipoventilasi obesitas merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Hipertensi pulmonal kurang tepat karena Peningkatan tekanan pada pembuluh darah pulmonal.",
+        "E": "SALAH. Pneumonia aspirasi kurang tepat karena Infeksi pada paru yang diakibatkan oleh masuknya benda asing ke dalam paru – paru."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Nefrologi Anak",
+      "pertanyaan": "Seorang anak perempuan usia 2 tahun dibawa berobat karena kembali mengalami ISK febris untuk kedua kalinya dalam 5 bulan terakhir. Hasil pemeriksaan USG ginjal dan buli-buli menunjukkan adanya dilatasi ringan-sedang pada pelvis renalis dan ureter distal bilateral. Pemeriksaan baku emas yang paling tepat dilakukan selanjutnya untuk memastikan diagnosis refluks vesikoureter dan menentukan derajatnya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skintigrafi DMSA untuk mengukur derajat aliran balik ureter",
+        "B": "Miksi sistouretrografi untuk mendeteksi dan menilai derajat refluks",
+        "C": "MRI urografi sebagai baku emas penentu derajat refluks",
+        "D": "Foto polos abdomen untuk melihat bayangan ginjal dan ureter",
+        "E": "Pemeriksaan uroflowmetri guna menilai kapasitas maksimal kandung kemih"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "ISK febris berulang pada anak merupakan faktor risiko kuat terjadinya nefropati refluks akibat aliran balik urin dari kandung kemih menuju ureter dan ginjal, yang dikenal sebagai refluks vesikoureter (VUR). Adanya dilatasi sistem pelviokalises dan ureter pada USG ginjal semakin memperkuat kecurigaan VUR yang memerlukan konfirmasi radiologis spesifik. Pemeriksaan baku emas untuk menegakkan diagnosis VUR sekaligus menentukan derajat keparahannya (derajat I hingga V) adalah miksi sistouretrografi (MSUG/VCUG). Penentuan derajat VUR ini sangat penting guna memutuskan perlunya antibiotik profilaksis jangka panjang atau pertimbangan koreksi urologis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Skintigrafi DMSA digunakan untuk mendeteksi pielonefritis akut dan jaringan parut korteks ginjal, bukan untuk memvisualisasikan aliran balik urin atau menentukan derajat refluks.",
+        "B": "BENAR. Miksi sistouretrografi (MSUG/VCUG) merupakan pemeriksaan baku emas untuk mendeteksi ada tidaknya refluks vesikoureter sekaligus menentukan derajat refluks (derajat I–V).",
+        "C": "SALAH. MRI urografi baik untuk mengevaluasi anatomi parenkim dan saluran kemih kompleks, tetapi tidak menggantikan MSUG sebagai baku emas penentu derajat VUR.",
+        "D": "SALAH. Foto polos abdomen hanya berguna untuk mendeteksi batu radiopak atau konstipasi berat, tidak dapat melihat refluks urin ke ureter.",
+        "E": "SALAH. Uroflowmetri menilai pola pancaran dan fungsi pengosongan kandung kemih, bukan untuk mendiagnosis kelainan refluks anatomis pada muara ureter."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Ny. B usia 40 tahun datang ke poliklinik untuk medical check up. Diketahui pasien memiliki kebiasaan makan berlebih dan jarang beraktivitas. Pada pemeriksaan fisik didapatkan TD 130/80 mmHg, nadi 90 x/menit, RR 18 x/menit, suhu 37 C. Dilakukan pemeriksaan BB pasien 80 kg, TB pasien 160 cm, IMT 31,25 kg/m2, lingkar pinggang 95 cm. Menurut klasifikasi Asia Pasifik, pasien termasuk ke dalam kategori IMT?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Normal",
+        "B": "Obesitas grade II",
+        "C": "BB lebih dengan risiko",
+        "D": "Obesitas grade I",
+        "E": "Overweight"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dengan berat badan 80 kg dan tinggi badan 160 cm memiliki Indeks Massa Tubuh (IMT) 31,25 kg/m² serta lingkar pinggang 95 cm (obesitas sentral pada wanita Asia >80 cm). Berdasarkan klasifikasi WHO Asia Pasifik, IMT dikategorikan menjadi normal (18,5–22,9 kg/m²), overweight/at risk (23,0–24,9 kg/m²), obesitas grade I (25,0–29,9 kg/m²), dan obesitas grade II (>= 30,0 kg/m²), sehingga pasien termasuk obesitas grade II. Penatalaksanaan komprehensif meliputi modifikasi gaya hidup berupa restriksi kalori seimbang, peningkatan aktivitas fisik teratur, serta skrining komorbiditas kardiometabolik seperti hipertensi, dislipidemia, dan diabetes mellitus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berdasarkan klasifikasi IMT Asia Pasifik, kategori normal berada pada rentang 18,5–22,9 kg/m².",
+        "B": "BENAR. Menurut klasifikasi IMT WHO Asia Pasifik, nilai IMT >= 30,0 kg/m² (pasien memiliki IMT 31,25 kg/m²) termasuk dalam kategori obesitas grade II.",
+        "C": "SALAH. BB lebih dengan risiko pada klasifikasi Asia Pasifik merujuk pada rentang IMT 23,0–24,9 kg/m², sedangkan IMT pasien mencapai 31,25 kg/m².",
+        "D": "SALAH. Obesitas grade I menurut kriteria Asia Pasifik mencakup rentang IMT 25,0–29,9 kg/m².",
+        "E": "SALAH. Kategori overweight atau berat badan lebih pada klasifikasi Asia Pasifik mencakup rentang IMT 23,0–24,9 kg/m²."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang wanita 48 tahun dibawa ke IGD dengan keluhan muntah terus menerus tiap makan dan minum. Pasien juga mengeluhkan belum BAK sejak keluhan muntah muncul. Riwayat pasien operasi mioma uteri 1 bulan lalu, riwayat infeksi saluran kemih disangkal. Pemeriksaan fisik TD 90/60 mmHg, HR 104 x/menit, RR 20 x/menit, T 36.8 ˚C dengan turgor kulit mulai melambat. Pemeriksaan lab saat ini didapatkan ureum 82 mg/dL, kreatinin 2.8 mg/dl. Apakah kemungkinan etiologi gangguan ginjal pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gagal ginjal akut renal",
+        "B": "Pyelonefritis",
+        "C": "Gagal ginjal akut post renal",
+        "D": "Nefrolithiasis",
+        "E": "Gagal ginjal akut pre renal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Gagal ginjal akut pre renal). Ringkasan klinis: GAGAL GINJAL AKUT Kriteria RIFLE 3A Kriteria KDIGO Sumber : KDIGO Clinical Practice Guideline for Acute Kidney Injury. 2012. ETIOLOGI Sumber : Harrison’s Nephrology and Acid-Base Disorders 2nd Ed. 2013. DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014. Anamnesis dan pemeriksaan fisik ;  Tanda-tanda untuk penyebab AKI ;  Indikasi beratnya gangguan metabolik ;  Perkiraan status volume (hidrasi) Mikroskopik urin ;  Penanda inflamasi glomerulus/tubulus;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gagal ginjal akut renal kurang tepat karena BUN ratio <20.",
+        "B": "SALAH. Pyelonefritis kurang tepat karena Termasuk GGA renal 0813 3723 4987.",
+        "C": "SALAH. Gagal ginjal akut post renal kurang tepat karena Etio: obstruksi.",
+        "D": "SALAH. Nefrolithiasis kurang tepat karena Termasuk GGA postrenal.",
+        "E": "BENAR. Gagal ginjal akut pre renal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "No. 66 Tn. D 28 tahun, datang ke IGD dengan keluhan nyeri pada skrotum kiri sejak 3 hari terakhir. Nyeri muncul bertahap, semakin memberat, dan disertai demam. Pasien juga mengeluhkan nyeri saat berkemih, sering BAK, serta nyeri pinggang. Tidak ada riwayat trauma. Pemeriksaan fisik menunjukkan suhu 38,2°C, skrotum kiri tampak merah, bengkak, dan nyeri tekan, nyeri skrotum berkurang saat skrotum diangkat, tanda Prehn positif, refleks kremaster masih ada. Apakah diagnosis paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hidrokel",
+        "B": "Orkitis",
+        "C": "Hernia inguinalis",
+        "D": "Torsio testis",
+        "E": "Epididimitis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pria dewasa muda dengan nyeri skrotum progresif selama 3 hari disertai demam, gejala ISK (disuria, frekuensi), tanda Prehn positif (nyeri berkurang saat skrotum diangkat), dan refleks kremaster masih ada paling sesuai dengan epididimitis. Infeksi bakteri asenden dari uretra atau kandung kemih melalui duktus deferens memicu inflamasi akut pada epididimis. Tatalaksana meliputi pemberian antibiotik yang sesuai (seperti seftriakson dan doksisiklin untuk suspek IMS atau fluorokuinolon untuk patogen enterik), analgesik, istirahat, serta elevasi skrotum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hidrokel merupakan akumulasi cairan tidak nyeri di tunika vaginalis yang memberi hasil transiluminasi positif tanpa tanda infeksi akut.",
+        "B": "SALAH. Orkitis murni biasanya berkaitan dengan infeksi virus sistemik seperti parotitis tanpa keluhan infeksi saluran kemih bawah (disuria dan frekuensi).",
+        "C": "SALAH. Hernia inguinalis tidak menimbulkan demam, disuria, maupun tanda inflamasi akut skrotum dengan Prehn positif.",
+        "D": "SALAH. Torsio testis memiliki onset sangat mendadak, tanpa demam atau disuria, dengan tanda Prehn negatif dan refleks kremaster menghilang.",
+        "E": "BENAR. Nyeri skrotum bertahap selama 3 hari disertai demam, disuria, frekuensi berkemih, tanda Prehn positif, dan refleks kremaster utuh sangat khas untuk epididimitis akut."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang laki – laki berusia 40 tahun datang ke poli dengan keluhan utama mudah Lelah yang diasakan sudah sejak 3 bulan terakhir. Istri pasien juga mengaku terkadang pasien mendengkur keras di saat malam hari dan sering terbangun malam hari karena tersedak. Pasien sering makan makanan manis dan memiliki Riwayat penyakit diabetes. Pemeriksaan fisik ditemukan BMI pasien 32 kg/m2, TD 150/87 mmHg, nadi 80x/m, RR 30x/m, suhu 37 C, Dari pemeriksaan auskultasi ditemukan suara S2 pada katup pulmonal lebih keras dibandingkan pada katup aorta. Dari pemeriksaan BGA ditemukan hasil asidosis respiratorik Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuberkulosis paru",
+        "B": "Gagal jantung",
+        "C": "Sindroma hipoventilasi obesitas",
+        "D": "Hipertensi pulmonal",
+        "E": "Pneumonia aspirasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Sindroma hipoventilasi obesitas). Ringkasan klinis: DEFINISI PATOFISIOLOGI Sindrom hipoventilasi obesitas adalah pasien obesitas (BMI ≥ 30 kg/m2) yang mengalami hiperkapnia (PaCO2 > 45 mmHg) tanpa ditemukan kelainan lain yang mendasari terjadinya hipoventilasi Obesitas berat menyebabkan : ;  Peningkatan beban sistem pernapasan ;  Kelemahan otot-otot pernapasan ;  Resistensi leptin ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuberkulosis paru kurang tepat karena Infeksi kronis pada paru.",
+        "B": "SALAH. Gagal jantung kurang tepat karena Ketidakmampuan jantung untuk memompa darh keseluruh tubuh.",
+        "C": "BENAR. Sindroma hipoventilasi obesitas merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Hipertensi pulmonal kurang tepat karena Peningkatan tekanan pada pembuluh darahpulmonal.",
+        "E": "SALAH. Pneumonia aspirasi kurang tepat karena Infeksi pada paru yang diakibatkan oleh masuknya benda asing ke dalam paru – paru."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "No. 61 Pasien laki-laki usia 45 tahun datang dengan keluhan nyeri tulang panggul dan sering lemas. Setahun yang lalu pasien melakukan operasi pengangkatan massa tiroid. Pada pemeriksaan fisik dijumpai TD 110/80, HR 90, RR 18, T 36,5. Pada saat dilakukan pemeriksaan tekanan darah, tampak gerakan fleksi pada lengan pasien. Hasil EKG menunjukkan adanya pemanjangan QT interval. Pemeriksaan penunjang apakah yang diperlukan untuk menegakkan diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kadar hormon paratiroid dan kalsium serum",
+        "B": "Kadar magnesium serum",
+        "C": "Kadar TSH dan TRH",
+        "D": "Kadar TSH dan kalium serum",
+        "E": "Kadar kortisol dan stimulasi ACTH"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien dengan riwayat tiroidektomi memperlihatkan tanda Trousseau positif (spasme fleksi lengan saat manset tensimeter dikembangkan) dan pemanjangan interval QT pada EKG, yang merupakan tanda khas hipokalsemia. Kondisi ini paling sering disebabkan oleh hipoparatiroidisme iatrogenik akibat terangkatnya atau terganggunya vaskularisasi kelenjar paratiroid saat operasi tiroid. Pemeriksaan penunjang utama untuk memastikan diagnosis adalah pengukuran kadar kalsium serum dan hormon paratiroid (PTH), yang selanjutnya ditatalaksana dengan suplementasi kalsium dan vitamin D aktif (kalsitriol).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pemeriksaan kadar hormon paratiroid (PTH) dan kalsium serum merupakan penunjang utama untuk menegakkan diagnosis hipoparatiroidisme dan hipokalsemia pasca-tiroidektomi.",
+        "B": "SALAH. Meskipun hipomagnesemia dapat memperberat hipokalsemia, pemeriksaan utama untuk kasus pasca-tiroidektomi dengan tanda Trousseau adalah kadar hormon paratiroid dan kalsium serum.",
+        "C": "SALAH. Pemeriksaan TSH dan TRH digunakan untuk mengevaluasi aksis tiroid, sedangkan keluhan pasien berasal dari komplikasi hipokalsemia akibat defisiensi paratiroid.",
+        "D": "SALAH. Kadar TSH dan kalium serum tidak secara langsung menegakkan diagnosis gangguan kalsium dan hormon paratiroid yang menyebabkan tanda Trousseau dan pemanjangan QT.",
+        "E": "SALAH. Kadar kortisol dan uji stimulasi ACTH digunakan untuk mendiagnosis kelainan korteks adrenal, bukan gangguan metabolisme kalsium."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "An. R usia 14 tahun diantar orang tuanya ke poliklinik anak karena merasa lemas, sering BAK, dan sulit memulai tidur sejak 2 minggu ini. Frekuensi BAK mencapai 10 kali sehari dan sering merasa haus sehingga banyak minum. Pasien memiliki riwayat meningioma, namun sudah menuntaskan kemoterapi. Hasil pemeriksaan GDS 100 mg/dL. Dokter melanjutkan pemeriksaan penunjang dengan hasil awal berat jenis urin rendah. Pada uji ADH, didapatkan osmolaritas urin meningkat. Apa diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Syndrome of Inappropriate Antidiuretic Hormone",
+        "B": "Polidipsi psikogenik",
+        "C": "Diabetes insipidus sentral",
+        "D": "Diabetes melitus",
+        "E": "Diabetes insipidus nefrogenik Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anak dengan poliuria, polidipsia, berat jenis urin rendah, GDS normal (100 mg/dL), dan riwayat meningioma yang menunjukkan peningkatan osmolaritas urin pada uji ADH didiagnosis sebagai diabetes insipidus sentral. Lesi atau terapi di area intrakranial mengganggu sintesis dan sekresi hormon antidiuretik (ADH) dari hipotalamus-hipofisis posterior, namun reseptor V2 di duktus koligens ginjal masih responsif terhadap pemberian ADH eksogen. Tatalaksana utamanya adalah pemberian analog vasopresin sintetis (desmopressin/DDAVP) serta hidrasi adekuat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. SIADH ditandai oleh retensi cairan berlebih, hiponatremia, dan peningkatan osmolaritas urin secara persisten disertai oliguria, bukan poliuria dengan BJ urin rendah.",
+        "B": "SALAH. Pada polidipsia psikogenik, pasien mampu memekatkan urin secara normal saat dilakukan uji deprivasi air sebelum pemberian ADH dan umumnya tidak memiliki riwayat lesi intrakranial.",
+        "C": "BENAR. Poliuria dan polidipsia dengan GDS normal, berat jenis urin rendah, riwayat meningioma, serta peningkatan osmolaritas urin setelah uji ADH (desmopressin) menegakkan diagnosis diabetes insipidus sentral.",
+        "D": "SALAH. Diabetes melitus disingkirkan karena kadar glukosa darah sewaktu pasien normal (100 mg/dL).",
+        "E": "SALAH. Pada diabetes insipidus nefrogenik, tubulus ginjal resisten terhadap ADH sehingga osmolaritas urin tetap rendah dan tidak meningkat setelah pemberian uji ADH."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Wanita 49 tahun datang dengan keluhan kaku di pagi hari terutama pada jari-jari kedua tangan sejak 7 bulan yang lalu. Terkadang kaku dirasakan di pergelangan tangan. Keluhan dirasakan sekitar 40 menit dan membaik saat digunakan beraktivitas. Pada pemeriksaan fisik ditemukan bengkak, kemerahan, nyeri tekan dan kekakuan pada jari-jari tangan. Pada pemeriksaan radiologis didapatkan erosi pada PIP diertai soft tissue swelling. Diagnosis pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteoartritis",
+        "B": "Osteoartrosis",
+        "C": "Rheumatoid artritis",
+        "D": "Gout artritis",
+        "E": "Demam rematik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Rheumatoid artritis adalah penyakit autoimun sistemik kronis yang ditandai inflamasi sinovial (sinovitis) simetris terutama pada sendi-sendi kecil tangan (MCP, PIP) dan pergelangan tangan. Ciri klinis utamanya meliputi kekakuan pagi hari lebih dari 30 menit yang membaik saat beraktivitas serta gambaran radiologis berupa pembengkakan jaringan lunak, osteopenia periartikular, dan erosi marginal. Tatalaksana utama meliputi pemberian DMARDs (lini pertama metotreksat) sedini mungkin untuk mencegah destruksi sendi, disertai terapi simtomatik jangka pendek dengan OAINS atau glukokortikoid dosis rendah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteoartritis umumnya mengenai sendi penopang beban dengan durasi kaku pagi hari singkat (<30 menit) dan gambaran radiologi berupa osteofit serta penyempitan celah sendi tanpa erosi periartikular khas.",
+        "B": "SALAH. Osteoartrosis merupakan sinonim dari osteoartritis yang bersifat degeneratif non-inflamatorik primer dan tidak menimbulkan poliartritis simetris kronis dengan erosi PIP.",
+        "C": "BENAR. Kaku pagi hari berlangsung >30 menit (40 menit) yang membaik dengan aktivitas, poliartritis simetris jari dan pergelangan tangan, serta gambaran erosi tulang dan pembengkakan jaringan lunak merupakan ciri khas rheumatoid artritis.",
+        "D": "SALAH. Gout artritis khas berupa serangan monoartritis akut yang sangat nyeri terutama pada sendi MTP-1 dan tidak menyebabkan poliartritis simetris kronis pada jari tangan.",
+        "E": "SALAH. Demam rematik ditandai artritis migrans akut pada sendi-sendi besar pascainfeksi Streptococcus beta-hemolitikus grup A dan tidak menimbulkan erosi sendi kronis."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang wanita usia 34 tahun berobat ke Puskesmas dengan keluhan nyeri pada jari telunjuk tangan kiri sejak 2 hari yang lalu. Ibu jari dalam posisi menekuk dan sangat kesakitan jika diluruskan, dan terkadang sampai berbunyi ‘klik’ jika dipaksakan. Riwayat trauma sebelumnya disangkal. Pada pemeriksaan tanda vital dalam batas normal, pada pemeriksaan status lokalis didapatkan jari dalam posisi fleksi, kaku (+), edema (+). Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur digiti",
+        "B": "Tenosynovitis suppurativa",
+        "C": "Osteomyelitis akut",
+        "D": "Stenosing tenosynovitis",
+        "E": "Carpal Tunnel Syndrome"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien didiagnosis mengalami stenosing tenosynovitis atau trigger finger yang ditandai oleh jari terkunci dalam posisi fleksi dan sensasi atau bunyi 'klik' yang nyeri saat diluruskan. Kondisi ini disebabkan oleh peradangan serta penebalan selubung tendon fleksor dan katrol A1 (A1 pulley) sehingga pergerakan tendon terhambat saat melintasi terowongan fibrosa. Tatalaksana awal mencakup istirahat dan imobilisasi (splinting), pemberian OAINS, injeksi kortikosteroid lokal pada selubung tendon, hingga tindakan pelepasan katrol A1 (A1 pulley release) bila terapi konservatif gagal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur digiti disebabkan oleh trauma dan ditandai nyeri lokal pascatrauma, krepitasi, atau deformitas tulang pada pemeriksaan radiologis.",
+        "B": "SALAH. Tenosynovitis suppurativa adalah infeksi bakteri pada selubung tendon fleksor yang ditandai empat tanda Kanavel (bengkak fusiformis, nyeri tekan selubung tendon, posisi fleksi, dan nyeri ekstensi pasif) tanpa bunyi 'klik' mekanis.",
+        "C": "SALAH. Osteomyelitis akut merupakan infeksi tulang yang menimbulkan demam, nyeri tulang dalam, dan tanda radang lokal tanpa fenomena mekanis jari terkunci.",
+        "D": "BENAR. Jari yang terkunci dalam posisi fleksi, sangat nyeri saat diluruskan, dan berbunyi 'klik' bila dipaksakan merupakan gambaran khas trigger finger atau stenosing tenosynovitis.",
+        "E": "SALAH. Carpal tunnel syndrome merupakan neuropati kompresi nervus medianus yang bermanifestasi sebagai parestesia pada jari 1 hingga setengah lateral jari 4, bukan jari terkunci berbunyi 'klik'."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang wanita usia 30 tahun datang ke RS dengan keluhan badan lemas sejak 1 minggu ini. Pasien sering berkemih dan sering merasa haus, dalam sehari bisa minum hingga 5 L air. Riwayat penyakit kronik disangkal. Pemeriksaan fisik TD 110/80 mmHg, HR 80 x/menit, RR 22 x/menit, T 36,5 C. Pemeriksaan lab GDP 100 mg/dL, HbA1c 5,2%, urinalisis didapatkan berat jenis urin yang rendah, glucosuria (-), osmolalitas urin 200 mOsm/kg. Tes desmopressin didapatkan osmolalitas urin meningkat menjadi 250 mOsm/kg. Apakah diagnosis pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diabetes insipidus nefrogenik",
+        "B": "DM tipe 1",
+        "C": "Diabetes insipidus sentral",
+        "D": "DM tipe 2",
+        "E": "Polidipsi psikogenik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Diabetes insipidus nefrogenik). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com DIABETES INSIPIDUS DIABETES INSIPIDUS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 2 Gejala Klinis : Poliuria + polidipsi Pemeriksaan penunjang : ;  Urinalisa : Berat jenis urin rendah (< 1.005/ < 200 mOsm/kg BB) ;  Fluid deprivation test ;  Uji desmopressin Tatalaksana : ;  Hormonal replacement therapy : Desmopressin ;  Diuretik tiazid ;  Klorpropamid ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Diabetes insipidus nefrogenik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. DM tipe 1 kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Diabetes insipidus sentral kurang tepat karena Tidak tepat.",
+        "D": "SALAH. DM tipe 2 kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Polidipsi psikogenik kurang tepat karena Tidak tepat."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang perempuan berusia 48 tahun datang ke puskesmas dengan keluhan nyeri pada lutut ketika beraktivitas sejak 6 bulan lalu. Pada pagi hari, sering mengalami kekakuan pada kedua lutut sekitar 10 menit. Pemeriksaan fisik didapatkan BB 82 kg, TB 150 cm, tanda vital dalam batas normal, status lokalis a/r genu bilateral: krepitasi(+). Pada X-Ray genu didapatkan osteofit (+), penyempitan celah sendi(+), subchondral sclerosis (+). Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gout artritis",
+        "B": "Osteoartritis grade 2",
+        "C": "Osteoartritis grade 3",
+        "D": "Osteoartitis grade 5",
+        "E": "Osteoartritis grade 4"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Osteoartritis grade 4). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com OSTEOARTRITIS OSTEOARTRITIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 Penyakit sendi degeneratif yang berkaitan dengan kerusakan kartilago sendi. Faktor Risiko : ;  Usia tua ;  Genetik ;  Wanita ;  Menopause ;  Overweight dan obesitas ;  Cedera sendi ;  Olahraga Predileksi : 0813 3723 4987 DIAGNOSIS ANAMNESIS ;  Nyeri sendi yang diperberat dengan aktivitas ;  Morning stiffness < 30 menit ;  Hambatan gerakan sendi ;  Krepitasi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gout artritis kurang tepat karena Predileksi: MTP 1. ada fase akut, interkritikal, kronis.",
+        "B": "SALAH. Osteoartritis grade 2 kurang tepat karena Osteofit(+), penyempitan celah sendi(-/minimal).",
+        "C": "SALAH. Osteoartritis grade 3 kurang tepat karena Osteofit(+), penyempitan celah sendi(+).",
+        "D": "SALAH. Osteoartitis grade 5 kurang tepat karena Tidak ada grade 5 0813 3723 4987.",
+        "E": "BENAR. Osteoartritis grade 4 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "No. 109 Seorang laki-laki berusia 50 tahun datang dengan keluhan sering haus, sering buang air kecil, lapar berlebihan, dan penurunan berat badan ringan selama 3 bulan terakhir. Riwayat keluarga menunjukkan ayahnya menderita DM tipe 2. Pemeriksaan awal menunjukkan glukosa darah puasa (GDP) 110 mg/dL. Pasien belum pernah menjalani pemeriksaan laboratorium lainnya. Pemeriksaan penunjang selanjutnya yang paling tepat untuk menegakkan diagnosis adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Periksa ulang GDP",
+        "B": "Periksa TTGO",
+        "C": "Periksa GDS",
+        "D": "Periksa HBa1c",
+        "E": "A dan B benar"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien datang dengan keluhan klasik diabetes melitus namun kadar glukosa darah puasa awal hanya 110 mg/dL, yang tergolong glukosa darah puasa terganggu (100–125 mg/dL) dan belum memenuhi batas diagnostik DM (≥126 mg/dL). Berdasarkan konsensus PERKENI, hasil GDP 100–125 mg/dL perlu ditindaklanjuti dengan Tes Toleransi Glukosa Oral (TTGO) menggunakan beban 75 gram glukosa untuk menilai glukosa plasma 2 jam pascabeban. Jika kadar glukosa 2 jam TTGO ≥200 mg/dL maka diagnosis DM tipe 2 ditegakkan sehingga pasien segera mendapatkan edukasi gaya hidup dan terapi farmakologis awal seperti metformin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pengulangan GDP saja tidak cukup bila hasil awal berada pada rentang glukosa darah puasa terganggu (100–125 mg/dL), karena belum mengevaluasi respons glukosa pascapembebanan.",
+        "B": "BENAR. Tes Toleransi Glukosa Oral (TTGO) merupakan pemeriksaan penunjang lanjutan yang direkomendasikan ketika kadar GDP berada pada rentang terganggu (100–125 mg/dL) untuk menegakkan atau menyingkirkan diagnosis DM tipe 2.",
+        "C": "SALAH. Pemeriksaan GDS dapat dilakukan bila keluhan klasik ada, namun sesuai alur diagnostik PERKENI pada GDP 100–125 mg/dL, uji standar lanjutan untuk memastikan DM atau TGT adalah TTGO.",
+        "D": "SALAH. HbA1c dapat digunakan sebagai salah satu kriteria diagnostik terstandarisasi NGSP, tetapi pada alur baku dengan hasil GDP 110 mg/dL langkah lanjutan yang dianjurkan adalah TTGO.",
+        "E": "SALAH. Mengulang GDP dan memeriksa GDS tidak mengikuti alur penegakan diagnosis definitif pada kondisi glukosa darah puasa terganggu."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "No. 68 Seorang wanita berusia 17 tahun dengan riwayat keluarga diabetes datang ke klinik dengan keluhan mudah haus, sering buang air kecil, dan penurunan berat badan selama 6 bulan terakhir. Pasien tidak memiliki riwayat kegemukan atau gaya hidup yang tidak sehat. Pemeriksaan fisik menunjukkan tanda-tanda vital normal dan tidak ada kelainan lain. Pemeriksaan laboratorium menunjukkan kadar gula darah puasa 160 mg/dL, HbA1c 8%, C-peptide (+), C-peptide autoantibodi (-). Diagnosis yang tepat sesuai kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diabetes mellitus tipe 1",
+        "B": "Diabetes mellitus tipe 2",
+        "C": "Diabetes mellitus tipe 3",
+        "D": "MODY",
+        "E": "LADA"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien remaja usia 17 tahun dengan gejala hiperglikemia kronik (GDP 160 mg/dL, HbA1c 8%), riwayat keluarga diabetes, tanpa obesitas, C-peptide positif, dan autoantibodi negatif menunjukkan karakteristik klasik Maturity-Onset Diabetes of the Young (MODY). Kelainan ini bersifat monogenik autosomal dominan yang mengganggu sekresi insulin oleh sel beta pankreas tanpa proses autoimun. Tatalaksana disesuaikan dengan subtipe genetiknya, seperti sulfonilurea dosis rendah pada MODY tipe 3/1 atau modifikasi diet pada MODY tipe 2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diabetes melitus tipe 1 disebabkan destruksi sel beta pankreas berbasis autoimun sehingga kadar C-peptide umumnya rendah/negatif dan autoantibodi positif.",
+        "B": "SALAH. Diabetes melitus tipe 2 berkaitan erat dengan resistensi insulin, obesitas, atau gaya hidup tidak sehat serta biasanya muncul pada usia lebih dewasa.",
+        "C": "SALAH. Istilah diabetes melitus tipe 3 bukanlah klasifikasi standar WHO/ADA untuk diabetes herediter monogenik usia muda.",
+        "D": "BENAR. Onset usia muda (<25 tahun) tanpa obesitas, riwayat diabetes kuat dalam keluarga, kadar C-peptide positif, serta autoantibodi negatif merupakan ciri khas MODY (Maturity-Onset Diabetes of the Young).",
+        "E": "SALAH. LADA (Latent Autoimmune Diabetes in Adults) terjadi pada usia dewasa (>30 tahun) dengan hasil autoantibodi pankreas yang positif."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Laki-laki berusia 60 tahun datang ke IGD RS dengan kelemahan pada kaki sejak 5 jam yang lalu. Pasien mengeluhkan nyeri, kaku, dan kelemahan pada kedua kaki. Pasien juga BAK terus-menerus. Pasien memiliki kanker paru dan saat ini dalam pengobatan. Pemeriksaan tanda vital didapatkan tekanan darah 110/70 mmHg, HR 85x/menit, dan RR 19x/menit. Pemeriksaan neurologis didapatkan kelemahan pada kedua tungkai dengan anestesi dari umbilical ke bawah. Apa kemungkinan diagnosis pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Poliomielitis",
+        "B": "Acute Medulla Compression",
+        "C": "Progressive Muscular Athrophy",
+        "D": "Guillain Barre Syndrome",
+        "E": "Amyotrophic Lateral Sclerosis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Acute Medulla Compression). Ringkasan klinis: ACUTE MEDULLA COMPRESSION 3B Penekanan pada medula spinalis yang mengakibatkan perubahan, baik sementara atau permanen, menimbulkan keluhan motorik, sensorik, atau fungsi otonom Disebabkan faktor trauma dan non trauma. Faktor non trauma terdiri atas tumor, abses, trauma dan penyakit tertentu yang dapat menekan medula spinalis ;  Penekanan pada medulla spinalis terjadi pada 5-10% pasien keganasan yang mengalami metastase ke vertebrae → salah satunya kanker paru PERDOSSI., 2006.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Poliomielitis kurang tepat karena Infeksi virus polio, paling banyak terjadi pada anak dengan riwayat imunisasi tidak lengkap, gejala: kelemahan pada otot yang asimetris bersifat permanen, atrofi otot, penurunan refleks tendon, rangsang meningeal (+).",
+        "B": "BENAR. Acute Medulla Compression merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Progressive Muscular Athrophy kurang tepat karena Degenerasi progresif yang hanya terjadi pada lowermotor neuron.",
+        "D": "SALAH. Guillain Barre Syndrome kurang tepat karena Penyakit autoimun pada saraf tepi dengan gejala trias: riwayat infeksi, kelemahan simetris dan ascending, gejala LMN.",
+        "E": "SALAH. Amyotrophic Lateral Sclerosis kurang tepat karena Terjadi pada usia 40-70 tahun, faktor keturunan 10%, gejala khas: kelemahan di tungkai kemudian menyebar ke seluruh tubuh yang lain, gangguan bicara, sulit menelan, mudah tersedak, sering mengeluarkan air liur."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang pria 40 tahun datang ke rumah sakit dengan keluhan utama nyeri saat BAK, dan kadang kencing terasa berpasir. Nyeri sudah dirasakan sejak 1 minggu terakhir. Pasien juga mengeluhkan nyeri pinggang. Pada pemeriksaan tanda-tanda vital didapatkan TD 130/80 mmHg, HR 90x/mnt, RR 20x/mnt dan suhu 36,8C. Pada pemeriksaan radiologi tidak didapatkan gambaran opasifikasi. Apakah kemungkinan komposisi penyebab diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Batu struvit",
+        "B": "Batu sistin",
+        "C": "Batu kalsium oksalat",
+        "D": "Batu kalsium fosfat",
+        "E": "Batu radioopak No. 65"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan nyeri berkemih, kencing berpasir, dan nyeri pinggang menunjukkan nefrolitiasis atau urolitiasis, sedangkan tidak ditemukannya gambaran opasifikasi pada foto polos menandakan batu bersifat radiolusen atau sangat rendah opasitasnya. Pada foto polos BNO, batu kalsium oksalat, kalsium fosfat, dan struvit tampak radioopak, sedangkan batu asam urat murni serta sebagian batu sistin dapat tidak menghasilkan bayangan opak yang jelas. Penegakan lokasi dan ukuran batu dapat dikonfirmasi dengan USG saluran kemih atau CT urografi non-kontras, disertai hidrasi dan tata laksana sesuai jenis serta ukuran batu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Batu struvit (magnesium amonium fosfat) bersifat semi-opak hingga radioopak dan sering membentuk batu staghorn yang tampak jelas pada foto polos.",
+        "B": "BENAR. Di antara pilihan komposisi batu saluran kemih yang tersedia, batu sistin memiliki radioopasitas paling rendah (sering tampak radiolusen atau sangat samar) pada foto polos radiologi dibandingkan batu kalsium maupun struvit.",
+        "C": "SALAH. Batu kalsium oksalat memiliki densitas tinggi sehingga tampak jelas sebagai gambaran radioopak pada pemeriksaan foto polos abdomen.",
+        "D": "SALAH. Batu kalsium fosfat merupakan jenis batu saluran kemih yang paling radioopak pada pemeriksaan radiologi polos.",
+        "E": "SALAH. Batu radioopak berarti batu terlihat berwarna putih/opak pada foto polos radiologi, bertolak belakang dengan temuan tidak adanya opasifikasi pada pasien."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Tn. B usia 30 tahun datang ke IGD RS dengan keluhan lemas, mual dan muntah sejak 1 hari. Pasien memiliki riwayat sakit asma dan rutin mengkonsumsi obat steroid yang dibeli sendiri di apotek. Pasien menghentikan konsumsi obat tersebut karena mengalami nyeri pada ulu hati. Pada pemeriksaan fisik didapatkan TD 90/60 mmHg, nadi 112 x/menit, suhu 37.8 C, RR 22 x/menit. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cushing disease",
+        "B": "Cushing syndrome",
+        "C": "Krisis adrenal",
+        "D": "Addison disease",
+        "E": "Syok septik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Riwayat konsumsi kortikosteroid jangka panjang menekan aksis hipotalamus-hipofisis-adrenal (HPA) dan menyebabkan atrofi korteks adrenal, sehingga penghentian obat secara mendadak memicu krisis adrenal akut. Defisiensi kortisol dan aldosteron mendadak mengganggu tonus vaskular dan metabolisme tubuh, menimbulkan hipotensi (90/60 mmHg), takikardia, lemas, mual, muntah, serta demam. Tatalaksana emergensi meliputi resusitasi cairan intravena (NaCl 0,9% dengan atau tanpa dekstrosa bila hipoglikemia) dan pemberian glukokortikoid parenteral segera (lini utama hidrokortison 100 mg IV bolus dilanjutkan infus atau dosis terbagi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cushing disease adalah hiperkortisolisme akibat adenoma hipofisis penghasil ACTH yang juga menimbulkan tanda kelebihan glukokortikoid, bukan defisiensi akut.",
+        "B": "SALAH. Cushing syndrome merupakan manifestasi kelebihan kortisol kronis (moon face, striae, hipertensi), bukan kegawatan hipotensi akibat penghentian mendadak steroid.",
+        "C": "BENAR. Penghentian mendadak kortikosteroid sistemik jangka panjang memicu insufisiensi adrenal sekunder akut (krisis adrenal) yang bermanifestasi sebagai hipotensi, takikardia, lemas, mual, muntah, dan demam.",
+        "D": "SALAH. Addison disease merupakan insufisiensi adrenal primer kronis akibat destruksi korteks adrenal (misalnya autoimun) yang ditandai hiperpigmentasi kulit, bukan akibat penghentian steroid eksogen secara akut.",
+        "E": "SALAH. Syok septik disebabkan respons sistemik terhadap infeksi berat dengan fokus infeksi yang jelas, sementara pada kasus ini pencetus utamanya adalah penghentian mendadak steroid kronis."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang laki-laki usia 38 tahun datang ke RS untuk pemeriksaan kesehatan. Pasien tidak mempunyai keluhan saat ini dan tidak mempunyai riwayat sakit apapun. Pemeriksaan fisik BB 70 kg, TB 160 cm, lingkar pinggang 100 cm, TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C. Pemeriksaan lab GDP 120 mg/dL, HbA1c 7%, asam urat 6,5 mg/dL, kolesterol total 250 mg/dL, LDL 180 mg/dL, HDL 30 mg/dL, TG 130 mg/dL. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom metabolik",
+        "B": "DM tipe 2",
+        "C": "Dislipidemia",
+        "D": "Prediabetes + obesitas",
+        "E": "Obesitas"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Sindrom metabolik). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SINDROM METABOLIK SINDROM METABOLIK Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 4 NCEP ATP III (minimal 3 komponen di bawah) Lingkar perut : ;  Laki-laki : ≥ 102 cm ;  Wanita : ≥ 88 cm Hipertensi : TD ≥ 130/85 mmHg atau dalam pengobatan antihipertensi TG ≥ 150 mg/dL HDL : ;  Laki-laki : < 40 mg/dL ;  Wanita : < 50 mg/dL GDP ≥ 100 mg/dL atau dalam pengobatan diabetes IDF Obesitas sentral : ;  Lingkar pinggang laki-laki ≥ 90 cm ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sindrom metabolik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. DM tipe 2 kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Dislipidemia kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Prediabetes + obesitas kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Obesitas kurang tepat karena Tidak tepat."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang wanita usia 76 tahun berobat ke dokter dengan keluhan nyeri pinggul sejak 3 bulan yang lalu. Nyeri dikatakan terus menerus dan memberat saat pasien berjalan. Keluarga mengatakan pasien tampak semakin membungkuk dan tinggi badannya memendek. Pada pemeriksaan tanda vital, TD: 130/80 mmHg, N: 81/menit, RR: 20x/menit, S: 36C. Hasil pemeriksaan Bone Mineral Densitrometry (BMD) menunjukkan hasil T-score -2.7 SD. Apakah diagnosis yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteopenia berat",
+        "B": "Osteopenia sedang",
+        "C": "Osteoporosis",
+        "D": "Osteomalacia",
+        "E": "Osteopenia ringan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien wanita usia lanjut dengan keluhan nyeri pinggul kronis, postur membungkuk (kifosis), penurunan tinggi badan, dan T-score BMD -2,7 SD didiagnosis sebagai osteoporosis. Berdasarkan kriteria WHO, osteoporosis ditegakkan apabila T-score <= -2,5 SD akibat penurunan massa dan kerusakan mikroarsitektur tulang yang dipicu oleh defisiensi estrogen pascamenopause serta proses penuaan. Tatalaksana utama meliputi suplementasi kalsium dan vitamin D, modifikasi gaya hidup serta pencegahan jatuh, dan pemberian terapi antiresorptif seperti bifosfonat (misalnya alendronat).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klasifikasi WHO untuk densitometri tulang hanya membagi hasil menjadi normal, osteopenia, dan osteoporosis tanpa subklasifikasi osteopenia berat.",
+        "B": "SALAH. Tidak terdapat pembagian kategori osteopenia sedang dalam klasifikasi WHO, dan T-score -2,7 SD sudah melewati ambang batas osteoporosis.",
+        "C": "BENAR. Hasil pemeriksaan Bone Mineral Densitometry (BMD) dengan T-score -2,7 SD (<= -2,5 SD) pada wanita pascamenopause disertai kifosis dan pemendekan tinggi badan memenuhi kriteria diagnosis osteoporosis.",
+        "D": "SALAH. Osteomalacia merupakan gangguan mineralisasi matriks tulang akibat defisiensi vitamin D atau fosfat yang tidak ditegakkan melalui kriteria T-score BMD <= -2,5 SD.",
+        "E": "SALAH. Osteopenia ringan bukan istilah baku WHO, dan rentang osteopenia hanya mencakup T-score antara -1,0 hingga -2,5 SD."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Endokrin & Metabolik",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun datang diantar ibunya dengan keluhan berat badan terus bertambah dalam 2 bulan terakhir. Pasien juga lebih banyak makan, lebih sering buang air kecil dan sering merasa haus. Pasien jarang berolahraga. Paman pasien konsumsi rutin obat kencing manis. Pemeriksaan fisik HR 98 x/menit, RR 20 x/menit, T 36,6˚C, IMT 29. Saat dicek GDS 250 mg/dL. Apakah kemungkinan hasil pemeriksaan penunjang pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kadar C-peptide tinggi",
+        "B": "Serum keton (+)",
+        "C": "Antibodi sel islet (-)",
+        "D": "Kadar C-peptide rendah",
+        "E": "Antibodi insulin (-)"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kadar C-peptide rendah). Ringkasan klinis: DM TIPE 1 ;  Destruksi sel → defisiensi insulin absolut ;  Immune-mediated atau Idiopatik ;  Biasa pada usia muda (<30 tahun) ;  Kebanyakan pasien kurus DM TIPE 2 ;  Predominan resistensi insulin dengan defisiensi insulin relatif ;  Biasa pada usia dewasa (>30 tahun) ;  Kebanyakan pasien obesitas Sumber : Pedoman Pelayanan Medik IDAI, 2011 Konsensus DM Tipe 1 IDAI, 2015 DIABETES MELITUS ETIOLOGI ;  Destruksi sel beta pankreas oleh karena proses autoimun atau idiopatik → defisiensi insulin absolut. ;  Prevalensi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kadar C-peptide tinggi kurang tepat karena Salah, C-peptide adalah peptide pembentuk insulin, jadi seharusnya rendah.",
+        "B": "SALAH. Serum keton (+) kurang tepat karena Kurang tepat, gejala tidak mengarah ke KAD (penkes, nafas bau keton, dsb).",
+        "C": "SALAH. Antibodi sel islet (-) kurang tepat karena Salah, seharusnya (+).",
+        "D": "BENAR. Kadar C-peptide rendah merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Antibodi insulin (-) kurang tepat karena Salah, seharusnya (+)."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "No. 55 Seorang perempuan usia 15 tahun datang dengan keluhan sering BAK pada malam hari. Pasien juga sering haus dan mudah lapar. Orang tua pasien memiliki riwayat DM. Pada pemeriksaan fisik dijumpai TD 120/80, HR 86, RR 18, T 36,5. Dokter mencurigai kemungkinan terdapat gangguan pada hormon insulin. Pada pemeriksaan lab dijumpai GDS 240, GDP 140, GD2PP 220. Parameter lainnya ditemukan C-Peptide rendah, kadar IAA (-). Apakah diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MODY",
+        "B": "GDPT",
+        "C": "LADA",
+        "D": "DM Tipe 1",
+        "E": "DM tipe 2"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien remaja berusia 15 tahun datang dengan trias klasik diabetes melitus, kadar glukosa darah memenuhi kriteria DM (GDS 240 mg/dL, GDP 140 mg/dL, GD2PP 220 mg/dL), serta riwayat diabetes pada orang tua. Adanya penurunan C-peptide disertai autoantibodi insulin (IAA) negatif menyingkirkan mekanisme autoimun maupun resistensi insulin primer dan mengarah pada defek genetik fungsi sel beta pankreas. Diagnosis yang paling sesuai adalah Maturity-Onset Diabetes of the Young (MODY), yang umumnya diterapi dengan sulfonilurea atau penyesuaian spesifik sesuai subtipe genetik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Maturity-Onset Diabetes of the Young (MODY) ditandai awitan usia muda, riwayat keluarga DM (pola autosomal dominan), kadar C-peptide rendah akibat defek sekresi insulin, dan autoantibodi (IAA) negatif.",
+        "B": "SALAH. Gula darah puasa terganggu (GDPT) merupakan kondisi prediabetes dengan kadar GDP 100-125 mg/dL, sedangkan pasien ini sudah memenuhi kriteria diabetes melitus (GDP 140 mg/dL, GDS 240 mg/dL).",
+        "C": "SALAH. Latent Autoimmune Diabetes in Adults (LADA) terjadi pada usia dewasa dan memiliki hasil autoantibodi pankreas (seperti IAA atau anti-GAD) yang positif.",
+        "D": "SALAH. Diabetes melitus tipe 1 merupakan proses autoimun destruksi sel beta pankreas sehingga umumnya menunjukkan autoantibodi pankreas seperti IAA positif.",
+        "E": "SALAH. Diabetes melitus tipe 2 berkaitan erat dengan resistensi insulin yang biasanya memperlihatkan kadar C-peptide normal atau meningkat pada fase awal."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang laki-laki berusia 29 tahun datang ke IGD dengan keluhan bengkak pada seluruh tubuh sejak 1 hari lalu. Keluhan bengkak muncul sejak 1 minggu lalu, yang semakin lama memberat. Riwayat keluhan serupa sebelumnya, tidak ada. Pemeriksaan fisik didapatkan tanda vital dalam batas normal, wajah: puffy face(+), abdomen: shifting dullness(+), ekstremitas: pitting edema(+/+). Pemeriksaan lab didapatkan albumin 1.30 g/dL dan proteinuria. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindroma Nefritik",
+        "B": "Gagal Ginjal Akut",
+        "C": "Sindroma Nefrotik Sekunder",
+        "D": "Penyakit Ginjal Kronik",
+        "E": "Sindroma Nefrotik Primer"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Sindroma Nefrotik Primer). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SINDROM NEFROTIK SINDROM NEFROTIK 3A Penyakit glomerular yang ditandai dengan : ;  Edema anasarka ;  Proteinuria masif > 3,5 g/hari ;  Hipoalbuminemia < 2,5 g/dL ;  Hiperkolesterolemia ;  Lipiduria ETIOLOGI ;  Primer/idiopatik ;  Sekunder : infeksi, autoimun (SLE, RA), keganasan, obat, toksin, penyakit sistemik (DM, amiloidosis) PEMERIKSAAN PENUNJANG ;  Urinalisis ;  Protein urin kuantitatif ;  Albumin serum ;  Profil lipid ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindroma Nefritik kurang tepat karena Edema, hematuria, hipertensi, proteinuria, Riwayat infeksi.",
+        "B": "SALAH. Gagal Ginjal Akut kurang tepat karena Kelainan fungsi &/structural ginjal dalam 48 jam (RIFLE/AKIN).",
+        "C": "SALAH. Sindroma Nefrotik Sekunder kurang tepat karena Etio: infeksi, autoimun, toksin, metabolik, keganasan.",
+        "D": "SALAH. Penyakit Ginjal Kronik kurang tepat karena Kelainan fungsi &/structural ginjal > 3 bulan.",
+        "E": "BENAR. Sindroma Nefrotik Primer merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Perempuan, 38 tahun datang ke IGD dengan keluhan nyeri seluruh perut sejak 2 jam yang lalu. Pasien mengaku selama ini sering mengalami nyeri ulu hati, namun nyeri berkurang setelah pasien makan. Pemeriksaan tanda vital TD 100/70 mmHg, nadi 110 x/I, RR 26 x /I, suhu 37,5C. Dari pemeriksaan fisik abdomen didapatkan chestboard phenomenon. Tampak gambaran cupola sign dan rigler sign dari pemeriksaan foto polos abdomen. Apa diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ketoasidosis Diabetikum",
+        "B": "Hiperosmolas hiperglikemik state",
+        "C": "Anemia defisiensi vitamin B12",
+        "D": "Anemia defisiensi besi",
+        "E": "Anemia defisiensi vitamin B9 4. Perempuan, 50 tahun, datang ke UGD dengan keluhan sesak nafas berat. Hal ini sudah dialami sejak seminggu lalu dan memberat hari ini. Dari hasil anamnesis pasien sering m erasa lelah, sesak nafas, berkeringat, serta mudah haus sejak 3 hari yang lalu. Pasien mempunyai riwayat diabetes mellitus sejak 4 tahun lalu dan tidak mengkonsumsi obat secara rutin. Pasien juga tidak menjaga pola makan dan gaya hidup. Setelah dilakukan pemeriksaan lebih lanjut, diketahui bahwa pasien mengalami komplikasi akut akibat riwayat penyakitnya. Komplikasi yang mungkin dialami oleh pasien tersebut adalah…."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada soal utama, pasien perempuan 38 tahun dengan riwayat nyeri ulu hati yang membaik setelah makan (ulkus duodenum) kini mengalami peritonitis generalisata (nyeri seluruh perut, chessboard phenomenon) serta tanda pneumoperitoneum (cupola sign dan Rigler sign) akibat perforasi ulkus peptikum, yang memerlukan laparotomi emergensi. Sementara itu, opsi A–E bergeser ke soal komplikasi akut DM pada teks opsi E. Pada skenario wanita 50 tahun dengan DM tidak rutin berobat yang datang dengan sesak napas berat dan poliuria/polidipsia akut, diagnosisnya adalah Ketoasidosis Diabetikum (opsi B).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada teks soal yang terlampir di akhir opsi E (perempuan 50 tahun dengan riwayat DM tidak terkontrol yang mengalami sesak napas berat, kelelahan, berkeringat, dan mudah haus sejak 3 hari), komplikasi akut yang paling sesuai adalah Ketoasidosis Diabetikum (KAD) yang memicu pernapasan Kussmaul akibat asidosis metabolik.",
+        "B": "SALAH. Keadaan hiperglikemik hiperosmolar (HHS) umumnya ditandai hiperglikemia sangat berat dan dehidrasi tanpa ketoasidosis bermakna sehingga tidak menimbulkan sesak napas asidosis (Kussmaul).",
+        "C": "SALAH. Anemia defisiensi vitamin B12 adalah gangguan hematologis kronik dengan gambaran makrositik dan gejala neurologis, bukan komplikasi akut diabetes melitus.",
+        "D": "SALAH. Anemia defisiensi besi menimbulkan gejala pucat dan lemas secara kronik akibat penurunan cadangan besi, bukan komplikasi akut DM.",
+        "E": "SALAH. Anemia defisiensi asam folat (vitamin B9) merupakan kelainan hematologis makrositik yang tidak termasuk komplikasi metabolik akut diabetes melitus."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang ke puskesmas dengan keluhan keluar cairan dari uretra sejak 5 hari terakhir. Cairan berwarna putih kekuningan, kental, dan tidak berbau. Pasien mengeluhkan rasa perih saat berkemih. Ia mengaku sering berganti pasangan seksual dan jarang menggunakan kondom. Pada pemeriksaan fisik tampak discharge uretra purulen. Tidak ditemukan ulkus pada genital. Pemeriksaan laboratorium menunjukkan dari pewarnaan Gram sekret uretra tidak ditemukan diplokokus intraseluler gram negatif. Apakah etiologi paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Neisseria gonorrhoeae → DGNI (+)",
+        "B": "Haemophilus ducreyi → Ulkus mollle (chancroid) nyeri",
+        "C": "Treponema pallidum → Sifilis",
+        "D": "Chlamydia trachomatis",
+        "E": "Trichomonas vaginalis → Vaginitis, discharge kuning kehijauan berbusa SKDI 4A DIAGNOSIS: Uretritis Non-GO"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Duh tubuh uretra dan disuria pascahubungan seksual berisiko dengan hasil pewarnaan Gram negatif terhadap diplokokus gram negatif intraseluler menegakkan diagnosis uretritis non-gonore. Chlamydia trachomatis merupakan penyebab paling dominan yang menginfeksi epitel kolumnar uretra. Penanganan utamanya meliputi pemberian azitromisin 1 gram oral dosis tunggal atau doksisiklin 100 mg dua kali sehari selama 7 hari, serta edukasi abstinensia dan terapi pasangan seksual.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada uretritis gonore akibat Neisseria gonorrhoeae, pewarnaan Gram sekret uretra akan menemukan diplokokus gram negatif intraseluler.",
+        "B": "SALAH. Haemophilus ducreyi menyebabkan ulkus molle dengan dasar kotor dan nyeri tekan hebat, bukan duh uretra tanpa ulkus.",
+        "C": "SALAH. Treponema pallidum menimbulkan lesi primer berupa chancre (ulkus durum) yang tidak ditemukan pada kasus ini.",
+        "D": "BENAR. Tidak ditemukannya DGNI pada uretritis menyingkirkan gonore dan mengarahkan diagnosis ke uretritis non-gonore yang paling sering disebabkan Chlamydia trachomatis.",
+        "E": "SALAH. Trichomonas vaginalis umumnya menyebabkan servisitis/vaginitis berbusa pada wanita dan jarang menjadi penyebab utama duh kental tanpa pemeriksaan sediaan basah positif."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Tn. H usia 35 tahun datang ke poliklinik dengan keluhan adanya benjolan pada leher sejak 1 bulan. Keluhan juga disertai BB yang menurun padahal nafsu makan meningkat, pasien juga sering berkeringat dan susah tidur pada malam hari. Dari pemeriksaan fisik didapatkan TD 120/80 mmHg, nadi 120 x/menit, RR 18 x/menit, suhu 37 C, tremor halus (+). Apakah pemeriksaan penunjang yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TSH, T3",
+        "B": "TSH, fT4",
+        "C": "TSH",
+        "D": "Trab",
+        "E": "USG"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gejala penurunan berat badan meskipun nafsu makan meningkat, intoleransi panas/banyak berkeringat, insomnia, takikardia, tremor halus, dan struma menunjukkan kondisi tirotoksikosis/hipertiroidisme. Untuk menapis sekaligus memastikan gangguan fungsi kelenjar tiroid, pemeriksaan laboratorium awal yang direkomendasikan adalah kadar TSH serum (yang akan tersupresi/rendah pada hipertiroidisme primer) beserta hormon bebas fT4 (yang meningkat). Setelah status hipertiroidisme terkonfirmasi, tatalaksana mencakup obat antitiroid seperti metimazol atau PTU serta penyekat beta (propranolol) untuk mengendalikan gejala adrenergik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan T3 total kurang sensitif sebagai uji tapis awal dibandingkan fT4 karena kadarnya dipengaruhi oleh variasi protein pengikat tiroid (TBG).",
+        "B": "BENAR. Pada kecurigaan klinis tirotoksikosis/hipertiroidisme (benjolan leher, BB turun dengan nafsu makan meningkat, berkeringat, takikardia, dan tremor halus), pemeriksaan penunjang lini pertama yang paling tepat adalah TSH dan fT4.",
+        "C": "SALAH. Pemeriksaan TSH tunggal saja belum cukup untuk menentukan derajat keparahan hipertiroidisme (subklinis atau nyata/overt) tanpa disertai pengukuran fT4.",
+        "D": "SALAH. Pemeriksaan TRAb dilakukan sebagai pemeriksaan lanjutan untuk mengonfirmasi etiologi penyakit Graves setelah status hipertiroidisme terbukti dari TSH dan fT4.",
+        "E": "SALAH. USG tiroid digunakan untuk mengevaluasi struktur anatomis atau nodul tiroid, bukan sebagai pemeriksaan awal untuk menegakkan diagnosis gangguan fungsi tiroid."
+      },
+      "nomor": 60
+    }
+  ]
+}

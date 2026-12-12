@@ -11,29 +11,6 @@
     {
       "nomor": 1,
       "bidang": "Public Health",
-      "pertanyaan": "Seorang perempuan berusia 20 tahun diantar oleh ambulance ke IGD RS setelah mengalami kecelakaan 30 menit yang lalu. Pasien mengaku mengantuk setelah lembur dari kantor dan tidak sadar menabrak pembatas jalan. Pasien harus melakukan operasi untuk patah tulang yang dialaminya. Pasien memiliki BPJS Kesehatan dan ketenagakerjaan. Siapakah yang bertanggungjawab pembiayaan perawatan dalam kasus di atas?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Out  of  pocket",
-        "B": "Jasa  Raharja",
-        "C": "BPJS  Kesehatan",
-        "D": "Jasa  Raharja  dan  BPJS  Kesehatan BPJS  Ketenagakerjaan",
-        "E": ""
-      },
-      "kunci_jawaban": "E",
-      "pembahasan_umum": "KLL yang termasuk dalam tanggungan Jasa Raharja\n• Tertabrak kendaraan umum atau pribadi\n• Tabrakan dua/lebih kendaraan bermotor, kecuali penumpang atau\npengemudi kendaraan yang menyebabkan kecelakaan\n• Korban tabrak lari\n• Korban angkutan umum darat, laut, atau udara termasuk pada scenario\nkecelakaan tunggal\n4A\n\nKLL yang tidak termasuk dalam tanggungan Jasa Raharja\n• Kendaraan yang menyebabkan kecelakaan\n• Kendaraan maupun pejalan kaki yang menerobos palang pintu rel KA yang\nsedang difungsikan\n• Kecelakaan yang disebabkan perlombaan kecepatan dan bencana alam\n(gempa bumi, letusan gunung berapi)\n• Kecelakaan tunggal\n• Kecelakaan karena bunuh diri, percobaan bunuh diri, mabuk atau tidak\nsadar\n4A\n\nBesar Santunan\n• Santunan meninggal dunia → Rp 50 juta\n• Santunan cacat tetap (maksimal) → Rp 50 juta\n• Santunan perawatan (maksimal) → Rp 20 juta\nKecelakaan Tunggal yang ditanggung BPJS Kesehatan\n• Kecelakaan tunggal yang tidak dijamin oleh jasa raharja\ndan BPJS ketenagakerjaan → merupakan tanggung jawab BPJS kesehatan\n• Korban kecelakaan harus memilih RS yang bekerja sama dengan BPJS\n4A\n• Dipastikan adanya laporan ke pihak kepolisian setempat;\ndan surat keterangan dari jasa raharja yang menyatakan kecelakaan\ntidak ditanggung jasa raharja\n\n\nJasa Raharja\n11\nBPJS KETENAGAKERJAAN\nKecelakan yang terjadi pada pergi\ndan pulang dari tempat kerja\nKecelakaan yang terjadi akibat\npekerjaanya\nKecelakaan tunggal\nJASA RAHARJA\nKecelakaan dalam angkutan umum\natau akibat angkutan umum\nKecelakaan...",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. tidak  tepat,  pasien  anggota  BPJS  yang  aktif",
-        "B": "SALAH. kecelakaan  tunggal  tidak  ditanggung  oleh  jasa  raharja",
-        "C": "SALAH. tidak  tepat,  karena  pasien  masih  dalam  perjalanan pulang",
-        "D": "SALAH. tidak  menanggung  kecelakaan tunggal",
-        "E": "BENAR.  merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 2,
-      "bidang": "Public Health",
       "pertanyaan": "Seorang dokter puskesmas melakukan analisis angka sakit Demam Berdarah Dengue (DBD) di wilayah kerjanya. Didapatkan angka sakit DBD pada tahun 2024 sebanyak 15 kasus, pada tahun 2023 sebanyak 20 kasus, pada tahun 2022 sebanyak 10 kasus, dan tahun 2021 sebanyak 9 kasus. Apakah pola penyebaran penyakit pada kasus di atas?",
       "gambar_soal": null,
       "opsi": {
@@ -55,7 +32,7 @@
       }
     },
     {
-      "nomor": 3,
+      "nomor": 2,
       "bidang": "Public Health",
       "pertanyaan": "Seorang laki-laki berusia 45 tahun datang ke poli bedah RS dengan keluhan pergelangan tangan yang masih kaku setelah operasi patah tulang 8 bulan yang lalu. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik dan penunjang didapatkan proses penyembuhan tulang dengan baik. Dokter memutuskan merujuk pasien untuk melakukan terapi fisioterapi. Apakah level of prevention yang diterapkan oleh dokter pada kasus di atas?",
       "gambar_soal": null,
@@ -78,7 +55,7 @@
       }
     },
     {
-      "nomor": 4,
+      "nomor": 3,
       "bidang": "Public Health",
       "pertanyaan": "Seorang wanita berusia 30 tahun datang ke dokter umum ingin melakukan konsultasi berkaitan dengan kehamilan. Pasien khawatir jika anak pasien akan menderita penyakit keturunan, karena beberapa dari keluarganya mempunyai penyakit turunan yang dapat menyebabkan kematian. Dokter melakukan family asessment tool. Apa metode family assessment tool yang dapat digunakan oleh dokter?",
       "gambar_soal": null,
@@ -101,7 +78,7 @@
       }
     },
     {
-      "nomor": 5,
+      "nomor": 4,
       "bidang": "Public Health",
       "pertanyaan": "Seorang dokter keluarga akan melakukan visitasi ke salah satu rumah pasien. Pasien merupakan penderita stroke sejak 1 tahun yang lalu. Dokter melakukan visitasi bersama dengan perawat, apoteker, dan ahli gizi. Hal tersebut dilakukan dokter supaya pasien mendapatkan tatalaksana dan pelayanan terbaik. Apakah prinsip yang diterapkan oleh dokter pada kasus di atas?",
       "gambar_soal": null,
@@ -124,99 +101,7 @@
       }
     },
     {
-      "nomor": 6,
-      "bidang": "Public Health",
-      "pertanyaan": "Seorang laki-laki berusia 65 tahun datang ke poli bedah RS dengan keluhan luka pada kaki kanan yang tidak kunjung sembuh sejak 4 bulan yang lalu. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan adanya ulkus diabetikum disertai dengan nekrosis jaringan yang meluas. Dokter memutuskan pasien perlu melakukan amputasi kaki untuk mencegah komplikasi lanjutan. Apakah level of prevention yang diterapkan oleh dokter pada kasus di atas?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Health  promotion",
-        "B": "Rehabilitation",
-        "C": "Disability  limitation",
-        "D": "Spesific  protection Promp  treatment",
-        "E": ""
-      },
-      "kunci_jawaban": "C",
-      "pembahasan_umum": "PRIMORDIAL\nPREVENTION\n• Pencegahan terhadap BERKEMBANGNYA FAKTOR RISIKO dalam masyarakat\n• Mengajak masyarakat untuk menjauhi kebiasaan-kebiasaan buruk dan mengadopsi\nkebiasaan-kebiasaan yang lebih bermanfaat bagi kesehatan\n• INTERVENSI : EDUKASI KESEHATAN, IMPLEMENTASI PERATURAN OLEH PEMERINTAH\nPRIMARY\nPREVENTION\n• Pencegahan SEBELUM timbul penyakit namun terdapat faktor risiko\n• Mengurangi insiden dan prevalens\n• INTERVENSI : PROMOSI KESEHATAN & SPECIFIC PROTECTION\nSECONDARY\nPREVENTION\n• Penyakit SUDAH TERJADI\n• NAMUN Pasien belum tahu adanya penyakit\n• INTERVENSI : EARLY DIAGNOSIS & PROMPT TREATMENT\nTERTIARY\nPREVENTION\n• Penyakit (+) dengan gejala\n• Tujuan :\n• menurunkan progresivitas penyakit serta komplikasi\n• meningkatkan kualitas hidup\n• INTERVENSI : DISABILITY LIMITATION & REHABILITATION\n41\n4A\n\n42\nHealth promotion • Dilakukan pada orang sehat• Contoh: penyuluhan\nSpecific protection\n• Dilakukan pada orang sehat\n• Mencegah terjadinya kesakitan\n• Contoh: vaksinasi, PHBS\nEarly diagnosis and\nprompt treatment\n• Dilakukan pada orang sakit\n• Tujuan kuratif\n• Contoh: pengobatan tepat\nDisability limitation • Dilakukan pada orang sakit• Membatasi kecacatan\nRehabilitation\n• Dilakukan pada orang sakit dengan\nkecacatan\n• Contoh: latihan berjalan pada pasien\nstroke\n4A",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. penyuluhan",
-        "B": "SALAH. pasien dengan kecacatan",
-        "D": "SALAH. vaksinasi/PHBS",
-        "E": "SALAH. tatalaksana yang sesuai 43",
-        "C": "BENAR. Disability  limitation merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 7,
-      "bidang": "Public Health",
-      "pertanyaan": "Seorang laki laki berusia 17 tahun datang ke puskesmas dengan keluhan demam sejak 4 hari yang lalu. Keluhan disertai dengan nyeri kepala, nyeri perut, dan muncul bercak-bercak merah di tangan dan kaki. Dokter melakukan pemeriksaan NS-1 dengue positif, tetapi dokter tidak dapat melakukan pemeriksaan darah lengkap di Puskesmas dan pasien dirujuk ke RS tipe D untuk melakukan pemeriksaan darah lengkap serial dan perawatan. Apakah jenis rujukan pada kasus tersebut?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Rujukan  interval",
-        "B": "Rujukan  split",
-        "C": "Rujukan  vertikal",
-        "D": "Rujukan  cross Rujukan  horizontal",
-        "E": ""
-      },
-      "kunci_jawaban": "C",
-      "pembahasan_umum": "Berdasarkan\nTingkatan\nHorizontal: ke rumah sakit setipe\nVertikal: ke rumah sakit beda tipe\nBerdasarkan\nTarget\nRujukan Medis / Individu\nRujukan Kasus\nRujukan Bahan (spesimen)\nRujukan Ilmu Pengetahuan\nRujukan Untuk kesehatan Masyarakat\nRujukan Sarana\nRujukan Tenaga\nRujukan operasional\n47\n4A\n\n48\n• Wewenang ke SATU dokter konsultan rujukan untuk jangka waktu tertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nInterval\n• Wewenang ke BEBERAPA dokter konsultan rujukan untuk jangka waktu\ntertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nSplit\n• Wewenang dan tanggung jawab diserahkan ke dokter lain KHUSUS untuk\nsatu masalah tertentu\n• Contoh : Dokter gigi merujuk ke penyakit dalam namun tetap melakukan\nperawatan gigi\nCollateral\n• Wewenang Penanganan penderita sepenuhnya kepada dokter lain\n• ALIH RAWAT\nCross\n4A",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. rujuk ke satu dokter tertentu dengan jangka waktu tertentu",
-        "B": "SALAH. rujukan multispesialistik",
-        "D": "SALAH. alih rawat",
-        "E": "SALAH. rujukan pada puskesmas atau RS setipe 49",
-        "C": "BENAR. Rujukan  vertikal merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 9,
-      "bidang": "Public Health",
-      "pertanyaan": "Seorang anak perempuan berusia 5 tahun datang ke Puskesmas dengan keluhan bersin-bersin setiap malam sejak 3 hari yang lalu. Keluhan kambuh setiap pasien mau tidur hingga pagi hari. Pasien tidur dengan kipas angin yang tidak pernah dibersihkan dan sprei diganti 1 bulan sekali. Lalu dokter memberikan edukasi dan obat untuk pasien serta anggota keluarga dirumah. Pasien mengatakan memiliki BPJS Kesehatan, tetapi setelah di cek statusnya tidak aktif. Pasien akhirnya membayar jasa dan obat yang diberikan. Bagaimana proses pembayaran pasien tersebut?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "INA-CBG",
-        "B": "Out  of  pocket",
-        "C": "Kapitasi Non-kapitasi",
-        "D": "Reimbursment",
-        "E": ""
-      },
-      "kunci_jawaban": "D",
-      "pembahasan_umum": "Out of pocket\n• Pembayaran langsung untuk pelayanan kesehatan. Ini adalah sistem yang digunakan\nuntuk masyarakat umum atau swasta yang tidak menggunakan BPJS. Sehingga setelah\npelayanan masyarakat langsung membayar tarif kepada fasilitas kesehatan tersebut.\nSetiap individu akan menanggung sendiri jika mereka jatuh sakit.\nKapitasi\n• Bentuk sistem pembiayaan perbulan dari BPJS kepada fasilitas kesehatan tingkat\npertama berdasarkan jumlah peserta yang terdaftar tanpa memperhitungkan jenis\ndan jumlah pelayanan kesehatan yang diberikan.\n60\n4A\n\nINA CBGs\n• Bentuk sistem pembayaran ‘prospektif’ dimana total tarif pelayanan kesehatan telah\nditetapkan sebelum pelayanan kesehatan diberikan.\nRisk pooling\n• Bentuk pengumpulan biaya pengobatan (premi asuransi) oleh seluruh peserta asuransi\nkepada badan yang mengelola (BPJS) dan nanti disalurkan oleh BPJS kepada fasilitas\nkesehatan yang berhak menerima.\nReimbursement\n• Sistem penggantian biaya kesehatan oleh pihak perusahaan berdasarkan layanan\nkesehatan yang dikeluarkan terhadap pasien.\n61\n4A\n\n66\nSasaran Strategi Hasil\nPrimer\nSasaran yang diharapkan berperilaku\nsesuai manfaat yang diharapkan\n(Warga, Masyarakat)\nPemberdayaan\n(empowerment)\nGerakan masyarakat\nmandiri\nSekunder\nIndividu yang dianggap berpengaruh\ndan disegani sasaran primer\n(Tokoh Masyarakat, Kader, PKK)\nBina suasana (social\nsupport) Kemitraan dan Opini\nTersier Pembuat kebijakan dan donatur (Kepala daerah, Pemerintah) Advokasi Kebijakan berwawasankesehatan\nSasaran\n4A\n\nMEDIA...",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. pengambilan  sampel  secara  acak  tanpa memperhatikan  strata  pada  populasi  tersebut",
-        "C": "SALAH. pengambilan  sampel  berdasarkan  pembagian populasi  menjadi  cluster  kemudian  dilakukan  systematic/random  sampling hanya  pada  cluster  terpilih",
-        "D": "BENAR. Reimbursment merupakan jawaban yang paling tepat.",
-        "E": "SALAH. memilih  sampel  yang  paling  mudah",
-        "B": "SALAH. pengambilan  sampel  berdasarkan  interval yang  telah  ditentukan"
-      }
-    },
-    {
-      "nomor": 21,
-      "bidang": "Forensik HKEK",
-      "pertanyaan": "Seorang mayat laki-laki ditemukan tergeletak di kebun milik warga dalam keadaan tidak memakai busana. Pasien tampak terlentang. Pada pemeriksaan didapatkan kulit tubuh pucat namun terdapat lebam-lebam pada daerah punggung yang masih hilang dengan penekanan, kaku mayat belum lengkap, dan tanpa disertai tanda pembusukan. Berdasarkan keterangan di atas, manakah tanda kematian tidak pasti pada pasien?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Livor  mortis",
-        "B": "Rigor  mortis",
-        "C": "Algor  mortis Kulit  pucat",
-        "D": "Dekomposisi",
-        "E": ""
-      },
-      "kunci_jawaban": "E",
-      "pembahasan_umum": "140\nTidak pasti Pasti\n• Pernapasan berhenti, dinilai selama 10 menit\n• Terhentinya sirkulasi, dinilai selama 15 menit\n• Kulit pucat\n• Tonus otot menghilang dan terjadi relaksasi\nprimer\n• Pembuluh darah retina mengalami segmentasi\nke arah tepi retina\n• Pengeringan kornea menimbulkan kekeruhan\n• Lebam mayat (Livor mortis)\n• Kaku mayat (Rigor mortis)\n• Penurunan suhu tubuh (Algor mortis)\n• Pembusukan (Dekomposisi/putrefaction)\n• Adiposera\n• Mummifikasi\n4A\nTanda Kematian",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. tanda kematian pasti (lebam mayat)",
-        "B": "SALAH. tanda kematian pasti (kaku mayat)",
-        "C": "SALAH. tanda kematian pasti (penurunan suhu tubuh)",
-        "D": "SALAH. tanda kematian pasti (pembusukan)",
-        "E": "BENAR.  merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 22,
+      "nomor": 5,
       "bidang": "Forensik HKEK",
       "pertanyaan": "Seorang perempuan datang ke IGD RS mengaku sebagai korban KDRT suami. Kemudian pasien dilakukan pemeriksaan dan didapatkan memar di bagian 1/3 atas lengan kanan ukuran 4 cm x 5 cm, memar berwarna keunguan. Pasien meminta surat visum kepada dokter yang sedang berjaga. Apa yang tepat dilakukan dokter pada kasus di atas?",
       "gambar_soal": null,
@@ -239,7 +124,7 @@
       }
     },
     {
-      "nomor": 23,
+      "nomor": 6,
       "bidang": "Forensik HKEK",
       "pertanyaan": "Seorang jenazah laki-laki ditemukan dipinggir jalan tol dengan luka terbuka di bagian dada kiri dengan bersimbah darah. Identitas pasien tidak diketahui. Polisi kemudian melakukan olah TKP dan membawa jenazah ke instalansi Forensik. Hasil pemeriksaan dokter didapatkan luka di bagian dada kiri dengan tepi luka rata, panjang luka 3 cm dan dalam luka 6 cm. Tidak terdapat senjata pada bagian tubuh korban maupun daerah sekitar korban. Apakah jenis kekerasan yang terjadi pada korban tersebut?",
       "gambar_soal": null,
@@ -262,7 +147,7 @@
       }
     },
     {
-      "nomor": 25,
+      "nomor": 7,
       "bidang": "Forensik HKEK",
       "pertanyaan": "Seorang perempuan datang ke puskesmas dengan keluhan nyeri pada kemaluan. Pasien mengaku telah mengalami pemerkosaan oleh kekasihnya. Pada pemeriksaan fisik dijumpai dinding vagina merah, berdarah, erosi, himen robek arah jam 8 dan tampak semen (+) di fornix posterior. Apakah bukti pasti adanya persetubuhan pada pasien di atas?",
       "gambar_soal": null,
@@ -285,7 +170,7 @@
       }
     },
     {
-      "nomor": 26,
+      "nomor": 8,
       "bidang": "Forensik HKEK",
       "pertanyaan": "Seorang jenazah perempuan ditemukan mengapung di danau oleh warga sekitar. Dokter kemudian melakukan autopsi dan didapatkan aspirasi cairan pada paru disertai ditemukannya lumpur. Paru korban berwarna pink pucat dengan kadar ion Cl- lebih banyak di jantung kanan dibandingkan jantung kiri. Berdasarkan kasus di atas, mekanisme kematian apa yang terjadi pada korban?",
       "gambar_soal": null,
@@ -305,98 +190,6 @@
         "D": "SALAH. mekanisme kematian, namun kurang tepat",
         "E": "SALAH. tidak tepat",
         "C": "BENAR. Fibrilasi  ventrikel merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 27,
-      "bidang": "Forensik HKEK",
-      "pertanyaan": "Pasien laki-laki usia 37 tahun datang ke IGD RS dibawa oleh koleganya karena penurunan kesadaran. Menurut keterangan, sebelumnya pasien mengalami nyeri dada yang berat sejak 30 menit yang lalu. Dokter kemudian melalukan primary survey dan pemasangan monitor. Pada monitor menunjukkan STEMI. Dokter merencanakan untuk Tindakan PCI segera. Siapakah yang berhak memberikan persetujuan tindakan PCI pada kasus di atas?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Kolega  pasien",
-        "B": "Pasien",
-        "C": "Dokter  jaga Kasus  emergency  sehingga  tidak  perlu  informed  consent",
-        "D": "Perawat  jaga",
-        "E": ""
-      },
-      "kunci_jawaban": "E",
-      "pembahasan_umum": "Inform Consent\nInform Consent\nHak consent\nJika (-) kompeten\nJenis consent\nEmergency\n• (+) Pengganti consent\n• (-) Pengganti consent –\nlangsung tindakan\n• Suami/istri\n• Orang tua\n• Anak kandung\n• Adik/kakak kandung\n• Saudara orang tua\n• Usia >18 tahun\n• Usia <18 tahun + sudah\nmenikah\n• Kompeten\nExpressed\nImplied\nMandatory\nProxy\nConsent diberikan oleh\npengganti consent\nMutlak butuh\npersetujuan\nTidak butuh persetujuan,\npasien dianggap\nlangsung setuju\nLisan/tertulis\nPresumed\nGerak tubuh\n\n• Persetujuan tindakan kedokteran yang diberikan oleh pasien atau keluarga\nterdekatnya setelah mendapatkan penjelasan secara lengkap mengenai\ntindakan kedokteran yang akan dilakukan terhadap pasien tersebut.\n• Tujuan: memberikan perlindungan kepada pasien dan dokter\nDefinisi\n\nYang Berhak Memberikan Informed Consent\n•\n•\n184\nPasien yang telah dewasa (>21 tahun atau sudah menikah, menurut KUHP) dan dalam\nkeadaan sadar\nBila tidak memenuhi syarat diatas, dapat diwakilkan oleh keluarga/wali dengan urutan\nsebagai berikut:\n❖ Suami/istri\n❖ Orang tua (pada pasien anak)\n❖ Anak kandung (bila anak kandung sudah dewasa)\n❖ Saudara kandung",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. tidak berhak",
-        "B": "SALAH. penurunan kesadaran",
-        "C": "SALAH. tidak berhak",
-        "D": "SALAH. tidak berhak",
-        "E": "BENAR.  merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 28,
-      "bidang": "Forensik HKEK",
-      "pertanyaan": "Seorang pasien perempuan berusia 55 tahun datang ke polikinik dengan keluhan nyeri ulu hati dan nyeri pada bahu sejak 2 hari yang lalu. Dokter kemudian memberikan resep parasetamol untuk antinyeri ringan pada bahu dan obat ranitidine untuk nyeri ulu hatinya. Dokter menjelaskan cara pemakaian obat kepada pasien. Apakah asas kaidah dasar moral yang dilakukan oleh dokter?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Beneficience",
-        "B": "Nonmalaficience",
-        "C": "Autonomy",
-        "D": "Justice Privacy",
-        "E": ""
-      },
-      "kunci_jawaban": "A",
-      "pembahasan_umum": "Kaidah Dasar Moral\nKaidah Dasar Moral\nBeneficience\nAutonomy\nNonmaleficience\nJustice\n• Adil• Mengikuti kemauan pasien\n• Memberi hak pasien\n• Do no harm\n• Emergency\n• Jika tidak dilakukan, akan\ncelaka\n• Memberikan keuntungan\n• Non emergency\n• Jika tidak dilakukan, tidak\ncelaka\nVeracity\nPrivacy\nConfidentiality\nFidelity\nLoyalitas dan\nmenjaga janjiMenjaga kerahasiaanMenghormatiprivacyBerbicara benar,\njujur, terbuka\n\n190\n“PASIEN MEMILIKI\nHAK MEMILIH”\n“FIRST, DO NO\nHARM”\n“DOKTER\nMELAKUKAN\nYANG TERBAIK\nUNTUK PASIEN”\n“FAIRNESS &\nEQUALITY”\n\nKAIDAH DASAR BIOETIK DESKRIPSI\nBeneficence • Setting: saat kondisi pasien wajar → dokter melakukan\npelayanan yang terbaik untuk pasien\n• Dokter sudah menilai keuntungan/benefit untuk pasien\n>>>>> risiko\nNonmaleficence • Konteks gawat darurat → safe life\n• Tidak merugikan dari sudut pandang pasien\n• Prinsip “Do no harm”\nAutonomy • Konteks pasien berpendidikan, dewasa, pencari nafkah\n• Menjaga rahasia pasien (privacy)\n• Menghargai hak menentukan nasib sendiri\n• Melaksanakan informed consent\nJustice • Konteks membahas hak orang lain selain pasien, ada unsur\nhak sosial (masyarakat atau komunitas)\n• Semua pasien memiliki hak yang sama tanpa\nmemperhatikan status sosial\n191\n\n\nKriteria\n1 Mengutamakan altruism (menolong tanpa pamrih, rela berkorban untuk kepentingan orang lain)\n2 Menjamin nilai pokok harkat dan martabat manusia\n3 Memandang pasien/keluarga sebagai sesuatu yang tak hanya menguntungkan dokter\n4 Mengusahakan agar kebaikan lebih banyak...",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "B": "SALAH. dokter menganut asas beneficience, golden rule principle",
-        "C": "SALAH. dokter menganut asas beneficience, golden rule principle",
-        "D": "SALAH. dokter menganut asas beneficience, golden rule principle",
-        "E": "SALAH. dokter menganut asas beneficience, golden rule principle ",
-        "A": "BENAR. Beneficience merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 29,
-      "bidang": "Forensik HKEK",
-      "pertanyaan": "Seorang pasien berusia 60 tahun datang ke poliklinik untuk konsul terkait penyakit kanker payudara yang telah diderita selama 10 tahun terakhir. Dokter sebelumnya sempat merencanakan operasi pengangkatan payudara, namun setelah dievaluasi lebih lanjut, kanker pasien telah menyebar sampai ke paru dan tulang belakang sehingga tidak memungkinkan dilakukan operasi. Oleh karena itu, dokter merencanakan terapi paliatif kepada pasien. Apakah prinsip etika biomedis yang dianut dokter dalam menghadapi dilema etik pada pasien tersebut?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Patient  Preferences",
-        "B": "Medical  indications",
-        "C": "Quality  of  life Autonomy",
-        "D": "Contextual  Features",
-        "E": ""
-      },
-      "kunci_jawaban": "B",
-      "pembahasan_umum": "Pendekatan dilakukan dengan memaparkan fakta terkait kondisi medis pasien, rencana tindakan,\ndan prognosisnya. Beberapa pertanyaan yang dapat membantu:\n1. Apa diagnosis pasien ini? Apakah sifatnya akut, kronis, atau gawat darurat?\n2. Apa saja pilihan tata laksana pada kasus ini? Apa hasil yang ingin diraih?\n3. Berapa besar tingkat kesuksesan terapi? Apa yang akan dilakukan bila terapi gagal?\n197\nMedical Indications (Beneficence dan Non-Maleficence)\nPatient Preferences (Respect for Autonomy)\nPendekatan dilakukan langsung kepada pasien untuk mengetahui pendapat dan keinginannya\nterhadap penyakit dan rencana perawatannya. Beberapa pertanyaan yang dapat membantu:\n1. Apakah pasien dalam kondisi kompeten untuk mengambil keputusan? Jika tidak, siapa yang\ndapat mewakilinya?\n2. Apakah ketika mengambil keputusan pasien sudah memahami risiko maupun manfaatnya?\n3. Jika pasien tidak kooperatif, apa yang menjadi alasan pasien?\n\nPendekatan dilakukan dengan memperkirakan kualitas hidup pasien berdasarkan tindakan yang\ndiambil. Beberapa pertanyaan yang dapat membantu:\n1. Bagaimana kemungkinan kehidupan pasien kembali normal, dengan atau tanpa tindakan?\n2. Bagaimana sekiranya respon pasien secara fisik, mental, dan sosial pasca tindakan (terlepas dari\nberhasil atau gagalnya)?\n3. Apakah pasien layak untuk diberikan perawatan paliatif?\n198\nQuality of Life (Beneficence, Non-Maleficence, Autonomy)\nContextual Features (Loyalty dan Fairness)\nPendekatan dilakukan terhadap lingkungan eksternal...",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. fokus pada nilai-nilai, pilihan, dan hak otonomi pasien",
-        "C": "SALAH. fokus pada bagaimana tindakan medis akan memengaruhi kenyamanan dan fungsi hidup pasien secara subjektif ke depannya",
-        "D": "SALAH. fokus pada faktor luar di luar klinis pasien, seperti masalah finansial, hukum, keluarga, atau kebijakan rumah sakit",
-        "E": "SALAH. fokus  pada  nilai-nilai,  pilihan,  dan  hak  otonomi  pasien ",
-        "B": "BENAR. Medical  indications merupakan jawaban yang paling tepat."
-      }
-    },
-    {
-      "nomor": 30,
-      "bidang": "Forensik HKEK",
-      "pertanyaan": "Seorang laki-laki usia 30 tahun datang ke klinik mengeluhkan batuk berdahak sejak 7 hari yang lalu, dahak berwarna kehijauan dan kental, disertai demam sejak 5 hari yang lalu. Dokter berencana memberikan teapi antibiotik oral. Pada lembar RM tertulis pasien mempunyai alergi penisilin. Dokter kemudian meresepkan pasien amoksisilin. Namun, saat akan menyerahkan obat, apoteker menyadari hal tersebut dan mengonfirmasi ke dokter sehingga obat diganti. Termasuk apakah kejadian pada kasus diatas?",
-      "gambar_soal": null,
-      "opsi": {
-        "A": "Kejadian  Tidak  Diharapkan",
-        "B": "Sentinel",
-        "C": "Kejadian  Potensial  Cedera",
-        "D": "a Kejadian  Tidak  Cedera",
-        "E": ""
-      },
-      "kunci_jawaban": "D",
-      "pembahasan_umum": "Insiden Keselamatan Pasien (Permenkes, 2017)\nBelum Kena\nPasien\nKejadian Potensial Cedera\n(KPC)\nKejadian Nyaris Cedera\n(KNC)\nSudah Kena\nPasien\nKejadian Tidak Cedera\n(KTC)\nKejadian Tidak Diharapkan\n(KTD)\nSentinel\nAlat yang tidak sesuai standar/sudah lama tidak\ndikalibrasi\nClue: HAMPIR (Contoh: Perawat akan menginjeksikan\ncefepime, ternyata yang diambil ceftazidime, lalu\nsadar kalau salah sebelum menginjeksikan)\n“Sudah melakukan, tidak ada damage”\n(Contoh: Salah memasukkan obat, tetapi tidak ada\nkeluhan/damage)\nTerdapat damage, namun reversible\nDamage, irreversible (contoh: Kematian, kecacatan)\nNear\nMiss\n\nPowered by TCPDF (www.tcpdf.org)\nTerima Kasih\n#OneShotBersamaMedsense+\nPowered by TCPDF (www.tcpdf.org)",
-      "gambar_pembahasan": null,
-      "alasan_opsi": {
-        "A": "SALAH. sudah kena pasien, terdapat damage, namun reversible",
-        "B": "SALAH. sudah kena pasien, terdapat damage, irreversible",
-        "C": "SALAH. belum kena pasien, tidak sesuai standar",
-        "E": "SALAH. sudah kena pasien, namun tidak ada damage",
-        "D": "BENAR. a Kejadian  Tidak  Cedera merupakan jawaban yang paling tepat."
       }
     }
   ]

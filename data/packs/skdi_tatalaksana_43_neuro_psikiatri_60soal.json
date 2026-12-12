@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-43-neuro-psikiatri",
+    "judul": "SKDI Tatalaksana Paket 43: Neurologi & Psikiatri (Seri 5 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 5 fokus Tatalaksana berbasis SKDI (Neurologi & Psikiatri) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn. F usia 25 tahun diantar ke IGD dengan keluhan penurunan kesadaran sejak 1 jam yang lalu. Penurunan kesadaran diawali dengan kejang. Menurut keluarga, kejang terjadi pada seluruh tubuh dengan mata melirik ke atas. Pasien merespon terhadap nyeri dan telah dipasang IV line. GCS 2-3-3, pemeriksaan tanda vital didapatkan TD 90/60 mmHg, HR 110x/menit, RR 20x/menit, suhu afebris. Pemeriksaan neurologis tidak tampak adanya kesan lateralisasi. Apabila terjadi kejang ulangan, apa tatalaksana yang tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam IV 10-20 mg",
+        "B": "Phenobarbital IV 15-20 mg/kgBB",
+        "C": "Diazepam rectal 5 mg",
+        "D": "Diazepam rectal 10 mg",
+        "E": "Phenytoin IV 15-18 mg/kgBB"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien dewasa mengalami kejang umum berulang dengan penurunan kesadaran (GCS 8) dan sudah terpasang akses intravena, sehingga penatalaksanaan darurat mengacu pada algoritma penghentian kejang akut/status epileptikus. Benzodiazepin intravena seperti diazepam IV 10-20 mg bekerja cepat meningkatkan inhibisi GABA-ergik di sistem saraf pusat untuk menghentikan aktivitas kejang secara segera. Setelah kejang berhenti atau bila masih berlanjut, pasien memerlukan pemberian obat antiepilepsi lini kedua seperti fenitoin IV sambil mencari dan mengatasi etiologi kejang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Karena akses intravena sudah terpasang pada pasien dewasa, diazepam IV 10-20 mg merupakan lini pertama yang bekerja cepat untuk menghentikan kejang akut berulang.",
+        "B": "SALAH. Fenobarbital IV merupakan terapi lini ketiga pada status epileptikus bila benzodiazepin dan fenitoin gagal menghentikan kejang.",
+        "C": "SALAH. Diazepam rektal dosis 5 mg diperuntukkan bagi pasien anak dengan berat badan di bawah 10-12 kg yang belum memiliki akses vena.",
+        "D": "SALAH. Diazepam rektal dosis 10 mg hanya dipilih apabila akses intravena belum tersedia pada pasien dewasa atau anak di atas 12 kg.",
+        "E": "SALAH. Fenitoin IV merupakan terapi lini kedua atau rumatan untuk mencegah kejang berulang setelah pemberian awal benzodiazepin."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 60 tahun datang ke klinik dengan keluhan kelemahan anggota gerak atas dan bawah sejak 1 minggu. Pasien sempat mengalami demam batuk pilek 2 minggu sebelumnya. Awalnya kelemahan pada bagian tungkai bawah dan menyebar ke bagian lengan. Pemeriksaan tanda vital didapatkan tekanan darah 120/70 mmHg, HR 80x/menit, RR 12x/menit, dan Suhu 38 C. Pada pemeriksaan neurolgis didapatkan kekuatan motorik atas 4/4 dan bawah 2/2, hipotonus, hiporefleks. Pada pemeriksaan CSF didapatkan protein tinggi tanpa leukositosis. Tata laksana yang paling tepat pada kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik",
+        "B": "Kortikosteroid",
+        "C": "Cholinesterase inhibitor",
+        "D": "Plasmafaresis",
+        "E": "Intravena immunoglobulin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Intravena immunoglobulin). Ringkasan klinis: K L A S I F I K A S I GUILLAIN BARRE SYNDROME 3A Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologi Penyakit dimana sistem kekebalan tubuh seseorang menyerang sistem saraf tepi dan menyebabkan kelemahan otot, apabila parah dapat mengakibatkan kelumpuhan, bahkan otot-otot pernapasan. K L A S I F I K A S I PATOFISIOLOGI Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik kurang tepat karena Sudah cukup jelas.",
+        "B": "SALAH. Kortikosteroid kurang tepat karena Sudah cukup jelas.",
+        "C": "SALAH. Cholinesterase inhibitor kurang tepat karena Plasmafaresis Sudah cukup jelas.",
+        "D": "SALAH. Plasmafaresis kurang tepat karena Antikoagulan Sudah cukup jelas.",
+        "E": "BENAR. Intravena immunoglobulin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria berusia 66 tahun dibawa ke IGD rumah sakit dengan keluhan lemah anggota gerak sisi kanan sejak 2 jam yang lalu. Keluhan terjadi saat bangun tidur. Pasien memiliki riwayat hipertensi dan diabetes sejak 15 tahun yang lalu. Pada pemeriksaan tanda vital didapatkan GCS E4V5M6, TD 180/110 mmHg, Nadi 98 x/menit, RR 20 x/menit. Pemeriksaan neurologis didapatkan afasia sensorik, kekuatan motorik ekstremitas atas 1/5, ekstremitas bawah 2/5. Kelumpuhan CN. VII berupa bibir miring ke kanan, lipatan nasolabial menghilang, pasien masih dapat mengangkat dahi. Apakah tatalaksana paling tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi",
+        "B": "Prednison",
+        "C": "Antiplatelet",
+        "D": "Alteplase",
+        "E": "Nikardipin WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami stroke iskemik akut (hemiparesis dekstra, paresis N. VII dekstra sentral, dan afasia sensorik tanpa tanda peningkatan tekanan intrakranial) dengan onset 2 jam. Karena pasien masih berada dalam jendela terapeutik (<4,5 jam) dan tekanan darah 180/110 mmHg berada dalam batas syarat trombolisis (<185/110 mmHg), tatalaksana reperfusi definitif yang tepat adalah trombolisis intravena dengan alteplase setelah CT scan kepala menyingkirkan perdarahan intrakranial.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi saja akan melewatkan jendela terapi reperfusi pada stroke iskemik akut dengan onset masih 2 jam.",
+        "B": "SALAH. Prednison tidak memiliki indikasi pada tatalaksana stroke iskemik akut dan justru dapat memperburuk kontrol glukosa darah pada pasien diabetes.",
+        "C": "SALAH. Antiplatelet diberikan bila pasien tidak memenuhi syarat trombolisis atau setelah 24 jam pascatrombolisis, sedangkan pasien ini masih berada dalam periode emas <4,5 jam.",
+        "D": "BENAR. Defisit neurologis fokal akut saat bangun tidur dengan kesadaran baik, onset 2 jam (<4,5 jam), dan tekanan darah 180/110 mmHg (<185/110 mmHg) memenuhi indikasi trombolisis intravena menggunakan alteplase setelah menyingkirkan perdarahan melalui CT scan kepala.",
+        "E": "SALAH. Nikardipin pada stroke iskemik tanpa trombolisis baru diberikan bila TD >=220/120 mmHg, sedangkan untuk kandidat trombolisis TD 180/110 mmHg sudah memenuhi batas aman <185/110 mmHg."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "No. 90 Seorang pria berusia 30 tahun datang ke poliklinik saraf setelah mengalami kejang. Menurut keluarganya, awalnya pasien mengalami kedutan pada wajah yang kemudian menyebar ke tangan. Gerakan tersebut semakin lama terjadi di seluruh tubuh, dan setelah itu pasien kehilangan kesadaran. Pasien juga pernah mengalami hal serupa beberapa hari sebelumnya. Hasil pemeriksaan menunjukkan tekanan darah 130/80 mmHg, denyut jantung 88 bpm, laju pernapasan 18 x/menit, dan suhu tubuh 36,5°C. Pemeriksaan neurologis dalam batas normal. Apa tatalaksana yang tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Karbamazepin",
+        "B": "Fenobarbital",
+        "C": "Fenitoin",
+        "D": "Ethosuximide",
+        "E": "Asam valproat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami kejang yang diawali kedutan fokal pada wajah lalu menjalar ke tangan hingga ke seluruh tubuh dan diikuti penurunan kesadaran, yang sesuai dengan kejang fokal menjadi umum sekunder (focal to bilateral tonic-clonic seizure). Berulangnya serangan tanpa pencetus akut menegakkan diagnosis epilepsi yang berasal dari cetusan fokal kortikal sebelum menyebar ke kedua hemisfer. Tatalaksana lini pertama yang paling tepat pada tipe kejang fokal adalah karbamazepin dengan titrasi dosis bertahap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Karbamazepin bekerja menghambat kanal natrium bergantung voltase dan merupakan obat antiepilepsi lini pertama untuk kejang fokal dengan atau tanpa generalisasi sekunder.",
+        "B": "SALAH. Fenobarbital umumnya menjadi alternatif atau terapi lini lanjut pada kejang umum maupun kejang neonatus karena profil efek samping sedasinya.",
+        "C": "SALAH. Fenitoin merupakan antikonvulsan yang lebih sering digunakan pada status epileptikus atau kejang tonik-klonik umum dan bukan pilihan utama dibandingkan karbamazepin untuk kejang fokal.",
+        "D": "SALAH. Etosuksimid bekerja spesifik pada kanal kalsium tipe-T di talamus sehingga hanya efektif untuk kejang absans dan tidak efektif pada kejang fokal.",
+        "E": "SALAH. Asam valproat merupakan pilihan utama spektrum luas terutama pada kejang umum primer seperti tonik-klonik umum, absans, dan mioklonik."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke puskesmas 5 hari setelah melahirkan anak pertamanya. Pasien mengeluhkan sering menangis tanpa sebab. Pasien juga jadi mudah tersinggung, sering cemas, dan sulit tidur. Keluhan ini mulai dirasakan pasien sejak hari ke-3 setelah persalinan. Pasien mengatakan masih dapat menyusui dan mampu merawat bayinya dengan baik. Tidak ada pikiran untuk menyakiti diri sendiri maupun bayinya. Pemeriksaan fisik dijumpai dalam batas normal. Apa tatalaksana yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sertraline",
+        "B": "Haloperidol",
+        "C": "Edukasi pasien dan keluarga",
+        "D": "Rawat inap",
+        "E": "Alprazolam"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Edukasi pasien dan keluarga). Ringkasan klinis: Gangguan Kejiwaan Pasca Kehamilan DefinisiDefinisi ;  Gangguan mood depresif yang terjadi pada wanita post-partum dengan onset beberapa hari post-partum dan dapat menetap hingga 4-6 minggu. KlasifikasiKlasifikasi Diagnosis Baby Blues Syndrome Depresi Post Partum Psikosis Post Partum Onset 0 – 7 haripost-partum 0 – 4 minggu post-partum 0 – 3 minggu post-partum Manifestasi Masih mau merawat anak Tidak mau merawat anak Keinginan membunuh anak(waham/halusinasi) Terapi Swasirna;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sertraline kurang tepat pada kasus ini (Pilihan pada depresi postpartum).",
+        "B": "SALAH. Haloperidol kurang tepat pada kasus ini (Untuk kondisi psikosis post-partum).",
+        "C": "BENAR. Edukasi pasien dan keluarga merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Rawat inap kurang tepat pada kasus ini (Pada psikosis post-partum).",
+        "E": "SALAH. Alprazolam kurang tepat pada kasus ini (Tidak tepat)."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki, 35 tahun, dibawa ke IGD RS karena penurunan kesadaran sejak 12 jam yang lalu. Menurut keluarganya, pasien menjadi tidak nyambung ketika diajak berbicara. Pasien diketahui memiliki Riwayat demam selama 10 hari terakhir dan sering mengeluhkan nyeri kepala yang hebat. Pemeriksaan tanda vital didapatkan kesadaran somnolen, tekanan darah 120/80 mmHg, HR 120x/menit, RR 23x/menit, dan suhu 39,8 C. Pemeriksaan kernig sign (+). Analisis cairan didapatkan warna keruh, dominan PMN, dan kadar glukosa 1,5. Apakah tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cotrimoxazole 10 mg/kgBB/hari selama 5 hari",
+        "B": "Cefotaxim dosis 6x2 gr IV selama 7 hari",
+        "C": "Penicillin G 250.000 U/kg/hari IV selama 5 hari",
+        "D": "Ceftriaxone 1x2 gr IV selama 15 hari",
+        "E": "Ceftriaxone 1x2 gr IV selama 7 hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Ceftriaxone 1x2 gr IV selama 15 hari). Ringkasan klinis: Meningitis bakterialis akut adalah infeksi meningitis yang terjadi dalam waktu kurang dari 3 hari Penyebab tersering adalah Streptococcus pneumoniae (“pneumococcus,” ~50%) and Neisseria meningitidis (“meningococcus,” ~25%). MENINGITIS 3B Hauser, S. L., 2013. Harrison’s Neurology in Clinical Medicine. 3rd ed. New York: McGraw-Hill Education. 3B MENINGITIS SEPTIK AKUT Scheld, MW, Whitley R.J et al., 2014. Infection of Central Neurons System.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cotrimoxazole 10 mg/kgBB/hari selama 5 hari kurang tepat karena Cotrimoxazole dosis 10 mg/kgBB/hari selama 5 hari Lini kedua terapi antibiotik empirik pada kasus meningitis bakterialis. Dosis yang benar adalah cotrimoxazole 10 mg/kgBB/hari selama 12 hari.",
+        "B": "SALAH. Cefotaxim dosis 6x2 gr IV selama 7 hari kurang tepat karena Lini pertama terapi antibiotik empirik pada kasusmeningitis bakterialis. Dosis yang benar adalahcefotaxim 6x2 gr IV selama 15 hari.",
+        "C": "SALAH. Penicillin G 250.000 U/kg/hari IV selama 5 hari kurang tepat karena Penicillin dapat diberikan jika tidak tersedia cephalosporin dan cotrimoxazole. Dosis yang benar adalah Penicillin G 250.000 U/kg/hari IV terbagi menjadi 4 dosis selama 7 hari.",
+        "D": "BENAR. Ceftriaxone 1x2 gr IV selama 15 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Ceftriaxone 1x2 gr IV selama 7 hari kurang tepat karena Lini pertama terapi antibiotik empirik pada kasusmeningitis bakterialis. Dosis yang benar adalahceftriaxone 1x2 gr IV selama 15 hari."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan 16 tahun dibawa ke IGD oleh keluarganya karena baru saja berusaha mencederai bayinya. Sejak melahirkan 2 minggu lalu, pasien tampak sangat gelisah, sulit tidur, mudah panik saat melihat bayinya, dan sering tampak kebingungan. Pasien meyakini bayinya adalah sosok jahat yang akan membawa bencana sehingga ia merasa harus membunuh bayinya. Apakah tatalaksana yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lithium dan pisahkan bayi",
+        "B": "Alprazolam, dapat masih memberikan ASI",
+        "C": "Sertraline dan pisahkan bayi",
+        "D": "Chlorphromazine, dapat masih memberikan pengasuhan",
+        "E": "Konseling"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gangguan Kejiwaan Pasca Kehamilan\nDefinisi\n• Gangguan mood depresif yang terjadi pada wanita post-partum dengan onset\nbeberapa hari post-partum dan dapat menetap hingga 4-6 minggu.\nKlasifikasi\n• Sindrom baby blues\n• Depresi post-partum\n• Psikosis post-partum\n3A\n\nGangguan Kejiwaan Pasca Kehamilan\nDiagnosis Baby Blues Syndrome Depresi Post Partum Psikosis Post Partum\nOnset 0 – 7 haripost-partum 0 – 4 minggu post-partum 0 – 3 minggu post-partum\nManifestasi Masih mau merawat anak Tidak mau merawat anak Keinginan membunuh anak(waham/halusinasi)\nTerapi Swasirna; edukasi & konseling Konseling + SSRI Rawat inap, pisahkan bayi;Litium + Antipsikotik+ Benzodiazepin\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Lithium dan pisahkan bayi merupakan jawaban yang paling tepat.",
+        "B": "SALAH. bayi dipisahkan",
+        "C": "SALAH. tatalaksana farmakologis salah",
+        "D": "SALAH. bayi dipisahkan",
+        "E": "SALAH. tatalaksana yang tepat pada baby blues 976"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita usia 51 tahun dibawa ke IGD RS karena tidak sadarkan diri sejak 1 jam yang lalu. Menurut keluarganya, pasien menjadi tidak nyambung ketika diajak berbicara dan cenderung tidur. Pasien diketahui memiliki riwayat demam selama 1 minggu terakhir dan sering mengeluhkan nyeri kepala. Pemeriksaan tanda vital didapatkan kesadaran somnolen, tekanan darah 150/100 mmHg, HR 117x/menit, RR 25x/menit, dan suhu 40,1 C, meningeal sign (+). Analisis CSF didapatkan warna keruh, dominan PMN, dan kadar glukosa 1,5. Apakah tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penicillin G 500.000 IU/kg/hari IV selama 5 hari",
+        "B": "Ceftriaxone dosis 4x2 gr IV selama 7 hari",
+        "C": "Ceftriaxone 3x2 gr IV selama 7 hari",
+        "D": "Penicillin G 250.000 IU/kg/hari IV selama 5 hari",
+        "E": "Ceftriaxone 1x2 gr IV selama 15 hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Ceftriaxone 1x2 gr IV selama 15 hari). Ringkasan klinis: Meningitis bakterialis akut adalah infeksi meningitis yang terjadi dalam waktu kurang dari 3 hari Penyebab tersering adalah Streptococcus pneumoniae (“pneumococcus,” ~50%) and Neisseria meningitidis (“meningococcus,” ~25%). MENINGITIS 3B Hauser, S. L., 2013. Harrison’s Neurology in Clinical Medicine. 3rd ed. New York: McGraw-Hill Education. 3B MENINGITIS SEPTIK AKUT Scheld, MW, Whitley R.J et al., 2014. Infection of Central Neurons System.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penicillin G 500.000 IU/kg/hari IV selama 5 hari kurang tepat karena Penicillin dapat diberikan jika tidak tersedia cephalosporin dan cotrimoxazole. Dosis yang benar adalah Penicillin G 250.000 U/kg/hari IV terbagi menjadi 4 dosis selama 7 hari.",
+        "B": "SALAH. Ceftriaxone dosis 4x2 gr IV selama 7 hari kurang tepat karena Lini pertama terapi antibiotik empirik pada kasus meningitis bakterialis. Dosis yang benar adalah ceftriaxone 1x2 gr IV selama 15 hari.",
+        "C": "SALAH. Ceftriaxone 3x2 gr IV selama 7 hari kurang tepat karena Lini pertama terapi antibiotik empirik pada kasusmeningitis bakterialis. Dosis yang benar adalahceftriaxone 1x2 gr IV selama 15 hari.",
+        "D": "SALAH. Penicillin G 250.000 IU/kg/hari IV selama 5 hari kurang tepat karena Penicillin G 250.000 U/kg/hari IV selama 5 hari Penicillin dapat diberikan jika tidak tersedia cephalosporin dan cotrimoxazole. Dosis yang benar adalah Penicillin G 250.000 U/kg/hari IV terbagi menjadi 4 dosis selama 7 hari.",
+        "E": "BENAR. Ceftriaxone 1x2 gr IV selama 15 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "No. 18 Perempuan 35 tahun dibawa ke IGD dengan keluhan penurunan kesadaran. Sebelumnya pasien mengalami nyeri kepala hebat. Pasien sebelumnya memiliki hipertensi yang tidak terkontrol. Pada pemeriksaan CT scan dapat ditegakkan diagnosis pasien adalah subarachnoid hemorrhage dengan indikasi untuk dilakukan operasi kraniotomi dekompresi. Keluarga pasien diedukasi bahwa pasien perlu segera dilakukan operasi darurat, namun keluarga pasien menolak karena kendala biaya dan pasien tidak memiliki asuransi. Apakah dilema etik yang dirasakan dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non maleficence vs justice",
+        "B": "Beneficence vs justice",
+        "C": "Non maleficence vs autonomy",
+        "D": "Beneficence vs nonmaleficence",
+        "E": "Beneficence vs autonomy"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami perdarahan subaraknoid yang merupakan kegawatdaruratan neurologis mengancam nyawa dan membutuhkan kraniotomi dekompresi segera. Keharusan dokter mencegah kematian serta kerusakan neurologis fatal mencerminkan kaidah non-maleficence, sedangkan penolakan tindakan oleh keluarga pasien merupakan manifestasi prinsip autonomy. Dokter perlu memberikan edukasi risiko kematian secara jelas, menggali alternatif pembiayaan darurat, dan mendokumentasikan penolakan tindakan (informed refusal) bila keluarga tetap menolak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prinsip justice berfokus pada keadilan distribusi sumber daya medis, sedangkan masalah utama di sini adalah penolakan keluarga terhadap tindakan darurat penyelamatan nyawa.",
+        "B": "SALAH. Kasus ini menekankan kondisi kritis emergensi yang mengancam nyawa (non-maleficence) berhadapan dengan hak penolakan tindakan (autonomy), bukan isu justice.",
+        "C": "BENAR. Dokter menghadapi dilema antara kewajiban mencegah kematian atau kecacatan lebih lanjut pada kondisi gawat darurat (non-maleficence) dan hak keluarga menolak tindakan (autonomy).",
+        "D": "SALAH. Konflik tidak terjadi antara beneficence dan non-maleficence karena operasi memang bertujuan menyelamatkan nyawa sekaligus mencegah perburukan klinis.",
+        "E": "SALAH. Pada kondisi gawat darurat yang mengancam nyawa seperti perdarahan subaraknoid, pertimbangan utama dokter untuk menghindari bahaya fatal lebih mengedepankan prinsip non-maleficence daripada beneficence."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien perempuan berusia 54 tahun dibawa ke IGD dengan keluhan penurunan kesadaran disertai dengan sesak dan kelemahan pada anggota tubuh. Beberapa hari sebelumnya, pasien mengalami kesulitan menelan dan mengunyah sehingga beberapa kali tersedak. Pasien diketahui rutin meminum obat pyridostigmine 5 tahun yang lalu . Kondisi umum tampak sakit berat, GCS E3V4M5, tekanan darah 150/90 mmHg, HR 140x/menit, RR 36x/menit nafas dangkal dan pendek, dan suhu 38,5 C. Apa tata laksana awal yang tepat dilakukan oleh dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kortikosteroid injeksi",
+        "B": "Plasmafaresis",
+        "C": "Antikolinesterase",
+        "D": "Intubasi",
+        "E": "Timektomi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Intubasi). Ringkasan klinis: MYASTHENIA GRAVIS 3A Definisi: ;  Merupakan suatu penyakit autoimun Patofisiologi: ;  Autoantibodi yang merusak reseptor asetilkolin di neuromuscular junction Sering berkaitan dengan timoma Ginsberg, L. 2010. Lecture Note: Neurology, 9th Edition Aninditha dan Wiratman, 2014. Buku Ajar Neurologi FKUI Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic GEJALA KLINIS 3A Ginsberg, L. 2010. Lecture Note: Neurology, 9th Edition Aninditha dan Wiratman, 2014.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid injeksi kurang tepat karena Kortikosteroid diberikan pada kasus myasthenia gravis stabil yang tidak merespon pengobatan dengan antikolinesterase dan sebelum timektomi.",
+        "B": "SALAH. Plasmafaresis kurang tepat karena Plasmaferesis atau IVIG diberikan pada kasus myasthenia gravis stabil yang tidak merespon pengobatan dengan kortikosteroid.",
+        "C": "SALAH. Antikolinesterase kurang tepat karena Diberikan pada awal pengobatan myasthenia gravis.",
+        "D": "BENAR. Intubasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Timektomi kurang tepat karena Dipertimbangkan pada kasus myasthenia gravis stabilyang tidak merespon pengobatan dengan kortikosteroid."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 28 tahun datang ke klinik dokter mengeluhkan nyeri pada pergelangan tangan kanan. Nyeri dan kesemutan dirasakan menjalar hingga jempol, jari telunjuk tengah, dan setengah jari manis bagian medial. Nyeri hilang timbul, terutama pada malam hari, memberat jika pasien melakukan aktivitas dan membaik jika istirahat. Pasien diketahui bekerja sebagai sekretaris. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis didapatkan phalen test (+), tinel sign (+), dan atrofi muscular thenar dextra. Terapi farmakologi yang paling tepat pada kasus tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vitamin B12",
+        "B": "Asiklovir",
+        "C": "Injeksi Kortikosteroid",
+        "D": "Ibuprofen",
+        "E": "Meloxicam"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Injeksi Kortikosteroid). Ringkasan klinis: CARPAL TUNNEL SYNDROME 3A Neuropati akibat tekanan terhadap nervus medianus di dalam terowongan karpal pada pergelangan tangan Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic GEJALA KLINIS 3A ;  Parestesia, kurang merasa (numbness) atau rasa seperti terkena aliran listrik (tingling) pada jari 1-3. ;  Keluhan parestesia biasanya lebih menonjol di malam hari. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vitamin B12 kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Asiklovir kurang tepat karena Kurang tepat.",
+        "C": "BENAR. Injeksi Kortikosteroid merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Ibuprofen kurang tepat karena Kurang tepat.",
+        "E": "SALAH. Meloxicam kurang tepat karena Kurang tepat."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 44 tahyn datang ke IGD RS dengan keluhan demam menggigil sejak 1 minggu yang lalu. Keluhan disertai nyeri kepala, nyeri sendi, dan nyeri otot. Pasien memiliki riwayat perjalanan dinas ke Papua. Pada pemeriksaan fisik didapatkan TD 100/70mmHg, Nadi 100 x/menit, RR 22 x/menit, dan Suhu 38,5oC. Dilakukan pemeriksaan apusan darah tepi dan ditemukan adanya Maurer Spot pada trofozoit. Apa tatalaksana yang diberikan kepada pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "DHP 3 hari",
+        "B": "Artesunat IM",
+        "C": "DHP 3 hari + Primakuin 14 hari",
+        "D": "Kina + Primakuin",
+        "E": "DHP 3 hari + Primakuin SD"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Riwayat perjalanan dari daerah endemis tinggi malaria (Papua) yang diikuti demam menggigil dan temuan bintik Maurer pada pemeriksaan apusan darah tepi memastikan diagnosis malaria falciparum tanpa komplikasi. Bintik Maurer merupakan titik kasar tidak teratur yang khas tampak di dalam eritrosit terinfeksi trofozoit Plasmodium falciparum. Sesuai pedoman penatalaksanaan malaria di Indonesia, terapi lini pertama untuk malaria falciparum adalah kombinasi Dihidroartemisinin-Piperakuin (DHP) selama 3 hari ditambah primakuin dosis tunggal 0,25 mg/kgBB sebagai gametosidal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Monoterapi DHP selama 3 hari tanpa primakuin hanya membasmi stadium aseksual darah dan tidak mengeradikasi gametosit Plasmodium falciparum sehingga tetap berpotensi menularkan.",
+        "B": "SALAH. Artesunat parenteral (IV/IM) hanya diindikasikan untuk kasus malaria berat dengan komplikasi organ, sedangkan pada pasien ini kesadaran dan hemodinamik masih stabil.",
+        "C": "SALAH. Pemberian primakuin selama 14 hari ditujukan untuk mengeradikasi stadium hipnozoit di hati pada infeksi malaria vivaks atau ovale, bukan malaria falciparum.",
+        "D": "SALAH. Kombinasi kina dan primakuin merupakan regimen alternatif lini kedua bila terapi berbasis artemisinin tidak tersedia atau mengalami kegagalan pengobatan.",
+        "E": "BENAR. Temuan bintik Maurer (Maurer spot) pada trofozoit menunjukkan infeksi Plasmodium falciparum, sehingga terapi lini pertama sesuai pedoman nasional adalah DHP selama 3 hari ditambah primakuin dosis tunggal (single dose) pada hari pertama."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 35 tahun dibawa keluarganya ke IGD dengan keluhan sedih terus-menerus sejak 2 bulan yang lalu. Pasien juga tampak murung, tidak mau berbicara, tidak mau makan, dan lebih sering berbaring di tempat tidur. Keluarga mengatakan pasien sering menganggap keberadannya harusnya tidak ada dan beberapa kali mencoba bunuh diri. Pasien juga mengalami gangguan tidur dan kehilangan minat terhadap aktivitas sehari-hari. Pemeriksaan fisik dalam batas normal. Apakah tatalaksana yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fluoxetin PO",
+        "B": "CBT",
+        "C": "Haloperidol IM",
+        "D": "Rawat inap",
+        "E": "Amitriptyline PO"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Rawat inap). Ringkasan klinis: Gangguan Depresi ;  Gangguan mood yang ditandai dengan kesedihan dan rasa kehilangan minat yang persisten. Klasifikasi berdasarkan frekuensi ;  Episode depresi → bila dialami pertama kali ;  Gangguan depresi berulang → bila sudah dialami berulang kali Gejala utama ; Afek Depresif ; Anergi (Mudah lelah & menurunnya aktivitas) ; Anhedonia (Hilang minat & kegembiraan) Gejala lainnya ; Konsentrasi ↓ ; Nafsu makan ↓ ; Merasa masa depan suram & pesimistis ; Gangguan tidur (hiper/in-somnia) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fluoxetin PO kurang tepat pada kasus ini (Tidak cukup pada pasien dengan percobaan bunuh diri).",
+        "B": "SALAH. CBT kurang tepat pada kasus ini (Tidak cukup untuk depresi berat + suicidal).",
+        "C": "SALAH. Haloperidol IM kurang tepat pada kasus ini (Digunakan untuk agitasi akut / psikosis).",
+        "D": "BENAR. Rawat inap merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Amitriptyline PO kurang tepat pada kasus ini (Tidak tepat)."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita berusia 40 tahun datang ke puskesmas dengan keluhan nyeri kepala sebelah kanan sejak 10 hari terakhir. Nyeri kepala dirasakan berdenyut dengan disertai mual dan muntah. Nyeri kepala memberat jika pasien berada di ruangan dengan cahaya terang atau ruangan berisik. Pasien belum pernah mendapatkan terapi sebelumnya. Pemeriksaan tanda vital didapatkan tekanan darah 110/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Pemeriksaan neurologis dalam batas normal. Apa komplikasi dari keluhan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rebound headache",
+        "B": "Infark vasospasma",
+        "C": "Edema otak",
+        "D": "Perdarahan otak",
+        "E": "Gangguan vestibular"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Infark vasospasma). Ringkasan klinis: K L A S I F I K A S I MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A Teori vaskular ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala Teori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rebound headache kurang tepat karena Kurang tepat, pasien belum mendapatkanpengobatan.",
+        "B": "BENAR. Infark vasospasma merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Edema otak kurang tepat karena Kurang tepat.",
+        "D": "SALAH. Perdarahan otak kurang tepat karena Kurang tepat.",
+        "E": "SALAH. Gangguan vestibular kurang tepat karena Kurang tepat."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Nn. K usia 21 tahun dibawa ke IGD oleh keluarganya karena tampak gelisah, berteriak-teriak, dan sulit ditenangkan sejak pagi hari. Pasien juga mengatakan kerap melihat bayangan hitam yang menghampirinya dan merasa dikejar-kejar. Menurut keluarga, sejak semalam pasien mengalami demam tinggi dan tidak bisa tidur. Riwayat penggunaan narkoba dan riwayat gangguan jiwa sebelumnya disangkal. Pada pemeriksaan tanda-tanda vital didapatkan TD 90/60 mmHg, HR 110 x/m, RR 26 x/m, suhu 40 C. Pada pemeriksaan status mental ditemukan halusinasi visual. Apakah tatalaksana yang tepat untuk kondisi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidone",
+        "B": "Haloperidol dekanoat",
+        "C": "Donepezil",
+        "D": "Haloperidol HCL",
+        "E": "Sertraline Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami delirium akut akibat kondisi medik umum (demam tinggi 40 C disertai takikardi dan takipnea) yang ditandai agitasi psikomotor berat dan halusinasi visual mendadak. Selain mencari dan mengatasi penyebab organik demam/infeksi, pengendalian gaduh gelisah yang membahayakan pasien sangat diperlukan di IGD. Haloperidol HCl kerja cepat menjadi pilihan farmakologis utama untuk mengatasi agitasi akut pada delirium dengan risiko depresi napas minimal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidone dapat dipakai sebagai terapi alternatif delirium, namun pada kondisi gaduh gelisah akut berteriak-teriak di IGD, haloperidol HCl kerja cepat lebih diutamakan.",
+        "B": "SALAH. Haloperidol dekanoat merupakan sediaan depot kerja panjang untuk pemeliharaan skizofrenia kronik dan tidak boleh digunakan untuk agitasi akut di IGD.",
+        "C": "SALAH. Donepezil adalah penghambat asetilkolinesterase untuk terapi demensia kronik, bukan untuk mengatasi agitasi psikotik akut akibat delirium.",
+        "D": "BENAR. Haloperidol HCl kerja cepat merupakan antipsikotik pilihan lini pertama di IGD untuk mengendalikan agitasi berat dan halusinasi visual pada kondisi delirium akibat demam tinggi.",
+        "E": "SALAH. Sertraline adalah antidepresan SSRI dengan onset lambat dan tidak berperan mengendalikan agitasi maupun halusinasi akut pada delirium."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 34 tahun datang ke poliklinik dengan keluhan cemas berlebihan hampir setiap hari sejak 7 bulan terakhir. Pasien merasa khawatir terus-menerus tentang berbagai hal, mulai dari pekerjaan, urusan rumah tangga hingga pendidikan anaknya. Pasien merasa sulit mengontrol rasa cemasnya. Keluhan disertai jantung berdebar, sulit tidur, mudah lelah, dan sulit berkonsentrasi. Keluhan ini membuat pekerjaan dan aktivitas sehari-hari pasien terganggu. Pemeriksaan fisik didapatkan TD 120/80, HR 88, RR 18, T 36,6. Manakah pilihan terapi yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Paroksetin 20 mg/hari",
+        "B": "Fluoksetin 10 mg/hari",
+        "C": "Sertraline 25 mg/hari",
+        "D": "Alprazolam 10 mg/hari",
+        "E": "Amitriptilin 25 mg/hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Paroksetin 20 mg/hari). Ringkasan klinis: Gangguan Cemas Menyeluruh DefinisiDefinisi ;  Gejala berlangsung hampir tiap hari, tidak hanya muncul saat situasi tertentu saja (free floating) minimal 6 bulan Gejala tersebut mencakup unsur-unsurGejala tersebut mencakup unsur-unsur ;  Kecemasan (khawatir akan nasib buruk, merasa seperti diujung tanduk dan sulit konsentrasi) ;  Ketegangan motorik (gelisah, sakit kepala, gemetaran, tidak dapat santai) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Paroksetin 20 mg/hari merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "B": "SALAH. Fluoksetin 10 mg/hari kurang tepat pada kasus ini (Dosis awal terlalu rendah untuk GAD (umumnya mulai 20 mg/hari)).",
+        "C": "SALAH. Sertraline 25 mg/hari kurang tepat pada kasus ini (Dosis awal terlalu rendah untuk GAD (umumnya mulai 50 mg/hari)).",
+        "D": "SALAH. Alprazolam 10 mg/hari kurang tepat pada kasus ini (Dosis tidak tepat (umumnya mulai 0.5 mg/hari)).",
+        "E": "SALAH. Amitriptilin 25 mg/hari kurang tepat pada kasus ini (Bukan lini pertama untuk GAD)."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Laki-laki usia 48 tahun datang ke poliklinik bersama istrinya karena mengeluh dirinya memiliki tumor ganas didalam kepalanya dan sebentar lagi ia akan meninggal, namun dari pemeriksaan dokter tidak ditemukan kelainan apapun. Keluhan ini sudah berjalan salama 3 bulan dan bertambah berat. Setiap diberi penjelasan yang sama pasien langsung tidak percaya dan langsung meninggalkan ruangan. Menurut istri pasien, ia sudah konsultasi dengan 10 dokter dengan keluhan yang sama dan selalu mendapat penjelasan yang sama. Tatalaksana farmakologis yang tepat pada kasus diatas adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidone",
+        "B": "Amitriptilin",
+        "C": "Lithium",
+        "D": "Fluoksetin",
+        "E": "Diazepam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Risperidone). Ringkasan klinis: Sumber : Elvira, Sylvia D dan Gitayanti Hadisukanto. Buku Ajar Psikiatri Edisi 3. Badan Penerbit FK UI. Jakarta, 2017. WAHAM/DELUSI 1. Gangguan isi pikir 2. Perasaan keyakinan/kepercayaan yang keliru tentang kenyataan eksternal 3. Tidak sesuai intelegensia dan budaya pasien 4. Tidak bisa diubah lewat penalaran/fakta Sumber : Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Risperidone merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Amitriptilin kurang tepat karena Antidepresan trisiklik, terapi untuk depresi.",
+        "C": "SALAH. Lithium kurang tepat karena Terapi untuk anti-mania.",
+        "D": "SALAH. Fluoksetin kurang tepat karena SSRI, terapi untuk depresi.",
+        "E": "SALAH. Diazepam kurang tepat karena Terapi untuk insomnia."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 55 tahun datang ke poliklinik saraf dengan keluhan nyeri tajam seperti tersengat listrik pada pipi dan rahang kanan sejak 3 bulan terakhir. Nyeri muncul tiba-tiba selama 10–15 detik berulang kali dalam sehari, terutama saat mengunyah, berbicara, atau menyikat gigi. Pemeriksaan tanda vital dalam batas normal, sensibilitas wajah serta refleks kornea di luar serangan normal, dan kekuatan otot pengunyahan simetris. Terapi medikamentosa lini pertama yang paling tepat diberikan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ibuprofen 3 x 400 mg",
+        "B": "Parasetamol 3 x 500 mg",
+        "C": "Prednison 1 x 60 mg",
+        "D": "Sumatriptan 50 mg saat serangan",
+        "E": "Karbamazepin 2 x 100–200 mg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Nyeri wajah unilateral sangat tajam seperti tersetrum listrik berlangsung beberapa detik di distribusi cabang maksila atau mandibula nervus trigeminus yang tercetus oleh stimulus ringan (mengunyah, menyentuh wajah, menggosok gigi) adalah gejala patognomonik neuralgia trigeminal. Pemeriksaan neurologis di luar serangan umumnya normal pada kasus klasik akibat kompresi vaskular di zona masuk radiks saraf. Karbamazepin (atau okskarbazepin) merupakan obat lini pertama untuk menstabilkan membran akson dan meredakan paroksisme nyeri.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ibuprofen merupakan OAINS yang umumnya tidak efektif menekan letupan paroksismal nyeri neuropatik pada neuralgia trigeminal.",
+        "B": "SALAH. Parasetamol bekerja sebagai analgesik non-opioid ringan dan tidak memodulasi hiperaktivitas kanal natrium saraf trigeminus.",
+        "C": "SALAH. Kortikosteroid sistemik tidak menjadi pilihan utama untuk kontrol nyeri paroksismal berulang pada neuralgia trigeminal idiopatik.",
+        "D": "SALAH. Sumatriptan ditujukan untuk nyeri kepala vaskular primer seperti migrain atau nyeri kepala klaster, bukan neuralgia kranial.",
+        "E": "BENAR. Karbamazepin memblokade kanal natrium berpintu tegangan pada serabut saraf trigeminus yang mengalami demielinasi fokal sehingga menjadi terapi lini pertama paling efektif untuk neuralgia trigeminal."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 26 tahun dibawa keluarganya ke IGD karena perilaku aneh sejak 5 hari setelah melahirkan anak pertamanya. Pasien tampak gelisah, sulit tidur, sering berbicara sendiri, dan mengatakan bahwa bayinya adalah makhluk jahat yang harus disingkirkan. Pasien juga beberapa kali terlihat mencoba menjauhkan bayinya secara kasar. Sebelumnya tidak ada riwayat gangguan jiwa. Pemeriksaan fisik didapatkan TD 120/80, HR 80, RR 18, T 36,5. Apakah tatalaksana yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sertraline PO",
+        "B": "Rawat inap",
+        "C": "Haloperidol PO",
+        "D": "Edukasi pasien dan keluarga",
+        "E": "Psikoterapi suportif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Rawat inap). Ringkasan klinis: Gangguan Kejiwaan Pasca Kehamilan ;  Gangguan mood depresif yang terjadi pada wanita post-partum dengan onset beberapa hari post-partum dan dapat menetap hingga 4-6 minggu. Diagnosis Baby Blues Syndrome Depresi Post Partum Psikosis Post Partum Onset 0 – 7 haripost-partum 0 – 4 minggu post-partum 0 – 3 minggu post-partum Manifestasi Masih mau merawat anak Tidak mau merawat anak Keinginan membunuh anak(waham/halusinasi) Terapi Swasirna; edukasi & konseling Konseling + SSRI Rawat inap, pisahkan bayi;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sertraline PO kurang tepat pada kasus ini (Untuk depresi post-partum).",
+        "B": "BENAR. Rawat inap merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Haloperidol PO kurang tepat pada kasus ini (Harusnya IM/IV karena kondisi akut).",
+        "D": "SALAH. Edukasi pasien dan keluarga kurang tepat pada kasus ini (Pada baby blues syndrome).",
+        "E": "SALAH. Psikoterapi suportif kurang tepat pada kasus ini (Tidak tepat)."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang ke IGD dengan keluhan nyeri kepala kiri yang sangat hebat, terasa seperti ditusuk-tusuk tembus ke belakang mata kiri sejak 30 menit yang lalu. Pasien tampak sangat gelisah dan terus berjalan mondar-mandir memegangi kepalanya. Tanda vital TD 130/85, HR 92, RR 22, T 36.6, SpO2 99%. Pemeriksaan fisik menunjukkan mata kiri tampak hiperemis dan berair disertai ptosis serta rinorea pada lubang hidung sebelah kiri, pemeriksaan neurologis lainnya dalam batas normal. Apakah tatalaksana awal yang paling tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian propranolol oral",
+        "B": "Pemberian ibuprofen oral",
+        "C": "Pemberian amitriptilin oral",
+        "D": "Pemberian oksigen 100% sungkup non-rebreathing",
+        "E": "Pemberian ergotamin oral MED+QUIZ – 7"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nyeri kepala unilateral periorbital yang sangat hebat seperti ditusuk-tusuk disertai gelisah (mondar-mandir) serta gejala otonom ipsilateral berupa mata merah berair, ptosis, dan rinorea merupakan presentasi klasik cluster headache. Tatalaksana abortif awal lini pertama di IGD adalah inhalasi oksigen 100% aliran tinggi (10–15 L/menit) menggunakan sungkup non-rebreathing selama 15–20 menit. Terapi ini mampu meredakan serangan akut secara cepat tanpa kontraindikasi vaskular sistemik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Propranolol oral merupakan obat pencegahan migrain dan tidak memiliki efek abortif akut pada nyeri kepala klaster.",
+        "B": "SALAH. NSAID oral seperti ibuprofen memiliki awitan kerja lambat dan tidak efektif untuk menghentikan serangan akut nyeri kepala klaster.",
+        "C": "SALAH. Amitriptilin oral merupakan terapi profilaksis nyeri kepala primer tertentu dan tidak digunakan untuk menghentikan serangan akut di IGD.",
+        "D": "BENAR. Pemberian oksigen 100% aliran tinggi melalui sungkup non-rebreathing merupakan terapi abortif awal lini pertama yang paling aman dan efektif untuk nyeri kepala klaster di IGD.",
+        "E": "SALAH. Ergotamin oral memiliki absorpsi lambat dan efek vasokonstriksi sistemik sehingga tidak menjadi pilihan awal dibandingkan oksigen 100% aliran tinggi atau sumatriptan parenteral."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "MED+QUIZ – 4 Seorang pasien rawat inap hari ke-2 usia 48 tahun dengan indikasi pneumonia dikonsulkan karena mengalami penurunan kesadaran. Pasien sempat mengeluhkan nyeri kepala hebat, mual, dan rasa kaku pada leher sejak 1 hari yang lalu. Tanda vital TD 110/60, HR 111, RR 24, T 39.0, SpO2 99% NC 5Lpm. Pemeriksaan fisik ditemukan kaku kuduk (+) dan tanda Brudzinki +/+/-/-. Pasien sudah mendapatkan terapi ceftriaxone IV 1gr/12 jam Apa terapi yang perlu ditambahkan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vancomycin + Dexamethasone",
+        "B": "Ampicillin + Vancomycin",
+        "C": "Asiklovir + Dexamethasone",
+        "D": "Pirimetamin + Klindamisin",
+        "E": "Asiklovir + Vancomycin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pneumonia usia 48 tahun mengalami demam tinggi, nyeri kepala hebat, penurunan kesadaran, kaku kuduk positif, dan tanda Brudzinski positif yang mengarah pada meningitis bakterialis sekunder (kemungkinan besar Streptococcus pneumoniae). Regimen empiris standar meningitis bakterialis dewasa adalah sefalosporin generasi ketiga dosis meningeal (ceftriaxone 2 g/12 jam) dikombinasikan dengan vankomisin untuk mengantisipasi resistensi pneumokokus. Dexamethasone intravena juga ditambahkan guna menurunkan respons inflamasi subaraknoid dan risiko sekuele neurologis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Terapi empiris meningitis bakterialis pada dewasa (18–50 tahun) meliputi sefalosporin generasi ketiga (ceftriaxone) ditambah vankomisin untuk mengatasi Streptococcus pneumoniae resisten serta deksametason untuk menekan inflamasi meningeal.",
+        "B": "SALAH. Ampisilin ditambahkan untuk mencakup Listeria monocytogenes pada pasien berusia >50 tahun atau imunokompromais, sedangkan pasien baru berusia 48 tahun dan sudah membutuhkan cakupan deksametason serta vankomisin.",
+        "C": "SALAH. Asiklovir digunakan untuk kecurigaan ensefalitis viral (HSV), bukan meningitis bakterialis dengan pneumonia sebagai sumber infeksi yang jelas.",
+        "D": "SALAH. Pirimetamin dan klindamisin merupakan regimen untuk toksoplasmosis serebral pada pasien imunokompromais berat.",
+        "E": "SALAH. Penambahan asiklovir tidak diperlukan pada kasus meningitis bakterialis tipikal, dan pasien justru memerlukan deksametason sebagai adjuvan antiinflamasi."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang dokter merasa nyeri kepala hebat. Dokter tersebut menduga keluhan migrainnya sedang kambuh. Dokter tersebut meminum obat dan tetap pergi ke tempat praktek untuk menemui pasien yang telah membuat janji di hari-hari sebelumnya. Saat praktek, dokter hendak menyuntik pasien. Namun karena sakit kepala, dokter tidak dapat berkonsentrasi dengan baik dan hampir salah menyuktikkan obat ke pasien. Dokter menyadari obat yang hendak disuntikkan salah sehingga tidak jadi menyuntik dan segera mengganti dengan obat yang benar. Apa insiden keselamatan pasien pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian sentinel - Soal 5",
+        "B": "Kejadian tidak diharapkan",
+        "C": "Kejadian potensi cedera",
+        "D": "Kejadian tidak cedera",
+        "E": "Kejadian nyaris cedera"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Dokter hampir menyuntikkan obat yang keliru akibat penurunan konsentrasi, tetapi segera menyadarinya sebelum penyuntikan dilakukan sehingga obat belum sempat masuk ke tubuh pasien. Berdasarkan klasifikasi insiden keselamatan pasien, peristiwa kesalahan yang berhasil dicegah sebelum mencapai pasien disebut Kejadian Nyaris Cedera (KNC/near miss). Pelaporan KNC penting untuk evaluasi sistem kerja dan pencegahan terulangnya risiko kesalahan di fasilitas pelayanan kesehatan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian sentinel adalah kejadian tidak diharapkan yang mengakibatkan kematian, cedera permanen, atau cedera berat yang memerlukan intervensi penyelamatan nyawa.",
+        "B": "SALAH. Kejadian tidak diharapkan (KTD) adalah insiden yang sudah terpapar ke pasien dan menimbulkan cedera atau dampak merugikan bagi pasien.",
+        "C": "SALAH. Kondisi potensial cedera (KPC) merupakan keadaan atau faktor risiko yang berpotensi menimbulkan cedera, namun belum terjadi insiden kesalahan tindakan.",
+        "D": "SALAH. Kejadian tidak cedera (KTC) terjadi apabila obat yang salah sudah terlanjur disuntikkan atau terpapar ke pasien, tetapi tidak menimbulkan cedera.",
+        "E": "BENAR. Kejadian nyaris cedera (KNC) adalah insiden keselamatan pasien yang belum sampai terpapar ke pasien karena kesalahan berhasil dicegah sebelum obat disuntikkan."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan 35 tahun dibawa ke IGD dengan keluhan penurunan kesadaran. Sebelumnya pasien mengalami nyeri kepala hebat. Pasien sebelumnya memiliki hipertensi yang tidak terkontrol. Pada pemeriksaan CT scan dapat ditegakkan diagnosis pasien adalah subarachnoid hemorrhage dengan indikasi untuk dilakukan operasi kraniotomi dekompresi. Keluarga pasien diedukasi bahwa pasien perlu segera dilakukan operasi darurat, namun keluarga pasien menolak karena kendala biaya dan pasien tidak memiliki asuransi. Apakah dilema etik yang dirasakan dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non maleficence vs justice → tidak sesuai",
+        "B": "Non maleficence vs autonomy",
+        "C": "Beneficence vs justice → tidak sesuai",
+        "D": "Beneficence vs nonmaleficence → autonomy juga terlibat",
+        "E": "Beneficence vs autonomy → Pasien dalam kondisi emergensi dan dokter ingin menyelamatkan nyawa, non-maleficence lebih tepat SKDI 4A Dilemma Etik: Non maleficence vs autonomy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus perdarahan subaraknoid dengan penurunan kesadaran, keterlambatan operasi darurat berisiko tinggi menimbulkan herniasi otak dan kematian. Keinginan dokter mencegah bahaya fatal pada situasi darurat merepresentasikan prinsip non-maleficence, yang berbenturan langsung dengan prinsip autonomy ketika keluarga menolak operasi. Penanganan etik meliputi komunikasi empatik mengenai prognosis buruk tanpa operasi, fasilitasi jaminan sosial/darurat bila tersedia, serta pencatatan informed refusal secara sah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prinsip justice berkaitan dengan pemerataan akses dan keadilan pelayanan, bukan menjadi kutub utama dalam penolakan tindakan emergensi oleh keluarga.",
+        "B": "BENAR. Dilema etik muncul antara kewajiban dokter menghindarkan pasien dari kematian akibat perdarahan intrakranial (non-maleficence) dengan hak otonomi keluarga yang menolak operasi.",
+        "C": "SALAH. Penolakan operasi karena keterbatasan biaya lebih merepresentasikan penggunaan hak otonomi wali/keluarga terhadap intervensi medis yang mengancam nyawa.",
+        "D": "SALAH. Tindakan kraniotomi memiliki tujuan medis yang selaras antara berbuat baik dan mencegah bahaya fatal, sehingga tidak terjadi pertentangan internal di antara keduanya.",
+        "E": "SALAH. Meskipun beneficence turut berperan dalam upaya penyembuhan, situasi emergensi penyelamatan nyawa lebih spesifik diwakili oleh prinsip non-maleficence yang berbenturan dengan autonomy."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan, usia 25 tahun, datang ke poliklinik dengan keluhan nyeri kepala sebelah kiri berdenyut. Nyeri sudah dirasakan hilang timbul sejak 3 bulan terakhir. Keluhan sering disertai mual dan muntah, rasa silau saat melihat cahaya. Pemeriksaan fisik didapatkan tekanan darah 120/80 mmHg, HR 95x/menit, RR 20x/menit, dan suhu 37 C. Pemeriksaan neurologis dalam batas normal. Dokter berencana untuk memberikan terapi preventif kepada pasien. Terapi farmakologi profilaksis apakah yang dapat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propranolol",
+        "B": "Amytriptiline",
+        "C": "Carbamazepine",
+        "D": "Verapamil",
+        "E": "Sumatriptan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Propranolol). Ringkasan klinis: K L A S I F I K A S I MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A Teori vaskular ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala Teori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Propranolol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Amytriptiline kurang tepat karena Tata laksana preventif pada nyeri kepala tipe tegang (tension type headache).",
+        "C": "SALAH. Carbamazepine kurang tepat karena Tata laksana untuk neuralgia trigeminal.",
+        "D": "SALAH. Verapamil kurang tepat karena Tata laksana preventif nyeri kepala klaster (cluster type headache).",
+        "E": "SALAH. Sumatriptan kurang tepat karena Tata laksana abortif spesifik untuk migrain."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 20 tahun dibawa ibunya ke poliklinik kejiwaan karena tampak murung. Pasien lebih suka menyendiri, terkadang tiba-tiba menangis sendiri tanpa sebab, malas makan, dan tidak mau keluar rumah. Keluhan dirasakan sejak 2 bulan lalu semenjak pasien diputuskan oleh pacarnya. Selain itu pasien juga merasa bahwa ada yang berniat ingin membunuhnya sehingga pasien takut keluar rumah. Terapi farmakologis yang tepat untuk pasien saat ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidone",
+        "B": "Risperidone + fluoksetin",
+        "C": "Sertraline",
+        "D": "Sertraline + litium",
+        "E": "Carbamazepine"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Risperidone + fluoksetin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOAFEKTIF DEFINISI Skizofrenia dan gangguan afektif sama-sama menonjol pada saat yang bersamaan (simultaneously), atau dalam beberapa hari yang satu sesudah yang lain, dalam satu episode penyakit yang sama. 3A TIPE MANIK TIPE DEPRESIF TIPE CAMPURAN ;  Episode tipe manik yang tunggal atau berulang ;  Afek meningkat secara menonjol + iritabilitas ;  Ada episode depresi yang tunggal atau berulang ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidone kurang tepat karena Antipsikotik saja, kurang tepat.",
+        "B": "BENAR. Risperidone + fluoksetin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Sertraline kurang tepat karena SSRI saja, kurang tepat.",
+        "D": "SALAH. Sertraline + litium kurang tepat karena Pada skizoafektif, dibutuhkan antipsikotik.",
+        "E": "SALAH. Carbamazepine kurang tepat karena Mood stabilizer saja, kurang tepat."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "MED+QUIZ – 10 Seorang laki-laki berusia 25 tahun dibawa ke IGD oleh keluarganya karena sedang mengalami kejang sejak 10 menit yang lalu, awalnya kejang hanya pada lengan dan tungkai kanan namun kemudian seluruh tubuh kaku dan kelojotan, Keluarga mengatakan ini pertama kali pasien kejang. TD 140/90, HR 110, RR 24, T 37.2, SpO2 95%. Pemeriksaan fisik didapatkan pasien masih dalam kondisi kejang tonik-klonik generalisata, terdapat buih pada mulut, dan penurunan kesadaran. Hasil pemeriksaan penunjang: GDS 110. Apakah tatalaksana yang paling tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenobarbital 20 mg/kgBB IV",
+        "B": "Fenitoin 20 mg/kgBB IV",
+        "C": "Diazepam 10 mg IV",
+        "D": "Karbamazepin 200 mg PO",
+        "E": "Asam Valproat 40 mg/kgBB IV"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami kejang fokal yang berlanjut menjadi tonik-klonik generalisata selama 10 menit dan masih berlangsung saat tiba di IGD, sehingga memenuhi kriteria status epileptikus (durasi ≥5 menit). Dengan kadar glukosa darah normal (GDS 110 mg/dL), penyebab hipoglikemia akut dapat disingkirkan. Tata laksana lini pertama untuk menghentikan aktivitas kejang segera pada status epileptikus adalah pemberian benzodiazepin parenteral, yaitu diazepam 10 mg intravena secara perlahan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenobarbital digunakan sebagai terapi lini kedua atau ketiga bila kejang refrakter terhadap benzodiazepin dan fenitoin/valproat.",
+        "B": "SALAH. Fenitoin merupakan antikonvulsan lini kedua yang diberikan setelah benzodiazepin apabila kejang tidak berhenti atau untuk mencegah kekambuhan kejang.",
+        "C": "BENAR. Kejang aktif yang berlangsung ≥5 menit merupakan status epileptikus dan tatalaksana emergensi lini pertama di IGD adalah pemberian benzodiazepin seperti diazepam 10 mg intravena.",
+        "D": "SALAH. Karbamazepin sediaan oral tidak boleh diberikan pada pasien yang sedang mengalami kejang dan penurunan kesadaran karena risiko aspirasi serta tidak bekerja sebagai obat abortif akut.",
+        "E": "SALAH. Asam valproat intravena merupakan salah satu opsi lini kedua untuk status epileptikus setelah pemberian benzodiazepin, bukan terapi inisial."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "An. H perempuan 7 tahun, dibawa oleh orang tuanya karena keluhan sering bengong saat beraktivitas, seperti sedang menulis atau berbicara, dengan tatapan kosong selama beberapa detik. Kejadian ini dapat terjadi berulang kali dalam sehari, berlangsung singkat (<10 detik), dan tidak disertai kaku kelojotan, jatuh, atau fase bingung setelahnya. Setelah episode selesai, anak kembali beraktivitas seperti biasa dan prestasi akademik sebelumnya normal. Pemeriksaan fisik dan neurologis dalam batas normal. EEG menunjukkan generalized 3 Hz spike-and-wave discharge. Apakah tatalaksana paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenitoin",
+        "B": "Fenobarbital",
+        "C": "Diazepam",
+        "D": "Asam valproat",
+        "E": "Karbamazepin SKDI DIAGNOSIS: Kejang Absans"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kejang absans ditandai oleh hilangnya kesadaran sesaat berupa tatapan kosong berulang tanpa komponen motorik maupun konfusi pascaiktal, yang terkonfirmasi melalui pola EEG 3 Hz spike-and-wave. Pengenalan dini dan terapi yang tepat sangat penting agar tidak mengganggu konsentrasi serta prestasi akademik anak di sekolah. Asam valproat adalah antikonvulsan spektrum luas yang menjadi lini utama untuk mengendalikan kejang absans.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenitoin bekerja pada kanal natrium untuk kejang fokal atau tonik-klonik umum dan dapat memperparah kejang absans.",
+        "B": "SALAH. Fenobarbital tidak efektif mengontrol kejang absans dan berdampak negatif terhadap fungsi belajar anak.",
+        "C": "SALAH. Diazepam digunakan sebagai terapi abortif kejang akut di layanan gawat darurat, bukan terapi pengendali jangka panjang kejang absans.",
+        "D": "BENAR. Asam valproat efektif menekan cetusan 3 Hz spike-and-wave pada sirkuit talamokortikal sehingga menjadi pilihan tepat untuk kejang absans.",
+        "E": "SALAH. Karbamazepin dapat memperburuk kejang absans maupun kejang mioklonik akibat blokade kanal natrium yang tidak sesuai patofisiologi talamokortikal."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang ibu berusia 26 tahun datang ke poli jiwa 4 minggu setelah melahirkan anak pertamanya. Pasien mengeluh sering merasa sedih, menangis tanpa sebab, merasa tidak mampu merawat bayinya, dan merasa bersalah karena menjadi ibu yang buruk. Keluhan sudah berlangsung sejak bayi lahir dan semakin berat. Pasien juga menyatakan kehilangan minat, sulit tidur, dan cepat lelah. Keluhan sudah dialami 2 minggu terakhir. Tidak ada keluhan mendengar suara, melihat bayangan, maupun keinginan bunuh diri. Status psikiatri didapatkan afek depresi dan mood hipotimia. Apa tatalaksana yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Edukasi bahwa kondisi ini wajar dialami ibu setelah melahirkan",
+        "B": "Psikoterapi singkat tanpa obat",
+        "C": "Pemberian antipsikotik",
+        "D": "Edukasi keluarga dan pemberian antidepresan",
+        "E": "Rujuk ke psikiater karena kegawatdaruratan jiwa"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami mood hipotimia, afek depresi, perasaan bersalah, anhedonia, gangguan tidur, dan kelelahan selama lebih dari dua minggu pascapersalinan tanpa gejala psikotik maupun ide bunuh diri, sehingga didiagnosis sebagai depresi pascapersalinan. Penatalaksanaan komprehensif meliputi pemberian antidepresan yang aman bagi ibu menyusui serta edukasi dan pelibatan dukungan keluarga.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kondisi ini bukan sekadar baby blues karena berlangsung lebih dari 2 minggu dengan gejala depresi lengkap, sehingga tidak cukup hanya dengan edukasi normalisasi.",
+        "B": "SALAH. Psikoterapi saja kurang memadai pada depresi pascapersalinan dengan gejala sedang-berat yang mengganggu fungsi perawatan bayi.",
+        "C": "SALAH. Antipsikotik tidak diindikasikan karena pasien tidak menunjukkan gejala psikotik seperti halusinasi atau waham.",
+        "D": "BENAR. Depresi pascapersalinan (postpartum depression) ditatalaksana dengan pemberian antidepresan (terutama golongan SSRI yang aman untuk menyusui) disertai edukasi serta dukungan keluarga dan psikoterapi.",
+        "E": "SALAH. Pasien tidak memiliki ideasi atau percobaan bunuh diri maupun risiko membahayakan bayi secara akut sehingga tidak termasuk kegawatdaruratan psikiatri yang membutuhkan rujukan emergensi."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 38 tahun dibawa ke poliklinik oleh keluarganya setelah membeli banyak perhiasan dan membagikan seluruh uangnya. Pasien terlihat sangat bersemangat sudah sejak 1 minggu yang lalu. Keluhan ini menganggu pekerjaannya karena pasien lebih memilih belanja terus menerus. Menurut keluarga pasien, sebelumnya pasien mengalami kekalahan dalam pemilihan wakil rakyat dan terdapat fase lebih dari 1 bulan sedih terus menerus hingga melakukan percobaan bunuh diri. Apakah terapi yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gabapentin",
+        "B": "Olanzapine",
+        "C": "Lamotrigine",
+        "D": "Midazolam",
+        "E": "Diazepam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Olanzapine). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. GANGGUAN BIPOLAR DEFINISI ;  Episode berulang (sekurang-kurangnya dua episode) dimana afek pasien dan tingkat aktivitasnya jelas terganggu ;  Pada waktu tertentu terdiri dari peningkatan afek disertai penambahan energi dan aktivitas (mania atau hipomania), dan pada waktu lain berupa penurunan afek disertai pengurangan energi dan aktivitas (depresi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gabapentin kurang tepat karena Tidak direkomendasikan.",
+        "B": "BENAR. Olanzapine merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Lamotrigine kurang tepat karena Tidak direkomendasikan.",
+        "D": "SALAH. Midazolam kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Diazepam kurang tepat karena BZD, untuk terapi middle insomnia."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 22 tahun dibawa ke IGD dengan keluhan kedua tungkai terasa lemah dan kesemutan sejak 4 hari lalu, yang kini menjalar ke kedua lengan sehingga sulit mengangkat benda. Dua minggu sebelumnya pasien mengalami diare cair selama 3 hari yang sembuh sendiri. Pada pemeriksaan fisik didapatkan TD 124/80 mmHg, N 88x/menit, RR 20x/menit; kekuatan motorik tungkai 2/2, lengan 3/3, arefleksia pada keempat ekstremitas, dan refleks patologis Babinski negatif. Temuan pemeriksaan analisis cairan serebrospinal yang paling khas pada kondisi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pleiositosis dominan polimorfonuklear dengan kadar glukosa sangat rendah",
+        "B": "Pleiositosis dominan limfosit dengan kadar glukosa rendah dan xantokromia",
+        "C": "Kadar protein normal dengan peningkatan mencolok jumlah sel mononuklear",
+        "D": "Peningkatan kadar protein bermakna tanpa disertai peningkatan jumlah leukosit",
+        "E": "Ditemukannya eritrosit dalam jumlah masif yang tidak menjernih pada tiga tabung"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kelemahan motorik simetris yang bersifat asendens, arefleksia, dan parestesia ringan setelah riwayat infeksi gastrointestinal mengarah pada sindrom Guillain-Barré (SGB). Reaksi autoimun pascainfeksi (sering terkait Campylobacter jejuni) memicu demielinasi radiks saraf dan saraf perifer akut. Pada pungsi lumbal, temuan klasik SGB yang biasanya muncul mulai minggu kedua adalah disosiasi sitoalbuminik berupa peningkatan protein tanpa pleiositosis bermakna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pleiositosis dominan polimorfonuklear disertai hipoglikorakia merupakan temuan khas meningitis bakterialis akut, bukan sindrom Guillain-Barré.",
+        "B": "SALAH. Pleiositosis dominan limfosit dengan glukosa rendah lebih mengarah pada meningitis tuberkulosis atau meningitis jamur.",
+        "C": "SALAH. Peningkatan sel mononuklear dengan protein normal atau sedikit meningkat lebih sesuai untuk meningitis virus atau ensefalitis viral.",
+        "D": "BENAR. Disosiasi sitoalbuminik berupa peningkatan kadar protein LCS tanpa kenaikan jumlah leukosit yang berarti terjadi akibat inflamasi dan demielinasi radiks saraf perifer yang mengganggu sawar darah-saraf.",
+        "E": "SALAH. Eritrosit masif dalam jumlah menetap di tiga tabung merupakan ciri khas perdarahan subaraknoid pada analisis cairan serebrospinal."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita usia 27 tahun dibawa ke IGD karena mengalami kejang sejak 10 menit lalu. Sebelum kejang, pasien berteriak dan kemudian kaku seluruh tubuh kemudian badan pasien kelojotan. Setelah kejang, pasien tampak mengantuk dan tertidur lama. Pasien diketahui memiliki riwayat epilepsy namun sudah jarang kambuh sehingga pasien tidak mengkonsumsi obat sesuai anjuran. Pada pemeriksaan fisik didapatkan tekanan darah 130/90 mmHg, HR 99x/menit, RR 19x/menit, dan suhu 36.9 C. Apakah jenis kejang pada pasein ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejang atonik",
+        "B": "Kejang petit mal",
+        "C": "Kejang umum klonik",
+        "D": "Kejang parsial menjadi umum",
+        "E": "Kejang grand mal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kejang grand mal). Ringkasan klinis: EPILEPSI PERDOSSI., 2014. Pedoman Tatalaksana Epilepsi. Edisi 5. Surabaya: Airlangga University Press 3A ;  Epilepsi → keadaan yang ditandai oleh bangkitan epilepsi berulang berselang lebih dari 24 jam yang timbul tanpa provokasi. ;  Bangkitan epilepsi → manifestasi klinis yang disebabkan oleh aktivitas listrik yang abnormal dan berlebihan dari sekelompok neuron di otak. KLASIFIKASI Fisher RS, Acevedo C, Arzimanoglou A, Bocagz A, Cross JH, Elger CE, dkk.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejang atonik kurang tepat karena Hilangnya tonus otot tanpa didahului kejang mioklonik atautonik yang berlangsung ≥1-2 detik.",
+        "B": "SALAH. Kejang petit mal kurang tepat karena Hilangnya kesadaran yang bersifat sementara.",
+        "C": "SALAH. Kejang umum klonik kurang tepat karena Sentakan mioklonik sekelompok otot dengan pengulangan secara teratur lebih kurang 2-3 siklus per detik serta berlangsung lama, biasanya melibatkan kedua sisi tubuh.",
+        "D": "SALAH. Kejang parsial menjadi umum kurang tepat karena Kejang fokal yang diikuti kejang umum.",
+        "E": "BENAR. Kejang grand mal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria berusia 57 tahun dibawa oleh keluarga karena tiba-tiba mengalami kelemahan anggota gerak kanan saat sedang lari pagi. Pasien juga tampak cadel saat bicara. Saat tiba di IGD RS, tangan dapat digerakkan kembali dan sudah dapat bicara normal. Saat ini pemeriksaan neurologis kekuatan motorik 5555/5555, tidak ditemukan kelainan sensorik, tidak ada parese nervus kranialis. Pemeriksaan EKG dalam batas normal. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alteplase",
+        "B": "Aspirin",
+        "C": "Warfarin",
+        "D": "Sianokobalamin",
+        "E": "Piridoksin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Aspirin). Ringkasan klinis: Stroke Transient IschemicAttack (TIA) Defisit neurologis berlangsung <24 Jam Reversible Ischemic Neurological Deficit (RIND) Defisit neurologis berlangsung 24 – 72 jam Stroke in Evolution (Progressing Stroke) Defisitneurologikfokal akut karena gangguan peredarandarah otak yang berlangsung progresifdan mencapai maksimaldalam beberapa jam hingga beberapa hari Stroke in Resolution Defisit neurologik fokal akut karena gangguan peredaran darah otak yang memperlihatkanperbaikan dan mencapai maksimal dalam beberapa jam sa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alteplase kurang tepat pada kasus ini (pada stroke iskemik).",
+        "B": "BENAR. Aspirin merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Warfarin kurang tepat pada kasus ini (jika dicurigai etiologi emboli).",
+        "D": "SALAH. Sianokobalamin kurang tepat pada kasus ini (vit B12, suportif saja).",
+        "E": "SALAH. Piridoksin kurang tepat pada kasus ini (vit B6, suportif saja)."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 28 tahun datang ke klinik dengan keluhan lemah pada kedua tungkai dan lengan. Pasien sempat mengalami demam dan diare 2 minggu sebelumnya, kemudian diikuti dengan kelemahan. Kelemahan dimulai dari kaki terlebih dahulu, baru 6 jam yang lalu pasien mengeluh tangan juga sulit digerakkan. Pemeriksaan tanda vital didapatkan tekanan darah 120/70 mmHg, HR 80x/menit, RR 12x/menit, dan Suhu 38 C. Pada pemeriksaan neurolgis didapatkan kekuatan motorik atas 3333/3333 dan bawah 2222/2222, refleks fisiologis menurun. Tata laksana utama kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik",
+        "B": "Intravena immunoglobulin",
+        "C": "Cholinesterase inhibitor",
+        "D": "Plasmafaresis",
+        "E": "Antiplatelet"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Intravena immunoglobulin). Ringkasan klinis: GUILLAIN BARRE SYNDROME 3A Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologi Penyakit dimana sistem kekebalan tubuh seseorang menyerang sistem saraf tepi dan menyebabkan kelemahan otot, apabila parah dapat mengakibatkan kelumpuhan, bahkan otot-otot pernapasan. PATOFISIOLOGI Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik kurang tepat karena Sudah cukup jelas.",
+        "B": "BENAR. Intravena immunoglobulin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Cholinesterase inhibitor kurang tepat karena Plasmafaresis Sudah cukup jelas.",
+        "D": "SALAH. Plasmafaresis kurang tepat karena Antikoagulan Sudah cukup jelas.",
+        "E": "SALAH. Antiplatelet kurang tepat karena Sudah cukup jelas."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang wanita, 57 tahun, datang ke IGD dengan keluhan lemas pada badan kanan sejak 2 jam yang lalu. Awalnya terasa kebas pada tangan dan kaki kanannya. Saat ini tangan dan kaki kanan tidak dapat digerakan. Pasien memiliki riwayat hipertensi dan tidak sedang minum obat rutin. Pemeriksaan fisik didapat TD 110/80, N 88x/menit, RR 20x/menit, SpO2 98%. Status neurologis parase n. VII dextra, kekuatan motorik superior ⅗, inferior ⅖. CT scan kepala non kontras tidak ditemukan gambaran perdarahan. Apa tatalaksana yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Warfarin → dapat diberikan, namun pada pasien masih dalam onset <4 jam sehingga terapi utamanya adalah trombolisis. Terapi antikoagulan etiologi kardio embolik",
+        "B": "Clopidogrel dan Aspirin → dapat diberikan, namun pada pasien masih dalam onset <4 jam sehingga terapi utamanya adalah trombolisis. Terapi antiplatelet etiologi trombolitik",
+        "C": "Alteplase",
+        "D": "Nimodipine → terapi untuk mencegah vasospasme pada SAH",
+        "E": "Nicardipin → terapi untuk menurunkan tensi pada TD >220/120 SKDI 3B DIAGNOSIS: Stroke iskemik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Stroke iskemik akut pada pasien ini dikonfirmasi oleh defisit neurologis fokal mendadak (onset 2 jam) dengan hasil CT scan kepala non-kontras yang menyingkirkan perdarahan intrakranial. Pemulihan aliran darah serebral secepat mungkin bertujuan menyelamatkan jaringan penumbra iskemik sebelum berkembang menjadi infark permanen. Tatalaksana definitif lini pertama yang memenuhi kriteria waktu (<4,5 jam) dan tekanan darah (<185/110 mmHg) adalah trombolisis intravena menggunakan alteplase.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Warfarin merupakan antagonis vitamin K yang memiliki onset lambat untuk profilaksis stroke kardioemboli dan tidak digunakan pada fase akut untuk melisiskan trombus.",
+        "B": "SALAH. Kombinasi clopidogrel dan aspirin berfungsi sebagai antiplatelet untuk pencegahan sekunder atau terapi awal bila pasien berada di luar jendela trombolisis, bukan pengganti rTPA pada onset 2 jam.",
+        "C": "BENAR. Pemberian alteplase intravena merupakan terapi reperfusi pilihan pertama pada stroke iskemik akut dalam onset <4,5 jam tanpa kontraindikasi perdarahan pada CT scan kepala.",
+        "D": "SALAH. Nimodipine diindikasikan pada pasien perdarahan subaraknoid guna mengurangi risiko iskemia serebral akibat vasospasme.",
+        "E": "SALAH. Nicardipin hanya diberikan bila tekanan darah sangat tinggi untuk memenuhi ambang keamanan trombolisis atau pada ensefalopati hipertensif, sementara TD pasien ini normal (110/80 mmHg)."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki usia 40 tahun dibawa ke poliklinik psikiatri karena seminggu terakhir tangannya terlihat sering bergerak-gerak sendiri dan terlihat lebih kaku. Selain itu langkah pasien juga menjadi kecil dan lambat. Pasien diketahui mengonsumsi obat rutin sejak 4 bulan yang lalu karena sering mendengar suara-suara yang mengutusnya untuk menegakkan keadilan di bumi. Pasien merasa bahwa dirinya adalah titisan Zeus dan memiliki kewajiban untuk menyelamatkan manusia. Terapi farmakologi yang dapat diberikan untuk memperbaiki gejala pasien saat ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klozapin",
+        "B": "Sulfas atropin",
+        "C": "Lorazepam",
+        "D": "Chlorpromazine",
+        "E": "Triheksilfenidil"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Triheksilfenidil). Ringkasan klinis: SINDROMA EKSTRAPIRAMIDAL ;  Parkinsonisme ;  Diskinesia tardiff ;  Distonia akut ;  Akatisia 4 Sumber : Stahl’s Essential Psychopharmacology Keputusan Menteri Kesehatan Republik Indonesia. No HK.02.02/MENKES/73/2015 PARKINSONISME DEFINISI ;  Resting tremor (tremor yang muncul saat istirahat) ;  Rigiditas ;  Akinesia (sulit bergerak) ;  Postural instability ;  Wajah topeng (mimik wajah menurun) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klozapin kurang tepat karena Pilihan untuk diskinesia tardif.",
+        "B": "SALAH. Sulfas atropin kurang tepat karena Pilihan untuk distonia akut.",
+        "C": "SALAH. Lorazepam kurang tepat karena Pilihan untuk akatisia.",
+        "D": "SALAH. Chlorpromazine kurang tepat karena APG 1.",
+        "E": "BENAR. Triheksilfenidil merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 68 tahun dibawa oleh keluarganya ke poliklinik karena sering merasa lupa yang memberat sejak 1 tahun terakhir. Saat ini aktivitas sehari-hari pasien harus dibantu oleh keluarganya. Pasien diketahui memiliki riwayat stroke 5 tahun yang lalu dan saat ini sedang dalam pengobatan dengan dokter saraf. Tidak terdapat keluhan demam, nyeri kepala, dan trauma. Pemeriksaan tanda vital dalam batas normal. Dari pemeriksaan MMSE didapatkan skor 12. Tata laksana apa yang paling tepat untuk mengatasi keluhan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Citicolin",
+        "B": "Mecobalamin",
+        "C": "Piridostigmin",
+        "D": "Levodopa",
+        "E": "Donepezil"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Donepezil). Ringkasan klinis: K L A S I F I K A S I DEMENSIA Pengurus Besar Ikatan Dokter Indonesia. 2017. Panduan Praktik Klinis Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, Edisi I 3A ;  Sindrom akibat penyakit otak yang bersifat kronik progresif, ditandai dengan kemunduran fungsi kognitif multipel, termasuk daya ingat (memori), daya pikir, daya tangkap (komprehensi), kemampuan belajar, orientasi, kalkulasi, visuospasial, bahasa, dan daya nilai. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Citicolin kurang tepat karena Fraktur 1/3 distal os femur dextra Fraktur pada pertengahan shaft os tibia.",
+        "B": "SALAH. Mecobalamin kurang tepat karena Fraktur Salter Harris Tipe 1 Pemisahan total fisis tanpa patah tulang akibat gaya potong.",
+        "C": "SALAH. Piridostigmin kurang tepat karena Fraktur Salter Harris Tipe 4 Fr. Intra-artikuler : fr. menerobos permukaan sendi, episfisis, fisis, dan metafisis.",
+        "D": "SALAH. Levodopa kurang tepat karena Fraktur Salter Harris Tipe 3 Fr. Intra-artikuler : fr. berjalan dari permukaan sendi, menerobos epifisis, lalu memotong sepanjang fisis.",
+        "E": "BENAR. Donepezil merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 29 tahun datang dengan keluarganya. Pasien dikeluhkan keluarganya membagikan seluruh uangnya setelah berbelanja barang-barang antik. Pasien juga berdandan berlebihan dan jarang sekali tidur dalam 2 minggu terakhir. Pasien 4 bulan lalu mengalami kekalahan dalam pemilu dan karena terlalu sedih, dalam sebulan setelahnya pasien mengurung diri di kamar tidak mau makan minum dan hampir melakukan percobaan bunuh diri. Apakah terapi lini pertama yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidon kombinasi Carbamazepine",
+        "B": "Olanzapine kombinasi Carbamazepine",
+        "C": "Klozapine saja",
+        "D": "Litium carbonate saja",
+        "E": "Haloperidol kombinasi divalproat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Litium carbonate saja). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. GANGGUAN BIPOLAR DEFINISI ;  Episode berulang (sekurang-kurangnya dua episode) dimana afek pasien dan tingkat aktivitasnya jelas terganggu ;  Pada waktu tertentu terdiri dari peningkatan afek disertai penambahan energi dan aktivitas (mania atau hipomania), dan pada waktu lain berupa penurunan afek disertai pengurangan energi dan aktivitas (depresi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidon kombinasi Carbamazepine kurang tepat karena Tidak direkomendasikan.",
+        "B": "SALAH. Olanzapine kombinasi Carbamazepine kurang tepat karena Tidak direkomendasikan.",
+        "C": "SALAH. Klozapine saja kurang tepat karena Lini ke 3.",
+        "D": "BENAR. Litium carbonate saja merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Haloperidol kombinasi divalproat kurang tepat karena Lini ke 3."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita berusia 74 tahun dibawa ke IGD RS dengan keluhan lengan dan tungkai lemas sejak 1 hari yang lalu. Pemeriksaan fisik didapatkan GCS E4V5M6, TD 180/110 mmHg, HR 84x/menit regular, RR 20x/menit, dan suhu 36,9. Terdapat riwayat hipertensi dan DM sejak 3 tahun yang lalu. Pemeriksaan neurologis didapatkan kekuatan motoric 4444/5555. Hasil pemeriksaan CT scan didapatkan gambaran hipodens di hemisfer serebri sinistra. Apakah tata laksana farmakologi awal yang tepat untuk diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Citicholine",
+        "B": "DAPT",
+        "C": "Warfarin",
+        "D": "r-TPA",
+        "E": "Nicardipine IV"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (DAPT). Ringkasan klinis: KONSEP CEREBROVASCULAR ACCIDENT (CVA) / STROKE Per Definisi “Defisit neurologik akut (mendadak), bersifat fokal serebral, spinal, atau retinal berdasarkan pencitraan patologis dan/atau bukti klinis yang berlangsung selama ≥24 jam karena hanya oleh gangguan vaskular” (AHA/ASA, 2013) SEMUA KRITERIA HARUS TERPENUHI ! 1. Klasifikasi Stroke 1. Iskemik (akibat penyumbatan pembuluh darah). Bentuk klinis : thrombosis dan embolik. 2. Hemoragik (akibat pecahnya pembuluh darah).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Citicholine kurang tepat karena Diberikan sebagai neuroprotector pada kasusCVA.",
+        "B": "BENAR. DAPT merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Warfarin kurang tepat karena Diberikan pada pasien stroke iskemik akibatemboli.",
+        "D": "SALAH. r-TPA kurang tepat karena Diberikan pada pasien stroke iskemik yangterindikasi trombolitik.",
+        "E": "SALAH. Nicardipine IV kurang tepat karena Diberikan bila tensi >220/120 mmHg."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki, usia 41 tahun, datang dengan keluhan nyeri kepala sejak 2 hari yang lalu. Nyeri kepala hilang timbul, terasa seperti ditekan, di hampir seluruh kepala, dan membaik dengan istirahat. Tidak ada keluhan mual/muntah, pandangan buram, dan diperberat dengan aktivitas. Pasien aktivitas sehari-hari berada di depan komputer karena mengajar online. Pemeriksaan fisik didapatkan TD 130/75 mmHg, N 77x/menit, RR 19x/menit, SpO2 98%. Status lokalis teraba tegang pada otot perikranial. Apa edukasi yang tepat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan peregangan setelah bekerja dalam waktu yang lama",
+        "B": "Hindari merokok → edukasi pencegahan untuk cluster headache",
+        "C": "Mengatur pola tidur dan tidak begadang → edukasi pencegahan untuk migraine",
+        "D": "Hindari makanan berbahan dasar susu seperti keju dan coklat → edukasi pencegahan untuk migraine",
+        "E": "Hindari minum alkohol berlebihan → edukasi pencegahan untuk cluster headache karena alkohol vasodilator SKDI 4A DIAGNOSIS: Type-tension Headache"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gambaran klinis nyeri kepala bilateral seperti terikat atau ditekan, membaik dengan istirahat, tanpa gejala penyerta migrain, serta adanya spasme otot perikranial menunjukkan tension-type headache (TTH). Aktivitas menatap layar komputer dalam waktu lama menyebabkan ketegangan muskuloskeletal daerah servikal dan perikranial. Penatalaksanaan mencakup terapi simtomatik dengan analgesik lini pertama serta intervensi nonfarmakologis berupa peregangan otot dan perbaikan ergonomi kerja.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peregangan setelah bekerja lama di depan komputer membantu mengurangi spasme otot perikranial dan leher yang menjadi pencetus tension-type headache.",
+        "B": "SALAH. Menghindari merokok merupakan salah satu edukasi pencegahan untuk pasien cluster headache.",
+        "C": "SALAH. Mengatur pola tidur dan tidak begadang lebih spesifik dianjurkan untuk mencegah serangan migrain.",
+        "D": "SALAH. Menghindari makanan berbahan dasar susu seperti keju dan cokelat merupakan pencegahan pemicu pada pasien migrain.",
+        "E": "SALAH. Menghindari konsumsi alkohol berlebihan merupakan edukasi pencegahan cluster headache karena sifat vasodilatornya dapat memicu serangan nyeri kepala klaster."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "© FDI2021 Seorang pria berusia 38 tahun datang dengan keluhan kejang sekitar 30 menit sebelum masuk rumah sakit dengan durasi <5 menit. Setelah kejang pasien sempat merasa lemas dan bingung, namun saat ini sudah kembali sadar penuh. Pasien merupakan pasien epilepsi dan rutin mengosumsi asam valproat dan asam folat. Dokter berencana mengganti obat antiepilepsi dengan obat yang memiliki mekanisme terhadap kanal sodium. Obat yang bekerja pada reseptor GABA adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lamotrigine",
+        "B": "Topiramate",
+        "C": "Fenitoin NILA8482",
+        "D": "Karbamazepin",
+        "E": "Fenobarbital"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Fenobarbital). Ringkasan klinis: C. Fenobarbital Seorang pria berusia 38 tahun datang dengan keluhan kejang sekitar 30 menit sebelum masuk rumah sakit dengan durasi <5 menit. Setelah kejang pasien sempat merasa lemas dan bingung, namun saat ini sudah kembali sadar penuh. Pasien merupakan pasien epilepsi dan rutin mengosumsi asam valproat dan asam folat. Dokter berencana mengganti obat antiepilepsi dengan obat yang memiliki mekanisme terhadap kanal sodium. Obat yang bekerja pada reseptor GABA adalah... NILA8482 EPILEPSI ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lamotrigine kurang tepat karena tidak tepat, bekerja dengan mempengaruhi kanal sodium.",
+        "B": "SALAH. Topiramate kurang tepat karena tidak tepat, bekerja dengan mempengaruhi kanal sodium.",
+        "C": "SALAH. Fenitoin NILA8482 kurang tepat karena Fenitoin → tidak tepat, bekerja dengan mempengaruhi kanal sodium NILA8482.",
+        "D": "SALAH. Karbamazepin kurang tepat karena tidak tepat, bekerja dengan mempengaruhi kanal sodium.",
+        "E": "BENAR. Fenobarbital merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 43 tahun bekerja sebagai penjahit datang ke poliklinik dengan keluhan kesemutan dan nyeri pada ibu jari, jari telunjuk, dan jari tengah tangan kanan sejak 4 bulan lalu. Keluhan memberat pada malam hari hingga sering membangunkan pasien dari tidur dan membaik sementara setelah tangan dikibas-kibaskan. Pada pemeriksaan fisik ditemukan tanda Tinel dan tes Phalen positif pada pergelangan tangan kanan disertai atrofi ringan otot tenar. Saraf perifer yang mengalami kompresi pada kasus ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nervus ulnaris",
+        "B": "Nervus radialis",
+        "C": "Nervus medianus",
+        "D": "Nervus aksilaris",
+        "E": "Nervus muskulokutaneus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Parestesia dan nyeri pada tiga setengah jari sisi radial (ibu jari, telunjuk, jari tengah, dan setengah sisi radial jari manis) yang memberat malam hari dan berkurang saat tangan dikibaskan (tanda Flick) adalah gambaran khas carpal tunnel syndrome (CTS). Gerakan berulang pergelangan tangan memicu peningkatan tekanan di dalam kanalis karpalis yang menekan nervus medianus. Temuan positif pada uji Tinel dan Phalen serta atrofi tenar pada kasus kronik semakin mengonfirmasi jebakan nervus medianus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nervus ulnaris mempersarafi jari kelingking dan sisi ulnar jari manis serta melewati kanalis Guyon atau terowongan kubiti, bukan kanalis karpalis.",
+        "B": "SALAH. Nervus radialis mempersarafi otot ekstensor lengan bawah serta sensibilitas dorsum manus sisi radial dan tidak melewati kanalis karpalis.",
+        "C": "BENAR. Nervus medianus melewati kanalis karpalis di pergelangan tangan dan mempersarafi sensibilitas sisi palmar tiga setengah jari radial serta otot-otot tenar.",
+        "D": "SALAH. Nervus aksilaris mempersarafi otot deltoid dan teres minor di daerah bahu, bukan tangan.",
+        "E": "SALAH. Nervus muskulokutaneus mempersarafi otot kompartemen anterior lengan atas dan sensibilitas lateral lengan bawah tanpa menjalar ke jari tangan."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Neurologi dan Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 50 tahun, dibawa ke IGD dengan keluhan penurunan kesadaran dan tidak merespon ketika ditepuk-tepuk oleh temannya. Menurut teman pasien, pasien ditemukan di atas kasur dan di sekitarnya didapatkan bungkus obat alprazolam 100 butir. Pada saat pemeriksaan didapatkan TD 70/50 mmHg, HR 52x/menit, RR 6x/menit, suhu afebris. Antidotum yang sesuai pada kasus di atas adalah...\u0000",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Natrium bikarbonat",
+        "B": "Natrium tiosulfat",
+        "C": "Flumazenil",
+        "D": "Naltrexone",
+        "E": "Metamfetamin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penurunan kesadaran disertai hipotensi, bradikardia, dan depresi napas berat (RR 6 kali/menit) dengan bukti bungkus alprazolam menunjukkan intoksikasi benzodiazepin. Benzodiazepin meningkatkan frekuensi pembukaan kanal klorida melalui reseptor GABA-A sehingga menyebabkan depresi sistem saraf pusat menyeluruh. Penatalaksanaan prioritas adalah stabilisasi jalan napas dan ventilasi (ABC), disertai pemberian antidotum spesifik flumazenil (antagonis kompetitif reseptor benzodiazepin pada kompleks reseptor GABA-A) secara hati-hati bila tidak ada kontraindikasi seperti riwayat kejang atau ko-ingesti antidepresan trisiklik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Natrium bikarbonat digunakan sebagai antidotum pada keracunan antidepresan trisiklik atau salisilat, bukan benzodiazepin.",
+        "B": "SALAH. Natrium tiosulfat merupakan antidotum untuk kasus keracunan sianida.",
+        "C": "BENAR. Pasien mengalami intoksikasi berat benzodiazepin (alprazolam) dengan depresi napas, hipotensi, bradikardia, dan penurunan kesadaran sehingga antidotum spesifiknya adalah flumazenil.",
+        "D": "SALAH. Naltrexone adalah antagonis reseptor opioid yang dipakai untuk terapi rumatan adiksi opioid atau alkohol, sedangkan antidotum intoksikasi opioid akut adalah nalokson.",
+        "E": "SALAH. Metamfetamin adalah zat stimulan yang tidak pernah digunakan sebagai antidotum pada overdosis benzodiazepin."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki usia 47 tahun dibawa istrinya ke poliklinik mengeluhkan adanya perubahan perilaku pada suaminya. Sejak 1 bulan lalu pasien tidak pernah tidur dan sering membelanjakan uangnya untuk membeli jas dengan harga mahal. Hal ini terjadi semenjak pasien mengaku mendapatkan telfon dari Joe Biden bahwa ia diundang untuk datang ke White House. Pemeriksaan fisik dalam batas normal. Terapi yang tepat pada kondisi tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Aripriprazol PO",
+        "B": "Litium IM",
+        "C": "Sertraline PO",
+        "D": "Diazepam PO",
+        "E": "Haloperidol PO"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Haloperidol PO). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOAFEKTIF DEFINISI Skizofrenia dan gangguan afektif sama-sama menonjol pada saat yang bersamaan (simultaneously), atau dalam beberapa hari yang satu sesudah yang lain, dalam satu episode penyakit yang sama. 3A TIPE MANIK TIPE DEPRESIF TIPE CAMPURAN ;  Episode tipe manik yang tunggal atau berulang ;  Afek meningkat secara menonjol + iritabilitas ;  Ada episode depresi yang tunggal atau berulang ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Aripriprazol PO kurang tepat karena Obat benar, sediaan salah.",
+        "B": "SALAH. Litium IM kurang tepat karena Obat benar, sediaan salah.",
+        "C": "SALAH. Sertraline PO kurang tepat karena Obat salah, sediaan benar.",
+        "D": "SALAH. Diazepam PO kurang tepat karena Obat benar, sediaan salah.",
+        "E": "BENAR. Haloperidol PO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 34 tahun datang ke poliklinik dengan keluhan sering merasa tidak berenergi. Sejak 2 bulan terakhir pasien menjadi malas untuk bersosialisasi dan melakukan hobi yang dulu ia sukai. Pasien juga merasa sedih terus-menerus dan tidak nafsu makan. Keluhan ini dirasakan sejak suami pasien meninggal 2 bulan lalu. Pemeriksaan status mental didapatkan mood hipotimik dan afek depresif. Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Alprazolam",
+        "C": "Lithium",
+        "D": "Fluoksetin",
+        "E": "Risperidon"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Fluoksetin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol kurang tepat karena APG 1.",
+        "B": "SALAH. Alprazolam kurang tepat karena BZD, antianxietas.",
+        "C": "SALAH. Lithium kurang tepat karena Mood stabilizer, untuk gangguan bipolar.",
+        "D": "BENAR. Fluoksetin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Risperidon kurang tepat karena APG 2."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 35 tahun datang ke poliklinik dengan keluhan nyeri pada pelipis kiri sejak 7 hari yang lalu. Nyeri dirasakan berulang selama 1 bulan terakhir. Sebelumnya nyeri, pasien seperti melihat kilatan-kilatan cahaya. Selama nyeri, pasien tidak tahan dengan suara bising dan cahaya matahari. Pemeriksaan tanda vital didapatkan tekanan darah 120/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Terapi farmakologi profilaksis apakah yang dapat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam valproat",
+        "B": "Kalium diklofenak",
+        "C": "Ergotamin",
+        "D": "Verapamil",
+        "E": "Sumatriptan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Asam valproat). Ringkasan klinis: MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A Teori vaskular (Migrain tanpa aura) ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala Teori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asam valproat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Kalium diklofenak kurang tepat karena Tata laksana abortif non spesifik untuk migrain.",
+        "C": "SALAH. Ergotamin kurang tepat karena Tata laksana abortif spesifik untuk migrain.",
+        "D": "SALAH. Verapamil kurang tepat karena Tata laksana preventif nyeri kepala klaster (cluster type headache).",
+        "E": "SALAH. Sumatriptan kurang tepat karena Tata laksana abortif spesifik untuk migrain."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Laki-laki usia 68 tahun dibawa ke IGD setelah tiba-tiba mengeluhkan mual muntah serta sesak sejak 1 jam yang lalu. Saat sampai di IGD pasien tiba-tiba mengamuk dan bicara kacau, ia mengira perawat adalah malaikat pencabut nyawa dan mencabut infus yang sudah dipasang. Pasien merasa infus yang dipasang diinjeksi oleh racun yang memperparah keluhan pasien. Pasien memiliki riwayat DM tipe 2 namun tidak rutin menggunakan insulinnya. Pemeriksaan GDS 540 mg/dL. Terapi yang dapat diberikan pada kondisi pasien tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol dekanoat 5 mg",
+        "B": "Haloperidol tablet 0,5 mg",
+        "C": "Haloperidol HCL 5 mg",
+        "D": "Risperidone injeksi 2,5 mg",
+        "E": "Olanzapin injeksi 10 mg"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Haloperidol HCL 5 mg). Ringkasan klinis: K L A S I F I K A S I Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. Keputusan Menteri Kesehatan Republik Indonesia. No HK.02.02/MENKES/73/2015 DELIRIUM DEFINISI ;  Suatu sindrom yang ditandai dengan gangguan kesadaran dan kognisi yang terjadi secara akut dan berfluktuasi. ;  Terjadi akibat gangguan organik (kondisi medis, intoksikasi, withdrawal) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol dekanoat 5 mg kurang tepat karena Haloperidoldekanoat 5 mg Sediaan ampul, 50mg/cc, long acting untuk terapirumatan.",
+        "B": "SALAH. Haloperidol tablet 0,5 mg kurang tepat karena Haloperidol tablet0,5 mg Untuk delirium tanpa agitasi.",
+        "C": "BENAR. Haloperidol HCL 5 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Risperidone injeksi 2,5 mg kurang tepat karena Risperidone injeksi2,5 mg Untuk psikotik gejala negatif, dosis yang tepat 25 mg.",
+        "E": "SALAH. Olanzapin injeksi 10 mg kurang tepat karena Untuk psikotik gejala negatif."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Laki-laki usia 38 tahun datang ke poli mengeluhkan sulit tidur sejak 1 bulan lalu. Pasien mengatakan setiap kali pasien tidur, ia akan terbangun lagi dalam beberapa jam kemudian. Pasien mengatakan masih dapat tidur kembali namun dalam beberapa jam akan bangun kembali. Siklus tidur ini terus menerus berulang hingga membuat pasien sulit berkonsentrasi di siang hari dan tidak bersemangat. Apakah tatalaksana yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam",
+        "B": "Modafinil",
+        "C": "Amitriptilin",
+        "D": "Alprazolam",
+        "E": "Triazolam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Diazepam). Ringkasan klinis: K L A S I F I K A S I GANGGUAN TIDUR NON ORGANIK DISOMNIA INSOMNIA HIPERSOMNIA GANGGUAN JADWAL TIDUR JAGA Sulit masuk tidur atau mempertahanakan tidur, atau kualitas tidur yang buruk Rasa kantuk pada siang hari yang berlebihan Pola tidur jaga tidak seirama dengan tidur jaga yang normal bagi masyarakat Terjadi minimal 3 kali dalam seminggu, selama minimal 1 bulan Terjadi setiap hari selama > 1 bulan atau berulang Insomnia saat orang tidur, hipersomnia saat orang bangun, dialami hampir setiap hari selama minimal 1 bu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Diazepam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Modafinil kurang tepat karena Terapi untuk hipersomnia.",
+        "C": "SALAH. Amitriptilin kurang tepat karena Terapi untuk late insomnia.",
+        "D": "SALAH. Alprazolam kurang tepat karena Terapi untuk early insomnia.",
+        "E": "SALAH. Triazolam kurang tepat karena Terapi untuk early insomnia."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang pasien laki-laki berusia 65 tahun datang diantar keluarganya ke IGD karena mengeluhkan nyeri ulu hati dan keringat dingin sejak 4 jam yang lalu. Pasien memiliki riwayat merokok dan penyakit diabetes yang tidak rutin minum obat. Dokter IGD merupakan dokter junior dan hanya memberikan obat lambung kepada pasien. Tidak berapa lama pasien mengalami perburukan dan meninggal dunia. Kejadian ini menyebabkan dokter tersebut dipidana. Insiden tersebut termasuk…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perbuatan yang disengaja",
+        "B": "Percobaan pembunuhan",
+        "C": "Pembunuhan berencana",
+        "D": "Culpa levis",
+        "E": "Culpa lata"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Culpa lata). Ringkasan klinis: KEMATIAN AKIBAT KEALFAAN DEFINISI Kematian yang tidak disebabkan oleh penyakit Sumber : Ango, Charissa P., dkk, 2017, Gambaran Sebab Kematian pada Kasus Kematian Tidak Wajar yang Diautopsi di RS Bhayangkara Tingkat III Manado dan RSUP Prof. Dr. R. D. Kandou Manado 2 Pembunuhan (termasuk ada upaya kekerasan di dalamnya) Pembunuhan sengaja Kecelakaan Pembunuhan Kesalahan Bunuh Diri KEMATIAN AKIBAT KEALFAAN DEFINISI ;  Pembunuhan yang tidak disengaja (pembunuhan akibat kesalahan) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perbuatan yang disengaja kurang tepat karena Tidak ada indikasi kesengajaan.",
+        "B": "SALAH. Percobaan pembunuhan kurang tepat karena Insiden ini tidak direncanakan sebelumnya.",
+        "C": "SALAH. Pembunuhan berencana kurang tepat karena Insiden ini tidak direncanakan sebelumnya.",
+        "D": "SALAH. Culpa levis kurang tepat karena Kealfaan ringan, jika pelaku tidak sampai dipidana.",
+        "E": "BENAR. Culpa lata merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 32 tahun datang ke poliklinik dengan keluhan sering merasa tidak berenergi. Sejak 2 bulan terakhir pasien enggan bersosialisasi dan sudah tidak menjalankan hobi menjahitnya. Pasien juga merasa selalu sedih dan kehilangan nafsu makan. Keluhan mulai dirasakan sejak suami pasien meninggal 2 bulan lalu. Pemeriksaan status mental didapatkan mood hipotimik dan afek depresif. Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Benzodiazepin",
+        "C": "Sertralin",
+        "D": "Risperidon",
+        "E": "Asam valproat"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Sertralin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol kurang tepat karena APG 1.",
+        "B": "SALAH. Benzodiazepin kurang tepat karena Antianxietas.",
+        "C": "BENAR. Sertralin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Risperidon kurang tepat karena APG 2.",
+        "E": "SALAH. Asam valproat kurang tepat karena Asam valprotat Mood stabilizer, untuk gangguan bipolar."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 27 tahun dibawa ke IGD RS oleh keluarganya karena ingin mengakhiri hidup dengan menggantung diri di kamar. Sejak 2 bulan lalu, pasien tampak selalu sedih dan mengurung diri di kamar. Pasien mengaku sering mendengar bisikan yang menyuruh dirinya untuk bunuh diri. Status psikiatri didapatkan halusinasi auditorik (+) dan afek depresif. Terapi farmakologis yang tepat untuk pasien saat ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidone",
+        "B": "Risperidone + fluoksetin",
+        "C": "Sertraline",
+        "D": "Sertraline + litium",
+        "E": "Carbamazepine"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Risperidone + fluoksetin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOAFEKTIF DEFINISI Skizofrenia dan gangguan afektif sama-sama menonjol pada saat yang bersamaan (simultaneously), atau dalam beberapa hari yang satu sesudah yang lain, dalam satu episode penyakit yang sama. 3A TIPE MANIK TIPE DEPRESIF TIPE CAMPURAN ;  Episode tipe manik yang tunggal atau berulang ;  Afek meningkat secara menonjol + iritabilitas ;  Ada episode depresi yang tunggal atau berulang ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidone kurang tepat karena Antipsikotik saja, kurang tepat.",
+        "B": "BENAR. Risperidone + fluoksetin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Sertraline kurang tepat karena SSRI saja, kurang tepat.",
+        "D": "SALAH. Sertraline + litium kurang tepat karena Pada skizoafektif, dibutuhkan antipsikotik.",
+        "E": "SALAH. Carbamazepine kurang tepat karena Mood stabilizer saja, kurang tepat."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Ny. S usia 35 tahun datang ke Puskesmas dengan keluhan sering merasa cemas sejak 8 bulan terakhir. Pasien kerap mengkhawatirkan berbagai hal mulai dari pekerjaan, kesehatan anak, keuangan, bahkan hal-hal kecil seperti makanan peliharaannya. Pasien mengalami keluhan ini hampir setiap hari. Pasien juga mengeluh sulit tidur, tegang otot leher, mudah lelah, sulit berkonsentrasi, dan gelisah. Pasien menyadari kekhawatirannya berlebihan, tetapi sulit mengendalikannya. Tatalaksana farmakologis yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Escitalopram 5 mg/hari Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "B": "Diazepam 2 mg/hari",
+        "C": "Haloperidol 5 mg IM",
+        "D": "Trihexyphenidyl 2 mg/hari",
+        "E": "Sertraline 50 mg/hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien memenuhi kriteria gangguan cemas menyeluruh (Generalized Anxiety Disorder/GAD) berupa kecemasan berlebih yang sulit dikendalikan hampir setiap hari selama lebih dari 6 bulan (8 bulan) disertai ketegangan otot, gangguan tidur, dan mudah lelah. Kondisi ini berkaitan dengan disregulasi neurotransmiter serotonin dan norepinefrin di sistem limbik. Tatalaksana farmakologis lini pertama adalah golongan SSRI dengan dosis standar dewasa seperti sertraline 50 mg/hari disertai psikoterapi CBT.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis terapeutik standar dewasa escitalopram untuk GAD adalah 10 mg/hari, sedangkan 5 mg merupakan dosis subterapeutik atau khusus geriatri.",
+        "B": "SALAH. Diazepam 2 mg/hari bukan terapi lini pertama jangka panjang GAD karena risiko ketergantungan dan toleransi benzodiazepin.",
+        "C": "SALAH. Haloperidol 5 mg IM adalah antipsikotik untuk kondisi psikosis akut atau agitasi berat, bukan gangguan cemas menyeluruh.",
+        "D": "SALAH. Trihexyphenidyl 2 mg/hari adalah agen antikolinergik untuk mengatasi gejala ekstrapiramidal akibat antipsikotik, bukan terapi ansietas.",
+        "E": "BENAR. Sertraline 50 mg/hari merupakan antidepresan SSRI lini pertama dengan dosis awal dewasa standar yang tepat untuk gangguan cemas menyeluruh (GAD)."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan, usia 56 tahun dibawa ke UGD oleh keluarganya dengan keluhan penurunan kesadaran. Sebelumnya pasien sempat mengeluhkan nyeri kepala saat bekerja. Riwayat trauma dan kejang disangkal, riwayat HT dan DM (+). GCS 225. Tensi 200/100, Nadi 90, RR 25, suhu 37.6. Meningeal sign -, pupil bulat isokor 3mm, defisit neurologi fokal + kesan lateralisasi ke sinistra, reflex patologis +. Apa tatalaksana yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nikardipin IV",
+        "B": "Manitol IV",
+        "C": "ISDN sublingual",
+        "D": "Aspilet",
+        "E": "Streptokinase"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Nikardipin IV). Ringkasan klinis: B. Nikardipin IV Keyword: ;  Keluhan : penurunan kesadaran. Sebelumnya pasien sempat mengeluhkan nyeri kepala saat bekerja. Riwayat trauma dan kejang disangkal, riwayat HT dan DM (+). ;  Pemeriksaan Meningeal sign -, pupil bulat isokor 3mm, defisit neurologi fokal + kesan lateralisasi ke sinistra, reflex patologis +. Tatalaksana pada pasien ini adalah... ;  Definisi: defisit neurologis fokal yang terjadi mendadak, berlangsung > 24 jam dan disebabkan oleh faktor vaskuler.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nikardipin IV merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Manitol IV kurang tepat karena > tidak tepat.",
+        "C": "SALAH. ISDN sublingual kurang tepat karena > tidak tepat.",
+        "D": "SALAH. Aspilet kurang tepat karena > tidak tepat.",
+        "E": "SALAH. Streptokinase kurang tepat karena > tidak tepat."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun datang ke klinik dokter dengan keluhan mengalami kebotakan di belakang kepalanya yang baru disadari sejak 1 minggu yang lalu. Pasien menyatakan tidak memiliki kebiasaan mencabut rambutnya sendiri. Pasien juga terdiagnosa menderita lupus eritematosus sistemik (SLE) dan telah rutin berobat selama 1 tahun terakhir. Pada pemeriksaan kepala, dokter menemukan hasil positif pada hair pull test dan exclamation mark. Apa langkah penanganan yang tepat untuk keluhan pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik salep → Tidak relevan untuk alopecia areata karena bukan disebabkan oleh infeksi bakteri.",
+        "B": "Kortikosteroid intralesi",
+        "C": "Minoxidil → Digunakan untuk jenis alopecia lainnya seperti alopecia androgen",
+        "D": "Finasteride → Digunakan untuk alopecia androgenetika pada pria",
+        "E": "Amitriptilin → Digunakan untuk pengobatan gangguan mood dan depresi SKDI 2 Tatalaksana: Kortikosteroid intralesi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis pasien adalah alopesia areata yang ditandai oleh kehilangan rambut mendadak non-sikatrikial dengan hasil hair pull test positif, exclamation mark hairs, serta latar belakang penyakit autoimun SLE. Infiltrasi limfosit T di sekitar bulbus rambut fase anagen menghentikan pertumbuhan rambut secara prematur tanpa merusak sel punca folikel secara permanen. Pilihan pengobatan utama untuk bercak alopesia terbatas pada pasien dewasa adalah penyuntikan kortikosteroid intralesi secara berkala.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik salep tidak relevan untuk alopesia areata karena patogenesisnya bersifat autoimun tanpa keterlibatan infeksi bakteri.",
+        "B": "BENAR. Kortikosteroid intralesi merupakan terapi lini pertama untuk alopesia areata dengan lesi terbatas pada pasien dewasa guna menekan inflamasi autoimun di sekitar folikel rambut.",
+        "C": "SALAH. Minoxidil digunakan sebagai terapi utama pada alopesia androgenetik atau terapi adjuvan, bukan lini pertama tunggal untuk alopesia areata aktif.",
+        "D": "SALAH. Finasteride diindikasikan khusus untuk alopesia androgenetik pada pria melalui penghambatan 5-alfa-reduktase.",
+        "E": "SALAH. Amitriptilin merupakan obat antidepresan dan pereda nyeri neuropatik yang tidak memiliki efektivitas dalam mengatasi alopesia areata."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Laki-laki 38 tahun dibawa ke poliklinik oleh keluarganya karena bersikap aneh sejak 1 bulan yang lalu. Pasien tampak sering tertawa dan berbicara sendiri. Selain itu pasien sering mendengar suara-suara peringatan bahwa dirinya akan segera dibunuh, diikuti dengan suara tawa. Keluarga pasien mengatakan pasien juga sempat mengamuk dan melemparkan barang-barang dirumah ke arah keluarganya karena merasa keluarganya ingin mencelakainya. Pasien diketahui memiliki riwayat DM. Tatalaksana yang paling tepat pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Chlorpromazine",
+        "B": "Haloperidol",
+        "C": "Clozapine",
+        "D": "Olanzapine",
+        "E": "Risperidone"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Haloperidol). Ringkasan klinis: SKIZOFRENIA, GANGGUAN WAHAM, SKIZOAFEKTIF K L A S I F I K A S I Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. SKIZOFRENIA DEFINISI SATU DARI.... DUA DARI.... A. Thought echo (isi pikiran berulang/bergema) Thought insertion (isi pikiran asing masuk) Thought withdrawl (isi pikiran diambil keluar) Thought broadcasting (isi pikiran tersiar) B.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Chlorpromazine kurang tepat karena Dapat menyebabkan ketidakseimbangan glukosa sehingga tidak dianjurkan pada pasien dengan DM.",
+        "B": "BENAR. Haloperidol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Clozapine kurang tepat karena Dapat menyebabkan ketidakseimbangan glukosa sehingga tidak dianjurkan pada pasien dengan DM.",
+        "D": "SALAH. Olanzapine kurang tepat karena Dapat menyebabkan ketidakseimbangan glukosa sehingga tidak dianjurkan pada pasien dengan DM.",
+        "E": "SALAH. Risperidone kurang tepat karena Dapat menyebabkan ketidakseimbangan glukosa sehingga tidak dianjurkan pada pasien dengan DM."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria 25 tahun dibawa ke IGD setelah kecelakaan mobil dimana pasien menabrak pohon dengan kecepatan tinggi. Selama perjalanan ke IGD pasien dikatakan tidak sadar. Sesampainya di IGD, pasien sadar dengan GCS E4M6V5, TD 150/90 mmHg, Nadi 100 x/menit, RR 20 x/menit. Setelah dilakukan penanganan awal, tiba-tiba pasien kembali tidak sadar. Hasil CT Scan didapatkan lesi hiperdens berbentuk lentikuler. Di manakah letak perdarahan pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruang subarachnoid",
+        "B": "Antara duramater dan arachnoid",
+        "C": "Antara periosteum dan duramater",
+        "D": "Parenkim otak",
+        "E": "Intraventrikel WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami trauma kepala berat dengan pola klasik lucid interval (sempat tidak sadar, sadar penuh di IGD, lalu kembali mengalami penurunan kesadaran) dan hasil CT scan berupa lesi hiperdens lentikuler/bikonveks. Temuan ini sangat khas untuk epidural hematoma (EDH) yang umumnya disebabkan oleh ruptur arteri meningea media di antara tulang tengkorak (lapisan periosteum) dan duramater. Tatalaksana utama pada EDH yang menyebabkan penurunan kesadaran atau efek massa bermakna adalah stabilisasi ABC dan kraniotomi evakuasi hematom segera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan pada ruang subarachnoid biasanya memberikan gambaran hiperdens yang mengisi sisterna basalis dan sulkus serebri akibat ruptur aneurisma.",
+        "B": "SALAH. Perdarahan di antara duramater dan arachnoid adalah subdural hematoma (SDH) yang pada CT scan tampak berbentuk bulan sabit (konkaf-konveks).",
+        "C": "BENAR. Gambaran CT scan hiperdens berbentuk lentikuler (bikonveks) disertai riwayat lucid interval merupakan tanda khas epidural hematoma (EDH) yang berlokasi di antara tabula interna/periosteum tulang tengkorak dan duramater.",
+        "D": "SALAH. Perdarahan di dalam parenkim otak disebut intracerebral hemorrhage (ICH) yang berbentuk ireguler di dalam jaringan otak.",
+        "E": "SALAH. Perdarahan intraventrikel (IVH) ditandai oleh akumulasi darah hiperdens di dalam sistem ventrikel otak."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang pria usia 55 thn dibawa ke IGD RS karena mengamuk dan membanting barang dirumahnya. Pasien mengatakan merasa marah karena mendengar suara-suara yang berbisik menghina dirinya. Menurut keluarga, sejak 1 bulan lalu pasien tampak selalu murung dan sedih serta tidak mau makan. Riwayat pasien di pecat dari pekerjaannya 3 bulan lalu karena terlibat masalah. Apakah terapi farmakologis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fluoksetin 20 mg + Haloperidol 5 mg",
+        "B": "Duloksetine 200 mg + Risperidone 2 mg",
+        "C": "Sertraline 5 mg + Haloperidol 5 mg",
+        "D": "Amitriptiline 2 mg + Risperidone 2 mg",
+        "E": "Venlafaxine 5 mg + Haloperidol 5 mg"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Fluoksetin 20 mg + Haloperidol 5 mg). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Fluoksetin 20 mg + Haloperidol 5 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Duloksetine 200 mg + Risperidone 2 mg kurang tepat karena Dosis Duloksetine salah.",
+        "C": "SALAH. Sertraline 5 mg + Haloperidol 5 mg kurang tepat karena Sertraline 5 mg+ Haloperidol 5 mg Dosis sertraline salah.",
+        "D": "SALAH. Amitriptiline 2 mg + Risperidone 2 mg kurang tepat karena Dosis amitriptilin salah.",
+        "E": "SALAH. Venlafaxine 5 mg + Haloperidol 5 mg kurang tepat karena Venlafaxine 5 mg+ Haloperidol 5 mg Dosis venlafaxine salah."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 57 tahun datang ke IGD RS dengan keluhan tak sadarkan diri. Pasien sempat kejang sekali sebelum sampai rumah sakit. Pasien demam sejak 10 harian yang lalu, demam masih naik turun disertai dengan keringat dingin, menggigil, dan nyeri kepala. Keluhan muncul 3 hari setelah pasien pulang dari Kepualauan Maluku untuk kegiatan kemanusiaan. Tanda vital TD 100/60, HR 70, RR 20, T 38.5. Saat pemeriksaan pasien Kembali kejang. Tatalaksana awal pada pasien yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Artesunat IV",
+        "B": "Diazepam IV",
+        "C": "Primakuin NGT",
+        "D": "Paracetamol IV",
+        "E": "Artemeter IM"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Diazepam IV). Ringkasan klinis: Perubahan kesadaran (GCS<11) → MALARIA SEREBRAL ;  KELEMAHAN OTOT (tak bisa duduk/berjalan) ;  KEJANG BERULANG (lebih dari 2 episode dalam 24 jam) ;  DISTRES PERNAFASAN ;  GAGAL SIRKULASI ATAU SYOK: CRT >3 detik, tekanan sistolk <80 mmHg (pada anak <70 mmHg) ;  Jaundice (bilirubin >3 mg/dL dan kepadatan parasite >100.000) ;  HEMOGLOBINURIA (Black water fever) ;  PERDARAHAN SPONTAN abnormal ;  EDEMA PARU (radiologi, saturasi O2 <92%) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Artesunat IV kurang tepat pada kasus ini (tx definitif).",
+        "B": "BENAR. Diazepam IV merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Primakuin NGT kurang tepat pada kasus ini (kurang tepat).",
+        "D": "SALAH. Paracetamol IV kurang tepat pada kasus ini (simtomatik bisa di tunda).",
+        "E": "SALAH. Artemeter IM kurang tepat pada kasus ini (tx definitif)."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 19 tahun datang ke poliklinik untuk konsultasi. Pasien mengaku sering terbangun mendadak tengah malam saat tertidur. Pasien bercerita dengan jelas bahwa ia selalu bermimpi di kejar oleh seorang pria dan ia merasa sangat ketakutan. Pasien mengatakan bahwa sebelumnya ia pernah diperkosa 1 tahun yang lalu. Saat ditanya, pasien tidak merasa hal ini menganggu kegiatan sehari- harinya. Terapi farmakologis yang tepat untuk pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alprazolam",
+        "B": "Fluoksetin",
+        "C": "Amitriptilin",
+        "D": "Nefazodone",
+        "E": "Diazepam"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Nefazodone). Ringkasan klinis: K L A S I F I K A S I GANGGUAN TIDUR NON ORGANIK DEFINISI KLASIFIKASI Disomnia Kondisi psikogenik primer di mana gangguan utamanya adalah jumlah, kualitas, atau waktu tidur. ;  Insomnia ;  Hipersomnia ;  Gangguan jadwal tidur-jaga Parasomnia Peristiwa episodik abnormal yang terjadi selama tidur. ;  Somnabulisme (sleep walking) ;  Night terrors ;  Nightmares 2 Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alprazolam kurang tepat karena BZD, antianxietas.",
+        "B": "SALAH. Fluoksetin kurang tepat karena SSRI, terapi pilihan untuk PTSD, namun pasien belummemenuhi kriteria PTSD.",
+        "C": "SALAH. Amitriptilin kurang tepat karena TCA, terapi pilihan untuk PTSD, namun pasien belummemenuhi kriteria PTSD.",
+        "D": "BENAR. Nefazodone merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Diazepam kurang tepat karena BZD, terapi middle insomnia NAFA0568."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 33 tahun datang ke poliniklinik dengan keluhan gangguan pola tidur. Pasien sering terbangun saat tidur di malam hari, namun masih dapat tidur lagi. Keluhan ini sudah dirasakan selama 3 bulan. Pasien bekerja sebagai seorang sekertaris disebuah perusahaan besar. Akibat keluhannya ini pasien menjadi sering mengantuk di siang hari dan sulit berkonsentrasi. Terapi yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alprazolam",
+        "B": "Triazolam",
+        "C": "DIazepam",
+        "D": "Amitriptilin",
+        "E": "Lithium"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (DIazepam). Ringkasan klinis: GANGGUAN TIDUR NON ORGANIK DEFINISI KLASIFIKASI Disomnia Kondisi psikogenik primer di mana gangguan utamanya adalah jumlah, kualitas, atau waktu tidur. ;  Insomnia ;  Hipersomnia ;  Gangguan jadwal tidur-jaga Parasomnia Peristiwa episodik abnormal yang terjadi selama tidur. ;  Somnabulisme (sleep walking) ;  Night terrors ;  Nightmares 2 Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. Buku Ajar Psikiatri Klinis, Edisi-2, Kaplan & Sadock, hal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alprazolam kurang tepat karena Terapi early insomnia.",
+        "B": "SALAH. Triazolam kurang tepat karena Terapi early insomnia.",
+        "C": "BENAR. DIazepam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Amitriptilin kurang tepat karena Terapi late insomnia.",
+        "E": "SALAH. Lithium kurang tepat karena Mood stabilizer."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang pria 43 tahun dibawa keluarga ke IGD RSJ dengan karena tidak dapat tenang dari pagi hari, pasien hampir mencelakai anaknya dengan memasukkan ke selokan. Pasien berteriak terus menerus dengan mengatakan “Bebaskan aku! Bebaskan aku!”. Pasien tidak memahami bahwa perawat di IGD mempunyai tujuan untuk membantunya. Pasien mempunyai pengalaman yang kurang menyenangkan dengan rumah sakit. Tanda vital dalam batas normal. Tidak ada tanda penggunaan obat NAPZA. Apakah tatalaksana yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidon",
+        "B": "Deksametason",
+        "C": "Haloperidol",
+        "D": "Diphenhidramin",
+        "E": "Phenytoin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Haloperidol). Ringkasan klinis: K L A S I F I K A S I Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. Keputusan Menteri Kesehatan Republik Indonesia. No HK.02.02/MENKES/73/2015 DELIRIUM DEFINISI ;  Suatu sindrom yang ditandai dengan gangguan kesadaran dan kognisi yang terjadi secara akut dan berfluktuasi. ;  Terjadi akibat gangguan organik (kondisi medis, intoksikasi, withdrawal) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidon kurang tepat karena Untuk gejala psikotik negatif.",
+        "B": "SALAH. Deksametason kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Haloperidol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Diphenhidramin kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Phenytoin kurang tepat karena Tidak tepat, pengobatan status epileptikus."
+      },
+      "nomor": 60
+    }
+  ]
+}

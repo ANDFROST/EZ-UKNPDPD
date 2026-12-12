@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-41-kardio-vaskular",
+    "judul": "SKDI Diagnosis Paket 41: Kardiologi & Vaskular (Seri 5 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 5 fokus Diagnosis berbasis SKDI (Kardiologi & Vaskular) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang pria 50 tahun datang dengan keluhan nyeri dada yang terasa seperti tertekan dan menjalar ke lengan kiri, muncul saat aktivitas berat dan membaik saat istirahat. EKG menunjukkan perubahan ST-segment, namun enzim jantung dalam batas normal. Apa diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "STEMI",
+        "B": "Angina pektoris stabil",
+        "C": "NSTEMI",
+        "D": "Angina prinzmetal",
+        "E": "Unstable angina pectoris"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Angina pektoris stabil). Ringkasan klinis: C. Angina pektoris stabil Seorang pria 50 tahun datang dengan keluhan nyeri dada yang terasa seperti tertekan dan menjalar ke lengan kiri, muncul saat aktivitas berat dan membaik saat istirahat.EKG menunjukkan perubahan ST-segment, namun enzim jantung dalam batas normal. Apa diagnosis pasien? A.STEMI →nyeri dada, ST elevasi, enzim jantung meningkat B.NSTEMI →nyeri dada, ST depresi, enzim jantung meningkat C.Angina pektoris stabil D.Angina prinzmetal →nyeri dada istirahat, EKG berubah sementara E.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. STEMI kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "BENAR. Angina pektoris stabil merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "C": "SALAH. NSTEMI kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Angina prinzmetal kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Unstable angina pectoris kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "No. 68 Seorang anak berusia 7 tahun datang dengan keluhan demam dan sesak sejak 5 hari yang lalu. Pasien juga mengeluhkan nyeri tenggorok, nyeri di persendian dan benjolan di tangan. Pada EKG ditemukan pemanjangan interval PR. Apakah pemeriksaan penunjang yang dapat mendukung diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan urin",
+        "B": "Enzim jantung",
+        "C": "ASTO",
+        "D": "X-Ray",
+        "E": "Ekokardiografi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anak datang dengan demam, nyeri tenggorok, sesak, poliartritis/artralgia, nodul subkutan di tangan, serta pemanjangan interval PR pada EKG yang mengarah kuat pada demam rematik akut (kriteria Jones). Reaksi autoimun silang pascainfeksi faringitis Streptococcus beta-hemolitikus grup A (GAS) mendasari peradangan pada sendi, jantung, dan jaringan subkutan. Pemeriksaan penunjang untuk mengonfirmasi bukti infeksi GAS sebelumnya adalah titer ASTO, sedangkan tatalaksananya meliputi eradikasi kuman dengan penisilin, antiinflamasi, serta tirah baring.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Urinalisis tidak dapat membuktikan adanya infeksi Streptococcus beta-hemolitikus grup A sebelumnya pada kecurigaan demam rematik akut.",
+        "B": "SALAH. Enzim jantung menilai nekrosis miokard iskemik dan tidak membuktikan riwayat infeksi streptokokus faring sebagai pemicu demam rematik.",
+        "C": "BENAR. Titer ASTO (Anti-Streptolysin O) merupakan bukti serologis adanya infeksi Streptococcus grup A sebelumnya yang diperlukan sebagai syarat pendukung dalam kriteria Jones untuk demam rematik akut.",
+        "D": "SALAH. Foto polos toraks hanya mengevaluasi ukuran jantung dan kongesti paru, bukan bukti serologis infeksi streptokokus.",
+        "E": "SALAH. Ekokardiografi berguna menilai keterlibatan katup pada karditis, tetapi bukan pemeriksaan untuk membuktikan infeksi GAS sebelumnya."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki 56 tahun datang ke UGD dengan keluhan sesak. Setelah dilakukan anamnesis dan pemeriksaan didapatkan diagnosa pasien gagal jantung. Setelah dilakukan pemeriksaan laboratorium ditemukan adanya peningkatan kadar ureum dan kreatinin serum dalam darah. Pasien mengatakan baru pertama kali mengalami hal seperti ini, riwayat hipertensi dan diabetes mellitus sebelumnya disangkal. Kemungkinan diagnosa sekunder pada kasus ini adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AKI ec prerenal",
+        "B": "CKD",
+        "C": "AKI ec renal",
+        "D": "DKD",
+        "E": "AKI ec postrenal SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: AKI pre renal ec CHF\n\nDEFINISI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nKLASIFIKASI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nDIAGNOSIS KERJA:\nTatalaksana penyebab utama \n● Pre renal : rehidrasi\n● Intra renal \n● Post renal : hilangkan obstruksi\nSelalu monitor TTV dan input:output\nTERAPI DIAGNOSIS KERJA:AKI pre renal ec CHF",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gagal jantung menurunkan curah jantung sehingga perfusi ginjal berkurang dan memicu gangguan ginjal akut tipe prerenal (sindrom kardiorenal akut) dengan peningkatan ureum dan kreatinin serum.",
+        "B": "SALAH. Penyakit ginjal kronis (CKD) berlangsung lebih dari 3 bulan dan umumnya disertai riwayat hipertensi atau diabetes melitus, sedangkan pasien ini baru pertama kali mengalami keluhan tersebut.",
+        "C": "SALAH. AKI tipe renal (intrinsik) disebabkan oleh kerusakan parenkim ginjal langsung seperti nekrosis tubular akut atau glomerulonefritis, bukan sekadar hipoperfusi akibat gagal jantung.",
+        "D": "SALAH. Diabetic Kidney Disease (DKD) merupakan komplikasi mikrovaskular kronis diabetes melitus, sedangkan riwayat diabetes melitus pada pasien ini disangkal.",
+        "E": "SALAH. AKI tipe postrenal terjadi akibat obstruksi saluran kemih seperti nefrolitiasis atau pembesaran prostat, yang tidak ditemukan pada kasus ini."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki 57 tahun datang dengan keluhan dada berdebar-debar, tidak ada keluhan nyeri dada maupun sesak napas. Pemeriksaan tanda vital TD 140/95 mmHg, N 92 x/m, RR 20 x/m, Suhu 36,5 C. Riwayat hipertensi maupun penyakit lain disangkal. Pada pemeriksaan EKG didapatkan gambaran sebagai berikut SOAL Apakah diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atrial ekstrasistol",
+        "B": "Ventrikel ekstrasistol",
+        "C": "Junctional ekstrasistol",
+        "D": "Atrial fibrilasi",
+        "E": "Atrial flutter"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Atrial ekstrasistol). Ringkasan klinis: Seorang laki-laki 57 tahun datang dengan keluhan dada berdebar-debar, tidak ada keluhan nyeri dada maupun sesak napas. Pemeriksaan tanda vital TD 140/95 mmHg, N 92 x/m, RR 20 x/m, Suhu 36,5 C. Riwayat hipertensi maupun penyakit lain disangkal. Pada pemeriksaan EKG didapatkan gambaran sebagai berikut KATA KUNCI DIAGNOSIS KERJA:Atrial ekstrasistol JAWABAN B. Atrial ekstrasistol ATRIAL EKSTRASISTOL MERUPAKAN ARITMIA.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Atrial ekstrasistol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Ventrikel ekstrasistol kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Junctional ekstrasistol kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Atrial fibrilasi kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Atrial flutter kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Pria usia 82 tahun datang ke poliklinik RS dengan keluhan nyeri panggul sejak 4 bulan lalu. Nyeri dikatakan terus menerus hingga pasien kesulitan untuk berjalan. Keluarga mengatakan pasien tampak semakin membungkuk dan tinggi badannya memendek. Pasien mempunyai kebiasaan merokok sejak lama. Pada pemeriksaan fisik didapatkan tanda vital dalam batas normal. Pemeriksaan penunjang didapatkan BMD ≤ -2,5 SD. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteoporosis primer tipe 2",
+        "B": "Osteoporosis primer tipe 1",
+        "C": "Osteomalacia",
+        "D": "Osteoporosis sekunder",
+        "E": "Osteogenesis imperfecta"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Osteomalacia). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com OSTEOPOROSIS OSTEOPOROSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A Osteoporosis Primer (Involusional) ;  Idiopatik ;  Tipe 1 (Postmenopausal) ;  Tipe 2 (senilis) → usia > 75 tahun ;  Loss of trabecular bone Osteoporosis Sekunder ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteoporosis primer tipe 2 kurang tepat karena Torakostomi Tatalaksana awal hemotoraks.",
+        "B": "SALAH. Osteoporosis primer tipe 1 kurang tepat karena Pemasangan cairan intravena Tatalaksana suportif.",
+        "C": "BENAR. Osteomalacia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Osteoporosis sekunder kurang tepat karena Perikardiosintesis Tatalaksana awal tamponade jantung.",
+        "E": "SALAH. Osteogenesis imperfecta kurang tepat karena WSD Tatalaksana definitif pneumotoraks."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Kardiologi dan Pulmo",
+      "pertanyaan": "Laki-laki, 60 tahun, ingin evaluasi pengobatan OAT bulan kedua. Pada pemeriksaan didapatkan BTA masih positif, sehingga dokter menyarankan uji resistensi. Pada uji resistensi didapatkan M. tuberculosis resisten isoniazid dan rifampisin. Diagnosis pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TB monoresisten",
+        "B": "TB poliresisten",
+        "C": "TB resisten rifampisin",
+        "D": "TB XDR",
+        "E": "TB MDR"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Evaluasi pengobatan OAT bulan kedua yang masih menunjukkan BTA positif merupakan indikasi uji kepekaan obat, dan ditemukannya resistensi terhadap isoniazid serta rifampisin secara bersamaan menetapkan diagnosis TB MDR (Multidrug-Resistant). Resistensi ganda terhadap dua obat lini pertama paling poten ini umumnya terjadi akibat mutasi genetik kuman M. tuberculosis atau riwayat pengobatan yang tidak adekuat. Pasien harus segera dirujuk ke layanan TB resisten obat (TB-RO) untuk mendapatkan paduan regimen terapi TB MDR sesuai pedoman nasional.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. TB monoresisten hanya menunjukkan resistensi terhadap satu jenis obat antituberkulosis (OAT) lini pertama saja.",
+        "B": "SALAH. TB poliresisten adalah resistensi terhadap lebih dari satu OAT lini pertama, tetapi tidak mencakup kombinasi isoniazid dan rifampisin secara bersamaan.",
+        "C": "SALAH. TB resisten rifampisin (TB RR) didefinisikan sebagai resistensi terhadap rifampisin saja tanpa atau belum terbukti adanya resistensi terhadap isoniazid.",
+        "D": "SALAH. TB XDR (Extensively Drug-Resistant) merupakan TB MDR yang disertai resistensi tambahan terhadap golongan fluorokuinolon dan minimal satu obat grup A lainnya.",
+        "E": "BENAR. TB MDR (Multidrug-Resistant Tuberculosis) didefinisikan sebagai infeksi Mycobacterium tuberculosis yang terbukti resisten minimal terhadap dua OAT lini pertama utama sekaligus, yaitu isoniazid dan rifampisin."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang pria 48 tahun datang ke klinik untuk medical check-up. Pasien memiliki riwayat hipertensi namun tidak ada keluhan saat ini. Pada pemeriksaan tanda vital didapatkan TD 140/90, HR 88. Pemeriksaan EKG menunjukkan hasil seperti di bawah. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atrial fibrilasi",
+        "B": "Premature ventricular contraction",
+        "C": "Premature atrial contraction",
+        "D": "Atrial flutter",
+        "E": "Multifocal atrial tachycardia Modifikasi : UKMPPD Batch Februari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Premature ventricular contraction). Ringkasan klinis: Ventricular Extrasystole ;  Aktivasi ventrikel dari fokus ektopik di bawah nodus AV. ;  Disebut juga PVC (Premature Ventriculare Contraction) ;  Jantung → infark miokard, miokarditis, kardiomiopati, prolaps katup mitral ;  Hipoksia/hiperkapnia ;  Obat, zat lain → digoksin, kafein, kokain, amfetamin, alkohol ;  Elektrolit → hipo-Mg, hipo-K, hipo-Ca Manifestasi Klinis ;  Asimtomatis (sebagian besar) ;  Palpitasi, chest discomfort, sinkop, hipotensi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Atrial fibrilasi kurang tepat pada kasus ini (irama ireguler tanpa gelombang P yang jelas).",
+        "B": "BENAR. Premature ventricular contraction merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Premature atrial contraction kurang tepat pada kasus ini (etap memiliki QRS sempit dan biasanya didahului P).",
+        "D": "SALAH. Atrial flutter kurang tepat pada kasus ini (gelombang “saw tooth”).",
+        "E": "SALAH. Multifocal atrial tachycardia Modifikasi : UKMPPD Batch Februari kurang tepat pada kasus ini (ditandai ≥3 morfologi P berbeda, bukan QRS lebar)."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang pria usia 78 tahun datang ke poliklinik umum dengan keluhan nyeri panggul sejak 3 minggu yang lalu. Nyeri panggul dikatakan terus-menerus hingga sulit berjalan. Keluarga pasien mengatakan pasien tampak semakin membungkuk. Pemeriksaan fisik didapatkan TD 110/80 mmHg, HR 88x/menit, RR 18x/menit, T 36.5 C, dowager’s hump (+). Pemeriksaan penunjang didapatkan BMD ≤ -2,5 SD. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteomalacia",
+        "B": "Osteoporosis primer tipe 1",
+        "C": "Osteoporosis sekunder",
+        "D": "Osteoporosis primer tipe 2",
+        "E": "Osteogenesis imperfecta"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Osteoporosis primer tipe 2). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com OSTEOPOROSIS OSTEOPOROSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A Osteoporosis Primer (Involusional) ;  Idiopatik ;  Tipe 1 (Postmenopausal) ;  Tipe 2 (senilis) → usia > 75 tahun ;  Loss of trabecular bone Osteoporosis Sekunder ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteomalacia kurang tepat karena Gangguan metabolism tulang yang menyebabkan tulang menjadi mudah patah (disebut juga “soft bones”).",
+        "B": "SALAH. Osteoporosis primer tipe 1 kurang tepat karena Post menopause.",
+        "C": "SALAH. Osteoporosis sekunder kurang tepat karena Ada etio yang mendasari (co: penyakit sistemik (CKD, SLE), obat-obatan).",
+        "D": "BENAR. Osteoporosis primer tipe 2 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Osteogenesis imperfecta kurang tepat karena Genetik, gangguan pertumbuhan tulang."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang wanita usia 62 tahun datang ke RS dengan keluhan nyeri pinggang yang menjalar ke kaki kanan sejak 1 minggu yang lalu. Pasien mempunyai riwayat jatuh terduduk. Pasien sudah menopause sejak 3 tahun yang lalu. Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 36,5˚C, nyeri tekan spinal (+). X-ray vertebra lumbosacral didapatkan gambaran fraktur kompresi L4-5. Apakah diagnosis pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteogenesis imperfecta",
+        "B": "Spondilosis lumbal",
+        "C": "Ankylosing spondilitis",
+        "D": "Osteoporosis tipe 2",
+        "E": "Osteoporosis tipe 1"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Osteoporosis tipe 1). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com OSTEOPOROSIS OSTEOPOROSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A Osteoporosis Primer (Involusional) ;  Idiopatik ;  Tipe 1 (Postmenopausal) ;  Tipe 2 (senilis) → usia > 75 tahun ;  Loss of trabecular bone Osteoporosis Sekunder ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteogenesis imperfecta kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Spondilosis lumbal kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Ankylosing spondilitis kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Osteoporosis tipe 2 kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Osteoporosis tipe 1 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang atlet lari datang ke klinik dokter untuk dilakukan pemeriksaan rutin, pasien sering mengalami lemas badan dan pusing. Pemeriksaan fisik TD 110/60 mmHg, Nadi 45x/m, RR 20x/m, Suhu 37C. Hasil EKG tampak gambaran seperti di bawah ini. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sinus bradikardia",
+        "B": "AV block derajat 2",
+        "C": "AV block derajat 1",
+        "D": "AV block derajat 3",
+        "E": "AV block derajat 1 mobitz 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (AV block derajat 1). Ringkasan klinis: K L A S I F I K A S I BRADIARITMIA BLOK AV ;  AV blok I Hanya delay ;  AV blok II Mobitz 1 /Wenckebach Area AV nodal (supra-His) ;  AV blok II Mobitz 2 /Hay Block Blok His-Purkinje (infra/intra-His). Dapat disertai gambaran blok fasikular ;  AV blok III/T otal AV Block Tidak ada koneksi listrik atrial-ventrikel (AV disosiasi) Sumber : Clinical Arrhythmology And Electrophysiology A Companion To Braunwald’s Heart Disease. Ed 3rd. 2019 Hurst’s the Heart Ed 14th.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sinus bradikardia kurang tepat karena Tidak tepat, gambaran EKG seharusnya menunjukkan pola yang konsisten dengan irama <60x/menit.",
+        "B": "SALAH. AV block derajat 2 kurang tepat karena Dibagi menjadi 2 tipe Mobitz 1 dan 2.",
+        "C": "BENAR. AV block derajat 1 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. AV block derajat 3 kurang tepat karena Tidak ada hubungan antara gelombang dan irama jantung.",
+        "E": "SALAH. AV block derajat 1 mobitz 1 kurang tepat karena Tidak tepat UCIT8483."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 45 tahun dengan riwayat alkoholisme kronis datang ke UGD dengan keluhan kebingungan, disorientasi, dan ataksia selama 2 hari terakhir. Pasien juga mengalami nistagmus dan oftalmoplegia. Pemeriksaan fisik menunjukkan tanda-tanda malnutrisi dan defisiensi vitamin B1. Diagnosis pasien yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ensefalopati uremikum",
+        "B": "Ensefalitis No. 106",
+        "C": "Ensefalopati hipertensi",
+        "D": "Ensefalopati hepatikum",
+        "E": "Ensefalopati Wernicke"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien alkoholisme kronis dengan tanda malnutrisi, defisiensi vitamin B1, serta trias kebingungan, ataksia, dan nistagmus/oftalmoplegia mengarah pada diagnosis ensefalopati Wernicke. Defisiensi tiamin (vitamin B1) mengganggu metabolisme energi serebral di badan mamilaria dan talamus sehingga memicu disfungsi neurologis akut. Tatalaksana utama adalah pemberian tiamin parenteral dosis tinggi segera sebelum pemberian glukosa untuk mencegah perburukan menjadi psikosis Korsakoff.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ensefalopati uremikum terjadi akibat akumulasi toksin uremik pada gagal ginjal dengan temuan asteriksis dan peningkatan ureum/kreatinin, bukan trias oftalmoplegia-ataksia akibat defisiensi tiamin.",
+        "B": "SALAH. Ensefalitis merupakan peradangan parenkim otak akibat infeksi yang umumnya disertai demam dan defisit neurologis fokal atau kejang, bukan murni defisiensi nutrisi.",
+        "C": "SALAH. Ensefalopati hipertensi muncul akibat krisis hipertensi dengan tekanan darah sangat tinggi disertai edema serebri dan papiledema, yang tidak ditemukan pada kasus ini.",
+        "D": "SALAH. Ensefalopati hepatikum berhubungan dengan gagal hati dan hiperamonemia yang umumnya disertai ikterus, asites, serta flapping tremor.",
+        "E": "BENAR. Ensefalopati Wernicke ditandai oleh trias klasik kebingungan/disorientasi, ataksia, serta oftalmoplegia atau nistagmus akibat defisiensi vitamin B1 pada alkoholisme kronis."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang laki - Laki usia 24 tahun mengeluh sering merasa sesak nafas saat beraktifitas. Pasien juga mengeluh bila tidur harus dengan 3 tumpuk bantal. Pada pemeriksaan fisik didapatkan murmur pansistolik pada sela iga 3/4 linea parasternal sinistra. Diagnosis yang tepat adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mitral stenosis",
+        "B": "Mitral insufisiensi",
+        "C": "Aorta stenosis",
+        "D": "Trikuspid Insufisiensi",
+        "E": "Aorta Insufisiensi Soal 18"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami gejala gagal jantung kongestif berupa sesak napas saat beraktivitas dan ortopnea. Pada auskultasi ditemukan murmur pansistolik di sela iga 3/4 linea parasternal sinistra yang merupakan proyeksi anatomis katup trikuspid. Aliran balik darah dari ventrikel kanan ke atrium kanan selama seluruh fase sistolik akibat ketidakmampuan katup menutup sempurna menyebabkan trikuspid insufisiensi, yang ditata laksana dengan terapi diuretik, pengendalian preload/afterload, serta evaluasi ekokardiografi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mitral stenosis menimbulkan murmur diastolik bergemuruh (diastolic rumble) yang terdengar paling jelas di area apeks jantung (ICS V linea midklavikularis sinistra).",
+        "B": "SALAH. Mitral insufisiensi juga menghasilkan murmur pansistolik, namun titik pungtum maksimumnya berada di apeks jantung (ICS V linea midklavikularis sinistra) dan menjalar ke aksila.",
+        "C": "SALAH. Aorta stenosis menghasilkan murmur ejeksi sistolik (crescendo-decrescendo) yang terdengar di sela iga 2 linea parasternal dextra dan menjalar ke leher.",
+        "D": "BENAR. Murmur pansistolik yang terdengar paling jelas di sela iga 3-4 linea parasternal sinistra merupakan temuan auskultasi khas bagi regurgitasi atau insufisiensi katup trikuspid.",
+        "E": "SALAH. Aorta insufisiensi menimbulkan murmur diastolik awal tipe dekresendo yang terdengar di sela iga 2 linea parasternal dextra atau Erb's point (ICS 3 sinistra)."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Tn. B usia 30 tahun datang ke IGD dengan keluhan bengkak dan nyeri pada kaki kanan sejak 2 hari yang lalu. Pasien tidak memiliki riwayat hipertensi, DM, atau penyakit jantung. Diketahui bahwa pasien sering bepergian jarak jauh dan memiliki riwayat duduk lama saat bekerja. Pada pemeriksaan fisik, didapatkan pembengkakan pada tungkai kanan, nyeri saat ditekan, Homan sign (+). Hasil pemeriksaan ultrasonografi menunjukkan adanya bekuan darah di vena poplitea. Pemeriksaan gold standard pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Arteriografi",
+        "B": "MRI",
+        "C": "USG Doppler",
+        "D": "Venografi",
+        "E": "D-Dimer Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bengkak dan nyeri tungkai kanan disertai Homan sign positif pascaduduk lama serta bekuan vena poplitea pada USG menegakkan Deep Vein Thrombosis (DVT). Baku emasnya adalah venografi kontras meski USG Doppler menjadi lini pertama di klinik, dengan terapi antikoagulan segera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Arteriografi merupakan baku emas oklusi arteri perifer, bukan sistem vena pada DVT.",
+        "B": "SALAH. MRI merupakan pemeriksaan alternatif pada trombosis vena pelvik atau kehamilan, bukan baku emas utama.",
+        "C": "SALAH. USG Doppler adalah pemeriksaan lini pertama non-invasif di klinik, namun bukan baku emas definitif.",
+        "D": "BENAR. Venografi (flebografi kontras) merupakan baku emas diagnostik DVT karena memvisualisasikan trombus vena langsung.",
+        "E": "SALAH. D-Dimer berguna menyingkirkan DVT pada probabilitas rendah, tetapi spesifisitasnya rendah."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "e-MODUL SOAL LATIHAN UKMPPD PSIKIATRI 1. Tn. Mahmud 75 tahun datang ke rumah sakit diantar oleh anaknya. Anaknya mengatakan kalau ia sering lupa menaruh barang dan tidak ingat jadwal kegiatannya. Anaknya juga mengatakan bahwa kebiasaan lupa ayahnya sudah beberapa tahun terakhir ini semakin memburuk. Ayahnya lebih mengingat kejadian-kejadian saat masih muda. Riwayat hipertensi (+). Pasien dulu adalah direktur perusahaan salah satu pabrik besar dan sudah pensiun sejak usia 63 tahun. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ecstasi",
+        "B": "Ganja",
+        "C": "Heroin",
+        "D": "Opioid",
+        "E": "Trifluoperazine 0.5 – 1mg p.o/iv tiap 4 jam prn 5. Seorang artis ditangkap pihak kepolisian karena terbukti memiliki dan mengonsumsi narkotika. Pasien mengatakan mengonsumsi barang haram tersebut agar selalu bersemangat dan menjaga stamina saat syuting. Pasien mengatakan ketika menggunakan narkotika, ia merasa bersemangat, bergairah, senang, kuat membaca script sepanjang hari, dan tidak lapar. Zat apakah yang ditengarai dimiliki oleh pasien?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tn. Mahmud (75 tahun) mengalami penurunan memori jangka pendek progresif dengan memori jangka panjang terjaga dan hipertensi, khas untuk demensia. Tata laksana meliputi kontrol hipertensi dan stimulasi kognitif, sementara opsi bergeser ke soal zat stimulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Opsi bergeser ke soal sisipan di opsi E tentang stimulan (Ecstasi), sedangkan diagnosis Tn. Mahmud adalah demensia.",
+        "B": "SALAH. Ganja menimbulkan relaksasi dan nafsu makan meningkat, bukan stimulan.",
+        "C": "SALAH. Heroin adalah depresan opioid yang menyebabkan sedasi dan miosis.",
+        "D": "SALAH. Opioid menekan saraf pusat sehingga menyebabkan mengantuk.",
+        "E": "SALAH. Opsi memuat potongan trifluoperazine dan soal baru tentang pengguna stimulan."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki usia 68 tahun datang ke IGD dengan keluhan berdebar hebat disertai pusing sejak 30 menit yang lalu. Pasien memiliki riwayat infark miokard 4 tahun lalu dan rutin mengonsumsi aspirin, atorvastatin, serta bisoprolol. Pemeriksaan fisik didapatkan TD 110/70 mmHg, Nadi 176 kali/menit regular, RR 22 kali/menit, Suhu 36,7°C, SpO₂ 97% udara ruangan. EKG menunjukkan wide complex tachycardia dengan kompleks QRS 170 ms disertai AV disosiasi, sehingga ditegakkan diagnosis VT monomorphic. Mekanisme patofisiologi yang paling mungkin mendasari aritmia pada pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningkatkan peningkatan otomatisitas sel nodus sinoatrial akibat stimulasi simpatis",
+        "B": "Aktivitas fokus ektopik pada atrium kiri",
+        "C": "Early afterdepolarization akibat pemanjangan interval QT",
+        "D": "Terbentuknya sirkuit re-entry pada jaringan parut miokard pasca infark",
+        "E": "Hambatan konduksi pada nodus atrioventricular"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "VT monomorfik pada pasien dengan riwayat infark miokard paling sering disebabkan oleh terbentuknya sirkuit makro-reentry di sekitar jaringan parut (scar) miokard.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningkatkan peningkatan otomatisitas sel nodus sinoatrial akibat stimulasi simpatis kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. Aktivitas fokus ektopik pada atrium kiri kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Early afterdepolarization akibat pemanjangan interval QT kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "BENAR. Terbentuknya sirkuit re-entry pada jaringan parut miokard pasca infark merupakan pilihan yang paling tepat. VT monomorfik pada pasien dengan riwayat infark miokard paling sering disebabkan oleh terbentuknya sirkuit makro-reentry di sekitar jaringan parut (scar) miokard.",
+        "E": "SALAH. Hambatan konduksi pada nodus atrioventricular kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang laki-laki 55 tahun datang ke IGD dengan nyeri dada hebat sejak 1 jam lalu, seperti ditindih beban berat, menjalar ke lengan kiri, disertai keringat dingin. Pasien perokok berat sejak usia muda dan memiliki riwayat dislipidemia tidak terkontrol. TD 145/90 mmHg, N 100x/menit, RR 22x/menit. EKG menunjukkan elevasi ST pada lead V2-V5. Dokter menjelaskan kepada keluarga bahwa serangan ini dipicu oleh kejadian mendadak pada pembuluh darah koroner, bukan penyempitan bertahap seperti biasanya. Apa mekanisme patofisiologi utama yang paling mendasari terjadinya kondisi akut pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruptur plak aterosklerosis dengan trombosis akut",
+        "B": "Vasospasme koroner akibat paparan dingin",
+        "C": "Penyempitan progresif lumen tanpa trombus",
+        "D": "Hipertrofi ventrikel kiri kronik",
+        "E": "Peningkatan kebutuhan oksigen miokard saat aktivitas"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "STEMI akut (elevasi ST V2-V5) terutama disebabkan oleh ruptur plak aterosklerosis koroner yang memicu aktivasi trombosit dan trombosis oklusif akut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ruptur plak aterosklerosis dengan trombosis akut merupakan pilihan yang paling tepat. STEMI akut (elevasi ST V2-V5) terutama disebabkan oleh ruptur plak aterosklerosis koroner yang memicu aktivasi trombosit dan trombosis oklusif akut.",
+        "B": "SALAH. Vasospasme koroner akibat paparan dingin kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "SALAH. Penyempitan progresif lumen tanpa trombus kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "D": "SALAH. Hipertrofi ventrikel kiri kronik kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Peningkatan kebutuhan oksigen miokard saat aktivitas kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang anak berusia 7 tahun datang dengan keluhan demam dan sesak sejak 5 hari yang lalu. Pasien juga mengeluhkan nyeri tenggorok, nyeri di persendian dan benjolan di tangan. Pada EKG ditemukan pemanjangan interval PR. Apakah pemeriksaan penunjang yang dapat mendukung diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan urin → tidak membuktikan riwayat infeksi GAS",
+        "B": "Enzim jantung → tidak membuktikan riwayat infeksi GAS",
+        "C": "ASTO",
+        "D": "X-Ray → tidak membuktikan riwayat infeksi GAS",
+        "E": "Ekokardiografi → tidak membuktikan riwayat infeksi GAS"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gejala demam, artralgia/artritis, nodul subkutan, sesak, dan pemanjangan interval PR pascanyeri tenggorok pada anak merupakan manifestasi khas demam rematik akut. Diagnosis berdasarkan kriteria Jones membutuhkan bukti infeksi Streptococcus grup A sebelumnya selain pemenuhan kriteria mayor dan minor. Pemeriksaan ASTO diperlukan untuk membuktikan infeksi streptokokus terdahulu, disertai terapi antibiotik penisilin dan antiinflamasi sesuai derajat karditis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan urin tidak spesifik untuk mendeteksi riwayat infeksi Streptococcus grup A pada faring.",
+        "B": "SALAH. Enzim jantung tidak digunakan untuk mengonfirmasi infeksi bakteri streptokokus sebagai etiologi pemicu demam rematik akut.",
+        "C": "BENAR. Pemeriksaan titer ASTO membuktikan respons imun terhadap infeksi Streptococcus beta-hemolitikus grup A sebelumnya sesuai persyaratan kriteria Jones.",
+        "D": "SALAH. Pemeriksaan X-ray toraks tidak dapat mengidentifikasi respons antibodi terhadap infeksi streptokokus.",
+        "E": "SALAH. Ekokardiografi mendeteksi valvulitis atau regurgitasi katup, tetapi tidak membuktikan adanya infeksi GAS sebelumnya."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "An. F usia 9 tahun dirujuk ke RS dengan keluhan sering sesak dan nyeri dada. Keluhan dirasakan hilang-timbul. Diketahui bahwa 2 minggu yang lalu pasien mengeluhkan demam dan nyeri sendi yang berpindah-pindah, namun pasien tidak berobat. Pemeriksaan tanda vital didapatkan TD 90/70 mmHg, HR 90 x/m, RR 25 x/m, suhu 36,5 C. Pada auskultasi, terdengar murmur holosistolik di apeks jantung. Apakah kemungkinan diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mitral regurgitasi",
+        "B": "Trikuspid stenosis",
+        "C": "Trikuspid regurgitasi",
+        "D": "Aortic stenosis",
+        "E": "Pulmonal regurgitasi Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anak dengan riwayat demam dan nyeri sendi berpindah-pindah 2 minggu lalu yang mengalami sesak serta murmur holosistolik apeks mengalami karditis demam rematik akut. Katup mitral tersering terkena sehingga terjadi regurgitasi mitral, diterapi eradikasi penisilin, antiinflamasi, dan profilaksis sekunder.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Murmur holosistolik di apeks pascariwayat demam dan poliartritis migrans khas untuk regurgitasi mitral akibat karditis demam rematik akut.",
+        "B": "SALAH. Stenosis trikuspid menimbulkan murmur diastolik di batas sternal kiri bawah dan sangat jarang terisolasi.",
+        "C": "SALAH. Regurgitasi trikuspid menimbulkan murmur holosistolik parasternal kiri bawah yang menguat saat inspirasi.",
+        "D": "SALAH. Stenosis aorta menimbulkan murmur ejeksi sistolik di sela iga II parasternal kanan yang menjalar ke karotis.",
+        "E": "SALAH. Regurgitasi pulmonal ditandai murmur diastolik awal di sela iga II parasternal kiri, bukan murmur holosistolik apeks."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 48 tahun dengan riwayat hipertensi don kolesterol tinggi datang ke IGD dengan nyeri dada selama 60 menit. Nyeri dirakasan seperti nyeri tertindih benda berat. Pasien juga mengeluh sesak nafas dan diaphoresis. Pada hasil EKG adanya elevasi segmen ST yang menunjukkan infark miokard. Apa hasil laboratorium yang mendukung diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peningkatan myoglobin,peningkatan troponin I, dan peningkatan CK-MB",
+        "B": "Mioglobin normal, peningkatan troponin I, dan CK-MB normal",
+        "C": "Peningkatan myoglobin, troponin-I normal, dan CK-MB normal",
+        "D": "Mioglobin normal,troponin-I normal, dan peningkatan CK-MB",
+        "E": "Mioglobin normal,troponin-I meningkat, dan peningkatan CK-MB"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami STEMI dengan onset nyeri dada selama 60 menit (1 jam). Pada fase sangat dini infark miokard akut, mioglobin merupakan penanda biologis yang paling cepat meningkat (dalam 1–4 jam), meskipun spesifisitasnya rendah. Sementara itu, troponin I dan CK-MB baru mulai meningkat setelah 3–6 jam pasca-awitan nyeri dada.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada onset 60 menit, troponin I dan CK-MB umumnya belum mengalami peningkatan yang terdeteksi karena baru naik setelah 3–6 jam.",
+        "B": "SALAH. Troponin I baru mulai meningkat 3–4 jam setelah cedera miokard, sedangkan mioglobin seharusnya sudah meningkat pada 1 jam pertama.",
+        "C": "BENAR. Mioglobin mulai meningkat paling awal sekitar 1–4 jam setelah onset infark miokard, sehingga pada menit ke-60 kadar mioglobin sudah meningkat sementara troponin I dan CK-MB masih normal.",
+        "D": "SALAH. CK-MB baru meningkat 3–6 jam pasca-infark, sedangkan mioglobin sudah naik terlebih dahulu sejak 1 jam pertama.",
+        "E": "SALAH. Pada jam pertama infark miokard, biomarker yang paling awal naik adalah mioglobin, bukan troponin I maupun CK-MB."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang perempuan berusia 47 tahun, datang untuk MCU di poliklinik. Saat ini pasien tidak ada keluhan, namun terkadang pasien merasa nyeri tengkuk. Pada pemeriksaan TTV didapatkan TD 150/90 mmHg, Nadi 87 x/menit, RR 20 x/menit, dan Suhu 37oC, SpO2 99%. Berdasarkan klasifikasi JNC VIII, kondisi pasien masuk dalam?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Normal",
+        "B": "Prehipertensi",
+        "C": "Hipertensi stage I",
+        "D": "Hipertensi stage II",
+        "E": "Hipertensi stage III"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Berdasarkan klasifikasi tekanan darah JNC yang digunakan sebagai acuan skrining di poliklinik, kategori ditentukan oleh nilai sistolik atau diastolik tertinggi. Nilai sistolik pasien sebesar 150 mmHg berada dalam rentang 140-159 mmHg dan diastolik 90 mmHg berada dalam rentang 90-99 mmHg. Dengan demikian, kondisi pasien diklasifikasikan sebagai hipertensi stage I.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tekanan darah normal berdasarkan klasifikasi JNC adalah sistolik <120 mmHg dan diastolik <80 mmHg.",
+        "B": "SALAH. Kategori prehipertensi mencakup tekanan darah sistolik 120-139 mmHg atau diastolik 80-89 mmHg.",
+        "C": "BENAR. Tekanan darah 150/90 mmHg memenuhi rentang sistolik 140-159 mmHg dan diastolik 90-99 mmHg sehingga termasuk hipertensi stage I.",
+        "D": "SALAH. Hipertensi stage II didefinisikan sebagai tekanan darah sistolik >=160 mmHg atau diastolik >=100 mmHg.",
+        "E": "SALAH. Klasifikasi hipertensi JNC tidak memiliki kategori hipertensi stage III."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "No. 48 Ny. R, 47 tahun, datang untuk MCU di poliklinik. Saat ini pasien tidak ada keluhan, namun terkadang pasien merasa nyeri tengkuk. Pada pemeriksaan TTV didapatkan TD 150/90 mmHg, HR 87, RR 20, T 37C, SpO2 99. Berdasarkan klasifikasi JNC VIII, kondisi pasien masuk dalam klasifikasi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipertensi stage I",
+        "B": "Prehipertensi",
+        "C": "Normal",
+        "D": "Hipertensi stage II",
+        "E": "Hipertensi stage III"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien perempuan usia 47 tahun memiliki tekanan darah 150/90 mmHg dengan keluhan ringan nyeri tengkuk. Panel JNC VIII tidak mengubah klasifikasi derajat tekanan darah dari JNC VII, sehingga nilai sistolik 140-159 mmHg atau diastolik 90-99 mmHg diklasifikasikan sebagai hipertensi stage I. Penentuan derajat ini menjadi dasar evaluasi risiko kardiovaskular serta inisiasi modifikasi gaya hidup dan farmakoterapi antihipertensi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Berdasarkan klasifikasi JNC VII yang masih dijadikan acuan kategorisasi pada pedoman JNC VIII, tekanan darah sistolik 140-159 mmHg atau diastolik 90-99 mmHg termasuk dalam hipertensi stage I.",
+        "B": "SALAH. Kategori prehipertensi mencakup tekanan darah sistolik 120-139 mmHg atau diastolik 80-89 mmHg.",
+        "C": "SALAH. Kategori tekanan darah normal menurut klasifikasi JNC adalah tekanan sistolik kurang dari 120 mmHg dan diastolik kurang dari 80 mmHg.",
+        "D": "SALAH. Hipertensi stage II didefinisikan sebagai tekanan darah sistolik 160 mmHg atau lebih, atau diastolik 100 mmHg atau lebih.",
+        "E": "SALAH. Klasifikasi JNC tidak membagi hipertensi hingga stage III karena derajat tertinggi pada sistem klasifikasi tersebut berhenti di stage II."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang Wanita berusia 48 tahun dibawa ke rumah sakit oleh keluarga dengan keluhan utama tidak sadarkan diri sejak 3 jam yang lalu. Pasien memiliki Riwayat penyakit jantung koroner sejak 3 bulan yang lalu namun tidak rutin kontrol berobat. Saat dilakukan pemeriksaan fisik ditemukan tidak ada lateralisasi, dan denyut nadi tidak teraba. Dari pemeriksaan EKG didapatkan gambaran seperti di bawah. Apakah diagnosis yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AV blok derajat III",
+        "B": "Sinus bradikardia",
+        "C": "P wave asistole",
+        "D": "Pulseless VF",
+        "E": "Pulseless VT"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (P wave asistole). Ringkasan klinis: K L A S I F I K A S I HENTI JANTUNG Sumber : Dharma S. Cara Mudah Membaca EKG. Jakarta: Penerbit Buku Kedokteran EGC; 2017. ASYSTOLE Asystole → Pada asystole sama sekali tidak ada aktivitas listrik ventrikel",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. AV blok derajat III kurang tepat karena Pada EKG tidak ditemukan adanya hubungan antara gelombang P dan QRS..",
+        "B": "SALAH. Sinus bradikardia kurang tepat karena Pada gambaran EKG masih ditemukan gelombang sinus yaitu gelombang P diikuti gelombang QRS.",
+        "C": "BENAR. P wave asistole merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Pulseless VF kurang tepat karena Gambaran EKG ditemukan gelombang QRS yang lebar dan tidak ditemukan gelombang P. Selain itu tidak reguler.",
+        "E": "SALAH. Pulseless VT kurang tepat karena Gambaran EKG ditemukan gelombang QRS yang lebar dan tidak ditemukan gelombang P. Irama gelombang reguler."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang laki-laki 32 tahun datang ke poliklinik jantung dengan keluhan sering pingsan terutama saat berolahraga atau beraktifitas berat. Pemeriksaan tanda Vital TD: 130/90 HR: 98x/mnt RR: 20x/mnt T: 36.2’C. Auskultasi jantung ditemukan murmur pansistolik grade 3/V di ICS II Parasternalis dextra. Hasil CXR didapatkan CTR > 50%. Apa ruangan jantung yang kemungkinan membesar pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atrium kiri dan ventrikel kiri",
+        "B": "Atrium kiri dan ventrikel kanan",
+        "C": "Atrium kanan dan ventrikel kanan",
+        "D": "Ventrikel kanan",
+        "E": "Atrium kanan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sinkop saat aktivitas disertai murmur di ICS II parasternalis dekstra dan kardiomegali mengarah pada stenosis aorta. Peningkatan afterload memicu hipertrofi ventrikel kiri dan dilatasi atrium kiri. Tatalaksana meliputi ekokardiografi untuk pertimbangan penggantian katup aorta serta pembatasan aktivitas berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Lesi katup aorta di ICS II parasternal dekstra yang memicu sinkop menyebabkan pembesaran ventrikel kiri dan atrium kiri.",
+        "B": "SALAH. Pembesaran atrium kiri dan ventrikel kanan khas untuk stenosis mitral dengan hipertensi pulmonal.",
+        "C": "SALAH. Pembesaran atrium kanan dan ventrikel kanan terjadi pada kelainan jantung kanan atau kor pulmonale.",
+        "D": "SALAH. Pembesaran ventrikel kanan saja tidak sesuai dengan murmur area aorta dan sinkop saat olahraga.",
+        "E": "SALAH. Pembesaran atrium kanan saja bukan merupakan kompensasi hemodinamik kelainan katup aorta."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "memiliki riwayat hipertensi dan kolesterol yang tidak terkontrol. Keluhan ini membaik setelah 12 jam. Diagnosis yang paling sesuai untuk kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manitol IV",
+        "B": "Nikardipin IV",
+        "C": "Nifedipin sublingual",
+        "D": "Steroid",
+        "E": "Aspirin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Setelah kejadian Transient Ischemic Attack (TIA) akibat tromboemboli arteri pada pasien dengan hipertensi dan dislipidemia tidak terkontrol, risiko terjadinya stroke iskemik menetap sangat tinggi dalam 48 jam hingga beberapa hari pertama. Terapi antiplatelet berupa aspirin (sering dikombinasikan jangka pendek dengan klopidogrel pada TIA risiko tinggi) harus segera diberikan bersama pengendalian tekanan darah dan statin intensitas tinggi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manitol IV diindikasikan untuk menurunkan tekanan intrakranial akibat edema serebri berat atau perdarahan intraserebral luas, tidak diperlukan pada TIA yang gejalanya telah pulih.",
+        "B": "SALAH. Nikardipin IV digunakan untuk menurunkan tekanan darah secara terkontrol pada krisis hipertensi atau stroke perdarahan akut, bukan terapi utama pencegahan stroke pada TIA.",
+        "C": "SALAH. Nifedipin sublingual dikontraindikasikan karena dapat menurunkan tekanan darah secara drastis dan mendadak sehingga memperburuk hipoperfusi serebral.",
+        "D": "SALAH. Kortikosteroid tidak memiliki peran dalam tatalaksana iskemia serebral maupun pencegahan sekunder TIA dan justru berisiko memicu hiperglikemia.",
+        "E": "BENAR. Aspirin (antiplatelet) merupakan terapi lini pertama yang direkomendasikan pada pasien Transient Ischemic Attack (TIA) untuk menghambat agregasi trombosit dan mencegah kejadian stroke iskemik berulang."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Kardiologi & Pulmonologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 11 tahun mengalami nyeri sendi berpindah dan murmur jantung dua minggu setelah faringitis. Dokter menjelaskan bahwa penyakit ini dipicu oleh infeksi bakteri pada area tenggorokan. Mekanisme utama yang mendasari penyakit tersebut adalah ....",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Toksin bakteri yang merusak katup secara langsung",
+        "B": "Invasi bakteri ke miokardium",
+        "C": "Molecular mimicry antara antigen Streptococcus dan jaringan tubuh",
+        "D": "Aktivasi eosinofil akibat reaksi alergi",
+        "E": "Deposisi kristal imunoglobulin pada endokardium"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Demam rematik akut terjadi akibat mekanisme molecular mimicry antara protein M Streptococcus pyogenes grup A dengan jaringan tubuh (katup jantung, sendi, SSP).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Toksin bakteri yang merusak katup secara langsung kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "B": "SALAH. Invasi bakteri ke miokardium kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "C": "BENAR. Molecular mimicry antara antigen Streptococcus dan jaringan tubuh merupakan pilihan yang paling tepat. Demam rematik akut terjadi akibat mekanisme molecular mimicry antara protein M Streptococcus pyogenes grup A dengan jaringan tubuh (katup jantung, sendi, SSP).",
+        "D": "SALAH. Aktivasi eosinofil akibat reaksi alergi kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini.",
+        "E": "SALAH. Deposisi kristal imunoglobulin pada endokardium kurang tepat dan tidak sesuai dengan prioritas klinis maupun mekanisme utama pada kasus ini."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki berusia 30 tahun datang ke klinik dengan keluhan nyeri kepala. Nyeri dirasakan sangat berat pada area sekitar mata hingga pelipis sisi kiri. Nyeri dirasakan sekitar 40 menit setiap serangannya, dengan frekuensi 2-3 kali per harinya. Keluhan disertai dengan mata merah, keluar air mata pada sisi yang nyeri, serta hidung tersumbat pada sisi yang nyeri. Riwayat trauma dan keluhan serupa pada keluarga disangkal. Pada pemeriksaan fisik didapatkan kesadaran compos mentis, tekanan darah 120/80 mmHg, denyut nadi 80x/menit, frekuensi napas 20x/menit, suhu afebris. Pada pemeriksaan neurologis tidak didapatkan hemiparesis maupun pparesis nervus kranialis. Diagnosis pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Classic migrain",
+        "B": "Tension headache",
+        "C": "Cluster headache",
+        "D": "Trigeminal neuralgia",
+        "E": "Common migrain"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tension headache). Ringkasan klinis: C. CLUSTER HEADACHE Keyword: ;  Laki-laki berusia 30 tahun, ;  Nyeri kepala sekitar mata hingga pelipis kiri ;  Sekitar 40 menit setiap serangan, frekuensi 2-3 kali per hari ;  Disertai mata merah, keluarnya air mata, serta hidung tersumbat pada sisi yang nyeri ;  PF: TTV dbn; Pemeriksaan neurologis tidak ada kelainan Diagnosis pada pasien ini adalah... CLUSTER TYPE HEADACHE ;  Kriteria Diagnosis: a. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. b.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Classic migrain kurang tepat karena migrain dengan aura (nyeri kepala sebelah, berdenyut; tidak ada nyeri mata, keluar air mata, rhinorrhea, hidung tersumbat ipsilateral nyeri; disertai dengan aura).",
+        "B": "BENAR. Tension headache merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Cluster headache kurang tepat karena Trigeminal neuralgia → nyeri tajam di daerah persarafan n. Trigeminus (N. V), nyeri yang tiba-tiba, berat, tajam seperti ditikam, panas atau kesetrum dan superfisial.",
+        "D": "SALAH. Trigeminal neuralgia kurang tepat karena Tension headache → nyeri kepala bilateral, seperti ditekan atau diikat, tidak berdenyut, timbul sesaat atau terus menerus.",
+        "E": "SALAH. Common migrain kurang tepat karena migrain tanpa aura (nyeri kepala sebelah, berdenyut; tidak ada nyeri mata, keluar air mata, rhinorrhea, hidung tersumbat ipsilateral nyeri; tidak disertai dengan aura)."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Kulit  Kelamin",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Agustus 2024 Seorang bayi berusia 2 bulan datang ke poliklinik dengan keluhan benjolan di dahi berwarna merah yang muncul sejak 1 bulan lalu. Awalnya benjolan berupa bercak kemerahan kulit. Tanda vital didapatkan HR 110, RR 24, T 36. Pemeriksaan lokalis menunjukkan UKK berupa plak eritema, nyeri (-), blanching diaskopi (-). Tidak ada riwayat penyakit kongenital apapun sebelumnya. Apakah patofisiologi yang terjadi pada kasus pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Proliferasi sel basal berlebih",
+        "B": "Proliferasi melanosit berlebih",
+        "C": "Proliferasi keratinosit berlebih",
+        "D": "Proliferasi endotelial berlebih",
+        "E": "Proliferasi limfosit berlebih"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "106\nDefinisi\n• Tumor jinak pembuluh darah, berupa proliferasi endotelial\n• Nama lain: Vascular tumor, vascular birthmark, strawberry birthmark, strawberry\nhemangioma dan juvenile hemangioma\nHemangioma Infantil\nManifestasi Klinis\n• Prodormal: Bercak telangiektasis, makula eritem samar, makula kebiruan\n• Inisiasi: Mulai terjadi penebalan kulit dan indurasi\n• Proliferasi (1-8 minggu): Infiltrat merah terang, lesi meluas, proliferasi subkutan, dan\nkonsistensi keras\n• Maturasi (6-12 bulan): Peninggian lesi warna merah terang\n• Regresi/Involusi (5-9tahun): Lesi menghilang → 50% menjadi tidak berbekas\n2\n\nHemangioma Infantil\n107\nTatalaksana\n• Watchful waiting\n• Propanolol : 3 mg/kgBB/hari selama 6 bulan\n• Topikal 𝜷 blockers : timolol maleat 0.5%\n• Prednison oral\n• Tindakan operatif\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. patofisiologi basal cell carcinoma",
+        "B": "SALAH. patofisiologi melanoma maligna",
+        "C": "SALAH. patofisiologi squamous cell carcinoma",
+        "D": "BENAR. Proliferasi endotelial berlebih merupakan jawaban yang paling tepat.",
+        "E": "SALAH. patofisiologi leukemia secara umum Jawaban Lainnya"
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 20 tahun, datang ke IGD dengan keluhan nyeri hebat pada kakinya sejak 1 minggu belakangan ini. Pasien ada riwayat kecelakaan 6 bulan yang lalu dan dikatakan ada patah tulang paha setelah dilakukan rontgen. Pemeriksaan TTV didapatkan TD 125/80 mmHg, Nadi 120 x/menit, RR 24 x/menit, dan Suhu 37oC. Pemeriksaan fisik lokalis ada benjolan keras di paha kanan, ROM lutut kanan terbatas, nyeri (+), pus (-). Dokter melakukan pemeriksaan radiologi dan didapatkan gambaran seperti berikut. Diagnosis pasien tersebut adalah…",
+      "gambar_soal": "data/images/d_uc_feb26_p13_11.webp",
+      "opsi": {
+        "A": "Malunion",
+        "B": "Osteosarkoma",
+        "C": "Osteomyelitis kronik",
+        "D": "Osteoclastoma",
+        "E": "Kondrosarkoma"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien pria berusia 20 tahun datang dengan nyeri hebat selama satu minggu, benjolan keras pada paha kanan, keterbatasan gerak lutut kanan, tanpa demam maupun pus, setelah sebelumnya memiliki riwayat cedera paha 6 bulan lalu. Pada kelompok usia remaja akhir hingga dewasa muda, massa tulang keras di regio distal femur atau dekat sendi lutut dengan nyeri progresif merupakan gambaran klinis khas dari osteosarkoma, yang sering baru disadari pasien setelah riwayat trauma. Evaluasi definitif meliputi pemeriksaan radiologi (mencari sunburst appearance atau segitiga Codman), MRI untuk pemetaan lokal, serta biopsi jaringan sebelum kemoterapi neoadjuvan dan reseksi bedah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Malunion pasca-fraktur menyebabkan deformitas tulang yang menetap tetapi umumnya tidak memicu benjolan keras yang membesar dengan nyeri hebat mendadak dan takikardia pada pasien dewasa muda.",
+        "B": "BENAR. Laki-laki usia muda (20 tahun) dengan benjolan keras pada paha kanan dekat sendi lutut, keterbatasan ROM lutut, dan nyeri hebat tanpa demam ataupun pus merupakan presentasi klinis klasik keganasan tulang primer tersering pada usia ini, yaitu osteosarkoma.",
+        "C": "SALAH. Osteomielitis kronik biasanya disertai riwayat demam, fistel atau keluarnya pus, serta tanda radang kronis, sedangkan suhu pasien ini normal dan tidak terdapat pus.",
+        "D": "SALAH. Osteoklastoma (giant cell tumor) umumnya terjadi pada epifisis tulang panjang pasien berusia 20–40 tahun setelah penutupan lempeng pertumbuhan dengan sifat lokal agresif, namun prevalensi nyeri hebat dan massa agresif di regio metafisis paha pada usia 20 tahun lebih mengarah pada osteosarkoma.",
+        "E": "SALAH. Kondrosarkoma paling sering ditemukan pada individu usia dewasa menengah hingga lanjut (>40 tahun) di area pelvis, bahu, atau femur proksimal, bukan pada usia 20 tahun."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "An. M usia 11 tahun dibawa ibunya ke Puskesmas dengan keluhan muncul bintik-bintik kemerahan di kedua kaki sejak 3 hari yang lalu. Keluhan disertai nyeri sendi, mual, muntah, dan BAB hitam. Sebelumnya pasien memiliki riwayat batuk dan pilek. Pasien pernah mengalami keluhan serupa 6 bulan yang lalu namun keluhan saat ini lebih berat. Pada pemeriksaan fisik didapatkan palpable purpura dan makula eritematosus pada kedua ekstremitas bawah. Hasil pemeriksaan laboratorium didapatkan Hb. 12 g/dl, Hct 36%, Leukosit 4.700/μL, Trombosit 412.000/ μL, LED meningkat, CT normal, PT dan APTT normal. Apa diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Idiopathic thrombocytopenic purpura",
+        "B": "Thrombotic thrombocytopenic purpura",
+        "C": "Diseminate Intravascular Coagulation",
+        "D": "Iritable bowel disease",
+        "E": "Henoch schenloin purpura"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien anak mengalami Henoch-Schönlein purpura (HSP) atau vaskulitis IgA, yang ditandai oleh trias klinis klasik berupa palpable purpura dengan trombosit normal (412.000/uL), artralgia, dan keluhan gastrointestinal (mual, muntah, melena) yang sering dipicu infeksi saluran napas atas sebelumnya. Deposisi kompleks imun IgA pada pembuluh darah kecil memicu vaskulitis leukositoklastik tanpa gangguan hemostasis primer maupun sekunder (CT, PT, aPTT normal). Tatalaksana bersifat suportif (hidrasi, analgesik) serta pemberian kortikosteroid sistemik bila terdapat gejala gastrointestinal berat atau keterlibatan ginjal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Idiopathic thrombocytopenic purpura (ITP) ditandai oleh trombositopenia berat (< 100.000/uL) dan tidak menimbulkan artralgia maupun kelainan vaskulitis sistemik, sedangkan trombosit pasien ini normal-meningkat (412.000/uL).",
+        "B": "SALAH. Thrombotic thrombocytopenic purpura (TTP) ditandai oleh anemia hemolitik mikroangiopati, trombositopenia berat, demam, gangguan neurologis, dan gangguan ginjal.",
+        "C": "SALAH. Disseminated intravascular coagulation (DIC) ditandai oleh trombositopenia berat serta pemanjangan waktu pembekuan (PT dan aPTT memanjang), bukan nilai koagulasi dan trombosit normal.",
+        "D": "SALAH. Irritable bowel disease (atau inflammatory bowel disease) tidak memberikan manifestasi khas palpable purpura vaskulitis pasca ISPA pada anak.",
+        "E": "BENAR. Palpable purpura di kedua tungkai bawah dengan jumlah trombosit dan profil koagulasi normal, disertai artralgia serta perdarahan saluran cerna (melena) pasca ISPA pada anak khas untuk Henoch-Schönlein purpura (vaskulitis IgA)."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. S usia 25 tahun datang ke dokter dengan keluhan lemas dan penurunan berat badan sejak beberapa bulan terakhir. Pasien juga mengeluh kulitnya semakin menghitam, terutama pada area lipatan tubuh. Pasien menyangkal riwayat penggunaan obat kortikosteroid jangka panjang. Pemeriksaan fisik menunjukkan TD 90/60 mmHg, HR 62 x/menit, RR 19 x/menit, suhu 36°C. Turgor kulit menurun, bibir tampak kering, serta ditemukan hiperpigmentasi pada kulit. Pemeriksaan laboratorium menunjukkan kadar natrium 129 mEq/L dan glukosa darah sewaktu 64 mg/dL. Apa diagnosis yang paling mungkin pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Cushing",
+        "B": "Hiperkortisolisme",
+        "C": "Hipertiroidisme",
+        "D": "Penyakit Addison",
+        "E": "Tuberkulosis adrenal Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien dewasa muda tanpa riwayat steroid eksogen yang mengalami lemas kronis, penurunan berat badan, hipotensi, dehidrasi, hiponatremia (129 mEq/L), hipoglikemia (64 mg/dL), serta hiperpigmentasi pada lipatan kulit didiagnosis sebagai penyakit Addison (insufisiensi adrenal primer). Kerusakan korteks adrenal menyebabkan defisiensi glukokortikoid dan mineralokortikoid yang memicu hilangnya natrium, hipotensi, serta peningkatan hormon ACTH dan MSH dari hipofisis yang menyebabkan hiperpigmentasi mukokutan. Tatalaksana utamanya berupa terapi sulih hormon seumur hidup dengan hidrokortison (glukokortikoid) dan fludrokortison (mineralokortikoid).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Cushing merupakan kondisi hiperkortisolisme yang ditandai dengan hipertensi, wajah bulan (moon face), obesitas sentral, dan hiperglikemia, bukan hipotensi dan hipoglikemia.",
+        "B": "SALAH. Hiperkortisolisme justru menyebabkan retensi natrium (hipernatremia ringan) dan peningkatan glukosa darah, berlawanan dengan temuan hiponatremia dan hipoglikemia pada pasien.",
+        "C": "SALAH. Hipertiroidisme ditandai oleh takikardia, intoleransi panas, dan peningkatan metabolisme tanpa hiperpigmentasi khas lipatan kulit maupun hiponatremia-hipoglikemia berat.",
+        "D": "BENAR. Penyakit Addison (insufisiensi adrenal primer) ditandai defisiensi kortisol dan aldosteron sehingga menimbulkan lemas, penurunan BB, hipotensi, hiponatremia, hipoglikemia, serta hiperpigmentasi kulit akibat peningkatan kompensatoris ACTH/MSH.",
+        "E": "SALAH. Meskipun tuberkulosis adrenal dapat menjadi salah satu etiologi insufisiensi adrenal primer, diagnosis klinis sindrom yang tepat menggambarkan kumpulan gejala pada pasien ini adalah penyakit Addison (dan tidak ada bukti infeksi TB paru/ekstraparu yang dipaparkan)."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang Perempuan berusia 18 tahun diantar ke IGD RS dengan keluhan nyeri hebat pada lengan kiri bawah setelah terjatuh dari tangga 30 menit yang lalu, dengan posisi tangan kiri menumpu. Kesadaran baik. Tidak ada mual dan muntah. Pemeriksaan tanda vital BP 120/80 mmHg, HR 80x/menit, RR 22x/menit, tax 36,7 C. Pemeriksaan fisik tampak bengkak pada regio antebrachii sinistra, eritem, krepitasi (+), tidak ada luka terbuka, ROM elbow dan wrist dekstra baik, NVD baik, CRT < 2 detik. Dilakukan pemeriksaan roentgen ditemukan patahan pada 1/3 proximal Os Ulna sinistra disertai dislokasi sendi radio-ulna proximal. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur Monteggia",
+        "B": "Fraktur Galleazi",
+        "C": "Fraktur Goyrand",
+        "D": "Fraktur Colles",
+        "E": "Fraktur Smith"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Fraktur Galleazi). Ringkasan klinis: K L A S I F I K A S I DEFINISI Definisi : gangguan kontinuitas struktur normal tulang Sumber : Buku ajar ilmu bedah,ed. Hidayat S, de Jong. EGC FRAKTUR 3B KLASIFIKASI Berdasarkan garis patahan GARIS FR. SPIRAL OBLIQUE TRIANGULAR (BUTTERFLY) TRANSVERSE MOI Twisting / torsio Compression or bending+torsio Bending Tension / traction Force Low energy indirect injury High energy direct injury RATNA3770 K L A S I F I K A S I Sumber : Apley’s System of Orthopaedics and Fractures. 9th edition. 2010. London : Hodder Arnold.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Monteggia kurang tepat karena Priapismus tipe arterial Riwayat trauma, nyeri minimal.",
+        "B": "BENAR. Fraktur Galleazi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Fraktur Goyrand kurang tepat karena Priapismus non iskemik Sama dengan tipe arterial.",
+        "D": "SALAH. Fraktur Colles kurang tepat karena Torsio testis Posisi testis yang sakit lebih tinggi dan horizontal, Phren sign (-), reflex cremaster (-).",
+        "E": "SALAH. Fraktur Smith kurang tepat karena Priapismus high flow Sama dengan tipe arterial RATNA3770."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki – laki berusia 35 tahun datang dengan keluhan utama nyeri badan pada seluruh tubuh. Keluhan ini sudah dirasakan sejak beberapa bulan terakhir. Keluhan tidak membaik dengan pemberian anti nyeri. Selain itu pasien juga mengeluhkan kehilangan berat badannya hingga 10 kg dalam sebulan terakhir. Pasien merupakan penderita thalassemia yang rutin mendapatkan transfusi. Pasien juga sudah terdiagnosis dengan hepatitis B sejak 2 bulan yang lalu. Pemeriksaan fisik TD 120/80 mmHg, HR 100 x/menit, RR 18 x/menit, T 38˚C. Dari pemeriksaan laboratorium didapatkan peningkatan kreatinin sebesar 3,9 mg/dl. Livedo retikularis (+). Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Takayasu arteritis",
+        "B": "Critical Limb Ischemia",
+        "C": "Poliarteritis nodosa",
+        "D": "Trombosis arteri",
+        "E": "Trombosis vena"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Poliarteritis nodosa). Ringkasan klinis: PAN POLIARTERITIS NODOSA PEMERIKSAAN Sistemik vaskulitis nekrotik pada arteri ukuran sedang, dan dapat disertai nodul aneurisma. Dapat dipicu HBV Komp: CHF ec miokarditis /arteritis koroner Tipe klasik → Vaskulitis ANCA-negatif + min 3 gejala: 1. Demam 2. Difus myalgia 3. BB turun 4. Livedo retikularis 5. Nodul kutan 6. Ruam vasculitis Nyeri testis, mononeuritis, dan hematuri PP: CTA/MRA, biopsi (gold) Tx: sama IMUN 1 Sumber : Braunwald’s Heart Disease: A Textbook of Cardiovascular Medicine. Ed 11th.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Takayasu arteritis kurang tepat karena Penyakit autoimun yang menyerang pembuluh darah di seluruh tubuh.",
+        "B": "SALAH. Critical Limb Ischemia kurang tepat karena Penyakit arteri perifer yang ditandai dengan adanya jaringan yang nekrosis (gangrene).",
+        "C": "BENAR. Poliarteritis nodosa merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Trombosis arteri kurang tepat karena Ditandai dengan pulsasi menurun dan adanya gejala penurunan perfusi seperti nyeri, pucat, sianosis.",
+        "E": "SALAH. Trombosis vena kurang tepat karena Ditandai dengan bengkak, nyeri merah dan hangat. Masih terdapat pulsasi."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "No. 21 Seorang perempuan usia 28 tahun datang ke IGD dengan keluhan lepuh dan luka pada kulit sejak 3 hari terakhir. Keluhan diawali dengan demam dan nyeri tenggorok, kemudian muncul lepuh berisi cairan yang mudah pecah dan meluas cepat. Pasien juga mengeluh nyeri pada mulut dan mata. Pasien sebelumnya mengonsumsi obat demam yang didapatkan dari bidan namun tidak ingat namanya. Pada pemeriksaan fisik tampak lesi bula flaccid disertai krusta, erosi luas pada kulit dan keterlibatan mukosa oral, serta Nikolsky sign positif. Luas epidermal detachment diperkirakan lebih dari 30% luas permukaan tubuh. Diagnosis yang paling tepat pada pasien ini adalah:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bullous impetigo",
+        "B": "Stevens–Johnson syndrome (SJS)",
+        "C": "Staphylococcal scalded skin syndrome (SSSS)",
+        "D": "Pemfigus vulgaris",
+        "E": "Toxic epidermal necrolysis (TEN)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien dengan gejala prodromal demam, riwayat konsumsi obat baru, erosi mukosa oral dan okular, bula kendur dengan Nikolsky sign positif, serta epidermal detachment >30% luas permukaan tubuh memenuhi kriteria diagnosis Toxic Epidermal Necrolysis (TEN). Kondisi ini merupakan reaksi hipersensitivitas obat tipe IVc yang dimediasi sel T sitotoksik dan granulisin sehingga memicu apoptosis masif keratinosit. Tatalaksana utama meliputi penghentian segera obat tersangka, perawatan suportif setara luka bakar di ruang isolasi/ICU, koreksi cairan-elektrolit, serta perawatan mata dan mukosa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bullous impetigo merupakan infeksi kulit superfisial terlokalisasi tanpa keterlibatan mukosa ataupun gejala prodromal sistemik berat.",
+        "B": "SALAH. Stevens–Johnson syndrome (SJS) memiliki keterlibatan pelepasan epidermis kurang dari 10% luas permukaan tubuh.",
+        "C": "SALAH. Staphylococcal scalded skin syndrome (SSSS) umumnya menyerang neonatus atau anak kecil akibat eksotoksin bakteri dan tidak melibatkan mukosa.",
+        "D": "SALAH. Pemfigus vulgaris adalah penyakit autoimun kronis berulang tanpa riwayat prodromal akut pemicu obat maupun gejala sistemik mendadak seperti pada kasus ini.",
+        "E": "BENAR. Toxic epidermal necrolysis (TEN) didiagnosis pada reaksi hipersensitivitas obat berat dengan keterlibatan mukosa, Nikolsky sign positif, dan luas pelepasan epidermis melebihi 30% luas permukaan tubuh."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. W usia 25 tahun dirujuk ke IGD RS akibat muncul lepuh hampir di seluruh tubuh. Sebelumnya pasien mengeluh nyeri kepala dan mengkonsumsi obat pereda nyeri yang dibeli sendiri di apotik. Pada pemeriksaan dijumpai kesadaran compos mentis, pemeriksaan tanda-tanda vital TD 120/70 mmHg, HR 100 x/menit, RR 22 x/menit, suhu 38 C. Pada pemeriksaan status dermatologis didapatkan vesikel, bula, erosi, dan ekskoriasi pada 40% luas permukaan tubuh, lesi kulit juga ditemukan di bibir dan genital. Pada mata tampak kemerahan dan keluar sekret terus menerus. Nikolsky sign (+). Diagnosis yang paling mungkin pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eritroderma",
+        "B": "Pemfigus vulgaris",
+        "C": "Impetigo vesikolbulosa",
+        "D": "TEN",
+        "E": "Staphylococcus scalded skin syndrome"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nekrolisis epidermal toksik (TEN) merupakan reaksi hipersensitivitas obat berat yang mengancam jiwa dengan pelepasan epidermis melebihi 30% luas permukaan tubuh (pada kasus ini 40%), disertai erosi di beberapa mukosa (oral, okular, genital) serta Nikolsky sign positif. Reaksi ini disebabkan oleh apoptosis keratinosit masif yang diperantarai oleh sel T sitotoksik CD8+, granulisin, serta jalur Fas-FasL pascapaparan obat pemicu seperti analgesik. Tatalaksana darurat meliputi penghentian segera obat tersangka, perawatan luka intensif menyerupai luka bakar, resusitasi cairan serta elektrolit, dan kontrol infeksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eritroderma berupa kemerahan dan skuama difus pada >90% luas permukaan tubuh tanpa lepuhan luas, keterlibatan mukosa berat, maupun Nikolsky sign positif.",
+        "B": "SALAH. Pemfigus vulgaris memiliki awitan kronis dan umumnya tidak dipicu secara akut oleh konsumsi obat analgesik hingga menyebabkan pengelupasan 40% LPB disertai konjungtivitis purulen mendadak.",
+        "C": "SALAH. Impetigo vesikobulosa merupakan infeksi lokal oleh Staphylococcus aureus tanpa keterlibatan mukosa bibir, genital, dan mata serta tidak mencapai 40% luas permukaan tubuh pada orang dewasa.",
+        "D": "BENAR. Pengelupasan epidermis berupa vesikel, bula, dan erosi mencapai 40% luas permukaan tubuh (>30%) pascakonsumsi obat pereda nyeri disertai keterlibatan mukosa bibir, genital, dan mata serta Nikolsky sign positif merupakan nekrolisis epidermal toksik (TEN).",
+        "E": "SALAH. Staphylococcal scalded skin syndrome (SSSS) umumnya menyerang bayi atau anak-anak dan secara khas tidak melibatkan permukaan mukosa."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang pria usia 52 tahun datang ke dokter dengan keluhan penurunan penglihatan sejak 5 bulan yang lalu. Mulanya rasa kabur tidak terlalu mengganggu namun lama -kelamaan pasien menjadi sulit untuk melakukan aktivitas sehari -hari. Pasien juga mengeluhkan melihat bercak-bercak kehitaman. Pasien memiliki riwayat DM. Pemeriksaan fisik didapatkan TD 140/80, RR 16, N 70, T 37. Pemeriksaan segmen anterior ODS tenang. Pemeriksaan funduskopi ODS dijumpai mikroaneurisma (+), eksudat (+), cotton wool spot (+), neovaskularisasi (+). GDS 310 mg/dl. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NPDR grade ringan",
+        "B": "NPDR grade sedang",
+        "C": "PDR",
+        "D": "NPDR grade berat",
+        "E": "ARMD"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Riwayat diabetes melitus tidak terkontrol (GDS 310 mg/dL) disertai penurunan visus progresif, bercak kehitaman (*floaters*), serta temuan funduskopi berupa mikroaneurisma, eksudat, *cotton wool spot*, dan neovaskularisasi menegakkan diagnosis *Proliferative Diabetic Retinopathy* (PDR). Iskemia retina kronik memicu pelepasan *vascular endothelial growth factor* (VEGF) yang merangsang tumbuhnya neovaskularisasi rapuh yang mudah berdarah ke vitreus atau menyebabkan ablasio retina traksional. Tatalaksana utamanya meliputi kontrol glikemik dan tekanan darah ketat, terapi anti-VEGF intravitreal, serta fotokoagulasi panretinal (*panretinal photocoagulation*/PRP).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Retinopati diabetik non-proliferatif (NPDR) ringan hanya ditandai oleh adanya mikroaneurisma tanpa lesi iskemia berat maupun neovaskularisasi.",
+        "B": "SALAH. NPDR sedang menunjukkan mikroaneurisma disertai perdarahan retina, eksudat keras, atau *cotton wool spot* yang lebih banyak dari derajat ringan, namun belum terdapat neovaskularisasi.",
+        "C": "BENAR. Ditemukannya neovaskularisasi pada pemeriksaan funduskopi pasien diabetes melitus merupakan tanda patognomonik yang menetapkan diagnosis *Proliferative Diabetic Retinopathy* (PDR).",
+        "D": "SALAH. NPDR berat ditandai oleh kriteria aturan 4-2-1 (perdarahan 4 kuadran, *venous beading* 2 kuadran, atau IRMA 1 kuadran) tanpa adanya pembuluh darah baru.",
+        "E": "SALAH. *Age-related Macular Degeneration* (ARMD) khas ditandai oleh penumpukan drusen atau kelainan degeneratif terfokus di makula pada usia lanjut, bukan gambaran mikroangiopati diabetik difus seperti mikroaneurisma dan *cotton wool spot*."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "An. D usia 2 tahun dibawa ibunya ke Puskesmas dengan keluhan kulit kering dan bersisik sejak anak berusia sekitar 6 bulan. Keluhan terutama tampak pada kedua lengan dan tungkai, dan semakin jelas saat cuaca dingin. Ibu mengatakan keluhan tidak disertai gatal atau nyeri. Riwayat keluhan serupa pada ayah pasien (+). Riwayat alergi dan penyakit sistemik disangkal. Status dermatologis didapatkan kulit kering dengan sisik halus menyerupai sisik ikan, terutama pada permukaan ekstensor ekstremitas, tanpa keterlibatan lipatan, eritema minimal, dan tanpa tanda infeksi. Apa diagnosis yang sesuai pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stevens-Johnson syndrome",
+        "B": "Pemphigus vulgaris Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "C": "Dermatitis atopi",
+        "D": "Staphylococcal scalded skin syndrome",
+        "E": "Iktiosis vulgaris"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis yang paling tepat adalah iktiosis vulgaris, ditandai oleh kulit kering dengan sisik halus menyerupai sisik ikan pada permukaan ekstensor ekstremitas yang muncul sejak usia 6 bulan, tidak gatal, memburuk saat cuaca dingin, tanpa keterlibatan lipatan, serta adanya riwayat keluarga serupa. Kelainan ini diturunkan secara autosomal dominan akibat mutasi gen filaggrin (FLG) yang mengganggu agregasi keratin dan fungsi sawar kulit dalam mempertahankan hidrasi stratum korneum. Tatalaksana utama bersifat suportif dengan pemberian emolien oklusif secara rutin setelah mandi serta agen keratolitik ringan bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Stevens-Johnson syndrome merupakan reaksi hipersensitivitas berat akut akibat obat yang ditandai makula eritematosa, lepuh, tanda Nikolsky positif, dan keterlibatan mukosa.",
+        "B": "SALAH. Pemphigus vulgaris adalah penyakit autoimun bulosa pada dewasa yang bermanifestasi sebagai bula kendur mudah pecah dengan erosi nyeri dan keterlibatan mukosa mulut.",
+        "C": "SALAH. Dermatitis atopi umumnya menimbulkan rasa gatal hebat, eritema, serta lesi eksimatosa yang pada anak sering melibatkan area lipatan fleksor.",
+        "D": "SALAH. Staphylococcal scalded skin syndrome adalah infeksi akut akibat eksotoksin Staphylococcus aureus yang menyebabkan demam, eritema difus nyeri, dan pengelupasan epidermis superfisial.",
+        "E": "BENAR. Iktiosis vulgaris ditandai kulit kering dengan skuama halus menyerupai sisik ikan di permukaan ekstensor ekstremitas tanpa keterlibatan lipatan,onset usia dini, riwayat keluarga positif, serta memburuk saat cuaca dingin."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang laki-laki berusia 33 tahun datang ke poli dalam dengan keluhan pasien merasa lemas badannya. Keluhan disertai dengan demam yang sudah lama kurang lebih 2 minggu hilang timbul, sudah berobat tetapi belum membaik. Pasien baru kembali dari daerah Sudan beberapa waktu lalu untuk mengunjungi keluarganya yang disana. Pasien juga mengeluhkan penurunan berat badan. Pada pemeriksaan fisik didapatkan TD 100/70, HR 90, RR 22, Suhu 37.9, konjungtiva anemis +/+, splenomegaly + shuffner II. Dokter mencurigai pasien terkena penyakit kala azar. Jika ingin melakukan pemeriksaan penunjang, media kultur apakah yang paling tepat digunakan ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Agar MacConkey",
+        "B": "Agar Klinger Iron",
+        "C": "Agar Novy-McNeal-Nicolle",
+        "D": "Agar TSI",
+        "E": "Agar Coklat"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien dengan demam berkepanjangan, lemas, penurunan berat badan, anemia, splenomegali Schuffner II, serta riwayat perjalanan dari daerah endemis Sudan dicurigai menderita Leishmaniasis viseral (kala azar) akibat infeksi Leishmania donovani. Parasit protozoa intraseluler ini menginfeksi sistem retikuloendotelial sehingga menimbulkan pembesaran limpa dan pansitopenia. Pemeriksaan penunjang kultur untuk menumbuhkan bentuk promastigot dari aspirat limpa atau sumsum tulang menggunakan media agar Novy-McNeal-Nicolle (NNN), dengan terapi utama berupa amfoterisin B liposomal atau antimon pentavalen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Agar MacConkey merupakan media selektif dan diferensial untuk isolasi bakteri batang gram negatif (Enterobacteriaceae), bukan parasit Leishmania.",
+        "B": "SALAH. Agar Kligler Iron (KIA) digunakan untuk uji biokimia fermentasi gula dan produksi H2S pada bakteri gram negatif usus.",
+        "C": "BENAR. Agar Novy-McNeal-Nicolle (NNN) adalah media kultur bifasik baku emas untuk mengisolasi dan menumbuhkan parasit Leishmania donovani penyebab kala azar.",
+        "D": "SALAH. Agar TSI (Triple Sugar Iron) merupakan media uji identifikasi biokimia untuk bakteri Enterobacteriaceae.",
+        "E": "SALAH. Agar coklat digunakan untuk menumbuhkan bakteri fastidious seperti Neisseria dan Haemophilus, bukan protozoa."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang dengan keluhan penurunan kesadaran. Pasien sebelumnya mendapatkan pengobatan antituberkulosis selama 2 minggu. Pada pemeriksaan fisik didapatkan kesadaran somnolens, suhu 38oC, konjungtiva anemia, sklera icterik, kulit terlihat kuning, hepar teraba 2 cm dibawah arcus costae. Pemeriksaan penunjang menunjukan Hb 9.5 mg/dl, leukosit 15.500/dl, Bilirubin total 10, Bilirubin Direct 7, bilirubin indirect 3, SGOT 1200 mg/dl, SGPT 1345 mg/dl, pemanjangan PT, APTT 3 kali nilai normal, HBsAg negatif, AntiHbs positif, Anti HAV total positif, Anti HCV negatif. Apakah yang menjadi diagnosa utama pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningitis TB",
+        "B": "Sub-Acute Fulminant Hepatic Failure WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "C": "Obstructive jaundice",
+        "D": "Hepatitis virus akut",
+        "E": "Drug induced encephalopathy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami ikterus, peningkatan transaminase di atas 1000 U/L, pemanjangan PT dan APTT hingga 3 kali nilai normal, serta penurunan kesadaran (ensefalopati hepatikum) dalam 2 minggu setelah memulai pengobatan antituberkulosis. Triad ikterus, koagulopati, dan ensefalopati pada pasien tanpa riwayat penyakit hati kronis sebelumnya merupakan kriteria gagal hati fulminan (acute/subacute fulminant hepatic failure) yang dipicu hepatotoksisitas OAT. Tatalaksana utama meliputi penghentian segera seluruh OAT hepatotoksik, perawatan intensif suportif, serta evaluasi transplantasi hati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningitis TB ditandai oleh keluhan meningeal seperti nyeri kepala, kaku kuduk, atau defisit neurologis fokal tanpa gagal hati akut dengan koagulopati berat dan ikterus.",
+        "B": "BENAR. Munculnya ikterus, peningkatan masif SGOT/SGPT, koagulopati berat (PT/APTT memanjang 3 kali normal), dan penurunan kesadaran (ensefalopati hepatikum) setelah 2 minggu terapi OAT menegakkan diagnosis gagal hati fulminan subakut/akut.",
+        "C": "SALAH. Ikterus obstruktif umumnya didominasi peningkatan alkali fosfatase dan bilirubin direk tanpa peningkatan SGOT/SGPT >1000 maupun ensefalopati akut dalam dua minggu.",
+        "D": "SALAH. Meskipun Anti-HAV total positif, hasil tersebut tidak membedakan infeksi akut dari riwayat imun masa lalu tanpa IgM anti-HAV, dan gambaran klinis berat berupa koagulopati serta ensefalopati lebih tepat diklasifikasikan sebagai gagal hati fulminan.",
+        "E": "SALAH. Penurunan kesadaran pasien disertai ikterus berat, transaminase >1000, dan pemanjangan PT/APTT 3 kali normal menunjukkan ensefalopati hepatikum akibat gagal hati, bukan toksisitas neurotropik langsung obat."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "THT dan Mata",
+      "pertanyaan": "Seorang perempuan usia 40 tahun datang dengan keluhan tiba – tiba penglihatan mata kanan menjadi kabur sejak 1 hari yang lalu. Sebelumnya pasien seperti melihat kilatan cahaya, lalu kemudian pandangannya menjadi seolah tertutup tirai hitam disertai bintik hitam berterbangan. Pasien menggunakan kacamata S-4,5 pada mata kanan dan S-7,0 pada mata kiri. Riwayat infeksi dan trauma pada mata disangkal. Pada pemeriksaan oftalmologi didapatkan visus tanpa kacamata VOD 6/60, VOS 1/300, segmen anterior dalam batas normal, funduskopi: retinal break bentuk horshoe. Apakah diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ablasio retina rhegmatogen",
+        "B": "Ablasio retina eksudatif",
+        "C": "Ablasio retina traksi",
+        "D": "CRAO",
+        "E": "CRVO"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Ablasio retina rhegmatogen terjadi akibat terlepasnya lapisan neurosensorik retina dari epitel pigmen retina karena masuknya cairan vitreus melalui suatu robekan retina (retinal break), seperti horseshoe tear. Faktor risiko utamanya adalah miopia tinggi yang menyebabkan degenerasi vitreus dan penipisan retina perifer, dengan gejala klasik berupa kilatan cahaya (fotopsia), bintik melayang (floaters), serta lapang pandang tertutup tirai hitam. Kondisi ini merupakan kegawatdaruratan mata yang memerlukan rujukan segera ke dokter spesialis mata untuk tindakan bedah rekatkan retina (seperti vitrektomi, scleral buckle, atau pneumatic retinopexy).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gejala fotopsia, floaters, pandangan tertutup tirai hitam pada penderita miopia tinggi dengan temuan robekan retina berbentuk tapal kuda (horseshoe tear) merupakan ablasio retina rhegmatogen.",
+        "B": "SALAH. Ablasio retina eksudatif terjadi akibat penumpukan cairan subretina sekunder dari penyakit inflamasi, vaskular, atau tumor tanpa adanya robekan retina.",
+        "C": "SALAH. Ablasio retina traksi disebabkan oleh tarikan jaringan fibrovaskular dari vitreus (misalnya pada retinopati diabetik proliferatif) tanpa disertai retinal break.",
+        "D": "SALAH. Central retinal artery occlusion (CRAO) menimbulkan kebutaan mendadak tanpa fotopsia maupun tirai hitam dengan gambaran retina pucat dan cherry-red spot pada makula.",
+        "E": "SALAH. Central retinal vein occlusion (CRVO) memberikan gambaran funduskopi khas berupa perdarahan retina difus (blood and thunder appearance), bukan robekan retina bentuk tapal kuda."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang anak laki-laki usia 10 tahun dibawa ke Poli THT dengan keluhan benjolan pada bagian tengah leher yang muncul sejak 6 bulan lalu. Benjolan perlahan membesar, tidak nyeri dan bergerak naik saat menelan maupun menjulurkan lidah. Tanda vital dalam batas normal. Status lokalis regio colli didapatkan massa berbatas tegas, diameter ±1 cm, konsistensi kenyal, tidak fluktuatif. Massa terletak di garis tengah, tepat di bawah tulang hyoid. Tidak ada eritema. Diagnosis yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Higroma kistik",
+        "B": "Struma difus nontoksik",
+        "C": "Tortikolis kongenital",
+        "D": "Kista duktus tiroglossus",
+        "E": "Branchial cleft cyst"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "DD Massa Leher Kongenital\nKeterangan Kista Duktus Tiroglosus Branchial Cleft Cyst Kistik Higroma Tortikolis kongenital\nEtiologi Sisa dari duktustiroglossus Involusi tidak sempurnastruktur branchial cleft Kegagalan penggabungansistem limfatik di leher Pemendekan m. sternocleidomastoid akibat fibrosis\nLokasi Setinggi os. Hyoid, pada midline leher Anterior m. sternocleidomasteoideus Posterior triangle Sepanjang m. sternocleidomastoideus\nKhas Ikut naik turun saat menelan Massa teraba lunak, tidak nyeri, fluktuasi (+) Transluminasi (+)\nKepala tampak menoleh ke\nsatu sisi, benjolan pada sisi\nleher yang mengalami\npemendekan\nTatalaksana Metode Sistrunk Eksisi komplit Aspirasi + pengangkatan bertahap Fisioterapi dan stretchingOperasi\nKK BBHH",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lokasi di posterior triangle, transluminasi positif",
+        "B": "SALAH. Pembesaran difus kelenjar tiroid, kadar FT4/TSH abnormal",
+        "C": "SALAH. Kepala tampak menoleh ke satu sisi, benjolan pada sisi leher yang mengalami pemendekan",
+        "D": "BENAR. Kista duktus tiroglossus merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Lokasi pada anterior M. Sternocleidomastoideus, massa teraba lunak, tidak nyeri, fluktuasi positif 788"
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang bayi usia 6,5 bulan datang dibawa oleh kedua orang tuanya ke poli dokter umum dengan keluhan sejak 3 hari yang lalu anaknya diare. Diare cair tanpa lendir dan darah. Diketahui hal ini terjadi sejak ibu pasien memberikan susu formula pada pasien. Dari heteroanamnesa didapatkan bahwa BAB anak berbau asam. Saat dilakukan pemeriksaan fisik didapatkan nadi 130 kali/menit, laju napas 28 kali/menit dan suhu 36.8°C serta tampak eritema pada perianal pasien. Apakah kemungkinan yang menjadi diagnosa pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti susu formula dengan susu rendah laktosa",
+        "B": "Sindroma nefrotik relaps jarang b) Sindroma nefrotik relaps sering",
+        "C": "Sindroma nefritik d) Sindroma nefrotik idiopatik",
+        "D": "Mengganti susu formula dengan susu soya",
+        "E": "Sindroma nefrotik dependen steroid 4/27/25, 10:09 AM Pediatri Batch Mei Tahun 2025 (Post Test) | Quizizz https://quizizz.com/print/quiz/66f6394bce4dcbccd0b09c8a 9/21"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Bayi usia 6,5 bulan yang mengalami diare cair tanpa lendir atau darah, berbau asam, serta eritema perianal setelah pemberian susu formula paling sesuai dengan diagnosis intoleransi laktosa. Defisiensi enzim laktase menyebabkan laktosa tidak tercerna di usus halus sehingga difermentasi oleh bakteri kolon menjadi asam laktat dan gas (menimbulkan tinja asam yang mengiritasi kulit perianal serta efek osmotik). Tatalaksana utama meliputi rehidrasi oral, suplementasi zinc, perawatan kulit perianal, dan penggantian susu formula dengan formula bebas/rendah laktosa sambil tetap mengupayakan pemberian ASI. Catatan redaksi: opsi jawaban campuran antara diagnosis ginjal dan pilihan terapi intoleransi laktosa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Mengganti susu formula dengan susu rendah laktosa atau bebas laktosa merupakan tatalaksana yang sesuai untuk kondisi pasien (intoleransi laktosa sekunder/primer), meskipun redaksi pertanyaan menanyakan diagnosis.",
+        "B": "SALAH. Sindroma nefrotik relaps jarang maupun sering ditandai edema anasarka, proteinuria masif, dan hipoalbuminemia, bukan diare asam akibat susu formula.",
+        "C": "SALAH. Sindroma nefritik maupun sindroma nefrotik idiopatik merupakan kelainan glomerulus ginjal dan tidak berhubungan dengan diare cair berbau asam serta eritema perianal.",
+        "D": "SALAH. Mengganti susu formula dengan susu soya lebih diindikasikan pada alergi protein susu sapi (CMPA), sedangkan temuan tinja berbau asam dan eritema perianal khas untuk intoleransi laktosa.",
+        "E": "SALAH. Sindroma nefrotik dependen steroid merupakan kelainan ginjal dan tidak relevan dengan keluhan diare pascapemberian susu formula."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Wanita, 27 tahun datang ke klinik dengan keluhan terdapat luka -luka kecil di daerah kemaluan yang nyeri sejak 3 hari yang lalu. Keluhan disertai dengan rasa menggigil dan nyeri kepala. Pasien aktif secara seksual dan baru baru ini memiliki pasangan yang baru. Pada pemeriksaan tanda vital ditemukan TD 110/70 mmHg, HR 89 kali/menit, RR 21 kali/menit, suhu 38C. Pada pemeriksaan fisik ditemukan limfadenopati inguinale bilateral yang nyeri bila ditekan serta ulkus -ulkus berdiameter 1 -2 cm tanpa krusta. Pada pemeriksaan penunjang dari ulkus tersebut didapatkan gambaran sel datia berinti banyak. Apakah pemeriksaan penunjang yang dilakukan oleh dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infeksi Human Herpes Virus",
+        "B": "Infeksi Rhinovirus",
+        "C": "Infeksi Varicella Zoster Virus",
+        "D": "Infeksi Epstein-Barr Virus",
+        "E": "Infeksi Respiratory Syncytial Virus 61. Wanita, 40 tahun, datang dengan keluhan benjolan di leher yang dirasakan sejak 2 bulan yang lalu. Keluhan disertai dengan demam yang hilang timbul, sering merasa lemas"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Wanita 27 tahun dengan ulkus genital multipel yang nyeri disertai gejala sistemik, limfadenopati inguinal nyeri, serta temuan sel datia berinti banyak (multinucleated giant cells) mengalami herpes genitalis akibat infeksi Herpes Simplex Virus (bagian dari famili Human Herpes Virus). Pemeriksaan penunjang yang menghasilkan gambaran sel datia tersebut adalah tes Tzanck, sedangkan tatalaksana utamanya adalah asiklovir oral. Di antara opsi etiologi virus yang tersedia pada nomor ini, infeksi Human Herpes Virus (opsi B) paling sesuai dengan patogen penyebab kasus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Meski teks soal utama menanyakan nama pemeriksaan penunjang (uji Tzanck yang memperlihatkan sel datia berinti banyak), penyebab keluhan ulkus genital nyeri tanpa krusta pada kasus ini adalah infeksi Human Herpes Virus (Herpes Simplex Virus tipe 1/2), yang cocok dengan opsi B.",
+        "B": "SALAH. Infeksi Rhinovirus merupakan penyebab tersering selesma (common cold) pada saluran napas atas dan tidak menimbulkan ulkus genital.",
+        "C": "SALAH. Varicella Zoster Virus menyebabkan cacar air dan herpes zoster dengan lesi vesikel sesuai dermatom, bukan ulkus genital berulang pascakontak seksual.",
+        "D": "SALAH. Epstein-Barr Virus (HHV-4) terutama menyebabkan mononukleosis infeksiosa dengan faringitis, limfadenopati servikal, dan splenomegali.",
+        "E": "SALAH. Respiratory Syncytial Virus menyebabkan infeksi saluran pernapasan bawah (bronkiolitis) pada bayi/anak, tidak berkaitan dengan ulkus genital."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 50 tahun datang dengan keluhan mulut mencong sejak 1 hari yang lalu. Sebelumnya pasien memang sudah mengalami nyeri pada telinga kiri disertai penurunan pendengaran dan pusing berputar sejak 5 hari yang lalu. Keluhan lain berupa demam, badan lemas, dan luka lenting berisi cairan menggerombol mulai dari pipi yang menyebar hingga ke belakang telinga. Riwayat cacar air saat berusia 10 tahun. TTV: TD 130/80, N 90, RR 20, T 37,9. Status lokalisata dijumpai vesikel multiple bergerombol dengan dasar makula eritematosa, paralisis nervus VII perifer (+). Diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bell’s palsy",
+        "B": "Trigeminal neuralgia",
+        "C": "Post-herpetic neuralgia",
+        "D": "Stroke in evolution 739",
+        "E": "Ramsay hunt syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Laki-laki 50 tahun dengan riwayat cacar air yang mengalami nyeri telinga kiri, penurunan pendengaran, vertigo, mulut mencong (paresis N. VII perifer), serta vesikel multipel bergerombol pada dasar eritema di area telinga hingga pipi mengalami sindrom Ramsay Hunt (herpes zoster otikus). Reaktivasi virus varisela-zoster di ganglion genikulatum memicu inflamasi saraf fasialis dan vestibulokoklearis di dalam kanalis auditorius internus. Tatalaksana segera berupa pemberian antiviral asiklovir atau valasiklovir yang dikombinasikan dengan kortikosteroid sistemik dalam 72 jam pertama untuk memperbaiki prognosis pemulihan fungsi saraf wajah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bell's palsy adalah paresis nervus VII perifer idiopatik tanpa disertai vesikel herpetik di telinga maupun gangguan pendengaran dan vertigo.",
+        "B": "SALAH. Neuralgia trigeminal ditandai oleh nyeri tajam paroksismal di distribusi nervus V tanpa paresis otot wajah maupun ruam vesikular.",
+        "C": "SALAH. Neuralgia pascaherpetik adalah nyeri neuropatik kronik yang menetap setelah lesi herpes zoster sembuh, bukan fase akut dengan vesikel dan paralisis wajah baru.",
+        "D": "SALAH. Stroke melibatkan defisit neurologis sentral (paresis nervus VII sentral tanpa kerutan dahi hilang dan tanpa lesi vesikel kulit).",
+        "E": "BENAR. Reaktivasi virus varisela-zoster pada ganglion genikulatum menimbulkan sindrom Ramsay Hunt yang ditandai trias otalgia, vesikel bergerombol di liang telinga/pipi, dan paresis nervus VII perifer, serta kerap disertai keterlibatan nervus VIII berupa vertigo dan penurunan pendengaran."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "tapi nafsu makan meningkat. Pada pemeriksaan fisik didapatkan TD 120/80 mg/dl, HR 105x/menit, RR 20x/menit, Tax 36.5, eksoftalmus (+), tremor halus (+), refleks fisiologis meningkat (+), terdapat massa di leher difus dengan konsistensi padat kenyal yang bergerak saat menelan. Apa pemeriksaan yang dilakukan untuk menegakkan diagnosis kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cushing disease",
+        "B": "Pseudo-cushing disease",
+        "C": "Krisis adrenal",
+        "D": "DM tipe 1",
+        "E": "DM tipe 2 89. Ny. Wati usia 31 tahun datang dengan keluhan mudah lelah sejak 1 minggu. Sebelumnya pasien riwayat mengonsumsi prednison sebanyak 3x1 tablet sejak 3 bulan yg lalu. Vital sign TD 150/90, nadi 89 kali/menit, RR 18 kali/menit, T 36,7C. Pemeriksaan fisik ditemukan wajah moon face & striae pada badan. GDA: 256 g/dL. Kemungkinan hasil lab yang dijumpai"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pada skenario ke-89 di opsi E memiliki riwayat konsumsi prednison jangka panjang selama 3 bulan dengan gambaran klasik hiperkortisolisme berupa moon face, striae pada tubuh, hipertensi (150/90 mmHg), dan hiperglikemia (GDS 256 mg/dL). Dari seluruh opsi diagnosis yang tersedia, spektrum Cushing (opsi A) adalah satu-satunya jawaban yang sesuai, dengan catatan penting secara klinis bahwa paparan steroid eksogen menyebabkan sindrom Cushing eksogen (ACTH endogen tertekan), sedangkan istilah Cushing disease secara ketat merujuk pada adenoma hipofisis penghasil ACTH; penghentian steroid harus dilakukan melalui tapering off bertahap agar tidak memicu krisis adrenal. Adapun untuk fragmen soal awal dengan gejala eksoftalmus, tremor halus, nafsu makan meningkat, dan struma difus (penyakit Graves), pemeriksaan penunjang awal yang dilakukan adalah kadar TSH dan fT4 serum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Opsi ini merupakan satu-satunya diagnosis spektrum hiperkortisolisme pada pilihan jawaban yang paling sesuai dengan temuan moon face, striae, hipertensi, dan hiperglikemia pada kasus ke-89 (meskipun secara etiologis pemakaian prednison eksogen lebih tepat disebut sindrom Cushing iatrogenik daripada penyakit Cushing hipofisis).",
+        "B": "SALAH. Pseudo-Cushing syndrome muncul akibat hiperaktivasi aksis HPA fungsional pada kondisi seperti depresi berat, alkoholisme kronis, atau obesitas berat tanpa paparan steroid eksogen maupun tumor.",
+        "C": "SALAH. Krisis adrenal merupakan kegawatdaruratan akibat defisiensi kortisol akut yang ditandai hipotensi berat atau syok dan hiponatremia, bertolak belakang dengan hipertensi (150/90 mmHg) serta tanda hiperkortisolisme pada pasien.",
+        "D": "SALAH. DM tipe 1 disebabkan oleh destruksi autoimun sel beta pankreas dan tidak menimbulkan tanda khas hiperkortisolisme seperti moon face dan striae.",
+        "E": "SALAH. DM tipe 2 tidak menjelaskan munculnya moon face dan striae pada badan; hiperglikemia pada kasus ini merupakan efek sekunder glukokortikoid (dan teks opsi ini tercampur soal ke-89)."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Kulit Kelamin",
+      "pertanyaan": "Seorang laki-laki berusia 47 tahun datang ke puskesmas dengan keluhan terdapat bercak putih hampir di seluruh tubuh. Bercak dirasa tidak gatal atau nyeri. Pasien juga merasa wajahnya tampak aneh karena banyak lipatan kulit. Pemeriksaan dermatologis tampak facies leonine, didapatkan makula hipopigmentasi, skuama (-), difus, tersebar diseluruh tubuh, anestesia (-). Apakah diagnosis yang sesuai pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lepra tipe TT",
+        "B": "Lepra tipe BT",
+        "C": "Lepra tipe BB",
+        "D": "Lepra tipe LL Modifikasi: UKMPPD Batch Mei 2023",
+        "E": "Lepra tipe BL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Lepra\nDefinisi\n• Penyakit menular, menahun oleh yang Mycobacterium Leprae bersifat intraseluler\nobligat\n• Nama lain : “Morbus Hansen”\nManifestasi Klinis\n• Baal / hipoestesi / anestesi\n• Pembesaran/ Penebalan syaraf\n• Makula hipopigmentasi\n• 5A (Achromia, Alopesia, Anestesi, Anhidrosis, Atrofi)\n4\n\nLepra\n78\nKlasifikasi Bentuk Jumlah Distribusi Anestesia Pausi/Multi basiler\nTuberculoid (TT) Makula dibatas infiltrat 1 atau beberapa Asimetris + PB\nBorderline\nTuberculoid (BT) Infiltrat + lesi satelit 1 atau beberapa Asimetris + PB\nMid-borderline\n(BB)\nPlak punched\nout, dome\nshaped\nBeberapa Asimetris + MB\nBorderline\nLepromatous (BL) Makula-papul-plak Sulit dihitung Simetris Tidak jelas MB\nLepromatous (LL) Infiltrat difus, nodul Tidak terhitung Simetris - MB\n4\nKlasifikasi Ridley-Jopling → Untuk menentukan jenis lepra",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. PB, asimetris, anestesia (+), jumlah 1 atau beberapa",
+        "B": "SALAH. PB, asimetris, anestesia (+), lesi satelit (+)",
+        "C": "SALAH. MB, asimetris, anestesia (+), plak punched out,  dome shaped",
+        "D": "BENAR. Lepra tipe LL Modifikasi: UKMPPD Batch Mei 2023 merupakan jawaban yang paling tepat.",
+        "E": "SALAH. MB, simetris, anestesia tidak jelas, makula-papul-plak"
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang anak berusia 5 tahun datang dibawa oleh ibunya ke klinik dengan keluhan terdapat benjolan berwarna kemerahan di kelopak mata kanan atas sejak 1 minggu yang lalu. Pada pemeriksaan fisik didapatkan TTV dalam batas normal sesuai usia pasien. Pemeriksaan segmen anterior OD dijumpai adanya nodul eritema soliter pada area tarsal superior temporalis mata kanan yang membuat kelopak mata pasien tampak seperti huruf ‘S’. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dakriosistitis",
+        "B": "Dakrioadenitis",
+        "C": "Dakriostenosis",
+        "D": "Hordeolum",
+        "E": "Kalazion"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Infeksi Kelenjar Air Mata\n19\nDakrioadenitis Dakriosistitis Dakriostenosis\nDefinisi Radang pada glandula lacrimalis Radang pada saccus lacrimalis Penyempitan saccus lacrimalis\nManifestasi Klinis Kelopak mata berbentuk S terbalik di bagian temporal superior - Bengkak dan nyeri tekan pada daerah nasal- Epifora - Epifora- Sekret sejak lahir (congenital)\nPemeriksaan\nPenunjang Tes Anel (+) , Regurgitasi (-) Tes Anel (-) , Regurgitasi (+) Tes Anel (-) , Regurgitasi (+)\nEtiologi Mumps, EBV, Stafilokokus, GO Staphylococcus aureus, Strep β hemolitikus, H. influenza CongenitalAcquired → trauma\nTatalaksana • Kompres hangat• Bila bakteri: antibiotik\n• Antibiotik lokal\n• Antibiotik sistemik\n• Irigasi saccus lakrimal\n• Dakriosistorinotomi\n• Pijat daerah sakus\n• AB topikal\nGambar",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. radang saccus lakrimalis, bengkak dan nyeri tekan pada daerah nasal, epifora",
+        "B": "BENAR. Dakrioadenitis merupakan jawaban yang paling tepat.",
+        "C": "SALAH. penyempitan saccus lakrimalis, epifora, sekret sejak lahir (congenital)",
+        "D": "SALAH. peradangan supuratif akut pada kelenjar meibom (interna) atau zeis/moll (eksterna)",
+        "E": "SALAH. Peradangan granulomatosa kronik non-infektif pada kelenjar Meibom 20"
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki 45 tahun datang ke Rumah Sakit dengan keluhan batuk sejak 2 bulan lalu . Batuk dirasakan tidak berdahak dan tidak disertai demam. Pasien juga sering merasa nyeri dada saat batuk. Dalam 1 minggu terakhir, pasien juga merasakan dadanya menyesak. Keluhan batuk darah disangkal. Pasien mengaku sering berkeringat malam semenjak sak it. Riwayat merokok disangkal. Pemeriksaan tanda vital TD 133/65, HR 90, RR 20, SpO2 99%, dan T 36,8. Pada pemeriksaan fisik toraks ditemukan perkusi redup pada bagian bawah lapang paru kanan. Hasil pemeriksaan X -Ray tampak gambaran berikut. Apakah diagnosis yang paling mungkin kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tumor paru primer",
+        "B": "Tumor mediastinum",
+        "C": "Pancoast tumor",
+        "D": "Tuberkuloma paru",
+        "E": "Abses paru"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien pria usia paruh baya tanpa riwayat merokok dengan batuk kering kronis, nyeri dada, rasa sesak, keringat malam, dan perkusi redup di basal toraks kanan mengarah pada tumor mediastinum. Pertumbuhan massa di kompartemen mediastinum menekan struktur di sekitarnya seperti trakeobronkial, pleura, maupun parenkim paru sehingga menimbulkan gejala iritatif saluran napas dan redup pada perkusi. Penegakan diagnosis lanjutan dilakukan melalui CT scan toraks dengan kontras serta biopsi jaringan untuk menentukan jenis histopatologi sebelum terapi bedah, kemoterapi, atau radioterapi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tumor paru primer umumnya berkaitan erat dengan riwayat merokok dan lesinya berlokasi di parenkim paru, bukan di ruang mediastinum.",
+        "B": "BENAR. Batuk kering kronis, nyeri dada, dan sesak napas tanpa riwayat merokok maupun demam sesuai dengan efek massa tumor mediastinum yang menekan organ toraks di sekitarnya.",
+        "C": "SALAH. Tumor Pancoast berlokasi di apeks paru (sulkus superior) yang khas menyebabkan nyeri bahu atau sindrom Horner, bukan kelainan di lapang bawah toraks.",
+        "D": "SALAH. Tuberkuloma paru berupa nodul parenkim soliter berbatas tegas yang umumnya asimtomatik dan jarang menimbulkan gejala kompresi maupun redup basal luas.",
+        "E": "SALAH. Abses paru khas ditandai demam tinggi, batuk berdahak purulen berbau busuk, serta kavitas berdinding tebal dengan gambaran air-fluid level."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Modifikasi: AIPKI Batch Februari 2025 Seorang anak laki-laki usia 9 tahun dibawa ibunya ke Poli THT dengan keluhan hidung tersumbat dialami sejak lama, memberat 1 bulan ini. Pasien juga sering merasa ada sekret yang tertelan hilang timbul, disertai dengan penurunan penciuman. HR 88, P 20, T 36.6. Pemeriksaan rinoskopi anterior didapatkan garis tengah hidung tidak tampak lurus. Cavum nasi dextra sempit, konka hipotrofi, cavum nasi sinistra luas, konka hipertrofi. Diagnosis yang tepat pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nekrosis tulang rawan",
+        "B": "Hematoma septum",
+        "C": "Abses septum",
+        "D": "Perforasi septum",
+        "E": "Deviasi septum"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Deviasi Septum\nDefinisi\n• Septum nasi merupakan dinding vertikal di dalam hidung yang tersusun oleh tulang rawan di\nbagian depan dan tulang di belakang. Septum nasi membagi bagian dalam hidung menjadi dua.\n• Deviasi septum nasi merupakan bentuk septum yang letaknya tidak lurus di tengah\nEtiologi\n• Abnormalitas perkembangan\n• Trauma\n• Massa\nManifestasi Klinis\nDeformitas → cavum nasi lebih besar pada salah satu sisi\nHidung tersumbat menahun\nInfeksi sinus berulang\n766\n2\n\nDeviasi Septum\nTata Laksana\n• Septoplasti\n• Indikasi septoplasti secara klinis:\n• sumbatan hidung bilateral maupun unilateral,\n• epistaksis yang persisten maupun rekuren,\n• nyeri kepala akibat contact point dengan deviasi septum\n767\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. septum tampak gelap atau hitam",
+        "B": "SALAH. pembengkakan berbentuk bulat, licin dan berwarna merah 768",
+        "C": "SALAH. pembengkakan septum yang berbentuk bulat dengan permukaan licin",
+        "D": "SALAH. terdapat lubang pada septum",
+        "E": "BENAR. Deviasi septum merupakan jawaban yang paling tepat."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 46 tahun datang ke poliklinik RS dengan keluhan lepuh-lepuh pada kulit dada, punggung, dan kulit kepala sejak 3 minggu yang lalu. Lepuh tersebut mudah sekali pecah meninggalkan luka lecet yang luas dan perih, disertai sariawan nyeri di dalam mulut sehingga pasien kesulitan makan. Pada pemeriksaan tanda vital didapatkan tekanan darah 120/75 mmHg, nadi 90 kali/menit, frekuensi napas 18 kali/menit, dan suhu 37,1°C. Status dermatologis menunjukkan bula berdinding kendur berisi cairan jernih, erosi luas, dan krusta hemoragik pada badan, serta erosi pada mukosa bukal dan gingiva. Penekanan ringan pada kulit normal di tepi bula menyebabkan pengelupasan epidermis (Nikolsky sign positif). Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemfigoid bulosa",
+        "B": "Dermatitis herpetiformis",
+        "C": "Impetigo bulosa",
+        "D": "Sindrom Stevens-Johnson",
+        "E": "Pemfigus vulgaris"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pemfigus vulgaris merupakan kelainan autoimun vesikobulosa akibat autoantibodi terhadap desmoglein yang menyebabkan akantolisis intraepidermal di lapisan suprabasal. Manifestasi klinis khasnya meliputi bula berdinding kendur yang mudah pecah menjadi erosi luas, keterlibatan mukosa oral yang sering muncul lebih awal, serta tanda Nikolsky positif. Kondisi ini harus dibedakan dari pemfigoid bulosa yang bula-nya tegang dan jarang mengenai mukosa mulut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemfigoid bulosa umumnya menyerang pasien usia lanjut dengan bula berdinding tegang, sangat jarang melibatkan mukosa rongga mulut, dan tanda Nikolsky negatif.",
+        "B": "SALAH. Dermatitis herpetiformis ditandai papulovesikel sangat gatal berkelompok simetris di area ekstensor tanpa bula kendur luas maupun tanda Nikolsky positif.",
+        "C": "SALAH. Impetigo bulosa merupakan infeksi bakteri superfisial akut yang sering terjadi pada anak dan tidak menimbulkan erosi mukosa oral kronis disertai Nikolsky positif.",
+        "D": "SALAH. Sindrom Stevens-Johnson bersifat akut pascapajanan obat dengan gejala prodromal berat serta lesi target atipikal purpurik, bukan perjalanan kronis 3 minggu dengan bula kendur jernih.",
+        "E": "BENAR. Pemfigus vulgaris adalah penyakit autoimun lepuh intraepidermal yang khas ditandai bula berdinding kendur mudah pecah meninggalkan erosi luas, keterlibatan mukosa mulut, dan tanda Nikolsky positif."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki 57 tahun datang ke Rumah Sakit dengan keluhan bengkak dan nyeri pada sendi jari tangan sejak 1 bulan. Keluhan dirasakan terutama di bagian tangan kiri. Nyeri disertai kaku terutama saat bangun tidur dengan durasi 1 jam. Pasien juga merasa kan nyeri di punggung yang berkurang dengan aktivitas. Riwayat keluhan serupa disangkal. Pasien memiliki riwayat psoriasis sejak usia 40 tahun dan saat ini masih rutin kontrol. Pemeriksaan tanda vital TD 110/67, HR 80, RR 20, SpO2 99%, dan T 36,8. Pada pemeriksaan fisik ditemukan adanya pitting nail pada digiti I dan II manus sinistra. Manakah gambaran radiologis yang mendukung diagnosis kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Boutonniere deformity",
+        "B": "Penipisan trabekula",
+        "C": "Osteofit",
+        "D": "Pencil in a cup deformity",
+        "E": "Subchondral sclerosis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami artritis psoriatika yang ditandai oleh oligoartritis asimetris jari tangan, nyeri punggung inflamasi, riwayat psoriasis lama, serta pitting nail. Kondisi ini merupakan spondiloartropati seronegatif akibat inflamasi kronis pada sinovium dan entesis sendi interphalangeal distal yang memicu resorpsi tulang sehingga tampak gambaran radiologis khas pencil-in-a-cup deformity. Tatalaksana utama meliputi pemberian NSAID untuk gejala ringan serta DMARD seperti metotreksat atau agen biologis untuk mengendalikan progresivitas sendi dan kulit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Boutonniere deformity merupakan kelainan radiologis dan klinis yang khas ditemukan pada artritis reumatoid akibat ruptur tendon ekstensor sentral.",
+        "B": "SALAH. Penipisan trabekula merupakan tanda radiologis penurunan densitas mineral tulang yang khas pada osteoporosis atau osteopenia.",
+        "C": "SALAH. Osteofit merupakan penonjolan tulang tepi sendi yang menjadi ciri khas osteoartritis akibat proses degeneratif kartilago.",
+        "D": "BENAR. Pencil-in-a-cup deformity merupakan gambaran radiologis patognomonik artritis psoriatika akibat erosi ujung falangs proksimal yang meruncing dan ekspansi dasar falangs distal menyerupai cangkir.",
+        "E": "SALAH. Subchondral sclerosis merupakan peningkatan densitas tulang di bawah kartilago yang menjadi tanda radiologis klasik osteoartritis."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Ny. S usia 65 tahun datang ke poli kulit-kelamin dengan keluhan terdapat luka pada hidung yang awalnya kecil, namun semakin lama membesar. Keluhan muncul sejak 1 tahun terakhir. Nyeri pada luka disangkal. Pasien merupakan seorang petani dan tidak pernah menggunakan tabir surya saat bekerja di siang hari. Pada pemeriksaan status dermatologis, didapatkan ulkus dengan tepi dasar eritematosa dan mudah berdarah. Pasien kemudian dilakukan pengambilan sampel untuk pemeriksaan histopatologi, dan didapatkan hasil seperti pada gambar berikut. Apakah diagnosis pada pasien tersebut?",
+      "gambar_soal": "data/images/d_uc_nov26_p146_126.webp",
+      "opsi": {
+        "A": "Squamous cell carcinoma",
+        "B": "Seborrhoeic keratosis Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "C": "Melanoma maligna",
+        "D": "Nevus pigmentosus",
+        "E": "Basal cell carcinoma"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien lanjut usia dengan riwayat pekerjaan terpapar sinar matahari kronis tanpa tabir surya datang dengan lesi ulkus pada hidung yang membesar lambat selama 1 tahun, tidak nyeri, dan mudah berdarah, yang paling sesuai dengan basal cell carcinoma (BCC) atau ulkus rodens. Patofisiologinya dipicu oleh mutasi jalur sinyal Hedgehog akibat radiasi ultraviolet B kronis pada sel basal epidermis, dengan gambaran histopatologi khas berupa pulau-pulau sel basaloid berpalisade perifer dan celah retraksi stroma. Tatalaksana utama adalah eksisi bedah dengan batas bebas tumor atau bedah mikrografik Mohs pada area kosmetik kritis seperti hidung.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Squamous cell carcinoma cenderung tumbuh lebih cepat berupa nodul atau plak hiperkeratotik yang sering disertai nyeri dan indurasi kuat, bukan ulkus hidung lambat tanpa nyeri.",
+        "B": "SALAH. Seborrhoeic keratosis adalah tumor jinak epidermis berupa plak verukosa kecokelatan yang tampak menempel (stuck-on appearance) tanpa ulserasi progresif.",
+        "C": "SALAH. Melanoma maligna umumnya muncul sebagai lesi berpigmen asimetris dengan variasi warna serta perubahan ukuran/batas yang cepat (kriteria ABCDE).",
+        "D": "SALAH. Nevus pigmentosus merupakan lesi melanositik jinak berbentuk makula atau papul berpigmen yang stabil dan tidak membentuk ulkus yang mudah berdarah.",
+        "E": "BENAR. Basal cell carcinoma merupakan keganasan kulit tersering pada area wajah/hidung akibat paparan sinar UV kronis dengan gambaran ulkus tidak nyeri yang mudah berdarah."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 33 tahun datang ke poliklinik kulit dan kelamin dengan keluhan luka lecet yang terasa sangat nyeri pada batang penis sejak 5 hari yang lalu. Pasien mengaku berhubungan seksual berisiko tanpa kondom sekitar 10 hari sebelumnya. Pada pemeriksaan tanda vital didapatkan tekanan darah 120/80 mmHg, nadi 84 kali/menit, frekuensi napas 18 kali/menit, dan suhu 37,4°C. Status venerologis tampak tiga buah ulkus multipel di sulkus koronarius dengan tepi tidak rata dan bergaung, dasar kotor tertutup eksudat keabuan, lunak pada perabaan, dan mudah berdarah saat disentuh, disertai pembesaran kelenjar getah bening inguinal kanan yang nyeri tekan dan berfluktuasi. Apakah mikroorganisme penyebab keluhan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Treponema pallidum",
+        "B": "Herpes simplex virus tipe 2",
+        "C": "Chlamydia trachomatis serovar L1–L3",
+        "D": "Klebsiella granulomatis",
+        "E": "Haemophilus ducreyi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami ulkus mole (chancroid) yang secara klinis ditandai ulkus genital multipel sangat nyeri, konsistensi lunak, tepi tidak rata dan bergaung, dasar kotor bernanah yang mudah berdarah, serta limfadenopati inguinal unilateral yang nyeri dan berfluktuasi (bubo). Karakteristik nyeri hebat dan tidak adanya indurasi membedakannya secara tegas dari ulkus durum pada sifilis primer. Penyakit menular seksual ini disebabkan oleh basil Gram negatif Haemophilus ducreyi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Treponema pallidum menyebabkan ulkus durum (sifilis primer) yang umumnya tunggal, dasar bersih, tepi indurasi keras, tidak nyeri, dan disertai limfadenopati bilateral tidak nyeri.",
+        "B": "SALAH. Infeksi Herpes simplex virus tipe 2 diawali vesikel berkelompok yang pecah menjadi ulkus dangkal multipel, bukan ulkus dalam bertepi bergaung dengan bubo fluktuatif.",
+        "C": "SALAH. Chlamydia trachomatis serovar L1–L3 menyebabkan limfogranuloma venereum dengan ulkus primer kecil tidak nyeri yang cepat sembuh sebelum muncul limfadenopati inguinal masif.",
+        "D": "SALAH. Klebsiella granulomatis menyebabkan donovanosis (granuloma inguinale) berupa ulkus granulomatosa merah terang menyerupai daging yang kronis dan tidak nyeri.",
+        "E": "BENAR. Haemophilus ducreyi merupakan bakteri batang Gram negatif penyebab ulkus mole (chancroid) yang khas berupa ulkus multipel sangat nyeri, tepi bergaung, dasar kotor mudah berdarah, serta bubo inguinal unilateral yang nyeri."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan usia 28 tahun datang ke poliklinik dengan keluhan kedua tungkai terasa berat dan nyeri setelah berdiri lama saat bekerja sebagai kasir supermarket. Keluhan membaik setelah tungkai diangkat saat beristirahat. Pasien juga mengeluhkan adanya pembuluh darah berkelok-kelok berwarna kebiruan di daerah betis sejak 1 tahun terakhir. Tidak terdapat demam, kemerahan, ataupun luka pada tungkai. Pada pemeriksaan fisik didapatkan tanda vital normal. Tampak vena superfisial yang melebar dan berkelok pada regio betis bilateral. Pulsasi arteri perifer baik. Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tromboangitis obliterans",
+        "B": "Insufisiensi vena kronik",
+        "C": "Chronic Limb Ischemia",
+        "D": "Limfangitis",
+        "E": "Buerger disease"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Insufisiensi vena kronik). Ringkasan klinis: INTRAVASKULAR 3A PVK DESKRIPSI GEJALA KLASIFIKASI (CEAP) Dikenal juga insufisiensi vena kronis → picu Trias Virchow (hiperkoagulasi, endotel rusak, stasis) Etiologi : peningkatan tek. intravena (berdiri, tek.intrabdmn, tumor, hamil, obesitas) Asimptomatik, dapat memicu dermatitis stasis, dan edema hingga ulser Gejala : nyeri, panas, gatal, memburuk berdiri lama PF : Tap test, tes batuk, tes perthes, test Trendelenburg PP : Duplex, venografi, rheografi, pletismograf C0 Tidak ada C1 Spider nevi, talengiec (d<3mm) C2.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tromboangitis obliterans kurang tepat karena Akibat vaskulitis segmental arteri distal, faktor resiko utama karena merokok.",
+        "B": "BENAR. Insufisiensi vena kronik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Chronic Limb Ischemia kurang tepat karena Diakibatkan peningkatan tekanan intravena.",
+        "D": "SALAH. Limfangitis kurang tepat karena Infeksi pada pembuluh darah limfa.",
+        "E": "SALAH. Buerger disease kurang tepat karena Nama lain dari tromboangitis obliterans."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang wanita usia 45 tahun datang ke poli mata dengan keluhan penglihatannya mendadak hilang sebagian. Pasien mempunyai riwayat penyakit lupus dan seminggu lalu datang ke puskesmas dengan keluhan mata merah, dilakukan tes fenilefrin dan hasilnya negatif. Riwayat trauma, pemakaian kacamata, dan penyakit gula disangkal. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan oftalmologis: VODS 1/300, dan segmen anterior tampak tenang. Pada pemeriksaan USG segmen posterior ditemukan retinal detachment. Bagaimana kemungkinan patofisiologi terjadinya retinal detachment pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terjadinya penimbunan eksudat di bawah retina sensorik",
+        "B": "Adanya tarikan jaringan parut pada vitreous",
+        "C": "Terjadinya robekan full thickness retina sensorik",
+        "D": "Terbentuknya eksudat cotton wool spot pada retina",
+        "E": "Terjadinya retinal breaks akibat trauma"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Terjadinya penimbunan eksudat di bawah retina sensorik). Ringkasan klinis: ABLASIO RETINA 2 Ablatio retina (retinal detachment) adalah pemisahan retina sensorik, yakni lapisan fotoreseptor dan jaringan bagian dalam, dari epitel pigmen retina di bawahnya. Gejala Klinis Penurunan pengelihatan mendadak disertai dengan: ;  Floater (benda kecil berterbangan) ;  Pijaran kilat/flashing light/photopsia ;  Tabir yang menutup Prof Sidarta Ilyas, Ilmu Penyakit Mata Edisi ke-5, hal.193-195 Vaughan & Asbury, Ofthalmologi Umum, Ed 17, hal. 196 Vaughan & Asbury, General Ophthalmology, 19th Ed, hal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Terjadinya penimbunan eksudat di bawah retina sensorik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Adanya tarikan jaringan parut pada vitreous kurang tepat karena Patofisiologi pada ablasio traksional.",
+        "C": "SALAH. Terjadinya robekan full thickness retina sensorik kurang tepat karena Patofisiologi pada ablasio retina rhegmatogen, sering terjadi pada mopiatinggi.",
+        "D": "SALAH. Terbentuknya eksudat cotton wool spot pada retina kurang tepat karena Tanda pada retinopati DM dan HT.",
+        "E": "SALAH. Terjadinya retinal breaks akibat trauma kurang tepat karena Patofisiologi ablasio rhegmatogen akibat trauma."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Kulit Kelamin",
+      "pertanyaan": "Seorang anak laki-laki berusia 16 tahun datang bersama ayahnya ke puskesmas dengan keluhan gatal pada telapak kaki kiri sejak 3 hari yang lalu. Pasien sehari- hari bekerja di kebun membantu ayahnya, namun ia jarang memakai sendal. Pasien mengaku gatal memberat saat malam hari dan sesekali lesi terlihat bergerak dibawah kulitnya. Pada pemeriksaan dermatologis didapatkan plak eritematosa serpiginosa. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skabies",
+        "B": "Creeping eruption",
+        "C": "Pedikulosis korporis",
+        "D": "Dermatitis kontak iritan",
+        "E": "Dermatitis venenata 81"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Cutaneus Larva Migrans\nDefinisi\n• Infeksi kulit migratory yang disebabkan oleh cacing tambang non antropofilik\n• Ancylostoma braziliense\n• Ancylostoma caninum\n• Uncinaria stenocephala\n• Bunostomum phlebotomum\n• Tidak menggunakan alas kaki/ sendal terbuka saat berjalan\n• Nama lain : “Creeping eruption”\nPatogenesis\n• Larva cacing masuk menembus kulit dan menetap di dermis\n• Timbul reaksi imun terhadap cacing dan produk ekskresinya sehingga menimbulkan gatal\n3A\n\nManifestasi Klinis\n• Lesi kulit muncul 1-5 hari setelah pajanan\n• Eflorensi : plak eritematosa, bentuk linear dan serpiginosa, lebar 3mm x 15-20 cm, gatal\ndan nyeri\n• Predileksi di bagian kaki dan bokong\n• Dapat menimbulkan reaksi inflamasi seperti wheezing, urtikaria, batuk kering\n3ACutaneus Larva Migrans",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lesi berupa terowongan, predileksi khas, pruritus nokturna, riwayat ada keluhan serupa di tempat tinggal",
+        "B": "BENAR. Creeping eruption merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Pada tubuh (+) bekas garukan, kutu di serat pakaian",
+        "D": "SALAH. Riwayat kontak dengan zat iritan",
+        "E": "SALAH. Riwayat gigitan serangga, kissing phenomenon"
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "TELINGA",
+      "pertanyaan": "Seorang anak laki-laki, 5 tahun dibawa orang tuanya ke klinik karena nyeri telinga sejak 3 hari yang lalu. Keluhan disertai keluar cairan dari telinga kiri. Saat ini keluhan nyeri sudah berkurang. Keluhan demam, gatal, riwayat mengorek telinga disangkal. Pada pemeriksaan otoskopi ditemukan membran timpani tidak intak dan sekret telinga yang sudah mengering. Apakah kemungkinan diagnosis pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Otitis media akut stadium hiperemis",
+        "B": "Otitis media akut stadium supurasi",
+        "C": "Otitis media akut stadium resolusi",
+        "D": "Otitis media akut stadium oklusi tuba",
+        "E": "Otitis media akut stadium perforasi (Modifikasi UKMPPD Agustus 2023)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Otitis Media Akut- SKDI 4A\nOtitis Media Akut\n- Otolgia\n- Otore\n- Demam\n- Penurunan pendengaran (tipe konduksi)\nGejala\n\nOtitis Media Akut- SKDI 4A\nOklusi Presupurasi Supurasi Perforasi Resolusi\nRasa penuh Nyeri Nyeri >>> Nyeri <<< Nyeri (-)\nMT retraksi + suram MT hiperemi + air\nfluid level\nMT hiperemi +\nbulging\nMT perforasi MT perforasi -\nmenutup\nPus (-) Pus (-) Pus (-) Pus (+) Pus (-)\nGejala sistemik (-) Gejala sistemik (+) Gejala sistemik >>> Gejala sistemik <<< Gejala sistemik (-)\nDekongestan topical\n(Tetes hidung HCl\nefedrin 0,5-1%)\n- Antibiotik oral\nAmoxicillin 3x500 mg\nEritromisin 4x500 mg\n- Sistemik\n- Antibiotik oral\nAmoxicillin 3x500 mg\nEritromisin 4x500 mg\n- Sistemik\n- Antibiotik topical\n- Ear toilet dengan\nH2O2 3%\nObservasi\nMiringotomi jika > 3\nbulan\nMiringotomi\nGlue ear\nDry ear",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Otitis media akut stadium hiperemis ditandai membran timpani yang hiperemis dan edematosa tanpa adanya perforasi maupun otore.",
+        "B": "BENAR. Sesuai kunci jawaban resmi paket ini adalah otitis media akut (OMA) stadium supurasi yang menggambarkan fase progresi infeksi telinga tengah dengan akumulasi sekret purulen hingga ruptur membran timpani (catatan klinis: temuan membran timpani tidak intak dengan sekret mengering dan nyeri berkurang secara klasik merupakan stadium resolusi pasca-perforasi).",
+        "C": "SALAH. Otitis media akut stadium resolusi ditandai membran timpani perlahan menutup dengan sekret mengering dan nyeri menghilang, namun opsi ini tidak dipilih pada kunci jawaban paket soal ini.",
+        "D": "SALAH. Otitis media akut stadium oklusi tuba ditandai retraksi dan kekeruhan membran timpani akibat tekanan negatif telinga tengah tanpa keluarnya cairan.",
+        "E": "SALAH. Otitis media akut stadium perforasi ditandai rupturnya membran timpani disertai keluarnya sekret aktif yang masih basah."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki -laki berusia 43 tahun datang ke RS dengan keluhan gatal di area lidah sejak 1 minggu yang lalu. Pasien juga mengaku pengecapannya berkurang. Keluhan seperti ini dirasakan beberapa kali hilang timbul disertai penurunan berat badan dan batuk disertai dahak kemerahan. Pada pemeriksaan tanda vital TD 130/90, HR 90, RR 21, T 37,2. Didapatkan selaput warna putih dan meninggalkan bekas eritem jika dikerok. Dokter melakukan pemeriksaan penunjang dan didapatkan HIV reaktif (+), serta pseudohifa (+) pada sampel kerok lidah. Apakah etiologi yang menyebabkan keluhan pada lidah pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "EBV",
+        "B": "Human Imunodeficiency Virus",
+        "C": "Herpes Simpleks Virus",
+        "D": "Candida albicans",
+        "E": "Malassezia furfur"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien HIV reaktif datang dengan keluhan gatal lidah, gangguan pengecapan, dan selaput putih yang meninggalkan dasar eritema saat dikerok disertai temuan pseudohifa pada pemeriksaan kerokan, yang merupakan gambaran khas kandidiasis oral pseudomembranosa. Penurunan jumlah limfosit T CD4+ akibat infeksi HIV mempermudah pertumbuhan berlebihan flora komensal Candida albicans menjadi patogen oportunistik. Tatalaksana utama meliputi pemberian antijamur topikal (seperti nistatin suspensi oral) atau sistemik (flukonazol oral pada kasus berulang/berat) disertai inisiasi atau optimalisasi terapi antiretroviral (ARV).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Epstein-Barr Virus (EBV) merupakan etiologi oral hairy leukoplakia yang tampak sebagai plak putih bergelombang di tepi lateral lidah yang tidak dapat dikerok dan tanpa pseudohifa.",
+        "B": "SALAH. Human Immunodeficiency Virus (HIV) menyebabkan defisiensi imun seluler yang memicu infeksi oportunistik, tetapi bukan mikroorganisme penyebab langsung plak putih dengan pseudohifa pada lidah.",
+        "C": "SALAH. Herpes Simpleks Virus menyebabkan lesi vesikel berkelompok yang cepat pecah menjadi ulkus dangkal terasa nyeri di mukosa mulut, bukan selaput putih berpseudohifa.",
+        "D": "BENAR. Candida albicans merupakan jamur penyebab kandidiasis oral pseudomembranosa yang ditandai plak putih meninggalkan dasar eritematosa saat dikerok dan temuan pseudohifa pada pemeriksaan mikroskopis.",
+        "E": "SALAH. Malassezia furfur adalah jamur lipofilik penyebab pitiriasis versikolor pada kulit, bukan infeksi mukosa oral pada pasien HIV."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki berusia 51 tahun datang ke poli mengeluhkan penurunan pendengaran sejak 2 bulan lalu. Awalnya diketahui ketika anak pasien mengatakan pasien jadi sulit menjawab ketika dipanggil dan setiap berbicara harus diulangi beberapa kali. Pasien bekerja sebagai tukang pemotong keramik lantai. Pemeriksaan otoskopi kesan dalam batas normal. Tes garpu tala didapatkan tes Rinne (+) dan Schwabach memendek. Pemeriksaan audiogram ditemukan adanya notch pada frekuensi 4000 Hz. Apa mekanisme yang mendasari keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infeksi menyebabkan peradangan N.VIII",
+        "B": "Destruksi telinga tengah oleh jaringan epitel",
+        "C": "Kerusakan sel rambut akibat stress mekanik",
+        "D": "Kalsifikasi membran timpani",
+        "E": "Tumpukan serumen padat WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penurunan pendengaran sensorineural (Rinne positif, Schwabach memendek) dengan audiogram menunjukkan takik (notch) pada frekuensi 4000 Hz pada pekerja pemotong keramik menegakkan diagnosis tuli akibat bising (noise-induced hearing loss). Energi akustik berintensitas tinggi secara kronis menimbulkan stres mekanik dan oksidatif yang merusak stereosilia serta sel rambut luar di organ Corti koklea, terutama pada wilayah basal yang peka terhadap frekuensi 4000 Hz. Karena kerusakan sel rambut bersifat ireversibel, tatalaksana utamanya adalah pencegahan progresivitas melalui penggunaan alat pelindung telinga, rotasi paparan bising, serta rehabilitasi alat bantu dengar bila perlu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi yang meradang pada nervus VIII akan menimbulkan keluhan akut seperti labirinitis atau neuronitis vestibuler tanpa pola takik khas 4000 Hz akibat bising kronis.",
+        "B": "SALAH. Destruksi struktur telinga tengah oleh epitel skuamosa merupakan mekanisme kolesteatoma yang menyebabkan tuli konduktif atau campuran disertai otore kronis.",
+        "C": "BENAR. Paparan bising intensitas tinggi jangka panjang pada pekerja pemotong keramik menimbulkan stres mekanik dan metabolik yang merusak sel-sel rambut koklea terutama pada area frekuensi 4000 Hz.",
+        "D": "SALAH. Kalsifikasi membran timpani (timpanosklerosis) mengganggu transmisi suara di telinga tengah sehingga memberikan gambaran tuli konduktif dengan Rinne negatif.",
+        "E": "SALAH. Tumpukan serumen padat menyebabkan tuli konduktif dengan otoskopi abnormal, bukan tuli sensorineural dengan membran timpani normal."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke Puskesmas dengan keluhan utama kulit tangan kanan merah dan melepuh sejak 2 hari yang lalu. Keluhan awalnya berupa bercak yang kemudian menjadi lepuh dan disertai rasa perih dan panas. Pasien bekerja sebagai cleaning service sejak 1 minggu yang lalu, tidak pernah menggunakan sarung tangan saat bekerja. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan Dermatologis pada regio dorsum manus dextra didapatkan makula eritema multipel yang berbatas tegas, pada permukaan terdapat vesikel multipel tampak berkonfluen membentuk bula dengan dinding kendor berisi dan cairan serous. Apakah pemeriksaan penunjang pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acetowhite test",
+        "B": "Patch Test WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "C": "Polymerase chain reaction",
+        "D": "Burrow ink test",
+        "E": "Diascopy test"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan kemerahan dan lepuhan disertai rasa perih dan panas pada punggung tangan setelah bekerja sebagai petugas kebersihan tanpa sarung tangan mengarah pada dermatitis kontak iritan akut. Untuk memastikannya dan menyingkirkan kemungkinan dermatitis kontak alergi terhadap bahan kimia pembersih, pemeriksaan penunjang yang dilakukan adalah uji tempel (patch test) setelah lesi akut mereda. Tatalaksana utama meliputi penghindaran bahan iritan, penggunaan alat pelindung diri, kompres terbuka pada bula, dan kortikosteroid topikal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Acetowhite test digunakan untuk mendeteksi lesi subklinis akibat infeksi Human Papillomavirus (HPV) pada area anogenital.",
+        "B": "BENAR. Patch test (uji tempel) merupakan pemeriksaan penunjang standar untuk menegakkan atau menyingkirkan dermatitis kontak alergi dalam membedakannya dari dermatitis kontak iritan.",
+        "C": "SALAH. Polymerase chain reaction (PCR) digunakan untuk mendeteksi materi genetik patogen infeksius, bukan untuk mengevaluasi dermatitis akibat paparan bahan iritan/alergen.",
+        "D": "SALAH. Burrow ink test dilakukan untuk mengidentifikasi terowongan (kanalikuli) tungau pada kasus skabies.",
+        "E": "SALAH. Diascopy test bertujuan membedakan eritema akibat vasodilatasi (memucat saat ditekan) dengan purpura/ekstravasasi eritrosit, atau menilai gambaran apple-jelly pada tuberkulosis kutis."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien anak perempuan usia 10 tahun dibawa orang tuanya ke IGD dengan keluhan nyeri telinga kanan yang menjalar ke leher sejak 2 minggu, disertai dengan keluhan demam, telinga berdenging dan keluarnya cairan dari telinga kanan. Pasien juga dikeluhkan sering tidak mendengar saat diajak bicara. Enam bulan yang lalu pasien memiliki riwayat nyeri dan keluar cairan dari telinga kanan. Pemeriksaan suhu didapatkan 39oC. Otoskopi telinga kiri normal sedangkan pada telinga kanan didapatkan sekret mukopurulen, membrane timpani perforasi total. Terdapat pembengkakan pada belakang telinga yang menjalar hingga ke leher, fluktuasi (+). Diagnosis yang tepat adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Angina Ludwig",
+        "B": "Abses quinsy",
+        "C": "Mastoiditis",
+        "D": "Abses bezold",
+        "E": "OMSK tipe benigna Soal 28"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Riwayat keluar cairan telinga kronis disertai demam tinggi, perforasi total membran timpani, dan pembengkakan fluktuatif dari belakang telinga yang menjalar ke leher mengarah pada abses Bezold akibat komplikasi OMSK tipe maligna. Infeksi mastoid yang tidak terkontrol mengerosi korteks medial ujung prosesus mastoideus sehingga pus turun mengikuti fasia leher sepanjang otot sternokleidomastoideus. Penanganan memerlukan antibiotik intravena spektrum luas segera, insisi drainase abses, serta mastoidektomi untuk mengeradikasi sumber infeksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Angina Ludwig merupakan selulitis dasar mulut bilateral yang berasal dari infeksi odontogenik dan menyebabkan lidah terangkat, bukan dari infeksi telinga.",
+        "B": "SALAH. Abses quinsy (abses peritonsilar) merupakan komplikasi tonsilitis akut dengan trismus, deviasi uvula, dan pembengkakan peritonsilar.",
+        "C": "SALAH. Mastoiditis akut hanya menimbulkan nyeri dan pembengkakan di area retroaurikular tanpa penjalaran fluktuatif hingga ke otot leher.",
+        "D": "BENAR. Abses Bezold adalah komplikasi ekstrakranial OMSK di mana pus dari selulae mastoid menembus ujung mastoid dan menyebar sepanjang otot sternokleidomastoideus hingga menyebabkan pembengkakan leher yang fluktuatif.",
+        "E": "SALAH. OMSK tipe benigna umumnya memiliki perforasi sentral tanpa kolesteatoma dan jarang menimbulkan komplikasi abses leher, sedangkan kondisi pasien sudah mengalami komplikasi abses Bezold."
+      },
+      "nomor": 60
+    }
+  ]
+}

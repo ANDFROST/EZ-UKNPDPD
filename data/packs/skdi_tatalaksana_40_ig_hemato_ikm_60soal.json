@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-40-ig-hemato-ikm",
+    "judul": "SKDI Tatalaksana Paket 40: Kegawatdaruratan, Hematologi & IKM-Medikolegal (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Tatalaksana berbasis SKDI (Kegawatdaruratan, Hematologi & IKM-Medikolegal) tingkat kesulitan UKNPDPD, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang pria berusia 68 tahun menjalani bedah pintas arteri koroner dan mendapat infus unfractionated heparin (UFH) intravena pascaoperasi. Pada hari ke-7 perawatan, jumlah trombosit turun dari 260.000/µL menjadi 78.000/µL disertai bengkak baru pada betis kanan yang terkonfirmasi sebagai trombosis vena dalam pada USG Doppler. Skor 4T pasien bernilai 7 dengan hasil antibodi anti-PF4/heparin positif. Tindakan segera yang paling tepat dilakukan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti UFH menjadi enoksaparin subkutan dosis terapeutik",
+        "B": "Memberikan transfusi konsentrat trombosit sebanyak 6 unit",
+        "C": "Menghentikan semua heparin dan memulai infus argatroban",
+        "D": "Mengganti UFH langsung menjadi monoterapi warfarin oral",
+        "E": "Menurunkan kecepatan infus UFH hingga separuh dosis awal"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penurunan jumlah trombosit lebih dari 50% pada hari ke-5 sampai ke-10 paparan heparin yang disertai munculnya trombosis baru serta skor 4T tinggi (7) dan antibodi anti-PF4/heparin positif menegakkan diagnosis Heparin-Induced Thrombocytopenia (HIT) tipe II. Kelainan ini diperantarai oleh antibodi IgG yang mengikat kompleks platelet factor 4 (PF4) dan heparin, lalu mengaktifkan trombosit secara sistemik melalui reseptor FcγRIIa sehingga menciptakan badai trombin dan trombosis berat. Tata laksana wajib dilakukan segera dengan menghentikan seluruh paparan heparin (termasuk pembilasan kateter dan LMWH) lalu beralih ke antikoagulan non-heparin seperti argatroban atau bivalirudin. Warfarin baru boleh dimulai setelah jumlah trombosit pulih di atas 150.000/µL dengan tumpang tindih antikoagulan non-heparin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibodi anti-PF4/heparin pada HIT bereaksi silang dengan enoksaparin (LMWH) sehingga tetap memicu aktivasi trombosit dan trombosis.",
+        "B": "SALAH. Transfusi trombosit pada pasien HIT dikontraindikasikan karena menyediakan substrat tambahan untuk aktivasi masif sehingga memperberat trombosis fatal.",
+        "C": "BENAR. Seluruh paparan heparin harus dihentikan seketika dan diganti dengan antikoagulan non-heparin kerja cepat seperti penghambat trombin direk argatroban.",
+        "D": "SALAH. Inisiasi monoterapi warfarin pada fase trombositopenia akut HIT memicu deplesi protein C cepat yang dapat menyebabkan gangren vena ekstremitas.",
+        "E": "SALAH. Menurunkan dosis UFH tidak menghentikan aktivasi trombosit yang diperantarai kompleks imun IgG anti-PF4/heparin dan memperpanjang risiko trombosis."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Sebuah uji klinis acak pada pasien penyakit jantung koroner stabil pasca-pemasangan stent membandingkan perpanjangan terapi antiplatelet ganda (DAPT) selama 30 bulan versus durasi standar 12 bulan. Kejadian infark miokard berulang tercatat sebesar 2,5% pada lengan DAPT 30 bulan dan 5,0% pada lengan 12 bulan. Di sisi lain, insidens perdarahan mayor tercatat 2,6% pada lengan DAPT 30 bulan dan 1,6% pada lengan 12 bulan. Berapakah nilai NNT, NNH, dan rasio Likelihood of Being Helped or Harmed (LHH tanpa pembobotan utilitas) dari strategi perpanjangan terapi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NNT = 40, NNH = 100, dan LHH = 2,5; pasien 2,5 kali lebih berpeluang memperoleh manfaat dibanding bahaya bila bobot keparahan setara.",
+        "B": "NNT = 25, NNH = 100, dan LHH = 4,0; terapi sangat aman diberikan pada seluruh pasien tanpa stratifikasi risiko perdarahan.",
+        "C": "NNT = 100, NNH = 40, dan LHH = 0,4; terapi sebaiknya ditolak karena bahaya perdarahan jauh melampaui pencegahan infark miokard.",
+        "D": "NNT = 200, NNH = 50, dan LHH = 0,25; perpanjangan terapi hanya dibenarkan bila harga obat lebih murah dari perawatan stroke.",
+        "E": "NNT dan NNH tidak dapat dihitung secara bersamaan dari satu uji klinis karena luaran efikasi dan keamanan memiliki arah berlawanan."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penilaian manfaat-risiko kuantitatif dari suatu RCT dilakukan dengan menghitung Number Needed to Treat (NNT = 1/ARR) dan Number Needed to Harm (NNH = 1/ARI). Pada penelitian ini, perpanjangan DAPT menurunkan infark miokard dari 5,0% menjadi 2,5% (ARR = 2,5%; NNT = 40), namun meningkatkan perdarahan mayor dari 1,6% menjadi 2,6% (ARI = 1,0%; NNH = 100). Rasio Likelihood of Being Helped or Harmed (LHH = NNH/NNT) tanpa pembobotan keparahan adalah 100/40 = 2,5, yang berarti untuk setiap 1 pasien yang mengalami perdarahan mayor, ada 2,5 pasien yang terselamatkan dari infark miokard, sehingga keputusan klinis bergantung pada nilai keparahan relatif serta skor risiko perdarahan individu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada kejadian infark miokard, ARR = 5,0% - 2,5% = 2,5% sehingga NNT = 1/0,025 = 40; pada perdarahan mayor, ARI = 2,6% - 1,6% = 1,0% sehingga NNH = 1/0,01 = 100. Rasio LHH tanpa pembobotan adalah NNH/NNT = 100/40 = 2,5, yang mengindikasikan manfaat bersih bagi pasien berisiko perdarahan rendah.",
+        "B": "SALAH. NNT sebesar 25 merupakan hasil keliru membagi 100/4,0, sedangkan NNH sebesar 100 tepat; selain itu LHH bukan hasil perkalian melainkan pembagian NNH terhadap NNT.",
+        "C": "SALAH. Nilai 50 dan 38 keliru menghitung NNT dari EER (1/0,025 = 40) atau terbalik menukar NNT dengan NNH, yang akan mengarahkan dokter menghentikan terapi secara tidak tepat.",
+        "D": "SALAH. Nilai NNT = 200 berasal dari pembagian 1/0,005 (salah hitung selisih 5% - 2,5% menjadi 0,5%), dan NNH = 50 keliru menghitung ARI sebesar 2,0%.",
+        "E": "SALAH. NNT dan NNH tetap dapat dihitung secara terpisah dan dibandingkan lewat LHH atau pembobotan utilitas klinis; keduanya bukan metrik yang terlarang pada luaran berbeda."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 69 tahun pengguna rutin warfarin pascapenggantian katup mitral mekanik datang dengan penurunan kesadaran mendadak dan hemiparesis kanan. CT scan kepala non-kontras memperlihatkan perdarahan intraparenkim akut sebesar 35 mL. Diketahui pasien memiliki riwayat disfungsi sistolik ventrikel kiri (fraksi ejeksi 36%), tekanan darah 164/92 mmHg, dan hasil laboratorium menunjukkan INR 4,8. Apakah terapi pembalikan antikoagulasi lini pertama yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi FFP 15 mL/kgBB diikuti pemberian vitamin K1 oral dosis tinggi",
+        "B": "Pemberian kriopresipitat cepat disertai infus vitamin K1 subkutan segera",
+        "C": "Pemberian vitamin K1 intravena tunggal dengan pemantauan INR tiap enam jam",
+        "D": "Transfusi konsentrat trombosit aferesis dikombinasikan dengan asam traneksamat intravena",
+        "E": "Konsentrat kompleks protrombin empat faktor dikombinasikan dengan vitamin K1 intravena"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Perdarahan intraserebral terkait warfarin merupakan kegawatdaruratan medis yang menuntut pembalikan antikoagulasi secepat mungkin untuk mencegah ekspansi hematom. Konsentrat kompleks protrombin empat faktor (4F-PCC) berisi faktor II, VII, IX, dan X dengan konsentrasi tinggi sehingga mampu menormalkan INR dalam 10–30 menit tanpa perlu uji silang ABO dan dengan volume cairan sangat minimal, menjadikannya pilihan utama pada pasien dengan penurunan fraksi ejeksi jantung. Pemberian 4F-PCC harus selalu dikombinasikan dengan vitamin K1 intravena (10 mg infus lambat) karena waktu paruh faktor VII dalam PCC hanya sekitar 6 jam, sehingga diperlukan sintesis faktor endogen untuk mempertahankan hemostasis. Penggunaan FFP hanya menjadi alternatif bila 4F-PCC tidak tersedia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. FFP memerlukan waktu pencairan, uji kompatibilitas ABO, serta volume besar (10–15 mL/kg) yang berisiko memicu edema paru pada disfungsi ventrikel kiri.",
+        "B": "SALAH. Kriopresipitat tidak mengandung faktor II, VII, IX, dan X yang mengalami penurunan sintesis akibat antagonis vitamin K.",
+        "C": "SALAH. Vitamin K1 saja membutuhkan waktu 12–24 jam untuk memulihkan sintesis faktor koagulasi hepatik sehingga terlalu lambat pada perdarahan intrakranial akut.",
+        "D": "SALAH. Asam traneksamat dan trombosit tidak mengoreksi defisiensi faktor koagulasi yang bergantung pada vitamin K akibat overdosis warfarin.",
+        "E": "BENAR. Konsentrat kompleks protrombin empat faktor (4F-PCC) mengoreksi INR dalam hitungan menit dengan volume infus kecil, dan wajib disertai vitamin K1 IV agar efek bertahan lama."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun memiliki riwayat anemia mikrositik hipokrom sejak usia 3 tahun yang tidak membaik setelah berkali-kali mendapat suplementasi besi. Kakak laki-lakinya juga mengalami keluhan serupa, sedangkan kedua orang tuanya memiliki parameter darah normal. Hasil lab memperlihatkan Hb 8,5 g/dL, MCV 65 fL, besi serum 205 µg/dL, TSAT 72%, feritin 540 ng/mL, dan elektroforesis Hb normal. Aspirasi sumsum tulang menunjukkan 35% ring sideroblast. Diagnosis dan terapi kausatif lini pertama yang tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anemia sideroblastik terkait-X; piridoksin dosis tinggi",
+        "B": "Anemia defisiensi besi refrakter; besi sukrosa intravena",
+        "C": "Talasemia alfa intermedia; splenektomi dan asam folat",
+        "D": "Anemia penyakit kronik herediter; antagonis reseptor IL-6",
+        "E": "Defisiensi piruvat kinase; transfusi dan hidroksiurea"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anemia sideroblastik kongenital terkait-X (X-linked sideroblastic anemia / XLSA) merupakan bentuk anemia sideroblastik herediter tersering akibat mutasi pada gen ALAS2 di kromosom X. Kondisi ini khas mengenai anak laki-laki dengan ibu pembawa sifat asimtomatik, bermanifestasi sebagai anemia mikrositik hipokrom sejak usia dini disertai kelebihan besi sekunder (TSAT dan feritin tinggi) serta ≥15% ring sideroblast di sumsum tulang. Terapi lini pertama adalah pemberian piridoksin (vitamin B6) dosis farmakologis (50–200 mg/hari) untuk meningkatkan stabilitas kompleks enzim ALAS2-PLP dan memperbaiki sintesis heme, disertai pemantauan kadar besi atau flebotomi/kelasi jika terjadi kelebihan besi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pola pewarisan pada saudara laki-laki dengan orang tua fenotip normal, anemia mikrositik berlebih besi, dan ring sideroblast mengarah pada X-linked sideroblastic anemia (mutasi ALAS2) yang diterapi dengan piridoksin dosis tinggi.",
+        "B": "SALAH. Anemia defisiensi besi refrakter (seperti IRIDA) memiliki feritin dan besi serum yang rendah atau batas bawah, bukan kelebihan besi berat dengan TSAT 72% dan ring sideroblast.",
+        "C": "SALAH. Talasemia alfa intermedia (penyakit HbH) memberikan gambaran elektroforesis dengan pita HbH dan tidak menghasilkan ring sideroblast di sumsum tulang.",
+        "D": "SALAH. Anemia penyakit kronik memiliki besi serum serta TSAT yang rendah (<20%) dan tidak ditandai oleh pembentukan ring sideroblast di sumsum tulang.",
+        "E": "SALAH. Defisiensi piruvat kinase menimbulkan anemia hemolitik nonsferositik normositik atau makrositik ringan dengan retikulositosis tinggi, bukan anemia mikrositik ber-ring sideroblast."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dibawa orang tuanya ke poliklinik karena muncul bintik merah di kedua tungkai dan lengan sejak 2 hari lalu. Sepuluh hari sebelumnya pasien sempat mengalami batuk dan pilek ringan. Tidak ada keluhan mimisan, gusi berdarah, demam, nyeri tulang, maupun lemas. Pemeriksaan fisik menunjukkan pasien aktif dengan petekie tersebar di ekstremitas tanpa pembesaran hati, limpa, atau kelenjar getah bening. Pemeriksaan darah lengkap memperlihatkan Hb 12,1 g/dL, leukosit 7.600/µL, dan trombosit 26.000/µL, sedangkan apusan darah tepi hanya menunjukkan megatrombosit tanpa sel muda abnormal. Apakah tatalaksana awal yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infus imunoglobulin intravena dosis tunggal segera",
+        "B": "Pemberian prednison oral dosis tinggi selama dua minggu",
+        "C": "Observasi ketat dan edukasi pembatasan aktivitas fisik",
+        "D": "Transfusi konsentrat trombosit hingga target aman",
+        "E": "Rencana tindakan splenektomi elektif dalam sebulan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Immune thrombocytopenia (ITP) akut pada anak sering muncul 1–3 minggu pascainfeksi virus sebagai trombositopenia terisolasi tanpa organomegali atau kelainan seri darah lain. Apabila manifestasi klinis terbatas pada petekie atau ekimosis kulit (dry purpura) tanpa perdarahan mukosa aktif, pedoman hematologi menganjurkan observasi aktif (watchful waiting) karena angka remisi spontan dalam 6 bulan mencapai lebih dari 70–80%. Terapi medikamentosa baru dimulai bila muncul perdarahan mukosa persisten, penurunan kualitas hidup berat, atau keterlibatan organ vital.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imunoglobulin intravena dosis tinggi dicadangkan untuk perdarahan mukosa aktif (wet purpura), perdarahan organ dalam, atau kebutuhan peningkatan trombosit secara cepat. Biayanya tinggi dan risiko reaksi infus tidak sebanding pada kasus asimtomatik mukosa.",
+        "B": "SALAH. Pemberian kortikosteroid sistemik berpotensi menimbulkan efek samping metabolik serta perilaku pada anak dan hanya dipertimbangkan jika terdapat perdarahan mukosa bermakna atau faktor risiko perdarahan berat. Kondisi pasien saat ini stabil dengan purpura kulit saja.",
+        "C": "BENAR. Pada anak dengan ITP baru terdiagnosis yang hanya menunjukkan manifestasi perdarahan kulit ringan (dry purpura) tanpa perdarahan mukosa bermakna, pendekatan observasi aktif dan pembatasan aktivitas fisik berisiko trauma merupakan pilihan utama. Sebagian besar kasus ITP akut anak mengalami remisi spontan dalam beberapa minggu hingga bulan tanpa terapi farmakologis.",
+        "D": "SALAH. Transfusi konsentrat trombosit pada ITP tidak efektif karena antibodi antiplatelet akan langsung menghancurkan trombosit donor dalam sirkulasi. Tindakan ini hanya dibenarkan pada perdarahan mengancam nyawa seperti perdarahan intrakranial.",
+        "E": "SALAH. Splenektomi merupakan modalitas lini kedua untuk ITP kronik yang menetap lebih dari 12 bulan dan refrakter terhadap terapi medis, bukan untuk fase akut pada anak yang memiliki peluang remisi spontan sangat tinggi."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun datang ke poliklinik dengan keluhan mudah lelah dan pusing sejak 2 bulan terakhir. Pasien mengeluhkan haid sangat banyak dan memanjang hingga 9-10 hari setiap siklus selama 6 bulan terakhir. Pada pemeriksaan fisik didapatkan TD 110/70 mmHg, nadi 94 kali/menit, frekuensi napas 18 kali/menit, suhu 36,6°C, konjungtiva anemis, keilitis angularis, dan kuku berbentuk seperti sendok (koilonikia). Pemeriksaan laboratorium menunjukkan Hb 8,4 g/dL, MCV 68 fL, MCH 21 pg, feritin serum 8 ng/mL, dan TIBC 460 µg/dL. Tatalaksana medikamentosa lini pertama yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Deferasiroks 20 mg/kgBB/hari per oral",
+        "B": "Transfusi packed red cell (PRC) 2 kantong",
+        "C": "Asam folat 1 x 5 mg per oral",
+        "D": "Sianokobalamin 1.000 mcg intramuskular",
+        "E": "Sulfas ferosus 3 x 200 mg per oral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami anemia defisiensi besi akibat perdarahan menstruasi berlebih (menoragia), ditandai dengan anemia mikrositik hipokrom (MCV 68 fL, MCH 21 pg), koilonikia, keilitis angularis, feritin serum rendah (<15 ng/mL), dan peningkatan TIBC. Terapi lini pertama pada pasien stabil adalah suplementasi besi oral seperti sulfas ferosus 3 x 200 mg/hari (dapat disertai vitamin C dan menghindari teh/kopi/antasida agar absorpsi optimal), serta evaluasi penyebab menoragia. Evaluasi respons terapi dilakukan melalui pemeriksaan retikulosit pada minggu pertama hingga kedua dan perbaikan kadar Hb setelah 2-4 minggu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Deferasiroks adalah kelator besi untuk mengatasi kelebihan besi (iron overload) pada pasien yang mendapat transfusi berulang seperti thalassemia mayor, sehingga justru memperburuk defisiensi besi.",
+        "B": "SALAH. Transfusi PRC umumnya diindikasikan pada anemia berat (Hb <7 g/dL) atau bila terdapat gangguan hemodinamik/dekompensasi kardiopulmoner akut, sedangkan kondisi pasien stabil dengan Hb 8,4 g/dL.",
+        "C": "SALAH. Asam folat diberikan untuk anemia megaloblastik akibat defisiensi folat, bukan pada anemia mikrositik hipokrom dengan feritin rendah dan TIBC tinggi.",
+        "D": "SALAH. Sianokobalamin (vitamin B12) diindikasikan untuk anemia megaloblastik defisiensi B12 yang ditandai MCV meningkat (>100 fL) dan gejala neurologis.",
+        "E": "BENAR. Sulfas ferosus oral 3 x 200 mg (setara sekitar 3 x 65 mg besi elemental) merupakan terapi lini pertama anemia defisiensi besi tanpa komplikasi hemodinamik untuk memperbaiki kadar hemoglobin sekaligus mengisi cadangan besi tubuh."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun dengan riwayat nyeri sendi simetris dan ruam malar datang dengan keluhan lemas hebat serta mata tampak kuning sejak 5 hari terakhir. Pemeriksaan laboratorium menunjukkan Hb 6,8 g/dL, MCV 102 fL, retikulosit 12%, LDH meningkat tajam, haptoglobin tidak terdeteksi, serta sferosit dan polikromasia pada apusan darah tepi. Hasil Direct Antiglobulin Test (DAT) positif kuat terhadap IgG dan negatif terhadap C3d. Tatalaksana farmakologis lini pertama yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Splenektomi elektif minggu ini",
+        "B": "Kortikosteroid sistemik segera",
+        "C": "Kemoterapi siklofosfamid oral",
+        "D": "Injeksi eculizumab intravena",
+        "E": "Hidroksiurea oral dosis harian"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anemia hemolitik autoimun (AIHA) tipe hangat ditandai oleh autoantibodi IgG yang berikatan optimal pada suhu tubuh 37°C, sehingga eritrosit yang terselubung IgG difagositosis sebagian oleh makrofag limpa dan membentuk sferosit. Kondisi ini sering bersifat sekunder terhadap penyakit autoimun seperti lupus eritematosus sistemik (SLE) atau keganasan limfoproliferatif. Makrositosis ringan (MCV 102 fL) pada kasus ini merupakan cerminan retikulositosis kompensatorik karena retikulosit berukuran lebih besar daripada eritrosit matur. Tatalaksana lini pertama adalah pemberian kortikosteroid sistemik dosis tinggi segera untuk menghambat produksi antibodi dan mengurangi bersihan eritrosit oleh makrofag limpa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Splenektomi merupakan terapi lini kedua/ketiga apabila pasien refrakter atau bergantung pada steroid, bukan intervensi awal pada kondisi akut.",
+        "B": "BENAR. Kortikosteroid sistemik (misalnya prednison 1 mg/kgBB/hari atau metilprednisolon IV pada kasus berat) merupakan terapi lini pertama untuk menekan hemolisis AIHA tipe hangat.",
+        "C": "SALAH. Siklofosfamid oral merupakan agen alkilasi imunosupresif yang dicadangkan untuk kasus refrakter berat karena profil efek sampingnya.",
+        "D": "SALAH. Eculizumab merupakan penghambat komplemen C5 yang diindikasikan pada PNH atau aHUS, bukan lini pertama AIHA hangat yang dimediasi IgG ekstravaskular.",
+        "E": "SALAH. Hidroksiurea digunakan pada penyakit sel sabit atau kelainan mieloproliferatif, tidak berperan dalam menekan autoantibodi eritrosit."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 43 tahun menjalani transplantasi hati dan menerima transfusi cepat 14 unit PRC serta 12 unit FFP dalam 3 jam. Secara mendadak pasien mengalami hipotensi yang refrakter terhadap titrasi norepinefrin, disertai pemanjangan interval QTc menjadi 545 ms pada monitor EKG dan spasme karpopedal saat pengukuran tekanan darah. Pemeriksaan gas darah menunjukkan kalium 4,8 mEq/L dan kalsium terionisasi 0,60 mmol/L. Apakah mekanisme dan terapi korektif yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kebocoran kalium eritrosit simpan sehingga memerlukan insulin dan dekstrosa intravena segera",
+        "B": "Hipernatremia akut akibat pengawet darah sehingga memerlukan infus dekstrosa hipotonik cepat",
+        "C": "Asidosis laktat akibat penumpukan dekstrosa sehingga memerlukan infus natrium bikarbonat segera",
+        "D": "Hipotermia berat akibat cairan dingin sehingga hanya memerlukan penghangatan tubuh eksternal",
+        "E": "Kelasi kalsium oleh sitrat antikoagulan sehingga memerlukan koreksi kalsium klorida intravena"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada transfusi masif, terutama yang disertai gangguan fungsi hati (seperti selama fase anhepatik atau pascareperfusi transplantasi hati), kecepatan masuknya antikoagulan sitrat dari PRC dan FFP melampaui kapasitas metabolisme hati. Sitrat mengikat kalsium terionisasi dalam sirkulasi sehingga menimbulkan hipokalsemia berat yang bermanifestasi sebagai parestesia, spasme karpopedal, pemanjangan interval QTc, penurunan kontraktilitas miokard, dan hipotensi yang refrakter terhadap katekolamin. Kadar kalsium total sering tampak normal, sehingga pemantauan wajib menggunakan kalsium terionisasi. Koreksi segera dilakukan dengan pemberian kalsium klorida atau kalsium glukonat intravena untuk memulihkan tonus vaskular dan kontraktilitas jantung.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hiperkalemia dari eritrosit simpan tua memang dapat terjadi pada transfusi masif, tetapi memicu pemendekan QT dan gelombang T runcing, bukan tetani dan QTc memanjang dengan kalsium terionisasi 0,60 mmol/L.",
+        "B": "SALAH. Hipernatremia tidak ditimbulkan oleh cairan pengawet sitrat-fosfat-dekstrosa dan tidak menjelaskan spasme karpopedal maupun hipokalsemia berat.",
+        "C": "SALAH. Alkalosis metabolik akibat metabolisme sitrat menjadi bikarbonat dapat terjadi kemudian, tetapi bukan penyebab langsung pemanjangan QTc berat dan hipotensi refrakter akut pada fase infus masif.",
+        "D": "SALAH. Hipotermia memang menyertai transfusi cepat produk dingin dan memperberat koagulopati, namun mekanisme spesifik tetani dan hipokalsemia terionisasi berat adalah kelasi oleh sitrat.",
+        "E": "BENAR. Antikoagulan sitrat mengikat kalsium terionisasi plasma melampaui kapasitas metabolisme hati saat transfusi masif sehingga memicu tetani, QTc memanjang, dan hipotensi refrakter."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang wanita berusia 66 tahun dengan penyakit ginjal kronik stadium 5 yang belum menjalani dialisis rutin (eGFR 9 mL/menit/1,73 m²) dirawat akibat trombosis vena dalam iliofemoral kanan akut. Tidak ditemukan riwayat trombositopenia maupun perdarahan aktif. Pilihan antikoagulan awal yang paling aman dan bersihan obatnya tidak bergantung secara kritis pada fungsi ginjal adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dabigatran eteksilat oral dosis penuh",
+        "B": "Fondaparinuks subkutan sekali sehari",
+        "C": "Rivaroksaban oral dosis inisiasi tinggi",
+        "D": "Enoksaparin subkutan dua kali sehari",
+        "E": "Unfractionated heparin melalui infus intravena"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pemilihan antikoagulan pada pasien dengan penyakit ginjal kronik stadium 5 (eGFR <15 mL/menit/1,73 m²) memerlukan pertimbangan cermat terhadap jalur eliminasi obat guna mencegah akumulasi dan perdarahan fatal. Agen seperti dabigatran dan fondaparinuks memiliki ketergantungan bersihan ginjal sangat tinggi sehingga dikontraindikasikan pada gangguan ginjal berat, sedangkan LMWH memerlukan penyesuaian atau pemantauan ketat anti-Xa dan umumnya dihindari pada gagal ginjal tahap akhir. Unfractionated heparin (UFH) dieliminasi secara utama melalui mekanisme saturabel oleh sel endotel, makrofag sistem retikuloendotelial, dan metabolisme hati sehingga bersihan obatnya tidak bergantung pada fungsi ginjal. Selain itu, efek UFH dapat dipantau secara langsung melalui aPTT dan dibalikkan sempurna dengan protamin sulfat bila terjadi perdarahan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sekitar 80% eliminasi dabigatran bergantung pada ekskresi ginjal sehingga dikontraindikasikan pada bersihan kreatinin di bawah 30 mL/menit.",
+        "B": "SALAH. Fondaparinuks diekskresikan sepenuhnya oleh ginjal dan dikontraindikasikan secara ketat pada pasien dengan CrCl di bawah 30 mL/menit.",
+        "C": "SALAH. Rivaroksaban dosis tinggi berisiko memicu akumulasi sistemik dan umumnya dihindari untuk terapi inisiasi VTE akut pada eGFR di bawah 15 mL/menit.",
+        "D": "SALAH. Enoksaparin bergantung pada ekskresi ginjal dan berisiko tinggi menumpuk serta memicu perdarahan berat pada eGFR di bawah 15 mL/menit.",
+        "E": "BENAR. UFH dimetabolisme terutama oleh sistem retikuloendotelial dan hati sehingga tidak berakumulasi pada gagal ginjal stadium akhir."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang wanita berusia 22 tahun datang ke poli hematologi dengan keluhan perdarahan menstruasi sangat banyak sejak menarke disertai epistaksis berulang dan mudah memar tanpa riwayat perdarahan sendi spontan. Pemeriksaan laboratorium menunjukkan Hb 10,2 g/dL, trombosit 240.000/µL, PT 11,8 detik, aPTT 41 detik, waktu penutupan PFA-100 memanjang, aktivitas vWF:RCo 24%, antigen vWF 28%, dan aktivitas Faktor VIII 38%. Pilihan terapi lini pertama untuk mengatasi episode perdarahan mukokutan ringan-sedang pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi konsentrat trombosit segera",
+        "B": "Infus konsentrat Faktor IX murni",
+        "C": "Pemberian asam folat dan sulfas ferosus",
+        "D": "Pemberian warfarin dosis pemeliharaan",
+        "E": "Pemberian desmopresin dan asam traneksamat"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Manifestasi perdarahan mukokutan kronik sejak menarke (menometroragia, epistaksis, ekimosis mudah) pada pasien perempuan dengan jumlah trombosit normal merupakan ciri khas defek hemostasis primer. Pemanjangan PFA-100 disertai penurunan proporsional antigen vWF, aktivitas kofaktor ristosetin (vWF:RCo), dan penurunan ringan Faktor VIII menunjang diagnosis penyakit von Willebrand (vWD) tipe 1. Pada tipe 1 dengan kadar vWF antara 20–30%, desmopresin (DDAVP) menjadi terapi lini pertama karena merangsang pelepasan vWF multimer dari badan Weibel-Palade sel endotel. Kombinasi dengan agen antifibrinolitik seperti asam traneksamat sangat efektif mengendalikan perdarahan mukosa dan menoragia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Jumlah dan morfologi trombosit pasien normal; gangguan adhesi terjadi akibat kekurangan faktor von Willebrand, bukan trombositopenia.",
+        "B": "SALAH. Faktor IX tidak berperan dalam adhesi trombosit maupun penyakit von Willebrand dan kadarnya tidak terganggu pada kondisi ini.",
+        "C": "SALAH. Terapi besi dan asam folat hanya mengatasi anemia sekunder akibat perdarahan kronik tanpa menghentikan mekanisme defek hemostasis primer.",
+        "D": "SALAH. Warfarin merupakan antikoagulan antagonis vitamin K yang justru akan memperberat risiko perdarahan pasien secara fatal.",
+        "E": "BENAR. Penyakit von Willebrand tipe 1 responsif terhadap desmopresin yang memicu pelepasan vWF dan FVIII endotel, ditambah asam traneksamat untuk menstabilkan bekuan mukosa."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dibawa orang tuanya karena perut semakin membesar dan pucat sejak usia 1 tahun. Pemeriksaan fisik menunjukkan konjungtiva anemis, ikterus ringan, penonjolan tulang frontal dan maksila (facies Cooley), serta hepatosplenomegali masif. Pasien rutin mendapat transfusi PRC setiap 3 minggu. Hasil lab saat ini memperlihatkan Hb pra-transfusi 7,1 g/dL, MCV 64 fL, HbF 88%, HbA 0%, HbA2 2,5%, dan feritin serum 1.680 ng/mL. Komplikasi tersering yang menjadi penyebab utama mortalitas pasien ini apabila terapi adjuvan tidak segera diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Krisis aplastik akibat infeksi parvovirus",
+        "B": "Kardiomiopati akibat penumpukan besi miokard",
+        "C": "Transformasi ganas menjadi leukemia akut",
+        "D": "Trombosis vena porta pascasplenektomi dini",
+        "E": "Gagal ginjal kronik akibat hemolisis masif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak dengan talasemia beta mayor yang menjalani transfusi darah rutin berisiko tinggi mengalami kelebihan besi sekunder (secondary hemosiderosis) karena tubuh tidak memiliki mekanisme fisiologis untuk mengekskresikan kelebihan besi. Pada kadar feritin serum yang sudah melampaui 1.000 ng/mL, besi bebas non-transferin mulai terdeposit di organ parenkim terutama miokardium, hati, dan kelenjar endokrin. Kardiomiopati restriktif maupun dilatasi disertai aritmia akibat hemosiderosis jantung merupakan penyebab kematian utama pasien talasemia mayor jika terapi kelasi besi (deferasiroks atau deferoksamin) tidak diberikan secara adekuat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Krisis aplastik akibat Parvovirus B19 memang dapat menurunkan Hb secara akut, namun tidak menjadi penyebab kematian utama kronik akibat kelebihan besi transfusi.",
+        "B": "BENAR. Penumpukan besi miokard akibat transfusi berulang (feritin >1.000 ng/mL) memicu kardiomiopati siderotik dan aritmia fatal sebagai penyebab mortalitas tersering pada talasemia mayor.",
+        "C": "SALAH. Talasemia beta mayor merupakan kelainan sintesis rantai globin herediter dan tidak mengalami transformasi klonal menjadi leukemia akut.",
+        "D": "SALAH. Trombosis vena porta dapat terjadi pascasplenektomi, tetapi bukan komplikasi utama yang mengancam nyawa pada pasien yang belum menjalani splenektomi dan mengalami hemosiderosis berat.",
+        "E": "SALAH. Kerusakan ginjal pada talasemia umumnya bersifat tubular ringan akibat kelasi atau hipoksia kronik, bukan gagal ginjal terminal sebagai penyebab kematian tersering."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 26 tahun datang untuk evaluasi riwayat mudah memar dan mimisan berulang sejak remaja. Hasil laboratorium menunjukkan trombosit 88.000/µL, aPTT memanjang ringan, kadar vWF:Ag 52%, vWF:RCo 21%, serta uji agregasi trombosit yang diinduksi ristosetin (RIPA) menunjukkan hiperagregasi pada dosis ristosetin rendah (0,5 mg/mL). Pasien didiagnosis menderita penyakit von Willebrand tipe 2B. Terapi manakah yang dikontraindikasikan karena dapat memperberat kondisi trombositopenia pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian asam traneksamat oral pada perdarahan gusi ringan",
+        "B": "Pemberian konsentrat faktor pembekuan yang mengandung vWF eksogen",
+        "C": "Pemberian desmopressin untuk merangsang pelepasan vWF endogen",
+        "D": "Pemberian preparat hormonal kombinasi untuk mengatasi menoragia",
+        "E": "Pemberian suplementasi besi oral bagi koreksi anemia sekunder"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penyakit von Willebrand tipe 2B merupakan kelainan kualitatif akibat mutasi *gain-of-function* pada domain A1 vWF yang membuat molekul tersebut memiliki afinitas berlebih terhadap reseptor GPIbα pada permukaan trombosit. Kondisi ini ditandai oleh trombositopenia ringan-sedang, hilangnya multimer vWF berat akibat pengikatan spontan ke trombosit, rasio vWF:RCo/vWF:Ag <0,6–0,7, dan uji agregasi trombosit diinduksi ristosetin (RIPA) yang positif pada konsentrasi ristosetin sangat rendah (≤0,5 mg/mL). Pemberian desmopressin (DDAVP) dikontraindikasikan pada vWD tipe 2B karena pelepasan vWF mutan tambahan dari sel endotel akan memicu agregasi dan klirens trombosit akut yang memperparah trombositopenia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam traneksamat merupakan agen antifibrinolitik yang aman dan bermanfaat sebagai terapi adjuvan pada perdarahan mukosa pasien vWD tanpa memicu agregasi trombosit maupun trombositopenia.",
+        "B": "SALAH. Konsentrat yang mengandung faktor VIII dan vWF berasal dari plasma donor normal sehingga tidak mengandung varian mutan vWF; sediaan ini justru menjadi pilihan terapi aman pada vWD tipe 2B.",
+        "C": "BENAR. Pada vWD tipe 2B, mutasi gain-of-function meningkatkan afinitas vWF terhadap GPIb trombosit; pemberian desmopressin (DDAVP) akan melepaskan vWF mutan dari endotel yang langsung mengikat trombosit dan memperberat trombositopenia.",
+        "D": "SALAH. Kontrasepsi hormonal kombinasi membantu mengendalikan perdarahan uterus abnormal (menoragia) dengan menipiskan endometrium dan meningkatkan sintesis faktor pembekuan tanpa memicu agregasi trombosit patologis.",
+        "E": "SALAH. Suplementasi besi sangat diperlukan untuk mengoreksi anemia defisiensi besi sekunder akibat perdarahan mukokutan kronik dan tidak memiliki efek buruk terhadap hemostasis."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun pascaoperasi ortopedi menerima transfusi packed red cells (PRC). Lima belas menit setelah transfusi berjalan, pasien mengeluh nyeri pinggang hebat, menggigil, dan sesak napas. Pemeriksaan fisik menunjukkan suhu 39,1°C, tekanan darah 80/48 mmHg, nadi 126 kali/menit, urin di kateter berwarna merah gelap, serta rembesan darah dari lokasi insersi infus. Transfusi segera dihentikan dan selang diganti dengan NaCl 0,9%. Apakah langkah tata laksana prioritas berikutnya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan hidrasi kristaloid agresif guna menjaga luaran urin adekuat",
+        "B": "Mempersiapkan transfusi trombosit segera untuk mencegah perdarahan masif",
+        "C": "Menyuntikkan hidrokortison intravena guna menekan aktivasi komplemen klasik",
+        "D": "Memberikan epinefrin intramuskular untuk mengatasi syok distributif akut",
+        "E": "Memberikan asam traneksamat intravena guna menghentikan perdarahan vena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami reaksi transfusi hemolitik akut akibat inkompatibilitas ABO yang memicu aktivasi komplemen klasik dan hemolisis intravaskular masif. Hemoglobin bebas mengikat nitrat oksida sehingga menyebabkan vasokonstriksi ginjal, sementara stroma eritrosit dan sitokin memicu koagulasi intravaskular diseminata serta syok. Setelah menghentikan transfusi dan mempertahankan akses vena dengan NaCl 0,9%, prioritas utama adalah menjaga perfusi ginjal dan diuresis (>1 mL/kgBB/jam) dengan hidrasi kristaloid agresif serta furosemid bila perlu. Pemeriksaan klerikal ulang, uji Coombs direk, dan skrining koagulasi harus dikirim bersamaan dengan kantong darah sisa ke bank darah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hidrasi kristaloid agresif mempertahankan perfusi dan laju filtrasi glomerulus guna mencegah nekrosis tubular akut akibat hemoglobinuria.",
+        "B": "SALAH. Pemberian trombosit hanya dilakukan bila terdapat trombositopenia berat dengan perdarahan aktif, bukan sebagai tindakan awal.",
+        "C": "SALAH. Kortikosteroid tidak menghentikan hemolisis intravaskular yang dimediasi komplemen IgM pada inkompatibilitas ABO.",
+        "D": "SALAH. Epinefrin diindikasikan pada syok anafilaktik dengan bronkospasme atau angioedema, bukan reaksi hemolitik akut.",
+        "E": "SALAH. Asam traneksamat dikontraindikasikan pada koagulasi intravaskular diseminata karena berisiko memicu trombosis mikrovaskular."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 37 tahun kontrol ke poli hematologi dengan diagnosis ITP yang ditegakkan 15 bulan lalu. Selama ini pasien telah mendapat terapi prednison dan sempat mengalami perbaikan, tetapi setiap kali dosis diturunkan hingga di bawah 20 mg/hari, hitung trombosit selalu turun kembali ke kisaran 15.000–18.000/µL disertai memar berulang. Pemeriksaan ulang menyingkirkan penyebab sekunder termasuk SLE, HIV, hepatitis C, dan infeksi Helicobacter pylori. Pasien menyatakan menolak menjalani tindakan operasi pengangkatan limpa. Apakah pilihan terapi lini kedua yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mempertahankan prednison dosis tinggi sebagai terapi jangka panjang",
+        "B": "Memulai terapi agonis reseptor trombopoietin seperti eltrombopag",
+        "C": "Menjadwalkan transfusi trombosit profilaksis setiap dua minggu",
+        "D": "Memberikan infus desmopressin berkala untuk menaikkan trombosit",
+        "E": "Menambahkan aspirin dosis rendah untuk mencegah aktivasi imun"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "ITP kronik didefinisikan sebagai trombositopenia imun yang menetap lebih dari 12 bulan sejak diagnosis awal. Pada pasien dewasa yang gagal lepas dari kortikosteroid (steroid-dependent) atau menolak splenektomi, terapi lini kedua yang direkomendasikan meliputi agonis reseptor trombopoietin (eltrombopag atau romiplostim) serta rituximab. TPO-RA berikatan dengan reseptor c-Mpl pada megakariosit dan prekursornya untuk mengompensasi destruksi perifer dan produksi suboptimal di sumsum tulang, sehingga mampu mempertahankan trombosit aman jangka panjang dengan toksisitas minimal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan prednison dosis tinggi jangka panjang pada pasien ITP kronik yang bergantung steroid menyebabkan toksisitas kumulatif berat seperti sindrom Cushing, osteoporosis, dan infeksi oportunistik tanpa memberi remisi bebas obat.",
+        "B": "BENAR. Agonis reseptor trombopoietin (TPO-RA) seperti eltrombopag atau romiplostim merupakan pilihan lini kedua berbukti kuat pada ITP kronik dewasa yang mengalami ketergantungan steroid maupun menolak splenektomi, dengan merangsang produksi trombosit di sumsum tulang.",
+        "C": "SALAH. Transfusi trombosit berkala tidak mengatasi penghancuran trombosit yang dimediasi antibodi, berisiko menimbulkan aloimunisasi HLA, serta bukan merupakan strategi pemeliharaan pada ITP kronik.",
+        "D": "SALAH. Desmopressin bekerja melepaskan faktor von Willebrand dan faktor VIII dari sel endotel, sehingga efektif untuk vWD tipe 1 atau hemofilia A ringan, tetapi tidak meningkatkan jumlah trombosit pada ITP.",
+        "E": "SALAH. Asam asetilsalisilat menghambat siklooksigenase-1 trombosit secara ireversibel sehingga memperburuk disfungsi hemostasis primer dan memicu perdarahan fatal pada pasien trombositopenia berat."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Kepala puskesmas meninjau sebuah studi kasus-kontrol valid yang melaporkan bahwa vaksinasi influenza menurunkan kejadian pneumonia rawat inap pada lansia dengan adjusted Odds Ratio (OR) = 0,60. Berdasarkan catatan surveilans wilayah kerjanya, risiko dasar (Patient Expected Event Rate / PEER) pneumonia rawat inap pada lansia tidak tervaksin selama musim pancaroba adalah 25%. Untuk menyusun usulan anggaran vaksinasi tingkat kecamatan, berapakah nilai ARR dan NNT yang tepat dari data tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ARR = 8,33% dan NNT = 12 lansia, diperoleh melalui konversi OR terhadap risiko dasar populasi karena kejadian pneumonia cukup tinggi (25%).",
+        "B": "ARR = 10,0% dan NNT = 10 lansia, karena pada kelompok lansia nilai Odds Ratio dari studi kasus-kontrol dapat langsung menggantikan Relative Risk.",
+        "C": "ARR = 15,0% dan NNT = 7 lansia, karena penurunan peluang rawat inap sebanding dengan proporsi lansia yang tidak divaksinasi.",
+        "D": "ARR = 6,67% dan NNT = 15 lansia, diperoleh dari pengurangan langsung nilai risiko dasar oleh angka kelipatan Odds Ratio.",
+        "E": "ARR dan NNT tidak mungkin dihitung dari nilai Odds Ratio studi kasus-kontrol meskipun data risiko dasar populasi target sudah tersedia."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Meskipun studi kasus-kontrol tidak menghasilkan insidens atau risiko absolut secara langsung, nilai Odds Ratio (OR) dapat diterjemahkan menjadi ARR dan NNT untuk populasi lokal apabila risiko dasar (PEER) diketahui. Karena PEER pneumonia rawat inap tergolong tinggi (25% atau 0,25), OR (0,60) tidak boleh disamakan langsung dengan RR (yang akan memberi NNT keliru sebesar 10); sebaliknya, risiko pada kelompok terintervensi (EER) dihitung dengan rumus (PEER x OR) / [(1 - PEER) + (PEER x OR)] = (0,25 x 0,60) / (0,75 + 0,15) = 0,15/0,90 = 1/6 (16,67%). Dengan demikian, ARR = 1/4 - 1/6 = 1/12 (8,33%) dan NNT = 12 lansia yang perlu divaksin untuk mencegah 1 kasus pneumonia rawat inap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Dengan PEER = 0,25 dan OR = 0,60, risiko pada kelompok tervaksin (EER) adalah (0,25 x 0,60)/[(1 - 0,25) + (0,25 x 0,60)] = 0,15/0,90 = 16,67% (1/6). Maka ARR = 25% - 16,67% = 8,33% (1/12) dan NNT = 1/(1/12) = 12 lansia.",
+        "B": "SALAH. Angka ARR = 10% dan NNT = 10 berasal dari kesalahan menganggap OR = RR secara langsung (0,25 x 0,60 = 15%, lalu 25% - 15% = 10%), padahal PEER = 25% tergolong tinggi (>10%).",
+        "C": "SALAH. Nilai ARR = 15% keliru menganggap EER sebagai ARR itu sendiri, dan NNT = 7 tidak sesuai dengan perhitungan konversi risiko yang benar.",
+        "D": "SALAH. Pengalian 0,25 x 0,40 = 0,10 memberi NNT = 10, namun melangkahi rumus konversi OR ke risiko absolut untuk kondisi non-langka; sementara NNT = 15 keliru secara aritmetika.",
+        "E": "SALAH. Nilai NNT tetap dapat diestimasi secara valid dari data Odds Ratio studi kasus-kontrol asalkan tersedia data risiko dasar (PEER) populasi target untuk mengonversi OR menjadi risiko absolut."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 67 tahun dengan diagnosis cold agglutinin disease primer datang dengan Hb 6,0 g/dL dan direncanakan menjalani operasi emergensi akibat apendisitis akut. Pada uji laboratorium awal suhu ruang, hasil MCV dan MCHC tampak meningkat tidak wajar akibat autoaglutinasi eritrosit di tabung EDTA. Langkah teknis yang paling tepat dilakukan untuk memastikan akurasi pemeriksaan darah ulang dan keamanan transfusi praoperasi adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mendinginkan sampel darah sebelum diuji",
+        "B": "Mengganti darah dengan cairan albumin",
+        "C": "Memberikan prednison sebelum transfusi",
+        "D": "Memilih donor dengan golongan darah AB",
+        "E": "Menghangatkan sampel dan memakai warmer"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada pasien dengan aglutinin dingin bertiter tinggi, antibodi IgM memicu autoaglutinasi spontan pada suhu ruang laboratorium sehingga alat hematologi otomatis membaca gumpalan dua atau lebih eritrosit sebagai satu sel raksasa dengan Hb tinggi. Untuk memperoleh nilai MCV, hematokrit, dan MCHC yang valid, sampel darah harus segera dihangatkan dan dijaga pada suhu 37°C hingga dianalisis. Apabila pasien membutuhkan transfusi packed red cells secara mendesak, komponen darah wajib dialirkan melalui penghangat darah (in-line blood warmer) di samping menjaga suhu ruangan dan tubuh pasien tetap hangat. Langkah sederhana ini mencegah fiksasi komplemen tambahan dan krisis hemolisis intravaskular selama prosedur pembedahan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mendinginkan sampel justru akan memperberat aglutinasi IgM sehingga hasil hitung darah lengkap semakin tidak akurat.",
+        "B": "SALAH. Cairan albumin tidak dapat menggantikan kapasitas pengangkutan oksigen pada pasien dengan anemia simtomatik berat (Hb 6,0 g/dL) menjelang operasi.",
+        "C": "SALAH. Kortikosteroid memiliki efektivitas yang sangat rendah pada AIHA tipe dingin dan bukan tindakan persiapan utama sebelum transfusi darurat.",
+        "D": "SALAH. Pemilihan golongan darah AB tidak mencegah aglutinasi akibat autoantibodi IgM anti-I/i yang terdapat pada hampir semua eritrosit manusia dewasa.",
+        "E": "BENAR. Sampel darah harus dihangatkan pada suhu 37°C agar hasil CBC akurat, dan transfusi PRC wajib diberikan melalui penghangat darah (blood warmer)."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Public Health",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang ke puskesmas dengan keluhan batuk terus menerus sejak 2 bulan yang lalu. Dokter melakukan anamnesis dengan lengkap, pasien mengatakan bahwa tidak berkontak dengan penderita TB. Dokter melakukan pemeriksaan dahak dan didapatkan positif M.tuberculosis sensitif rifapmisin. Saat dilakukan tracing ternyata pasien satu rumah dengan penderita gagal pengobatan TB Apakah prinsip moral yang tidak terjadi pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fidelity",
+        "B": "Privacy",
+        "C": "Veracity",
+        "D": "Confidentiality",
+        "E": "Justice"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hubungan Dokter Pasien\n798\nPrinsip moralPrinsip moral\n• Autonomy, beneficeince, non maleficience, justice\n• Veracity, fidelity, privacy, confidentuiality\n• Saling percaya\nKewajiban pasienKewajiban pasien\n• Mematuhi semua instruksi dokter dan perawat dalam pengobatannya\n• Memberikan informasi yang jujur dan lengkap tentang penyakit yang diderita\n\nHubungan Dokter Pasien\n• Setia terhadap janji dan komitmen (menyediakan pelayanan dan\nkompeten dalam perawatan)Fidelity\n• Memberitahukan kebenaran/jujur Veracity\n• Hak seseorang untuk tidak memberitahukan hal yang ingin\ndisimpan sebagai suatu rahasia pribadiPrivacyPrivacy\n• Hanya memberitahu informasi yang “penting untuk diketahui”Confidentiallity\nPrinsip moral",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. sesuai dengan janji dan komitmen",
+        "B": "SALAH. menolak untuk tidak memberitahukan karena rahasia pribadi",
+        "C": "BENAR. Veracity merupakan jawaban yang paling tepat.",
+        "D": "SALAH. memberikan informasi yang penting saja",
+        "E": "SALAH. melayani pasien sama rata tidak memandang jabatan maupun harta 800"
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 19 tahun penyandang trombastenia Glanzmann datang ke IGD dengan epistaksis bilateral masif yang tetap merembes meski telah dilakukan pemasangan tampon hidung dan pemberian asam traneksamat intravena. Pasien memiliki riwayat menerima banyak transfusi trombosit sejak masa kanak-kanak dan pemeriksaan uji silang menunjukkan adanya aloantibodi anti-GPIIb/IIIa yang membuat pasien refrakter terhadap transfusi trombosit. Apakah terapi hemostatik alternatif paling tepat untuk menghentikan perdarahan akut pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infus kriopresipitat untuk menambah fibrinogen plasma",
+        "B": "Pemberian konsentrat faktor VIII dosis tinggi intravena",
+        "C": "Injeksi heparin berat molekul rendah sebagai stabilisator",
+        "D": "Pemberian faktor VIIa rekombinan secara intravena berkala",
+        "E": "Pemberian imunoglobulin intravena dosis tunggal secara cepat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien trombastenia Glanzmann yang sering menerima transfusi trombosit berisiko tinggi membentuk aloantibodi terhadap kompleks GPIIb/IIIa (atau HLA), sehingga menjadi refrakter terhadap transfusi trombosit berikutnya. Ketika terjadi perdarahan mukosa berat yang tidak memadai dengan tindakan lokal dan antifibrinolitik, pilihan terapi hemostatik yang paling efektif adalah faktor VIIa rekombinan (rFVIIa). Agen ini meningkatkan pembentukan trombin secara masif langsung di permukaan trombosit pasien yang masih dapat beradhesi ke subendotel, membentuk jaring fibrin padat yang mengompensasi kegagalan agregasi antartrombosit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kriopresipitat menyuplai fibrinogen, faktor VIII, faktor XIII, dan vWF yang kadarnya sudah normal pada trombastenia Glanzmann; pasien membutuhkan aktivasi pembentukan trombin dan fibrin atau trombosit fungsional.",
+        "B": "SALAH. Konsentrat faktor VIII hanya diindikasikan pada hemofilia A atau penyakit von Willebrand tertentu dan tidak mampu mengatasi kegagalan agregasi akibat defek GPIIb/IIIa.",
+        "C": "SALAH. Heparin berat molekul rendah merupakan antikoagulan yang menghambat faktor Xa dan trombin, sehingga akan memicu perdarahan masif yang mengancam nyawa jika diberikan pada pasien ini.",
+        "D": "BENAR. Faktor VIIa rekombinan (rFVIIa) bekerja secara langsung mengaktifkan faktor X di permukaan trombosit teraktivasi (bypassing pathway) untuk memicu ledakan trombin (thrombin burst) dan deposisi fibrin yang menstabilkan sumbat hemostatik pada pasien refrakter transfusi trombosit.",
+        "E": "SALAH. Imunoglobulin intravena (IVIG) efektif untuk memblokade destruksi trombosit pada ITP, namun tidak memperbaiki defek genetik GPIIb/IIIa maupun mengatasi aloantibodi refrakter dalam menghentikan perdarahan akut Glanzmann."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "© FDI2021 7. Seorang wanita berusia 30 tahun datang ke puskesmas dengan keluhan nyeri pada pergelangan tangan kanan setelah tidak sengaja tergores paku di pinggir pintu rumahnya seminggu yang lalu. Saat ini pergelangan tangan dan jari jempol telunjuk tampak merah bengkak, tertahan pada posisi fleksi, nyeri pada saat diekstensikan, dan terdapat nyeri pada saat dilakukan penekanan. Pemeriksaan tanda vital didapatkan TD 120/80 mmHg, nadi 80 x/menit, laju napas 20x/menit, Suhu 36.8 C. Terapi nonmedikamentosa yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pembedahan",
+        "B": "Kompres air hangat, tunda aktivitas berat",
+        "C": "Pemberian NSAID dan antibiotik oral",
+        "D": "Splinting pada posisi yang nyaman dan istirahat",
+        "E": "Injeksi kortikosteroid intraartikular NILA8482"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Splinting pada posisi yang nyaman dan istirahat). Ringkasan klinis: C. Splinting pada posisi yang nyaman dan istirahat Seorang wanita berusia 30 tahun datang ke puskesmas dengan keluhan nyeri pada pergelangan tangan kanan setelah tidak sengaja tergores paku di pinggir pintu rumahnya seminggu yang lalu. Saat ini pergelangan tangan dan jari jempol telunjuk tampak merah bengkak, tertahan pada posisi fleksi, nyeri pada saat diekstensikan, dan terdapat nyeri pada saat dilakukan penekanan. Pemeriksaan tanda vital didapatkan TD 120/80 mmHg, nadi 80 x/menit, laju napas 20x/menit, Suhu 36.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pembedahan kurang tepat karena Bila tidak membaik dalam 12 jam.",
+        "B": "SALAH. Kompres air hangat, tunda aktivitas berat kurang tepat karena kompres es untuk meredakan inflamasi.",
+        "C": "SALAH. Pemberian NSAID dan antibiotik oral kurang tepat karena terapi medikamentosa.",
+        "D": "BENAR. Splinting pada posisi yang nyaman dan istirahat merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Injeksi kortikosteroid intraartikular NILA8482 kurang tepat karena Injeksi kortikosteroid intraartikular → kurang tepat, terapi pada Carpal Tunnel Syndrome NILA8482."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 24 tahun yang bekerja di pabrik pelarut industri yang mengandung benzena baru terdiagnosis anemia aplastik derajat berat. Pasien memiliki seorang saudara kandung laki-laki dengan hasil uji kecocokan HLA yang identik penuh. Pilihan terapi definitif lini pertama yang memberikan peluang kesembuhan dan kesintasan terbaik bagi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transplantasi sel punca alogenik saudara",
+        "B": "Splenektomi total diikuti transfusi rutin",
+        "C": "Kortikosteroid dosis tinggi jangka panjang",
+        "D": "Infus eritropoietin dan filgrastim rutin",
+        "E": "Pemberian rituximab dan siklofosfamid"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada pasien anemia aplastik berat berusia muda (<40 tahun), transplantasi sel punca hematopoietik alogenik (HSCT) dari saudara kandung dengan kecocokan HLA identik merupakan pilihan terapi definitif lini pertama dengan angka kesintasan jangka panjang melebihi 80-90%. Sebelum transplantasi dilakukan, transfusi darah harus dibatasi seketat mungkin, menggunakan produk leukodepleted dan teriradiasi, serta menghindari donor darah dari anggota keluarga agar tidak memicu aloimunisasi terhadap antigen minor yang dapat menyebabkan penolakan cangkokan. Pajanan benzena merupakan salah satu etiologi toksik klasik yang merusak sel punca hematopoietik melalui mekanisme kerusakan DNA dan mediasi imun. Imunosupresi baru dipilih apabila pasien berusia lebih tua atau tidak memiliki donor yang cocok.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Transplantasi sel punca alogenik dari saudara kandung HLA-identik merupakan terapi kuratif lini pertama bagi pasien anemia aplastik berat berusia <40 tahun.",
+        "B": "SALAH. Splenektomi tidak memiliki peran dalam tatalaksana anemia aplastik yang masalah utamanya adalah kegagalan produksi sumsum tulang, bukan destruksi di limpa.",
+        "C": "SALAH. Kortikosteroid tunggal tidak efektif untuk memulihkan hematopoiesis pada anemia aplastik dan meningkatkan risiko infeksi oportunistik fatal.",
+        "D": "SALAH. Faktor pertumbuhan hematopoietik seperti eritropoietin dan filgrastim tidak memperbaiki kerusakan sel punca primer dan bukan terapi definitif.",
+        "E": "SALAH. Rituximab dan siklofosfamid bukan standar terapi lini pertama anemia aplastik berat apabila tersedia donor saudara kandung yang cocok."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang wanita berusia 70 tahun pengguna rutin warfarin untuk katup jantung mekanik datang ke IGD dengan hematemesis masif dan melena sejak 4 jam lalu. Tekanan darah 85/55 mmHg, nadi 118 kali/menit, Hb 7,1 g/dL, dan nilai INR tercatat 8,4. Selain resusitasi cairan, transfusi sel darah merah, dan penghambat pompa proton intravena, terapi pembalikan spesifik tercepat untuk menetralkan efek antikoagulan warfarin pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vitamin K1 oral dosis tinggi dan observasi INR ulang",
+        "B": "Konsentrat kompleks protrombin 4-faktor dan vitamin K1 IV",
+        "C": "Asam traneksamat intravena sebagai terapi tunggal",
+        "D": "Protamin sulfat intravena dosis 1 mg per 100 unit",
+        "E": "Desmopresin intravena dan infus kriopresipitat segera"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Perdarahan saluran cerna masif dengan instabilitas hemodinamik dan INR 8,4 pada pengguna warfarin merupakan kegawatdaruratan perdarahan mayor akibat antagonis vitamin K. Tata laksana spesifik harus menghasilkan normalisasi INR dalam hitungan menit untuk menghentikan perdarahan aktif. Pemberian konsentrat kompleks protrombin 4-faktor (4F-PCC) lebih unggul dibandingkan plasma beku segar karena menyediakan faktor II, VII, IX, dan X dalam konsentrasi tinggi, volume infus kecil tanpa risiko kelebihan cairan, serta tidak memerlukan pencocokan golongan darah. Pemberian 4F-PCC wajib disertai vitamin K1 intravena lambat (10 mg) agar efek pembalikan tidak hilang setelah waktu paruh Faktor VII eksogen berakhir.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vitamin K1 oral membutuhkan waktu berjam-jam untuk merangsang sintesis faktor baru di hati sehingga tidak memadai pada perdarahan masif mengancam jiwa.",
+        "B": "BENAR. Kombinasi 4F-PCC mengembalikan faktor II, VII, IX, dan X secara instan dalam volume kecil sementara vitamin K1 IV mempertahankan koreksi secara berkelanjutan.",
+        "C": "SALAH. Asam traneksamat hanya menghambat pemecahan fibrin secara sekunder tanpa menggantikan faktor koagulasi yang terdeplesi oleh warfarin.",
+        "D": "SALAH. Protamin sulfat merupakan antidotum spesifik untuk unfractionated heparin dan tidak memengaruhi koagulopati akibat antagonis vitamin K.",
+        "E": "SALAH. Desmopresin dan kriopresipitat (sumber fibrinogen dan FVIII) tidak mengandung faktor II, VII, IX, atau X yang ditekan oleh terapi warfarin."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 56 tahun datang dengan pansitopenia berat dan dikonfirmasi menderita anemia aplastik derajat berat melalui biopsi sumsum tulang. Setelah dilakukan penelusuran, pasien tidak memiliki saudara kandung dengan kecocokan HLA yang identik. Regimen terapi farmakologis lini pertama yang paling direkomendasikan untuk memulihkan fungsi sumsum tulang pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prednison tunggal dosis tinggi oral",
+        "B": "Azatioprin dan mikofenolat mofetil",
+        "C": "Anti-thymocyte globulin dan siklosporin",
+        "D": "Siklofosfamid dosis tinggi intravena",
+        "E": "Transfusi darah lengkap setiap minggu"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada pasien anemia aplastik berat yang berusia di atas 40 tahun atau tidak memiliki donor saudara kandung HLA-identik, terapi imunosupresif intensif merupakan tatalaksana lini pertama. Regimen standar terdiri atas horse anti-thymocyte globulin (ATG) yang dikombinasikan dengan siklosporin A untuk menekan aktivitas limfosit T sitotoksik yang merusak sel punca sumsum tulang, disertai kortikosteroid jangka pendek untuk mencegah serum sickness akibat ATG. Penambahan agonis reseptor trombopoietin seperti eltrombopag terbukti meningkatkan angka respons hematologis lengkap secara bermakna pada pendekatan tiga obat. Transplantasi dari donor tidak berkerabat (matched unrelated donor) umumnya dipertimbangkan bila pasien gagal merespons terapi imunosupresif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prednison tunggal tidak mampu menekan limfosit T sitotoksik autoreaktif secara memadai dan tidak memperbaiki angka kesintasan pada anemia aplastik.",
+        "B": "SALAH. Azatioprin dan mikofenolat mofetil bukan regimen imunosupresif lini pertama yang terbukti efektif pada anemia aplastik berat.",
+        "C": "BENAR. Kombinasi anti-thymocyte globulin (ATG) dan siklosporin A (sering ditambah eltrombopag) adalah terapi imunosupresif standar bila tidak ada donor HLA-identik atau usia >40 tahun.",
+        "D": "SALAH. Siklofosfamid dosis tinggi tidak direkomendasikan sebagai lini pertama karena toksisitas mielosupresi berkepanjangan dan risiko infeksi jamur fatal.",
+        "E": "SALAH. Transfusi darah lengkap hanyalah suportif sementara dan berisiko memicu kelebihan beban besi serta aloimunisasi tanpa mengatasi patogenesis imun."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 24 tahun datang ke poliklinik bedah onkologi dengan keluhan benjolan di leher kanan yang membesar perlahan sejak 4 bulan lalu namun tidak terasa nyeri. Pasien juga mengeluhkan demam hilang timbul setiap beberapa minggu, sering berkeringat basah kuyup pada malam hari, dan penurunan berat badan 7 kg dalam 2 bulan terakhir. Pada pemeriksaan fisik didapatkan TD 115/75 mmHg, N 86 x/menit, RR 18 x/menit, suhu 37,8°C, teraba limfadenopati servikal kanan berukuran 4x3 cm yang kenyal, tidak nyeri tekan, dan terfiksir. Hasil biopsi eksisi kelenjar getah bening menunjukkan sel datia berinti dua simetris menyerupai mata burung hantu (owl-eye appearance). Apakah sel patognomonik yang ditemukan pada hasil biopsi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sel Auer rod",
+        "B": "Sel smudge (basket cell)",
+        "C": "Sel Reed-Sternberg",
+        "D": "Sel Langerhans",
+        "E": "Sel Mott"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Limfadenopati servikal tidak nyeri pada dewasa muda yang disertai B-symptoms (demam siklik/Pel-Ebstein, keringat malam hebat, dan penurunan berat badan >10%) sangat mengarah pada limfoma Hodgkin. Diagnosis definitif ditegakkan melalui biopsi eksisi kelenjar getah bening yang memperlihatkan sel Reed-Sternberg klasik berinti dua simetris dengan gambaran mata burung hantu (owl-eye appearance).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Auer rod merupakan inklusi sitoplasma berbentuk batang yang ditemukan pada mieloblas leukemia mieloid akut (AML).",
+        "B": "SALAH. Smudge cell atau basket cell merupakan limfosit rapuh yang pecah saat pembuatan apusan darah tepi pada leukemia limfositik kronik (CLL).",
+        "C": "BENAR. Sel Reed-Sternberg berukuran besar dengan dua inti berhadapan dan nukleolus menonjol menyerupai mata burung hantu (owl-eye) merupakan temuan patognomonik limfoma Hodgkin.",
+        "D": "SALAH. Sel raksasa Langhans ditemukan pada granuloma tuberkulosis dengan susunan inti membentuk tapal kuda, sedangkan sel Langerhans merupakan sel dendritik kulit atau histiositosis.",
+        "E": "SALAH. Sel Mott adalah sel plasma dengan inklusi globul imunoglobulin (badan Russell) yang dapat terlihat pada multiple myeloma atau inflamasi kronis."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 22 tahun dibawa ke IGD RS dengan keluhan nyeri hebat pada wajah yang semakin memberat sejak 3 hari yang lalu. Nyeri dirasakan pada daerah pipi kanan yang kemudian menjalar hingga ke bagian rahang bawah. Nyeri berlangsung selama beberapa detik, tetapi sering. Pasien mengatakan rasanya seperti tertusuk-tusuk pisau. Nyeri muncul ketika pasien mengunyah makanan atau menggosok gigi. Pemeriksaan tanda vital didapatkan tekanan darah 105/75 mmHg, HR 95x/menit, RR 18x/menit, dan suhu 36 C. Tidak didapatkan adanya defisit neurologis. Apakah tata laksana farmakologi utama pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ibuprofen",
+        "B": "Pregabalin",
+        "C": "Gabapentin",
+        "D": "Karbamazepin",
+        "E": "Oxcarbazepine"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Karbamazepin). Ringkasan klinis: NEURALGIA TRIGEMINAL PERDOSSI. 2016. Panduan Praktik Klinis Neurologi 3A Medikamentosa → Antikonvulsan Nervus trigeminus (V) PERDOSSI. 2016. Panduan Praktik Klinis Neurologi FARMAKOLOGIS ;  Karbamazepin (200 – 1200 mg/hari) → lini pertama ;  Oxcarbazepin (600 – 1800 mg/hari) ;  Baclofen ;  Lamotrigin ;  Gabapentin NON FARMAKOLOGIS ;  Outpatients Needle Procedure ;  Radiofrekuensi rhizotomy ;  Glycerol injection ;  Balloon Compression ;  Peripheral Neurectomy PEMBEDAHAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ibuprofen kurang tepat karena Tata laksana untuk nyeri nosiseptif, sedangkantrigeminal neuralgia adalah nyeri neuropatik.",
+        "B": "SALAH. Pregabalin kurang tepat karena Kurang tepat.",
+        "C": "SALAH. Gabapentin kurang tepat karena Kurang tepat.",
+        "D": "BENAR. Karbamazepin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Oxcarbazepine kurang tepat karena Kurang tepat."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 45 tahun dengan AIHA tipe hangat idiopatik telah mendapatkan terapi prednison 1 mg/kgBB/hari secara teratur selama 4 minggu, namun kadar Hb menetap pada kisaran 7,0 g/dL dan pasien masih memerlukan transfusi darah. Pencitraan CT scan torakoabdominal tidak menemukan kelainan limfoproliferatif, dan pasien menyatakan menolak tindakan pembedahan apa pun. Pilihan terapi lini kedua yang paling tepat untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penambahan dosis prednison dua kali lipat",
+        "B": "Pemberian antibodi monoklonal rituximab",
+        "C": "Pemberian asam folat dan zat besi oral",
+        "D": "Penggantian steroid dengan metotreksat",
+        "E": "Terapi kelasi besi dengan deferasiroks"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sekitar 20-30% pasien AIHA tipe hangat gagal mencapai remisi yang adekuat setelah terapi kortikosteroid selama 3-4 minggu atau mengalami relaps saat dosis diturunkan. Pada kondisi refrakter steroid, opsi terapi lini kedua utama adalah pemberian antibodi monoklonal anti-CD20 (rituximab) atau tindakan splenektomi. Rituximab bekerja dengan mendeplesi sel limfosit B penghasil autoantibodi sehingga menghasilkan angka respons hingga 70-80% serta menghindari risiko sepsis pascasplenektomi maupun komplikasi pembedahan. Bila pasien gagal terhadap rituximab maupun splenektomi, agen imunosupresif lini ketiga seperti azatioprin, mikofenolat mofetil, atau siklofosfamid dapat dipertimbangkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meningkatkan dosis prednison melebihi 1-1,5 mg/kgBB/hari setelah gagal merespons 4 minggu tidak menambah efektivitas dan hanya memperberat toksisitas steroid.",
+        "B": "BENAR. Rituximab merupakan terapi lini kedua standar pada AIHA tipe hangat yang refrakter steroid, terutama bila pasien memiliki kontraindikasi atau menolak splenektomi.",
+        "C": "SALAH. Asam folat hanya bersifat suportif untuk menunjang eritropoiesis, sedangkan zat besi tidak diindikasikan pada anemia hemolitik tanpa defisiensi besi.",
+        "D": "SALAH. Metotreksat tidak memiliki efikasi yang kuat dan bukan regimen standar lini kedua untuk AIHA tipe hangat refrakter.",
+        "E": "SALAH. Deferasiroks digunakan untuk mengatasi kelebihan beban besi akibat transfusi kronis, bukan untuk menghentikan proses hemolisis autoimun."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun datang ke puskesmas dengan keluhan cepat lelah, pusing, dan sering mengantuk sejak 2 bulan terakhir. Pasien juga mengeluhkan sudut bibir sering pecah-pecah dan memiliki kebiasaan mengunyah es batu. Pada pemeriksaan fisik didapatkan TD 110/70 mmHg, N 94 x/menit, RR 18 x/menit, suhu 36,6°C, konjungtiva anemis (+/+), keilitis angularis (+), atrofi papil lidah (+), dan kuku berbentuk seperti sendok (koilonikia). Pemeriksaan laboratorium menunjukkan Hb 8,2 g/dL, MCV 68 fL, MCH 21 pg, leukosit 6.800/µL, trombosit 480.000/µL, serum besi menurun, ferritin 8 ng/mL, dan TIBC meningkat. Apakah tatalaksana lini pertama yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suplementasi asam folat 1 x 5 mg dan vitamin B12 1 x 1000 mcg oral",
+        "B": "Transfusi packed red cell (PRC) segera hingga target Hb mencapai 12 g/dL",
+        "C": "Injeksi besi dekstran intramuskular dosis tunggal setiap minggu",
+        "D": "Pemberian tablet besi sulfas ferosus oral 3 x 200 mg dilanjutkan 3-6 bulan setelah Hb normal",
+        "E": "Pemberian eritropoietin rekombinan subkutan dua kali seminggu"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami anemia defisiensi besi (ADB) yang ditandai gejala sindrom anemia, keilitis angularis, atrofi papil lidah, koilonikia, pica (pagofagia), serta profil besi berupa serum besi rendah, ferritin rendah, dan TIBC meningkat. Tatalaksana utama ADB yang stabil secara hemodinamik adalah suplementasi besi oral seperti sulfas ferosus. Terapi harus dilanjutkan selama 3-6 bulan setelah Hb mencapai nilai normal guna memulihkan cadangan besi tubuh.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam folat dan vitamin B12 merupakan terapi untuk anemia megaloblastik (makrositik), bukan anemia mikrositik hipokrom akibat defisiensi besi.",
+        "B": "SALAH. Transfusi PRC hanya diindikasikan pada anemia berat dengan gangguan hemodinamik, gagal jantung, atau Hb <7 g/dL, sedangkan pasien ini stabil secara hemodinamik.",
+        "C": "SALAH. Preparat besi parenteral hanya diberikan bila terdapat intoleransi berat terhadap besi oral, malabsorpsi usus, atau kebutuhan penggantian besi yang sangat cepat.",
+        "D": "BENAR. Terapi lini pertama anemia defisiensi besi tanpa kegawatan hemodinamik adalah suplementasi besi oral (misalnya sulfas ferosus 3 x 200 mg/hari) yang dilanjutkan 3-6 bulan setelah kadar Hb normal untuk mengisi ulang cadangan besi (ferritin).",
+        "E": "SALAH. Eritropoietin rekombinan diindikasikan pada anemia akibat penyakit ginjal kronis atau keganasan tertentu, tidak pada anemia defisiensi besi murni."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun, G1P0A0 hamil 36 minggu, datang kontrol dengan riwayat ITP yang selama trimester kedua stabil tanpa obat. Saat ini tidak ada keluhan perdarahan aktif, namun hasil pemeriksaan darah rutin menunjukkan trombosit turun menjadi 24.000/µL dengan Hb 11,2 g/dL dan tekanan darah 110/70 mmHg. Pasien direncanakan menjalani persalinan pervaginam pada usia cukup bulan. Pilihan terapi apakah yang paling aman dan tepat diberikan untuk mempersiapkan persalinan pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rituximab intravena mingguan hingga mencapai persalinan",
+        "B": "Prednison oral dosis rendah atau imunoglobulin intravena",
+        "C": "Danazol oral untuk menstabilkan membran trombosit ibu",
+        "D": "Eltrombopag oral dengan pemantauan ketat fungsi hati",
+        "E": "Mikofenolat mofetil oral dosis terbagi setiap hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pengelolaan ITP selama kehamilan bertujuan menjaga hitung trombosit maternal tetap aman untuk mencegah perdarahan selama persalinan sekaligus menghindari paparan obat teratogenik pada janin. Menjelang persalinan, target trombosit minimal umumnya ≥30.000–50.000/µL untuk persalinan pervaginam tanpa komplikasi dan ≥70.000–80.000/µL bila direncanakan anestesi neuraksial. Kortikosteroid oral (prednison) dan imunoglobulin intravena (IVIG) merupakan pilihan utama yang aman karena prednison dimetabolisme sebagian oleh enzim 11-beta-hidroksisteroid dehidrogenase plasenta dan IVIG memiliki profil keamanan maternal-fetal yang sangat baik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rituximab dapat melewati sawar plasenta pada trimester ketiga dan menyebabkan deplesi sel B pada neonatus sehingga berisiko menimbulkan imunosupresi sementara pada bayi baru lahir.",
+        "B": "BENAR. Prednison oral atau IVIG merupakan terapi lini pertama yang aman pada ITP dalam kehamilan untuk mencapai target trombosit aman persalinan (≥30.000–50.000/µL untuk persalinan pervaginam) tanpa efek teratogenik atau supresi sel B janin bermakna.",
+        "C": "SALAH. Danazol merupakan androgen sintetik yang dikontraindikasikan pada kehamilan karena memicu virilisasi janin perempuan dan gangguan perkembangan genital.",
+        "D": "SALAH. Eltrombopag dapat menembus plasenta dan belum memiliki data keamanan memadai pada ibu hamil, sehingga penggunaannya dihindari kecuali bila terapi standar gagal total.",
+        "E": "SALAH. Mikofenolat mofetil bersifat teratogenik kuat dan dikontraindikasikan mutlak selama kehamilan karena menyebabkan malformasi kongenital dan abortus spontan."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 74 tahun dengan penyakit ginjal kronik stadium 4 dan gagal jantung fraksi ejeksi terjaga menerima 2 unit PRC dalam waktu 2 jam karena Hb 6,7 g/dL. Menjelang akhir unit kedua, pasien tampak ortopnea berat dan gelisah. Pemeriksaan fisik menunjukkan tekanan darah 188/106 mmHg, nadi 114 kali/menit, SpO2 85%, JVP 5+4 cmH2O, suara jantung S3, serta ronki basah basal bilateral. Kadar NT-proBNP tercatat 4.900 pg/mL. Apakah tata laksana awal yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan transfusi lebih lambat sambil memberikan infus albumin rendah garam",
+        "B": "Memberikan bolus kristaloid dan norepinefrin guna menjaga perfusi jaringan perifer",
+        "C": "Memberikan metilprednisolon intravena dosis tinggi untuk menekan inflamasi alveolar",
+        "D": "Menghentikan transfusi, memposisikan setengah duduk, dan memberi furosemid intravena",
+        "E": "Memberikan difenhidramin dan ranitidin intravena untuk meredakan kongesti saluran napas"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami Transfusion-Associated Circulatory Overload (TACO) akibat pemberian PRC terlalu cepat pada kondisi penyakit ginjal kronik dan disfungsi diastolik. Berbeda dengan TRALI, TACO ditandai hipertensi, peningkatan JVP, gallop S3, ronki basah bilateral, serta peningkatan NT-proBNP yang nyata. Tata laksana segera meliputi penghentian transfusi, posisi setengah duduk, suplementasi oksigen, dan pemberian diuretik loop intravena seperti furosemid untuk menurunkan tekanan hidrostatik kapiler paru. Pencegahan pada kelompok risiko tinggi dilakukan dengan membatasi laju infus menjadi 1 mL/kgBB/jam dan membagi unit transfusi bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Albumin justru menambah tekanan onkotik dan volume intravaskular sehingga memperberat edema paru kardiogenik.",
+        "B": "SALAH. Vasopresor tidak diperlukan karena pasien mengalami hipertensi berat, bukan syok distributif.",
+        "C": "SALAH. Kortikosteroid tidak memperbaiki tekanan pengisian ventrikel kiri yang meningkat pada kelebihan volume sirkulasi.",
+        "D": "BENAR. Menghentikan transfusi, memposisikan pasien tegak, dan memberi furosemid intravena menurunkan preload dan tekanan kapiler paru secara cepat.",
+        "E": "SALAH. Antihistamin tidak bermanfaat pada edema paru hidrostatik tanpa manifestasi alergi atau pelepasan histamin."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 46 tahun dengan riwayat epilepsi yang rutin mengonsumsi fenitoin selama 8 tahun datang karena lemas dan pucat sejak 2 bulan terakhir. Pasien mengaku jarang mengonsumsi buah maupun sayuran segar dan tidak mengeluhkan kesemutan atau gangguan keseimbangan. Hasil laboratorium menunjukkan Hb 8,1 g/dL, MCV 112 fL, neutrofil hipersegmentasi, homosistein plasma meningkat, dan asam metilmalonat serum normal. Tatalaksana definitif yang paling tepat bagi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi packed red cells bertahap",
+        "B": "Injeksi sianokobalamin intramuskular",
+        "C": "Suplementasi asam folat oral harian",
+        "D": "Injeksi eritropoietin alfa subkutan",
+        "E": "Suplementasi besi sulfat oral harian"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Defisiensi asam folat sering terjadi pada pasien dengan asupan sayuran hijau yang buruk serta penggunaan obat antikonvulsan seperti fenitoin yang mengganggu absorpsi dan metabolisme folat. Berbeda dengan defisiensi vitamin B12, defisiensi asam folat tidak menimbulkan manifestasi degenerasi neurologis karena jalur metilmalonil-KoA mutase tetap utuh. Konfirmasi laboratorium ditandai oleh anemia makrositik megaloblastik dengan peningkatan homosistein plasma, sedangkan kadar asam metilmalonat serum normal. Terapi definitif berupa pemberian asam folat oral 1-5 mg per hari hingga cadangan tubuh pulih dan hematopoiesis kembali normal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi PRC hanya diindikasikan pada anemia simtomatik berat atau ketidakstabilan hemodinamik, bukan terapi kausal pada anemia defisiensi folat stabil.",
+        "B": "SALAH. Sianokobalamin merupakan terapi untuk defisiensi vitamin B12, sedangkan pada kasus ini kadar MMA normal menyingkirkan defisiensi kobalamin.",
+        "C": "BENAR. Suplementasi asam folat oral 1-5 mg/hari merupakan terapi definitif untuk mengoreksi eritropoiesis megaloblastik akibat asupan rendah dan induksi fenitoin.",
+        "D": "SALAH. Eritropoietin tidak diperlukan dan tidak efektif apabila substrat sintesis DNA berupa asam folat belum dikoreksi.",
+        "E": "SALAH. Suplementasi besi diindikasikan untuk anemia defisiensi besi (mikrositik hipokromik) kecuali jika terbukti terdapat defisiensi ganda."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang anak perempuan berusia 18 bulan dibawa ibunya karena tampak sangat pucat dan rewel dalam 2 bulan terakhir. Sejak usia 10 bulan pasien minum susu sapi murni lebih dari 1,2 liter per hari dan hampir selalu menolak makanan padat. Hasil laboratorium menunjukkan Hb 6,9 g/dL, MCV 59 fL, MCH 18 pg, RDW 20,4%, eritrosit 3,8 × 10⁶/µL, trombosit 560.000/µL, dan feritin 5 ng/mL. Regimen terapi farmakologis awal yang paling tepat diberikan pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hidroksiurea 15 mg/kgBB/hari dan suplementasi zink",
+        "B": "Transfusi PRC 15 mL/kgBB segera dilanjutkan kelasi",
+        "C": "Asam folat 5 mg/hari dan vitamin B12 intramuskular",
+        "D": "Besi sukrosa intravena dosis tunggal berbasis berat badan",
+        "E": "Besi elemental 3–6 mg/kgBB/hari dibagi dua dosis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Konsumsi susu sapi murni secara berlebihan pada batita menjadi penyebab klasik anemia defisiensi besi akibat rendahnya kadar besi bioavailabel, inhibisi absorpsi oleh kalsium dan kasein, serta risiko perdarahan samar usus akibat enteropati protein susu sapi. Profil laboratorium berupa mikrositosis ekstrem, RDW meningkat tajam, feritin sangat rendah, dan trombositosis reaktif menguatkan diagnosis ADB. Tatalaksana farmakologis lini pertama bagi anak yang stabil secara hemodinamik adalah pemberian besi elemental oral 3–6 mg/kgBB/hari (diteruskan 2–3 bulan setelah Hb normal untuk mengisi cadangan besi) disertai pembatasan asupan susu sapi di bawah 500 mL/hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hidroksiurea digunakan untuk menginduksi HbF pada penyakit sel sabit atau talasemia intermedia tertentu, bukan untuk mengatasi defisiensi besi nutrisional.",
+        "B": "SALAH. Transfusi PRC pada anak ADB tanpa gangguan hemodinamik atau gagal jantung berisiko memicu kelebihan cairan dan tidak dianjurkan pada Hb 6,9 g/dL yang stabil secara klinis.",
+        "C": "SALAH. Asam folat dan vitamin B12 diindikasikan pada anemia megaloblastik (makrositik), bukan anemia mikrositik hipokrom dengan feritin sangat rendah.",
+        "D": "SALAH. Besi intravena hanya dicadangkan bagi kasus intoleransi berat, malabsorpsi refrakter, atau kegagalan terapi besi oral yang telah terkonfirmasi.",
+        "E": "BENAR. Anak dengan anemia defisiensi besi stabil tanpa dekompensasi kardiovaskular diterapi lini pertama dengan preparat besi oral dosis terapeutik 3–6 mg/kgBB/hari besi elemental disertai modifikasi diet."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang wanita berusia 43 tahun pasca-gastrektomi total 4 tahun lalu akibat adenokarsinoma gaster datang dengan keluhan lemah, pusing, dan kuku jari tangan berbentuk cekung seperti sendok (koilonikia). Pemeriksaan laboratorium menunjukkan Hb 8,3 g/dL, MCV 69 fL, MCH 21 pg, RDW 18,9%, feritin 9 ng/mL, dan kadar vitamin B12 normal karena pasien rutin menerima injeksi B12 bulanan. Pasien telah mengonsumsi fero fumarat oral selama 2 bulan namun Hb tidak meningkat. Faktor fisiologis utama yang menjelaskan kegagalan terapi oral tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penurunan sekresi faktor intrinsik untuk transport feritin",
+        "B": "Peningkatan ekskresi besi bilier melalui sirkulasi enterohepatik",
+        "C": "Defisiensi eritropoietin sekunder akibat stres pascaoperasi",
+        "D": "Tidak adanya asam lambung pereduksi besi feri ke fero",
+        "E": "Sekuestrasi besi di makrofag akibat inflamasi kronik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien pasca-gastrektomi total berisiko tinggi mengalami defisiensi vitamin B12 akibat hilangnya faktor intrinsik sekaligus defisiensi besi akibat aklorhidria dan rekonstruksi pintasan duodenum. Asam lambung (HCl) berperan krusial untuk melarutkan kompleks besi makanan serta memfasilitasi reduksi ion feri (Fe³⁺) menjadi ion fero (Fe²⁺) agar dapat diangkut masuk ke enterosit duodenum proksimal melalui transporter DMT1. Ketika fungsi lambung dan duodenum terlewati, terapi besi oral sering kali tidak efektif sehingga suplementasi besi parenteral (intravena) menjadi pilihan utama.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Faktor intrinsik berperan dalam absorpsi vitamin B12 di ileum terminal, bukan untuk transpor maupun reduksi besi di saluran cerna atas.",
+        "B": "SALAH. Tidak terdapat jalur ekskresi aktif besi melalui cairan empedu; homeostasis besi tubuh hampir seluruhnya diatur melalui kontrol absorpsi di mukosa usus.",
+        "C": "SALAH. Eritropoietin diproduksi oleh sel peritubular ginjal sebagai respons terhadap hipoksia jaringan, tidak dipengaruhi secara langsung oleh tindakan reseksi gaster.",
+        "D": "BENAR. Hilangnya sekresi asam lambung (aklorhidria) pasca-gastrektomi dan pintasan duodenum menghambat reduksi Fe3+ menjadi Fe2+ yang dibutuhkan untuk absorpsi melalui transporter DMT1.",
+        "E": "SALAH. Profil feritin yang sangat rendah (9 ng/mL) dan RDW tinggi menandakan defisiensi besi absolut akibat malabsorpsi, bukan sekuestrasi besi inflamatorik."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Pria usia 37 tahun datang ke poliklinik RS dengan keluhan sering sakit kepala sejak 2 bulan lalu. Keluhan disertai mudah lelah, badan sering terasa gatal, serta tangan dan kaki terasa panas. Pasien memiliki riwayat hipertensi, tetapi tidak berobat teratur. Pemeriksaan fisik didapatkan TD 140/90mmHg, HR 90x/menit, RR 22x/menit, T 36.8oC, abdomen: hepatosplenomegali(+). Pemeriksaan penunjang didapatkan Hb 26 g/dl, MCV 94 fl, MCHC 35 g/dl, eritrosit 8 juta/ml, hematokrit 52%, leukosit 16.000/ʯl, trombosit 600.000/ʯl. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Resusitasi Cairan",
+        "B": "Flebotomi",
+        "C": "Transfusi PRC",
+        "D": "Transplantasi sumsum tulang",
+        "E": "Sulfas ferosus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Flebotomi). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com POLISITEMIA POLISITEMIA 2 DEFINISI Laki-laki ;  Hb > 16,5 g/dL ;  Hematokrit > 49% Wanita ;  Hb > 16,0 g/dL ;  Hematokrit > 48% KLASIFIKASI Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 0813 3723 4987 MANIFESTASI KLINIS ;  Gejala hiperviskositas darah: o Nyeri kepala o Telinga berdenging o Mudah lelah o Gangguan daya ingat o Gangguan penglihatan (amaurosis fugax) o Nyeri tulang ;  Pruritus ;  Rasa panas pada tangan/ kaki ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Resusitasi Cairan kurang tepat karena Untuk DHF, DSS.",
+        "B": "BENAR. Flebotomi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Transfusi PRC kurang tepat karena Untuk anemia dengan Hb<7.",
+        "D": "SALAH. Transplantasi sumsum tulang kurang tepat karena Tatalaksana anemia aplastik.",
+        "E": "SALAH. Sulfas ferosus kurang tepat karena Tatalaksana anemia defisiensi Fe 0813 3723 4987."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Seorang laki-laki berusia 27 tahun datang ke puskesmas dengan keluhan demam sejak lebih dari satu minggu yang lalu. Demam hilang timbul berulang dengan periode bebas demam selama 3 hari. Keluhan disertai dengan menggigil dan keringat dingin saat demam muncul. Pada pemeriksaan fisik didapatkan TD 120/70, HR 100, RR 20, Suhu 38,.9. Pada pemeriksaan laboratorium didapatkan leukosit 4000, trombosit 168.000, hb 11, apusan darah tepi didapatkan ukuran eritrosit normal, terdapat gambaran rectangular shape. Tatalaksana yang benar terkait dengan keluhan pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ACT + primaquine dosis tunggal",
+        "B": "ACT 3 hari + primaquine dosis tunggal",
+        "C": "ACT 3 hari",
+        "D": "ACT 3 hari + primaquine 14 hari",
+        "E": "DHP 3 hari"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien dengan demam berulang berinterval bebas demam 3 hari (demam kuartana) dan temuan apusan darah tepi berupa eritrosit berukuran normal dengan parasit berbentuk pita persegi panjang (band/rectangular shape) mengalami malaria akibat Plasmodium malariae. Karena P. malariae tidak membentuk stadium hipnozoit di hati seperti P. vivax atau P. ovale, pasien tidak memerlukan terapi primakuin 14 hari. Tatalaksana sesuai pedoman nasional adalah pemberian Artemisinin-based Combination Therapy (ACT), yakni dihidroartemisinin-piperakuin (DHP), selama 3 hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Selain tidak mencantumkan durasi terapi ACT selama 3 hari, penambahan primakuin dosis tunggal tidak diperlukan pada infeksi Plasmodium malariae.",
+        "B": "SALAH. ACT 3 hari ditambah primakuin dosis tunggal merupakan regimen untuk malaria Plasmodium falciparum guna membunuh stadium gametosit.",
+        "C": "BENAR. Gambaran demam kuartana (interval bebas demam 3 hari atau setiap 72 jam) disertai trofozoit berbentuk pita memanjang (rectangular/band form) dalam eritrosit berukuran normal khas untuk malaria Plasmodium malariae yang diterapi dengan ACT selama 3 hari tanpa primakuin.",
+        "D": "SALAH. ACT 3 hari ditambah primakuin selama 14 hari adalah terapi untuk Plasmodium vivax atau ovale guna mengeradikasi hipnozoit di hati, sedangkan Plasmodium malariae tidak memiliki fase hipnozoit.",
+        "E": "SALAH. Meskipun DHP adalah jenis ACT yang dipakai di Indonesia, opsi ACT 3 hari lebih tepat merepresentasikan klasifikasi regimen pedoman nasional yang sejajar dengan pilihan terapi ACT untuk spesies Plasmodium lainnya."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Hematologi dan Infeksi",
+      "pertanyaan": "Seorang laki-laki berusia 50 tahun datang ke IGD RS dengan keluhan sudah 8 hari yang tidak kunjung sembuh. Demam bersifat naik turun. Pasien juga mengeluh nyeri kepala dan pegal-pegal pada kedua betis. Sekitar 2 minggu yang lalu rumahnya baru saja kebanjiran. Pada pemeriksaan fisik mata tampak ikterik, dan nyeri gastrocnemius (+). Pada pemeriksaan lab tampak peningkatan bilirubin dan peningkatan fungsi ginjal. Pengobatan apakah yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Doksisiklin 2x100 mg selama 7 hari",
+        "B": "Penisilin G 1.5 juta unit setiap 6 jam selama 7 hari",
+        "C": "Doksisiklin 2x100 mg selama 14 hari",
+        "D": "Ampisilin 4x500-750 mg selama 7 hari",
+        "E": "Penisilin G 3 juta unit setiap 6 jam selama 7 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami leptospirosis berat (sindrom Weil), ditunjukkan oleh demam 8 hari, nyeri tekan otot gastrocnemius, riwayat kontak air banjir, ikterus, peningkatan bilirubin, dan gangguan fungsi ginjal. Infeksi spiroketa Leptospira interrogans masuk melalui kulit luka atau mukosa yang terpapar urine hewan terinfeksi (terutama tikus) lalu memicu vaskulitis sistemik yang merusak hati dan ginjal. Tatalaksana antibiotik lini pertama untuk leptospirosis berat adalah pemberian antibiotik parenteral, yaitu Penisilin G 1,5 juta unit intravena setiap 6 jam (atau seftriakson 1 gram/hari IV) selama 7 hari disertai terapi suportif fungsi ginjal dan hidrasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Doksisiklin oral 2x100 mg selama 7 hari merupakan terapi lini pertama untuk leptospirosis derajat ringan tanpa keterlibatan organ atau ikterus.",
+        "B": "BENAR. Riwayat paparan banjir diikuti demam, nyeri otot betis (gastrocnemius), ikterus, dan gangguan fungsi ginjal menandakan leptospirosis berat (sindrom Weil) yang diterapi dengan Penisilin G 1,5 juta unit IV tiap 6 jam selama 7 hari.",
+        "C": "SALAH. Doksisiklin oral selama 14 hari bukan pilihan terapi definitif untuk leptospirosis berat yang membutuhkan antibiotik parenteral segera.",
+        "D": "SALAH. Ampisilin oral 4x500–750 mg selama 7 hari digunakan sebagai alternatif untuk leptospirosis ringan, tidak memadai untuk sindrom Weil dengan ikterus dan gangguan ginjal.",
+        "E": "SALAH. Dosis Penisilin G 3 juta unit setiap 6 jam melebihi dosis standar terapi leptospirosis berat (1,5 juta unit IV setiap 6 jam selama 7 hari)."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 48 tahun datang ke poliklinik RS dengan keluhan sering sakit kepala sejak 2 bulan lalu. Keluhan diserta mudah lelah, serta tangan dan kaki terasa panas. Pasien memiliki riwayat maag dan hipertensi, tetapi tidak berobat teratur. Pemeriksaan fisik didapatkan TD 140/90mmHg, HR 90x/menit, RR 22x/menit, T 36.8oC, hepatosplenomegali(+). Pemeriksaan penunjang didapatkan Hb 26 g/dl, MCV 94 fl, MCHC 35 g/dl, eritrosit 8 juta/ml, hematokrit 52%, leukosit 16.000/ʯl, trombosit 600.000/ʯl. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Flebotomi",
+        "B": "Transfusi PRC",
+        "C": "Resusitasi Cairan",
+        "D": "Transplantasi sumsum tulang",
+        "E": "Sulfas ferosus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Flebotomi). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com POLISITEMIA POLISITEMIA 2 DEFINISI Laki-laki ;  Hb > 16,5 g/dL ;  Hematokrit > 49% Wanita ;  Hb > 16,0 g/dL ;  Hematokrit > 48% KLASIFIKASI Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 0813 3723 4987 MANIFESTASI KLINIS ;  Gejala hiperviskositas darah: o Nyeri kepala o Telinga berdenging o Mudah lelah o Gangguan daya ingat o Gangguan penglihatan (amaurosis fugax) o Nyeri tulang ;  Pruritus ;  Rasa panas pada tangan/ kaki ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Flebotomi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Transfusi PRC kurang tepat karena Untuk anemia dengan Hb<7.",
+        "C": "SALAH. Resusitasi Cairan kurang tepat karena Untuk DHF, DSS.",
+        "D": "SALAH. Transplantasi sumsum tulang kurang tepat karena Tatalaksana anemia aplastik.",
+        "E": "SALAH. Sulfas ferosus kurang tepat karena Tatalaksana anemia defisiensi Fe 0813 3723 4987."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Pasien wanita usia 25 tahun datang dengan keluhan mimisan. Selain itu pasien juga mengeluhkan adanya pusing, badan terasa lemas, gusi sering berdarah dan sering mengalami demam sejak beberapa bulan yang lalu. Pada pemeriksaan fisik pasien tampak pucat, tampak epitaksis, tensi 110/70 mmHg, RR 18x/menit, suhu 37,9oC, nadi 88x/menit. Dari hasil pemeriksaan laboratorium didapatkan Hb 7,3 g/dl, leukosit 3000/ ʯl , trombosit 27.000/ ʯl. Hasil pemeriksaan hapusan darah tepi menunjukkan sel darah normokromik normositer. Terapi definitif pada penyakit pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transplantasi sumsum tulang",
+        "B": "Suplementasi besi oral",
+        "C": "Transfusi PRC",
+        "D": "Terapi immunosupresif",
+        "E": "Transfusi trombosit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Transplantasi sumsum tulang). Ringkasan klinis: C. Transplantasi sumsum tulang Keyword: ;  Keluhan: mimisan, pusing, badan terasa lemas, gusi sering berdarah dan sering mengalami demam sejak beberapa bulan yang lalu. ;  PF: tampak pucat, tampak epitaksis, suhu 37,9oC. ;  Pemeriksaan penunjang: Hb 7,3 g/dl, leukosit 3000/ ʯl , trombosit 27.000/ ʯl. Hasil pemeriksaan hapusan darah tepi menunjukkan sel darah normokromik normositer. Terapi definitif pada penyakit pasien tersebut adalah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Transplantasi sumsum tulang merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Suplementasi besi oral kurang tepat karena untuk defisiensi zat besi.",
+        "C": "SALAH. Transfusi PRC kurang tepat karena hanya menambah eritrosit sementara.",
+        "D": "SALAH. Terapi immunosupresif kurang tepat karena terapi konservatif.",
+        "E": "SALAH. Transfusi trombosit kurang tepat karena hanya menambah trombosit sementara."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Hematologi",
+      "pertanyaan": "Laki-laki 55 tahun datang ke dokter dengan keluhan lemas dan pucat sejak 2 minggu ini. Pasien memiliki riwayat DM sudah 10 tahun namun tidak rutin minum obat. Dari pemeriksaan fisik tampak konjuctiva anemis, TTV dalam batas normal. Dari pemeriksaab lab didapatkan GDS 300, Hb 8, ureum 121, creatinine 6,4. Bagaimanakah profil besi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "SI turun TIBC naik feritin turun",
+        "B": "SI normal TIBC normal feritin normal",
+        "C": "SI turun TIBC turun feritin naik",
+        "D": "SI naik TIBC normal feritin naik",
+        "E": "SI turun TIBC turun feritin turun"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Anemia yang terjadi pada pasien dengan kondisi gagal ginjal\n• Disebabkan karena defisiensi eritropoeitin yang biasa diproduksi ginjal\nDefinisi\nManifestasi Klinis\n• Lemah, letih, lesu (5L)\n• Konjungtiva anemis\n• Manifestasi gagal ginjal\n• MDT: Normositik normokromik\n• Fungsi ginjal: Ur↑ Cr↑\n• USG: Ginjal mengecil\n• Kadar eritropoeitin menurun\nPemeriksaan Penunjang\n3A\n\nTatalaksana\n• Atasi penyakit ginjal\n• Suplementasi eritropoeitin\n• Transfusi darah\nPatofisiologi\n• Secara fisiologis, ginjal menghasilkan hormone eritropoietin (EPO)\nketika ginjal mendeteksi rendahnya O2 yang dialirkan ke ginjal EPO\nakan menstimulasi eritropoiesis pada sumsum tulang.\n• Ketika terjadi kerusakan ginjal, seperti pada penyakit CKD, maka\nsekresi hormon EPO akan terganggu.\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pola SI menurun, TIBC meningkat, dan feritin menurun merupakan profil besi khas pada anemia defisiensi besi, bukan anemia pada penyakit ginjal kronis.",
+        "B": "SALAH. Profil besi yang seluruhnya normal tidak mencerminkan gangguan metabolisme dan sekuestrasi besi yang terjadi pada gagal ginjal kronis.",
+        "C": "BENAR. Pada anemia akibat penyakit ginjal kronis dengan status inflamasi kronik, peningkatan hepsidin menghambat pelepasan besi dari simpanan retikuloendotelial sehingga menghasilkan profil besi berupa serum iron (SI) turun, TIBC turun, dan feritin naik.",
+        "D": "SALAH. Serum iron yang meningkat disertai feritin tinggi lebih mengarah pada kondisi kelebihan besi (iron overload) atau hemokromatosis, bukan anemia penyakit kronis.",
+        "E": "SALAH. Pada gagal ginjal kronis yang disertai inflamasi, feritin sebagai reaktan fase akut umumnya meningkat akibat retensi besi di makrofag, bukan menurun."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "© FDI2020 Seorang wanita usia 50 tahun datang ke poliklinik dengan nyeri pada ibu jari kaki sejak 2 hari yang lalu. Nyeri dirasakan terus menerus dan saat ini bengkak. Dari pemeriksaan fisik didapatkan TD 100/70 mmHg, nadi 120x/ menit, laju pernafasan 20x/ menit, suhu 37 C. Status lokalis ibu jari kaki teraba nyeri, kemerahan, dan bengkak. Riwayat pasien sering mengkonsumsi jeroan dan kacang-kacangan. Pemeriksaan penunjang Hb 12 g/dL, kadar asam urat 8 mg/dL. Apakah terapi farmakologis pada pasien yang memiliki fungsi menghambat enzim Xantin oxidase adalah...?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Allopurinol",
+        "B": "Kolkisin",
+        "C": "Probenesid",
+        "D": "Paracetamol",
+        "E": "Gabapentin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Allopurinol). Ringkasan klinis: A. Allopurinol Keyword: ;  nyeri pada ibu jari kaki sejak 2 hari yang lalu. Nyeri dirasakan terus menerus dan saat ini bengkak. ;  Status lokalis ibu jari kaki teraba nyeri, kemerahan, dan bengkak. ;  Riwayat pasien sering mengkonsumsi jeroan dan kacang- kacangan. ;  Pemeriksaan penunjang Hb 12 g/dL, kadar asam urat 8 mg/dL. Apakah terapi farmakologis pada pasien yang memiliki fungsi menghambat enzim Xantin oxidase adalah...? Gout Artritis Stadium Artritis Gout Akut ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Allopurinol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Kolkisin kurang tepat karena memodulasi jalur pro dan antiinflamatori multipel pada serangan akut gout..",
+        "C": "SALAH. Probenesid kurang tepat karena mengeluarkan asam urat keluar melalui urine.",
+        "D": "SALAH. Paracetamol kurang tepat karena menghambat sintesis prostaglandin.",
+        "E": "SALAH. Gabapentin kurang tepat karena meningkatkan produksi neurotransmitter Gamma- aminobutyric acid (GABA)."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Mayat perempuan berusia sekitar 20 tahunan dievakuasi dari pesisir pantai. Wanita tersebut merupakan seorang penyelam amatir, dan terakhir kali terlihat sedang mencoba snorkeling di tengah laut. Dari tampilan fisik, wanita tersebut mengenakan seragam lengkap penyelam, serta ditemukan tabung oksigen yang masih terisi. Jika dicurigai penyebab kematiannya adalah perbedaan tekanan di dasar laut, gambaran paru-paru yang mungkin ditemui pada pemeriksaan jenazah yang mengarah pada penyebab barotrauma adalah.…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Emboli udara di paru",
+        "B": "Diatomik positif",
+        "C": "Bercak Paltauf",
+        "D": "Ukuran paru mengecil",
+        "E": "Resapan darah pada diafragma"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Emboli udara di paru). Ringkasan klinis: → DEFINISI ;  Kerusakan jaringan dan sekuelenya akibat ketidakseimbangan antara tekanan udara rongga udara fisiologis dalam tubuh dengan tekanan di sekitarnya ;  Tekanan tinggi → kelarutan gas dalam tubuh (terutama nitrogen) akan meningkat ;  Jika terjadi penurunan tekanan secara tiba-tiba → maka kelarutan gas juga akan turun → terjadi pembebasan gas-gas tersebut dalam bentuk gelembung-gelembung mikro dalam pembuluh darah (emboli udara) dan jaringan BAROTRAUMA Sumber : Budiyanto, A, dkk, Ilmu Kedokteran Forensik ,.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Emboli udara di paru merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Diatomik positif kurang tepat karena Temuan spesifik pada lassu tenggelam.",
+        "C": "SALAH. Bercak Paltauf kurang tepat karena Temuan spesifik pada asfiksia (yang ditanyakan di soal adlaah temuan spesifik untuk barotrauma).",
+        "D": "SALAH. Ukuran paru mengecil kurang tepat karena Bukan gambaran umum pada barotrauma.",
+        "E": "SALAH. Resapan darah pada diafragma kurang tepat karena Lebih mengarah pada kekerasan luar pada area diafragmma."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki berusia 32 tahun datang ke IGD dengan keluhan demam sejak 10 hari yang lalu. Demam naik-turun, disertai menggigil dan berkeringat banyak. Pasien bekerja sebagai tentara dan baru pulang dinas dari NTT. Pemeriksaan fisik didapatkan TD 120/80 mmHg, HR 94 x/menit, RR 21 x/menit, T 38.8˚C, konjungtiva anemis (+/+), sklera ikterik (+/+). Pemeriksaan lab didapatkan Hb 9.6 g/dL, apusan darah tipis dapatkan gambaran parasit berbentuk bulan sabit. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kina selama 7 hari + Primakuin selama 14 hari",
+        "B": "DHP selama 3 hari + Primakuin dosis tunggal",
+        "C": "DHP selama 3 hari + Primakuin selama 14 hari",
+        "D": "DHP selama 3 hari",
+        "E": "Kina selama 7 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (DHP selama 3 hari + Primakuin dosis tunggal). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com MALARIA MALARIA ;  Malaria tropika : falciparum ;  Malaria tertiana : vivax, ovale ;  Malaria kuartana : malariae ;  Vektor : nyamuk Anopheles ;  Faktor Risiko : o Riwayat menderita malaria sebelumnya o Tinggal di daerah endemis malaria o Riwayat berkunjung 1-4 minggu ke daerah endemis malaria o Riwayat transfusi darah ;  Gejala Klinis (Trias malaria) : menggigil, demam, berkeringat 4 Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kina selama 7 hari + Primakuin selama 14 hari kurang tepat karena Malaria ovale & vivax 2nd line.",
+        "B": "BENAR. DHP selama 3 hari + Primakuin dosis tunggal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. DHP selama 3 hari + Primakuin selama 14 hari kurang tepat karena Malaria ovale & vivax 1st line.",
+        "D": "SALAH. DHP selama 3 hari kurang tepat karena Malaria malariae 2nd line.",
+        "E": "SALAH. Kina selama 7 hari kurang tepat karena Malaria malariae 1st line."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Sebuah studi ingin menilai fakor-faktor risiko melahirkan anak down syndrome pada ibu hamil. Sebanyak 100 data rekam medis ibu hamil usia > 35 tahun akan diolah dan dicari faktor-faktor risko ibu yang mungkin berkaitan dengan kemunculan down syndrome. Jika diperoleh hasil OR dari usia ibu, riwayat multiparitas dan konsumsi obat anti epilepsy saat hamil berturut-turut adalah 3,3, 0,9, dan 1,4 maka faktor ibu yang bisa meningkatkan risiko melahirkan anak dengan down syndrome adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Usia ibu saja",
+        "B": "Usia ibu dan multiparitas",
+        "C": "Usia ibu dan konsumsi obot anti epilepsi",
+        "D": "Konsumsi obat anti epilepsi saja",
+        "E": "Multiparitas saja"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Usia ibu dan konsumsi obot anti epilepsi). Ringkasan klinis: DESAIN PENELITIAN: ANALITIK OBSERVASIONAL Sudigdo Sastroasmoro & Sofyan Ismael. 2014, Dasar-dasar Metodologi Penelitian Klinis, Edisi ke-5, Jakarta: Sagung Seto PEMBEDA CROSS SECTIONAL CASE CONTROL COHORT RETROSPEKTIF PROSPEKTIF IDENTIFIKASI Penelitian yang singkat, pada saat itu juga, diobservasi satu kali pada pengumpulan data Penelitian singkat, dimulai dari identifikasi kasus vs kontrol, kemudian ditelusuri faktor risiko ke belakang (retrospektif) Pencarian data lampau melalui rekam medis Pencarian data di masa.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Usia ibu saja kurang tepat karena Konsumsi obat anti epilepsi juga termasuk faktorrisiko.",
+        "B": "SALAH. Usia ibu dan multiparitas kurang tepat karena Multiparitas termasuk faktor protektif (OR < 1).",
+        "C": "BENAR. Usia ibu dan konsumsi obot anti epilepsi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Konsumsi obat anti epilepsi saja kurang tepat karena Usia ibu juga termasuk faktor risiko.",
+        "E": "SALAH. Multiparitas saja kurang tepat karena Multiparitas termasuk faktor protektif (OR < 1)."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang pria berusia 45 tahun datang ke IGD dengan keluhan muntah darah segar yang terjadi satu jam yang lalu. Pada pemeriksaan fisik: kesadaran kompos mentis. Tanda vital menunjukkan tekanan darah 85/60 mmHg, denyut nadi 120 kali/menit, laju napas 26 kali/menit, suhu 37,0°C, konjungtiva pucat, sklera ikterik (-), dan asites. Pemeriksaan penunjang menunjukkan Hb 8 g/dl, hematokrit 28%, leukosit 6000/mm³, trombosit 140.000/mm³, HBsAg positif. Apakah tatalaksana farmakologi yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam traneksamat",
+        "B": "Transjugular Intrahepatic Portosystemic Shunt (TIPS)",
+        "C": "Propranolol",
+        "D": "PPI",
+        "E": "Somatostatin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Somatostatin). Ringkasan klinis: C. Somatostatin 2 SKDI Diagnosis→pecahvarisesesofagusecsirosishepatis Seorang pria berusia 45 tahun datang ke IGD dengan keluhan muntah darah segar yang terjadi satu jam yang lalu. Pada pemeriksaan fisik: kesadaran kompos mentis. Tanda vital menunjukkan tekanan darah 85/60 mmHg, denyut nadi 120 kali/menit, laju napas 26 kali/menit, suhu 37,0°C, konjungtiva pucat, sklera ikterik (+), dan asites. Pemeriksaan penunjang menunjukkan Hb 8 g/dl, hematokrit 28%, leukosit 6000/mm³, trombosit 140.000/mm³, HBsAg positif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam traneksamat kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "SALAH. Transjugular Intrahepatic Portosystemic Shunt (TIPS) kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. Propranolol kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. PPI kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "BENAR. Somatostatin merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 18 tahun datang ke poli penyakit dalam dengan keluhan lemas, pucat, mata tampak kekuningan. Dari hasil pemeriksaan fisik tampak sklera ikterik, konjungtiva anemis serta splenomegali. Dari hasil pemeriksaan penunjang didapatkan Hb 8,5, MCV 90, MCH 34, bilirubin indirek meningkat, retikulositosis, peningkatan LDH, peningkatan serum haptoglobulin. Hapusan darah tepi tampak sferosit, skistosit, helmet cell, dan retikulosit. Direct coomb’s test postif. Bagaimanakah terapi pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian transfusi PRC",
+        "B": "Pemberian besi intravena",
+        "C": "Pemberian obat antimalaria",
+        "D": "Pemberian kortikosteroid",
+        "E": "Transplantasi sumsum tulang"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pemberian kortikosteroid). Ringkasan klinis: Anemia Normositik Normokromik ↑Retikulosit (>1,5%) ↓/ N Retikulosit Anemia Hemolitik Anemia e.c Perdarahan Anemia on Anemia Aplastik Imun Non imun AIHA, Inkompabilitas ABO-Rh G6PD, Malaria WBC, Trombosit Jaundice Coombs Test AIHA ;  Penghancuran eritrosit oleh autoantibodi ;  Primer : tanpa adanya underlying disease ;  Sekunder: ada underlying disease, seperti limfoma, Evans syndrome, SLE, antiphospholipid syndrome, IBD. ;  AIHA diinduksi obat: ;  golongan penisilin, kinin, kuinidin, sulfonamid, dll ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian transfusi PRC kurang tepat pada kasus ini (Hb <).",
+        "B": "SALAH. Pemberian besi intravena kurang tepat pada kasus ini (anemia defisiensi besi).",
+        "C": "SALAH. Pemberian obat antimalaria kurang tepat pada kasus ini (tidak tepat).",
+        "D": "BENAR. Pemberian kortikosteroid merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Transplantasi sumsum tulang kurang tepat pada kasus ini (anemia aplastik)."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 54 tahun dibawa ke poliklinik dengan keluhan nyeri hebat pada wajah sejak 5 hari yang lalu. Nyeri dirasakan pada daerah kepala yang kemudian menjalar hingga ke bagian rahang bawah. Nyeri berlangsung selama beberapa detik, tetapi sering. Nyeri muncul ketika pasien mengunyah makanan atau menggosok gigi. Pemeriksaan tanda vital didapatkan tekanan darah 105/75 mmHg, HR 95x/menit, RR 18x/menit, dan suhu 36 C. Tidak didapatkan adanya defisit neurologis. Apakah tata laksana farmakologi utama pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ibuprofen 2x400 mg",
+        "B": "Prednison 60 mg/hari",
+        "C": "Gabapentin 50-75 mg/hari",
+        "D": "Karbamazepin 200-1200 mg/hari",
+        "E": "Pregabaline 300 mg/hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Karbamazepin 200-1200 mg/hari). Ringkasan klinis: NEURALGIA TRIGEMINAL PERDOSSI. 2016. Panduan Praktik Klinis Neurologi 3A Medikamentosa → Antikonvulsan Nervus trigeminus (V) PERDOSSI. 2016. Panduan Praktik Klinis Neurologi FARMAKOLOGIS ;  Karbamazepin (200 – 1200 mg/hari) → lini pertama ;  Oxcarbazepin (600 – 1800 mg/hari) ;  Baclofen ;  Lamotrigin ;  Gabapentin NON FARMAKOLOGIS ;  Outpatients Needle Procedure ;  Radiofrekuensi rhizotomy ;  Glycerol injection ;  Balloon Compression ;  Peripheral Neurectomy PEMBEDAHAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ibuprofen 2x400 mg kurang tepat karena Tata laksana untuk nyeri nosiseptif, sedangkantrigeminal neuralgia adalah nyeri neuropatik.",
+        "B": "SALAH. Prednison 60 mg/hari kurang tepat karena Kurang tepat.",
+        "C": "SALAH. Gabapentin 50-75 mg/hari kurang tepat karena Kurang tepat.",
+        "D": "BENAR. Karbamazepin 200-1200 mg/hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pregabaline 300 mg/hari kurang tepat karena Kurang tepat."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 12 tahun dibawa ke RS dengan keluhan demam sejak 2 minggu yang lalu, terutama saat malam hari. Pasien juga mengeluhkan nyeri perut dan diare. Pemeriksaan tanda vital T 38 C, HR 78x/menit, RR 22x/menit, pemeriksaan fisik didapatkan Rose spot (+). Pemeriksaan penunjang didapatkan Hb 11 g/dL, leukosit 10.000/mm3, trombosit 120.000/mm3, peningkatan LED. Dokter meresepkan antibiotik kloramfenikol untuk dihabiskan dalam 10-14 hari. Apakah efek samping yang perlu diperhatikan dari pengobatan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Grey baby syndrome",
+        "B": "Anemia",
+        "C": "Supresi sumsum tulang",
+        "D": "Menghambat pertumbuhan tulang",
+        "E": "Diskolorisasi gigi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Supresi sumsum tulang). Ringkasan klinis: Termasuk penyakit wabah Etiologi: Salmonella typhi (96%), Salmonella paratyphi Penularan: fecal oral Masa inkubasi: 10-14 hari Patogenesis Makanan terkontaminasi → masuk ke lambung → sebagian dihancurkan, sebagian lagi lolos ke usus → peyerpatch ileum distal → ductus thoracicus → ke organ RES Sumber: Suharso. 2006. Cerebral Palsy Diagnosa dan Tatalaksana. DEMAM TIFOID 4 TATALAKSANA ;  Cairan & kalori ;  Antipiretik ;  Diet: makanan bersih, rendah serat dan mudah dicerna ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Grey baby syndrome kurang tepat karena Efek samping kloramfenikol, tetapi pada neonates dan bayi <2 tahun.",
+        "B": "SALAH. Anemia kurang tepat karena Efek samping zidovudine.",
+        "C": "BENAR. Supresi sumsum tulang merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Menghambat pertumbuhan tulang kurang tepat karena Efek samping tetrasiklin.",
+        "E": "SALAH. Diskolorisasi gigi kurang tepat karena Efek samping tetrasiklin."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 18 tahun G1P0A0 UK 20 minggu datang ke RS dengan keluhan mudah lemas dan lemah sejak 1 bulan yang lalu. Tidak ada keluhan perdarahan jalan lahir dan saluran cerna. Pemeriksaan fisik TD 120/70 mmHg, HR 73 x/menit, RR 20 x/menit, T 36,6˚C, konjunctiva anemis. Pemeriksaan Hb 9,4 g/dL, MCV 67 fL, MCH 24 pg/sel, dan MCHC 30 g/dL. Apakah tatalaksana yang sesuai pada pasien ini? Nilai normal : MCV 80 – 100 fL, MCH 27 – 31 pg/sel, MCHC 31 – 36 g/dL",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi darah",
+        "B": "Fe Sulfat 1 x 300 mg",
+        "C": "Asam folat 1 x 2 mg dan vitamin B12 1 x 250-1000 ug",
+        "D": "Fe Sulfat 3 x 300 mg dan Asam folat 1 x 250 mcg",
+        "E": "Fe Fumarat 3 x 300 mg"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Fe Sulfat 3 x 300 mg dan Asam folat 1 x 250 mcg). Ringkasan klinis: K L A S I F I K A S I ANEMIA DALAM KEHAMILAN 4 Trimester I dan III: Hb <11 g/dl Trimester II: Hb <10.5 g/dl DEFINISI: ;  Intake besi, B12, dan asam folat yang rendah (kurang konsumsi makanan tinggi besi) ;  Gangguan gastrointestinal ;  Penggunaan antasida ;  Penyakit kronik ;  Riwayat keluarga Kehamilan → peningkatan volume darah → Hemodilusi → tidak seimbang dengan produksi eritropoietin → ANEMIA Kebutuhan Besi pada Anemia dalam Kehamilan Sumber : Pelayanan Kesehatan Ibu di Fasiitas Kesehatan Dasar Rujukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi darah kurang tepat karena Jika anemia berat atau Hb < 7 g/dL, atau Hb >7 g/dl dengan gejala klinis: pusing, pandangan berkunang- kunang, atau takikardia.",
+        "B": "SALAH. Fe Sulfat 1 x 300 mg kurang tepat karena Dibutuhkan 180 mg besi elemental per hari sehingga butuh 3 x 300 mg Fe sulfat karena 300 mg Fe sulfat setara 60 mg besi elemental.",
+        "C": "SALAH. Asam folat 1 x 2 mg dan vitamin B12 1 x 250-1000 ug kurang tepat karena Tatalaksana defisiensi asam folat, anemia makrositik hiperkromik.",
+        "D": "BENAR. Fe Sulfat 3 x 300 mg dan Asam folat 1 x 250 mcg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Fe Fumarat 3 x 300 mg kurang tepat karena Dibutuhkan 180 mg besi elemental per hari sehinggabutuh 2 x 300 mg Fe fumarat karena 300 mg Fe fumaratsetara 90 mg besi elemental."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Pria usia 35 tahun datang ke IGD RS dengan keluhan demam sejak 7 hari lalu. Demam disertai menggigil dan berkeringat banyak. Pasien baru pulang dinas dari Papua pada 2 minggu sebelumnya. Pemeriksaan fisik didapatkan TD 120/80 mmHg, HR 110x/menit, RR 20x/menit, T 38.5˚C, konjungtiva anemis (+/+), dan sklera ikterik (+/+). Pemeriksaan lab didapatkan Hb 8.3 g/dL, apusan darah tipis dapatkan gambaran parasit berbentuk pisang. Apakah tatalaksana lini pertama yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kina selama 7 hari + Primakuin selama 14 hari",
+        "B": "DHP selama 3 hari + Primakuin selama 14 hari",
+        "C": "DHP selama 3 hari",
+        "D": "DHP selama 3 hari + Primakuin dosis tunggal",
+        "E": "Kina selama 7 hari"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (DHP selama 3 hari). Ringkasan klinis: Y our Lifelong Learning Partner futuredoctorindonesia.com MALARIA K L A S I F I K A S I MALARIA ;  Malaria tropika : falciparum ;  Malaria tertiana : vivax, ovale ;  Malaria kuartana : malariae ;  Vektor : nyamuk Anopheles ;  Faktor Risiko : o Riwayat menderita malaria sebelumnya o Tinggal di daerah endemis malaria o Riwayat berkunjung 1-4 minggu ke daerah endemis malaria o Riwayat transfusi darah ;  Gejala Klinis (T rias malaria) : menggigil, demam, berkeringat 4 Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kina selama 7 hari + Primakuin selama 14 hari kurang tepat karena Penurunan ALP Kadarnya meningkat.",
+        "B": "SALAH. DHP selama 3 hari + Primakuin selama 14 hari kurang tepat karena Penurunan Bilirubin direk Kadarnya meningkat.",
+        "C": "BENAR. DHP selama 3 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. DHP selama 3 hari + Primakuin dosis tunggal kurang tepat karena Peningkatan HCG Tidak berkaitan.",
+        "E": "SALAH. Kina selama 7 hari kurang tepat karena Penurunan GGT Kadarnya meningkat."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "IKM dan Sistem Kesehatan Nasional",
+      "pertanyaan": "Seorang dokter ingin melakukan penelitian terhadap suatu penyakit didapatkan 40 responden. Sebanyak 22 pasien dirujuk untuk dilakukan pembedahan sebagai terapi utama. 18 pasien dilakukan terapi farmakologis sebagai terapi utama. Ternyata hasil terapi kedua kelompok tersebut menunjukkan bahwa pembedahan sedikit lebih baik daripada farmakologis. Selain itu, yang mendapatkan terapi pembedahan usia pasiennya lebih muda daripada yang mendapat terapi farmakologis. Pada kasus ini akan terjadi bias pada perlakuan sampel. Bias yang terjadi ialah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observer bias",
+        "B": "Measurement bias",
+        "C": "Selection bias",
+        "D": "Ascertainment bias SURVEIMEDIKO.ID PRUDUK MAUDAPETRp:100.000UANGCUMACUMA?YukIsiSurveiBerhadiahuntuk MedikoIndonesia! SetiapPeriodeAkanDipilih3JawabanT erbaik •gopayISPay DANAovo Full Premium Bundling B… Dashboard Dashboard Tryout Daftar Program Baru Pengaturan & Bantuan Pengaturan Bantuan Putri_C2_Mediko PB 0.67 Tidak Terjawab 148",
+        "E": "Loss to Follow Up bias"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada studi observasional atau komparatif yang tidak dirandomisasi, penentuan jenis terapi sering kali dipengaruhi oleh kondisi klinis atau usia pasien (misalnya pasien berusia lebih muda lebih banyak diarahkan untuk menjalani pembedahan). Ketidakseimbangan sistematis dalam penentuan/alokasi perlakuan ini menyebabkan ascertainment bias pada sampel sehingga hasil tampak menguntungkan kelompok bedah. Untuk meminimalkan bias ini pada desain penelitian, diperlukan randomisasi, matching, atau analisis stratifikasi/multivariat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observer bias terjadi akibat subjektivitas atau kesalahan peneliti saat mengamati dan mencatat luaran subjek penelitian.",
+        "B": "SALAH. Measurement bias timbul akibat ketidakakuratan alat ukur atau kesalahan metode pengukuran variabel penelitian.",
+        "C": "SALAH. Selection bias merujuk secara umum pada ketidaktepatan pengambilan sampel dari populasi target sehingga tidak representatif, bukan secara spesifik pada penentuan/alokasi perlakuan yang tidak seimbang.",
+        "D": "BENAR. Ascertainment bias terjadi ketika cara penentuan atau pengalokasian subjek ke dalam kelompok perlakuan (misalnya pasien lebih muda cenderung dirujuk ke kelompok pembedahan) memengaruhi perbandingan hasil antar kelompok secara sistematis.",
+        "E": "SALAH. Loss to follow up bias terjadi akibat hilangnya atau keluarnya sebagian subjek selama masa pemantauan penelitian berlangsung."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Seorang laki -laki berusia 48 tahun datang ke IGD RS dengan keluhan luka memar di bagian wajahnya setelah berkelahi dengan preman di pasar. Pasien dilakukan perawatan luka dan disarankan untuk rawat jalan. Dokter telah mencatat hasil pemeriksaan fisik dan tatalaksananya di rekam medis. Keesokan harinya, pasien datang kembali dan meminta dokter membuatkan surat keterangan terkait lukanya. Bagaimanakah sikap dokter yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menolak karena harus dilakukan pada hari kejadian",
+        "B": "Menyarankan pasien ke polisi untuk membuat surat permintaan visum",
+        "C": "Membuat surat berdasarkan keadaan luka hari ini",
+        "D": "Membuat surat berdasar rekam medis dan keadaan hari ini",
+        "E": "Membuat surat berdasar rekam medis saja"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus dugaan tindak pidana (perkelahian/penganiayaan) di mana pasien meminta surat keterangan untuk kepentingan hukum, dokter wajib mematuhi prosedur penerbitan Visum et Repertum (VeR) sesuai KUHAP Pasal 133. Visum et Repertum hanya boleh dibuat atas permintaan tertulis resmi (Surat Permintaan Visum/SPV) dari penyidik kepolisian, bukan atas permintaan pribadi pasien. Oleh karena itu, dokter harus menyarankan pasien melapor ke polisi untuk meminta SPV terlebih dahulu, dan apabila SPV diterima belakangan, VeR dapat disusun berdasarkan data objektif yang telah tercatat lengkap di rekam medis saat pemeriksaan awal di IGD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pembuatan Visum et Repertum tidak harus pada hari kejadian karena dapat disusun berdasarkan catatan rekam medis pemeriksaan awal apabila surat permintaan visum dari penyidik menyusul.",
+        "B": "BENAR. Visum et Repertum (VeR) merupakan alat bukti sah yang hanya dapat dibuat berdasarkan permintaan tertulis resmi dari penyidik, sehingga dokter harus menyarankan pasien melapor ke polisi untuk membuat surat permintaan visum.",
+        "C": "SALAH. Membuat surat berdasarkan kondisi luka hari berikutnya tanpa permintaan resmi penyidik tidak menghasilkan VeR yang sah dan tidak menggambarkan kondisi luka saat kejadian awal.",
+        "D": "SALAH. Dokter tidak berwenang menerbitkan Visum et Repertum secara langsung atas permintaan pribadi pasien tanpa adanya surat permintaan visum resmi dari kepolisian.",
+        "E": "SALAH. Pembuatan surat berdasarkan rekam medis langsung untuk pasien tanpa SPV hanya menjadi surat keterangan medis biasa yang bukan merupakan Visum et Repertum resmi untuk proses penyidikan."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "IKM dan Sistem Kesehatan Nasional",
+      "pertanyaan": "Seorang laki-laki berusia 65 tahun, dibawa ke RS dengan keluhan mengalami kelemahan pada tungkai dan lengan kanan sejak 2 jam yang lalu. Setelah ditangani di IGD, keluarga pasien diberitahu bahwa pasien harus dirujuk karena di RS tersebut hanya ada dokter spesialis penyakit dalam, spesialis kebidanan, spesialis anak, dan spesialis bedah. Berdasarkan PERMENKES 56/2014, RS tersebut termasuk...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "RS tipe A",
+        "B": "RS tipe B",
+        "C": "RS tipe C",
+        "D": "RS khusus",
+        "E": "RS tipe D"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Menurut Permenkes Nomor 56 Tahun 2014 tentang Klasifikasi dan Perizinan Rumah Sakit, RS Umum Kelas D merupakan rumah sakit dengan fasilitas pelayanan medik terbatas yang sekurang-kurangnya memiliki 2 dari 4 pelayanan spesialis dasar (penyakit dalam, anak, bedah, obstetri-ginekologi). Sementara itu, RS Kelas C wajib memiliki 4 spesialis dasar ditambah 4 spesialis penunjang medik, serta layanan spesialis lain sesuai kebutuhan. Karena rumah sakit pada kasus hanya memiliki 4 dokter spesialis dasar tanpa spesialis penunjang dan spesialis saraf untuk menangani kasus stroke akut, RS tersebut tergolong RS tipe D dan pasien perlu dirujuk ke fasilitas yang lebih lengkap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rumah sakit umum tipe A memiliki fasilitas dan sumber daya pelayanan medik spesialis dasar, penunjang medik, spesialis lain, serta subspesialis yang lengkap sebagai rujukan tertinggi.",
+        "B": "SALAH. Rumah sakit umum tipe B wajib memiliki minimal 4 spesialis dasar, 4 spesialis penunjang medik, 8 spesialis lain, serta 2 subspesialis dasar.",
+        "C": "SALAH. Rumah sakit umum tipe C harus memiliki 4 spesialis dasar sekaligus 4 pelayanan medik spesialis penunjang medik (anestesiologi, radiologi, patologi klinik, dan patologi anatomi/rehab medik).",
+        "D": "SALAH. Rumah sakit khusus adalah rumah sakit yang memberikan pelayanan utama pada satu bidang atau satu jenis penyakit tertentu, seperti RS jiwa atau RS mata.",
+        "E": "BENAR. Berdasarkan Permenkes No. 56 Tahun 2014, rumah sakit yang hanya memiliki layanan spesialis dasar tanpa kelengkapan spesialis penunjang medik dan spesialis lain (seperti spesialis saraf pada kasus stroke) diklasifikasikan sebagai RS tipe D."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang perempuan usia 26 tahun datang ke poliklinik RS dengan keluhan mudah lelah, mata berkunang-kunang, dan sering pusing sejak 3 bulan lalu. Pasien memiliki kebiasaan jarang makan sayur dan daging merah. Pemeriksaan fisik didapatkan tanda vital stabil, konjunctiva anemis (+/+). Pemeriksaan laboratorium didapatkan Hb 8.5 g/dl, MCV 65 fl, TIBC meningkat, ferritin dan serum iron menurun. Dilakukan pemeriksaan sediaan apus darah tepi. Apakah hasil dari pemeriksaan sediaan apus darah tepi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ring sideroblast",
+        "B": "Pencil cell",
+        "C": "Target cell",
+        "D": "Teardrop cell",
+        "E": "Howel-jelly body"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Teardrop cell). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA DEFISIENSI ZAT BESI K L A S I F I K A S I ANEMIA DEFISIENSI ZAT BESI Etiologi : ;  Kehilangan zat besi dari perdarahan kronik, menstruasi, transfusi ;  Kurangnya asupan dan masalah absorpsi besi (Celiac disease, kolitis, Crohn’s disease, post-gastrektomi) ;  Kebutuhan besi meningkat (anak dalam masa pertumbuhan, kehamilan) Gejala Klinis : ;  Gejala anemia : lemah, lesu, mudah lelah, mata berkunang-kunang, telinga berdenging, sesak napas. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ring sideroblast kurang tepat karena 250 – 500 cc Perkiraan perdarahan kelas I, lebih tepatnya < 750 cc.",
+        "B": "SALAH. Pencil cell kurang tepat karena < 750 cc Perkiraan perdarahan kelas I.",
+        "C": "SALAH. Target cell kurang tepat karena 750 – 1.500 cc Perkiraan perdarahan kelas II.",
+        "D": "BENAR. Teardrop cell merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Howel-jelly body kurang tepat karena > 2.000 cc Perkiraan perdarahan kelas IV Pada kasus, pasien mengalami fraktur terbuka disertai tanda-tanda syok. Berdasarkan keadaan umum dan pemeriksaan objektif, pasien termasuk dalam perdarahan kelas III dengan perkiraan kehilangan darah sebanyak 1.500 – 2.000 cc."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang pria berusia 56 tahun dengan penyakit ginjal kronik stadium 4 (eGFR 21 mL/menit/1,73 m²) dan gagal jantung kronik telah menerima terapi eritropoietin alfa selama 2 bulan, namun kadar Hb justru turun dari 9,6 g/dL menjadi 8,4 g/dL. Hasil lab terbaru menunjukkan MCV 77 fL, MCH 25 pg, retikulosit absolut rendah, feritin serum 165 ng/mL, dan saturasi transferin (TSAT) 11%. Interpretasi status besi serta tatalaksana koreksi anemia yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Defisiensi besi fungsional yang memerlukan besi intravena",
+        "B": "Anemia aplastik murni akibat antibodi anti-eritropoietin",
+        "C": "Defisiensi besi absolut dengan feritin di bawah tiga puluh",
+        "D": "Kelebihan besi sekunder sehingga hentikan suplemen besi",
+        "E": "Respons adekuat sehingga naikkan dosis eritropoietin ganda"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien penyakit ginjal kronik dan gagal jantung kerap mengalami peningkatan hepsidin kronik yang menghambat pelepasan besi dari makrofag meskipun cadangan total tubuh (feritin) tampak normal atau sedikit meningkat. Saat eritropoiesis dipacu oleh agen perangsang eritropoietin (ESA), kebutuhan besi sumsum tulang melonjak melebihi kapasitas mobilisasi besi ke transferin sehingga terjadi defisiensi besi fungsional (TSAT <20% dengan feritin <500 ng/mL). Berdasarkan panduan KDIGO, koreksi dengan suplementasi besi intravena wajib diberikan sebelum mempertimbangkan eskalasi dosis ESA.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada PGK dengan terapi ESA, feritin <500 ng/mL disertai TSAT <20% menandakan defisiensi besi fungsional (iron-restricted erythropoiesis) yang memerlukan suplementasi besi intravena.",
+        "B": "SALAH. Pure red cell aplasia akibat antibodi anti-EPO biasanya menunjukkan hitung retikulosit hampir nol (<10.000/µL) disertai normositosis dan cadangan besi penuh, bukan TSAT 11%.",
+        "C": "SALAH. Pada defisiensi besi absolut tanpa inflamasi maupun PGK, feritin umumnya <30 ng/mL; sedangkan pada PGK dengan inflamasi, feritin 165 ng/mL dan TSAT 11% mencerminkan defisiensi besi fungsional.",
+        "D": "SALAH. Feritin 165 ng/mL pada penyakit ginjal kronik bukan merupakan kelebihan besi; menghentikan besi justru memperburuk eritropoiesis yang terhambat akibat TSAT sangat rendah.",
+        "E": "SALAH. Menggandakan dosis ESA tanpa mengoreksi suplai besi yang rendah tidak akan memperbaiki sintesis hemoglobin dan justru meningkatkan risiko tromboemboli serta kejadian kardiovaskular."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang wanita usia 32 tahun datang ke RS dengan keluhan perut membesar dan kedua kaki bengkak sejak 1 minggu yang lalu. Keluhan disertai nyeri sendi seluruh badan dan rambut rontok. Pemeriksaan fisik TD 120/80 mmHg, HR 80x/menit, RR 20x/menit, T 36,5˚C, shifting dullness (+), pitting edem dorsum pedis bilateral (+). Pemeriksaan lab Hb 10 g/dL, leukosit 2.000/mm3, trombosit 90.000/mm3, ANA (+), urinalisis: sedimen eritrosit (+), protein 3+. Apakah terapi yang tepat untuk kasus ini? (AIPKI 2024)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Furosemide",
+        "B": "Metilprednisolon",
+        "C": "Spironolakton",
+        "D": "Propranolol",
+        "E": "Penicillin G"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Metilprednisolon). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SLE NAFA0568 SLE SLE → Penyakit autoimun dengan etiologi yang belum jelas dimana sistem imun menyerang jaringan tubuh sendiri dan menyebabkan kerusakan organ sistemik. Faktor risiko: ;  Perempuan usia 20-50 tahun ;  Ras Afrika-Amerika ;  Merokok ;  Paparan sinar UV ;  Obat 3A Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 NAFA0568 DIAGNOSIS Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Furosemide kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Metilprednisolon merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Spironolakton kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Propranolol kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Penicillin G kurang tepat karena Tidak tepat NAFA0568."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Tn. L usia 28 tahun, datang ke fasilitas kesehatan tingkat pertama untuk pemeriksaan dan konsultasi. Pasien didiagnosis common cold dan telah mendapat pengobatan. Selain itu, pasien bertanya kepada dokter mengenai kepesertaan BPJS. Ia merupakan peserta BPJS Mandiri kelas 1 dan mengeluhkan adanya perbedaan iuran dengan peserta lain, bahkan ada yang tidak rutin membayar tetapi tetap aktif dan dapat berobat. Prinsip BPJS apakah yang dapat dijelaskan oleh dokter terkait hal tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Portabilitas",
+        "B": "Kepesertaan bersifat wajib",
+        "C": "Keterbukaan",
+        "D": "Kehati-hatian",
+        "E": "Kegotong-royongan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mempertanyakan mengapa terdapat perbedaan besaran iuran antar peserta BPJS namun peserta tetap memperoleh pelayanan kesehatan yang setara melalui mekanisme saling menanggung biaya. Hal tersebut mencerminkan prinsip kegotong-royongan dalam Sistem Jaminan Sosial Nasional (SJSN), yakni bentuk solidaritas sosial di mana peserta berpenghasilan lebih tinggi membantu yang kurang mampu dan peserta yang sehat membantu pembiayaan peserta yang sakit. Edukasi mengenai prinsip ini penting untuk meningkatkan pemahaman dan kepatuhan peserta terhadap keberlanjutan program JKN.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Portabilitas adalah prinsip jaminan pelayanan kesehatan yang berlaku berkelanjutan di seluruh wilayah Indonesia meskipun peserta berpindah tempat tinggal atau lokasi kerja.",
+        "B": "SALAH. Kepesertaan bersifat wajib berarti seluruh penduduk Indonesia diharuskan menjadi peserta JKN secara bertahap tanpa terkecuali, bukan menjelaskan mekanisme subsidi silang antar peserta.",
+        "C": "SALAH. Keterbukaan berkaitan dengan kemudahan akses peserta untuk memperoleh informasi yang lengkap, benar, dan jelas mengenai penyelenggaraan program jaminan sosial.",
+        "D": "SALAH. Kehati-hatian merujuk pada pengelolaan dana jaminan sosial secara cermat, teliti, aman, dan tertib agar keberlanjutan dana terjamin.",
+        "E": "BENAR. Kegotong-royongan merupakan prinsip SJSN/BPJS di mana peserta yang mampu membantu peserta yang kurang mampu dan peserta yang sehat membantu yang sakit melalui mekanisme subsidi silang iuran."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Forensik & Medikolegal",
+      "pertanyaan": "Seorang pasien laki-laki berusia 92 tahun didiagnosis menderita kanker paru stadium terminal. Dokter yang merawat pasien akhirnya memutuskan untuk tidak melakukan kemoterapi karena mempertimbangkan efek samping yang sudah sulit ditoleransi oleh kondisi tubuh pasien. Dokter dan keluarga pasien pun sepakat untuk melakukan home care yang bersifat paliatif. Keputusan dokter melakukan terapi paliatif merupakan perwujudan salah satu aspek etika klinis, yaitu…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Quality of Life",
+        "B": "Non maleficence",
+        "C": "Beneficence",
+        "D": "Patient preferences",
+        "E": "Contextual Feature"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Quality of Life). Ringkasan klinis: ETIKA KLINIS DEFINISI Sumber : Etika Kedokteran dan Hukum Kesehatan, 2002, Hanafiah, Jusuf dan Amri Amir, Edisi 4, Penerbit Buku Kedokteran EGC, Jakarta Edisi 4, Penerbit Buku Kedokteran EGC, Jakarta KUALITAS HIDUP 1. Bagaimana prospeknya dengan atau tanpa pengobatan untuk kembali ke kehidupan normall 2. Apa kekurangan fisik, mental dan sosial yang mungkin dialami pasien kalau pengobatan berhasil? 3. Adakah bias terhadap penilaian yang diberikan penyelenggara pelayanan kesehatan terhadap kualitas hidup pasien 4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Quality of Life merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Non maleficence kurang tepat karena Termasuk kaidah dasar bioetika, bukan aspek etika klinis.",
+        "C": "SALAH. Beneficence kurang tepat karena Termasuk kaidah dasar bioetika, bukan aspek etika klinis.",
+        "D": "SALAH. Patient preferences kurang tepat karena Mempertimbangkan nilai dan keinginan pasien dalam pengambilan keputusan medis.",
+        "E": "SALAH. Contextual Feature kurang tepat karena Memasukkan unsur non medik dalam mengambil keputusan (kondisi keluarga, agama, budaya, dll)."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Public Health",
+      "pertanyaan": "Modifikasi: UKMPPD Batch November 2024 Sebuah desa mengalami peningkatan jumlah remaja yang merokok, terutama di kalangan siswa sekolah menengah. Meski telah dilakukan penyuluhan langsung kepada siswa, hasilnya kurang efektif. Petugas kesehatan kemudian bekerja sama dengan kepala sekolah, guru, dan tokoh masyarakat setempat untuk menjadi penggerak perubahan perilaku. Mereka diminta untuk menyampaikan edukasi tentang bahaya merokok secara konsisten dan menjadi teladan yang baik bagi para siswa. Apakah jenis sasaran dari kepala sekolah, guru, dan tokoh masyarakat tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sasaran primer",
+        "B": "Sasaran kuartener",
+        "C": "Sasaran tersier",
+        "D": "Sasaran tertarget",
+        "E": "Sasaran sekunder"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Promosi Kesehatan\n737\nSasaran Strategi Hasil\nPrimer\nSasaran yang diharapkan berperilaku\nsesuai manfaat yang diharapkan\n(warga, masyarakat)\nPemberdayaan\n(empowerment)\nGerakan masyarakat\nmandiri\nSekunder\nIndividu yang dianggap berpengaruh\ndan disegani sasaran primer\n(tokoh masyarakat, kader PKK)\nBina suasana\n(social support) Kemitraan dan opini\nTersier Pembuat kebijakan dan donatur(kepala daerah, pemerintah) Advokasi Kebijakan berwawasan kesehatan\nSasaran\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. sasaran utama yang memiliki masalah",
+        "B": "SALAH. tidak tepat 738",
+        "C": "SALAH. sasaran yang membuat kebijakan/yang mempunyai dana",
+        "D": "SALAH. tidak tepat",
+        "E": "BENAR. Sasaran sekunder merupakan jawaban yang paling tepat."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Hematologi-Onkologi",
+      "pertanyaan": "Seorang perempuan berusia 24 tahun penyandang penyakit von Willebrand tipe 1 (kadar dasar vWF:RCo 32%, faktor VIII 44%) dijadwalkan menjalani ekstraksi gigi molar bungsu impaksi. Catatan medis menunjukkan pada uji tantangan sebelumnya pasien mengalami peningkatan kadar vWF dan faktor VIII hingga mencapai >100% dalam 1 jam pascapemberian obat. Apakah terapi profilaksis perioperatif paling tepat yang dianjurkan sebelum prosedur dental dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian desmopressin intravena atau intranasal menjelang tindakan",
+        "B": "Transfusi kriopresipitat rutin sebagai profilaksis lini pertama",
+        "C": "Injeksi vitamin K1 intramuskular sebelum pencabutan gigi dimulai",
+        "D": "Transfusi konsentrat trombosit satu unit sebelum anestesi lokal",
+        "E": "Pemberian kompleks protrombin konsentrat dosis profilaksis tunggal"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada penyakit von Willebrand tipe 1 derajat ringan-sedang yang responsif terhadap uji coba desmopressin (kenaikan kadar vWF:RCo dan FVIII minimal 2–3 kali lipat mencapai >50%), desmopressin (1-deamino-8-D-arginine vasopressin/DDAVP) merupakan tatalaksana lini pertama yang sangat efektif. Obat ini memicu eksositosis cadangan vWF endogen dan faktor VIII dari badan Weibel-Palade sel endotel pembuluh darah. Pemberiannya 30–60 menit sebelum ekstraksi gigi sering dikombinasikan dengan asam traneksamat oral untuk mencegah lisis bekuan di mukosa rongga mulut yang kaya aktivator plasminogen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Desmopressin (DDAVP) bekerja menstimulasi reseptor V2 endotel untuk melepaskan cadangan vWF dan faktor VIII endogen dari badan Weibel-Palade, menjadikannya pilihan utama dan efisien bagi pasien vWD tipe 1 yang terbukti responsif sebelum tindakan dental.",
+        "B": "SALAH. Kriopresipitat memang mengandung vWF, tetapi sediaan komponen darah ini memiliki risiko penularan infeksi dan tidak terstandardisasi dibanding DDAVP atau konsentrat vWF murni pada pasien vWD tipe 1 yang responsif.",
+        "C": "SALAH. Vitamin K1 berperan pada aktivasi faktor pembekuan II, VII, IX, dan X di hati sehingga hanya diindikasikan pada defisiensi vitamin K atau pembalikan efek warfarin, bukan pada vWD.",
+        "D": "SALAH. Transfusi trombosit tidak diperlukan dan tidak efektif pada vWD tipe 1 karena cacat utamanya berada pada defisiensi protein vWF plasma, sementara trombosit pasien berjumlah dan berfungsi normal.",
+        "E": "SALAH. Kompleks protrombin konsentrat hanya mengandung faktor II, VII, IX, dan X serta tidak memuat faktor von Willebrand maupun faktor VIII sehingga tidak memperbaiki hemostasis primer pasien."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Hematologi dan Infeksi",
+      "pertanyaan": "Sepasang suami istri membawa anaknya yang berusia 4 tahun ke dokter untuk berkonsultasi. Mereka menyampaikan bahwa akan mengikuti penugasan suaminya ke daerah terpencil di NTT selama 2 bulan. Mereka khawatir jika anaknya nanti terkena malaria. Apakah profilaksis paling tepat yang dapat disarankan untuk diberikan pada anak pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Doksisiklin 100 mg/hari dari 2 hari sebelum paparan sampai 4 minggu setelah keluar",
+        "B": "Doksisiklin 2 x 100 mg/hari dari 2 minggu sebelum paparan sampai 4 minggu setelah keluar",
+        "C": "Klorokuin 500 mg/minggu dari 2 minggu sebelum paparan sampai 4 minggu setelah kembali",
+        "D": "Meflokuin 250 mg/minggu dari 2 minggu sebelum paparan sampai 4 minggu setelah keluar",
+        "E": "Atovaquone 250 mg/hari dari 2 hari sebelum sampai 7 hari setelah keluar"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak berusia 4 tahun yang akan bepergian ke NTT (daerah endemis malaria dengan resistensi klorokuin) memerlukan kemoprofilaksis yang aman untuk usia anak dan efektif terhadap strain resisten, yakni meflokuin (dengan penyesuaian dosis berat badan anak; pada soal opsi B merujuk pada regimen meflokuin mingguan sejak 2 minggu sebelum paparan hingga 4 minggu setelah keluar). Doksisiklin dikontraindikasikan pada anak <8 tahun, sedangkan klorokuin sudah tidak efektif akibat resistensi luas *Plasmodium falciparum* di Indonesia bagian timur. Edukasi tambahan mencakup pencegahan gigitan nyamuk menggunakan kelambu berinsektisida, repelen yang aman bagi anak, serta pakaian tertutup saat malam hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Doksisiklin dikontraindikasikan untuk anak berusia di bawah 8 tahun karena dapat mengganggu pertumbuhan tulang serta menyebabkan pewarnaan permanen pada gigi.",
+        "B": "SALAH. Selain kontraindikasi pada anak usia 4 tahun, dosis doksisiklin profilaksis pun bukan 2 x 100 mg/hari maupun dimulai 2 minggu sebelumnya.",
+        "C": "SALAH. Klorokuin tidak direkomendasikan sebagai profilaksis karena sebagian besar wilayah endemis malaria di Indonesia, termasuk NTT, telah mengalami resistensi klorokuin.",
+        "D": "BENAR. Meflokuin aman digunakan sebagai kemoprofilaksis malaria pada anak maupun ibu hamil yang bepergian ke daerah endemis malaria resisten klorokuin seperti NTT, diminum sejak 1-2 minggu sebelum berangkat hingga 4 minggu setelah meninggalkan daerah endemis.",
+        "E": "SALAH. Profilaksis malaria yang tepat menggunakan kombinasi atovaquone-proguanil, bukan atovaquone tunggal, dan dosis 250 mg tidak sesuai untuk anak usia 4 tahun."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang laki-laki usia 65 tahun dibawa ke IGD RS dalam kondisi cenderung tertidur dan sulit dibangunkan sejak 3 hari yang lalu. Pasien sempat mual muntah 2 hari sebelumnya. Pasien mempunyai riwayat hipertensi dan tidak berobat. Pemeriksaan fisik GCS 12, TD 100/60 mmHg, HR 100x/menit, RR 22x/menit, T 36,5˚C. Pemeriksaan lab Hb 9 g/dL, leukosit 9.000/µL, platelet 200.000/µL, ureum 250 mg/dL, kreatinin 5 mg/dL, Na 138 mEq/L, K 5,8 mEq/L, Cl 98 mEq/L. Apakah tatalaksana yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rehidrasi, vasopressor",
+        "B": "Rehidrasi, HD cito",
+        "C": "Rehidrasi, insulin",
+        "D": "Furosemide IV, HD cito",
+        "E": "Furosemide IV, rehidrasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Rehidrasi, HD cito). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com GAGAL GINJAL KRONIK NAFA0568 K L A S I F I K A S I GAGAL GINJAL KRONIK Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A Kerusakan ginjal > 3 bulan, berupa kelainan struktural/ fungsional, dengan atau tanpa penurunan GFR, dengan manifestasi : ;  Kelainan patologis ;  Terdapat tanda kelainan ginjal, termasuk kelainan dalam komposisi darah/ urin, atau kelainan dalam tes pencitraan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rehidrasi, vasopressor kurang tepat karena Tidak tepat.",
+        "B": "BENAR. Rehidrasi, HD cito merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Rehidrasi, insulin kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Furosemide IV, HD cito kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Furosemide IV, rehidrasi kurang tepat karena Tidak tepat NAFA0568."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Wanita usia 24 tahun datang ke poliklinik RS dengan keluhan mudah lelah, mata berkunang- kunang, dan sering pusing sejak 3 bulan lalu. Pasien memiliki kebiasaan jarang makan sayur dan daging merah. Pemeriksaan fisik didapatkan tanda vital stabil, konjunctiva anemis (+/+). Pemeriksaan laboratorium didapatkan Hb 8.5 g/dl, MCV 65 fl, TIBC meningkat, ferritin dan serum iron menurun. Dilakukan pemeriksaan sediaan apus darah tepi. Apakah hasil dari pemeriksaan sediaan apus darah tepi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ring sideroblast",
+        "B": "Howel-jelly body",
+        "C": "Target cell",
+        "D": "Teardrop cell",
+        "E": "Pencil cell"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Pencil cell). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ANEMIA DEFISIENSI ZAT BESI ANEMIA DEFISIENSI ZAT BESI Etiologi : ;  Kehilangan zat besi dari perdarahan kronik, menstruasi, transfusi ;  Kurangnya asupan dan masalah absorpsi besi (Celiac disease, kolitis, Crohn’s disease, post-gastrektomi) ;  Kebutuhan besi meningkat (anak dalam masa pertumbuhan, kehamilan) Gejala Klinis : ;  Gejala anemia : lemah, lesu, mudah lelah, mata berkunang-kunang, telinga berdenging, sesak napas. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ring sideroblast kurang tepat karena Anemia sideroblastik.",
+        "B": "SALAH. Howel-jelly body kurang tepat karena Talasemia 0813 3723 4987.",
+        "C": "SALAH. Target cell kurang tepat karena Talasemia.",
+        "D": "SALAH. Teardrop cell kurang tepat karena Talasemia.",
+        "E": "BENAR. Pencil cell merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 60
+    }
+  ]
+}

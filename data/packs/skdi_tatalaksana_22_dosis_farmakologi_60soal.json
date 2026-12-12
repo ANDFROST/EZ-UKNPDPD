@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-22-dosis-farmakologi",
+    "judul": "SKDI Tatalaksana Paket 22: Farmakologi, Dosis Obat & Penyesuaian Organ (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Farmakologi, Dosis Obat & Penyesuaian Organ) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun, pekerja kebersihan saluran air, datang ke IGD RS dengan keluhan demam tinggi mendadak sejak 5 hari lalu disertai nyeri otot hebat pada kedua betis hingga sulit berjalan dan mata menguning sejak 2 hari terakhir. Pemeriksaan fisik menunjukkan tekanan darah 100/65 mmHg, denyut nadi 104 kali/menit, frekuensi napas 22 kali/menit, suhu 39,0°C, sklera ikterik disertai pelebaran pembuluh darah konjungtiva tanpa sekret purulen, hepatomegali ringan, dan nyeri tekan hebat pada m. gastroknemius. Hasil laboratorium menunjukkan leukosit 14.800/µL, trombosit 88.000/µL, bilirubin total 6,4 mg/dL, ureum 92 mg/dL, dan kreatinin 2,9 mg/dL. Terapi antibiotik lini pertama yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Doksisiklin 2 x 100 mg per oral selama 7 hari",
+        "B": "Siprofloksasin 2 x 500 mg per oral selama 7 hari",
+        "C": "Penisilin G intravena 1,5 juta unit setiap 6 jam selama 7 hari",
+        "D": "Amoksisilin 3 x 500 mg per oral selama 7 hari",
+        "E": "Azitromisin 1 x 500 mg per oral selama 3 hari"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Riwayat paparan air selokan disertai demam akut, nyeri tekan otot gastroknemius, conjunctival suffusion, ikterus, trombositopenia, dan gangguan fungsi ginjal (ureum 92 mg/dL, kreatinin 2,9 mg/dL) merupakan gambaran klasik leptospirosis berat atau penyakit Weil. Berbeda dengan kasus ringan yang cukup diterapi antibiotik oral seperti doksisiklin, leptospirosis berat memerlukan terapi antibiotik parenteral segera berupa penisilin G intravena atau seftriakson intravena. Penanganan suportif terhadap keseimbangan cairan dan fungsi ginjal juga harus dipantau ketat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Doksisiklin oral merupakan terapi lini pertama untuk leptospirosis derajat ringan tanpa keterlibatan organ berat, bukan untuk penyakit Weil.",
+        "B": "SALAH. Siprofloksasin tidak direkomendasikan sebagai terapi standar lini pertama untuk leptospirosis berat.",
+        "C": "BENAR. Penisilin G intravena (atau seftriakson/sefotaksim intravena) merupakan antibiotik pilihan utama pada leptospirosis berat (penyakit Weil) untuk mencegah progresivitas gagal organ dan mortalitas.",
+        "D": "SALAH. Amoksisilin oral hanya ditujukan bagi kasus leptospirosis ringan, misalnya pada ibu hamil atau anak-anak tanpa komplikasi organ.",
+        "E": "SALAH. Azitromisin oral digunakan sebagai alternatif pada leptospirosis ringan atau pada pasien yang tidak dapat menerima doksisiklin."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun dengan usia kehamilan 34 minggu dirawat karena demam tinggi sejak 9 hari lalu disertai muntah hebat setiap kali makan atau minum sehingga tidak mampu menerima obat oral. Pemeriksaan fisik menunjukkan suhu 39,2°C, tekanan darah 104/66 mmHg, nadi 88 kali/menit, dan tinggi fundus uteri sesuai usia gestasi dengan denyut jantung janin 152 kali/menit. Hasil kultur darah menumbuhkan Salmonella enterica serovar Typhi yang sensitif terhadap ampisilin, kloramfenikol, kotrimoksazol, seftriakson, dan azitromisin, tetapi bersifat intermediet terhadap siprofloksasin. Manakah pilihan antibiotik definitif yang paling aman dan efektif untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seftriakson intravena 2 gram setiap 24 jam",
+        "B": "Kloramfenikol intravena 50 mg/kgBB/hari terbagi 4 dosis",
+        "C": "Kotrimoksazol intravena setara trimetoprim 8 mg/kgBB/hari",
+        "D": "Siprofloksasin intravena 400 mg setiap 12 jam",
+        "E": "Tiamfenikol intravena 500 mg setiap 8 jam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pemilihan antimikroba pada ibu hamil dengan demam tifoid harus mempertimbangkan efektivitas klinis, rute pemberian bila terdapat muntah persisten, serta keamanan terhadap janin dan neonatus. Pada trimester ketiga, kloramfenikol dan tiamfenikol berisiko menimbulkan depresi kardiovaskular fatal pada neonatus (grey baby syndrome), sedangkan kotrimoksazol dapat memicu kernikterus akibat kompetisi ikatan albumin-bilirubin. Seftriakson intravena merupakan terapi pilihan utama yang aman di semua usia kehamilan, memberikan klirens demam yang cepat, dan mampu mengatasi kondisi pasien yang tidak dapat menerima terapi oral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Seftriakson intravena aman digunakan di seluruh trimester kehamilan, tidak menembus sawar toksisitas neonatal seperti kloramfenikol atau sulfa, dan efektif mengatasi pasien dengan intoleransi asupan oral berat.",
+        "B": "SALAH. Kloramfenikol dikontraindikasikan pada kehamilan trimester ketiga menjelang persalinan karena ketidakmampuan hati janin mengonjugasi obat sehingga memicu sindrom bayi abu-abu (grey baby syndrome).",
+        "C": "SALAH. Kotrimoksazol pada trimester ketiga menggeser bilirubin dari ikatan albumin dan berisiko tinggi menimbulkan hiperbilirubinemia berat serta kernikterus pada neonatus.",
+        "D": "SALAH. Siprofloksasin selain umumnya dihindari selama kehamilan karena potensi toksisitas kartilago pada studi hewan, juga menunjukkan sensitivitas intermediet pada hasil kultur pasien ini sehingga berisiko gagal terapi.",
+        "E": "SALAH. Tiamfenikol memiliki mekanisme kerja dan profil risiko toksisitas hematologis serta paparan janin yang serupa dengan kloramfenikol sehingga bukan pilihan aman pada trimester ketiga."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 9 tahun dibawa ke puskesmas oleh Ibunya karena BAB lendir darah sebanyak 8x dalam sehari sejak 10 hari yang lalu. Sekarang, BAB lendir darah berkurang dan anak mulai mengeluhkan nyeri perut. Pemeriksaan fisik tanda vital HR 100x/menit, RR 26x/menit, T 38 C, konjungtiva anemis (-/-), abdomen nyeri tekan perut kanan atas. Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol 50 mg/kgBB dalam 3 dosis",
+        "B": "Ciprofloxacin 25 mg/kgBB 2 kali sehari",
+        "C": "Metronidazol 100 mg/kgBB dalam 3 dosis",
+        "D": "Metronidazol 75 mg/kgBB dalam 3 dosis",
+        "E": "Tetrasiklin 12.5 mg/kgBB dalam 4 dosis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ciprofloxacin 25 mg/kgBB 2 kali sehari). Ringkasan klinis: DISENTRI SHIGELLOSIS AMOEBIASIS KOMPLIKASI ABSES HEPAR ;  Nyeri perut kanan atas ;  Demam ;  Riwayat BAB lendir darah sebelumnya USG → gambaran hipoechoic/ anechoic dengan “internal echo” TATALAKSANA ;  Metronidazol 75 mg/kgBB terbagi dalam 3 dosis ;  Insisi bila: ukuran >5 cm, tidak respon dengan anti-amuba setelah 4-5 hari Sumber : Nelson pediatric 21st ed, 2020 4 SOALSOAL Seorang bayi usia 1 bulan dibawa ibunya ke poli RS dengan keluhan muntah terus menerus sejak 1 minggu yang lalu, muntah proyektil berisi ASI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Metronidazol 50 mg/kgBB dalam 3 dosis kurang tepat karena Whirpool sign USG pada midgut volvulus.",
+        "B": "BENAR. Ciprofloxacin 25 mg/kgBB 2 kali sehari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Metronidazol 100 mg/kgBB dalam 3 dosis kurang tepat karena Sandwich sign USG pada invaginasi.",
+        "D": "SALAH. Metronidazol 75 mg/kgBB dalam 3 dosis kurang tepat karena Pseudokidney sign USG pada invaginasi.",
+        "E": "SALAH. Tetrasiklin 12.5 mg/kgBB dalam 4 dosis kurang tepat karena Single bubble appearance Foto polos pada HSP."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Pediatri - Gastroenterohepatologi",
+      "pertanyaan": "Anak laki-laki berusia 3 tahun dirujuk ke IGD karena tampak sangat pucat, bengkak di kelopak mata, dan tidak buang air kecil sejak 14 jam terakhir. Lima hari sebelumnya, pasien mengalami diare berdarah disertai nyeri perut hebat tanpa demam tinggi dan sempat diberikan obat antimotilitas. Pemeriksaan fisik menunjukkan kesadaran kompos mentis namun lemah, tekanan darah 125/85 mmHg, konjungtiva anemis, dan petekie di ekstremitas. Laboratorium menunjukkan Hb 6,4 g/dL, trombosit 32.000/µL, kreatinin 2,9 mg/dL, LDH 1.450 U/L, dan banyak skistosit pada apusan darah tepi. Apakah prinsip utama tata laksana pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi suportif ketat meliputi transfusi PRC dan pertimbangan dialisis",
+        "B": "Transfusi trombosit segera hingga mencapai target di atas 100.000/µL",
+        "C": "Pemberian antibiotik siprofloksasin dosis tinggi untuk eradikasi bakteri",
+        "D": "Kortikosteroid sistemik dosis tinggi dan pemberian imunoglobulin intravena",
+        "E": "Resusitasi cairan agresif menggunakan Ringer Laktat 40 mL/kgBB/jam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien menampilkan trias klasik sindrom hemolitik uremik (HUS) tipikal pasca-diare berdarah, yakni anemia hemolitik mikroangiopati (Hb rendah, LDH meningkat tajam, banyak skistosit pada darah tepi), trombositopenia, dan gangguan ginjal akut dengan oliguria serta hipertensi. Infeksi bakteri penghasil toksin Shiga (seperti Escherichia coli O157:H7 atau Shigella dysenteriae) merusak endotel kapiler glomerulus, memicu agregasi trombosit dan deposisi fibrin mikrovaskular, terutama bila diperberat oleh obat antimotilitas. Terapi utama bersifat suportif meliputi restriksi cairan secara cermat, pengendalian tekanan darah, transfusi sel darah merah pekat untuk anemia simtomatik, dan inisiasi dialisis bila terdapat indikasi uremia berat atau overload cairan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tata laksana utama sindrom hemolitik uremik adalah terapi suportif berupa pengendalian cairan serta hipertensi, transfusi PRC sesuai indikasi klinis, dan dialisis bila terjadi gagal ginjal berat.",
+        "B": "SALAH. Transfusi trombosit harus dihindari pada sindrom hemolitik uremik kecuali ada perdarahan aktif berat atau sebelum tindakan invasif karena berpotensi memperparah pembentukan mikrotrombi.",
+        "C": "SALAH. Pemberian antibiotik pada infeksi E. coli penghasil toksin Shiga justru meningkatkan lisis bakteri dan pelepasan toksin ke sirkulasi sehingga memperburuk risiko kerusakan ginjal.",
+        "D": "SALAH. Kortikosteroid sistemik dan IVIG tidak terbukti bermanfaat pada HUS tipikal pasca-diare dan berbeda dari tata laksana trombositopenia imun atau purpura trombotik trombositopenik imun.",
+        "E": "SALAH. Pemberian cairan agresif 40 mL/kgBB/jam pada pasien yang sudah mengalami anuria/oliguria berat dan hipertensi akan memicu edema paru akut serta gagal jantung."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 46 tahun dengan HIV dan ko-infeksi hepatitis B kronis (HBsAg positif, HBV DNA tak terdeteksi) telah mengonsumsi TDF/3TC/efavirenz selama 3 tahun dengan HIV RNA < 20 kopi/mL. Ia mengeluh kelemahan otot proksimal dan nyeri tulang panggul progresif sejak 2 bulan terakhir. Laboratorium menunjukkan kreatinin 3,1 mg/dL (eGFR 24 mL/menit/1,73 m², sebelumnya 82), fosfat serum 1,5 mg/dL (N: 2,5–4,5), asam urat 1,7 mg/dL, HCO3- 15 mEq/L dengan anion gap 10 mEq/L, dan glukosa darah sewaktu 94 mg/dL. Urinalisis memperlihatkan glukosa urin +3 dan proteinuria +1. Apakah modifikasi terapi antiretroviral dan antivirus yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan TDF/3TC/EFV dengan tambahan suplementasi fosfat oral dan natrium bikarbonat dosis tinggi",
+        "B": "Mengganti TDF menjadi zidovudin (AZT) sehingga rejimen menjadi AZT + 3TC dosis penyesuaian ginjal + dolutegravir tanpa tambahan obat lain",
+        "C": "Menghentikan TDF dan beralih ke abakavir + 3TC (penyesuaian dosis ginjal) + dolutegravir (setelah skrining HLA-B*5701 negatif) serta menambahkan entekavir dosis penyesuaian ginjal",
+        "D": "Mengganti ke rejimen AZT + 3TC + lopinavir/ritonavir dan menunda terapi hepatitis B hingga eGFR kembali > 50 mL/menit/1,73 m²",
+        "E": "Mengganti TDF menjadi tenofovir alafenamid (TAF) 25 mg sekali sehari dikombinasikan dengan 3TC dan dolutegravir"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trias hipofosfatemia, asidosis metabolik celah anion normal, dan glikosuria dengan kadar glukosa darah normal merupakan ciri khas sindrom Fanconi akibat akumulasi tenofovir disoproksil fumarat (TDF) di sel tubulus proksimal ginjal. TDF harus segera dihentikan karena eGFR sudah turun ke 24 mL/menit/1,73 m², dan substitusi ke TAF tidak direkomendasikan pada CrCl < 30 mL/menit (di luar hemodialisis kronis). Karena pasien juga menderita hepatitis B kronis (HBsAg positif), menghentikan TDF tanpa mempertahankan supresi HBV yang poten berisiko memicu flare hepatitis fatal, sehingga penggantian ke abakavir + 3TC + dolutegravir disertai entekavir dosis ginjal merupakan strategi yang paling aman dan efektif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan TDF/3TC akan memperburuk toksisitas tubulus proksimal ginjal yang sudah mengalami cedera berat (eGFR 24 mL/menit/1,73 m²) hingga risiko gagal ginjal ireversibel dan osteomalasia berat.",
+        "B": "SALAH. Menghentikan TDF dan hanya menyisakan lamivudin (3TC) sebagai agen anti-HBV akan berisiko tinggi menimbulkan mutasi resistensi HBV (YMDD) dan flare hepatitis B berat yang dapat memicu gagal hati akut.",
+        "C": "BENAR. Pasien mengalami sindrom Fanconi akibat nefrotoksisitas TDF (hipofosfatemia, hipourikemia, asidosis metabolik celah anion normal, dan glikosuria normoglikemik); TDF wajib dihentikan dan diganti abakavir (bila HLA-B*5701 negatif) + 3TC dosis ginjal + DTG, ditambah entekavir dosis penyesuaian ginjal untuk tetap menekan HBV.",
+        "D": "SALAH. Menggunakan zidovudin (AZT) + 3TC tanpa agen anti-HBV berpotensi tinggi membuat reaktivasi HBV berat, ditambah AZT sering memicu anemia makrositik dan intoleransi saluran cerna.",
+        "E": "SALAH. Tenofovir alafenamid (TAF) meskipun lebih aman bagi ginjal dibanding TDF, secara standar tidak direkomendasikan bila CrCl < 30 mL/menit/1,73 m² (kecuali pada pasien hemodialisis kronis), sehingga eGFR 24 mL/menit/1,73 m² bukan indikasi yang aman untuk TAF."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang wanita primigravida berusia 27 tahun dengan usia kehamilan 30 minggu dirawat di puskesmas terpencil akibat malaria falciparum berat (GCS 11, parasitemia 7%). Karena stok artesunat IV sedang kosong, pasien diberikan dosis muat kina HCl IV 20 mg/kgBB dalam dekstrosa 5%. Enam jam kemudian pasien tampak berkeringat dingin, gelisah, lalu mengalami kejang singkat. Pemeriksaan gula darah sewaktu menunjukkan 28 mg/dL, kadar insulin serum meningkat tajam (42 uIU/mL), dan C-peptida meningkat. Bagaimana mekanisme utama komplikasi ini dan tata laksana segera yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Disfungsi hepar fulminan menyebabkan gagal glukoneogenesis; berikan glukagon 1 mg IM dan teruskan infus kina IV dosis pemeliharaan",
+        "B": "Resistensi insulin perifer yang diikuti kelelahan pankreas; hentikan seluruh cairan dekstrosa dan berikan oktreotid subkutan saja",
+        "C": "Hipoglikemia reaktif akibat infus dekstrosa 5%; ganti cairan pelarut menjadi NaCl 0,9% dan teruskan kina IV",
+        "D": "Insufisiensi adrenal akut akibat perdarahan adrenal; berikan hidrokortison 100 mg IV dan ganti kina menjadi DHP oral melalui pipa nasogastrik",
+        "E": "Stimulasi langsung sel beta pankreas oleh kina disertai konsumsi glukosa parasit dan gangguan glukoneogenesis; berikan bolus D40% (atau D10%) IV diikuti rumatan D10%, pantau gula darah berkala, dan segera alihkan ke artesunat IV bila tersedia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hipoglikemia merupakan komplikasi mematikan malaria falciparum berat, terutama pada ibu hamil dan anak-anak, yang semakin sering terjadi apabila pasien diterapi dengan kina intravena. Selain konsumsi glukosa oleh parasit dan hambatan glukoneogenesis hati, kina secara langsung menstimulasi sekresi insulin endogen dari sel beta pankreas (ditandai peningkatan insulin serum dan C-peptida secara bersamaan). Koreksi segera dilakukan dengan bolus glukosa IV (misalnya D40% 50 mL atau D10% 5 mL/kgBB) diikuti infus rumatan dekstrosa 10% dan pemantauan glukosa kapiler tiap 1-2 jam untuk mencegah relaps hipoglikemia. Bila artesunat IV sudah tersedia, terapi harus segera dialihkan dari kina ke artesunat karena artesunat tidak memicu hiperinsulinemia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Glukagon sering gagal menaikkan gula darah pada malaria berat karena cadangan glikogen hati telah habis, dan meneruskan kina IV tetap memicu sekresi insulin berlebih.",
+        "B": "SALAH. Pasien mengalami hiperinsulinemia iatrogenik akibat kina, bukan kelelahan pankreas; menghentikan cairan dekstrosa akan memicu hipoglikemia fatal yang memperparah cedera otak.",
+        "C": "SALAH. Mengganti pelarut menjadi NaCl 0,9% tanpa koreksi dekstrosa justru menghilangkan suplai glukosa eksogen saat sel beta pankreas masih terus dirangsang oleh kina.",
+        "D": "SALAH. Hipoglikemia hiperinsulinemik berat dengan C-peptida meningkat tajam pascainfus kina merupakan efek farmakologis khas kina, bukan insufisiensi adrenal akut, dan malaria berat tetap tidak diobati secara oral.",
+        "E": "BENAR. Kina merangsang langsung pelepasan insulin dari sel beta pankreas (diperberat konsumsi glukosa oleh parasit dan kehamilan); terapi daruratnya adalah bolus dekstrosa pekat (D40% atau D10%), rumatan D10%, pemantauan gula darah serial, serta segera beralih ke artesunat IV begitu tersedia."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun datang ke puskesmas dengan keluhan demam tinggi mendadak sejak 3 hari yang lalu disertai sakit kepala, mual, dan nyeri hebat pada kedua betis hingga kesulitan berdiri. Pasien bekerja sebagai petugas kebersihan saluran air dan tempat tinggalnya sempat terendam banjir 1 minggu sebelumnya. Pada pemeriksaan fisik didapatkan kesadaran kompos mentis, tekanan darah 120/80 mmHg, nadi 98 kali/menit, frekuensi napas 20 kali/menit, suhu 38,8°C, injeksi konjungtiva bilateral tanpa sekret mukopurulen, sklera tidak ikterik, serta nyeri tekan kuat pada kedua otot gastroknemius. Pemeriksaan fungsi ginjal dan produksi urin dalam batas normal. Apakah terapi antibiotik lini pertama yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Siprofloksasin 2 x 500 mg per oral selama 7 hari",
+        "B": "Kotrimoksazol 2 x 960 mg per oral selama 7 hari",
+        "C": "Metronidazol 3 x 500 mg per oral selama 7 hari",
+        "D": "Doksisiklin 2 x 100 mg per oral selama 7 hari",
+        "E": "Seftriakson 1 x 2 gram intravena selama 7 hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Riwayat paparan air banjir dan pekerjaan di saluran air disertai demam akut, nyeri hebat pada otot gastroknemius, serta injeksi konjungtiva tanpa sekret (conjunctival suffusion) merupakan tanda khas leptospirosis. Karena pasien tidak menunjukkan ikterus, oliguria, ataupun gangguan fungsi ginjal, kasus ini diklasifikasikan sebagai leptospirosis ringan yang dapat dirawat jalan. Pemberian doksisiklin 2 x 100 mg per oral selama 7 hari (atau amoksisilin pada ibu hamil dan anak) terbukti memperpendek durasi demam dan mencegah progresivitas ke fase imun yang berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Siprofloksasin bukan merupakan pilihan lini pertama untuk leptospirosis karena efektivitas klinisnya terhadap spiroseta Leptospira tidak sebaik tetrasiklin atau beta-laktam.",
+        "B": "SALAH. Kotrimoksazol tidak efektif untuk membunuh Leptospira sp. dan tidak direkomendasikan dalam pedoman tata laksana leptospirosis.",
+        "C": "SALAH. Metronidazol memiliki spektrum terhadap bakteri anaerob dan protozoa, sehingga tidak memiliki aktivitas terhadap Leptospira sp.",
+        "D": "BENAR. Pada leptospirosis derajat ringan tanpa komplikasi organ (anikterik, fungsi ginjal dan produksi urin normal), doksisiklin 2 x 100 mg per oral selama 7 hari merupakan terapi antibiotik lini pertama.",
+        "E": "SALAH. Seftriakson intravena (atau penisilin G intravena) dicadangkan untuk leptospirosis berat (penyakit Weil) yang disertai ikterus, gagal ginjal akut, perdarahan, atau penurunan kesadaran."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun dengan HIV (CD4 15 sel/µL) yang sedang menjalani minggu ke-4 terapi OAT RHZE untuk TB paru mengeluhkan nyeri menelan dan disfagia berat sejak 3 minggu. Pasien telah menerima terapi empiris flukonazol oral 400 mg/hari selama 14 hari penuh tanpa perbaikan klinis. Endoskopi saluran cerna atas menunjukkan plak putih-kekuningan tebal menempel di seluruh mukosa esofagus. Biopsi memperlihatkan pseudohifa dan sel ragi bertunas tanpa badan inklusi viral, dan kultur jamur menumbuhkan Candida krusei. Pilihan terapi antijamur apakah yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menambahkan nistatin suspensi oral 500.000 IU empat kali sehari pada rejimen flukonazol 400 mg yang sedang berjalan",
+        "B": "Menaikkan dosis flukonazol menjadi 800 mg intravena sekali sehari sambil tetap melanjutkan seluruh OAT RHZE",
+        "C": "Mengganti flukonazol ke vorikonazol oral 200 mg dua kali sehari karena aktif terhadap C. krusei dan tidak berinteraksi dengan rifampisin",
+        "D": "Mengganti flukonazol ke itrakonazol kapsul 200 mg dua kali sehari disertai penghambat pompa proton untuk memaksimalkan absorpsi",
+        "E": "Menghentikan flukonazol dan memberikan mikafungin intravena 150 mg sekali sehari karena C. krusei resistan intrinsik terhadap flukonazol serta vorikonazol berinteraksi berat dengan rifampisin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kandidiasis esofagus yang tidak membaik setelah 14 hari terapi flukonazol adekuat memerlukan endoskopi untuk menyingkirkan esofagitis viral (CMV/HSV) sekaligus mengidentifikasi spesies Candida resistan azol. Candida krusei dikenal memiliki resistensi intrinsik terhadap flukonazol, dan terapi alternatif azol spektrum luas seperti vorikonazol tidak dapat diberikan pada pasien yang sedang menerima rifampisin karena rifampisin mempercepat metabolisme vorikonazol via CYP2C19/CYP3A4 hingga kadar subterapeutik. Golongan ekinokandin intravena (seperti mikafungin 150 mg/hari atau anidulafungin) memiliki aktivitas fungisidal kuat terhadap C. krusei dan bebas dari interaksi CYP yang bermakna dengan rifampisin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nistatin oral hanya bekerja topikal untuk kandidiasis orofaringeal ringan dan tidak memiliki penetrasi maupun efikasi untuk kandidiasis esofagus berat pada pasien imunokompromais.",
+        "B": "SALAH. Menaikkan dosis flukonazol tidak akan mengatasi resistensi intrinsik C. krusei terhadap flukonazol (MIC tetap tinggi dan kegagalan klinis hampir pasti terjadi).",
+        "C": "SALAH. Vorikonazol dikontraindikasikan diberikan bersama rifampisin karena rifampisin menurunkan kadar serum vorikonazol hingga > 90%, yang berakibat kegagalan terapi kandidiasis invasif.",
+        "D": "SALAH. Itrakonazol suspensi selain menunjukkan resistensi silang azol parsial pada sebagian isolat dan absorpsi yang tidak menentu, kadar plasmanya juga turun sangat drastis akibat induksi CYP3A4 oleh rifampisin.",
+        "E": "BENAR. Candida krusei memiliki resistensi intrinsik terhadap flukonazol, sedangkan vorikonazol mengalami penurunan kadar drastis akibat induksi kuat CYP2C19/CYP3A4/CYP2C9 oleh rifampisin; oleh sebab itu, ekinokandin intravena (seperti mikafungin atau anidulafungin) menjadi pilihan lini pertama yang paling aman dan efektif."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dengan infeksi HIV (CD4 140 sel/µL, belum patuh ARV) mengalami giardiasis terkonfirmasi antigen feses serta temuan mikroskopis trofozoit berbentuk buah pir berinti dua dengan empat pasang flagela. Pasien telah menyelesaikan dua siklus metronidazol oral 3x500 mg masing-masing selama 7 hari dengan kepatuhan terkonfirmasi dan tanpa paparan ulang sumber air tercemar, namun steatorea serta antigen feses Giardia tetap positif 2 minggu pascaterapi. Mekanisme resistensi dan strategi terapi lini kedua yang paling rasional untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mutasi dihidrofolat reduktase parasit; terapi diganti dengan kotrimoksazol dosis tinggi selama 14 hari",
+        "B": "Pembentukan bentuk dorman intraseluler di dalam eritrosit oleh Giardia; diterapi dengan kombinasi klorokuin dan primakuin",
+        "C": "Penurunan aktivasi obat oleh enzim ferredoksin/PFOR parasit; diterapi dengan nitazoksanid atau kombinasi albendazol-metronidazol/kuinakrin serta optimalisasi ARV",
+        "D": "Resistensi silang absolut terhadap paromomisin akibat kesamaan cincin nitroimidazol; diterapi dengan siprofloksasin 2x500 mg selama 7 hari",
+        "E": "Kegagalan absorpsi metronidazol di mukosa kolon; diterapi dengan tinidazol dosis tunggal karena bekerja melalui jalur non-nitroimidazol"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Metronidazol dan tinidazol (golongan 5-nitroimidazol) merupakan prodrug yang memerlukan reduksi intraseluler oleh enzim pyruvate:ferredoxin oxidoreductase (PFOR) dan ferredoksin di dalam trofozoit Giardia agar menghasilkan radikal toksik bagi DNA parasit. Penurunan ekspresi atau mutasi pada jalur PFOR/ferredoksin menyebabkan kegagalan aktivasi obat dan menimbulkan resistensi silang antar-5-nitroimidazol. Pada giardiasis refrakter terutama pada host imunokompromais seperti HIV, tata laksana lini kedua memerlukan peralihan kelas obat atau terapi kombinasi—seperti nitazoksanid (500 mg dua kali sehari selama 3 hari atau diperpanjang), kombinasi albendazol 400 mg/hari selama 5–7 hari bersama metronidazol, atau kuinakrin/paromomisin. Optimalisasi terapi antiretroviral (ARV) untuk memulihkan imunitas mukosa CD4+ juga esensial guna mencegah relaps.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kotrimoksazol menghambat jalur folat bakteri dan beberapa koksidia seperti Cyclospora/Cystoisospora, tetapi tidak efektif terhadap Giardia duodenalis.",
+        "B": "SALAH. Giardia tidak pernah menginfeksi eritrosit secara intraseluler; mekanisme tersebut merupakan ciri Plasmodium pada malaria.",
+        "C": "BENAR. Resistensi terhadap 5-nitroimidazol umumnya terkait penurunan aktivasi obat oleh enzim PFOR/ferredoksin parasit, sehingga pilihan rasional adalah beralih ke kelas obat berbeda seperti nitazoksanid (atau kombinasi albendazol dengan nitroimidazol/kuinakrin) disertai optimalisasi ARV.",
+        "D": "SALAH. Paromomisin merupakan aminoglikosida yang bekerja menghambat sintesis protein ribosom 30S dan tidak memiliki resistensi silang dengan 5-nitroimidazol; siprofloksasin tidak aktif terhadap Giardia.",
+        "E": "SALAH. Tinidazol berasal dari golongan 5-nitroimidazol yang sama dengan metronidazol sehingga memiliki risiko tinggi resistensi silang, dan Giardia terutama menginfeksi usus halus, bukan kolon."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang pria berusia 33 tahun dirawat di ruang intensif karena demam tinggi persisten dan penurunan kesadaran setelah pulang bertugas dari Asia Selatan 2 minggu lalu. Pasien telah mendapatkan seftriakson intravena 2 gram per 24 jam selama 5 hari, tetapi kondisinya memburuk dengan delirium (GCS 11), distensi abdomen akibat ileus paralitik, serta tekanan darah 88/54 mmHg yang membutuhkan resusitasi cairan. Kultur darah hari pertama menumbuhkan Salmonella enterica serovar Typhi penghasil Extended-Spectrum Beta-Lactamase (ESBL) yang resisten terhadap ampisilin, kloramfenikol, kotrimoksazol, siprofloksasin, dan seftriakson, serta hanya sensitif terhadap azitromisin dan meropenem. Apakah perubahan regimen antibiotik yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti terapi menjadi siprofloksasin intravena dosis tinggi selama 14 hari",
+        "B": "Meningkatkan dosis seftriakson menjadi 2 gram setiap 12 jam secara intravena",
+        "C": "Memberikan kloramfenikol intravena sebagai terapi kombinasi dengan seftriakson",
+        "D": "Mengalihkan seluruh terapi ke azitromisin oral dosis muat 1 gram dilanjutkan 500 mg per hari",
+        "E": "Mengganti antibiotik menjadi meropenem intravena dengan penyesuaian dosis ginjal bila perlu"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Demam tifoid XDR (Extensively Drug-Resistant) disebabkan oleh galur Salmonella enterica serovar Typhi yang resisten terhadap lima kelompok antimikroba sekaligus, yakni ampisilin, kloramfenikol, kotrimoksazol, fluorokuinolon, serta sefalosporin generasi ketiga seperti seftriakson akibat akuisisi plasmid blaCTX-M-15. Pada kasus XDR tanpa komplikasi yang mampu minum obat dengan baik, azitromisin oral merupakan pilihan utama. Namun, apabila pasien mengalami manifestasi berat seperti ensefalopati tifoid, instabilitas hemodinamik, atau ileus paralitik yang menghambat absorpsi oral, karbapenem intravena seperti meropenem wajib segera diberikan sebagai terapi definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Siprofloksasin tidak boleh dilanjutkan karena isolat terbukti resisten secara fenotipik dan mekanistik (mutasi gyrA/qnr) pada galur XDR S. Typhi.",
+        "B": "SALAH. Seftriakson telah gagal secara klinis selama 5 hari dan hasil uji kepekaan menunjukkan resistensi akibat produksi enzim ESBL (blaCTX-M-15).",
+        "C": "SALAH. Kloramfenikol termasuk dalam lini pertama klasik yang telah mengalami resistensi pada galur MDR maupun XDR S. Typhi serta memiliki risiko toksisitas sumsum tulang.",
+        "D": "SALAH. Meskipun isolat sensitif terhadap azitromisin, sediaan oral tidak dapat diandalkan pada pasien demam tifoid berat dengan ileus paralitik, muntah, dan gangguan kesadaran akibat absorpsi saluran cerna yang terganggu.",
+        "E": "BENAR. Meropenem intravena merupakan pilihan terapi definitif yang direkomendasikan untuk demam tifoid XDR derajat berat atau disertai komplikasi seperti ensefalopati, syok, dan ileus paralitik."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 24 tahun yang sedang menjalani hari perawatan ke-6 karena demam tifoid minggu ketiga mengeluhkan nyeri perut kanan bawah mendadak 4 jam yang lalu, yang kini menyebar ke seluruh lapang perut. Sebelumnya demam pasien sudah mulai membaik dengan terapi seftriakson. Pada pemeriksaan fisik didapatkan pasien tampak kesakitan berat, tekanan darah 84/52 mmHg, nadi 128 kali/menit, suhu 38,8°C, perut tampak distensi dengan defans muskular difus, bising usus menghilang, dan pekak hepar tidak ditemukan pada perkusi. Foto toraks posisi tegak memperlihatkan bayangan udara bebas di bawah diafragma kanan. Selain resusitasi cairan intravena dan perluasan cakupan antibiotik spektrum luas untuk kuman anaerob, apakah tindakan definitif paling krusial yang harus segera dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menambahkan azitromisin intravena ke dalam regimen antibiotik sambil melanjutkan terapi konservatif",
+        "B": "Melakukan laparotomi eksplorasi segera untuk perbaikan perforasi setelah resusitasi awal tercapai",
+        "C": "Menjadwalkan kolesistektomi elektif setelah suhu tubuh dan tekanan darah pasien stabil",
+        "D": "Memasang selang nasogastrik untuk dekompresi dan melakukan observasi ketat selama 48 jam",
+        "E": "Melakukan kolonoskopi diagnostik guna menentukan lokasi pasti perdarahan atau robekan mukosa"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Perforasi usus biasanya terjadi pada minggu kedua atau ketiga demam tifoid akibat hiperplasia dan nekrosis jaringan limfoid plak Peyer di ileum terminalis. Tanda klinis khas berupa nyeri perut mendadak yang awalnya terlokalisasi di kuadran kanan bawah lalu menyebar menjadi peritonitis umum, hilangnya pekak hepar, serta gambaran udara bebas subdiafragma pada foto toraks tegak. Setelah stabilisasi awal dengan resusitasi cairan intravena dan pemberian antibiotik yang mencakup kuman aerob dan anaerob usus, intervensi bedah melalui laparotomi eksplorasi segera merupakan langkah definitif yang menentukan kesintasan pasien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penambahan azitromisin tanpa tindakan pembedahan tidak dapat menutup kebocoran isi usus ke rongga peritoneum yang memicu peritonitis bakterial difus dan syok septik.",
+        "B": "BENAR. Perforasi ileum terminalis akibat nekrosis plak Peyer merupakan komplikasi bedah gawat darurat pada minggu ketiga demam tifoid yang membutuhkan laparotomi eksplorasi segera setelah resusitasi hemodinamik awal dan pemberian antibiotik spektrum luas.",
+        "C": "SALAH. Kolesistektomi dilakukan untuk eradikasi karier tifoid kronik dengan batu empedu, bukan untuk mengatasi perforasi ileum terminalis pada fase akut.",
+        "D": "SALAH. Observasi konservatif hanya dengan pemasangan selang nasogastrik bukan merupakan standar tata laksana pada perforasi usus tifoid yang sudah disertai pneumoperitoneum dan instabilitas hemodinamik.",
+        "E": "SALAH. Kolonoskopi sangat dikontraindikasikan pada kecurigaan perforasi saluran cerna karena insuflasi udara akan memperberat pneumoperitoneum, kontaminasi peritoneum, dan kolaps hemodinamik."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Alergi-Imunologi Anak",
+      "pertanyaan": "Seorang anak perempuan usia 12 tahun dengan hipertensi renovaskular yang rutin mengonsumsi propranolol mengalami reaksi anafilaksis berat setelah pemberian seftriakson intravena. Pasien mengalami urtikaria generalisata, mengi bilateral, dan tekanan darah 65/40 mmHg. Dua dosis epinefrin intramuskular (0,01 mg/kgBB) selang 5 menit dan bolus kristaloid 20 mL/kgBB telah diberikan, tetapi tekanan darah tetap rendah dengan laju nadi 62 kali/menit. Tata laksana farmakologis tambahan yang paling tepat diberikan segera adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Difenhidramin intravena sebagai antagonis histamin",
+        "B": "Metilprednisolon bolus intravena dosis tinggi",
+        "C": "Glukagon intravena diikuti infus kontinu",
+        "D": "Aminofilin intravena melalui infus lambat",
+        "E": "Atropin sulfat intravena dosis berulang"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien yang mengonsumsi penyekat reseptor beta (seperti propranolol) berisiko mengalami anafilaksis berat yang refrakter terhadap epinefrin, disertai bradikardia paradoksal karena respons kompensasi alfa dan beta terhambat. Pada kondisi tersebut, epinefrin gagal memicu peningkatan kontraktilitas jantung dan dilatasi bronkus secara optimal karena reseptor beta-1 dan beta-2 sedang terblokade. Glukagon merupakan terapi lini kedua spesifik pada anafilaksis refrakter akibat beta-bloker dengan dosis anak 20-30 mcg/kgBB IV (maksimal 1 mg) selama 5 menit, dilanjutkan infus kontinu 5-15 mcg/menit sambil memantau glukosa darah dan posisi miring guna mencegah aspirasi akibat efek emesisnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Difenhidramin merupakan antihistamin H1 yang hanya meredakan gejala kulit dan pruritus, tetapi tidak memperbaiki hipotensi maupun bronkospasme pada syok anafilaksis refrakter.",
+        "B": "SALAH. Kortikosteroid memiliki awitan kerja lambat (4-6 jam) melalui mekanisme genomik sehingga tidak bermanfaat untuk mengatasi kegagalan sirkulasi akut pada fase syok.",
+        "C": "BENAR. Glukagon mengaktivasi adenilat siklase secara langsung tanpa melalui reseptor beta-adrenergik sehingga meningkatkan cAMP intraseluler dan memulihkan kontraktilitas serta denyut jantung.",
+        "D": "SALAH. Aminofilin memiliki indeks terapi sempit, tidak mengatasi blokade reseptor beta pada miokardium, dan dapat memperburuk aritmia maupun hipotensi pada kondisi syok.",
+        "E": "SALAH. Atropin dapat mengatasi bradikardia akibat dominasi vagal sementara, tetapi tidak memberikan efek inotropik maupun vasopresor untuk membalikkan syok anafilaksis yang terblokade beta-bloker."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Tumbuh Kembang & Pediatri Sosial",
+      "pertanyaan": "Seorang anak laki-laki berusia 4 tahun dengan berat badan 16 kg menderita sindrom nefrotik relaps sering dan sedang mengonsumsi prednison dosis 2 mg/kgBB/hari secara kontinu selama 4 minggu terakhir. Berdasarkan buku KIA, anak tersebut belum mendapatkan vaksinasi campak-rubela (MR) dosis kedua serta vaksin varisela. Kapan waktu yang paling aman dan tepat untuk memberikan kedua vaksin tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan vaksin MR dan varisela segera tanpa menghentikan terapi prednison saat ini",
+        "B": "Menurunkan dosis prednison menjadi selang sehari lalu menyuntikkan kedua vaksin minggu depan",
+        "C": "Menunda vaksin MR dan varisela hingga minimal empat minggu setelah prednison dihentikan",
+        "D": "Mengganti vaksin MR dan varisela dengan imunoglobulin spesifik secara rutin tiap bulan",
+        "E": "Memberikan vaksin MR terlebih dahulu saat ini lalu menunda varisela selama enam bulan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien anak yang menerima kortikosteroid sistemik dosis imunosupresif—didefinisikan sebagai prednison >=2 mg/kgBB/hari atau >=20 mg/hari pada anak dengan berat badan >10 kg selama minimal 14 hari berturut-turut—memiliki gangguan imunitas seluler yang meningkatkan risiko replikasi virus vaksin tak terkendali. Vaksin hidup yang dilemahkan seperti campak-rubela (MR/MMR), varisela, dan polio oral (OPV) tidak boleh diberikan selama masa terapi tersebut karena berisiko menimbulkan penyakit akibat galur vaksin serta respons imun yang tidak adekuat. Menurut pedoman IDAI dan AAP, interval aman untuk memberikan kembali vaksin hidup adalah minimal 1 bulan (4 minggu) setelah penghentian terapi steroid dosis tinggi. Sementara itu, vaksin inaktif tetap aman diberikan walaupun respons antibodinya mungkin sedikit menurun.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid sistemik dosis tinggi >=2 mg/kgBB/hari selama >=14 hari menginduksi imunosupresi bermakna sehingga vaksin hidup seperti MR dan varisela menjadi kontraindikasi sementara.",
+        "B": "SALAH. Penurunan menjadi dosis selang sehari atau jeda satu minggu belum cukup memulihkan respons imun seluler setelah pemakaian steroid dosis imunosupresif selama 4 minggu.",
+        "C": "BENAR. Setelah penghentian terapi kortikosteroid sistemik dosis tinggi (>=2 mg/kgBB/hari selama >=14 hari), vaksin hidup dilemahkan baru aman diberikan setelah jeda minimal 1 bulan (4 minggu).",
+        "D": "SALAH. Pemberian imunoglobulin spesifik tiap bulan tidak menggantikan kebutuhan imunisasi aktif jangka panjang dan tidak diindikasikan sebagai pengganti rutin jadwal MR dan varisela.",
+        "E": "SALAH. Baik vaksin MR maupun varisela sama-sama merupakan vaksin virus hidup yang dilemahkan sehingga keduanya memiliki kontraindikasi sementara yang identik selama terapi steroid dosis tinggi."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Hemato-onkologi Anak",
+      "pertanyaan": "Seorang anak laki-laki berusia 2 tahun dibawa orang tuanya kontrol ke poliklinik anak setelah menjalani terapi suplementasi besi oral selama 10 hari akibat anemia defisiensi besi. Berat badan anak 12 kg dan ia mendapat sirup besi elemental 4 mg/kgBB/hari secara teratur. Sebelumnya kadar Hb 8,2 g/dL, MCV 62 fL, RDW 18,5%, dan feritin 7 ng/mL. Saat ini anak tampak lebih aktif, nafsu makan membaik, dan tidak ditemukan perdarahan. Pemeriksaan ulang hari ke-10 menunjukkan Hb 9,0 g/dL dan hitung retikulosit 4,2%. Langkah tata laksana selanjutnya yang paling tepat untuk pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan terapi besi hingga 2–3 bulan setelah kadar Hb normal",
+        "B": "Menambah dosis besi elemental menjadi dua kali lipat secara bertahap",
+        "C": "Menghentikan suplementasi besi karena kadar retikulosit sudah meningkat adekuat",
+        "D": "Mengganti sediaan besi oral menjadi terapi besi parenteral intravena",
+        "E": "Melakukan transfusi sel darah merah pekat untuk mempercepat koreksi Hb"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Respons dini terhadap terapi besi oral pada anak ditandai oleh perbaikan nafsu makan dalam 1–2 hari, puncak retikulositosis pada hari ke-5 hingga ke-10, dan kenaikan Hb minimal 1–2 g/dL setelah 4 minggu terapi. Ketika retikulosit sudah meningkat baik dan Hb mulai naik pada hari ke-10, respons terapi dinyatakan adekuat. Pemberian besi elemental 3–6 mg/kgBB/hari harus diteruskan tidak hanya sampai Hb mencapai nilai normal, melainkan ditambah 2–3 bulan setelahnya guna mengisi kembali cadangan besi di sumsum tulang dan jaringan. Penghentian dini berisiko menyebabkan kekambuhan anemia dalam beberapa bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Setelah Hb mencapai nilai normal, terapi besi oral dilanjutkan selama 2–3 bulan untuk memulihkan simpanan besi di sumsum tulang dan hati.",
+        "B": "SALAH. Peningkatan dosis tidak diperlukan karena respons sumsum tulang sudah optimal dengan munculnya retikulositosis bermakna dan kenaikan Hb bertahap.",
+        "C": "SALAH. Penghentian terapi saat ini hanya mengoreksi anemia sementara tanpa mengisi ulang cadangan feritin tubuh sehingga risiko relaps tinggi.",
+        "D": "SALAH. Terapi besi parenteral hanya diindikasikan bila terdapat malabsorpsi berat, intoleransi saluran cerna refrakter, atau kepatuhan oral gagal total.",
+        "E": "SALAH. Transfusi PRC tidak diindikasikan pada anak stabil tanpa tanda hipoksia jaringan atau gagal jantung, terlebih pasien sudah berespons baik terhadap besi oral."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang ibu hamil G2P1A0 usia gestasi 22 minggu yang berdomisili di Jayapura datang dengan demam sejak 3 hari lalu disertai menggigil dan splenomegali. Pemeriksaan apusan darah tepi menunjukkan stadium trofozoit dan skizon Plasmodium vivax dengan kepadatan 18.000 parasit/uL. Kadar Hb 10,6 g/dL, glukosa darah sewaktu 96 mg/dL, fungsi ginjal normal, dan tidak ditemukan tanda bahaya malaria berat. Bagaimana tata laksana akut dan strategi pencegahan relaps yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kina ditambah klindamisin selama 7 hari serta primakuin 0,25 mg/kgBB/hari selama 14 hari karena sudah memasuki trimester kedua",
+        "B": "DHP 3 hari ditambah tafenoquin 300 mg dosis tunggal yang tidak menembus sawar plasenta",
+        "C": "Artesunat IV selama 7 hari berturut-turut sebagai supresi parasit hingga menjelang persalinan",
+        "D": "DHP 3 hari untuk klirens parasit darah, menunda primakuin hingga pascapersalinan (setelah status G6PD bayi diketahui aman), disertai pemantauan berkala atau profilaksis supresif selama hamil",
+        "E": "Klorokuin 3 hari dilanjutkan primakuin dosis rendah 0,15 mg/kgBB/hari selama 14 hari dengan suplementasi folat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada ibu hamil dengan malaria vivaks tanpa komplikasi di wilayah endemis tinggi seperti Papua, pilihan skizontosida darah lini pertama menurut pedoman Kemenkes RI adalah Dihidroartemisinin-Piperakuin (DHP) selama 3 hari karena efektif terhadap galur resisten klorokuin dan terbukti aman pada kehamilan. Sebaliknya, primakuin maupun tafenoquin dikontraindikasikan secara mutlak selama seluruh masa kehamilan karena mampu melewati plasenta dan mencetuskan anemia hemolitik berat hingga hidrops fetalis pada janin dengan defisiensi G6PD. Oleh karena itu, eradikasi hipnozoit dengan primakuin wajib ditunda sampai setelah melahirkan dan setelah usia bayi memenuhi syarat (>6 bulan atau status G6PD bayi dipastikan normal bila ibu menyusui). Selama sisa kehamilan, pasien dipantau secara klinis-mikroskopis berkala atau diberikan profilaksis supresif bila terjadi relaps berulang hingga persalinan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Primakuin dikontraindikasikan mutlak selama seluruh trimester kehamilan karena dapat menembus sawar plasenta dan memicu hemolisis fatal pada janin yang status G6PD-nya belum diketahui.",
+        "B": "SALAH. Tafenoquin juga tergolong 8-aminokuinolin dengan waktu paruh panjang yang dikontraindikasikan selama kehamilan dan menyusui bayi yang status G6PD-nya belum terkonfirmasi normal.",
+        "C": "SALAH. Tidak terdapat tanda malaria berat pada pasien ini sehingga terapi parenteral artesunat IV selama 7 hari tidak diindikasikan.",
+        "D": "BENAR. Penanganan akut menggunakan DHP 3 hari yang aman pada kehamilan, sedangkan pemberian primakuin ditunda hingga persalinan selesai dan status G6PD bayi dipastikan aman, sambil menerapkan pemantauan/profilaksis supresif selama hamil.",
+        "E": "SALAH. Klorokuin sudah banyak mengalami resistensi P. vivax di Papua, dan primakuin tetap terlarang selama kehamilan sekalipun dalam dosis diturunkan."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun dibawa ke IGD RS karena diare hampir 8 kali dalam sehari. Anak dikatakan sering bermain di pasir tanpa alas kaki. Dari pemeriksaan, HR 110x/m, RR 24x/, suhu 37℃, konjungtiva anemis, sklera tidak ikterik, pemeriksaan thorax & abdomen tidak ditemukan kelainan. Pasien juga muntah cacing seperti pada gambar. Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prazikuantel 5-10 mg/kgBB SD",
+        "B": "Ivermectin 2x100 mg 3 hari",
+        "C": "Albendazole 2x400 mg 7 hari",
+        "D": "Pirantel pamoat 20 mg/kgBB SD",
+        "E": "Albendazole 400 mg SD"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Albendazole 400 mg SD). Ringkasan klinis: Nematoda Strongiloidiasis Hookworm Trichuriasis Ascariasis Enterobiasis Strongyloides Stercoralis Ancylostoma Duodenale Necator Americanus Trichiuris Trichuria Ascaris Lumbricoides Enterobius vermicularis Penularan Tidak pakai alas kaki, sanitasi kurang Keluar rumah tidak pakai alas kaki Sanitasi kurang, imun rendah BAB di sungai, tidak cuci tangan sebelum makan Anak anak, sanitasi kurang Gejala Larva currens, ruam serpiginosa berpindah- pindah, GI tract symptoms GI tract symptoms, infeksi fokal di tempat penetrasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prazikuantel 5-10 mg/kgBB SD kurang tepat karena Obat salah, terapi untuk taeniasis.",
+        "B": "SALAH. Ivermectin 2x100 mg 3 hari kurang tepat karena Obat salah.",
+        "C": "SALAH. Albendazole 2x400 mg 7 hari kurang tepat karena Terapi enterobiasis.",
+        "D": "SALAH. Pirantel pamoat 20 mg/kgBB SD kurang tepat karena Dosis seharusnya 10 mg/kgBB SD.",
+        "E": "BENAR. Albendazole 400 mg SD merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun dengan HIV (CD4 58 sel/µL) dirawat karena PCP terkonfirmasi melalui bronchoalveolar lavage. Saat bernapas udara ruangan, AGD menunjukkan pH 7,45, PaCO2 31 mmHg, PaO2 61 mmHg, HCO3- 21 mEq/L (perhitungan gradien A-a = 50 mmHg). Dokter segera memberikan kotrimoksazol IV disertai prednison oral 40 mg dua kali sehari (dengan rencana tapering selama 21 hari). Apakah dasar patofisiologis dan indikasi utama pemberian kortikosteroid adjuvan pada skenario ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menstimulasi pemulihan cepat sel T CD4 alveolus untuk mempercepat klirens kista P. jirovecii pada pasien dengan gradien A-a >= 35 mmHg",
+        "B": "Memberikan efek fungisidal langsung terhadap trofozoit P. jirovecii sehingga menurunkan risiko fibrosis paru kronis pasca-infeksi",
+        "C": "Meningkatkan permeabilitas kapiler paru untuk memperbesar penetrasi kotrimoksazol ke cairan epitel alveolus bila LDH > 500 U/L",
+        "D": "Mencegah terjadinya syok septik akibat ko-infeksi bakteri gram-negatif apabila respons klinis gagal dicapai pada hari ke-5 terapi kotrimoksazol",
+        "E": "Meredam kaskade inflamasi alveolus dan disfungsi surfaktan akibat lisis masif organisme setelah antimikroba dimulai pada kasus dengan PaO2 < 70 mmHg atau gradien A-a >= 35 mmHg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada pasien PCP dengan hipoksemia sedang hingga berat (PaO2 < 70 mmHg pada udara ruangan atau gradien alveolar-arterial O2 >= 35 mmHg), terapi antimikroba akan menghancurkan trofozoit dan kista P. jirovecii secara masif. Pelepasan komponen dinding sel jamur seperti (1->3)-beta-D-glukan memicu aktivasi makrofag dan rekrutmen neutrofil di ruang alveolus, menyebabkan kerusakan membran alveolokapiler, edema paru non-kardiogenik, serta perburukan oksigenasi pada 3–5 hari pertama pengobatan. Oleh karena itu, pemberian prednison sistemik dalam 72 jam pertama terapi anti-PCP terbukti menurunkan risiko gagal napas, kebutuhan ventilasi mekanis, dan mortalitas secara bermakna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid pada PCP berat justru menekan respons inflamasi alveolus dan tidak bertujuan menstimulasi produksi sel T CD4; peningkatan CD4 terjadi perlahan melalui ARV.",
+        "B": "SALAH. Peningkatan survival tidak berasal dari eliminasi langsung mikroorganisme oleh steroid maupun pengurangan fibrosis kronis jangka panjang secara primer, melainkan pencegahan cedera paru akut pada 3–5 hari pertama terapi antibiotik.",
+        "C": "SALAH. Penetrasi kotrimoksazol ke cairan lapisan epitel alveolus tidak bergantung pada efek steroid terhadap membran kapiler alveolus, dan ambang indikasi steroid tidak ditentukan oleh kadar LDH semata.",
+        "D": "SALAH. Pengaturan pemberian kortikosteroid pada PCP berat dilakukan lebih awal (dalam 72 jam pertama bersamaan dengan anti-PCP), bukan menunggu kegagalan terapi hari ke-5, dan tujuannya bukan mencegah syok septik bakterial.",
+        "E": "BENAR. Pada PCP derajat sedang-berat (PaO2 < 70 mmHg atau gradien A-a >= 35 mmHg), lisis masif organisme P. jirovecii akibat antimikroba memicu pelepasan beta-glukan dan respons inflamasi neutrofilik-makrofag alveolus yang memperburuk pertukaran gas; kortikosteroid dalam 72 jam pertama menekan perburukan paradoksikal tersebut."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 36 tahun dengan HIV (CD4 22 sel/µL) dirawat karena nyeri kepala subakut, kejang fokal, dan hemiparesis kanan. MRI otak menunjukkan beberapa lesi menyangat cincin di ganglia basalis dan taut kortikomedularis disertai edema vasogenik, dengan serologi IgG anti-Toksoplasma positif. Pasien telah mendapat terapi pirimetamin (loading 200 mg, lalu 75 mg/hari), sulfadiazin 1.500 mg tiap 6 jam, dan leukovorin 25 mg/hari secara patuh selama 14 hari. Namun, kesadaran pasien justru menurun dan MRI ulang memperlihatkan lesi membesar dengan pergeseran garis tengah 6 mm. Langkah diagnostik atau tata laksana lanjutan manakah yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti rejimen menjadi pirimetamin + atovakuon karena kemungkinan resistensi T. gondii terhadap sulfadiazin",
+        "B": "Menaikkan dosis pirimetamin menjadi 150 mg/hari dan menambahkan kortikosteroid dosis tinggi selama 4 minggu lagi",
+        "C": "Mengevaluasi kemungkinan limfoma sistem saraf pusat primer (PCNSL) dengan melakukan biopsi otak stereotaktik",
+        "D": "Memeriksa JC virus PCR dari LCS karena lesi menyangat cincin tersebut paling mungkin merupakan PML (progressive multifocal leukoencephalopathy)",
+        "E": "Menambahkan terapi empiris flukonazol 800 mg/hari karena lesi paling sering disebabkan oleh abses Candida serebri"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Sebagian besar kasus ensefalitis toksoplasma pada pasien HIV memberikan perbaikan klinis dalam 7 hari dan perbaikan radiologis dalam 10–14 hari setelah terapi adekuat dengan pirimetamin-sulfadiazin. Apabila lesi justru membesar dan defisit neurologis memburuk setelah 14 hari terapi yang patuh, diagnosis banding utama adalah limfoma sistem saraf pusat primer (PCNSL) yang dipicu oleh reaktivasi virus Epstein-Barr, diikuti tuberkuloma atau abses jamur/nokardia. Langkah diagnostik definitif pada kondisi kegagalan terapi empiris ini adalah biopsi otak stereotaktik (dapat didahului pemeriksaan EBV PCR LCS atau pencitraan fungsional seperti FDG-PET/SPECT bila tersedia dan aman dari risiko herniasi).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penggantian ke atovakuon justru menurunkan efikasi terapi toksoplasmosis serebral dan tidak menjawab kemungkinan etiologi non-toksoplasma ketika terapi lini pertama adekuat telah gagal selama 14 hari.",
+        "B": "SALAH. Meningkatkan dosis pirimetamin secara agresif tanpa evaluasi diagnostik berisiko memicu supresi sumsum tulang berat dan menunda diagnosis keganasan SSP atau infeksi jamur/mikobakteri lain.",
+        "C": "BENAR. Kegagalan respons klinis dan radiologis setelah 10–14 hari terapi empiris anti-toksoplasma yang optimal pada pasien HIV/AIDS dengan lesi menyangat cincin sangat mengarah pada Limfoma SSP Primer (terkait virus Epstein-Barr), sehingga biopsi otak stereotaktik diindikasikan untuk konfirmasi histopatologi.",
+        "D": "SALAH. Lesi multipel menyangat cincin di ganglia basalis dengan efek massa bukan gambaran khas leukoensefalopati multifokal progresif (PML), yang umumnya berupa lesi substansia alba subkortikal non-menyangat dan tanpa efek massa.",
+        "E": "SALAH. Pemberian flukonazol dosis tinggi tidak mencakup patogen jamur invasif SSP tersering selain kriptokokus dan tidak beralasan diberikan secara empiris sebelum jaringan biopsi mengonfirmasi etiologi lesi massa tersebut."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang wanita 29 tahun, G2P1A0 usia kehamilan 24 minggu, bekerja sebagai petani sawah, dirawat di ICU dengan demam hari ke-6, sklera ikterik, nyeri tekan otot gastroknemius bilateral, perdarahan gusi, dan sesak napas. Pemeriksaan menunjukkan tekanan darah 92/58 mmHg, nadi 118 kali/menit, laju napas 28 kali/menit, SpO2 89% udara ruang, dan ronkhi basah kasar bilateral. Laboratorium menunjukkan Hb 9,8 g/dL, trombosit 36.000/µL, kreatinin 2,9 mg/dL, bilirubin total 9,4 mg/dL, serta uji IgM Leptospira positif. Pasien memiliki riwayat syok anafilaksis terdokumentasi setelah mengonsumsi amoksisilin dan sefadroksil berupa urtikaria generalisata, bronkospasme, dan hipotensi. Regimen antibiotik empiris yang paling tepat dan aman untuk segera diberikan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Doksisiklin 100 mg intravena setiap 12 jam",
+        "B": "Azitromisin 500 mg intravena sekali sehari",
+        "C": "Kloramfenikol 50 mg/kgBB/hari intravena terbagi 4 dosis",
+        "D": "Siprofloksasin 400 mg intravena setiap 12 jam",
+        "E": "Meropenem 1 gram intravena setiap 8 jam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Terapi antibiotik lini pertama pada leptospirosis berat adalah seftriakson atau penisilin G intravena. Namun, pada pasien hamil yang memiliki riwayat syok anafilaksis berat akibat antibiotik beta-laktam, golongan penisilin, sefalosporin, maupun karbapenem harus dihindari, sementara doksisiklin dan fluorokuinolon juga dikontraindikasikan selama kehamilan. Azitromisin intravena menjadi pilihan terapi alternatif yang aman (kategori kehamilan B) dan terbukti memiliki aktivitas anti-leptospiral serta luaran klinis yang baik pada leptospirosis derajat sedang hingga berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Doksisiklin efektif untuk leptospirosis, tetapi dikontraindikasikan relatif pada kehamilan karena risiko gangguan mineralisasi tulang, pewarnaan gigi permanen janin, serta hepatotoksisitas maternal.",
+        "B": "BENAR. Pada leptospirosis berat dengan kontraindikasi absolut beta-laktam (anafilaksis berat terhadap penisilin dan sefalosporin) serta kehamilan trimester kedua, azitromisin intravena merupakan alternatif lini kedua yang efektif terhadap Leptospira spp. dan aman bagi janin.",
+        "C": "SALAH. Kloramfenikol dihindari pada kehamilan lanjut karena risiko toksisitas neonatus (Gray baby syndrome) serta depresi sumsum tulang, dan efikasinya lebih rendah dibanding terapi standar pada leptospirosis berat.",
+        "D": "SALAH. Fluorokuinolon seperti siprofloksasin dihindari selama kehamilan karena berisiko merusak kartilago/artropati janin serta belum memiliki bukti klinis adekuat untuk leptospirosis berat.",
+        "E": "SALAH. Meropenem termasuk antibiotik golongan beta-laktam (karbapenem) yang masih memiliki risiko reaktivitas silang pada pasien dengan riwayat anafilaksis berat beta-laktam apabila tersedia alternatif non-beta-laktam yang aman."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang perempuan berusia 64 tahun dibawa ke IGD karena sesak napas memberat dan penurunan kesadaran akibat pneumonia komunitas berat. Pasien memiliki riwayat gagal jantung kronik dengan fraksi ejeksi ventrikel kiri (LVEF) 25%. Pada pemeriksaan fisik didapatkan tekanan darah 76/44 mmHg (MAP 55 mmHg), nadi 118 kali/menit, suhu 38,9°C, JVP meningkat 5+4 cmH2O, ronki basah halus di kedua basal paru, serta ekstremitas dingin dengan laktat serum 4,3 mmol/L. Bagaimanakah strategi resusitasi hemodinamik awal yang paling tepat sesuai prinsip Surviving Sepsis Campaign 2021?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan cairan NaCl 0,9% 2 liter secara kontinu sambil memulai infus dobutamin sebagai agen inotropik tunggal untuk menaikkan curah jantung",
+        "B": "Memberikan bolus cepat NaCl 0,9% sebanyak 30 mL/kgBB dalam 1 jam pertama sebelum mempertimbangkan pemberian vasopresor apa pun",
+        "C": "Mengganti cairan kristaloid dengan koloid sintetik hidroksietil starch (HES) agar cairan bertahan di intravaskular dan memulai dopamin intravena",
+        "D": "Memberikan bolus kecil cairan kristaloid seimbang (misalnya 250-500 mL) secara bertahap dengan evaluasi parameter dinamis respons cairan, serta memulai infus norepinefrin secara dini untuk menjaga MAP >= 65 mmHg",
+        "E": "Menunda seluruh pemberian cairan intravena dan menunggu pemasangan kateter vena sentral di ICU sebelum memberikan vasopresor apa pun"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pedoman Surviving Sepsis Campaign 2021 menyarankan penggunaan kristaloid seimbang dibandingkan NaCl 0,9% dan mengklasifikasikan target awal cairan 30 mL/kgBB sebagai rekomendasi lemah yang harus diindividualisasikan pada pasien berisiko kelebihan cairan, seperti gagal jantung dengan fraksi ejeksi menurun. Pada kasus ini, resusitasi cairan dilakukan secara berhati-hati menggunakan bolus kecil yang dipandu parameter dinamis (seperti passive leg raising atau variabilitas tekanan nadi) untuk menilai responsivitas cairan tanpa memicu edema paru. Secara simultan, norepinefrin sebagai vasopresor lini pertama harus segera dimulai (bahkan dapat melalui akses vena perifer sementara sambil menyiapkan jalur sentral) untuk mengembalikan tekanan perfusi organ menuju MAP >= 65 mmHg.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. NaCl 0,9% dalam volume besar memicu asidosis metabolik hiperkloremik dan vasokonstriksi ginjal, sedangkan dobutamin sebagai agen tunggal justru dapat memperberat vasodilatasi perifer dan menurunkan tekanan darah lebih jauh pada syok septik.",
+        "B": "SALAH. Pemberian bolus cepat 30 mL/kgBB sekaligus tanpa evaluasi dinamis pada pasien HFrEF dengan ronki basah bilateral dan JVP meningkat berisiko tinggi memperburuk edema paru kardiogenik dan gagal napas akut.",
+        "C": "SALAH. Larutan koloid seperti HES (hidroksietil starch) atau dekstran tidak direkomendasikan pada sepsis karena meningkatkan risiko cedera ginjal akut dan mortalitas, serta dopamin meningkatkan risiko aritmia dibandingkan norepinefrin.",
+        "D": "BENAR. Pada pasien syok septik dengan komorbid gagal jantung fraksi ejeksi rendah dan tanda kongesti paru, resusitasi cairan agresif berisiko memicu edema paru akut; penggunaan kristaloid seimbang dalam bolus kecil bertahap yang dipandu respons dinamis disertai inisiasi dini norepinefrin merupakan strategi paling aman dan tepat.",
+        "E": "SALAH. Meskipun pasien memiliki kongesti, menghentikan cairan sepenuhnya dan menunda vasopresor hingga akses vena sentral terpasang akan memperpanjang durasi hipoperfusi organ dan meningkatkan mortalitas; norepinefrin dapat dimulai segera melalui akses vena perifer proksimal yang aman."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 37 tahun dengan HIV (CD4 16 sel/µL) mengeluhkan nyeri hebat saat menelan (odinofagia) hingga sulit minum air sejak 2 minggu. Pada pemeriksaan rongga mulut tidak ditemukan bercak putih (thrush). Terapi empiris flukonazol oral 200 mg/hari selama 14 hari gagal memperbaiki keluhan. Endoskopi menunjukkan beberapa ulkus linier besar dan dalam di sepertiga distal esofagus tanpa plak pseudomembran. Biopsi tepi ulkus memperlihatkan sel stroma yang membesar dengan badan inklusi intranuklear basofilik yang dikelilingi halo jernih (\"owl's eye\") serta inklusi eosinofilik intrasitoplasmik. Apa diagnosis dan tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Esofagitis sitomegalovirus (CMV); berikan gansiklovir intravena 5 mg/kg tiap 12 jam sebagai terapi induksi (dan periksa funduskopi untuk menyingkirkan retinitis CMV)",
+        "B": "Esofagitis virus herpes simpleks (HSV); berikan asiklovir intravena 5 mg/kg tiap 8 jam selama 14 hari",
+        "C": "Kandidiasis esofagus invasif dengan koinfeksi bakteri; berikan kaspofungin intravena dan seftriakson",
+        "D": "Kandidiasis esofagus resistan azol; ganti ke amfoterisin B deoksikolat intravena selama 14 hari",
+        "E": "Ulkus aphtosa idiopatik terkait HIV; berikan prednison oral 40 mg/hari selama 4 minggu dengan tapering"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Meskipun Candida merupakan penyebab tersering odinofagia pada HIV, tidak adanya kandidiasis orofaringeal dan kegagalan respons terhadap flukonazol 14 hari pada CD4 < 50 sel/µL mengharuskan endoskopi dengan biopsi. Ulkus linier besar dan dalam di esofagus distal disertai sel endotel/stroma membesar yang memiliki inklusi intranuklear basofilik dikelilingi halo jernih (\"owl's eye\") dan inklusi intrasitoplasmik merupakan temuan khas esofagitis sitomegalovirus (CMV). Tata laksana definitifnya adalah gansiklovir intravena selama 2–3 minggu (atau valgansiklovir oral bila toleransi absorpsi memadai), disertai evaluasi oftalmologi untuk mendeteksi retinitis CMV asimtomatik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ketiadaan kandidiasis oral dan kegagalan terapi flukonazol pada pasien CD4 < 50 sel/µL mengarahkan pada esofagitis viral; temuan endoskopi berupa ulkus linier besar serta badan inklusi intranuklear dan intrasitoplasmik (\"owl's eye\") adalah patognomonik untuk esofagitis CMV, yang diterapi dengan gansiklovir intravena.",
+        "B": "SALAH. Esofagitis akibat herpes simpleks (HSV) biasanya menampilkan vesikel atau ulkus dangkal berbentuk \"punched-out\" dengan sel raksasa berinti banyak dan inklusi Cowdry tipe A, bukan ulkus linier dalam dengan inklusi \"owl's eye\".",
+        "C": "SALAH. Terapi ekinokandin tidak memiliki aktivitas terhadap sitomegalovirus (CMV) yang telah terkonfirmasi secara histopatologi pada spesimen biopsi.",
+        "D": "SALAH. Penambahan amfoterisin B tidak beralasan karena biopsi menunjukkan ulserasi dalam dengan badan inklusi sitomegalik khas virus, bukan infeksi jamur invasif.",
+        "E": "SALAH. Ulkus aphtosa idiopatik esofagus pada HIV merupakan diagnosis eksklusi setelah biopsi menyingkirkan infeksi CMV, HSV, maupun jamur; pemberian kortikosteroid tanpa antivirus pada infeksi CMV aktif justru memperburuk diseminasi CMV termasuk retinitis."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun dibawa ke IGD RS karena penurunan kesadaran sejak 6 jam yang lalu. Lima hari sebelumnya pasien mengalami demam tinggi menggigil, berkeringat, dan sakit kepala hebat setelah pulang bertugas dari Timika, Papua. Pada pemeriksaan fisik didapatkan GCS E2V2M4, tekanan darah 100/70 mmHg, denyut nadi 108 kali/menit, frekuensi napas 24 kali/menit, suhu 39,4°C, konjungtiva anemis, sklera subikterik, dan kaku kuduk negatif. Hasil laboratorium menunjukkan Hb 8,1 g/dL, GDS 78 mg/dL, serta sediaan apusan darah tepi memperlihatkan trofozoit cincin multipel dalam satu eritrosit dan gametosit berbentuk bulan sabit. Terapi kausatif lini pertama yang paling tepat diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Artesunat intravena dosis 2,4 mg/kgBB pada jam ke-0, 12, dan 24, lalu tiap 24 jam",
+        "B": "Dihidroartemisinin-piperakuin oral selama 3 hari ditambah primakuin 1 hari",
+        "C": "Kina sulfat oral 3 x 10 mg/kgBB selama 7 hari ditambah doksisiklin oral",
+        "D": "Klorokuin intravena dosis inisial 10 mg/kgBB diikuti dosis rumatan",
+        "E": "Artemether intramuskular dosis tunggal dilanjutkan meflokuin oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien memenuhi kriteria malaria berat akibat Plasmodium falciparum (malaria serebral), ditandai penurunan kesadaran setelah bepergian dari daerah endemis Papua serta temuan apusan darah tepi berupa ring form multipel dan gametosit berbentuk bulan sabit. Sesuai pedoman nasional tatalaksana malaria, obat lini pertama untuk semua kasus malaria berat adalah artesunat intravena 2,4 mg/kgBB diberikan pada jam ke-0, 12, 24, dan selanjutnya setiap 24 jam hingga pasien sadar dan mampu minum obat oral. Setelah kondisi membaik, terapi dilanjutkan dengan regimen DHP oral lengkap selama 3 hari dan primakuin dosis tunggal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Artesunat intravena dosis 2,4 mg/kgBB pada jam ke-0, 12, dan 24 lalu tiap 24 jam merupakan terapi lini pertama malaria berat karena bekerja cepat membunuh parasit aseksual dan menurunkan mortalitas.",
+        "B": "SALAH. Dihidroartemisinin-piperakuin oral digunakan untuk malaria tanpa komplikasi, sedangkan pasien ini mengalami malaria berat dengan penurunan kesadaran dan tidak memungkinkan menerima terapi oral.",
+        "C": "SALAH. Kina oral tidak boleh digunakan pada pasien malaria serebral dengan penurunan kesadaran, dan kini artesunat parenteral lebih diutamakan daripada kina parenteral.",
+        "D": "SALAH. Klorokuin sudah tidak direkomendasikan untuk pengobatan Plasmodium falciparum di Indonesia karena tingginya angka resistensi.",
+        "E": "SALAH. Artemether intramuskular hanya menjadi alternatif apabila artesunat intravena tidak tersedia karena absorpsinya kurang dapat diprediksi pada pasien syok atau sakit berat."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Anak perempuan usia 2 tahun mengalami kejang seluruh tubuh. Kejang diawali dengan demam. Keluhan ini sudah dialami pasien 4 kali dalam setahun. Di rumah sempat kejang kurang lebih 20 menit lalu dibawa ke IGD RS dan kejang sempat berhenti, sesampai di RS pasien kembali kejang dan perawat memberikan diazepam per rektal kemudian kejang berhenti. Saat dilakukan pemeriksaan fisik didapatkan BB 12 kg, tekanan darah 110/70 mmHg, nadi 128 kali/menit, frekuensi napas 20 kali/menit, suhu 38,9⁰C. Apakah terapi profilaksis rumatan yang bisa diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 24 jam pertama demam",
+        "B": "Asam valproat 15-40 mg/kgbb/hari dibagi 2 dosis dalam 1 tahun",
+        "C": "Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 48 jam pertama demam",
+        "D": "Diazepam rektal 5 mg suppositoria tiap kejang",
+        "E": "Diazepam rektal 5 mg suppositoria 3 kali sehari dalam 24 jam pertama"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Pediatri ini, jawaban yang paling tepat adalah C (Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 48 jam pertama demam). Temuan klinis utama pada skenario secara langsung mendukung pilihan Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 48 jam pertama demam dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 24 jam pertama demam kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Asam valproat 15-40 mg/kgbb/hari dibagi 2 dosis dalam 1 tahun kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Diazepam oral 0,3 mg/kgbb/kali 3 kali sehari dalam 48 jam pertama demam merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Diazepam rektal 5 mg suppositoria tiap kejang kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Diazepam rektal 5 mg suppositoria 3 kali sehari dalam 24 jam pertama kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang petani laki-laki berusia 54 tahun dirawat di ICU akibat trismus, risus sardonikus, dan opistotonus yang muncul 9 hari setelah tertusuk paku berkarat di telapak kaki. Setelah proteksi jalan napas, tekanan darahnya berfluktuasi ekstrem antara 215/115 mmHg dan 70/40 mmHg disertai takikardia 146 kali/menit dan diaforesis profus. Manakah pernyataan yang paling akurat mengenai mekanisme kerja toksin penyebab serta kombinasi tata laksana badai otonom dan antibiotik pilihannya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Toksin merusak reseptor asetilkolin pascasinaps otot rangka; kendalikan badai otonom dengan nifedipin oral dan berikan penisilin G intravena sebagai antibiotik pilihan utama",
+        "B": "Toksin membelah protein sinaptobrevin (VAMP-2) pada interneuron inhibisi sehingga memblokir pelepasan GABA dan glisin; kendalikan badai otonom dengan magnesium sulfat IV bersama benzodiazepin dan berikan metronidazol IV",
+        "C": "Toksin mengaktifkan reseptor glutamat NMDA secara ireversibel di korteks motorik; kendalikan badai otonom dengan propranolol IV bolus dan berikan seftriakson IV",
+        "D": "Toksin melisiskan sel piramidal korteks motorik secara langsung; kendalikan badai otonom dengan dopamin infus kontinu dan berikan gentamisin IV",
+        "E": "Toksin memblokir pelepasan asetilkolin di taut neuromuskular; kendalikan badai otonom dengan atropin intravena dan berikan vankomisin sebagai antibiotik pilihan utama"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Tetanospasmin (toksin tetanus) memasuki terminal saraf motorik dan mengalami transpor aksonal retrograd menuju interneuron inhibisi (sel Renshaw) di medula spinalis dan batang otak, di mana ia bertindak sebagai metaloprotease seng yang membelah protein SNARE sinaptobrevin (VAMP-2). Kegagalan pelepasan neurotransmitter inhibisi GABA dan glisin menyebabkan disinhibisi neuron motorik alfa (trismus, opistotonus, spasme refleks) serta neuron simpatis preganglionik (hiperaktivitas otonom berupa tekanan darah dan denyut jantung yang sangat labil). Infus magnesium sulfat IV efektif menekan pelepasan katekolamin adrenal dan eksitabilitas neuromuskular, sedangkan metronidazol dipilih sebagai eradikasi Clostridium tetani karena penisilin G memiliki efek antagonis reseptor GABA-A yang berpotensi memperberat kejang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tetanospasmin bekerja di prasinaps (memblokir pelepasan neurotransmitter inhibisi), bukan merusak reseptor asetilkolin pascasinaps (patogenesis miastenia gravis); selain itu, penisilin G bersifat antagonis reseptor GABA-A yang justru dapat memperberat spasme tetanus.",
+        "B": "BENAR. Tetanospasmin bermigrasi secara retrograd ke medula spinalis dan membelah sinaptobrevin (VAMP-2) pada interneuron inhibisi sehingga menghentikan pelepasan GABA dan glisin; tata laksana terbaik badai otonom adalah magnesium sulfat IV bersama benzodiazepin, serta antibiotik terpilih adalah metronidazol (menghindari antagonisme GABA-A oleh penisilin G).",
+        "C": "SALAH. Sekalipun beta-bloker seperti propranolol pernah dipakai secara historis, beta-bloker murni (terutama non-selektif) dapat memicu hipotensi refrakter, henti jantung mendadak, dan vasokonstriksi alfa tak terlawan pada badai otonom tetanus; seftriakson juga tidak lebih unggul dibanding metronidazol.",
+        "D": "SALAH. Tetanospasmin menghambat pelepasan GABA dan glisin di interneuron inhibisi (sel Renshaw), bukan merusak sel piramidal korteks secara langsung; penggunaan aminoglikosida tidak efektif terhadap kuman anaerob C. tetani.",
+        "E": "SALAH. Toksin tetanus tidak memblokir kanal natrium maupun menghambat pelepasan asetilkolin di taut neuromuskular (itu adalah mekanisme toksin botulinum yang menyebabkan paralisis flaksid, bukan spasme spastik), dan vankomisin bukan antibiotik pilihan pertama untuk Clostridium tetani."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang ahli geologi berusia 34 tahun berencana melakukan tugas lapangan selama 6 minggu ke Kabupaten Mimika, Papua (endemis P. falciparum dan P. vivax resisten klorokuin). Riwayat medisnya meliputi gangguan ansietas menyeluruh yang diterapi sertralin, epilepsi fokal terkontrol dengan levetirasetam, penyakit ginjal kronik stadium 4 (eGFR 24 mL/menit/1,73 m2), serta defisiensi G6PD terkonfirmasi (aktivitas enzim 18%). Regimen kemoprofilaksis malaria manakah yang paling tepat dan aman untuk diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Primakuin 30 mg basa/hari dimulai 1 hari sebelum berangkat hingga 7 hari setelah kembali",
+        "B": "Atovakuon-proguanil 250/100 mg/hari dimulai 1-2 hari sebelum berangkat hingga 7 hari setelah kembali",
+        "C": "Meflokuin 250 mg sekali seminggu dimulai 2 minggu sebelum berangkat hingga 4 minggu setelah kembali",
+        "D": "Doksisiklin 100 mg/hari dimulai 1-2 hari sebelum berangkat, setiap hari selama di Papua, dan dilanjutkan hingga 4 minggu setelah keluar dari daerah endemis",
+        "E": "Klorokuin fosfat 500 mg (300 mg basa) sekali seminggu dimulai 1 minggu sebelum berangkat hingga 4 minggu setelah kembali"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pemilihan kemoprofilaksis malaria harus mempertimbangkan pola resistensi daerah tujuan serta profil kontraindikasi komorbid pelancong. Di wilayah Mimika, Papua yang endemis P. falciparum dan P. vivax resisten klorokuin, klorokuin tidak lagi dapat digunakan. Pada pasien ini, meflokuin dikontraindikasikan karena riwayat gangguan ansietas dan epilepsi, primakuin terlarang karena defisiensi enzim G6PD (18%), dan atovakuon-proguanil juga dikontraindikasikan karena eGFR <30 mL/menit/1,73 m2 akibat akumulasi proguanil. Doksisiklin 100 mg/hari (eliminasi dominan hepatobilier/intestinal, aman pada gagal ginjal kronik, G6PD defisien, dan epilepsi) menjadi satu-satunya pilihan yang aman dan efektif bila diminum mulai 1-2 hari sebelum keberangkatan hingga 4 minggu pascakepulangan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Primakuin dikontraindikasikan untuk kemoprofilaksis pada pasien dengan defisiensi G6PD bermakna (18%) karena memicu anemia hemolitik akut.",
+        "B": "SALAH. Atovakuon-proguanil dikontraindikasikan pada pasien dengan eGFR atau klirens kreatinin <30 mL/menit karena risiko akumulasi metabolit sikloguanil yang menyebabkan pansitopenia dan toksisitas.",
+        "C": "SALAH. Meflokuin dikontraindikasikan pada pasien dengan riwayat gangguan psikiatri (termasuk gangguan cemas/depresi) maupun riwayat kejang/epilepsi.",
+        "D": "BENAR. Doksisiklin 100 mg/hari aman bagi pasien CKD tahap lanjut tanpa penyesuaian dosis, tidak memicu hemolisis pada defisiensi G6PD, aman pada gangguan cemas/epilepsi, dan efektif terhadap P. falciparum serta P. vivax resisten klorokuin di Papua.",
+        "E": "SALAH. Klorokuin sudah mengalami resistensi luas baik oleh P. falciparum maupun P. vivax di wilayah Papua sehingga tidak efektif sebagai kemoprofilaksis."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun dengan berat badan 25 kg dibawa ke IGD karena demam tinggi mendadak selama 4 hari, namun sejak 6 jam terakhir demam turun disertai anak tampak lemas, gelisah, dan tangan serta kaki teraba dingin. Sehari sebelumnya pasien sempat mengalami mimisan ringan. Pada pemeriksaan fisik didapatkan keadaan umum apatis, tekanan darah 80/60 mmHg, nadi 136 kali/menit teraba lemah dan cepat, frekuensi napas 28 kali/menit, suhu 36,2°C, waktu pengisian kapiler >3 detik, dan hepar teraba 2 cm di bawah arkus kostarum. Pemeriksaan laboratorium menunjukkan Hb 15,8 g/dL, hematokrit 49%, leukosit 3.100/µL, dan trombosit 32.000/µL. Apakah tata laksana awal yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian cairan rumatan kristaloid 3 mL/kgBB/jam intravena",
+        "B": "Resusitasi cairan kristaloid 20 mL/kgBB intravena dalam 15–30 menit",
+        "C": "Transfusi konsentrat trombosit segera 10 mL/kgBB intravena",
+        "D": "Pemberian cairan koloid 30 mL/kgBB intravena bolus cepat",
+        "E": "Pemberian vasopresor norepinefrin intravena secara kontinu"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami Demam Berdarah Dengue (DBD) derajat III atau Sindrom Syok Dengue (DSS) yang ditandai oleh penurunan suhu mendadak pada hari ke-4, hemokonsentrasi (Ht 49%), trombositopenia berat, serta tanda kegagalan sirkulasi berupa hipotensi, takikardia dengan nadi lemah, dan akral dingin. Tata laksana kegawatdaruratan utama adalah pemulihan volume intravaskular segera menggunakan cairan kristaloid isotonik seperti Ringer Laktat atau Ringer Asetat sebanyak 10–20 mL/kgBB dalam 15–30 menit, diikuti pemantauan tanda vital dan hematokrit secara berkala.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian cairan rumatan 3 mL/kgBB/jam ditujukan untuk pasien DBD tanpa syok atau fase pemeliharaan setelah syok teratasi, bukan untuk resusitasi awal kondisi syok hipovolemik.",
+        "B": "BENAR. Pada Demam Berdarah Dengue derajat III (Sindrom Syok Dengue), terjadi kegagalan sirkulasi akibat kebocoran plasma masif sehingga resusitasi cairan kristaloid isotonik 10–20 mL/kgBB dalam 15–30 menit merupakan langkah awal penyelamat nyawa untuk mengembalikan perfusi jaringan.",
+        "C": "SALAH. Transfusi trombosit tidak diindikasikan sebagai terapi awal syok dan umumnya tidak diperlukan kecuali terdapat perdarahan masif yang tidak terkendali atau persiapan tindakan invasif tertentu.",
+        "D": "SALAH. Koloid diberikan apabila syok tidak membaik setelah resusitasi kristaloid adekuat atau pada syok berat (derajat IV) dengan dosis standar 10–20 mL/kgBB, bukan bolus cepat 30 mL/kgBB sebagai lini pertama.",
+        "E": "SALAH. Vasopresor seperti norepinefrin tidak boleh diberikan sebelum volume intravaskular dikoreksi melalui resusitasi cairan karena dapat memperburuk hipoperfusi jaringan dan asidosis."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun dibawa orangtuanya ke poliklinik dengan keluhan nyeri pada buah zakar sejak 3 hari yang lalu. Keluhan disertai demam. 2 minggu yang lalu pasien mengalami pembengkakkan daerah pipi disertai demam. Tanda vital : BP 100/70 mmHg, HR 88x/menit, RR 18x/menit, Suhu 38 C. Pemeriksaan status lokalis skrotum bengkak, eritem. Nyeri berkurang saat testis diangkat. Pemeriksaan urinalisa dalam batas normal. Apakah tatalaksana farmakologis yang dapat diberikan ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NSAID oral",
+        "B": "Antibiotik oral",
+        "C": "Kompres dingin skrotum",
+        "D": "Antivirus oral",
+        "E": "Detorsi manual"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Antivirus oral). Ringkasan klinis: K L A S I F I K A S I EPIDIDIMO-ORCHITIS DEFINISI ETIOLOGI FAKTOR RISIKO Inflamasi pada testis dan epididimis ;  Chlamydia ;  Neisseria gonore ;  E. coli ;  Virus (komplikasi mumps) ;  Imunisasi gondongan yang tidak adekuat ;  Usia lanjut (lebih dari 45 tahun) ;  Infeksi saluran kemih berulang ;  Kelainan saluran kemih ;  IMS : 1. Berganti-ganti pasangan 2. Riwayat penyakit menular seksual pada pasangan 3. Riwayat gonore atau penyakit menular seksual lainnya NYERI SKROTUM 3A Sumber : Buku ajar ilmu bedah,ed.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. NSAID oral kurang tepat karena Preileal Tidak tepat.",
+        "B": "SALAH. Antibiotik oral kurang tepat karena Postileal Tidak tepat.",
+        "C": "SALAH. Kompres dingin skrotum kurang tepat karena Pelvis Tidak tepat.",
+        "D": "BENAR. Antivirus oral merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Detorsi manual kurang tepat karena Parakolik Tidak tepat."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "Seorang anak perempuan berusia 12 tahun dibawa oleh orangtua ke poli anak dengan keluhan BAK berwarna seperti air cucian daging. Keluhan disertai bengkak pada sekitar mata. Pemeriksaan fisik TD 159/89 mmHg, HR 98 x/menit, RR 20 x/menit, T 36,6˚C. Pemeriksaan urinalisis didapatkan hematuria dan proteinuria (++), ASTO meningkat dan komplemen C3 menurun. Ibu pasien mengatakan anak alergi obat amoxicillin. Apakah tatalaksana definitif yang bisa diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoxicillin 50 mg/kgBB/hari 3 dosis selama 10 hari",
+        "B": "Amoxicilin 25mg/kgBB/hari 3 dosis selama 10 hari",
+        "C": "Eritromisin 20mg/kgBB/hari 3 dosis selama 10 hari",
+        "D": "Eritromisin 30 mg/kgBB/hari 3 dosis selama 10 hari",
+        "E": "Captopril 12,5 mg per oral"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Eritromisin 30 mg/kgBB/hari 3 dosis selama 10 hari). Ringkasan klinis: Non Farmakologis ;  Tirah baring ;  Restriksi sodium: 2-3 mEq/kgBB/hari ;  Restriksi cairan bila dijumpai edema generalisata (1 liter/hari) ;  Protein dibatasi bila kadar ureum meninggi: 0,5-1 g/kgBB/hari (pada anak diusahakan cukup protein agar tidak mempengaruhi tumbuh kembang) Tatalaksana Awal Diuretik → golongan loop-diuretic (Furosemide) bila ada tanda retensi cairan (edema) berat dan hipertensi Sumber : Pedoman Pelayanan Medik IDAI, 2011 GNAPS 3A Tatalaksana Defenitif ANTIBIOTIK ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoxicillin 50 mg/kgBB/hari 3 dosis selama 10 hari kurang tepat karena Kurang tepat, pasien alergi amoxicillin.",
+        "B": "SALAH. Amoxicilin 25mg/kgBB/hari 3 dosis selama 10 hari kurang tepat karena Kurang tepat, pasien alergi amoxicillin dan dosis tidak tepat.",
+        "C": "SALAH. Eritromisin 20mg/kgBB/hari 3 dosis selama 10 hari kurang tepat karena Kurang tepat, pasien alergi amoxicillin dan dosis tidak tepat.",
+        "D": "BENAR. Eritromisin 30 mg/kgBB/hari 3 dosis selama 10 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Captopril 12,5 mg per oral kurang tepat karena Kurang tepat, captopril (ACE-i) Adalah terapisimptomatis."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang anak perempuan berusia 5 tahun dibawa ke IGD RS oleh ibunya karena penurunan kesadaran. Sebelumnya, pasien mengeluhkan nyeri perut dan muntah beberapa kali. Dalam 1 bulan terakhir, pasien menjadi banyak makan namun berat badan menurun, dan sering buang air kecil. Pemeriksaan fisik kesadaran somnolen, HR 120x/menit, T 38,6 C, RR 35x/menit pola pernapasan Kussmaul. Pemeriksaan GDS 300 mg/dL, keton urin (+). Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Insulin IV 0,05 U/kgBB/jam",
+        "B": "Rapid acting insulin SC",
+        "C": "Metformin PO",
+        "D": "Dextrose 10% 10-20 mL/kgBB/jam",
+        "E": "NaCl IV 0,9% 20 mL/kgBB/jam"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (NaCl IV 0,9% 20 mL/kgBB/jam). Ringkasan klinis: K L A S I F I K A S I FAKTOR RESIKO ;  kontrol metabolik buruk ;  riwayat KAD sebelumnya ;  anak yang tidak menggunakan insulin ;  gadis remaja atau peripubertas ;  anak dengan gangguan makan (eating disorders) ;  infeksi Kegawatdaruratan pada Diabetes Mellitus tipe 1 Sumber : UKK Endokrinologi Anak dan Remaja, IDAI - World Diabetes Foundation 2015 KETOASIDOSIS DIABETIKUM 3B Gejala Klasik DM ;  Dehidrasi, dengan derajat yang bervariasi ;  Takikardi, hipotensi, turgor kulit menurun dan syok ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Insulin IV 0,05 U/kgBB/jam kurang tepat karena Insulin 1-2 jam setelah rehidrasi cairan.",
+        "B": "SALAH. Rapid acting insulin SC kurang tepat karena Salah rute pemberian.",
+        "C": "SALAH. Metformin PO kurang tepat karena Obat salah dan pasien penurunan kesadaran tidakboleh diberikan PO.",
+        "D": "SALAH. Dextrose 10% 10-20 mL/kgBB/jam kurang tepat karena Jenis cairan salah.",
+        "E": "BENAR. NaCl IV 0,9% 20 mL/kgBB/jam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Endokrinologi & Metabolik Anak",
+      "pertanyaan": "Seorang bayi perempuan usia 14 hari terdiagnosis hipotiroid kongenital primer setelah hasil konfirmasi serum menunjukkan kadar TSH 128 mIU/L dan FT4 0,4 ng/dL. Anda segera meresepkan terapi levotiroksin oral dosis awal 12 mcg/kgBB/hari sekali sehari. Apakah edukasi cara pemberian obat dan target pencapaian biokimia awal yang paling tepat disampaikan kepada orang tua?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Larutkan tablet bersama susu kedelai agar tercapai target TSH normal dalam seminggu",
+        "B": "Gerus tablet dengan sedikit air atau ASI serta targetkan FT4 paruh atas dalam dua minggu",
+        "C": "Berikan tablet bersama suplemen zat besi dan targetkan FT4 normal dalam enam minggu",
+        "D": "Campurkan serbuk obat ke dalam satu botol penuh susu formula sebelum tidur malam",
+        "E": "Simpan larutan obat yang telah digerus di lemari es untuk pemakaian selama satu minggu"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada hipotiroid kongenital primer, dosis awal levotiroksin adalah 10-15 mcg/kgBB/hari sekali sehari untuk menormalkan status tiroid secepat mungkin dan mencegah disabilitas intelektual. Orang tua perlu diedukasi agar menggerus tablet segera sebelum diminumkan dengan beberapa mililiter air atau ASI, serta tidak mencampurnya ke dalam botol susu penuh atau mengonsumsinya bersamaan dengan susu formula kedelai, zat besi, maupun kalsium yang menghambat penyerapan. Pemantauan awal fungsi tiroid dilakukan 2 minggu setelah memulai terapi dengan target kadar FT4 berada di separuh atas rentang rujukan usia, sementara kadar TSH diharapkan ternormalisasi dalam 4 minggu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Protein kedelai mengikat levotiroksin di saluran cerna sehingga menghambat absorpsi obat, sedangkan normalisasi TSH membutuhkan waktu hingga 4 minggu.",
+        "B": "BENAR. Tablet levotiroksin digerus dengan sedikit air atau ASI dan diberikan terpisah dari zat pengganggu absorpsi (kedelai, besi, kalsium), dengan target FT4 mencapai paruh atas rentang normal dalam 2 minggu.",
+        "C": "SALAH. Suplemen zat besi mengganggu penyerapan levotiroksin secara signifikan, dan target perbaikan FT4 dalam 6 minggu terlalu lambat bagi perkembangan neurokognitif bayi.",
+        "D": "SALAH. Pencampuran obat ke dalam satu botol penuh susu berisiko membuat dosis tidak tuntas apabila bayi tidak menghabiskan seluruh susunya.",
+        "E": "SALAH. Suspensi racikan levotiroksin tidak stabil dan kadar obatnya cepat rusak bila disimpan dalam bentuk cair sehingga pemberian harus segar setiap hari."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dibawa orang tuanya ke puskesmas karena merasa lemas dan BAB cair disertai darah sejak 3 hari yang lalu. Diketahui anak habis berlibur ke pulau Sulawesi. Dari pemeriksaan didapatkan HR 100x/menit, TD 100/70 mmHg, S 36.5 C, RR 20x/menit, pemeriksaan feses mikroskopis tampak telur dengan spina di pinggir. BB anak 10 kg. Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prazikuantel 400 mg",
+        "B": "Albendazole 400 mg",
+        "C": "Mebendazole 500 mg",
+        "D": "Mebendazole 100 mg",
+        "E": "Pirantel pamoat 100 mg"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Prazikuantel 400 mg). Ringkasan klinis: Sumber : Nelson pediatric 21st ed, 2020 SCHISTOSOMIASIS JENIS TATALAKSANA Schistosoma mansoni Prazikuantel 40 mg/kgBB terbagi 2 dosis Schistosoma haematobium Prazikuantel 40 mg/kgBB terbagi 2 dosis Schistosoma japonicum Prazikuantel 60 mg/kgBB terbagi 3 dosis 4 Nematoda Strongiloidiasis Hookworm Trichuriasis Ascariasis Enterobiasis Strongyloides Stercoralis AncylostomaDuodenale NecatorAmericanus Trichiuris Trichuria Ascaris Lumbricoides Enterobius vermicularis Penularan Tidak pakai alas kaki, sanitasi kurang Keluar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Prazikuantel 400 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Albendazole 400 mg kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Mebendazole 500 mg kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Mebendazole 100 mg kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Pirantel pamoat 100 mg kurang tepat karena Tidak tepat."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang perempuan berusia 31 tahun dengan HIV (CD4 34 sel/µL) dirawat untuk toksoplasmosis serebral dengan rejimen pirimetamin, sulfadiazin, dan leukovorin. Pada hari ke-7 terapi, pasien mengalami demam baru disertai ruam makulopapular gatal menyeluruh tanpa keterlibatan mukosa atau bula kulit, serta hitung trombosit turun ringan menjadi 115.000/µL. Fungsi ginjal dan hati normal. Dokter memutuskan memodifikasi rejimen pengobatan. Perubahan terapi dan rasionalisasi farmakologis manakah yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengganti leukovorin menjadi asam folat 5 mg/hari sambil menurunkan dosis sulfadiazin menjadi separuhnya",
+        "B": "Menghentikan pirimetamin dan sulfadiazin, lalu melanjutkan terapi tunggal dengan klindamisin intravena 600 mg tiap 6 jam",
+        "C": "Mengganti pirimetamin dan sulfadiazin ke kotrimoksazol intravena dosis tinggi sambil mempertahankan leukovorin",
+        "D": "Mengganti sulfadiazin dengan klindamisin 600 mg tiap 6 jam sambil meneruskan pirimetamin dan leukovorin karena asam folinat memulihkan sumsum tulang manusia tanpa menyelamatkan parasit",
+        "E": "Mengganti sulfadiazin ke klindamisin dan menghentikan leukovorin karena klindamisin tidak menghambat folat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pirimetamin bekerja menghambat enzim dihidrofolat reduktase (DHFR) pada Toxoplasma gondii maupun manusia, sehingga berpotensi kuat memicu pansitopenia megaloblastik pada pejamu. Leukovorin (asam folinat) diberikan bersamaan karena sudah berada dalam bentuk tereduksi di bawah blokade DHFR dan dapat digunakan oleh sel sumsum tulang manusia, sedangkan T. gondii tidak memiliki sistem transpor untuk mengasimilasi asam folinat eksogen (berbeda dengan asam folat yang tidak boleh diberikan). Apabila timbul alergi terhadap sulfadiazin, rejimen alternatif lini kedua dengan efikasi setara adalah mengganti sulfadiazin dengan klindamisin sembari mempertahankan pirimetamin dan leukovorin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengganti leukovorin (asam folinat) menjadi asam folat tidak dibenarkan karena asam folat membutuhkan enzim DHFR untuk diaktifkan, dan asam folat eksogen dapat dimanfaatkan oleh T. gondii sehingga menurunkan efikasi pirimetamin; selain itu, ruam akibat sulfadiazin belum ditangani.",
+        "B": "SALAH. Penghentian pirimetamin sambil memberikan monoterapi klindamisin menghasilkan tingkat kegagalan terapi dan relaps toksoplasmosis serebral yang sangat tinggi.",
+        "C": "SALAH. Pemberian kotrimoksazol pada pasien yang baru mengalami reaksi hipersensitivitas berat terhadap sulfadiazin berisiko tinggi menimbulkan reaksi silang sulfonamid yang lebih berbahaya.",
+        "D": "BENAR. Pada hipersensitivitas sulfadiazin, komponen sulfadiazin diganti menjadi klindamisin (tetap bersama pirimetamin), dan leukovorin (asam folinat) wajib dipertahankan karena dapat langsung masuk ke jalur sintesis purin/pirimidin sel pejamu melewati blokade DHFR tanpa dapat digunakan oleh T. gondii.",
+        "E": "SALAH. Penghentian leukovorin saat pirimetamin masih diberikan akan menyebabkan pansitopenia megaloblastik berat akibat blokade sintesis DNA pada sumsum tulang pejamu."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pediatri - Gastroenterohepatologi",
+      "pertanyaan": "Anak laki-laki berusia 11 tahun berasal dari daerah terdampak banjir dibawa ke IGD karena buang air besar sangat cair berwarna putih keruh seperti air cucian beras lebih dari 20 kali sejak 8 jam lalu. Anak tampak sangat lemah, mata sangat cekung, turgor kulit kembali sangat lambat, akral dingin, dan nadi lemah cepat. Analisis gas darah menunjukkan pH 7,16, pCO2 24 mmHg, dan HCO3- 9 mEq/L. Selain resusitasi cairan intravena cepat dengan Ringer Laktat, terapi antibiotik spesifik apakah yang direkomendasikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Azitromisin dosis tunggal oral setelah muntah dan syok teratasi",
+        "B": "Metronidazol intravena dosis muatan selama lima hari berturut-turut",
+        "C": "Sefazolin intravena setiap delapan jam sampai diare berhenti total",
+        "D": "Amoksisilin-klavulanat oral selama tujuh hari pascarehidrasi awal",
+        "E": "Vankomisin oral empat kali sehari untuk mengatasi infeksi mukosa"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diare cair profus menyerupai air cucian beras pasca-bencana banjir dengan dehidrasi berat dan asidosis metabolik berat (kehilangan bikarbonat masif melalui tinja) sangat khas untuk kolera akibat enterotoksin Vibrio cholerae. Pilar utama tata laksana tetap rehidrasi intravena cepat (Ringer Laktat 100 mL/kgBB dalam 3 jam pada anak >1 tahun) untuk mengembalikan perfusi dan mengoreksi asidosis. Setelah syok teratasi dan muntah berhenti, pemberian antibiotik yang tepat seperti azitromisin dosis tunggal oral (20 mg/kgBB, maksimal 1 g) atau doksisiklin terbukti mengurangi volume tinja hingga 50%, mempersingkat lama rawat, serta menghentikan penularan lingkungan dalam 48 jam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Azitromisin dosis tunggal oral (20 mg/kgBB, maksimal 1 gram) merupakan pilihan utama yang aman dan efektif untuk memperpendek durasi diare serta ekskresi Vibrio cholerae pada anak.",
+        "B": "SALAH. Metronidazol digunakan untuk infeksi protozoa atau bakteri anaerob, bukan untuk mengatasi diare sekretorik masif akibat enterotoksin Vibrio cholerae.",
+        "C": "SALAH. Sefalosporin generasi pertama seperti sefazolin tidak memiliki efikasi klinis yang adekuat untuk menurunkan durasi diare maupun ekskresi bakteri pada kolera.",
+        "D": "SALAH. Amoksisilin-klavulanat bukan pilihan lini pertama pada kolera dan memiliki tingkat resistensi maupun kegagalan bersihan mikrobiologis yang tinggi.",
+        "E": "SALAH. Vankomisin oral hanya ditujukan untuk kolitis pseudomembranosa akibat Clostridioides difficile dan tidak aktif terhadap bakteri gram negatif Vibrio cholerae."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang pasien berusia 40 tahun dirawat di ICU dengan tetanus generalisata berat dan telah menerima imunoglobulin tetanus manusia (HTIG) 500 IU IM, metronidazol IV, diazepam infus, serta debridemen luka. Setelah 5 hari perawatan, keluarga menanyakan mengapa spasme otot masih terus berlangsung walaupun HTIG sudah diberikan, serta apakah pasien masih memerlukan vaksinasi tetanus setelah pulih. Penjelasan manakah yang paling akurat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HTIG bekerja menembus sawar darah otak untuk melepaskan ikatan tetanospasmin dari medula spinalis dalam 48 jam, sedangkan infeksi tetanus alami sudah memberikan imunitas permanen tanpa perlu vaksinasi ulang",
+        "B": "HTIG hanya menetralisasi toksin bebas yang belum terikat pada saraf sehingga spasme menetap hingga ujung saraf beregenerasi; selain itu penyakit tetanus tidak membentuk kekebalan alami sehingga vaksinasi toksoid lengkap wajib diberikan di sisi tubuh terpisah",
+        "C": "HTIG hanya mengeliminasi toksin yang sudah masuk ke intraseluler saraf sehingga perlu diulang setiap minggu, sementara vaksinasi aktif ditunda selama 6 bulan pasca-sembuh",
+        "D": "HTIG mencegah sintesis toksin baru oleh C. tetani secara langsung seperti antibiotik, sedangkan pemberian vaksin toksoid tidak lagi dibutuhkan jika pasien sudah melewati fase kritis ICU",
+        "E": "HTIG dan vaksin toksoid tetanus harus dicampur dalam satu spuit pada otot deltoid yang sama agar terbentuk kompleks imun yang mempercepat klirens toksin saraf"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada tetanus klinis yang sudah bermanifestasi, tetanospasmin yang telanjur berikatan dengan gangliosida prasinaps dan mengalami internalisasi ke interneuron inhibisi tidak dapat dinetralisasi oleh imunoglobulin tetanus manusia (HTIG). HTIG (dosis tunggal 500 IU IM) hanya efektif mengikat toksin bebas di sirkulasi dan area luka guna mencegah perburukan klinis lebih lanjut, sementara pemulihan dari spasme memerlukan waktu berminggu-minggu hingga terjadi pembentukan tunas terminal akson baru. Selain itu, jumlah toksin yang dibutuhkan untuk menimbulkan tetanus fatal sangat kecil dan tidak bersifat imunogenik, sehingga pasien wajib memperoleh seri imunisasi aktif toksoid tetanus (Td/Tdap) di lokasi anatomi berbeda dari penyuntikan HTIG.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. HTIG tidak mampu melintasi sawar darah otak dan tidak dapat menghentikan de novo pelepasan toksin dari luka tanpa antibiotik/debridemen, sehingga penahanan kejang tetap bergantung pada benzodiazepin/MgSO4 serta regenerasi terminal saraf.",
+        "B": "BENAR. HTIG hanya mengikat toksin bebas sebelum memasuki terminal saraf (toksin yang sudah terikat dan terinternalisasi di SSP bersifat ireversibel hingga terbentuk tunas saraf baru), sementara jumlah toksin penyebab tetanus klinis terlalu kecil untuk memicu kekebalan alami sehingga vaksinasi aktif lengkap (Td/Tdap) di lokasi terpisah tetap wajib diberikan.",
+        "C": "SALAH. Justru sebaliknya: HTIG hanya dapat menetralisasi toksin bebas (belum terikat) di sirkulasi dan jaringan luka, dan dosis ulang HTIG berulang kali tidak akan melepaskan toksin yang telah masuk ke dalam sel saraf.",
+        "D": "SALAH. Infeksi tetanus alami tidak memberikan kekebalan seumur hidup karena dosis letal tetanospasmin jauh di bawah ambang imunogenik yang dibutuhkan untuk merangsang pembentukan antibodi pelindung.",
+        "E": "SALAH. Pencampuran HTIG dan toksoid tetanus dalam satu spuit atau di sisi otot yang sama akan menyebabkan antibodi pasif HTIG langsung menetralisasi antigen toksoid sebelum memicu respons imun aktif."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 9 tahun datang dengan orangtuanya ke puskesmas dengan keluhan lubang hidung kanan tersumbat sejak 3 hari setelah berenang di sungai. Pasien mengeluhkan sumbatannya semakin memberat, saat ini keluhan disertai keluar cairan kental kekuningan berbau dari hidung kanan. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan hidung kanan didapatkan mukosa hiperemis, konka edem, sekret purulent, dan terlihat adanya lintah pada cavum nasi. Setelah diberi tetes air tembakau, lintah berhasil diekstraksi dari hidung. Apa tatalaksana selanjutnya pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan antibiotik oral 5 hari",
+        "B": "Berikan tetes dekongestan",
+        "C": "Berikan kembali tetes air tembakau",
+        "D": "Ekstraksi dengan pinset bayonet",
+        "E": "Ekstraksi manual dengan hook"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Berikan antibiotik oral 5 hari). Ringkasan klinis: CORPAL NASI 4A Definisi Adanya benda yang seharusnya tidak ada di hidung. Terdapat dua jenis benda asing, yaitu benda hidup (organik) dan benda mati (anorganik). Etiologi ;  Umur: biasanya anak ≤ 5 tahun ;  Adanya kegagalan mekanisme proteksi yang normal ;  Keadaan tidur, kesadaran menurun, alkoholisme, epilepsi ;  Adanya masalah kejiwaan, emosi, dan gangguan psikiatrik Manifestasi Klinis ;  Hidung tersumbat yang tiba-tiba, umumnya unilateral ;  Terdapat hiposmia atau anosmia ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Berikan antibiotik oral 5 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Berikan tetes dekongestan kurang tepat karena Tidak perlu, terjadi infeksi sekunder diperlukanantibiotik.",
+        "C": "SALAH. Berikan kembali tetes air tembakau kurang tepat karena Tidak perlu, terjadi infeksi sekunder diperlukanantibiotik.",
+        "D": "SALAH. Ekstraksi dengan pinset bayonet kurang tepat karena Tidak tepat, benda asing sudah berhasildiekstraksi.",
+        "E": "SALAH. Ekstraksi manual dengan hook kurang tepat karena Tidak tepat, benda asing sudah berhasildiekstraksi."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang anak laki-laki berusia 7 tahun dibawa orang tuanya ke IGD RS dengan keluhan nyeri perut hebat hilang timbul sejak 1 hari lalu, muntah kehijauan 4 kali, serta tidak dapat buang air besar maupun buang angin sejak 18 jam terakhir. Dua hari sebelumnya ibu melihat cacing berukuran sekitar 20 cm berwarna putih kemerahan keluar saat anak muntah. Pemeriksaan fisik menunjukkan anak tampak kesakitan, tekanan darah 95/65 mmHg, denyut nadi 118 kali/menit, frekuensi napas 24 kali/menit, suhu 37,5°C, abdomen distensi, bising usus meningkat dengan metallic sound positif, dan teraba massa lunak memanjang di regio periumbilikal. Foto polos abdomen 3 posisi memperlihatkan gambaran air-fluid level bertingkat (step-ladder). Tatalaksana awal yang paling tepat di IGD adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian albendazol 400 mg dosis tunggal segera secara oral",
+        "B": "Pemberian pirantel pamoat dosis tinggi dan laksatif stimulan",
+        "C": "Dekompresi pipa nasogastrik (NGT), resusitasi cairan intravena, puasa, dan konsul bedah",
+        "D": "Pemberian loperamid intravena untuk menghentikan muntah dan hiperperistaltik",
+        "E": "Pemberian mebendazol 2 x 100 mg per oral tanpa dekompresi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kolik abdomen, muntah hijau, obstipasi, distensi abdomen, bising usus metallic sound, massa periumbilikal, dan gambaran step-ladder pada foto abdomen disertai riwayat keluarnya cacing berukuran ~20 cm menunjukkan ileus obstruktif akibat bolus Ascaris lumbricoides. Tatalaksana awal di IGD harus berfokus pada stabilisasi kegawatdaruratan bedah berupa puasa, resusitasi cairan dan koreksi elektrolit intravena, dekompresi lambung dengan NGT, serta konsultasi bedah anak. Obat antelmintik oral baru diberikan setelah fase obstruksi akut teratasi dan pasase usus kembali normal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian antelmintik oral seperti albendazol dikontraindikasikan sementara saat pasien mengalami obstruksi usus akut dan muntah berulang karena berisiko memperburuk sumbatan oleh massa cacing mati.",
+        "B": "SALAH. Pirantel pamoat menyebabkan paralisis spastik cacing dan tidak boleh diberikan bersama laksatif pada kondisi ileus obstruktif mekanik karena dapat memicu perforasi usus.",
+        "C": "BENAR. Pada ileus obstruktif akibat bolus Ascaris lumbricoides, stabilisasi kegawatdaruratan awal meliputi puasa, resusitasi cairan intravena, dekompresi pipa nasogastrik (NGT), dan konsultasi bedah.",
+        "D": "SALAH. Loperamid merupakan antimotilitas yang justru memperberat ileus obstruktif dan berisiko menyebabkan megakolon toksik atau perforasi.",
+        "E": "SALAH. Pemberian obat oral tanpa dekompresi pada ileus obstruktif tidak akan terabsorpsi dengan baik dan justru meningkatkan risiko aspirasi serta distensi usus."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 13 tahun dibawa ke puskesmas dengan keluhan demam sejak 6 hari yang lalu disertai nyeri pada lutut dan pergelangan kaki yang berpindah-pindah. Nyeri dirasakan semakin berat saat digerakkan. Dua minggu sebelumnya pasien sempat mengalami nyeri menelan dan demam, namun tidak berobat. Pada pemeriksaan fisik didapatkan suhu 38,2, N 96, dan pada auskultasi jantung terdengar murmur di apeks. Pemeriksaan laboratorium menunjukkan peningkatan LED dan ASTO positif. Apakah terapi antibiotik yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penisilin V oral selama 10 hari",
+        "B": "Azitromisin oral dosis tunggal",
+        "C": "Amoksisilin-klavulanat oral selama 7 hari",
+        "D": "Penisilin G benzatin intramuskular dosis tunggal",
+        "E": "Ceftriaxone intravena selama 5 hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Penisilin G benzatin intramuskular dosis tunggal). Ringkasan klinis: Demam Rematik ;  Penyakit autoimun yang merupakan gejala sisa dari infeksi Streptokokus Grup A yang menyebabkan inflamasi pada sendi, kulit, jantung, dll. ;  Riwayat infeksi Streptokokus Grup A sebelumnya, mis: infeksi tenggorokan, kulit, dll Infeksi SBHA: Streptokokus memiliki struktur protein M Tubuh membentuk antibodi terhadap protein M Terjadi molecular mimicry Reaksi hipersensitivitas tipe II → Katup mitral → PJR Demam Rematik Kriteria Diagnosis Berdasarkan Revised Jones Criteria (2015) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penisilin V oral selama 10 hari kurang tepat pada kasus ini (kurang efektif dibanding IM untuk eradikasi streptokokus).",
+        "B": "SALAH. Azitromisin oral dosis tunggal kurang tepat pada kasus ini (bukan lini pertama bila tidak ada alergi penisilin).",
+        "C": "SALAH. Amoksisilin-klavulanat oral selama 7 hari kurang tepat pada kasus ini (tidak direkomendasikan untuk profil ini).",
+        "D": "BENAR. Penisilin G benzatin intramuskular dosis tunggal merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Ceftriaxone intravena selama 5 hari kurang tepat pada kasus ini (tidak diperlukan pada kasus tanpa komplikasi berat)."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang wanita usia 67 tahun dibawa anaknya ke IGD RS karena tiba-tiba mengalami mual, muntah dan nyeri perut. Kemarin, pasien ke puskesmas dengan keluhan nyeri kepala dan diberikan paracetamol. Karena rasa sakit yang tidak tertahankan, pasien mengkonsumsi paracetamol sebanyak 10 tablet dalam 1 hari ini. Diketahui dari keluarga bahwa pasien memiliki kebiasaan mabuk-mabukan. Dari pemeriksaan fisik, TD 120/80 mmHg, HR 105x/mnt, RR 20x/mnt, T 36.6 C, sklera ikterik (+/+), konjungtiva anemis (-/-), hepar teraba saat di palpasi, nyeri tekan kuadran kanan atas (+). Apakah tatalaksana yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "N-acetyl-p-benzoquinoneimine",
+        "B": "Etanol",
+        "C": "N-asetilsistein",
+        "D": "Fenobarbital",
+        "E": "Nalokson"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (N-asetilsistein). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com KERACUNAN PARACETAMOL UCIT8483 K L A S I F I K A S I KERACUNAN PARACETAMOL Etiologi : Akumulasi dari salah satu metabolit paracetamol yaitu N-acetyl-p- benzoquinoneimine (NAPQI). Terjadi karena overdosis, pada pasien malnutrisi atau peminum alkohol kronis Dosis maksimal paracetamol adalah sekitar 75 mg/kg atau 4 gram dalam 24 jam. Anamnesis : ;  Riwayat konsumsi paracetamol melampaui dosis toksik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. N-acetyl-p-benzoquinoneimine kurang tepat karena Metabolit berbahaya dari paracetamol.",
+        "B": "SALAH. Etanol kurang tepat karena Antidotum metanol.",
+        "C": "BENAR. N-asetilsistein merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Fenobarbital kurang tepat karena kerusakan ginjal yang reversible akibat berbagai macam penyebab baik pre renal, renal, post renal 0813 3723 4987 UCIT8483.",
+        "E": "SALAH. Nalokson kurang tepat karena Antidotum opioid."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 58 tahun dirawat di ICU akibat syok septik sekunder dari peritonitis perforasi pasca-operasi. Status volume intravaskular pasien telah dinilai adekuat dengan tidak adanya responsivitas cairan pada uji passive leg raising maupun pulse pressure variation (PPV 6%). Infus norepinefrin telah dititrasi hingga mencapai dosis 0,42 µg/kgBB/menit, namun MAP masih bertahan di angka 53 mmHg dan kadar laktat serum meningkat dari 3,8 menjadi 5,2 mmol/L. Berdasarkan pedoman Surviving Sepsis Campaign 2021, apakah langkah farmakologis lanjutan yang paling tepat untuk menstabilkan hemodinamik pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menaikkan dosis norepinefrin secara tunggal hingga 1,5 µg/kgBB/menit tanpa menambahkan agen lain",
+        "B": "Menambahkan infus vasopresin hingga 0,03 unit/menit serta memberikan hidrokortison intravena 200 mg/hari",
+        "C": "Menambahkan fenilefrin dan dobutamin secara bersamaan sebelum mengevaluasi kebutuhan steroid",
+        "D": "Memberikan bolus albumin 20% sebanyak 500 mL berulang kali hingga tekanan darah mencapai target",
+        "E": "Menghentikan norepinefrin dan menggantinya dengan infus dopamin dosis tinggi 20 µg/kgBB/menit"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada syok septik refrakter di mana MAP gagal dipertahankan >= 65 mmHg meski resusitasi volume sudah optimal dan dosis norepinefrin telah mencapai kisaran 0,25-0,5 µg/kgBB/menit, eskalasi vasopresor multimodal lebih dianjurkan daripada eskalasi dosis tunggal norepinefrin secara berlebihan. Penambahan vasopresin (dosis tetap maksimal 0,03 unit/menit) bekerja melalui reseptor V1 otot polos vaskular yang tetap responsif meskipun reseptor alfa-adrenergik mengalami desensitisasi akibat asidosis dan sitokin. Selain itu, pemberian kortikosteroid intravena berupa hidrokortison 200 mg/hari (50 mg tiap 6 jam atau infus kontinu) direkomendasikan untuk mempercepat resolusi syok melalui pemulihan sensitivitas katekolamin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menaikkan norepinefrin tanpa batas hingga dosis sangat tinggi meningkatkan risiko iskemia perifer, nekrosis jari, dan takiaritmia tanpa jaminan tercapainya target MAP akibat desensitisasi reseptor alfa-adrenergik.",
+        "B": "BENAR. Sesuai SSC 2021, pada pasien syok septik yang tidak mencapai target MAP dengan norepinefrin dosis sedang-tinggi (0,25-0,5 µg/kgBB/menit), direkomendasikan penambahan vasopresin (hingga 0,03 unit/menit) disertai hidrokortison intravena 200 mg/hari.",
+        "C": "SALAH. Epinefrin umumnya dipertimbangkan sebagai lini ketiga setelah vasopresin jika MAP masih belum tercapai, dan fenilefrin tidak dianjurkan secara rutin karena dapat menurunkan curah jantung serta perfusi splanknik.",
+        "D": "SALAH. Bolus albumin berulang pada pasien yang sudah tidak responsif terhadap cairan (PPV rendah dan PLR negatif) tidak akan meningkatkan curah jantung maupun MAP dan hanya berpotensi memicu kelebihan cairan.",
+        "E": "SALAH. Dopamin bukan merupakan vasopresor lini kedua pada syok septik refrakter dan justru dikaitkan dengan risiko aritmia serta mortalitas yang lebih tinggi dibandingkan norepinefrin maupun vasopresin."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pediatri (Nutrisi & Penyakit Metabolik)",
+      "pertanyaan": "Seorang anak laki-laki berusia 30 bulan dengan marasmus dan diare kronik dibawa karena kesulitan melihat saat senja hari. Pada pemeriksaan mata ditemukan bercak putih kering berbusa berbentuk segitiga pada konjungtiva bulbi temporal kedua mata tanpa ulserasi kornea. Regimen suplementasi vitamin A yang paling tepat diberikan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vitamin A 200.000 IU per oral diberikan pada hari ke-1, ke-2, dan ke-15",
+        "B": "Vitamin A 100.000 IU per oral diberikan pada hari ke-1, ke-2, dan ke-15",
+        "C": "Vitamin A 200.000 IU per oral diberikan pada hari ke-1 dan ke-15 saja",
+        "D": "Vitamin A 200.000 IU dosis tunggal per oral pada hari pertama perawatan saja",
+        "E": "Vitamin A 50.000 IU per oral diberikan setiap hari selama dua minggu berturut-turut"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Setiap anak gizi buruk harus segera mendapatkan suplementasi vitamin A dosis tinggi pada hari pertama karena cadangan retinol hepatik hampir selalu terkuras. Dosis tunggal disesuaikan dengan kelompok usia (<6 bulan: 50.000 IU; 6-11 bulan: 100.000 IU; ≥12 bulan: 200.000 IU) apabila tidak ada kelainan mata. Namun, bila ditemukan gejala xeroftalmia seperti rabun senja, bercak Bitot, ulkus kornea, atau riwayat campak dalam 3 bulan terakhir, dosis penuh sesuai usia tersebut harus diberikan tiga kali yakni pada hari ke-1, hari ke-2, dan hari ke-15 untuk mencegah kebutaan permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adanya tanda xeroftalmia (rabun senja dan bercak Bitot) pada anak usia ≥12 bulan memerlukan dosis terapeutik vitamin A 200.000 IU per oral pada hari ke-1, ke-2, dan ke-15.",
+        "B": "SALAH. Dosis 100.000 IU ditujukan untuk kelompok bayi berusia 6 hingga 11 bulan, sedangkan pasien berusia 30 bulan membutuhkan dosis 200.000 IU.",
+        "C": "SALAH. Regimen terapeutik untuk xeroftalmia harus diberikan lengkap pada hari ke-1, hari ke-2, dan hari ke-15 (tiga kali pemberian), bukan hanya dua kali.",
+        "D": "SALAH. Dosis tunggal hari pertama hanya diberikan bagi anak gizi buruk yang tidak menunjukkan gejala maupun tanda klinis defisiensi vitamin A (xeroftalmia).",
+        "E": "SALAH. Pemberian dosis 50.000 IU setiap hari selama dua minggu tidak sesuai dengan protokol bolus terapeutik WHO dan berisiko menimbulkan toksisitas vitamin A."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 44 tahun datang ke IGD RS dengan keluhan nyeri perut kanan atas terus-menerus sejak 7 hari lalu disertai demam tinggi dan penurunan nafsu makan. Tiga minggu sebelumnya pasien sempat mengalami diare berlendir dan berdarah selama beberapa hari. Pemeriksaan fisik menunjukkan tekanan darah 110/70 mmHg, denyut nadi 102 kali/menit, frekuensi napas 22 kali/menit, suhu 38,9°C, sklera subikterik, hepar teraba 3 jari di bawah arkus kosta bertepi tumpul, nyeri tekan kuadran kanan atas, dan Ludwig sign positif. USG abdomen memperlihatkan lesi hipoekoik soliter berbatas tegas berdiameter 6 cm pada lobus kanan hepar. Terapi medikamentosa lini pertama yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol 3 x 750 mg per oral selama 7–10 hari",
+        "B": "Siprofloksasin 2 x 500 mg per oral selama 14 hari",
+        "C": "Albendazol 2 x 400 mg per oral selama 28 hari",
+        "D": "Praziquantel 3 x 25 mg/kgBB per oral selama 1 hari",
+        "E": "Pirantel pamoat 10 mg/kgBB dosis tunggal per oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Nyeri kuadran kanan atas, demam, hepatomegali dengan Ludwig sign positif, riwayat disentri beberapa minggu sebelumnya, serta lesi kistik soliter di lobus kanan hepar pada USG mengarah kuat pada abses hati amuba akibat Entamoeba histolytica. Terapi medikamentosa lini pertama adalah metronidazol 3 x 750 mg selama 7–10 hari (oral atau intravena bila pasien muntah/sakit berat), dilanjutkan agen luminal untuk mengeradikasi kista di usus. Drainase perkutan hanya dipertimbangkan bila abses sangat besar (>5–10 cm), berisiko ruptur (terutama lobus kiri), atau gagal merespons terapi medikamentosa setelah 3–5 hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metronidazol 3 x 750 mg selama 7–10 hari merupakan amubisid jaringan lini pertama untuk abses hati amuba (dapat diikuti amubisid luminal seperti paromomisin).",
+        "B": "SALAH. Siprofloksasin merupakan antibiotik untuk bakteri Gram-negatif pada abses hati piogenik, tidak efektif membunuh trofozoit Entamoeba histolytica.",
+        "C": "SALAH. Albendazol jangka panjang digunakan untuk penyakit kista hidatidosa akibat Echinococcus granulosus, bukan abses hati amuba.",
+        "D": "SALAH. Praziquantel digunakan untuk infeksi trematoda dan cestoda seperti skistosomiasis atau taeniasis, bukan untuk protozoa usus dan jaringan.",
+        "E": "SALAH. Pirantel pamoat merupakan antelmintik untuk nematoda usus seperti askariasis dan oksiuriasis, tidak aktif terhadap Entamoeba histolytica."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak 5 tahun datang ke IGD dibawa ibunya karena kejang berulang sebanyak 3 kali sejak pagi ini. Ibu mengatakan 10 hari yang lalu, sekeluarga baru pulang dari liburan ke Bali dan tinggal di penginapan dekat peternakan babi. Sebelumnya anak mengalami demam tinggi dan diare dalam 3 hari terakhir. Riwayat imunisasi anak tidak lengkap. Hasil pemeriksaan fisik somnolen, TD 90/70 mmHg, HR 120x/menit, RR 35x/menit, T 38.9 C, rangsang meningeal (+), refleks patologis (+). Apakah imunisasi yang dapat diberikan untuk mencegah penyakit tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Imunisasi DPT",
+        "B": "Imunisasi PCV",
+        "C": "Imunisasi Japanese Encephalitis",
+        "D": "Imunisasi polio",
+        "E": "Imunisasi Dengue"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Imunisasi Japanese Encephalitis). Ringkasan klinis: Nama lain: Summer encephalitis Penyakit zoonosis, etiologi Japanese encephalitis virus (flavivirus Cara penularan: gigitan nyamuk Culex tritaeniorhynchus Endemis: Bali (kasus terbanyak), Kalimantan Barat, NTT, Sulawesi Utara, Yogyakarta, Jawa Barat, Jakarta Sumber: https://www.idai.or.id/artikel/klinik/imunisasi/japanese-encephalitis JAPANESE ENCEPHALITIS NAFA0568 Sumber: https://www.idai.or.id/artikel/klinik/imunisasi/japanese-encephalitis JAPANESE ENCEPHALITIS MANIFESTASI KLINIS ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imunisasi DPT kurang tepat karena Kurang tepat, bukan gejala penyakit difteri, pertussis, maupun tetanus.",
+        "B": "SALAH. Imunisasi PCV kurang tepat karena Kurang tepat, bukan gejala penyakit infeksipneumococcus (meningitis, pneumonia).",
+        "C": "BENAR. Imunisasi Japanese Encephalitis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Imunisasi polio kurang tepat karena Kurang tepat, bukan gejala polio.",
+        "E": "SALAH. Imunisasi Dengue kurang tepat karena Kurang tepat, bukan gejala infeksi dengue NAFA0568."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Pediatri - Gastroenterohepatologi",
+      "pertanyaan": "Anak perempuan berusia 7 tahun dirawat di PICU karena ikterus sejak 4 hari lalu disertai muntah dan gelisah hingga tidak mengenali orang tuanya sejak 12 jam terakhir. Pemeriksaan fisik menunjukkan somnolen-delirium, asteriksis positif, sklera ikterik, dan tanpa stigmata sirosis kronik. Laboratorium menunjukkan bilirubin total 14,2 mg/dL, SGPT 2.840 U/L, IgM anti-HAV positif, dan INR 2,4 yang tetap 2,3 setelah pemberian vitamin K intravena. Bagaimana strategi manajemen koagulopati yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tidak memberikan FFP rutin bila tanpa perdarahan agar INR tetap terpantau",
+        "B": "Transfusi FFP rutin setiap 8 jam sampai nilai INR turun di bawah 1,5",
+        "C": "Pemberian kriopresipitat dan faktor VIIa rekombinan sebagai profilaksis",
+        "D": "Penghentian vitamin K dan pemberian heparin dosis rendah untuk cegah DIC",
+        "E": "Plasmaferesis darurat tunggal guna menghilangkan antibodi anti-HAV IgM"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gagal hati akut pediatri (PALF) didefinisikan sebagai gangguan fungsi hati berat awitan akut tanpa penyakit hati kronik sebelumnya, ditandai oleh INR ≥1,5 dengan ensefalopati hepatik atau INR ≥2,0 tanpa ensefalopati yang tidak terkoreksi setelah pemberian vitamin K parenteral. Meski infeksi hepatitis A umumnya bersifat swasirna, sebagian kecil kasus dapat berkembang menjadi nekrosis hepatosit masif dengan peningkatan transaminase ribuan unit dan ensefalopati cepat. Pada PALF, koagulopati bersifat seimbang (penurunan faktor prokoagulan sekaligus antikoagulan alami) sehingga jarang berdarah spontan; FFP tidak boleh diberikan secara rutin tanpa perdarahan aktif atau prosedur invasif agar nilai INR tetap dapat dipantau sebagai indikator prognostik utama rujukan transplantasi hati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada gagal hati akut pediatri (PALF), FFP tidak diberikan secara profilaksis bila tidak ada perdarahan aktif maupun rencana tindakan invasif agar perubahan INR tetap akurat memandu keputusan transplantasi hati.",
+        "B": "SALAH. Pemberian FFP rutin pada pasien tanpa perdarahan aktif akan mengaburkan nilai INR sebagai parameter utama pemantauan fungsi sintesis hati serta meningkatkan risiko kelebihan cairan dan edema serebri.",
+        "C": "SALAH. Faktor VIIa rekombinan maupun kriopresipitat tidak direkomendasikan sebagai profilaksis rutin karena risiko trombosis vaskular dan biaya tinggi tanpa manfaat kelangsungan hidup.",
+        "D": "SALAH. Penghentian vitamin K dan pemberian heparin kontraindikatif pada gangguan sintesis faktor koagulasi hati serta akan memicu perdarahan masif yang sulit dikendalikan.",
+        "E": "SALAH. Plasmaferesis bukan terapi untuk mengeradikasi antibodi IgM anti-HAV dan tidak menjadi pengganti strategi manajemen koagulopati konservatif pada fase awal."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 21 tahun dibawa ke rumah sakit pada hari ke-12 demam dengan kondisi gelisah yang berkembang cepat menjadi stupor (GCS E2V2M5). Kultur darah saat masuk kemudian mengonfirmasi pertumbuhan Salmonella enterica serovar Typhi yang sensitif terhadap seftriakson. Saat evaluasi di ruang rawat intensif, tekanan darah pasien turun menjadi 80/50 mmHg, nadi 94 kali/menit, suhu 39,6°C, tanpa tanda peritonitis ataupun perdarahan saluran cerna pada pemeriksaan abdomen. Antibiotik seftriakson intravena dan resusitasi cairan telah berjalan adekuat. Terapi adjuvan farmakologis apakah yang terbukti menurunkan mortalitas pada kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hidrokortison intravena 50 mg setiap 6 jam selama 7 hari berturut-turut",
+        "B": "Penghentian seftriakson dan penggantian segera dengan kloramfenikol dosis maksimal",
+        "C": "Manitol 20% intravena 0,5 g/kgBB setiap 8 jam untuk menurunkan tekanan intrakranial",
+        "D": "Deksametason intravena dosis muat 3 mg/kgBB dilanjutkan 1 mg/kgBB setiap 6 jam selama 48 jam",
+        "E": "Haloperidol intravena 5 mg untuk mengendalikan delirium dan mencegah agitasi berlanjut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sekitar 10-15% pasien demam tifoid mengalami komplikasi berat berupa gangguan kesadaran (delirium, obtundasi, sopor, hingga koma) atau syok kardiovaskular akibat pelepasan sitokin proinflamasi yang dipicu oleh endotoksin Salmonella Typhi. Uji klinis acak tersamar ganda klasik menunjukkan bahwa penambahan deksametason intravena dosis tinggi (3 mg/kgBB bolus awal diikuti 1 mg/kgBB tiap 6 jam selama total 48 jam) secara drastis menurunkan mortalitas dari sekitar 50% menjadi kurang dari 10%. Pemberian kortikosteroid tidak boleh melebihi 48 jam dan harus dipastikan tidak ada tanda perforasi saluran cerna yang dapat tersamarkan gejalanya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis rendah hidrokortison (200 mg/hari) merupakan adjuvan untuk syok septik refrakter vasopresor pada umumnya, sedangkan uji klinis spesifik pada ensefalopati tifoid membuktikan penurunan mortalitas dengan deksametason dosis tinggi.",
+        "B": "SALAH. Menukar seftriakson menjadi kloramfenikol tidak mengatasi respons inflamasi hiperakut di sistem saraf pusat dan justru berisiko menimbulkan supresi sumsum tulang.",
+        "C": "SALAH. Manitol tidak diindikasikan secara rutin karena patofisiologi ensefalopati tifoid didominasi oleh toksisitas sistemik dan badai sitokin akibat endotoksin, bukan edema serebri vasogenik/sitotoksik terisolasi yang membutuhkan diuresis osmotik tanpa bukti herniasi.",
+        "D": "BENAR. Pemberian deksametason intravena dosis tinggi (3 mg/kgBB dosis muat dilanjutkan 1 mg/kgBB setiap 6 jam selama 48 jam) terbukti secara bermakna menurunkan angka kematian pada pasien demam tifoid berat dengan delirium, sopor, koma, atau syok.",
+        "E": "SALAH. Antipsikotik seperti haloperidol hanya bersifat simtomatik untuk agitasi dan tidak memperbaiki mekanisme inflamasi sistemik yang mendasari syok maupun penurunan kesadaran pada tifoid berat."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Pasien berusia 18 bulan dibawa ke posyandu untuk penimbangan rutin. Pada pengukuran berat badan dan panjang badan lebih rendah dibanding anak seusianya. Pada grafik pertumbuhan, indeks berat badan dan panjang badan bayi terletak di bawah garis merah. Ibu mengatakan bayi mau diberi ASI 4x/hari. Pada pemeriksaan tanda vital HR 120x/menit, HR 36x/menit, T 36.9 C. Pemeriksaan fisik bayi tampak iga gambang, rambut jagung, mata cekung (-), edema (-). Pemeriksaan glukosa darah 48 mg/dL. Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Resomal oral",
+        "B": "F100",
+        "C": "IV dextrose",
+        "D": "IV kristaloid",
+        "E": "Glukosa oral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Glukosa oral). Ringkasan klinis: MARASMUS KWASHIORKOR MARASMIC - KWASHIORKOR MARASMUS ;  Wajah seperti orang tua (old man face) ;  Iga gambang/ prominen (piano sign) ;  Tulang belakang menonjol dan kulit paha dan bokong berkeriput (baggy pants) ;  Otot hipotrofi ;  Irritable/ rewel ;  Nafsu makan baik ;  Respon baik terhadap pengobatan ;  Resiko rendah infeksi ;  Kurang energi kalori (karbohidrat) Sumber: Kemenkes. 2011. Buku Bagan Tatalaksana Anak Gizi Buruk. GIZI BURUK 4 MARASMUS KWASHIORKOR MARASMIC - KWASHIORKOR KWASHIORKOR ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Resomal oral kurang tepat karena Kurang tepat, pasien tidak dehidrasi.",
+        "B": "SALAH. F100 kurang tepat karena Kurang tepat, atasi hipoglikemia terlebih dahulu.",
+        "C": "SALAH. IV dextrose kurang tepat karena Kurang tepat, pasien masih bisa minum.",
+        "D": "SALAH. IV kristaloid kurang tepat karena Kurang tepat, atasi hipoglikemia terlebih dahulu.",
+        "E": "BENAR. Glukosa oral merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Pediatri - Gastroenterohepatologi",
+      "pertanyaan": "Remaja perempuan berusia 13 tahun dirujuk karena ikterus berfluktuasi, mudah lelah, dan artralgia sejak 4 bulan. Pemeriksaan fisik menemukan sklera ikterik dan hepatosplenomegali ringan. Laboratorium menunjukkan SGOT 640 U/L, SGPT 780 U/L, IgG serum 3.450 mg/dL, serologi hepatitis A, B, dan C negatif, seruloplasmin normal, serta ANA 1:320 dan anti-SMA positif kuat. Biopsi hati memperlihatkan gambaran interface hepatitis dengan infiltrat sel plasma dominan. Apakah terapi induksi lini pertama yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam ursodeoksikolat dosis tinggi sebagai monoterapi jangka panjang",
+        "B": "Pegylated interferon alfa dikombinasikan dengan ribavirin oral",
+        "C": "D-penisilamin oral disertai pembatasan asupan tembaga harian",
+        "D": "Takrolimus oral tunggal tanpa penggunaan kortikosteroid sistemik",
+        "E": "Prednison atau prednisolon sistemik dengan penambahan azatioprin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hepatitis autoimun (AIH) tipe 1 pada anak dan remaja secara khas mengenai perempuan dengan gambaran hepatitis kronik yang berfluktuasi, peningkatan transaminase bermakna, hipergamaglobulinemia (peningkatan IgG serum >1,5–2 kali batas atas normal), serta autoantibodi ANA dan/atau anti-SMA positif. Setelah penyebab viral, metabolik (penyakit Wilson), dan obat-obatan disingkirkan, temuan biopsi hati berupa interface hepatitis dengan infiltrasi sel plasma mengonfirmasi diagnosis. Terapi induksi lini pertama untuk mencegah progresivitas menuju sirosis adalah kortikosteroid sistemik (prednison atau prednisolon 2 mg/kgBB/hari hingga maksimal 60 mg/hari) disertai penambahan azatioprin untuk mempertahankan remisi jangka panjang dan menurunkan dosis steroid.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asam ursodeoksikolat hanya bersifat sitoprotektif bilier tambahan pada kolestasis dan tidak mampu menekan proses nekroinflamasi imunologis pada hepatitis autoimun.",
+        "B": "SALAH. Pegylated interferon alfa dan ribavirin merupakan terapi antivirus untuk hepatitis C kronik (anti-HCV negatif pada pasien ini) dan justru dapat memicu eksaserbasi penyakit autoimun.",
+        "C": "SALAH. D-penisilamin merupakan kelator tembaga untuk penyakit Wilson, sedangkan kadar seruloplasmin normal pada pasien ini menyingkirkan kelainan metabolisme tembaga tersebut.",
+        "D": "SALAH. Takrolimus adalah imunosupresan lini kedua pada kasus yang refrakter atau intoleran terhadap terapi standar, bukan terapi induksi lini pertama.",
+        "E": "BENAR. Terapi induksi standar hepatitis autoimun anak adalah kortikosteroid sistemik (prednison atau prednisolon), umumnya dikombinasikan dengan azatioprin sebagai agen penghemat steroid untuk mencapai remisi biokimia dan histologis."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Ny. U usia 66 tahun dibawa ke IGD RS dengan keluhan penurunan kesadaran sejak 30 menit yang lalu. Pasien sehari-hari tinggal sendiri di rumah dan mengkonsumsi obat anti diabetes. Pada pemeriksaan fisik didapatkan kesadaran somnolen, TD 100/70 mmHg, nadi 110 x/menit, RR 20 x/menit, suhu 37 C, akral dingin (+). Pemeriksaan GDS 33 mg/dl. Apakah golongan obat yang sering menyebabkan kondisi pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "SGLT-2 inhibitor",
+        "B": "Metformin",
+        "C": "Sulfonilurea",
+        "D": "Alfa glukosidase inhibitor",
+        "E": "Tiazolindindion"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien lansia datang dengan penurunan kesadaran, tanda aktivasi otonom (takikardia, akral dingin), dan kadar glukosa darah sewaktu sangat rendah (33 mg/dL), yang menunjukkan hipoglikemia berat iatrogenik. Pada pengguna obat antidiabetes oral, golongan sulfonilurea (seperti glibenklamid atau glimepirid) merupakan penyebab tersering hipoglikemia karena mekanisme sekretagog insulin yang tetap aktif meski kadar glukosa darah rendah, diperberat oleh penurunan fungsi ginjal dan asupan tidak teratur pada lansia. Tatalaksana darurat hipoglikemia berat adalah pemberian dekstrosa intravena (bolus D40% 50 mL diikuti infus D10%) dan pemantauan glukosa darah berkala hingga stabil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. SGLT-2 inhibitor meningkatkan ekskresi glukosa melalui urin secara bergantung pada ambang glukosa darah sehingga berisiko sangat rendah menimbulkan hipoglikemia.",
+        "B": "SALAH. Metformin bekerja menurunkan produksi glukosa hepatik dan meningkatkan sensitivitas insulin sehingga sangat jarang menyebabkan hipoglikemia bila digunakan sebagai monoterapi.",
+        "C": "BENAR. Golongan sulfonilurea bekerja merangsang sekresi insulin oleh sel beta pankreas secara independen terhadap kadar glukosa darah, sehingga merupakan obat antidiabetes oral yang paling sering menyebabkan hipoglikemia berat terutama pada lansia.",
+        "D": "SALAH. Alfa-glukosidase inhibitor hanya memperlambat absorpsi karbohidrat di usus dan tidak memicu sekresi insulin, sehingga tidak menyebabkan hipoglikemia berat secara tunggal.",
+        "E": "SALAH. Tiazolidindion meningkatkan sensitivitas insulin di jaringan perifer tanpa merangsang sekresi insulin langsung sehingga jarang memicu hipoglikemia berat."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang pria 41 tahun dengan leptospirosis terkonfirmasi PCR dan infiltrat paru interstisial bilateral (kecurigaan sindrom perdarahan paru berat dini) mendapatkan injeksi pertama penisilin G kristalin 1,5 juta unit intravena. Dua jam pascapemberian, pasien mendadak menggigil hebat, suhu meningkat dari 38,3°C menjadi 40,2°C, tekanan darah turun dari 118/74 mmHg menjadi 76/44 mmHg, nadi 136 kali/menit, laju napas 32 kali/menit, dan muncul hemoptisis segar. Patofisiologi peristiwa akut tersebut dan langkah tata laksana yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Reaksi hipersensitivitas tipe I terhadap penisilin; hentikan penisilin permanen, berikan epinefrin IM, dan tunda antibiotik lain selama 48 jam",
+        "B": "Gagal terapi antibiotik akibat resistensi intrinsik Leptospira terhadap beta-laktam; segera ganti ke vankomisin dan aminoglikosida",
+        "C": "Reaksi Jarisch-Herxheimer akibat pelepasan mendadak lipoprotein pirogenik (TNF-α, IL-6, IL-8) dari lisis spiroketa; lanjutkan antibiotik dan berikan resusitasi cairan serta vasopresor suportif",
+        "D": "Emboli paru masif akibat trombosis vena dalam pascaimobilisasi; berikan trombolitik alteplase sistemik segera",
+        "E": "Toksisitas langsung penisilin G pada miokardium (procaine reaction); hentikan antibiotik dan berikan antidotum natrium bikarbonat IV"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Reaksi Jarisch-Herxheimer (JHR) adalah respons inflamasi sistemik akut yang muncul dalam 1 hingga 4 jam setelah pemberian dosis pertama antibiotik bakterisidal (terutama penisilin) pada infeksi spiroketa termasuk leptospirosis. Penghancuran cepat spiroketa melepaskan sejumlah besar lipoprotein membran luar yang mengaktivasi makrofag melalui Toll-like receptor 2 (TLR2), memicu lonjakan sitokin TNF-α, IL-6, dan IL-8 disertai demam tinggi, menggigil, hipotensi, dan eksaserbasi sementara perdarahan alveolar. Karena kondisi ini bersifat swasirna dalam 6-24 jam dan bukan reaksi alergi obat, antibiotik harus tetap dilanjutkan sambil memberikan resusitasi hemodinamik, oksigenasi/ventilasi protektif, serta vasopresor bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Reaksi Jarisch-Herxheimer bukan reaksi alergi tipe I sehingga penghentian antibiotik justru membahayakan pengendalian bakteremia leptospira; gejala anafilaksis klasik juga biasanya disertai urtikaria atau angioedema dan bronkospasme segera dalam hitungan menit.",
+        "B": "SALAH. Leptospira spp. sangat sensitif terhadap penisilin G dan sefalosporin generasi ketiga; pemburukan mendadak dalam 2 jam setelah dosis pertama justru menunjukkan lisis bakteri yang sangat masif.",
+        "C": "BENAR. Lisis cepat spiroketa oleh antibiotik bakterisidal melepaskan lipoprotein pirogenik yang merangsang pelepasan TNF-α, IL-6, dan IL-8 (reaksi Jarisch-Herxheimer); terapi antibiotik harus tetap dilanjutkan bersamaan dengan resusitasi cairan, oksigenasi, dan vasopresor suportif.",
+        "D": "SALAH. Hemoptisis akut disertai lonjakan demam dan syok tepat 2 jam pascadosis pertama penisilin pada leptospirosis lebih mengarah ke reaksi Jarisch-Herxheimer yang memperberat perdarahan alveolar, bukan emboli paru trombotik; pemberian trombolitik justru fatal pada perdarahan paru.",
+        "E": "SALAH. Toksisitas prokain (sindrom Hoigne) terjadi akibat injeksi intravaskular penisilin prokain dengan gejala psikosis/halusinasi akut tanpa demam tinggi progresif dan bukan disebabkan oleh penisilin G kristalin intravena; natrium bikarbonat bukan antidotumnya."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang anak perempuan berusia 8 tahun dibawa orang tuanya ke IGD RS dengan keluhan nyeri menelan hebat, suara serak, dan pembengkakan leher sejak 3 hari yang lalu. Orang tua pasien menyatakan anak belum pernah mendapatkan imunisasi dasar lengkap. Pada pemeriksaan fisik anak tampak lemah, tekanan darah 100/60 mmHg, denyut nadi 116 kali/menit, frekuensi napas 28 kali/menit dengan stridor inspiratoir ringan, dan suhu 38,0°C. Tampak pembengkakan leher bilateral masif (bull neck) serta pseudomembran putih keabuan menutupi kedua tonsil hingga uvula yang mudah berdarah saat disentuh. Terapi spesifik utama yang harus segera diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penisilin G oral dosis tunggal dan kortikosteroid inhalasi",
+        "B": "Anti Difteri Serum (ADS) intravena dan eritromisin atau penisilin prokain",
+        "C": "Vaksin DPT-HB-Hib segera dan seftriakson dosis tunggal",
+        "D": "Oseltamivir oral dan antipiretik intravena",
+        "E": "Asiklovir intravena dan pelepasan paksa pseudomembran tenggorok"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Nyeri menelan, demam subfebris, stridor inspiratoir, pembesaran kelenjar servikal masif (bull neck), serta pseudomembran putih keabuan pada tonsil-uvula yang mudah berdarah pada anak tanpa imunisasi merupakan gambaran khas difteri tonsilofaringeal. Penanganan harus segera dilakukan tanpa menunggu hasil kultur dengan memberikan Anti Difteri Serum (ADS) untuk menetralisasi eksotoksin yang masih bebas sebelum berikatan dengan miokardium atau saraf, disertai eritromisin atau penisilin prokain untuk menghentikan produksi toksin lebih lanjut. Pasien juga harus diisolasi ketat dan diawasi ketat terhadap ancaman sumbatan jalan napas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penisilin G oral memiliki bioavailabilitas yang kurang baik pada difteri berat dan kortikosteroid inhalasi tidak menetralisasi eksotoksin difteri.",
+        "B": "BENAR. Anti Difteri Serum (ADS) segera untuk menetralisasi toksin bebas dan antibiotik (eritromisin atau penisilin prokain) untuk mengeradikasi Corynebacterium diphtheriae merupakan terapi utama yang tidak boleh ditunda.",
+        "C": "SALAH. Pemberian vaksin DPT-HB-Hib saat fase akut tidak memberikan efek netralisasi toksin segera; vaksinasi baru diberikan saat masa penyembuhan karena infeksi alami belum tentu membentuk imunitas penuh.",
+        "D": "SALAH. Oseltamivir merupakan antivirus influenza dan tidak berperan dalam infeksi bakteri penghasil eksotoksin seperti difteri.",
+        "E": "SALAH. Mengelupas atau mengusap paksa pseudomembran difteri sangat berbahaya karena memicu perdarahan hebat dan mempercepat absorpsi toksin serta obstruksi jalan napas."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Referensi : UKNPDPD BATCH Februari 2026 Seorang anak perempuan berusia 1 tahun datang ke IGD dibawa oleh kedua orang tuanya ke RS dengan keluhan BAB cair dengan frekuensi sekitar 8 kali sehari sejak 3 hari yang lalu. BAB disertai darah maupun lendir disangkal. Pemeriksaan tanda vital HR 120, RR 30, T 36,2. Pada pemeriksaan fisik didaparkan anak tampak letargi, ubun-ubun teraba cekung, terdapat mata sangat cekung, turgor sangat lambat, BB 12 kg. Tatalaksana yang tepat untuk pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan rehidrasi dengan oralit 50-100 ml setiap BAB",
+        "B": "Memberikan rehidrasi melalui IV line 360 ml dalam 30 menit pertama",
+        "C": "Memberikan rehidrasi dengan oralit 900 ml dalam 3 jam",
+        "D": "Memberikan rehidrasi dengan oralit 100-200 ml setiap BAB",
+        "E": "Memberikan rehidrasi melalui IV line 360 ml dalam 1 jam pertama"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Memberikan rehidrasi melalui IV line 360 ml dalam 30 menit pertama). Ringkasan klinis: Diare pada Anak AnamnesisAnamnesis ;  Riwayat konsumsi makan, durasi kejadian ;  Darah atau lendir di feses ;  Local reports of cholera outbreak ;  Muntah ;  Tanda dehidrasi Pemeriksaan FisikPemeriksaan Fisik ;  Tanda dehidrasi ;  Darah pada feses ;  Tanda malnutrisi ;  Massa di abdomen ;  Distensi abdomen Pemeriksaan PenunjangPemeriksaan Penunjang ;  Kultur feses ;  AGDA ;  Kadar elektrolit serum TANDA-TANDA DEHIDRASI ? ;  Gelisah/cengeng ; lemah/letargi/koma ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memberikan rehidrasi dengan oralit 50-100 ml setiap BAB kurang tepat pada kasus ini (Diare tanpa tanda dehidrasi usia < 1 tahun).",
+        "B": "BENAR. Memberikan rehidrasi melalui IV line 360 ml dalam 30 menit pertama merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Memberikan rehidrasi dengan oralit 900 ml dalam 3 jam kurang tepat pada kasus ini (Diare dengan tanda dehidrasi ringan-sedang).",
+        "D": "SALAH. Memberikan rehidrasi dengan oralit 100-200 ml setiap BAB kurang tepat pada kasus ini (Diare tanpa tanda dehidrasi usia > 1 tahun).",
+        "E": "SALAH. Memberikan rehidrasi melalui IV line 360 ml dalam 1 jam pertama kurang tepat pada kasus ini (Diare dengan tanda dehidrasi berat)."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun dengan riwayat HIV lanjut (CD4 awal 20 sel/µL) pernah dirawat 8 bulan lalu karena toksoplasmosis serebral (telah menuntaskan terapi akut pirimetamin-sulfadiazin-leukovorin selama 6 minggu dengan resolusi lesi pada MRI) dan pneumonia PCP ringan. Ia memulai TDF/3TC/dolutegravir 6 bulan lalu, saat ini asimtomatik, dan mengonsumsi profilaksis sekunder kotrimoksazol DS 1 tablet sekali sehari secara teratur. Data laboratorium menunjukkan HIV RNA < 20 kopi/mL, serta hitung CD4 naik menjadi 230 sel/µL pada 4 bulan lalu dan 255 sel/µL hari ini. Apakah keputusan yang paling tepat terkait kelanjutan profilaksis sekundernya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan seluruh profilaksis sekarang karena CD4 > 200 sel/µL sudah tercapai dan bertahan lebih dari 3 bulan serta viral load tidak terdeteksi",
+        "B": "Menghentikan profilaksis sekunder berdasarkan syarat viral load < 50 kopi/mL selama 4 bulan tanpa perlu menunggu durasi CD4 tertentu",
+        "C": "Melanjutkan profilaksis sekunder seumur hidup dengan menaikkan dosis kotrimoksazol menjadi 2 tablet DS tiga kali sehari karena riwayat toksoplasmosis serebral tidak pernah boleh dihentikan",
+        "D": "Menghentikan kotrimoksazol dan menggantinya dengan monoterapi dapson 100 mg/hari hingga CD4 mencapai > 350 sel/µL",
+        "E": "Melanjutkan profilaksis sekunder toksoplasmosis hingga CD4 > 200 sel/µL bertahan minimal 6 bulan penuh secara stabil pada pasien yang asimtomatik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kriteria penghentian profilaksis infeksi oportunistik pada pasien HIV berbeda antara PCP dan toksoplasmosis serebral. Profilaksis primer maupun sekunder PCP umumnya dapat dihentikan aman setelah CD4 > 200 sel/µL bertahan selama minimal 3 bulan dengan ARV efektif. Sebaliknya, pada pasien dengan riwayat toksoplasmosis serebral, pedoman DHHS/NIH dan WHO mensyaratkan pasien telah menyelesaikan terapi fase akut, bebas gejala neurologis aktif, serta mempertahankan hitung CD4 > 200 sel/µL selama sedikitnya 6 bulan berturut-turut sebelum profilaksis sekunder dihentikan guna mencegah reaktivasi kista jaringan di otak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meskipun profilaksis primer maupun sekunder PCP dapat dihentikan setelah CD4 > 200 sel/µL selama >= 3 bulan, syarat penghentian profilaksis sekunder toksoplasmosis serebral lebih ketat, yaitu CD4 > 200 sel/µL harus bertahan minimal 6 bulan penuh.",
+        "B": "SALAH. Menghentikan seluruh profilaksis hanya karena viral load sudah < 20 kopi/mL tanpa memenuhi durasi stabilisasi CD4 >= 6 bulan meningkatkan risiko relaps toksoplasmosis serebral sebesar 10–15% dalam tahun pertama.",
+        "C": "SALAH. Profilaksis sekunder toksoplasmosis serebral tidak perlu dilanjutkan seumur hidup apabila terjadi pemulihan imun yang stabil (CD4 > 200 sel/µL selama >= 6 bulan dan viral load tersupresi); selain itu dosis kotrimoksazol untuk profilaksis sekunder cukup 1 tablet DS sekali sehari (atau pirimetamin-sulfadiazin dosis pemeliharaan), bukan dosis terapi akut.",
+        "D": "SALAH. Mengganti kotrimoksazol menjadi dapson monoterapi tidak memberikan perlindungan terhadap reaktivasi Toxoplasma gondii (dapson tunggal tidak aktif terhadap toksoplasmosis tanpa pirimetamin).",
+        "E": "BENAR. Pada pasien dengan riwayat toksoplasmosis serebral, profilaksis sekunder baru aman dihentikan apabila terapi fase akut telah tuntas, pasien asimtomatik, dan CD4 > 200 sel/µL telah bertahan secara konsisten selama minimal 6 bulan; karena durasi CD4 > 200 pada pasien ini baru 4 bulan, profilaksis sekunder harus tetap dilanjutkan."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Anak perempuan usia 11 bulan datang dibawa ibunya dengan keluhan BAB cair sejak 4 hari yang lalu. BAB cair >10 kali disertai lendir dan darah. Anak tampak rewel namun masih mau menyusu. Anak tampak kehausan, mata cekung, turgor kulit kembali lambat, ubun-ubun besar tidak menonjol. Apakah terapi yang tepat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cairan 30cc/kgBB/jam, zinc 20 mg, pantau dehidrasi",
+        "B": "Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, pantau dehidrasi",
+        "C": "Lanjutkan ASI, anak bawa pulang",
+        "D": "Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, beri antibiotik",
+        "E": "Cairan 30cc/kgBB/jam, beri antibiotik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada kasus Pediatri ini, jawaban yang paling tepat adalah D (Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, beri antibiotik). Temuan klinis utama pada skenario secara langsung mendukung pilihan Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, beri antibiotik dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cairan 30cc/kgBB/jam, zinc 20 mg, pantau dehidrasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, pantau dehidrasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Lanjutkan ASI, anak bawa pulang kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Cairan 75cc/kgBB selama 3 jam, zinc 20 mg, beri antibiotik merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "E": "SALAH. Cairan 30cc/kgBB/jam, beri antibiotik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang wanita berusia 52 tahun datang ke IGD dengan keluhan pusing hebat sejak 3 hari SMRS . Pusing disertai dengan mual dan muntah . . Pasien juga mengeluhkan satu minggu kebelakang demam naik turun yang disertai dengan batuk berdahak berwarna hijau . Dia memiliki riwayat DM Tipe 2 dan sudah tidak berobat selama 2 minggu karena pulang ke kampung halamannya.. Pemeriksaan fisik menunjukkan pasien terlihat mengantuk , tensi 90/60 mmHg, FN 116x/meni t, RR 23x/menit, S 37.9 C. Tercium juga bau aseton pada nafasnya. Pemeriksaan penunjang menunjukkan kadar gula darah 450 mg/dL, pH darah 7.1, HCO3- 10 mEq/L, dan kadar kalium serum 2.8 mEq/L, keton urin (+). Apa langkah pertama yang paling tepat dalam tata laksana pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan insulin segera untuk menurunkan kadar gula darah",
+        "B": "Berikan bikarbonat untuk mengatasi asidosis",
+        "C": "Berikan antibiotik untuk mengatasi infeksi",
+        "D": "Berikan diuretik untuk mengatasi edema",
+        "E": "Berikan cairan IV dan koreksi kalium"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DIAGNOSIS: KAD\n\nKAD\nSKDI\n3B\nTatalaksana \nFKUI (Setiati S, et al.) Buku ajar ilmu penyakit dalam. 6th ed. Jakarta: InternaPublishing; 2014\n1. Rehidrasi: cairan IV\n2. Kalium (lihat status K+)\n3. Insulin (jika hipokalemia berat, tunda)\n4. Bikarbonat (liat pH)\nIngat insulin memasukkan K+ ke dalam sel→ \ncenderung membuat hipokalemia",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tunda insulin pada keadaan hipokalemia",
+        "B": "SALAH. Koreksi insulin dan kalium, acidosis biasanya akan kembali sendiri",
+        "C": "SALAH. Atasi kegawatdaruratan terlebih dahulu",
+        "D": "SALAH. Kurang tepat",
+        "E": "BENAR. Berikan cairan IV dan koreksi kalium merupakan jawaban yang tepat."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 11 tahun dibawa ibunya ke IGD RS karena demam tinggi sejak 3 hari yang lalu dan sekarang mengalami penurunan kesadaran. Sebelumnya, anak juga mengeluhkan nyeri kepala dan gusi berdarah. Pemeriksaan tanda vital nadi tidak teraba, RR 28x/menit, T 39 C. Pada pemeriksaan fisik anak tampak somnolen, akral dingin, CRT >2 detik. Pemeriksaan lab trombosit 45.000/m3, Hct 54%, Hb 11 g/dL. Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "IV Dextran 20 mL/kgBB",
+        "B": "IV Ringer lactat 40 mL/kgBB",
+        "C": "IV NaCl 0.9% 7 mL/kgBB",
+        "D": "Transfusi whole blood 10 mL/kgBB/jam",
+        "E": "IV Ringer lactat 10-20 mL/kgBB"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (IV Ringer lactat 10-20 mL/kgBB). Ringkasan klinis: MANIFESTASI KLINIS ;  DEMAM : mendadak tinggi (39-40C), kontinu selama 2-7 hari ;  Tanda2 perdarahan : uji Torniquet (+), ptekiae, purpura, ekimosis, epistaksis, perdarahan gusi, dan hemathemesis/melena ;  Hepatomegali ;  Tanda2 syok : lemas, pucat, akral dingin, takikardi, CRT > 2 detik, selisih TD sistolik dan diastolik < 20 mmHg Sumber: IDAI. 2008. Buku Ajar Infeksi dan Pediatri Tropis. INFEKSI VIRUS DENGUE 4 GRADE TANDA DAN GEJALA PEMERIKSAAN LABORATORIUM DF Demam dengan min. 2 kriteria: ;  Nyeri kepala ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. IV Dextran 20 mL/kgBB kurang tepat karena Koloid diberikan jika tidak ada perbaikansetelah terapi cairan dan Hct meningkat.",
+        "B": "SALAH. IV Ringer lactat 40 mL/kgBB kurang tepat karena Dosis cairan seharusnya 20 mL/kgBB.",
+        "C": "SALAH. IV NaCl 0.9% 7 mL/kgBB kurang tepat karena Untuk DHF I dan II.",
+        "D": "SALAH. Transfusi whole blood 10 mL/kgBB/jam kurang tepat karena Jika setelah terapi cairan tidak adaperbaikan dan Hct menurun.",
+        "E": "BENAR. IV Ringer lactat 10-20 mL/kgBB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 138 Seorang pria, usia 50 tahun, datang ke poliklinik dengan keluhan nyeri perut atas sejak 1 minggu yang lalu, hilang timbul, namun memberat 2 hari terakhir. Nyeri dirasakan di ulu hati hingga perut atas kiri. Keluhan disertai mual dan muntah. Keluhan tersebut sudah muncul >5 kali dalam 3 bulan terakhir, dan pasien rutin mengonsumsi omeprazol 2x20 mg sehari tetapi keluhan tidak membaik. Pemeriksaan fisik didapatkan TD 110/70mmHg; nadi 92x/menit; RR 20x/menit. Pasien diperiksa urea breath test dan hasilnya positif. Penanganan selanjutnya untuk pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menaikkan dosis omeprazol",
+        "B": "Mengganti PPI yang digunakan dengan jenis PPI lain",
+        "C": "Memperketat perubahan gaya hidup",
+        "D": "Menambahkan antasida dan ranitidine di malam hari",
+        "E": "Menambahkan antibiotik kombinasi amoksisilin dan klaritromisin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Nyeri epigastrium berulang yang tidak membaik dengan omeprazol disertai hasil urea breath test positif menegakkan diagnosis dispepsia terkait infeksi Helicobacter pylori. Bakteri ini bertahan di lingkungan asam lambung melalui aktivitas enzim urease yang memecah urea menjadi amonia, memicu inflamasi mukosa kronis. Terapi eradikasi lini pertama menggunakan triple therapy selama 10–14 hari berupa kombinasi PPI (omeprazol 2x20 mg), amoksisilin 2x1000 mg, dan klaritromisin 2x500 mg.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menaikkan dosis omeprazol tanpa mengeradikasi bakteri tidak akan menyembuhkan infeksi Helicobacter pylori yang telah terbukti positif.",
+        "B": "SALAH. Mengganti jenis PPI tidak mengatasi penyebab utama kekambuhan gastritis atau ulkus pada pasien dengan uji napas urea positif.",
+        "C": "SALAH. Perubahan gaya hidup bersifat suportif tetapi tidak cukup untuk menghilangkan kolonisasi bakteri Helicobacter pylori di mukosa gaster.",
+        "D": "SALAH. Penambahan antasida dan antagonis reseptor H2 hanya bersifat meredakan asam lambung sementara tanpa mengeradikasi Helicobacter pylori.",
+        "E": "BENAR. Hasil urea breath test positif mengonfirmasi infeksi Helicobacter pylori sehingga pasien memerlukan regimen eradikasi standar berupa penambahan amoksisilin dan klaritromisin pada PPI yang sudah digunakan."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Anak perempuan berusia 6 tahun dibawa oleh ibunya ke puskesmas karena mual dan nyeri perut sejak 4 hari yang lalu. Anak kehilangan nafsu makan dan belum BAB sejak 5 hari. Di rumah, kakak dan orang tua pasien juga mengalami hal yang sama, setelah sekeluarga makan di restoran daging. Pada pemeriksaan fisik dan tanda vital dalam batas normal. Pada pemeriksaan feses ditemukan telur berbentuk seperti roda pedati. Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pirantel pamoat 10 mg/kgBB SD",
+        "B": "Prazikuantel 5-10 mg/kgBB SD",
+        "C": "Prazikuantel 60 mg/kgBB SD",
+        "D": "Albendazole 400 mg SD",
+        "E": "Mebendazole 500 mg SD"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Prazikuantel 5-10 mg/kgBB SD). Ringkasan klinis: Sumber : Nelson pediatric 21st ed, 2020 TAENIASIS Stadium infeksius Tertelan sistiserkus lengket di serat-serat daging Yang menyebab kan gejala Cacing dewasa (hidup di usus halus) Stadium diagnostik Ditemukan telur pada pemeriksaan feses rutin 4 Sumber : Nelson pediatric 21st ed, 2020 TAENIASIS MANIFESTASI KLINIS ;  Mual, konstipasi, diare ;  Sakit perut ;  Lemah, sakit kepala ;  Kehilangan nafsu makan, berat badan turun NEUROSISTISERKOSIS ;  Penyakit akibat infeksi Taenia solium ke CNS ;  Terjadi karena T.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pirantel pamoat 10 mg/kgBB SD kurang tepat karena Terapi untuk ascariasis, hookworm, dkk. Obat seharusnyaprazikuantel,.",
+        "B": "BENAR. Prazikuantel 5-10 mg/kgBB SD merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Prazikuantel 60 mg/kgBB SD kurang tepat karena Terapi untuk schistosomiasis. Dosis seharusnya 5-10 mg/kg SD.",
+        "D": "SALAH. Albendazole 400 mg SD kurang tepat karena Terapi untuk ascariasis, hookworm dkk. Pada taeniasis diberikan selama 3 hari, bukan single dose.",
+        "E": "SALAH. Mebendazole 500 mg SD kurang tepat karena Terapi untuk ascariasis, hookworm, dkk. Dosis seharusnya3x100 mg selama 2-4 hari.."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun dibawa ibunya ke IGD RS karena demam naik turun sejak 3 hari yang lalu. Saat ini pasien tampak mengantuk. Sebelumnya, anak juga mengeluhkan mimisan dan gusi berdarah. Pemeriksaan tanda vital nadi tidak teraba, RR 27x/menit, T 38.5 C. Pada pemeriksaan fisik anak tampak somnolen, akral dingin, CRT >2 detik. Pemeriksaan lab trombosit 40.000/m3, Hct 54%, Hb 11 g/dL. Apakah tatalaksana yang diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi whole blood 10 mL/kgBB/jam",
+        "B": "IV Dextran 20 Ml/kgBB",
+        "C": "IV NaCl 0.9% 7 mL/kgBB",
+        "D": "IV Ringer lactat 10-20 mL/kgBB",
+        "E": "IV Ringer lactat 40 mL/kgBB"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (IV Ringer lactat 10-20 mL/kgBB). Ringkasan klinis: MANIFESTASI KLINIS ;  DEMAM : mendadak tinggi (39-40C), kontinu selama 2-7 hari ;  Tanda2 perdarahan : uji Torniquet (+), ptekiae, purpura, ekimosis, epistaksis, perdarahan gusi, dan hemathemesis/melena ;  Hepatomegali ;  Tanda2 syok : lemas, pucat, akral dingin, takikardi, CRT > 2 detik, selisih TD sistolik dan diastolik < 20 mmHg Sumber: IDAI. 2008. Buku Ajar Infeksi dan Pediatri Tropis. INFEKSI VIRUS DENGUE 4 GRADE TANDA DAN GEJALA PEMERIKSAAN LABORATORIUM DF Demam dengan min. 2 kriteria: ;  Nyeri kepala ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi whole blood 10 mL/kgBB/jam kurang tepat karena Jika setelah terapi cairan tidak adaperbaikan dan Hct menurun.",
+        "B": "SALAH. IV Dextran 20 Ml/kgBB kurang tepat karena Koloid diberikan jika tidak ada perbaikansetelah terapi cairan dan Hct meningkat.",
+        "C": "SALAH. IV NaCl 0.9% 7 mL/kgBB kurang tepat karena Untuk DHF I dan II.",
+        "D": "BENAR. IV Ringer lactat 10-20 mL/kgBB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. IV Ringer lactat 40 mL/kgBB kurang tepat karena Dosis cairan seharusnya 20 mL/kgBB."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 4 tahun datang ke IGD dibawa ibunya karena kejang berulang sebanyak 3 kali sejak pagi ini. Ibu mengatakan anak sempat konsumsi makanan yang mengandung daging babi. Riwayat demam tinggi dan diare dalam sejak 3 hari. Riwayat imunisasi tidak lengkap. Hasil pemeriksaan fisik somnolen, TD 90/70 mmHg, HR 120x/menit, RR 35x/menit, T 38.9 C, rangsang meningeal (+), refleks patologis (+). Apakah imunisasi yang dapat diberikan untuk mencegah penyakit tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Imunisasi PCV",
+        "B": "Imunisasi polio",
+        "C": "Imunisasi DPT",
+        "D": "Imunisasi Japanese Encephalitis",
+        "E": "Imunisasi Dengue"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Imunisasi Japanese Encephalitis). Ringkasan klinis: Nama lain: Summer encephalitis Penyakit zoonosis, etiologi Japanese encephalitis virus (flavivirus Cara penularan: gigitan nyamuk Culex tritaeniorhynchus Endemis: Bali (kasus terbanyak), Kalimantan Barat, NTT, Sulawesi Utara, Yogyakarta, Jawa Barat, Jakarta Sumber: https://www.idai.or.id/artikel/klinik/imunisasi/japanese-encephalitis JAPANESE ENCEPHALITIS Sumber: https://www.idai.or.id/artikel/klinik/imunisasi/japanese-encephalitis JAPANESE ENCEPHALITIS MANIFESTASI KLINIS ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imunisasi PCV kurang tepat karena Kurang tepat, bukan gejala penyakit infeksipneumococcus (meningitis, pneumonia).",
+        "B": "SALAH. Imunisasi polio kurang tepat karena Kurang tepat, bukan gejala polio.",
+        "C": "SALAH. Imunisasi DPT kurang tepat karena Kurang tepat, bukan gejala penyakit difteri, pertussis, maupun tetanus.",
+        "D": "BENAR. Imunisasi Japanese Encephalitis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Imunisasi Dengue kurang tepat karena Kurang tepat, bukan gejala infeksi dengue."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun dibawa orang tuanya ke puskesmas karena diare disertai mual dan muntah. Pasien juga merasa lemas karena tidak bisa makan dan minum. Anak Riwayat mandi di Sungai bersama teman-temannya. Tanda vital : HR 100x/menit, TD 110/80 mmHg, S 36.8 C, RR 24x/menit, pemeriksaan feses mikroskopis tampak telur dengan spina di pinggir seperti gambar dibawah. BB anak 10 kg. Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prazikuantel 400 mg",
+        "B": "Albendazole 400 mg",
+        "C": "Mebendazole 500 mg",
+        "D": "Mebendazole 100 mg",
+        "E": "Pirantel pamoat 100 mg"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Prazikuantel 400 mg). Ringkasan klinis: Sumber : Nelson pediatric 21st ed, 2020 SCHISTOSOMIASIS JENIS TATALAKSANA Schistosoma mansoni Prazikuantel 40 mg/kgBB terbagi 2 dosis Schistosoma haematobium Prazikuantel 40 mg/kgBB terbagi 2 dosis Schistosoma japonicum Prazikuantel 60 mg/kgBB terbagi 3 dosis 4 Nematoda Strongiloidiasis Hookworm Trichuriasis Ascariasis Enterobiasis Strongyloides Stercoralis AncylostomaDuodenale NecatorAmericanus Trichiuris Trichuria Ascaris Lumbricoides Enterobius vermicularis Penularan Tidak pakai alas kaki, sanitasi kurang Keluar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Prazikuantel 400 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Albendazole 400 mg kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Mebendazole 500 mg kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Mebendazole 100 mg kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Pirantel pamoat 100 mg kurang tepat karena Tidak tepat."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang perempuan usia 55 tahun datang ke IGD, dengan keluhan rasa tidak nyaman pada dada, seperti tertekan benda berat sejak 1 jam yang lalu. Pemeriksaan fisik didapatkan TD 80/60 mmHg, N 50x/m, RR 24x/m, T 36,5. Setelah dilakukan pemeriksaan EKG ditemukan gambaran EKG dengan AV Block Derajat 1. Dokter sudah memberikan 2 kali injeksi SA sebanyak 1 mg, setelah dievaluasi pada monitor terlihat seperti gambaran berikut. Apa tatalaksana selanjutnya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi Sulfas atropine 2mg",
+        "B": "Dopamin IV 5mcg/kgbb/menit uptitrasi.",
+        "C": "Monitor dan observasi.",
+        "D": "Injeksi Sulfas atropine 1 mg",
+        "E": "Epinefrin IV 2-10 mcg/mnt"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Dopamin IV 5mcg/kgbb/menit uptitrasi.). Ringkasan klinis: BLOK AV Sumber : Clinical Arrhythmology And Electrophysiology A Companion To Braunwald’s Heart Disease. Ed 3rd. 2019 Hurst’s the Heart Ed 14th. 2017 3B Notes : - Pada Unstable Low Degree AV Block o Terapi awal dengan sulfas atropine o Jika SA tidak mempan 🡪 Pacu jantung transkutan / Dopamin / Epinefrin - Pada Unstable High Degree AV Block o Segera pasang pacu jantung transkutan selagi menunggu pacu jantung transvena o Jika pacu jantung tidak tersedia 🡪 dopamin / epinefrin",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Injeksi Sulfas atropine 2mg kurang tepat karena . Pemberian 1mg, diulangi sampai dosis maksimal 3 mg..",
+        "B": "BENAR. Dopamin IV 5mcg/kgbb/menit uptitrasi. merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Monitor dan observasi. kurang tepat karena Dopamin IV 5mcg/kgbb/menit uptitrasi. Jika tidak terdapat fasilitas TCP, dilakukan setelah pemberian dosis maksimal SA 3mg)..",
+        "D": "SALAH. Injeksi Sulfas atropine 1 mg kurang tepat karena Monitor dan observasi. Untuk stable bradiaritmia.",
+        "E": "SALAH. Epinefrin IV 2-10 mcg/mnt kurang tepat karena Dilakukan setelah TCP dan dopamine tidak efektif untuk menstabilkan pasien.."
+      },
+      "nomor": 60
+    }
+  ]
+}

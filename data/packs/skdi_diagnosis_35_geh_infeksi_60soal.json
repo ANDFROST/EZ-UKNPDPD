@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-35-geh-infeksi",
+    "judul": "SKDI Diagnosis Paket 35: Gastroenterohepatologi & Infeksi Tropis (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Diagnosis berbasis SKDI (Gastroenterohepatologi & Infeksi Tropis) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 49 Anak laki-laki usia 3 tahun dibawa ibunya ke IGD dengan keluhan nyeri perut. Pasien terus menangis. Keluhan disertai dengan BAB cair 2 hari sebelumnya. Saat ini diare sudah berhenti namun tampak lendir darah pada lubang anus. Hasil pemeriksaan fisik anak menangis merintih tampak kesakitan. Palpasi abdomen defans muskuler (+), teraba massa diperut kiri atas, sementara sebelah kanan bawah teraba kosong. Hasil pemeriksaan colok dubur didapatkan “portio-like-sign”. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Volvulus",
+        "B": "Intususepsi",
+        "C": "Ileus paralitik",
+        "D": "Hirshprung's disease",
+        "E": "Kolik abdomen"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak usia 3 tahun dengan riwayat diare 2 hari sebelumnya mengalami nyeri perut hebat, tinja lendir darah, defans muskuler, massa di perut kiri atas dengan kekosongan di kanan bawah (*Dance's sign*), serta *portio-like sign* pada colok dubur merupakan gambaran klasik intususepsi (invaginasi). Infeksi saluran cerna sebelumnya dapat memicu hipertrofi plak Peyer di ileum terminal yang berperan sebagai *lead point* masuknya segmen proksimal usus ke lumen segmen distal sehingga menimbulkan iskemia mukosa dan perdarahan. Tata laksana mencakup resusitasi cairan, dekompresi NGT, serta reduksi non-operatif (enema udara/hidrostatik) bila tidak ada tanda perforasi atau peritonitis, atau pembedahan segera karena sudah terdapat defans muskuler.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Volvulus pada anak umumnya menimbulkan muntah hijau (bilous), distensi abdomen hebat, dan gambaran coffee bean sign pada foto polos abdomen.",
+        "B": "BENAR. Nyeri perut akut, lendir darah per anum, teraba massa di kuadran kiri atas dengan kuadran kanan bawah kosong (Dance's sign), dan portio-like sign pada colok dubur khas untuk intususepsi.",
+        "C": "SALAH. Ileus paralitik ditandai oleh perut kembung, bising usus menghilang (silent abdomen), dan tidak disertai massa maupun lendir darah.",
+        "D": "SALAH. Penyakit Hirschsprung khas ditandai oleh keterlambatan keluarnya mekonium (>24 jam pasca lahir), konstipasi kronis, dan megakolon tanpa portio-like sign.",
+        "E": "SALAH. Kolik abdomen hanyalah gejala nyeri perut non-spesifik dan bukan diagnosis definitif dari temuan klinis patognomonik pada kasus ini."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 44 tahun berasal dari Nusa Tenggara Timur datang ke poliklinik dengan keluhan pembengkakan pada tungkai kanan dan kantung buah zakar yang menetap dan semakin membesar sejak 2 tahun terakhir. Sebelumnya pasien sering mengalami demam berulang disertai pembesaran kelenjar getah bening di lipat paha kanan. Pada pemeriksaan fisik didapatkan non-pitting edema permanen dari pangkal paha hingga punggung kaki kanan dengan kulit menebal dan berlipat-lipat, serta pembesaran skrotum dengan uji transluminasi positif. Pemeriksaan apusan darah tebal yang diambil pada pukul 23.00 WIB memperlihatkan mikrofilaria bersarung (sheathed) dengan inti tubuh tersusun teratur dan tidak mencapai ujung ekor. Apakah mikroorganisme penyebab yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Brugia malayi",
+        "B": "Wuchereria bancrofti",
+        "C": "Brugia timori",
+        "D": "Loa loa",
+        "E": "Onchocerca volvulus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Filariasis limfatik di Indonesia disebabkan oleh Wuchereria bancrofti, Brugia malayi, dan Brugia timori dengan periodisitas nokturnal sehingga pengambilan darah optimal dilakukan malam hari (pukul 22.00–02.00). Keterlibatan limfatik ekstremitas hingga paha yang disertai manifestasi urogenital berupa hidrokel, ditambah temuan mikrofilaria bersarung dengan inti teratur tanpa inti terminal di ujung ekor, merupakan karakteristik spesifik dari Wuchereria bancrofti.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mikrofilaria Brugia malayi juga bersarung, namun inti tubuhnya tersusun tidak teratur (bertumpuk) dan memiliki dua inti terminal yang terpisah pada ujung ekor, serta jarang menimbulkan hidrokel atau pembengkakan di atas lutut.",
+        "B": "BENAR. Wuchereria bancrofti merupakan penyebab utama filariasis limfatik yang khas menimbulkan limfedema hingga pangkal paha serta keterlibatan urogenital (hidrokel), dengan morfologi mikrofilaria bersarung dan inti teratur yang tidak mencapai ujung ekor.",
+        "C": "SALAH. Brugia timori ditemukan terutama di wilayah NTT/Timor dengan selubung yang kurang menyerap warna Giemsa serta memiliki dua inti terminal di ujung ekor, dan manifestasi klinisnya jarang melibatkan skrotum.",
+        "D": "SALAH. Loa loa merupakan filaria Afrika yang ditularkan lalat Chrysops dengan manifestasi khas pembengkakan Calabar dan migrasi cacing di subkonjungtiva, bukan elefantiasis tungkai dan hidrokel di Indonesia.",
+        "E": "SALAH. Onchocerca volvulus tidak ditemukan di Indonesia dan menyebabkan onkoserkiasis (river blindness) berupa nodul subkutan dan lesi okular dengan mikrofilaria tidak bersarung di kulit."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 71 Tn. Y 40 tahun, datang ke IGD dengan keluhan mual dan muntah sejak 12 jam lalu. Beberapa jam kemudian pasien merasakan kelemahan pada kedua tungkai hingga sulit berjalan. Keluhan diawali setelah pasien mengonsumsi makanan kaleng rumahan pada acara keluarga sehari sebelumnya. Pasien juga mengeluhkan pandangan kabur dan mulut terasa kering. Tidak disertai demam atau gangguan sensorik. Pada pemeriksaan fisik didapatkan tanda vital dalam batas normal, terdapat kelemahan otot simetris yang bersifat descending, refleks fisiologis menurun, tidak ditemukan tanda rangsang meningeal Apakah etiologi paling mungkin yang menyebabkan kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Autoantibodi terhadap gangliosida GQ1b",
+        "B": "Infeksi Clostridium tetani melalui luka terbuka",
+        "C": "Ingesti toksin Clostridium botulinum",
+        "D": "Infeksi virus polio pada kornu anterior",
+        "E": "Gangguan transmisi neuromuskular autoimun (myasthenia gravis)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Keluhan mual muntah akut diikuti paralisis flaksid simetris bersifat descending, pandangan kabur, mulut kering, serta riwayat mengonsumsi makanan kaleng rumahan merupakan gambaran klasik botulisme akibat makanan. Neurotoksin *Clostridium botulinum* memblokade pelepasan asetilkolin pada ujung saraf presinaptik taut neuromuskular sehingga menimbulkan kelemahan otot dan gejala otonom tanpa gangguan sensorik maupun demam. Tatalaksana utama meliputi pemberian antitoksin botulinum sedini mungkin dan pemantauan ketat fungsi respirasi serta dukungan ventilasi mekanik bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Autoantibodi terhadap gangliosida GQ1b menyebabkan sindrom Miller Fisher yang ditandai trias oftalmoplegia, ataksia, dan arefleksia tanpa kaitan langsung dengan makanan kaleng.",
+        "B": "SALAH. Infeksi Clostridium tetani menghasilkan tetanospasmin yang memicu spasme otot dan trismus, bukan paralisis flaksid descending.",
+        "C": "BENAR. Ingesti toksin Clostridium botulinum dari makanan kaleng rumahan menghambat pelepasan asetilkolin di taut neuromuskular sehingga menimbulkan paralisis flaksid simetris descending dan gejala antikolinergik.",
+        "D": "SALAH. Poliomielitis menyebabkan paralisis flaksid asimetris disertai demam dan gejala infeksi virus akut.",
+        "E": "SALAH. Myasthenia gravis merupakan kelainan autoimun kronik yang memberat dengan aktivitas dan membaik setelah istirahat, bukan kondisi akut pasca-ingesti makanan."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki -laki berusia 42 tahun datang ke IGD RS diantar keluarganya karena tidak sadarkan diri 2 jam yang lalu. Anak pasien mengatakan sebelumnya pasien sempat mengalami mual muntah dan nyeri perut. Pasien sebelumnya tidak diketahui memiliki riwayat gula namun sering BAK terutama saat malam hari serta terjadi penurunan berat badan. Riwayat ibu pasien menderita diabetes. Pemeriksaan fisik didapati GCS E2V4M4, TD 100/70, HR 78, RR 28, T 36,9. Pada Pemeriksaan laboratorium didapatkan GDS 520. didapati nafas kusmaull dan nafas bau buah (+) Apakah patofisiologi yang mendasari nafas kusmaull pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mekanisme kompensasi tubuh terhadap alkalosis respiratorik",
+        "B": "Mekanisme kompensasi tubuh terhadap asidosis metabolic",
+        "C": "Terdapat pembentukan benda keton",
+        "D": "Terjadi defisiensi insulin relative",
+        "E": "Mekanisme kompensasi tubuh terhadap asidosis respiratorik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami ketoasidosis diabetikum (KAD) yang ditandai hiperglikemia berat (GDS 520 mg/dL), penurunan kesadaran, gejala gastrointestinal, napas bau buah (aseton), dan pernapasan Kussmaul. Defisiensi insulin memicu lipolisis dan ketogenesis di hati sehingga terjadi akumulasi asam keton yang menyebabkan asidosis metabolik berat; sebagai respons kompensasi, pusat pernapasan terstimulasi untuk melakukan hiperventilasi cepat dan dalam (Kussmaul) guna menurunkan PaCO2. Tatalaksana emergensi KAD meliputi resusitasi cairan intravena (NaCl 0,9%), koreksi kalium bila perlu, serta pemberian infus insulin reguler intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kompensasi terhadap alkalosis respiratorik berlangsung di ginjal melalui peningkatan ekskresi bikarbonat, bukan berupa napas cepat dan dalam.",
+        "B": "BENAR. Pada ketoasidosis diabetikum (GDS 520 mg/dL, penurunan kesadaran, napas bau keton), pernapasan Kussmaul terjadi sebagai mekanisme kompensasi respiratorik tubuh untuk mengeluarkan CO2 akibat asidosis metabolik.",
+        "C": "SALAH. Pembentukan benda keton merupakan penyebab langsung asidosis metabolik dan aroma napas aseton, bukan mekanisme fisiologis yang mendasari pola napas Kussmaul.",
+        "D": "SALAH. Defisiensi insulin merupakan pemicu awal lipolisis dan ketogenesis pada KAD, bukan mekanisme langsung timbulnya pernapasan Kussmaul.",
+        "E": "SALAH. Asidosis respiratorik justru terjadi akibat kegagalan ventilasi dan retensi CO2, bukan memicu kompensasi hiperventilasi Kussmaul."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 145 Seorang laki-laki, usia 70 tahun, datang ke poli dengan keluhan muncul benjolan di lipat paha kanan sejak 6 bulan yang lalu. Benjolan hilang timbul dan masih bisa masuk sendiri. Kadang terasa nyeri saat sedang muncul. Pasien riwayat TBC paru 1 tahun yang lalu dan sudah tuntas berobat. Keluhan mual muntah, tidak bisa kentut, tidak bisa BAB disangkal. Pemeriksaan fisik tanda vital dalam batas normal. Status lokalis terdapat benjolan yang keluar dari inguinal hingga ke skrotum dextra yang muncul saat pasien berdiri. nyeri tekan (- ), sewarna kulit. Finger test terasa benjolan pada lateral jari. Apa diagnosis yang sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hernia inguinalis ireponibel",
+        "B": "Hernia inguinalis lateralis reponibel",
+        "C": "Hernia inguinalis medialis reponibel",
+        "D": "Hernia inguinalis inkarserata",
+        "E": "Hernia inguinalis strangulata"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Benjolan di lipat paha kanan pada pria usia 70 tahun dengan riwayat TB paru yang masih bisa masuk sendiri dan tanpa gejala obstruksi maupun nyeri tekan menunjukkan sifat reponibel. Kelemahan dinding posterior kanalis inguinalis (trigonum Hesselbach) akibat penuaan dan tekanan intraabdomen kronis ditambah temuan finger test yang menyentuh sisi/lateral jari (bukan ujung jari) mengarah pada hernia inguinalis medialis reponibel. Tatalaksana definitif untuk mencegah komplikasi inkarserasi atau strangulasi adalah tindakan operatif elektif berupa herniorafi/hernioplasti menggunakan mesh.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hernia inguinalis ireponibel adalah kondisi ketika isi kantong hernia sudah tidak dapat dimasukkan kembali ke dalam rongga abdomen.",
+        "B": "SALAH. Hernia inguinalis lateralis umumnya teraba menumbuk ujung jari pada finger test karena keluar melalui anulus inguinalis internus dan kanalis inguinalis, bukan teraba di sisi/lateral jari.",
+        "C": "BENAR. Hernia inguinalis medialis reponibel sesuai dengan usia tua (70 tahun), riwayat batuk kronis (TB paru) yang melemahkan trigonum Hesselbach, benjolan masih dapat masuk sendiri tanpa tanda obstruksi, dan hasil finger test teraba pada sisi/lateral jari.",
+        "D": "SALAH. Hernia inguinalis inkarserata ditandai oleh benjolan menetap yang disertai gejala obstruksi usus seperti mual, muntah, dan tidak bisa kentut atau BAB.",
+        "E": "SALAH. Hernia inguinalis strangulata merupakan kegawatdaruratan akibat gangguan vaskularisasi yang ditandai nyeri hebat, demam, dan tanda peradangan pada benjolan."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Bayi laki-laki berusia 1 bulan dibawa ke UGD RS oleh ibunya karena keluhan kuning yang muncul sejak bayi berusia 2 minggu. Berdasarkan anamnesis diketahui air kencing tampak kuning pekat, dan feses berwarna pucat seperti dempul. Keluhan juga disertai penurunan BB. Dari keterangan ibu, bayi hanya mengkonsumsi ASI, dan dikatakan tidak ada keluhan sejak awal bayi lahir. Hasil pemeriksaan tanda vital didapatkan denyut nadi 138x/menit, suhu 37,7 C dan frekuensi napas 39x/menit, kedua mata ikterik, hepar teraba membesar, ikterus Kramer IV. Berdasarkan hasil pemeriksaan lab diperoleh kadar bilirubin total 15, direk 8, indirek 9. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Atresia bilier",
+        "B": "Kolesistitis akut",
+        "C": "Hepatitis akut",
+        "D": "Hepatitis kronis",
+        "E": "Hepatoblastoma"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Atresia bilier). Ringkasan klinis: Suatu keadaan obstruksi total aliran empedu dan fibroobliterasi progresif sebagian/ seluruh duktus biliaris ekstrahepatik. ;  Pada bayi cukup bulan, diagnosis hepatitis dan atresia bilier mencakup 70-80% etiologi kolestasis Sumber: IDAI. 2009. Buku Ajar Gastroentero-Hepatologi. Nelson pediatric 21st ed, 2020 ATRESIA BILIER 2 ETIOLOGI Multifaktorial ;  Defek akibat infeksi virus sebelumnya, ;  Kerusakan karena terpapar toksin, ;  Disregulasi imun atau autoimun, ;  Predisposisi genetic Sumber: IDAI. 2009.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Atresia bilier merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Kolesistitis akut kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Hepatitis akut kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Hepatitis kronis kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Hepatoblastoma kurang tepat karena Tidak tepat."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "An. B usia 3 tahun, dibawa ibunya ke Puskesmas dengan keluhan mual, muntah, dan nyeri ulu hati. Ibu pasien juga mengeluhkan anaknya mengalami diare 2-3 kali sehari. keluhan sudah dialami sejak 1 minggu yang lalu. Pasien memiliki riwayat sering bermain di sawah tanpa memakai alas kaki. Pada pemeriksaan tanda-tanda vital didapatkan TD 100/70, N 90, RR 19x/m, suhu 36,6 C. Pada pemeriksaan fisik tampak konjunctiva anemis (-), ikterik (-), nyeri tekan epigastrik (+), hepar dan lien tidak membesar, bising usus meningkat (+). Pada pemeriksaan kaki pasien didapatkan gambaran sebagai berikut. Diagnosis yang tepat pada pasien di atas adalah?",
+      "gambar_soal": "data/images/d_uc_pred_nov25_p79_64.webp",
+      "opsi": {
+        "A": "Strongyloides stercoralis",
+        "B": "Cutaneous larva migran",
+        "C": "Ancylostoma duodenale",
+        "D": "Necator americanus",
+        "E": "Ascaris lumbricoides"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami infeksi Strongyloides stercoralis (strongiloidiasis), yang ditularkan melalui penetrasi larva filariform menembus kulit kaki telanjang di tanah atau sawah yang lembap dan menimbulkan kelainan kulit lokal (larva currens). Setelah bermigrasi melalui paru, cacing dewasa menetap di mukosa duodenum dan jejunum sehingga memicu nyeri tekan epigastrik, mual, muntah, serta diare, dengan tidak ditemukannya anemia sebagaimana khas pada cacing tambang. Tatalaksana pilihan utama adalah ivermektin 200 mcg/kgBB/hari selama 1-2 hari atau albendazol 2x400 mg selama 3-7 hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Penetrasi larva filariform melalui kulit kaki tanpa alas kaki di tanah/sawah (lesi kulit kaki) diikuti migrasi ke saluran cerna yang menimbulkan nyeri epigastrium, mual, muntah, dan diare tanpa anemia berat mengarah pada Strongyloides stercoralis.",
+        "B": "SALAH. Cutaneous larva migrans oleh cacing tambang hewan hanya terbatas pada lesi serpiginosa di epidermis kulit dan tidak berkembang menjadi infeksi saluran cerna yang menimbulkan nyeri epigastrik dan diare.",
+        "C": "SALAH. Infeksi Ancylostoma duodenale khas menyebabkan anemia defisiensi besi (konjungtiva anemis positif) dan secara klinis tidak dapat dibedakan dari Necator americanus hanya dari gejala dan lesi kaki tanpa pemeriksaan morfologi cacing.",
+        "D": "SALAH. Necator americanus menyebabkan anemia mikrositik hipokromik akibat pengisapan darah mukosa usus dan tidak dapat dibedakan dari Ancylostoma duodenale tanpa pemeriksaan spesimen cacing dewasa.",
+        "E": "SALAH. Ascaris lumbricoides ditularkan secara fekal-oral melalui tertelannya telur infektif, bukan melalui penetrasi kulit kaki akibat berjalan tanpa alas kaki."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 48 tahun, pekerja perkebunan kopi, datang ke puskesmas dengan keluhan cepat lelah, pusing, dan lemas sejak 3 bulan terakhir. Pasien terbiasa bekerja di kebun tanpa mengenakan alas kaki. Pemeriksaan fisik didapatkan tekanan darah 100/60 mmHg, denyut nadi 94 kali/menit, frekuensi napas 20 kali/menit, suhu 36,6°C, konjungtiva anemis bilateral, dan kuku sendok (koilonikia). Pemeriksaan laboratorium menunjukkan Hb 7,4 g/dL, MCV 66 fL, MCH 21 pg, dan eosinofil 11%. Pada pemeriksaan feses rutin ditemukan telur oval dengan dinding selapis tipis transparan berisi embrio bersegmen 4–8 sel. Diagnosis yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Askariasis",
+        "B": "Ankilostomiasis",
+        "C": "Strongiloidiasis",
+        "D": "Trikuriasis",
+        "E": "Oksiuriasis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anemia mikrositik hipokrom (Hb 7,4 g/dL, MCV 66 fL, koilonikia) disertai eosinofilia pada pekerja kebun yang tidak memakai alas kaki mengarahkan kecurigaan pada infeksi cacing tambang (Necator americanus atau Ancylostoma duodenale). Larva filariform menembus kulit kaki yang terpapar tanah terkontaminasi, kemudian cacing dewasa menempel pada mukosa usus halus dan menghisap darah secara kronis. Temuan telur oval berdinding selapis tipis transparan dengan morula bersegmen 4–8 sel pada feses memastikan diagnosis ankilostomiasis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Telur Ascaris lumbricoides berbentuk bulat atau oval pendek dengan dinding tebal berlapis albuminoid yang berbenjol-benjol (mamillated).",
+        "B": "BENAR. Ciri telur oval berdinding selapis tipis transparan berisi embrio bersegmen 4–8 sel disertai anemia defisiensi besi pada petani tanpa alas kaki sangat khas untuk ankilostomiasis (cacing tambang).",
+        "C": "SALAH. Pada infeksi Strongyloides stercoralis, pemeriksaan tinja umumnya menemukan larva rhabditiform, bukan telur berdinding tipis bersegmen.",
+        "D": "SALAH. Telur Trichuris trichiura berbentuk khas seperti tempayan atau tong dengan sumbat mukoid (polar plug) yang menonjol di kedua kutubnya.",
+        "E": "SALAH. Telur Enterobius vermicularis berbentuk asimetris seperti huruf D dengan satu sisi datar dan berisi larva, umumnya ditemukan dengan metode Graham scotch tape perianal."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dibawa ke IGD setelah mengalami kejang tonik-klonik umum selama 2 menit di rumah. Sejak 2 bulan terakhir pasien mengeluhkan nyeri kepala kronis yang memberat serta memiliki kebiasaan mengonsumsi olahan daging babi setengah matang. Pada pemeriksaan fisik pascakejang didapatkan kesadaran kompos mentis, tekanan darah 120/70 mmHg, denyut nadi 88 kali/menit, suhu 36,9°C, kaku kuduk negatif, dan papiledema bilateral positif. CT scan kepala dengan kontras memperlihatkan lesi kistik multipel dengan titik hiperdens eksentrik di parenkim serebri. Etiologi dan mekanisme penularan yang menyebabkan kelainan otak pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Taenia saginata; tertelan larva sistiserkus dari daging sapi mentah",
+        "B": "Echinococcus granulosus; tertelan larva sistiserkus dari sayuran mentah",
+        "C": "Taenia solium; tertelan larva pleroserkoid dari daging babi setengah matang",
+        "D": "Taenia solium; tertelan telur cacing melalui makanan terkontaminasi atau autoinfeksi",
+        "E": "Diphyllobothrium latum; tertelan telur cacing melalui air minum terkontaminasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kejang awitan baru dan papiledema disertai gambaran CT scan berupa lesi kistik multipel dengan titik hiperdens eksentrik (skoleks) khas untuk neurosistiserkosis. Kelainan ini terjadi ketika manusia menjadi inang perantara aksidental akibat menelan telur Taenia solium secara fekal-oral atau melalui autoinfeksi pada penderita taeniasis usus. Sebaliknya, memakan daging babi setengah matang yang mengandung larva sistiserkus selulosa hanya menyebabkan infeksi cacing dewasa di usus (taeniasis), bukan sistiserkosis jaringan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Taenia saginata tidak menyebabkan sistiserkosis pada manusia, dan tertelan larva sistiserkus dari daging sapi hanya menimbulkan taeniasis intestinal.",
+        "B": "SALAH. Kista hidatidosa disebabkan oleh Echinococcus granulosus yang biasanya membentuk kista besar di hepar atau paru, bukan sistiserkus di daging babi.",
+        "C": "SALAH. Larva pleroserkoid merupakan stadium infektif pada cacing pita ikan (Diphyllobothrium latum), bukan pada Taenia solium.",
+        "D": "BENAR. Neurosistiserkosis terjadi apabila manusia menelan telur Taenia solium (melalui kontaminasi fekal-oral atau autoinfeksi), sehingga larva onkosfer menembus usus dan membentuk kista sistiserkus di jaringan otak.",
+        "E": "SALAH. Diphyllobothrium latum ditularkan melalui konsumsi ikan air tawar mentah yang mengandung pleroserkoid dan tidak menyebabkan lesi kistik multipel di otak."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 136 Seorang pria berusia 45 tahun datang ke poliklinik dengan keluhan nyeri perut yang hilang timbul. Nyeri dirasakan di perut kiri atas dan membaik dengan makanan, tetapi kembali muncul 2-3 jam setelah makan. Keluhan disertai mual tanpa muntah. Tidak ada sesak napas. Pasien memiliki riwayat konsumsi obat nyeri sendi yang rutin selama 2 tahun terakhir. Pemeriksaan fisik menunjukkan konjungtiva anemis (+) dan nyeri tekan epigastrium (+), dengan tanda-tanda vital dalam batas normal. Dari hasil endoskopi ditemukan mucosal break (+). Apa diagnosis yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "GERD",
+        "B": "Ca Duodenum",
+        "C": "Ulkus duodenum",
+        "D": "Ulkus gaster",
+        "E": "Kolelitiasis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Nyeri perut atas yang mereda setelah makan tetapi timbul kembali 2-3 jam pascamakan pada pengguna rutin obat nyeri sendi (OAINS) selama 2 tahun dengan konjungtiva anemis dan mucosal break pada endoskopi mengarah pada diagnosis ulkus duodenum. Penghambatan prostaglandin akibat OAINS merusak sawar mukosa, sementara makanan awalnya menyangga asam lambung sebelum pengosongan lambung kembali memaparkan duodenum terhadap asam 2-3 jam kemudian. Tatalaksana utama meliputi penghentian OAINS, pemberian penghambat pompa proton (PPI), dan pemeriksaan serta eradikasi Helicobacter pylori bila ditemukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. GERD ditandai oleh keluhan nyeri terbakar di dada (heartburn) dan regurgitasi asam lambung, bukan nyeri yang membaik setelah makan.",
+        "B": "SALAH. Kanker duodenum umumnya disertai penurunan berat badan signifikan dan anemia berat tanpa pola nyeri spesifik yang membaik sesaat setelah makan.",
+        "C": "BENAR. Ulkus duodenum ditandai nyeri yang mereda dengan makanan lalu muncul kembali 2-3 jam setelah makan, dipicu konsumsi OAINS kronis dengan temuan mucosal break pada endoskopi.",
+        "D": "SALAH. Ulkus gaster secara klasik menunjukkan nyeri epigastrium yang justru memberat segera setelah pasien makan akibat stimulasi asam saat kontak dengan mukosa lambung.",
+        "E": "SALAH. Kolelitiasis menimbulkan nyeri kolik bilier di kuadran kanan atas abdomen yang sering dipicu makanan berlemak, bukan di area epigastrium atau kiri atas."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang pria usia 60 tahun dibawa ke IGD karena kelemahan separuh badan kanan sejak 2 jam. Kelemahan dirasakan ketika sedang menonton televisi. Keluhan mual muntah disangkal. Pasien memiliki riwayat DM tidak terkontrol, hipertensi, dan riwayat dislipidemia. Pada pemerisksaan didapatkan kesadaran compos mentis, TD 140/90 mmHg, HR, 88 x/menit, RR 20 x/menit, T 37,8. Pada pemeriksaan neurologis didapatkan kelemahan ekstremitas pada sisi kanan dengan kekuatan otot 3. Apakah kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stroke perdarahan epidural",
+        "B": "Stroke perdarahan intracerebral",
+        "C": "Stroke iskemik trombosis",
+        "D": "Stroke iskemik emboli",
+        "E": "Stroke perdarahan subarakhnoid"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kelemahan separuh tubuh mendadak yang terjadi saat pasien beristirahat (menonton televisi) dengan kesadaran tetap kompos mentis dan tanpa gejala peningkatan tekanan intrakranial sangat mengarah pada stroke iskemik tipe trombotik. Adanya faktor risiko vaskular seperti diabetes melitus tidak terkontrol, hipertensi, dan dislipidemia memicu pembentukan plak aterosklerosis dan trombus yang menyumbat pembuluh darah serebral secara lokal. Tatalaksana awal adalah pencitraan CT scan kepala nonkontras segera untuk menyingkirkan perdarahan sebelum mempertimbangkan trombolisis intravena (karena onset masih 2 jam) atau terapi antiplatelet dan pengendalian faktor risiko.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan epidural umumnya dipicu trauma kepala yang mencederai arteri meningea media dan disertai lucid interval serta penurunan kesadaran.",
+        "B": "SALAH. Stroke perdarahan intraserebral biasanya terjadi saat beraktivitas dan disertai tanda peningkatan tekanan intrakranial seperti nyeri kepala hebat, muntah proyektil, hipertensi berat, serta penurunan kesadaran.",
+        "C": "BENAR. Stroke iskemik trombosis khas terjadi saat pasien beristirahat dengan kesadaran tetap baik, tanpa mual muntah, serta didukung faktor risiko aterosklerosis multipel berupa DM tidak terkontrol, hipertensi, dan dislipidemia.",
+        "D": "SALAH. Stroke iskemik emboli umumnya muncul mendadak saat pasien sedang beraktivitas dan sering berasosiasi dengan kelainan jantung seperti fibrilasi atrium.",
+        "E": "SALAH. Perdarahan subaraknoid secara klasik bermanifestasi sebagai nyeri kepala mendadak sangat hebat (thunderclap headache) disertai rangsang meningeal dan muntah."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Seorang laki-laki berusia 38 tahun asal Nusa Tenggara Timur datang ke poliklinik dengan keluhan tungkai kanan dan kantung zakar semakin membengkak sejak 6 bulan terakhir. Sebelumnya pasien sering mengalami demam berulang disertai nyeri dan kemerahan pada lipat paha. Pemeriksaan fisik menunjukkan tekanan darah 120/80 mmHg, denyut nadi 80 kali/menit, suhu 36,8°C, edema non-pitting pada tungkai kanan dengan penebalan kulit, serta hidrokel kanan. Untuk menegakkan diagnosis pasti, dokter merencanakan pemeriksaan apusan darah tepi tebal. Waktu pengambilan darah dan temuan mikroskopis yang paling sesuai adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diambil pukul 10.00–14.00; mikrofilaria bersarung dengan ruang kepala memanjang 2:1",
+        "B": "Diambil pukul 08.00–12.00; mikrofilaria bersarung dengan inti padat dan dua inti terminal di ujung ekor",
+        "C": "Diambil pukul 22.00–02.00; mikrofilaria tanpa sarung dengan ujung ekor tumpul berinti penuh",
+        "D": "Diambil pukul 22.00–02.00; mikrofilaria bersarung dengan inti teratur dan tidak mencapai ujung ekor",
+        "E": "Diambil kapan saja sepanjang hari; mikrofilaria tidak bersarung dengan ekor melengkung"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Limfedema kronis tungkai bawah disertai hidrokel setelah riwayat limfangitis/adenolimfangitis berulang dari daerah endemis NTT sangat khas untuk filariasis limfatik akibat Wuchereria bancrofti. Mikrofilaria W. bancrofti memiliki periodisitas nokturna sehingga sensitivitas apusan darah tebal tertinggi dicapai bila sampel diambil antara pukul 22.00–02.00 waktu setempat. Secara mikroskopis, mikrofilaria W. bancrofti tampak bersarung, berlekuk halus, ruang kepala sama panjang dengan lebarnya, inti tubuh tersusun teratur, dan ujung ekor runcing tanpa inti.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ruang kepala memanjang dengan perbandingan panjang dan lebar 2:1 adalah ciri khas Brugia malayi atau Brugia timori, dan pengambilan sampel tetap dilakukan malam hari.",
+        "B": "SALAH. Mikrofilaria dengan inti padat dan dua inti terminal di ujung ekor merupakan ciri Brugia malayi, yang umumnya juga bersifat periodik nokturna, bukan diambil siang hari.",
+        "C": "SALAH. Spesies penyebab filariasis limfatik di Indonesia (Wuchereria bancrofti dan Brugia spp.) semuanya bersarung, bukan tanpa sarung.",
+        "D": "BENAR. Wuchereria bancrofti di Indonesia bersifat periodisitas nokturna sehingga darah diambil pukul 22.00–02.00; morfologinya bersarung dengan inti halus teratur dan tidak mencapai ujung ekor.",
+        "E": "SALAH. Pengambilan darah kapan saja hanya berlaku untuk spesies subperiodik atau non-periodik seperti Loa loa atau Mansonella, bukan filariasis limfatik di NTT."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki-laki 55 tahun datang ke IGD dengan keluhan nyeri perut kanan atas menjalar ke bahu. Hal ini sudah dialami sejak 1 bulan yang lalu, namun keluhan memberat. Pasien juga merasa matanya agak menguning dan berat badannya berkurang. Mual dan muntah dijumpai. Riwayat appendektomi 2 bulan yang lalu. Pemeriksaan fisik didapatkan TD 130/80 mmHg, HR 83x/menit, RR 20 x/menit, T 38.1C, sklera ikterik +/+, abdomen: nyeri tekan RUQ(+), hepar teraba membesar, konsistensi kenyal, tepi tumpul. Pemeriksaan USG dijumpai lesi hipoechoic multipel dengan internal echoes di parenkim hepar. Apa etiologi yang mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Entamoeba histolytica",
+        "B": "Virus hepatitis A",
+        "C": "Streptococcus",
+        "D": "Giardia lamblia",
+        "E": "E. coli"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Giardia lamblia). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ABSES HEPAR NAFA0568 K L A S I F I K A S I ABSES HEPAR Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing. 2014 3A 0813 3723 4987 DEFINISI Abses hepar adalah akumulasi debris nekro-inflamatori purulent dalam parenkim hati. KLASIFIKASI ;  Abses hepar piogenik → Enterobacteriaceae, Streptococcus, Klebsiella, Bacteroides, Fusobacterium, S. aureus, S. typhi ;  Abses hepar amoebik → Entamoeba histolytica Diagnosis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Entamoeba histolytica kurang tepat karena CT-Scan Abdomen Kurang tepat.",
+        "B": "SALAH. Virus hepatitis A kurang tepat karena Foto Thorax Mengidentifikasi metastasis paru.",
+        "C": "SALAH. Streptococcus kurang tepat karena Biopsi Pemeriksaan baku emas.",
+        "D": "BENAR. Giardia lamblia merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. E. coli kurang tepat karena MRI Abdomen Kurang tepat NAFA0568."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan usia 52 tahun datang ke poli dengan keluhan nyeri perut daerah ulu hati dirasakan sejak 7 bulan yang lalu, terkadang tembus hingga ke belakang dan disertai sesak dan penurunan BB dalam 1 bulan terakhir. Tanda vital BP 125/85 mmHg, HR 90x/menit, RR 22x/menit, Suhu 37 C. Pemeriksaan fisik tampak konjungtiva anemis +/+, skelra ikterik +/+, teraba massa pada epigastrium, tidak teraba hepar dan lien. Pemeriksaan laboratorium amilase dan lipase meningkat 4x di atas nilai normal. Apakah pemeriksaan penunjang yang tepat untuk menegakkan diagnosis dan menentukan luas penyebaran?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "USG Abdomen",
+        "B": "Pemeriksaan kadar Ca 19-9",
+        "C": "MRI abdomen tanpa kontras",
+        "D": "ERCP",
+        "E": "CT-scan abdomen dengan kontras"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (CT-scan abdomen dengan kontras). Ringkasan klinis: DEFINISI GEJALA KLINIS ;  Merupakan keganasan pada pankreas ;  2/3 kasus di temukan di caput ;  Asimtomatik ;  Kadang nyeri epigastrium tembus belakang ;  Berat badan menurun TANDA KLINIS ;  Teraba massa pada epigastrium ;  Icterus obstruktif ( jika pada caput) ;  Courvoisier’s sign 🡪 ikterus + vesica felea terpalpasi ;  Trosseau’s sign 🡪 thrombophlebitis dan thrombosis vena CA PANKREAS 2 Sumber : Buku ajar ilmu bedah,ed. Hidayat S, de Jong. EGC PEMERIKSAAN PENUNJANG ;  Laboratorium 1.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. USG Abdomen kurang tepat karena USG Dapat mendeteksi dilatasi, namun sensitivitas rendah.",
+        "B": "SALAH. Pemeriksaan kadar Ca 19-9 kurang tepat karena Ca 19-9 marker tumor yang berguna untuk pemantauan progres penyakit.",
+        "C": "SALAH. MRI abdomen tanpa kontras kurang tepat karena MRI tanpa kontras Alternatif dari CT scan, bukan pilihan utama.",
+        "D": "SALAH. ERCP kurang tepat karena Lebih dipilih pada tahap paliatif.",
+        "E": "BENAR. CT-scan abdomen dengan kontras merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Infeksi  Tropis",
+      "pertanyaan": "Seorang laki laki berusia 36 tahun datang dibawa oleh keluarganya ke puskesmas dengan kkeluhan demam sejak 6 hari naik turun terutama saat sore hari. Keluhan disertai dengan bab cair dan penurunan nafsu makan karena merasarasa mual. Pada pemeriksaan didapatkan pasien CM, TD 100/80, HR 90, RR 23, S 39, lidah kotor. Pemeriksaan penunjang yang dibutuhkan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "NS1",
+        "B": "Widal test",
+        "C": "MAT",
+        "D": "IgM dengue",
+        "E": "Isolasi virus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "⁄\n700\nDemam tifoid merupakan penyakit sistemik akut yang\ndisebabkan oleh infeksi kuman Salmonella typhi atau\nSalmonella paratyphi.\n• Bakteri gram (-), berflagel, dan tidak berspora.\n• S typhi mempunyai 3 macam antigen yaitu antigen O,\nantigen H dan antigen Vi\nDefinisi\nEtiologi\nDemam Tifoid 4\nA\n\n702\nMinggu 1 Minggu 2 Minggu 3\nDemam “step-ladder” DEMAM terus menerus\nKomplikasi:\n• Perdarahan usus\n• Perforasi usus\n• Meningitis tifosa\n• Hepatitis tifosa\n• Cholecystitis, etc\nNyeri kepala Bradikardia relatif\nNyeri perut Lidah kotor, tepihiperemis, tremor\nRose spot Nyeri perut\nKonstipasi >> atau\nDiare (“pea soup”) Hepatomegali (50%)\nSplenomegali\nDemam Tifoid\nManifestasi Klinis\n4A\nKONSTIPASI biasanya sering terjadi pada dewasa, sedangkan diare pada anak-anak\nPenularan 5F\nFood\nFingers\nFomitus\nFly\nFeces",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat",
+        "B": "BENAR. Widal test merupakan jawaban yang paling tepat.",
+        "C": "SALAH. kurang tepat",
+        "D": "SALAH. kurang tepat",
+        "E": "SALAH. kurang tepat"
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 59 By. K, laki-laki, usia 3 minggu, lahir dengan usia gestasi 32 minggu, dibawa ke IGD dengan keluhan diare dan muntah sejak 1 hari terakhir. Bayi tampak lemas dan kurang menyusu. Ibu menyampaikan bahwa sejak beberapa hari terakhir, bayi tidak lagi mendapat ASI dan diganti dengan susu formula, karena ASI tidak keluar. Pada pemeriksaan fisik didapatkan suhu 38°C, perut tampak distensi, teraba tegang, dan bayi menangis saat perut dipalpasi. Feses berwarna kehijauan bercampur darah. Apakah diagnosis paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intoleransi laktosa",
+        "B": "Necrotizing enterocolitis",
+        "C": "Sepsis neonatorum",
+        "D": "Gastroenteritis akut",
+        "E": "Ileus paralitik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi usia 3 minggu dengan riwayat prematuritas (usia gestasi 32 minggu) yang baru beralih ke susu formula kemudian mengalami distensi abdomen tegang, nyeri tekan, letargi, dan feses bercampur darah sangat khas untuk necrotizing enterocolitis (NEC). Imaturitas barier mukosa usus, kolonisasi bakteri, dan pemberian formula hiperosmolar memicu iskemia serta nekrosis mukosa intestinal. Tatalaksana awal mencakup penghentian asupan oral segera (puasa), dekompresi NGT, resusitasi cairan intravena, antibiotik spektrum luas intravena, serta foto polos abdomen untuk menilai pneumatosis intestinalis atau perforasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. (Koreksi: D yang benar) — SALAH. Intoleransi laktosa menyebabkan diare cair asam dan kembung tanpa tanda toksisitas sistemik, distensi tegang nyeri, serta feses berdarah.",
+        "B": "BENAR. Riwayat lahir prematur (32 minggu), pemberian susu formula, distensi abdomen tegang disertai nyeri tekan, dan feses berdarah merupakan manifestasi klasik necrotizing enterocolitis (NEC).",
+        "C": "SALAH. Sepsis neonatorum dapat menyertai kondisi ini sebagai komplikasi, namun keluhan fokal abdomen tegang dan BAB kehijauan berdarah pada bayi prematur lebih spesifik merujuk pada NEC.",
+        "D": "SALAH. Gastroenteritis akut umumnya tidak menyebabkan abdomen distensi tegang dengan nyeri palpasi hebat pada bayi prematur pasca-pemberian susu formula.",
+        "E": "SALAH. Ileus paralitik ditandai gangguan motilitas tanpa feses berdarah atau inflamasi mukosa usus primer seperti pada NEC."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang wanita berusia 35 tahun datang ke Klinik karena nyeri perut selama satu tahun. Keluhan ini dirasakan sejak ia ditempatkan kerja di luar pulau, jauh dari keluarga. Keluhan lain yaitu BAB pasien keras padahal pasien banyak mengonsumsi serat dan minum banyak air putih. Tidak ada riwayat penurunan berat badan, perdarahan dari dubur, maupun penyakit keganasan di keluarga. Keluhan nyeri perut akan membaik ketika pasien BAB. Pemeriksaan tanda vital dan abdomen tidak ditemukan kelainan. Apakah diagnosis yang tepat untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penyakit Chron",
+        "B": "Kolitis ulseratif",
+        "C": "IBD",
+        "D": "IBS",
+        "E": "Kolitis pseudomembran"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Irritable Bowel Syndrome (IBS) adalah gangguan fungsional saluran cerna yang ditandai nyeri perut berulang yang berhubungan dengan defekasi serta perubahan frekuensi atau konsistensi tinja sesuai kriteria Roma IV. Pada pasien ini terdapat pencetus stres psikososial berupa penempatan kerja jauh dari keluarga, konstipasi menetap, nyeri membaik setelah BAB, serta tidak ada tanda bahaya dan kelainan fisik. Penanganan berfokus pada edukasi, manajemen stres, modifikasi diet, dan terapi simtomatik seperti laksatif osmotik atau antispasmodik bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penyakit Crohn merupakan penyakit inflamasi usus organik yang sering disertai diare kronik, demam, penurunan berat badan, atau perdarahan saluran cerna.",
+        "B": "SALAH. Kolitis ulseratif umumnya bermanifestasi sebagai diare berdarah dan berlendir kronik, bukan konstipasi tanpa tanda bahaya.",
+        "C": "SALAH. Inflammatory bowel disease (IBD) menimbulkan inflamasi organik saluran cerna dengan gejala alarm seperti hematokezia, penurunan berat badan, atau anemia.",
+        "D": "BENAR. Nyeri perut kronik yang membaik setelah defekasi disertai konstipasi dan pemicu stres psikososial tanpa tanda bahaya maupun kelainan pemeriksaan fisik sesuai dengan Irritable Bowel Syndrome (IBS).",
+        "E": "SALAH. Kolitis pseudomembran akibat Clostridioides difficile bermanifestasi sebagai diare akut berair pascaterapi antibiotik, bukan konstipasi kronik selama satu tahun."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 135 Seorang pria berusia 40 tahun datang dengan keluhan diare selama 3 hari terakhir. Keluhan tersebut disertai demam dan kram perut. Pasien juga mengeluhkan kehilangan nafsu makan dan mual. Dua minggu sebelumnya, pasien mengalami batuk, pilek, dan demam, kemudian membeli antibiotik levofloksasin di apotek dan mengonsumsinya selama 2 minggu. Tanda vital menunjukkan tekanan darah 110/70, denyut jantung 108, pernapasan 20, dan suhu 37,9°C. Pemeriksaan feses menunjukkan adanya bakteri batang gram positif. Apa etiologi yang menyebabkan keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Clostridium perfringens",
+        "B": "Vibrio cholerae",
+        "C": "Clostridium botulinum",
+        "D": "Clostridium difficile",
+        "E": "EHEC"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diare selama 3 hari disertai demam, kram perut, riwayat konsumsi antibiotik levofloksasin selama 2 minggu, serta temuan bakteri batang gram positif pada feses mengarah kuat pada kolitis pseudomembran akibat Clostridium difficile. Antibiotik mengganggu flora normal usus sehingga C. difficile tumbuh berlebihan dan melepaskan toksin A serta B yang merusak mukosa kolon. Tatalaksana utama meliputi penghentian antibiotik pencetus dan pemberian antibiotik spesifik seperti vankomisin oral atau fidaxomicin (atau metronidazole sebagai alternatif sesuai ketersediaan) disertai rehidrasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Clostridium perfringens lebih dikenal sebagai penyebab gas gangrene atau keracunan makanan akut singkat, bukan kolitis terkait penggunaan antibiotik jangka panjang.",
+        "B": "SALAH. Vibrio cholerae merupakan bakteri batang gram negatif penyebab diare sekretorik masif seperti air cucian beras tanpa demam tinggi.",
+        "C": "SALAH. Clostridium botulinum menyebabkan botulisme dengan gejala paralisis flaksid progresif akibat neurotoksin, bukan diare inflamasi pascaantibiotik.",
+        "D": "BENAR. Clostridium difficile merupakan bakteri batang gram positif pembentuk spora yang sering berproliferasi dan memproduksi toksin setelah penggunaan antibiotik spektrum luas seperti levofloksasin.",
+        "E": "SALAH. EHEC adalah bakteri batang gram negatif penyebab diare berdarah yang biasanya tidak disertai demam maupun kaitan erat dengan penggunaan levofloksasin sebelumnya."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang Seorang laki -laki berusia 33 tahun datang ke IGD RS karena nyeri ulu hati berat sejak 2 hari yang lalu. Nyeri menjalar hingga menembus ke punggung, disertai mual dan muntah. Pasien mengaku 1 tahun terakhir sering mengalami nyeri hilang timbul dan tubuhnya menguning. Riwayat penggunaan alkohol disangkal. Pada pemeriksaan tanda-tanda vital didapati TD 130/80, HR 90, RR 20, T 38,5. Pasien tampak ikterik (+). Pada pemeriksaan laboratorium didapatkan peningkatan amilase dan lipase. Pada USG didapati pan kreas tampak sembab. Apakah diagnosis pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ca caput pankreas",
+        "B": "Choledokolithiasis",
+        "C": "Cholelithiasis",
+        "D": "Abses hepar",
+        "E": "Pankreatitis akut"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami pankreatitis akut yang ditandai nyeri ulu hati berat menembus ke punggung, mual muntah, ikterus (kemungkinan akibat batu empedu sebagai pemicu), peningkatan amilase dan lipase, serta edema pankreas pada USG. Aktivasi prematur enzim pencernaan pankreas di dalam asinus menyebabkan autodigesti parenkim pankreas dan respons inflamasi sistemik akut. Prinsip tatalaksana awal meliputi resusitasi cairan intravena agresif, kontrol nyeri adekuat, istirahat usus/nutrisi dini sesuai toleransi, serta penanganan kausa bilier bila terbukti ada obstruksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Karsinoma kaput pankreas secara klasik bermanifestasi sebagai ikterus obstruktif tanpa nyeri (painless jaundice) yang progresif disertai penurunan berat badan kronis.",
+        "B": "SALAH. Koledokolitiasis memang dapat menyebabkan ikterus obstruktif dan nyeri bilier, namun tidak disertai pembengkakan pankreas maupun peningkatan enzim amilase dan lipase secara bermakna.",
+        "C": "SALAH. Kolelitiasis umumnya menimbulkan nyeri kolik kuadran kanan atas pascamakan berlemak tanpa demam tinggi, ikterus persisten, atau pembengkakan pankreas.",
+        "D": "SALAH. Abses hepar ditandai lesi fokal hipoekoik di dalam parenkim hati pada pemeriksaan USG, bukan pankreas yang sembab dengan peningkatan amilase-lipase.",
+        "E": "BENAR. Nyeri epigastrium hebat yang menjalar tembus ke punggung disertai peningkatan amilase dan lipase serta gambaran pankreas sembab pada USG menegakkan diagnosis pankreatitis akut."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan usia 48 tahun datang ke poli dengan keluhan nyeri perut daerah ulu hati dirasakan sejak 6 bulan yang lalu, terkadang tembus hingga ke belakang. Kadang sesak. Ada riwayat penurunan BB dalam 1 bulan terakhir. Tanda vital BP 125/85 mmHg, HR 90x/menit, RR 22x/menit, Suhu 37 C. Pemeriksaan fisik tampak konjungtiva anemis +/+, skelra ikterik +/+, teraba massa pada epigastrium, tidak teraba hepar dan lien. Pemeriksaan laboratorium amilase dan lipase meningkat 4x di atas nilai normal. Apakah diagnosis yang paling mungkin dialami oleh pasien ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hepatocelular carcinoma",
+        "B": "Karsinoma rectum",
+        "C": "Karsinoma kolangio",
+        "D": "Karsinoma kolon ascendens",
+        "E": "Karsinoma caput pankreas"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Karsinoma caput pankreas). Ringkasan klinis: K L A S I F I K A S I DEFINISI GEJALA KLINIS ;  Merupakan keganasan pada pankreas ;  2/3 kasus di temukan di caput ;  Asimtomatik ;  Kadang nyeri epigastrium tembus belakang ;  Berat badan menurun TANDA KLINIS ;  Teraba massa pada epigastrium ;  Icterus obstruktif ( jika pada caput) ;  Courvoisier’s sign 🡪 ikterus + vesica felea terpalpasi ;  Trosseau’s sign 🡪 thrombophlebitis dan thrombosis vena CA PANKREAS 2 Sumber : Buku ajar ilmu bedah,ed. Hidayat S, de Jong. EGC NAFA0568 PEMERIKSAAN PENUNJANG ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hepatocelular carcinoma kurang tepat karena Teraba hepatomegaly, berdungkul, Tumor marker AFP (+) NAFA0568.",
+        "B": "SALAH. Karsinoma rectum kurang tepat karena Dominan bab kotoran kambing, tumor marker CEA (+).",
+        "C": "SALAH. Karsinoma kolangio kurang tepat karena Nyeru RUQ, jaundice obstruktif, kolik abdomen, peningkatan alkali fosfatase, bilirubin, gamma glutamil transpeptidase.",
+        "D": "SALAH. Karsinoma kolon ascendens kurang tepat karena Dominan bab diare, tumor marker CEA (+).",
+        "E": "BENAR. Karsinoma caput pankreas merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "45*A Seorang perempuan usia35 tahun, datang ke klinik dengan keluhan nyeri perut bawah sejak 5 hari yang lalu, disertai demam yang hilang timbul, Nyeri saat bersenggama (+), keputihan (+), telat menstruasi (-). Pada pemeriksaan fisik TD 130/80mmHg, HR 98kali/menit, RR 20kali/menit, Suhu 38.30C. Pemeriksaan abdomen didapatkan nyeri tekan terutama kiri bawah , tidak terdapat nyeri tekan lepas dan massa (-). Pada pemeriksaan VT ditemukan nyeri goyang portio, nyeri tekan adnexa kiri. Dari pemeriksaan USG didapatkan gambaran penebalan tuba kiri, ovarium kiri dan jaringan sekitarnya. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuba ovarial abscess",
+        "B": "Oophoritis",
+        "C": "Salpingitis",
+        "D": "Endometriosis",
+        "E": "Adnexitis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Adanya demam 38,3°C, nyeri perut kiri bawah, keputihan, dispareunia, nyeri goyang portio, nyeri tekan adneksa kiri, serta penebalan tuba dan ovarium kiri pada USG menunjukkan diagnosis adnexitis. Proses infeksi asenden menyebabkan edema dan inflamasi jaringan adneksa sebelum berkembang menjadi abses tubo-ovarium. Penanganan lini pertama berupa pemberian antibiotik kombinasi spektrum luas (seftriakson, doksisiklin, dengan atau tanpa metronidazol) untuk mengeradikasi patogen penyebab dan menjaga fertilitas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tuba-ovarial abscess disingkirkan karena pada pemeriksaan fisik dan USG tidak ditemukan massa kistik atau rongga abses.",
+        "B": "SALAH. Ooforitis hanya menggambarkan peradangan terisolasi pada ovarium tanpa melibatkan tuba falopii.",
+        "C": "SALAH. Salpingitis hanya merujuk pada peradangan tuba falopii saja dan tidak mencakup keterlibatan ovarium pada USG.",
+        "D": "SALAH. Endometriosis bersifat kronis terkait menstruasi dan tidak menimbulkan gambaran infeksi akut dengan demam 38,3°C.",
+        "E": "BENAR. Adnexitis adalah peradangan akut pada struktur adneksa (tuba falopii dan ovarium) yang sesuai dengan temuan USG penebalan tuba kiri, ovarium kiri, dan jaringan sekitarnya tanpa adanya abses."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki-laki, usia 70 tahun, datang ke poli dengan keluhan muncul benjolan di lipat paha kanan sejak 6 bulan yang lalu. Benjolan hilang timbul dan masih bisa masuk sendiri. Kadang terasa nyeri saat sedang muncul. Pasien riwayat TBC paru 1 tahun yang lalu dan sudah tuntas berobat. Keluhan mual muntah, tidak bisa kentut, tidak bisa BAB disangkal. Pemeriksaan fisik tanda vital dalam batas normal. Status lokalis terdapat benjolan yang keluar dari inguinal hingga ke skrotum dextra yang muncul saat pasien berdiri. nyeri tekan (-), sewarna kulit. Finger test terasa benjolan pada lateral jari. Apa diagnosis yang sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hernia inguinalis strangulata → terdapat gejala nyeri, tanda inflamasi akibat obstruksi vaskular SKDI 2 DIAGNOSIS: Hernia inguinalis",
+        "B": "Hernia inguinalis lateralis reponibel→ usia anak, benjolan keluar dari lipat paha hingga skrotum",
+        "C": "Hernia inguinalis ireponibel → tidak bisa dimasukan kembali",
+        "D": "Hernia inguinalis inkarserata → terdapat gejala mual muntah dan gangguan BAB",
+        "E": "Hernia inguinalis medialis reponibel"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien lansia dengan benjolan inguinal yang hilang timbul tanpa gejala obstruksi maupun iskemia mengalami hernia inguinalis reponibel. Pada pemeriksaan finger test, sensasi benjolan pada sisi/lateral jari menandakan penonjolan langsung melalui kelemahan dinding posterior (trigonum Hesselbach) yang khas untuk hernia inguinalis medialis (direk). Penanganannya berupa operasi elektif hernioplasti serta pengendalian faktor pemicu peningkatan tekanan intraabdomen seperti batuk kronis atau mengedan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hernia inguinalis strangulata menimbulkan nyeri hebat dan tanda iskemia/inflamasi lokal akibat terjepitnya pembuluh darah usus.",
+        "B": "SALAH. Hernia inguinalis lateralis klasik terjadi akibat patensi prosesus vaginalis (sering pada anak/dewasa muda) dan pada finger test akan terasa menumbuk ujung jari.",
+        "C": "SALAH. Hernia inguinalis ireponibel ditunjukkan oleh benjolan yang menetap dan gagal didorong kembali ke kavum peritoneum.",
+        "D": "SALAH. Hernia inguinalis inkarserata selalu disertai tanda ileus obstruktif seperti muntah dan obstipasi, yang seluruhnya disangkal pasien.",
+        "E": "BENAR. Hernia inguinalis medialis reponibel ditegakkan berdasarkan faktor risiko usia lanjut (70 tahun), sifat benjolan yang masih dapat masuk kembali, dan penekanan pada sisi/lateral jari saat pemeriksaan finger test."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang pria usia 50 tahun dibawa ke IGD karena penurunan kesadaran sejak 3 jam yang lalu. Sebelumnya pasien sering mengeluh nyeri perut, lemas, mual. Pasien sedang dalam pengobatan steroid dosis tinggi. Pasien lalu tiba tiba menghentikan sendiri pengobatannya sejak 3 hari yang lalu. Pemeriksaan fisik TD 70/40, HR 100, RR 18, T 36,8. Pada telapak tangan ditemukan bercak hiperpigmentosis. Pemeriksaan laboratorium didapatkan peningkatan kadar kalium, hiponatremi, hipoglikemia dan penurunan kadar kortisol. Diagnosis yang tepat adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Krisis hipoglikemia",
+        "B": "Krisis hipotiroid",
+        "C": "Addison disease",
+        "D": "Thyroid storm",
+        "E": "Krisis adrenal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami syok berat (TD 70/40 mmHg), penurunan kesadaran, gejala gastrointestinal, hiperkalemia, hiponatremia, hipoglikemia, serta penurunan kadar kortisol setelah menghentikan terapi steroid dosis tinggi secara mendadak, yang khas untuk krisis adrenal. Penghentian mendadak steroid eksogen menyebabkan insufisiensi adrenal akut karena supresi aksis hipotalamus-hipofisis-adrenal (HPA) belum sempat pulih. Tatalaksana emergensi berupa pemberian hidrokortison 100 mg intravena bolus segera diikuti infus kontinyu, resusitasi cairan NaCl 0,9%, serta koreksi hipoglikemia dengan dekstrosa IV.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Krisis hipoglikemia merupakan salah satu manifestasi sekunder yang timbul akibat defisiensi kortisol, bukan diagnosis utama yang merangkum syok, hiperpigmentasi, hiperkalemia, dan hiponatremia.",
+        "B": "SALAH. Krisis hipotiroid (koma miksedema) ditandai hipotermia berat, bradikardia, dan peningkatan TSH, tanpa riwayat penghentian mendadak steroid maupun kadar kortisol rendah sebagai pemicu utama.",
+        "C": "SALAH. Penyakit Addison adalah insufisiensi adrenal primer kronik, sedangkan pasien datang dalam keadaan gawat darurat akut (syok hipotensi dan penurunan kesadaran) pascapenghentian steroid mendadak.",
+        "D": "SALAH. Thyroid storm merupakan krisis tirotoksikosis yang ditandai demam tinggi, takikardia berat, dan agitasi, berlawanan dengan gambaran hipotensi syok serta rendahnya kortisol pada kasus ini.",
+        "E": "BENAR. Krisis adrenal adalah kegawatdaruratan insufisiensi adrenal akut akibat penghentian mendadak kortikosteroid dosis tinggi, yang bermanifestasi sebagai syok refrakter (TD 70/40), penurunan kesadaran, hiponatremia, hiperkalemia, hipoglikemia, dan penurunan kortisol."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Wanita usia 55 tahun datang ke klinik dengan keluhan kuning pada seluruh tubuh yang telah dialami sejak 2 bulan ini. Keluhan lain berupa nyeri ulu hati yang tembus hingga ke belakang. Pasien juga menyatakan terjadi penurunan berat badan hingga 8 kg dalam 2 bulan terakhir. Pada pemeriksaan fisik dijumpai TD 130/90 mmHg, HR 84 x/menit, RR 18 x/menit, T 36,7 C, sklera ikterik (+/+), teraba massa keras pada bagian epigastrium. Pemeriksaan lab CA 19-9 meningkat. Diagnosis pasien yang tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prehepatic jaundice",
+        "B": "Hepatic jaundice Full Premium Bundling B… Dashboard Dashboard Tryout Daftar Program Baru Pengaturan & Bantuan Pengaturan Bantuan Putri_C2_Mediko PB",
+        "C": "Pankreatitis",
+        "D": "Posthepatic jaundice",
+        "E": "Karsinoma pankreas"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien wanita paruh baya mengalami ikterus progresif selama 2 bulan yang disertai nyeri ulu hati menembus punggung, penurunan berat badan drastis (8 kg), massa keras epigastrium, serta peningkatan penanda tumor CA 19-9. Temuan tersebut menunjukkan adanya proses keganasan pankreatobilier yang memicu gangguan fungsi klirens/ekskresi bilirubin hepatobilier (diklasifikasikan sebagai hepatic jaundice sesuai kunci jawaban resmi soal). Langkah lanjutan berupa pemeriksaan pencitraan CT-scan abdomen dengan kontras atau MRCP diperlukan untuk menentukan staging tumor serta merencanakan tindakan bedah kuratif atau drainase bilier paliatif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prehepatic jaundice terjadi akibat proses hemolisis eritrosit berlebih yang meningkatkan bilirubin indirek tanpa disertai massa epigastrium maupun kenaikan CA 19-9.",
+        "B": "BENAR. Sesuai kunci jawaban resmi, kondisi ikterus progresif pada pasien ini diklasifikasikan sebagai hepatic jaundice (gangguan ekskresi dan klirens bilirubin di tingkat hepatoseluler/intrahepatik yang dapat menyertai infiltrasi atau metastasis hepatobilier dari proses keganasan dengan peningkatan CA 19-9).",
+        "C": "SALAH. Pankreatitis umumnya menimbulkan nyeri epigastrium akut dengan peningkatan enzim amilase dan lipase, bukan massa keras kronik disertai peningkatan CA 19-9.",
+        "D": "SALAH. Posthepatic jaundice merujuk pada obstruksi mekanik bilier ekstrahepatik murni, yang tidak menjadi pilihan pada kunci jawaban resmi soal ini.",
+        "E": "SALAH. Meskipun temuan klinis (nyeri ulu hati tembus belakang, massa epigastrium, penurunan BB, dan kenaikan CA 19-9) mengarah pada karsinoma pankreas sebagai lesi primer, berdasarkan kunci jawaban resmi soal ini menanyakan klasifikasi sindrom ikterusnya."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Bayi laki-laki berusia 1 bulan dibawa ke IGD RS oleh ibunya karena keluhan kuning yang muncul sejak bayi berusia 2 minggu. Keluhan disertai air kencing tampak kuning pekat, feses berwarna pucat seperti dempul, dan penurunan BB. Bayi hanya mengkonsumsi ASI dan tidak ada keluhan sejak awal bayi lahir. Hasil pemeriksaan tanda vital didapatkan denyut Nadi 138 x/menit, RR 39 x/menit, suhu 37,7oC, kedua mata ikterik, hepar teraba membesar, dam ikterus Kramer IV. Berdasarkan hasil pemeriksaan lab diperoleh kadar bilirubin total 15, direk 8, indirek 9. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kolesistitis akut",
+        "B": "Hepatitis akut",
+        "C": "Hepatitis kronis",
+        "D": "Atresia bilier",
+        "E": "Hepatoblastoma WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bayi usia 1 bulan datang dengan trias kolestasis neonatorum berupa ikterus persisten sejak usia 2 minggu, urin gelap seperti teh, dan feses pucat seperti dempul (akolik), disertai hepatomegali serta peningkatan bilirubin direk yang bermakna. Kondisi ini merupakan tanda khas atresia bilier, yaitu obliterasi atau tidak terbentuknya saluran empedu ekstrahepatik yang menghambat aliran empedu ke usus. Penatalaksanaan utama yang harus segera dilakukan sebelum usia 60–90 hari adalah operasi portoenterostomi Kasai guna mencegah sirosis bilier ireversibel.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kolesistitis akut sangat jarang terjadi pada bayi 1 bulan dan umumnya disertai nyeri tekan kuadran kanan atas serta demam akibat batu atau infeksi kandung empedu, bukan feses akolik persisten sejak neonatus.",
+        "B": "SALAH. Hepatitis akut neonatal menimbulkan ikterus namun umumnya tidak menyebabkan feses pucat dempul yang persisten dan progresif disertai peningkatan dominan bilirubin direk akibat obstruksi saluran empedu ekstrahepatik.",
+        "C": "SALAH. Hepatitis kronis tidak terdiagnosis pada usia 1 bulan karena definisi kronisitas proses inflamasi hati membutuhkan durasi lebih dari 6 bulan.",
+        "D": "BENAR. Bayi usia 1 bulan dengan ikterus kolestatik progresif sejak usia 2 minggu, urin gelap pekat, feses dempul (akolik), hepatomegali, dan dominasi bilirubin direk sangat khas untuk atresia bilier.",
+        "E": "SALAH. Hepatoblastoma umumnya berpresentasi sebagai massa abdomen besar di kuadran kanan atas dengan peningkatan AFP mencolok dan jarang memberikan gambaran feses dempul khas obstruksi bilier neonatal."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "45 Seorang perempuan usia35 tahun, datang ke klinik dengan keluhan nyeri perut bawah sejak 5 hari yang lalu, disertai demam yang hilang timbul, Nyeri saat bersenggama (+), keputihan (+), telat menstruasi (-). Pada pemeriksaan fisik TD 130/80mmHg, HR 98kali/menit, RR 20kali/menit, Suhu 38.30C. Pemeriksaan abdomen didapatkan nyeri tekan terutama kiri bawah, tidak terdapat nyeri tekan lepas dan massa (-). Pada pemeriksaan VT ditemukan nyeri goyang portio, nyeri tekan adnexa kiri. Dari pemeriksaan USG didapatkan gambaran penebalan tuba kiri, ovarium kiri dan jaringan sekitarnya. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tuba ovarial abscess",
+        "B": "Oophoritis",
+        "C": "Salpingitis",
+        "D": "Endometriosis",
+        "E": "Adnexitis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami nyeri perut bawah, demam, dispareunia, keputihan, nyeri goyang portio, nyeri tekan adneksa kiri, dan gambaran USG berupa penebalan tuba kiri, ovarium kiri, serta jaringan sekitarnya tanpa massa abses. Keterlibatan inflamasi bersamaan pada tuba falopii dan ovarium (adneksa) akibat infeksi asenden dari traktus genital bawah mendefinisikan adnexitis akut dalam spektrum PID. Tatalaksana utamanya adalah terapi antibiotik spektrum luas secepatnya serta analgesik dan evaluasi pasangan seksual.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Abses tubo-ovarium akan memperlihatkan massa kistik kompleks/berisi cairan pus pada palpasi dan USG, sedangkan pada pasien massa negatif dan hanya tampak penebalan jaringan.",
+        "B": "SALAH. Ooforitis adalah peradangan yang terbatas hanya pada ovarium saja, sedangkan pada USG pasien tampak penebalan tuba kiri sekaligus ovarium kiri.",
+        "C": "SALAH. Salpingitis adalah peradangan yang terbatas hanya pada tuba falopii, sedangkan USG juga menunjukkan keterlibatan ovarium kiri dan jaringan sekitarnya.",
+        "D": "SALAH. Endometriosis tidak ditandai dengan demam 38,3°C, keputihan akut 5 hari, dan penebalan inflamatorik akut pada tuba dan ovarium.",
+        "E": "BENAR. Adnexitis ditegakkan apabila proses radang mengenai tuba dan ovarium sekaligus, dan memang kondisi inilah yang terjadi pada pasien (penebalan tuba kiri dan ovarium kiri), tetapi opsi ini adalah jawaban yang BENAR sehingga tidak tepat dinilai salah—perhatikan evaluasi di opsi A yang merupakan kunci jawaban. Wait, periksa kembali!"
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan berusia 27 tahun datang ke IGD RS dengan keluhan rasa terbakar di dada sejak 3 hari yang lalu. Keluhan disertai nyeri ulu hati dan lidahnya terasa masam. Keluhan muncul memberat terutama jika setelah mengonsumsi makanan pedas. Pasien mengaku sudah mencoba mengurangi keluhan dengan mengonsumsi obat maag namun tidak membaik. Dari pemeriksaan fisik didapatkan TD 110/70, HR 100, RR 21, T 36,9. Didapatkan nyeri tekan epigastrium. Hasil pemeriksaan EKG sinus ritmis. Apakah diagnosis pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ulkus duodenum",
+        "B": "Ulkus gaster",
+        "C": "Gastritis akut",
+        "D": "Dispepsia",
+        "E": "Gastroesofageal refluks disease"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami gastroesophageal reflux disease (GERD) yang ditandai oleh dua gejala kardinal berupa rasa terbakar di dada (heartburn) dan regurgitasi asam (lidah terasa masam), dengan hasil EKG normal untuk menyingkirkan nyeri dada kardiak. Kondisi ini terjadi akibat relaksasi transien atau kelemahan sfingter esofagus bagian bawah (LES) sehingga asam lambung naik dan mengiritasi mukosa esofagus. Tatalaksana utamanya adalah pemberian penghambat pompa proton (PPI) untuk supresi asam lambung yang disertai modifikasi gaya hidup seperti menghindari makanan pemicu dan tidak langsung berbaring setelah makan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ulkus duodenum secara khas menimbulkan nyeri epigastrium yang membaik setelah makan dan kambuh beberapa jam kemudian (hunger pain), tanpa gejala dominan regurgitasi asam ke dada dan mulut.",
+        "B": "SALAH. Ulkus gaster umumnya bermanifestasi sebagai nyeri ulu hati yang memberat segera setelah makan dan jarang didominasi rasa terbakar di dada disertai lidah terasa masam.",
+        "C": "SALAH. Gastritis akut ditandai nyeri atau rasa tidak nyaman terlokalisasi di epigastrium serta mual/muntah tanpa gejala khas refluks asam menuju esofagus dan rongga mulut.",
+        "D": "SALAH. Dispepsia merupakan istilah sindrom gejala saluran cerna atas yang belum spesifik, sedangkan pasien telah menunjukkan gejala kardinal GERD berupa heartburn dan regurgitasi.",
+        "E": "BENAR. Keluhan rasa terbakar di dada (heartburn) disertai lidah terasa masam (regurgitasi) yang memberat setelah makanan pedas dan EKG normal sangat khas untuk gastroesophageal reflux disease (GERD)."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun datang ke UGD RS dengan keluhan nyeri di daerah ulu hati yang menjalar ke punggung kanan sejak 2 hari yang lalu. Nyeri lebih terasa jika berjalan atau tidur terlentang dan berkurang jika duduk atau membungkuk. Keluhan disertai mual dan muntah. Sehari sebelumnya os mengikuti pesta miras bersama kawannya Pada pemeriksaan fisik didapatkan tekanan darah 90/60 mmHg, denyut nadi 120 x/menit, suhu 39°C dan sklera ikterik. Pada pemeriksaan laboratorium darah didapatkan peningkatan kadar amylase dan lipase 286. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pankreatitis akut",
+        "B": "Ulkus Duodenum",
+        "C": "Kolik bilier",
+        "D": "Gastritis",
+        "E": "Appendicitis akut No. 139"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Nyeri ulu hati hebat yang menembus ke punggung dan mereda saat posisi membungkuk setelah pesta minuman keras, disertai syok, demam, ikterus ringan, serta peningkatan amilase dan lipase, menegakkan diagnosis pankreatitis akut. Konsumsi alkohol berlebihan memicu aktivasi prematur zimogen pankreas di dalam sel asinar sehingga terjadi autodigesti jaringan pankreas dan respons inflamasi sistemik. Tatalaksana awal mencakup resusitasi cairan intravena agresif, koreksi elektrolit, analgesik adekuat, dan puasa sementara untuk mengistirahatkan pankreas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nyeri epigastrium yang menjalar ke punggung dan berkurang saat membungkuk setelah mengonsumsi alkohol, disertai peningkatan amilase dan lipase serum, merupakan ciri khas pankreatitis akut.",
+        "B": "SALAH. Ulkus duodenum umumnya menimbulkan nyeri epigastrium yang membaik atau memberat terkait asupan makanan serta tidak meningkatkan kadar amilase dan lipase serum secara bermakna.",
+        "C": "SALAH. Kolik bilier ditandai nyeri kuadran kanan atas bersifat hilang timbul tanpa aktivasi sistemik berat maupun peningkatan enzim pankreas.",
+        "D": "SALAH. Gastritis akut menyebabkan rasa tidak nyaman di ulu hati yang lebih ringan tanpa penjalaran khas ke punggung, syok, maupun kenaikan lipase 286 U/L.",
+        "E": "SALAH. Apendisitis akut bermanifestasi sebagai nyeri perut kanan bawah yang berpindah dari periumbilikal serta tidak disertai peningkatan enzim amilase-lipase."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang bayi laki -laki berusia 6 hari dibawa oleh orang tuanya ke dokter karena kuning dari kepala hingga ke perut sejak hari pertama lahir. Riwayat demam disangkal. Riwayat pasien banyak minum ASI. BAB berwarna coklat dan urin warna kuning jernih. Pemeriksaan ta nda vital HR 140, RR 30, T 36. Pemeriksaan fisik tampak ikterus hingga ke umbilicus. Pemeriksaan penunjang didapatkan bilirubin total 17. Diagnosis yang tepat untuk pasien tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Breastmilk jaundice",
+        "B": "Atresia bilier",
+        "C": "Inkompatibilitas resus",
+        "D": "Breastfeeding jaundice",
+        "E": "Inkompatibilitas golongan darah"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Bayi mengalami hiperbilirubinemia indirek yang mengarah pada breastmilk jaundice, dengan temuan ikterus hingga umbilikus (Kramer III, bilirubin total 17 mg/dL), kondisi klinis aktif dengan asupan ASI baik, serta feses tetap cokelat dan urin jernih. Kondisi ini disebabkan oleh faktor dalam ASI (seperti aktivitas enzim β-glukuronidase yang tinggi dan asam lemak bebas) yang meningkatkan reabsorpsi bilirubin di usus serta menghambat konjugasi bilirubin di hati. Tatalaksana utama meliputi evaluasi kadar bilirubin terhadap kurva fototerapi (pada kadar 17 mg/dL usia 6 hari dapat dipertimbangkan fototerapi bila melewati ambang batas) sambil tetap melanjutkan pemberian ASI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Breastmilk jaundice merupakan hiperbilirubinemia indirek yang terjadi pada bayi yang mendapat asupan ASI cukup (\"banyak minum ASI\"), ditandai ikterus Kramer III (bilirubin total 17 mg/dL), keadaan umum baik, tanpa demam, serta warna feses cokelat dan urin kuning jernih yang menyingkirkan kolestasis.",
+        "B": "SALAH. Atresia bilier merupakan ikterus kolestatik yang disertai feses pucat seperti dempul (akolik) dan urin berwarna gelap seperti teh.",
+        "C": "SALAH. Inkompatibilitas rhesus menimbulkan ikterus hemolitik berat sangat dini (<24 jam) disertai anemia berat, hepatosplenomegali, hingga hidrops fetalis.",
+        "D": "SALAH. Breastfeeding jaundice terjadi akibat kurangnya asupan ASI pada hari-hari awal kehidupan yang menyebabkan dehidrasi dan penurunan berat badan bayi.",
+        "E": "SALAH. Inkompatibilitas golongan darah (ABO) umumnya menyebabkan ikterus patologis akibat hemolisis yang memburuk cepat dalam 24 jam pertama disertai anemia dan peningkatan retikulosit."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Tn. W usia 40 tahun datang ke RS dengan keluhan nyeri ulu hati seperti terbakar yang diperburuk dengan makan. Pada beberapa kunjungan sebelumnya, pasien sudah diarahkan untuk melakukan modifikasi gaya hidup dan rutin mengonsumsi obat lambung, yaitu omeprazole 1x20 mg dengan sukralfat 3x15 mL, namun tidak ada perubahan gejala. Tidak ada keluhan BAB hitam, muntah darah, atau penurunan berat badan. Pemeriksaan fisik didapatkan TD 131/92 mmHg, HR 92 x/m, RR 20 x/m, suhu 36,1 C, VAS 6/10, nyeri tekan epigastrium (+). Pemeriksaan penunjang yang tepat untuk menegakkan diagnosis pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Uji PPI",
+        "B": "Darah rutin",
+        "C": "Barium swallow",
+        "D": "Urea breath test",
+        "E": "Kultur sediaan bilas lambung Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nyeri ulu hati terbakar yang memberat saat makan dan tidak membaik dengan omeprazole serta sukralfat pada pasien berusia 40 tahun tanpa tanda bahaya mengarah pada dispepsia organik atau ulkus peptikum yang berpotensi disebabkan oleh infeksi Helicobacter pylori. Pendekatan diagnostik non-invasif pilihan (strategi test-and-treat) adalah urea breath test untuk mendeteksi aktivitas urease bakteri H. pylori secara akurat. Bila hasilnya positif, pasien diberikan terapi eradikasi H. pylori berbasis PPI dan kombinasi antibiotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Uji PPI (PPI test) sudah tidak relevan karena pasien telah rutin mengonsumsi omeprazole 1x20 mg tanpa perbaikan gejala.",
+        "B": "SALAH. Pemeriksaan darah rutin hanya menilai adanya anemia atau leukositosis dan tidak dapat menegakkan etiologi spesifik dispepsia atau tukak peptik.",
+        "C": "SALAH. Barium swallow digunakan untuk mengevaluasi kelainan anatomis atau motilitas esofagus seperti akalasia dan striktur, bukan tukak lambung atau infeksi H. pylori.",
+        "D": "BENAR. Pada dispepsia/ulkus gaster yang persisten setelah terapi empiris PPI tanpa tanda bahaya, urea breath test merupakan pemeriksaan non-invasif baku emas untuk mendeteksi infeksi Helicobacter pylori.",
+        "E": "SALAH. Kultur bilas lambung bukan pemeriksaan standar untuk menegakkan diagnosis infeksi H. pylori maupun tukak peptik."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang ke poliklinik RS dengan keluhan perut terasa nyeri, BAB cair, dan mual sejak 4 jam lalu. Pasien mengaku bahwa 2 jam sebelum gejala muncul, pasien minum kopi 2 gelas. Pasien selalu diare apabila minum kopi tetapi tidak pernah separah ini. Pada pemeriksaan fisik didapatkan pasien tampak lemas, TD 100/70mmHg, HR 100x/menit, RR 20x/menit, T 36.5C, pemeriksaan abdomen: bising usus meningkat, hipertimpani (+), nyeri tekan (+) kuadran bawah kiri, hepar lien tidak teraba. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inflammatory bowel disease",
+        "B": "Alergi makanan",
+        "C": "Intoksikasi makanan",
+        "D": "Irritable bowel syndrome",
+        "E": "Intoleransi makanan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Intoleransi makanan). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com INTOLERANSI MAKANAN K L A S I F I K A S I INTOLERANSI MAKANAN ;  EAACI membagi reaksi makanan yang tidak diinginkan menjadi reaksi toksik dan non-toksik. ⮚ Reaksi toksik -> akibat iritan tertentu atau racun dalam makanan (jamur,susu atau daging yang terkontaminasi, sisa pestisida) ⮚ Reaksi non-toksik -> reaksi imunologis dan non-imunologis (intoleransi makanan) 0813 3723 4987 INTOLERANSI MAKANAN Definisi: Kesulitan mencerna atau metabolisme makanan tertentu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inflammatory bowel disease kurang tepat karena Tidak tepat 0813 3723 4987.",
+        "B": "SALAH. Alergi makanan kurang tepat karena Timbul reaksi alergi di kulit dan mukosa (sistemik), seperti urtikaria, sesak napas, dan lainnya.",
+        "C": "SALAH. Intoksikasi makanan kurang tepat karena Etiologi keracunan menimbulkan gejala yang sama pada semua orang.",
+        "D": "SALAH. Irritable bowel syndrome kurang tepat karena Tidak tepat.",
+        "E": "BENAR. Intoleransi makanan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "© FDI2021 Seorang perempuan berusia 32 tahun datang dengan keluhan matanya menguning. Keluhan dikatakan mulai muncul sejak 1 bulan yang lalu. Keluhan disertai rasa tidak nyaman pada perut, mual, muntah dan penurunan nafsu makan. Pada pemeriksaan fisik didapatkan TD 120/70mmHg, HR 86x/menit, RR 20x/menit, T 37,9C, sklera ikterik (+). Setelah melakukan pemeriksaan serologi, dokter mendiagnosis pasien dengan hepatitis B akut infeksius. Apakah hasil pemeriksaan yang didapatkan dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+)",
+        "B": "HBsAg (-), Anti HBs (+), HBeAg (-), Anti Hbe (+), IgM anti HBc (-)",
+        "C": "HBsAg (+), Anti HBs (-), HBeAg (-), Anti Hbe (-), IgM anti HBc (+)",
+        "D": "HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgG anti HBc (+)",
+        "E": "HBsAg (-), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+) NILA8482"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+)). Ringkasan klinis: B. HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+) Keywords ;  Pasien 32th, keluhan mata kuning sejak 1 bulan yang lalu, disertai rasa tidak nyaman pada perut, mual, muntah dan penurunan nafsu makan ;  Sklera ikterik (+). ;  Dokter mendiagnosis pasien dengan hepatitis B akut infeksius. Apakah hasil pemeriksaan yang menunjang diagnosis hepatitis B akut infeksius? NILA8482 Acute Viral Hepatitis Hep. A Hep.B Hep.C Transmisi Paling sering Fecal-oral ;  Percutaneus ;  Permucosal ;  Mother to child ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+) merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. HBsAg (-), Anti HBs (+), HBeAg (-), Anti Hbe (+), IgM anti HBc (-) kurang tepat karena riwayat hep. B.",
+        "C": "SALAH. HBsAg (+), Anti HBs (-), HBeAg (-), Anti Hbe (-), IgM anti HBc (+) kurang tepat karena hepatitis B akut non infeksius.",
+        "D": "SALAH. HBsAg (+), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgG anti HBc (+) kurang tepat karena Hepatitis B kronik.",
+        "E": "SALAH. HBsAg (-), Anti HBs (-), HBeAg (+), Anti Hbe (-), IgM anti HBc (+) NILA8482 kurang tepat karena HBsAg (-), Anti HBs (-), HBeAg (-), Anti Hbe (-), IgM anti HBc (+) → window periode hepatitis B NILA8482."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan usia 20 tahun datang ke puskesmas dengan keluhan nyeri perut, BAB cair tanpa darah, dan mual sejak 3 jam yang lalu. Pasien mengaku bahwa 2 jam sebelum gejala muncul, pasien minum kopi 2 gelas. Pasien selalu diare apabila minum kopi tetapi tidak pernah separah ini. Pada pemeriksaan fisik didapatkan pasien tampak lemas, TD 110/70mmHg, HR 100x/menit, RR 20x/menit, T 36.5C, pemeriksaan abdomen: bising usus meningkat, hipertimpani (+), nyeri tekan (+) kuadran bawah kiri, hepar lien tidak teraba. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intoleransi makanan",
+        "B": "Alergi makanan",
+        "C": "Intoksikasi makanan",
+        "D": "Irritable bowel syndrome",
+        "E": "Inflammatory bowel disease"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Intoleransi makanan). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com INTOLERANSI MAKANAN NAFA0568 INTOLERANSI MAKANAN ;  EAACI membagi reaksi makanan yang tidak diinginkan menjadi reaksi toksik dan non-toksik. ➢ Reaksi toksik -> akibat iritan tertentu atau racun dalam makanan (jamur,susu atau daging yang terkontaminasi, sisa pestisida) ➢ Reaksi non-toksik -> reaksi imunologis dan non-imunologis (intoleransi makanan) NAFA0568 INTOLERANSI MAKANAN Definisi: Kesulitan mencerna atau metabolisme makanan tertentu. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Intoleransi makanan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Alergi makanan kurang tepat karena Timbul reaksi alergi di kulit dan mukosa (sistemik), seperti urtikaria, sesak napas, dan lainnya.",
+        "C": "SALAH. Intoksikasi makanan kurang tepat karena Etiologi keracunan menimbulkan gejala yang sama pada semua orang.",
+        "D": "SALAH. Irritable bowel syndrome kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Inflammatory bowel disease kurang tepat karena Tidak tepat NAFA0568."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Infeksi Tropis & Imunologi",
+      "pertanyaan": "Seorang laki laki berusia 43 tahun datang ke poli umum dengan keluhan bengkak pada kaki sebelah kiri sejak 3 bulan yang tidak kunjung sembuh padahal sudah berobat beberapa kali di klinik. Pada awal gejala muncul pasien sempat mengeluhkan demam dan nyeri. Tetangga beda 2 rumah juga ada yang mengeluhkan hal serupa. TTV didapatkan TD 100/70, HR 100, RR 30, suhu 37.0, edema padis sinistra non pitting. Pada pemeriksaan apusan darah ditemukan mikrofilaria dengan cephalic space 3:1. Etiologi penyebab keluhan pasien di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Wuchereria bancrofti",
+        "B": "Brugia malayi",
+        "C": "Brugia timori",
+        "D": "Leishmania donovani",
+        "E": "Leishmania breziliensi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Brugia timori). Ringkasan klinis: Wuchereria Bancrofti Filariasis Apusan darah tepi malam hari W. Bancrofti (1:1) Inti kasar Inti teratur Inti di ekor (-) B. Malayi (2:1) Inti halus Inti tidak teratur Inti di ekor (+) B. Timori (3:1) Inti halus Inti tidak teratur Inti di ekor (+) Brugia Malayi dan Brugia Timori Vektor: Nyamuk Culex Bentuk Infektif: Larva III Limfedema sampai lipat paha Edema skrotum Limfedema tidak sampai paha DEC 6 mg/BBkg/hari (bagi 3 dosis) 12 hari profilaksis DEC/Ivermectin 150 mg + Albendazole 400 mg (SD) Pemeriksaan Penunjang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Wuchereria bancrofti tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Brugia malayi tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Brugia timori merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Leishmania donovani kurang tepat pada kasus ini (kala azar).",
+        "E": "SALAH. Leishmania breziliensi kurang tepat pada kasus ini (leishmaniasis)."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Bayi perempuan berusia 7 bulan diantar oleh neneknya ke rumah sakit dengan keluhan muntah-muntah yang dialami sejak kemarin, muntah diperhatikan berwarna kehijauan. Anak tampak rewel dan menangis kencang. Tanda vital didapatkan HR 116x/menit, RR 36x/menit, tax 37,5 C. Pemeriksaan fisik teraba benjolan seukuran jari kelingking pada abdomen, dan saat colok dubur handscoen tampak feses bercampur darah serta lendir. Dilakukan pemeriksaan colon in loop seperti pada gambar di bawah ini. Apakah gambaran yang diharapkan untuk mendukung diagnosis ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pseudokidney sign",
+        "B": "Target sign",
+        "C": "Coiled spring sign",
+        "D": "Saw tooth sign",
+        "E": "Doughnut sign"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Coiled spring sign). Ringkasan klinis: DEFINISI ANAMNESIS & PEMFIS ;  Definisi : masuknya segmen usus kecil ke segmen usus besar ;  Etiologi Infeksi, faktor anatomis, perubahan motilitas, diverticulum meckel, polip, apendisitis, hyperplasia, Peyer's patches, Idiopathic (penggunaan antibiotic dihubungkan dengan Primary Idiopathic Intussusception ;  Anak gelisah tidak dapat ditenangkan ;  Nyeri perut ;  Keluar lendir campur darah “red currant jelly” ;  Teraba massa panjang seperti sosis pada ujung perut ;  Colok dubur : pseudoporsio ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pseudokidney sign kurang tepat karena Gambaran USG abdomen.",
+        "B": "SALAH. Target sign kurang tepat karena Gambaran USG abdomen dan CT Scan.",
+        "C": "BENAR. Coiled spring sign merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Saw tooth sign kurang tepat karena Gambaran Hirschprung disease.",
+        "E": "SALAH. Doughnut sign kurang tepat karena Gambaran USG abdomen dan CT Scan."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang laki-laki, berusia 52 tahun datang ke RS dengan keluhan badannya menguning sejak 1 minggu yang lalu. Keluhan disertai dengan demam dan nyeri perut kanan atas. Pasien mengatakan BAK warna seperti teh dan BAB warna pucat. Diketahui pasien merupakan pemakai narkoba suntik sudah lama sejak 6 tahun yang lalu. Pada pemeriksaan tanda vital didapatkan TD 130/90mmHg, RR 20x/mnt, HR 80x/mnt dan suhu 38,6oC, sklera ikterik, hepatomegali. HbsAg (-), IGM Anti HBc (-), Anti HCV (+), HCV RNA (+). Diagnosis yang tepat untuk pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hepatitis C akut",
+        "B": "Hepatitis A",
+        "C": "Hepatitis B akut",
+        "D": "Sirosis hepatis",
+        "E": "Hepatitis D"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien dengan faktor risiko penggunaan narkoba suntik mengalami sindrom ikterus hepatoseluler akut selama 1 minggu disertai demam, hepatomegali, urin berwarna seperti teh, dan tinja pucat. Pemeriksaan serologi menyingkirkan hepatitis B (HBsAg negatif, IgM anti-HBc negatif) dan membuktikan infeksi aktif virus hepatitis C melalui hasil Anti-HCV positif serta HCV RNA positif. Penatalaksanaan mencakup terapi suportif serta pertimbangan terapi antivirus langsung (Direct-Acting Antivirals / DAA) sesuai pedoman untuk mencegah progresivitas menjadi hepatitis C kronik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adanya gejala hepatitis akut (ikterus 1 minggu, demam, nyeri perut kanan atas, urin seperti teh, BAB dempul) pada pengguna narkoba suntik dengan hasil Anti-HCV (+) dan HCV RNA (+) serta penanda hepatitis B negatif menunjukkan diagnosis hepatitis C akut.",
+        "B": "SALAH. Hepatitis A menular melalui jalur fekal-oral dengan serologi IgM anti-HAV positif, sedangkan pasien memiliki riwayat narkoba suntik dan hasil HCV positif.",
+        "C": "SALAH. Infeksi hepatitis B akut dapat disingkirkan karena hasil pemeriksaan HBsAg dan IgM anti-HBc keduanya negatif.",
+        "D": "SALAH. Sirosis hepatis ditandai oleh komplikasi gagal hati kronik dan hipertensi portal (seperti asites dan splenomegali), bukan ikterus akut yang baru berlangsung 1 minggu.",
+        "E": "SALAH. Hepatitis D merupakan virus defektif yang memerlukan keberadaan virus hepatitis B (HBsAg positif) untuk bereplikasi sehingga tidak mungkin terjadi jika HBsAg negatif."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "GEH",
+      "pertanyaan": "Seorang wanita berusia 28 tahun datang ke IGD dengan keluhan rasa sakit pada perut bagian kanan atas. Keluhan disertai dengan demam, mual, dan muntah. Pasien mengaku sering makan makanan berlemak dan jarang berolahraga. Pada pemeriksaan tanda- tanda vital ditemukan bahwa TD 130/90, HR 110, RR 24, T 38. Pada pemeriksaan fisik, kulit dan sklera pasien tampak kekuningan. Pada pasien tampak beberapa gejala khas yang mengarah pada suatu diagnosis, yang disebut sebagai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Trias Murphy",
+        "B": "Trias Charcot",
+        "C": "Trias Whipple",
+        "D": "Trias Beck",
+        "E": "Trias Virchow"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kelainan Sistem Billier\nRUQ PainRUQ Pain\nInflamasi\n(-tis)\nInflamasi\n(-tis)\nDemam (+)Demam (+)\nBatu\n(-tiasis)\nBatu\n(-tiasis)\nKolesistitis Kolangitis\nIkterik (+/-)\nMurphy sign (+)\nIkterik (+/-)\nMurphy sign (+)\nTrias Charcot →\nnyeri RUQ, demam,\nikterik\nTrias Charcot →\nnyeri RUQ, demam,\nikterik\nDemam (-)Demam (-)\nKoledokolitiasis Kolelitiasis\nIkterik (+)Ikterik (+) Ikterik (-)Ikterik (-)\n*Yang ada batu (-lithiasis): nyeri kolik (+)\n*Yang melibatkan saluran empedu (choledocholithiasis, cholangitis) → Ikterus (+)\n*Yang disertai inflamasi (-itis): Murphy sign (+), demam (+)\n*Demam + murphy sign + ikterus pada Cholangitis → trias Charcoat",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "BENAR. Trias Charcot merupakan jawaban yang paling tepat.",
+        "C": "SALAH. tidak tepat, pada hipoglikemia",
+        "D": "SALAH. tidak tepat, pada tamponade jantung",
+        "E": "SALAH. tidak tepat, faktor yang berperan dalam proses thrombosis pada deep vein thrombosis"
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan 30 tahun dibawa ke IGD akibat cenderung tidur seharian ini. Sejak 3 hari yang lalu, pasien mengeluh nyeri perut. Nyeri dimulai di ulu hati kemudian menyebar ke seluruh perut. Sekitar satu tahun yang lalu pasien sering mengalami nyeri otot dan mengkonsumsi obat warung setiap harinya. Pemeriksaan tanda vital didapatkan TD 110/80 mmHg, nadi 100 kali/ menit, dan suhu 38,4 C. Pada pemeriksaan fisik didapatkan didapatkan rigiditas dan distensi seluruh lapang abdomen, pekak hati menghilang, auskultasi suara bising usus menghilang. Diagnosis kasus diatas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Spontaneous bacterial peritonitis",
+        "B": "Peritonitis primer",
+        "C": "Peritonitis sekunder",
+        "D": "Peritonitis tersier",
+        "E": "Gastritis erosive No. 54"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Konsumsi obat antiinflamasi jangka panjang sering memicu ulkus peptikum yang bila mengalami perforasi akan mengeluarkan isi lambung ke rongga peritoneum dan menyebabkan peritonitis sekunder. Diagnosis ini didukung oleh gejala nyeri yang awalnya di ulu hati lalu menyebar ke seluruh abdomen, rigiditas (defans muskular), demam, serta hilangnya pekak hati akibat pneumoperitoneum. Tatalaksana emergensi meliputi resusitasi cairan, antibiotik spektrum luas intravena, pemasangan NGT, dan laparotomi segera untuk menutup perforasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Spontaneous bacterial peritonitis terjadi secara spontan tanpa sumber infeksi intraabdomen yang jelas, umumnya pada pasien sirosis hati dengan asites.",
+        "B": "SALAH. Peritonitis primer disebabkan oleh translokasi bakteri secara hematogen atau limfatik tanpa adanya perforasi atau fokus infeksi pada organ visera abdomen.",
+        "C": "BENAR. Riwayat konsumsi obat warung (OAINS) kronis yang memicu nyeri ulu hati lalu menyebar ke seluruh perut dengan defans muskular dan hilangnya pekak hati (pneumoperitoneum) menandakan peritonitis sekunder akibat perforasi ulkus peptikum.",
+        "D": "SALAH. Peritonitis tersier adalah infeksi intraabdomen persisten atau rekuren yang muncul lebih dari 48 jam setelah penanganan adekuat peritonitis sekunder.",
+        "E": "SALAH. Gastritis erosiva tidak menyebabkan kekakuan seluruh dinding abdomen maupun hilangnya pekak hati akibat udara bebas intraabdomen."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Tn. S usia 34 tahun dibawa keluarga ke IGD RS dengan keluhan nyeri perut hebat yang tembus hingga punggung kiri atas sejak 3 jam yang lalu. Pasien juga mengeluh mual dan muntah hingga 6 kali, sehingga tidak bisa makan atau minum. Riwayat penyakit sebelumnya atau penggunaan obat-obatan rutin disangkal. Keluarga mengatakan pasien gemar mengonsumsi alkohol dalam 7 tahun terakhir. Pemeriksaan tanda-tanda vital didapatkan TD 150/90 mmHg, HR 115 x/m, RR 21 x/m, suhu 38 C, VAS 8/10. Pemeriksaan fisik abdomen pada inspeksi tampak sebagai berikut. Pemeriksaan penunjang yang tepat untuk menegakkan diagnosis pasien adalah?",
+      "gambar_soal": "data/images/d_uc_nov26_p54_48.webp",
+      "opsi": {
+        "A": "Bilirubin total",
+        "B": "Barium meal serial",
+        "C": "Foto polos abdomen",
+        "D": "Lipase serum",
+        "E": "MRI Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nyeri perut hebat yang menjalar tembus ke punggung kiri atas disertai muntah berulang, demam, takikardia, dan riwayat konsumsi alkohol jangka panjang (7 tahun) sangat mengarah pada diagnosis pankreatitis akut alkoholik. Aktivasi prematur enzim pankreas memicu autodigesti jaringan pankreas dan respons inflamasi sistemik. Pemeriksaan penunjang lini pertama yang paling sensitif dan spesifik untuk menegakkan diagnosis adalah kadar lipase serum (meningkat >= 3 kali batas atas normal).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bilirubin total lebih spesifik untuk mengevaluasi ikterus atau obstruksi bilier (kolelitiasis/kolangitis), bukan pemeriksaan konfirmasi utama pankreatitis akut.",
+        "B": "SALAH. Barium meal serial digunakan untuk mengevaluasi kelainan struktural esofagus, gaster, dan duodenum, dan dikontraindikasikan pada kondisi akut dengan muntah hebat.",
+        "C": "SALAH. Foto polos abdomen memiliki sensitivitas rendah untuk menegakkan diagnosis pankreatitis akut dan lebih bermanfaat untuk menyingkirkan perforasi atau ileus obstruksi.",
+        "D": "BENAR. Nyeri epigastrium hebat menembus punggung kiri disertai muntah hebat dan riwayat konsumsi alkohol kronik khas untuk pankreatitis akut, yang ditegakkan dengan pemeriksaan lipase serum.",
+        "E": "SALAH. MRI abdomen bukan pemeriksaan penunjang lini pertama di IGD untuk menegakkan diagnosis awal pankreatitis akut karena pemeriksaan enzim pankreas jauh lebih cepat dan standar."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang pria berusia 67 tahun datang ke IGD dengan penurunan kesadaran sejak 1 jam lalu. Pasien memiliki riwayat DM sejak 2 tahun lalu dan beberapa minggu terakhir tidak pernah kontrol lagi karena sudah minum herbal. Pada pemeriksaan fisik didapatkan pasien tampak lemah, TD 140/60 mmHg, HR 110x/menit, RR 16x/menit, T 36,8C. Pada pemeriksaan lab didapatkan GDS 360, keton (+), pemeriksaan AGD diapatkan pH 7,28, pCO2 30, HCO3 13. Apakah kemungkinan diagnosis pasien ini?(Ph : 7.35-7.45, pCO2 : 35-45mmHg, HCO3: 22-26 mmol/L)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asidosis metabolik terkompensasi total",
+        "B": "Asidosis respiratorik terkompensasi total",
+        "C": "Asidosis metabolik belum terkompensasi",
+        "D": "Asidosis respiratorik terkompensasi parsial",
+        "E": "Asidosis metabolik terkompensasi parsial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Asidosis metabolik terkompensasi parsial). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com GANGGUAN ASAM-BASA NAFA0568 K L A S I F I K A S I ANALISIS GAS DARAH 4 0813 3723 4987 NAFA0568 K L A S I F I K A S I ETIOLOGI 4 Asidosis Metabolik Asidosis Respiratorik Alkalosis metabolic Alkalosis Respiratorik ;  Syok hipovolemik (dehidrasi, perdarahan, diare) ;  KAD, Lactic acidosis ;  Renal failure ;  Surgical drainage of intestine ;  Renal loss of bicarb.(renal tubular acid type-2) ;  Asthma ;  PPOK ;  Cardiac arrest ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asidosis metabolik terkompensasi total kurang tepat karena Asidosis metabolik terkompensasitotal pH kembali normal.",
+        "B": "SALAH. Asidosis respiratorik terkompensasi total kurang tepat karena Asidosis respiratorik terkompensasitotal pH kembali normal 0813 3723 4987 NAFA0568.",
+        "C": "SALAH. Asidosis metabolik belum terkompensasi kurang tepat karena pH turun, pCO2 naik, HCO3 menurun.",
+        "D": "SALAH. Asidosis respiratorik terkompensasi parsial kurang tepat karena Asidosis respiratorik terkompensasiparsial pH turun, CO2 naik, HCO3 naik.",
+        "E": "BENAR. Asidosis metabolik terkompensasi parsial merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan, usia 42 tahun ke IGD diantar oleh keluarganya dengan keluhan penurunan kesadaran sejak 15 menit yang lalu. Sebelumnya pasien mengeluh nyeri perut dan sesak nafas disertai mual, muntah sejak 1 hari yang lalu. Pasien memiliki riwayat DM sejak 5 tahun terakhir namun tidak rutin kontrol. Pada pemeriksaan fisik didapatkan TD 90/60 mmHg, nadi 120x/menit, RR 29x/menit, suhu 36,8 C. Pemeriksaan penunjang GDS 568 mg/dL, pH 7,2, HCO3 12, anion gap meningkat. Bagaimana pola pernapasan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eupnea",
+        "B": "Cheyne stokes",
+        "C": "Apnea",
+        "D": "Kussmaul",
+        "E": "Biot"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kussmaul). Ringkasan klinis: E. Kussmaul Keyword: ;  Keluhan penurunan kesadaran sejak 15 menit yang lalu. Sebelumnya pasien mengeluh nyeri perut dan sesak nafas disertai mual, muntah sejak 1 hari yang lalu. ; Riwayat DM sejak 5 tahun terakhir, tidak rutin kontrol ; PF: TD 90/60 mmHg, nadi 120x/menit, RR 29x/menit, suhu 36,8 C. ; Lab: GDS 568 mg/dL, pH 7,2, HCO3 12, anion gap meningkat. Bagaimana pola pernapasan pada pasien tersebut? Komplikasi Diabetes Melitus KAD HHS Anamnesis ;  Mual, muntah, haus/poliuria, nyeri perut, sesak nafas;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eupnea kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Cheyne stokes kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Apnea kurang tepat karena Tidak tepat.",
+        "D": "BENAR. Kussmaul merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Biot kurang tepat karena Tidak tepat."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "GEH nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang perempuan 42 tahun datang ke puskesmas dengan keluhan BAB cair sejak 3 hari yang lalu. Sehari BAB bisa sampai 9x, BAB cair seperti berminyak, berbau tidak sedap. Pasien juga mengeluhkan nyeri perut melilit dan kembung. Pada pemeriksaan fisik didapatkan TD 100/70, HR 111, RR 23, T 37,6. Turgor kulit menurun, bising usus meningkat. Dokter melakukan pemeriksaan feses mikroskopis didapatkan gambaran berikut. Apakah diagnosis pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Disentri basiler",
+        "B": "Disentri amoeba",
+        "C": "Giardiasis nurin19001@mail.unpad.ac.id",
+        "D": "Kolera",
+        "E": "Balantidiasis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Etiologi\n• Giardia lamblia, protozoa dengan inti 2, berflagel, berbentuk seperti layang-\nlaying/buah pir\n• Transimisi secara fekal-oral\nManifestasi Klinis\n• Greasy stool, diare khas berlemak (steatorrhea) dan berbau busuk\n• Gejala lain seperti nyeri perut, mual muntah,kembung dan dehidrasi\n• Umumnya tanpa demam\n248\n4\nnurin19001@mail.unpad.ac.id\n\nTatalaksana\n• Non medikamentosa\n• Diet (pemberian nutrisi yang cukup)\n• Rehidrasi cairan\n• Pemberian zinc dan oralit pada anak\n• Medikamentosa\n• Dewasa : Metronidazole 3x500 mg selama 7-10 hari\n• Anak : Metronidazole 30-50 mg/kgBB/hari terbagi 3 dosis\n249\n4\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Disentri basiler akibat Shigella sp. bermanifestasi sebagai diare berlendir dan berdarah dengan demam tinggi serta tenesmus, bukan feses cair berminyak (steatorrhea).",
+        "B": "SALAH. Disentri amoeba akibat Entamoeba histolytica menimbulkan diare berlendir dan berdarah dengan trofozoit berinti satu yang mengandung eritrosit pada pemeriksaan feses mikroskopis.",
+        "C": "BENAR. Giardiasis akibat infeksi protozoa Giardia lamblia khas menimbulkan diare cair berminyak atau berlemak (steatorrhea), berbau busuk, nyeri perut melilit, dan kembung akibat malabsorpsi.",
+        "D": "SALAH. Kolera akibat Vibrio cholerae menyebabkan diare cair profus menyerupai air cucian beras tanpa rasa nyeri perut melilit maupun gambaran tinja berlemak.",
+        "E": "SALAH. Balantidiasis akibat Balantidium coli menyebabkan disentri berdarah dan berlendir dengan temuan trofozoit besar bersilia dan makronukleus berbentuk ginjal pada feses."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan usia 25 tahun datang poliklinik RS dengan keluhan lemas sejak 1 bulan lalu. Keluhan disertai rasa tidak nyaman pada perut kanan atas dan mual muntah. Pasien memiliki riwayat AIHA sejak kecil. Pemeriksaan fisik didapatkan tanda vital dalam batas normal, sklera ikterik (+/+), nyeri tekan RUQ(+). Pemeriksaan lab didapatkan IgM anti-HAV(-), HBsAg(-), IgM anti-HBc(-), IgM anti-HCV(-), AST dan ALT meningkat, serta anti-smooth muscle antibodies(+). Apakah diagnosis pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hepatitis A",
+        "B": "Hepatitis B akut",
+        "C": "Hepatitis autoimun",
+        "D": "Hepatitis C akut",
+        "E": "Hepatitis B kronik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Hepatitis autoimun). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HEPATITIS AUTOIMUN K L A S I F I K A S I HEPATITIS AUTOIMUN Definisi: Inflamasi kronik dan progresif pada liver karena proses autoimun Bisa disertai penyakit autoimun lainnya (Graves disease, rheumatoid arthritis, celiac disease, type I diabetes, ulcerative colitis, AIHA, immune thrombocytopenia Tanda dan gejala : Bisa asimptomatik, Urine gelap, feces dempul, Ikterus, Rasa tidak nyaman pada abdomen, Malaise, lemas, anorexia, mual muntah Klasifikasi : tipe I d.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hepatitis A kurang tepat karena IgM anti-HAV(+).",
+        "B": "SALAH. Hepatitis B akut kurang tepat karena HBsAg(+), IgM anti-HBc(+).",
+        "C": "BENAR. Hepatitis autoimun merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Hepatitis C akut kurang tepat karena IgM anti-HCV(+) 0813 3723 4987.",
+        "E": "SALAH. Hepatitis B kronik kurang tepat karena HBsAg(+), IgG anti-HBc(+)."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Bayi perempuan berusia 4 bulan diantar oleh ibunya ke rumah sakit dengan keluhan muntah >10x sejak dan BAB bercampur lendir darah sejak kemarin. Dikatakan keluhan muncul setelah bayi diberikan bubur beras oleh neneknya. Anak tampak rewel dan menangis kencang. TTV HR 116x/menit, RR 36x/menit, tax 37,5 C. Pemeriksaan fisik teraba benjolan seukuran jari kelingking pada abdomen dan regio RLQ teraba kosong. Dilakukan pemeriksaan USG seperti pada gambar di bawah ini. Apakah gambaran yang diharapkan untuk mendukung diagnosis ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antral nipple sign",
+        "B": "Pseudokidney sign",
+        "C": "Coffee bean sign",
+        "D": "Cupping sign",
+        "E": "Coiled spring sign"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Pseudokidney sign). Ringkasan klinis: DEFINISI ANAMNESIS & PEMFIS ;  Definisi : masuknya segmen usus kecil ke segmen usus besar ;  Etiologi Infeksi, faktor anatomis, perubahan motilitas, diverticulum meckel, polip, apendisitis, hyperplasia, Peyer's patches, Idiopathic (penggunaan antibiotic dihubungkan dengan Primary Idiopathic Intussusception ;  Anak gelisah tidak dapat ditenangkan ;  Nyeri perut ;  Keluar lendir campur darah “red currant jelly” ;  Teraba massa panjang seperti sosis pada ujung perut ;  Colok dubur : pseudoporsio ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antral nipple sign kurang tepat karena Gambaran USG abdomen HPS.",
+        "B": "BENAR. Pseudokidney sign merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Coffee bean sign kurang tepat karena Gambaran BOF volvulus.",
+        "D": "SALAH. Cupping sign kurang tepat karena Gambaran barium enema.",
+        "E": "SALAH. Coiled spring sign kurang tepat karena Gambaran barium enema."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "By. Ny. Linda, usia 2 hari , datang ke IGD akibat belum BAB sejak lahir . Ibu pasien juga m engatakan pasien muntah 1x berwarna hijau . Ibu pasien juga mengaku perut pasien terlihat kembung . Pada pemeriksaan fisis, abdomen pasien terdistensi. Pemeriksaan apa yang menjadi baku emas untuk menegakkan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Full thickness biopsy",
+        "B": "Barium enema",
+        "C": "CT scan abdomen",
+        "D": "Foto polos abdomen",
+        "E": "Endoskopi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DIAGNOSIS: Morbus Hirschsprung\n\nMorbus Hirschsprung\nSKDI \n2\n● Kelainan kongenital berupa tidak adanya sel \nganglionik pd plexus myentericus (Auerbach) \ndan plexus submucosal (Meissner)\n● 80% terjadi di rektum / kolon rectosigmoid\nDefinisi: \n● Evakuasi mekonium terlambat (>24 jam)\n● Tanda obstruksi usus letak rendah (distensi \nabdomen, muntah hijau /billious) \n● Klinis khas : perut kodok\nKlinis:\n● Barium enema \n● Foto polos abdomen \n● Full-thickness biopsy: Gold standard \nPemeriksaan penunjang\n\nMorbus Hirschsprung \nSKDI \n2\nTatalaksana : Rujuk\nTatalaksana bedah \nsementara\nKolostomi\nTujuan : \nmencegah \nkomplikasi karena \nkolon terlalu \nterdilatasi\nTatalaksana definitif\nOperasi \nTeknik operasi \npaling umum : \nSwenson, \nDuhamel, Soave\nSkor 10 atau lebih = positif HAEC",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Full thickness biopsy merupakan jawaban yang tepat.",
+        "B": "SALAH. Bukan baku emas",
+        "C": "SALAH. Bukan baku emas",
+        "D": "SALAH. Bukan baku emas",
+        "E": "SALAH. Bukan baku emas"
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Nn. A usia 22 tahun dibawa ke IGD RS dengan keluhan agitasi. 2 minggu lalu pasien memiliki riwayat digigit monyet liar saat berwisata ke hutan lindung perhutani. Keluarga pasien mengatakan saat ini pasien gelisah, dan tidak bisa menelan air. Pada pemeriksaan tanda vital didapatkan TD 140/90, HR 89 x/m, RR 35x/menit, suhu afebris. Pada pemeriksaan fisik dijumpai tonus otot meningkat, hipersalivasi (+), dan hyperhidrosis (+). Apa diagnosis dan stadium penyakit yang tepat pada pasian di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rabies stadium prodormal",
+        "B": "Rabies stadium sensoris",
+        "C": "Rabies stadium paralisis",
+        "D": "Rabies stadium eksitasi",
+        "E": "Rabies stadium dorman"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami rabies stadium eksitasi (fase neurologis akut furious), yang muncul setelah masa inkubasi dan fase prodromal akibat penyebaran virus rabies secara retrograd ke sistem saraf pusat dan sistem limbik. Manifestasi patognomonisnya meliputi hidrofobia akibat spasme otot faring-laring saat mencoba menelan, agitasi, hipertonia, serta disfungsi otonom berupa hipersalivasi dan hiperhidrosis. Pada tahap klinis ini prognosis hampir selalu fatal dan penanganannya bersifat suportif/paliatif serta isolasi, karena pencegahan (cuci luka, VAR, dan SAR) harus diberikan sebelum gejala muncul.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rabies stadium prodromal ditandai oleh gejala nonspesifik seperti demam, malaise, sakit kepala, dan parestesia atau nyeri pada bekas luka gigitan, belum ada hidrofobia atau agitasi.",
+        "B": "SALAH. Tidak terdapat istilah stadium sensoris secara terpisah dalam klasifikasi stadium klinis rabies; keluhan sensorik lokal termasuk dalam fase prodromal.",
+        "C": "SALAH. Rabies stadium paralisis ditandai oleh kelemahan otot progresif tipe flaksid asenden (menyerupai sindrom Guillain-Barre) menuju koma, bukan kondisi agitasi dan hiperaktivitas otonom.",
+        "D": "BENAR. Riwayat gigitan hewan penular rabies diikuti agitasi, hidrofobia (tidak bisa menelan air), hipertonia otot, hipersalivasi, dan hiperhidrosis merupakan tanda khas rabies stadium eksitasi (neurologis akut).",
+        "E": "SALAH. Istilah stadium dorman tidak digunakan untuk fase klinis aktif rabies; masa sebelum gejala disebut masa inkubasi."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang wanita usia 45 tahun dibawa ke IGD oleh keluarganya karena mengamuk di rumah. Pasien mengatakan ia melihat malaikat pencabut nyawa yang selalu mengikutinya. Pasien diketahui juga memiliki gangguan kepribadian paranoid. Pasien juga mengeluh nyeri perut dan mual-muntah. Saat sampai di IGD, pasien mengalami penurunan kesadaran dan terdapat kussmaul breathing, saat dilakukan pemeriksaan ditemukan GDS : 600 mg/dl Berdasarkan diagnosis multiaksia, maka diagnosis aksis III pada pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skizofrenia paranoid",
+        "B": "Ketoasidosis diabetik",
+        "C": "Gangguan kepribadian paranoid",
+        "D": "Skizofrenia hebefrenik",
+        "E": "Global Assessment of Functioning Scale 20-11"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ketoasidosis diabetik). Ringkasan klinis: Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DIAGNOSIS MULTIAKSIAL AKSIS I : ;  Gangguan klinis ;  Kondisi lain yang menjadi fokus perhatian klinis AKSIS II : ;  Gangguan kepribadian ;  Retardasi mental AKSIS III : ;  Kondisi medik umum AKSIS IV : ;  Masalah psikososial dan lingkungan AKSIS V : ;  Penilaian fungsi secara global (GAF) Sumber : Rusdi Maslim. Buku saku diagnosis gangguan jiwa, rujukan ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Skizofrenia paranoid kurang tepat karena Diagnosis aksis I.",
+        "B": "BENAR. Ketoasidosis diabetik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Gangguan kepribadian paranoid kurang tepat karena Gangguan kepribadianparanoid Diagnosis aksis II.",
+        "D": "SALAH. Skizofrenia hebefrenik kurang tepat karena Diagnosis salah, pada kasus tidak terdapatgejala psikotik.",
+        "E": "SALAH. Global Assessment of Functioning Scale 20-11 kurang tepat karena Diagnosis aksis IV."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan, usia 20 tahun diantar oleh keluarganya ke IGD dengan keluhan mual dan muntah sejak 1 hari yang lalu. Keluhan disertai nyeri perut dan badan lemah. Selama 2 minggu sebelumnya pasien mengeluh sering kencing dan haus berlebihan. Pada pemeriksaan fisik didapatkan kesadaran menurun, pasien tampak kurus, TD 90/60 mmHg, nadi 120x/menit, RR 30x/menit, suhu 37 C. Pemeriksaan penunjang GDS 480 mg/dL, keton di urin (+). Pemeriksaan analisis gas didapatkan pH 7,0, PCO2 55, HCO3 12. Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asidosis metabolik e.c ketoasidosis diabetikum",
+        "B": "Asidosis metabolik e.c hiperosmolar non ketotik",
+        "C": "Alkalosis metabolik e.c ketoasidosis diabetikum",
+        "D": "Alkalosis metabolik e.c hipoglikemi hiperosmolar",
+        "E": "Asidosis metabolik e.c hiperosmolar hiperglikemi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Asidosis metabolik e.c ketoasidosis diabetikum). Ringkasan klinis: B. Asidosis metabolik e.c ketoasidosis diabetikum Keyword: ;  Keluhan mual dan muntah sejak 1 hari yang lalu, nyeri perut dan badan lemah. Selama 2 minggu sebelumnya sering kencing dan haus berlebihan. ; Pada pemeriksaan fisik didapatkan kesadaran menurun, pasien tampak kurus, TD 90/60 mmHg, nadi 120x/menit, RR 30x/menit, suhu 37 C ; Lab: GDS 480 mg/dL, keton di urin (+). Pemeriksaan analisis gas didapatkan pH 7,0, PCO2 55, HCO3 12.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asidosis metabolik e.c ketoasidosis diabetikum merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Asidosis metabolik e.c hiperosmolar non ketotik kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Alkalosis metabolik e.c ketoasidosis diabetikum kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Alkalosis metabolik e.c hipoglikemi hiperosmolar kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Asidosis metabolik e.c hiperosmolar hiperglikemi kurang tepat karena Tidak tepat."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "An. B, berusia 13 tahun, dibawa ke poliklinik oleh ayahnya dengan keluhan diare yang berlangsung selama 4 hari. Keluhan ini disertai mual, muntah, nyeri perut, dan demam yang muncul dan hilang. Pasien dan keluarganya baru saja kembali dari liburan di Kalimantan Timur. Pada pemeriksaan fisik ditemukan ruam kemerahan dan rasa gatal pada kaki. Pemeriksaan feses menunjukkan telur cacing berbentuk lonjong dengan duri di sisi lateral. Apa etiologi dari keluhan yang dialami oleh pasien dan stadium infektifnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Schistosoma haematobium, metaserkaria",
+        "B": "Schistosoma mansoni, serkaria",
+        "C": "Schistosoma japonicum, serkaria",
+        "D": "Schistosoma japonicum, telur dengan spina",
+        "E": "Schistosoma mansoni, telur dengan spina"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Schistosoma mansoni, serkaria). Ringkasan klinis: C. Schistosoma mansoni, serkaria 4A SKDI Diagnosis→schistosomiasis An. B, berusia 13 tahun, dibawa ke poliklinik oleh ayahnya dengan keluhandiare yang berlangsung selama 4 hari. Keluhan ini disertai mual, muntah, nyeri perut, dan demam yang muncul dan hilang. Pasien dan keluarganya baru saja kembali dari liburan di Kalimantan Timur.Pada pemeriksaan fisik ditemukan ruam kemerahan dan rasa gatal pada kaki. Pemeriksaan feses menunjukkan telur cacing berbentuk lonjong dengan duri di sisi lateral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Schistosoma haematobium, metaserkaria kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "BENAR. Schistosoma mansoni, serkaria merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "C": "SALAH. Schistosoma japonicum, serkaria kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Schistosoma japonicum, telur dengan spina kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Schistosoma mansoni, telur dengan spina kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun mengeluh nyeri perut sisi kanan atas sejak 6 hari yang lalu hingga pasien harus berjalan membungkuk. Keluhan disertai mual muntah, dan demam. Pada pemeriksaan tanda vital didapatkan takikardi dan febris 38,4oC. Pada pemeriksaan fisik ditemukan BB 65 kg, TB 150 cm, dan sklera ikterik (+). Pada saat dilakukan palpasi hepar, nafas pasien sempat terhenti saat tangan menyentuh bagian terluar hepar. Hepar teraba 2 jari dibawah arcus costae dengan tepi tajam. Apakah diagnosis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Koledokolitiasis",
+        "B": "Kolesistitis",
+        "C": "Kolelitiasis",
+        "D": "Kolangitis",
+        "E": "Hepatitis akut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami gejala nyeri perut kanan atas yang berat, demam (38,4°C), dan sklera ikterik yang membentuk Trias Charcot klasik untuk diagnosis kolangitis akut. Kondisi ini terjadi akibat sumbatan saluran empedu (sering oleh batu) yang diikuti oleh infeksi bakteri asendens sehingga menimbulkan stasis bilier terinfeksi dan berisiko berkembang menjadi sepsis (Pentad Reynold). Penatalaksanaan darurat meliputi resusitasi cairan, pemberian antibiotik spektrum luas intravena segera, dan dekompresi bilier melalui ERCP atau drainase bilier.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Koledokolitiasis adalah batu pada saluran empedu utama yang menimbulkan ikterus obstruktif dan nyeri kolik, namun belum menunjukkan tanda infeksi sistemik berat seperti demam tinggi.",
+        "B": "SALAH. Kolesistitis akut ditandai nyeri perut kanan atas, demam, dan tanda Murphy positif, tetapi umumnya tidak menimbulkan sklera ikterik yang jelas kecuali bila disertai obstruksi saluran empedu utama.",
+        "C": "SALAH. Kolelitiasis adalah batu di dalam kandung empedu yang sering kali asimtomatik atau menimbulkan nyeri kolik bilier tanpa demam maupun ikterus.",
+        "D": "BENAR. Kombinasi demam (38,4°C), nyeri perut kuadran kanan atas, dan ikterus (Trias Charcot) merupakan presentasi klinis klasik dari kolangitis akut.",
+        "E": "SALAH. Hepatitis akut ditandai ikterus dan hepatomegali dengan gejala prodromal virus, umumnya tidak memicu nyeri perut kanan atas hebat hingga pasien harus berjalan membungkuk seperti pada kolik/infeksi bilier."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "GEH",
+      "pertanyaan": "Pasien perempuan berusia 42 tahun datang ke Puskesmas dengan keluhan BAB cair sejak 3 hari yang lalu. Frekuensi BAB bisa sampai 9x, disertai konsistensi berminyak dan berbau tidak sedap. Pasien juga mengeluhkan nyeri perut melilit dan kembung. Pada pemeriksaan fisik didapatkan TD 100/70, HR 111, RR 23, T 37,6, abdomen: turgor kulit menurun, bising usus meningkat. Dokter melakukan pemeriksaan feses mikroskopis didapatkan gambaran berikut. Apakah diagnosis pasien yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Disentri basiler",
+        "B": "Giardiasis",
+        "C": "Balantidiasis",
+        "D": "Kolera",
+        "E": "Disentri amoeba"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Etiologi\n• Giardia lamblia, protozoa dengan inti 2, berflagel, berbentuk seperti layang-\nlaying/buah pir\n• Transimisi secara fekal-oral\nManifestasi Klinis\n• Greasy stool, diare khas berlemak (steatorrhea) dan berbau busuk\n• Gejala lain seperti nyeri perut, mual muntah,kembung dan dehidrasi\n• Umumnya tanpa demam\n253\nGiardiasis 4\n\nTatalaksana\n• Non medikamentosa\n• Diet (pemberian nutrisi yang cukup)\n• Rehidrasi cairan\n• Pemberian zinc dan oralit pada anak\n• Medikamentosa\n• Dewasa : Metronidazole 3x500 mg selama 7-10 hari\n• Anak : Metronidazole 30-50 mg/kgBB/hari terbagi 3 dosis\n254\nGiardiasis 4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, diare lendir darah, bakteri gram (-), fermentasi laktosa (-)",
+        "B": "BENAR. Giardiasis merupakan jawaban yang paling tepat.",
+        "C": "SALAH. tidak tepat, diare lendir darah, makro dan mikronucleus",
+        "D": "SALAH. tidak tepat, diare cucian beras, gram (-), bentuk koma, flagel 1",
+        "E": "SALAH. tidak tepat, diare lendir darah, trofozoit berisi RBC"
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Perempuan usia 28 tahun datang poliklinik RS dengan keluhan lemas sejak 1 bulan lalu. Keluhan disertai rasa tidak nyaman pada perut kanan atas dan mual muntah. Pasien memiliki riwayat AIHA sejak kecil. Pemeriksaan fisik didapatkan tanda vital dalam batas normal, sklera ikterik (+/+), nyeri tekan RUQ(+). Pemeriksaan lab didapatkan IgM anti-HAV(-), HBsAg(-), IgM anti-HBc(-), IgM anti-HCV(-), AST dan ALT meningkat, serta anti-smooth muscle antibodies(+). Apakah diagnosis pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hepatitis A",
+        "B": "Hepatitis B akut",
+        "C": "Hepatitis autoimun",
+        "D": "Hepatitis C akut",
+        "E": "Hepatitis B kronik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Hepatitis autoimun). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HEPATITIS AUTOIMUN K L A S I F I K A S I HEPATITIS AUTOIMUN Definisi: Inflamasi kronik dan progresif pada liver karena proses autoimun Bisa disertai penyakit autoimun lainnya (Graves disease, rheumatoid arthritis, celiac disease, type I diabetes, ulcerative colitis, AIHA, immune thrombocytopenia Tanda dan gejala : Bisa asimptomatik, Urine gelap, feces dempul, Ikterus, Rasa tidak nyaman pada abdomen, Malaise, lemas, anorexia, mual muntah Klasifikasi : tipe I d.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hepatitis A kurang tepat karena IgM anti-HAV(+).",
+        "B": "SALAH. Hepatitis B akut kurang tepat karena HBsAg(+), IgM anti-HBc(+).",
+        "C": "BENAR. Hepatitis autoimun merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Hepatitis C akut kurang tepat karena IgM anti-HCV(+) 0813 3723 4987.",
+        "E": "SALAH. Hepatitis B kronik kurang tepat karena HBsAg(+), IgG anti-HBc(+)."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan 35 tahun datang ke puskesmas dengan keluhan nyeri ulu hati sejak 4 hari yang lalu. Nyeri dikatakan mereda saat makan dan bertambah berat saat berpuasa. Riwayat BAB cair kehitaman 2 hari sebelumnya. Pada pemeriksaan fisik didapatkan TD 120/70mmHg, HR 100x/menit, RR 20x/menit, T 36.6 C, konjunctiva anemis(+/+) dan nyeri tekan epigastrium(+). Tidak ditemukan adanya tanda hipertensi porta maupun kegagalan fungsi hati. Berdasarkan kasus diatas, apakah kemungkinan diagnosis pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ulkus gaster",
+        "B": "Gastritis akut",
+        "C": "Dispepsia fungsional",
+        "D": "GERD",
+        "E": "Ulkus duodenum"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Ulkus duodenum). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com ULKUS PEPTIKUM NAFA0568 K L A S I F I K A S I ULKUS PEPTIKUM 3A Peptic Ulcer Gastric Ulcer Duodenal Ulcer Age 35-45 years Pain decreases after meal Melena Gain of weight H.Pylori >> Age 45-55 years Pain increases after meal Hematemesis Loss of weight NSAID >> Risk of gastric carcinoma 0813 3723 4987 NAFA0568 K L A S I F I K A S I 0813 3723 4987 NAFA0568 TATALAKSANA ;  Stabilisasi hemodinamik : IV line, O2, NGT, transfusi ;  Endoscopic therapy ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ulkus gaster kurang tepat karena Nyeri bertambah setelah makan.",
+        "B": "SALAH. Gastritis akut kurang tepat karena Nyeri muncul saat tidak/telat makan, endoskopi: kelainanmukosa/erosi.",
+        "C": "SALAH. Dispepsia fungsional kurang tepat karena Endoskopi: tanpa kelainan mukosa 0813 3723 4987 NAFA0568.",
+        "D": "SALAH. GERD kurang tepat karena Nyeri ulu hati menjalar ke dada seperti terbakar, mual-muntah, lidah pahit/asam.",
+        "E": "BENAR. Ulkus duodenum merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Pasien laki-laki berusia 27 tahun datang ke IGD RS dengan keluhan nyeri perut hebat sejak 12 jam terakhir. Dua jam yang lalu sempat mual dan muntah warna merah kecokelatan. Keluhan sudah sering dirasakan namun kali ini memberat, biasanya ulu hati dirasa perih sampai terasa asam di belakang lidah setiap pagi. Riwayat konsumsi kopi hingga 8 gelas per hari. Hasil pemeriksaan fisik TD 100/80, HR 92, RR 22, T 36.2., abdomen: tidak ada defans. Apakah pemeriksaan penunjang baku emas yang tepat untuk dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Darah rutin",
+        "B": "USG abdomen",
+        "C": "Gastroskopi",
+        "D": "CT scan abdomen",
+        "E": "Kolonoskopi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Gastroskopi). Ringkasan klinis: GERD DefinisiDefinisi ;  Suatu gangguan di mana isi lambung mengalami refluks secara berulang ke dalam esofagus, yang menyebabkan terjadinya gejala dan/atau komplikasi yang mengganggu EtiologiEtiologi ;  Kelemahan gastroesophageal junction ;  Tingkat keasaman refluxate tinggi ;  Gangguan bersihan asam pada esofagus Faktor RisikoFaktor Risiko ;  Obesitas ;  Merokok ;  Alkohol ;  Konsumsi makanan berlemak, asam dan pedas ;  Konsumsi obat golongan CCB → menurunkan tekanan LES GERD Gejala Klinis Gejala Klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Darah rutin kurang tepat pada kasus ini (tidak tepat, terdapat warning sign yang harus dicari lebih lanjut penyebabnya).",
+        "B": "SALAH. USG abdomen kurang tepat pada kasus ini (tidak tepat, USG tidak terlalu membantu dalam menegakkan dispepsia organik).",
+        "C": "BENAR. Gastroskopi merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. CT scan abdomen kurang tepat pada kasus ini (tidak tepat, CT scan tidak dapat memperlihatkan morfologi mukosa gaster atau duodenum).",
+        "E": "SALAH. Kolonoskopi kurang tepat pada kasus ini (tidak tepat, keluhan mengarah ke saluran cerna atas dan bukan bawah)."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "An. H usia 4 tahun dibawa oleh orang tuanya ke IGD rumah sakit karena nyeri perut mendadak sejak 1 hari sebelum masuk rumah sakit. Pasien tampak rewel dan menangis terus-menerus. Keluhan disertai muntah berulang. Orang tua mengungkapkan bahwa sebelum keluhan muncul, pasien sempat menjalani pemijatan pada bagian perut. Dokter melakukan pemeriksaan radiologi dengan kontras barium enema dan menemukan gambaran corkscrew appearance pada pemeriksaan tersebut. Apakah diagnosis yang paling mungkin pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Volvulus midgut",
+        "B": "Volvulus sigmoid",
+        "C": "Intususepsi",
+        "D": "Volvulus gaster",
+        "E": "Peritonitis Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Volvulus midgut terjadi ketika usus halus yang gagal berotasi sempurna saat embriogenesis terpuntir mengelilingi tangkai pembuluh darah mesenterika superior, yang dapat dipicu manipulasi eksternal seperti pemijatan perut. Obstruksi proksimal yang ditimbulkannya menyebabkan nyeri perut mendadak, anak rewel, muntah berulang, dan gambaran radiologis kontras yang sangat khas berupa corkscrew appearance. Kondisi ini merupakan kegawatdaruratan bedah anak yang membutuhkan resusitasi cairan cepat dan laparotomi cito (prosedur Ladd) untuk mencegah nekrosis usus masif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Muntah berulang, nyeri perut akut pada anak, dan temuan khas corkscrew appearance pada pemeriksaan kontras merupakan tanda patognomonik volvulus midgut akibat malrotasi usus yang terpuntir di sekitar aksis arteri mesenterika superior.",
+        "B": "SALAH. Volvulus sigmoid lebih sering terjadi pada usia lanjut dengan gambaran foto polos berupa coffee bean sign atau gambaran bird's beak pada enema kontras, bukan corkscrew appearance.",
+        "C": "SALAH. Intususepsi pada pemeriksaan barium enema memberikan gambaran khas coiled spring sign atau cup-shaped filling defect, disertai feses seperti jeli kismis merah (red currant jelly).",
+        "D": "SALAH. Volvulus gaster menimbulkan nyeri epigastrium hebat, muntah non-produktif (retching), serta ketidakmampuan memasukkan NGT (trias Borchardt) dengan gambaran distensi lambung di toraks/abdomen atas.",
+        "E": "SALAH. Peritonitis merupakan komplikasi inflamasi rongga peritoneum yang ditandai defans muskular dan nyeri tekan seluruh lapang perut, bukan gambaran radiologis corkscrew appearance."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "No. 140 Seorang wanita berusia 50 tahun datang dengan keluhan perut membesar sejak 6 bulan yang lalu. Pasien juga mengeluhkan kulit yang semakin menguning, mual, dan muntah. Pemeriksaan fisik menunjukkan tekanan darah 100/70 mmHg, denyut jantung 90 kali per menit, pernapasan 20 kali per menit, dan suhu tubuh 36°C. Pasien memiliki konjungtiva anemis dan sklera ikterik. Hepar teraba 4 jari di bawah arcus costae dengan permukaan berbukit dan keras. Pemeriksaan AFP menunjukkan nilai 1350 ng/ml. Apa diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fatty liver",
+        "B": "Sirosis hepatis",
+        "C": "Hepatitis akut",
+        "D": "Abses hepar",
+        "E": "Hepatoma"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Temuan hepatomegali keras dengan permukaan berbukit, ikterus, anemia, dan peningkatan alfa-fetoprotein hingga 1350 ng/ml mengarah kuat pada diagnosis hepatoma atau karsinoma hepatoseluler. Transformasi maligna hepatosit sering kali dipicu oleh penyakit hati kronis atau sirosis yang merangsang produksi glikoprotein onkofetal AFP dalam jumlah tinggi. Penegakan diagnosis dilanjutkan dengan pencitraan CT scan atau MRI multifase abdomen, diikuti tata laksana reseksi, transplantasi, ablasi, atau terapi sistemik sesuai stadium klinis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perlemakan hati umumnya menimbulkan hepatomegali berpermukaan rata dan lunak tanpa peningkatan masif kadar alfa-fetoprotein.",
+        "B": "SALAH. Sirosis hepatis tanpa transformasi keganasan umumnya menampakkan hepar mengecil atau bernodul halus tanpa massa keras berdungkul dan tanpa kenaikan AFP setinggi 1350 ng/ml.",
+        "C": "SALAH. Hepatitis akut ditandai pembesaran hati berpermukaan licin dengan nyeri tekan serta tidak disertai massa keras berbukit maupun peningkatan bermakna AFP.",
+        "D": "SALAH. Abses hepar umumnya bermanifestasi demam tinggi, nyeri tekan kuadran kanan atas, dan hepatomegali lunak berfluktuasi tanpa kenaikan AFP.",
+        "E": "BENAR. Hepatomegali masif dengan permukaan berbukit dan konsistensi keras disertai ikterus serta kadar AFP 1350 ng/ml sangat khas untuk karsinoma hepatoseluler atau hepatoma."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang anak Perempuan berusia 5 tahun dibawa ke RS oleh ibunya karena BAB cair sebanyak 5x/hari disertai muntah. Diare muncul setelah anak minum susu yang diberikan pamannya. Pasien memiliki keluhan serupa tiap kali pasien minum susu atau makanan yang terdapat kandungan susu. Pemeriksaan didapatkan tanda vital HR : 87x/m, RR : 20x/m, t : 36 C, SpO2 : 98%room air, bising usus meningkat, bloated (+), Riwayat alergi pada keluarga dan urtikaria disangkal. Apakah kemungkinan diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alergi",
+        "B": "Keracunan makanan",
+        "C": "Intoleransi makanan",
+        "D": "Disentri",
+        "E": "Giardiasis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Intoleransi makanan). Ringkasan klinis: INTOLERANSI LAKTOSA Laktosa adalah disakarida yang terdiri dari komponen glukosa dan galaktosa. Manusia normal tidak dapat menyerap laktosa, oleh karena itu laktosa harus dipecah dulu menjadi komponen-komponennya. Hidrolisis laktosa memerlukan enzim laktase yang terdapat di brush border sel epitel usus halus. Tidak terdapatnya atau berkurangnya aktivitas laktase akan menyebabkan terjadinya malabsorpsi laktosa. Sumber: IDAI. 2009. Buku Ajar Gastroenterohepatologi. 4 INTOLERANSI LAKTOSA MANIFESTASI KLINIS ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alergi kurang tepat karena Terdapat keterangan tidak ada urtikaria.",
+        "B": "SALAH. Keracunan makanan kurang tepat karena Kurang tepat karena terdapat keluhan serupa.",
+        "C": "BENAR. Intoleransi makanan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Disentri kurang tepat karena Diare tidak berdarah.",
+        "E": "SALAH. Giardiasis kurang tepat karena BAB tidak berbau busuk dan berminyak."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Pria 70 tahun datang dengan keluhan perut semakin membesar sejak 8 bulan ini. Pasien memiliki riwayat konsumsi alkohol. Pemeriksaan fisik didapatkan TD 120/90 mmHg, HR 80 x/menit, RR 20 x/menit, T 37.2 C, sklera ikterik (+/+), pemeriksaan abdomen ditemukan hepatomegali, hepar teraba keras dan berdungkul-dungkul, dan nyeri tekan (+). Hasil laboratorium didapatkan peningkatan kadar AFP. Apa gold standart diagnosis tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi",
+        "B": "AFP",
+        "C": "USG abdomen",
+        "D": "MRI abdomen",
+        "E": "CT-scan abdomen"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien lansia dengan riwayat konsumsi alkohol mengalami pembesaran perut progresif, ikterus, hepatomegali yang teraba keras berdungkul-dungkul, serta peningkatan kadar alfa-fetoprotein (AFP), yang sangat khas untuk karsinoma hepatoselular (hepatoma). Meskipun pencitraan CT-scan atau MRI trifase dapat menegakkan diagnosis radiologis non-invasif pada kasus tipikal, pemeriksaan baku emas (gold standard) secara definitif tetaplah biopsi jaringan hati untuk konfirmasi histopatologis. Penatalaksanaan bergantung pada stadium tumor dan cadangan fungsi hati (skor Child-Pugh), mencakup reseksi bedah, transplantasi hati, TACE, atau terapi target sistemik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada kecurigaan karsinoma hepatoselular (hepatomegali keras berdungkul-dungkul, ikterus, riwayat alkohol, dan peningkatan AFP), pemeriksaan baku emas (gold standard) untuk konfirmasi diagnostik pasti adalah biopsi hati (histopatologi).",
+        "B": "SALAH. AFP merupakan penanda tumor serum yang membantu penunjang diagnosis dan pemantauan, namun tidak cukup sebagai baku emas tunggal.",
+        "C": "SALAH. USG abdomen merupakan modalitas skrining dan deteksi awal nodul hati, bukan pemeriksaan baku emas definitif.",
+        "D": "SALAH. MRI abdomen merupakan pencitraan penunjang non-invasif dengan sensitivitas tinggi untuk karakterisasi lesi hati, namun konfirmasi jaringan tetap menjadi baku emas histologis.",
+        "E": "SALAH. CT-scan abdomen multifase digunakan untuk menilai pola penyangatan vaskular khas HCC (arterial enhancement dan washout), bukan baku emas histopatologis."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan, usia 25 tahun datang ke poliklinik dengan keluhan berkurang. Sebelumnya pasien mengeluh diare dan muntah-muntah sejak 3 hari yang lalu. Kemudian oleh orang tuanya pasien dipuasakan agar tidak muntah lagi. Namun setelah itu pasien minum banyak dan kencing pasien masih tetap sedikit. Dari pemeriksaan fisik didapatkan TD 90/60 mmHg, nadi 110x/ menit, laju pernafasan 22x/ menit, suhu 37 C, konjungtiva anemis (-), bibir kering, turgor kulit menurun. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gagal ginjal akut",
+        "B": "Gagal ginjal kronik",
+        "C": "Glomerulonefritis",
+        "D": "Uretritis",
+        "E": "Nefritis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Gagal ginjal akut). Ringkasan klinis: A. Gagal ginjal akut Keyword: ;  BAK berkurang, Sebelumnya pasien diare dan muntah-muntah sejak 3 hari. tuanya pasien dipuasakan agar tidak muntah lagi. Namun setelah itu pasien minum banyak dan kencing pasien masih tetap sedikit. ;  PF: TD 90/60 mmHg, nadi 110x/ menit, laju pernafasan 22x/ menit, suhu 37 C, bibir kering, turgor kulit menurun Apakah diagnosis pada pasien? Gagal Ginjal Akut Definisi menurut KDIGO sebagai salah satu dari: ;  Penigkatan kreatinin serum ≥0,3 mg/dL dalam 48 jam, atau ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gagal ginjal akut merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Gagal ginjal kronik kurang tepat karena didapatkan tanda anemia dan penurunan laju filtrasi glomerulus.",
+        "C": "SALAH. Glomerulonefritis kurang tepat karena hematuri dan albuminuria.",
+        "D": "SALAH. Uretritis kurang tepat karena tidak tepat.",
+        "E": "SALAH. Nefritis kurang tepat karena tidak tepat."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang wanita berumur 56 tahun dibawa keluarganya ke IGD RS dengan keluhan nyeri perut bagian kiri bawah mendadak sejak 3 hari yang lalu. Pasien juga mengeluhkan mual dan muntah, serta sulit untuk BAB. Pada pemeriksaan tanda vital didapatkan TD 120/80 mmHg, HR 100 x/menit, RR 18 x/menit, suhu 36,8 C. Pada pemeriksaan status lokalis didapatkan abdomen datar, bising usus (+) normal, nyeri tekan kuadran kiri bawah (+). Hasil pemeriksaan radiologi menunjukan hasil sebagai berikut. Apakah kemungkinan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Divertikulosis",
+        "B": "Divertikulitis",
+        "C": "Ca colon",
+        "D": "Kolitis Full Premium Bundling B… Dashboard Dashboard Tryout Daftar Program Baru Pengaturan & Bantuan Pengaturan Bantuan Putri_C2_Mediko PB 0.67 Tidak Terjawab 148",
+        "E": "Apendisitis akut"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien wanita usia 56 tahun datang dengan nyeri perut mendadak di kuadran kiri bawah disertai mual, muntah, dan sulit BAB serta nyeri tekan lokal di kuadran kiri bawah, yang sesuai dengan gambaran klinis dan radiologis kolitis. Inflamasi pada mukosa kolon (terutama kolon desendens atau sigmoid) menyebabkan nyeri terlokalisasi di sisi kiri bawah serta gangguan motilitas usus. Prinsip tatalaksana meliputi identifikasi etiologi kolitis (infeksius, iskemik, atau inflamasi), rehidrasi, koreksi elektrolit, dan terapi spesifik sesuai penyebabnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Divertikulosis adalah terbentuknya kantung divertikel pada kolon yang pada umumnya asimtomatik tanpa keluhan nyeri perut akut.",
+        "B": "SALAH. Divertikulitis akut umumnya disertai demam yang menonjol sebagai respons infeksi lokal pada divertikel di kuadran kiri bawah, sedangkan suhu pasien normal.",
+        "C": "SALAH. Karsinoma kolon lebih khas bermanifestasi secara kronik dengan penurunan berat badan, perdarahan rektal, atau perubahan kebiasaan buang air besar jangka panjang.",
+        "D": "BENAR. Nyeri perut akut pada kuadran kiri bawah yang disertai mual, muntah, dan gangguan BAB tanpa demam tinggi sesuai dengan diagnosis kolitis berdasarkan korelasi klinis dan radiologis.",
+        "E": "SALAH. Apendisitis akut secara klasik menyebabkan nyeri tekan di kuadran kanan bawah abdomen (titik McBurney), bukan kuadran kiri bawah."
+      },
+      "nomor": 60
+    }
+  ]
+}

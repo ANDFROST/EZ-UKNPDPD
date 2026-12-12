@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-33-neuro-psikiatri",
+    "judul": "SKDI Tatalaksana Paket 33: Neurologi & Psikiatri (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Tatalaksana berbasis SKDI (Neurologi & Psikiatri) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 66 tahun datang ke IGD karena vertigo hebat, muntah berulang, dan nyeri kepala oksipital mendadak sejak 4 jam lalu. Dalam 1 jam terakhir, kesadarannya menurun progresif dari GCS 14 menjadi GCS 9 (E2V2M5) disertai kelumpuhan tatapan lateral ke kanan dan refleks Babinski positif bilateral. CT scan kepala non-kontras memperlihatkan perdarahan serebelum kanan berdiameter 4,2 cm yang mengobliterasi ventrikel keempat, menekan batang otak, serta menyebabkan dilatasi kornu temporalis ventrikel lateral. Apakah tindakan definitif yang paling tepat dilakukan segera?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemasangan *external ventricular drain* (EVD) tunggal tanpa tindakan evakuasi hematom fossa posterior",
+        "B": "Pemberian alteplase intraventrikular melalui kateter EVD sebelum mempertimbangkan tindakan bedah",
+        "C": "Terapi konservatif dengan manitol 20% serial dan observasi ketat di ICU selama 48 jam pertama",
+        "D": "Kraniektomi suboksipital emergensi untuk evakuasi hematom (dapat disertai drainase ventrikel bila perlu)",
+        "E": "Kraniotomi dekompresif frontotemporoparietal kanan untuk memberi ruang bagi pergeseran supratentorial"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Fossa posterior memiliki ruang kompartemen yang sempit sehingga perdarahan serebelum berdiameter >3 cm (atau volume >15 mL) dengan cepat menekan ventrikel keempat dan batang otak. Sesuai pedoman AHA/ASA, pasien perdarahan serebelum yang mengalami penurunan kesadaran, tanda kompresi batang otak, atau hidrosefalus akibat obstruksi ventrikel memerlukan evakuasi hematom bedah sesegera mungkin melalui pendekatan suboksipital. Pemasangan *external ventricular drain* (EVD) secara terisolasi tanpa dekompresi fossa posterior tidak dianjurkan sebagai terapi tunggal karena gagal mengatasi penekanan langsung pada pons dan medula oblongata serta berpotensi menimbulkan herniasi serebelar ke atas melalui tentorium. Penundaan tindakan bedah demi terapi osmotik konservatif berhubungan dengan peningkatan mortalitas yang sangat tajam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan EVD tunggal tanpa evakuasi hematom pada perdarahan serebelum dengan kompresi batang otak tidak direkomendasikan karena tidak membebaskan penekanan langsung pada batang otak dan berisiko memicu herniasi transtentorial ke atas (*upward herniation*).",
+        "B": "SALAH. Trombolisis intraventrikular tidak menggantikan dekompresi bedah pada perdarahan serebelum yang sudah menimbulkan efek massa langsung pada batang otak.",
+        "C": "SALAH. Terapi konservatif tidak memadai karena kompresi batang otak progresif dan hidrosefalus akut pada fossa posterior dapat berujung henti napas mendadak dalam hitungan jam.",
+        "D": "BENAR. Perdarahan serebelum berdiameter >3 cm yang disertai perburukan neurologis, kompresi batang otak, dan/atau hidrosefalus obstruktif merupakan indikasi kuat dekompresi bedah emergensi melalui kraniektomi suboksipital dan evakuasi hematom.",
+        "E": "SALAH. Kraniotomi dekompresif frontotemporoparietal ditujukan untuk lesi massa supratentorial (seperti infark MCA maligna), bukan untuk perdarahan di fossa posterior."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 45 tahun mengalami serangan vertigo berputar berdurasi 2–3 jam disertai tinitus berdenging, rasa penuh di telinga kiri, dan penurunan pendengaran yang berfluktuasi sejak 2 tahun terakhir. Audiometri nada murni interiktal menunjukkan tuli sensorineural frekuensi rendah (250–1000 Hz) telinga kiri dengan skor diskriminasi tutur sebesar 72%. Meskipun pasien telah patuh menjalani restriksi natrium (<1500 mg/hari), terapi betahistin 3 x 16 mg, dan hidroklorotiazid selama 6 bulan, serangan vertigo berat masih berulang 3–4 kali setiap bulan hingga mengganggu pekerjaannya. Pilihan terapi eskalasi yang paling tepat untuk mengendalikan vertigo sekaligus mempertahankan fungsi pendengaran pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi gentamisin intratimpanik sebagai tindakan ablasi kimiawi lini kedua segera",
+        "B": "Labirintektomi transmastoid untuk menghilangkan seluruh reseptor vestibular telinga kiri",
+        "C": "Injeksi kortikosteroid (deksametason) intratimpanik pada telinga kiri",
+        "D": "Terapi manuver liberatory Semont berulang setiap kali muncul rasa penuh di telinga",
+        "E": "Peningkatan dosis betahistin hingga 288 mg/hari disertai diazepam oral jangka panjang"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien memenuhi kriteria klinis penyakit Meniere definitif telinga kiri dengan trias vertigo episodik berdurasi 20 menit hingga 12 jam, tinitus/rasa penuh aural, dan tuli sensorineural frekuensi rendah yang terdokumentasi. Ketika serangan vertigo tetap sering dan melumpuhkan meski telah menjalani terapi lini pertama optimal selama 6 bulan, eskalasi terapi intervensi diperlukan dengan mempertimbangkan status pendengaran pasien. Karena skor diskriminasi tutur masih 72% (pendengaran fungsional), injeksi kortikosteroid intratimpanik dipilih lebih dahulu dibandingkan gentamisin intratimpanik atau prosedur bedah ablatif agar kontrol vertigo tercapai tanpa merusak sisa fungsi koklea.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gentamisin intratimpanik efektif mengontrol vertigo refrakter melalui ablasi vestibuler kimiawi, namun memiliki risiko tinggi menyebabkan tuli sensorineural permanen sehingga sebaiknya ditunda bila fungsi pendengaran pasien masih baik (serviceable).",
+        "B": "SALAH. Labirintektomi transmastoid menghancurkan seluruh fungsi labirin dan koklea secara permanen sehingga hanya diindikasikan pada pasien dengan tuli berat-total tanpa sisa pendengaran yang bermanfaat.",
+        "C": "BENAR. Sesuai pedoman tata laksana penyakit Meniere, pada pasien yang refrakter terhadap terapi konservatif (diet rendah garam, diuretik, betahistin) namun masih memiliki pendengaran fungsional, injeksi kortikosteroid intratimpanik (deksametason atau metilprednisolon) merupakan pilihan eskalasi lini kedua yang efektif menekan vertigo sekaligus mempertahankan pendengaran.",
+        "D": "SALAH. Manuver Semont merupakan terapi mekanik untuk BPPV kanalis posterior dan tidak memengaruhi patofisiologi hidrops endolimfatik pada penyakit Meniere.",
+        "E": "SALAH. Menambah dosis betahistin jauh di atas dosis optimal atau menambahkan diazepam kronis tidak direkomendasikan sebagai eskalasi definitif dan berisiko menimbulkan sedasi serta ketergantungan pada terapi jangka panjang."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 71 tahun dengan riwayat fibrilasi atrium non-valvular rutin mengonsumsi dabigatran 150 mg dua kali sehari (dosis terakhir diminum 4 jam sebelum masuk rumah sakit). Pasien tiba-tiba mengeluhkan nyeri kepala hebat dan mengalami hemiplegia kiri. CT scan kepala non-kontras menunjukkan perdarahan talamokapsular kanan bervolume 28 mL. Hasil pemeriksaan koagulasi awal memperlihatkan INR 1,3, aPTT 58 detik (kontrol 28 detik), *thrombin time* (TT) >120 detik, trombosit 210.000/µL, dan eGFR 45 mL/menit/1,73 m². Apakah terapi pembalikan antikoagulasi yang paling tepat diberikan segera?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Andexanet alfa bolus intravena dilanjutkan infus kontinu selama 2 jam",
+        "B": "Idarucizumab 5 gram intravena (diberikan sebagai dua dosis 2,5 gram berturutan)",
+        "C": "*4-factor prothrombin complex concentrate* (4F-PCC) 50 IU/kgBB IV ditambah vitamin K 10 mg IV",
+        "D": "Protamin sulfat 1 mg per 100 unit perkiraan dosis antikoagulan terakhir IV",
+        "E": "Transfusi *fresh frozen plasma* (FFP) 15 mL/kgBB secepatnya tanpa menunggu hasil koagulasi ulang"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada perdarahan intraserebral yang berkaitan dengan antikoagulan oral langsung (DOAC), penentuan kelas obat sangat krusial untuk memilih agen pembalik spesifik sesegera mungkin. Dabigatran merupakan inhibitor trombin langsung yang secara khas memperpanjang aPTT dan *thrombin time* (TT) secara sangat sensitif, sementara INR sering kali hanya meningkat ringan. Idarucizumab adalah fragmen antibodi monoklonal terhumanisasi yang mengikat dabigatran bebas maupun terikat trombin dengan afinitas jauh lebih tinggi daripada trombin, sehingga membalikkan efek antikoagulasinya dalam hitungan menit. Jika idarucizumab tidak tersedia, *activated PCC* (aPCC) atau 4F-PCC dapat dipertimbangkan sebagai alternatif non-spesifik, sedangkan FFP dan vitamin K tidak bermanfaat pada intoksikasi dabigatran.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Andexanet alfa adalah agen pembalik spesifik untuk inhibitor faktor Xa (seperti apiksaban atau rivaroksaban), bukan untuk inhibitor trombin langsung seperti dabigatran.",
+        "B": "BENAR. Pasien mengalami ICH terkait dabigatran (inhibitor trombin langsung, ditandai dengan pemanjangan bermakna aPTT dan *thrombin time* serta riwayat konsumsi 4 jam lalu), sehingga idarucizumab 5 g IV merupakan antidotum spesifik lini pertama untuk menetralkan efek antikoagulan secara instan.",
+        "C": "SALAH. Kombinasi 4-factor PCC dan vitamin K merupakan terapi standar untuk perdarahan akibat antagonis vitamin K (warfarin); pada kasus dabigatran, PCC hanya menjadi opsi cadangan bila idarucizumab tidak tersedia.",
+        "D": "SALAH. Protamin sulfat digunakan untuk menetralkan *unfractionated heparin* (UFH) atau sebagian *low-molecular-weight heparin* (LMWH), dan tidak memiliki aktivitas terhadap dabigatran.",
+        "E": "SALAH. *Fresh frozen plasma* (FFP) tidak efektif membalikkan efek dabigatran secara cepat serta membawa risiko kelebihan volume cairan dan reaksi transfusi."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun mengeluhkan kepala dan lehernya sering tertarik berputar ke arah kiri secara tidak terkendali disertai rasa nyeri tegang di leher sejak 1 tahun terakhir. Keluhan menjadi jauh lebih ringan untuk sementara apabila ia menempelkan dua jari tangannya dengan lembut di sisi kiri dagunya ('geste antagoniste'). Pada pemeriksaan fisik ditemukan hipertrofi muskulus sternokleidomastoideus kanan dan muskulus splenius kapitis kiri. Pemeriksaan MRI otak, MRI servikal, kadar seruloplasmin, dan fungsi tiroid seluruhnya dalam batas normal. Terapi lini pertama yang paling efektif beserta mekanisme kerjanya untuk kondisi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi toksin botulinum tipe A intramuskular terpandu EMG pada otot leher hiperaktif untuk memotong protein SNAP-25 dan memblokir pelepasan asetilkolin",
+        "B": "Monoterapi karbamazepin dosis bertahap sebagai terapi lini pertama distonia fokal",
+        "C": "Imobilisasi leher permanen menggunakan penyangga servikal kaku selama 6 bulan",
+        "D": "Injeksi kortikosteroid depo pada sendi faset servikal bilateral untuk meredakan spasme",
+        "E": "Operasi dekompresi mikrovaskular pada nervus aksesorius (N. XI) sisi kanan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Distonia servikalis (tortikolis spasmodik) merupakan bentuk distonia fokal awitan dewasa yang paling sering ditemui, ditandai oleh kontraksi otot leher yang berkepanjangan sehingga menimbulkan postur abnormal kepala dan hipertrofi otot kompensatorik. Ciri khas klinisnya adalah adanya 'geste antagoniste' (trik sensorik), yaitu perbaikan sementara postur abnormal hanya dengan sentuhan ringan pada dagu atau pipi. Terapi lini pertama dengan tingkat bukti tertinggi adalah injeksi toksin botulinum tipe A ke otot yang hiperaktif (misalnya m. sternokleidomastoideus kontralateral terhadap arah rotasi dan m. splenius kapitis ipsilateral), yang bekerja menghambat fusi vesikel asetilkolin prasinaptik melalui pemecahan protein SNAP-25.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Injeksi toksin botulinum tipe A intramuskular secara lokal pada otot distonik yang hiperaktif merupakan terapi lini pertama untuk distonia servikalis dengan mekanisme pemotongan protein SNARE (SNAP-25) guna menghambat eksositosis asetilkolin di taut neuromuskular.",
+        "B": "SALAH. Karbamazepin bermanfaat untuk neuralgia trigeminal atau beberapa distonia paroksismal, namun memiliki efektivitas minimal pada distonia servikalis idiopatik terisolasi.",
+        "C": "SALAH. Imobilisasi leher dengan penyangga kaku justru memperburuk nyeri, menyebabkan kelemahan otot sekunder, dan tidak menghentikan kontraksi distonik sentral.",
+        "D": "SALAH. Injeksi kortikosteroid intraartikular faset tidak mengatasi hiperaktivitas motorik distonik pada otot leher.",
+        "E": "SALAH. Dekompresi mikrovaskular nervus aksesorius bukanlah terapi distonia servikalis karena patofisiologi utamanya bersifat sentral pada jaringan ganglia basalis-serebelum-sensorimotor, bukan kompresi vaskular perifer seperti spasme hemifasial."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun yang menjalani operasi bariatrik (sleeve gastrectomy) 3 bulan lalu dibawa ke IGD akibat muntah refrakter selama 6 minggu, lemas berat, dan tekanan darah 85/55 mmHg. Kadar glukosa darah sewaktu 64 mg/dL, sehingga dokter segera memberikan bolus dekstrosa 40% dilanjutkan infus dekstrosa 10%. Empat jam kemudian, kesadaran pasien memburuk menjadi E2V2M4 disertai kebingungan berat, keterbatasan abduksi kedua bola mata (paresis N. VI bilateral), nistagmus horizontal saat melirik, serta ataksia batang tubuh ketika berusaha didudukkan. Patofisiologi akut dan tata laksana emergensi yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Edema serebri reaktif pasca-hipoglikemia; segera berikan manitol 20% 1 g/kgBB intravena",
+        "B": "Mielinolisis pontin sentral akut; segera berikan infus natrium klorida hipertonik 3% secara cepat",
+        "C": "Ensefalopati hiperglikemik reaktif; hentikan dekstrosa dan berikan insulin reguler intravena serta lanjutkan pemantauan gula darah",
+        "D": "Ensefalopati Wernicke yang dipresipitasi pemberian beban glukosa; segera berikan tiamin intravena dosis tinggi (500 mg tiap 8 jam)",
+        "E": "Neuropati optik iskemik pasca-hipotensi; berikan suplementasi tiamin oral 100 mg/hari setelah pasien sadar penuh"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Operasi bariatrik dan muntah refrakter selama berminggu-minggu menyebabkan cadangan tiamin (vitamin B1) tubuh berada di ambang kritis. Pemberian larutan dekstrosa pekat tanpa didahului tiamin memicu akselerasi glikolisis yang menghabiskan seluruh sisa tiamin pirofosfat sebagai kofaktor enzim piruvat dehidrogenase dan transketolase, sehingga terjadi gangguan metabolisme energi neuronal akut di korpora mamilare, talamus medial, dan nukleus okulomotorik (ensefalopati Wernicke). Manifestasinya berupa ensefalopati akut, oftalmoplegia (tersering paresis N. VI bilateral dan nistagmus), serta ataksia. Terapi definitif darurat adalah tiamin intravena dosis tinggi (500 mg IV setiap 8 jam selama 2–3 hari) sebelum melanjutkan asupan karbohidrat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian manitol justru tidak menangani penyebab metabolik akut dan berisiko memperburuk dehidrasi pada pasien dengan riwayat muntah refrakter berkepanjangan.",
+        "B": "SALAH. Koreksi cepat natrium dengan NaCl 3% hanya diindikasikan pada hiponatremia berat simtomatik; pemberian salin hipertonik secara empiris tanpa bukti hiponatremia justru dapat memicu mielinolisis pontin sentral.",
+        "C": "SALAH. Insulin maupun dekstrosa lanjutan tanpa tiamin akan semakin menguras cadangan tiamin intraseluler dan memperparah cedera nekrotik pada korpora mamilare serta talamus dorsomedial.",
+        "D": "BENAR. Pasien berisiko tinggi mengalami defisiensi tiamin (muntah kronis pasca operasi bariatrik). Infus glukosa tanpa tiamin memicu deplesi mendadak tiamin pirofosfat (kofaktor piruvat dehidrogenase dan alfa-ketoglutarat dehidrogenase), mempresipitasi ensefalopati Wernicke akut dengan trias perubahan status mental, oftalmoplegia (paresis N. VI/nistagmus), dan ataksia. Tata laksana emergensinya adalah tiamin IV dosis tinggi (500 mg IV tiap 8 jam) segera.",
+        "E": "SALAH. Dosis tiamin 100 mg oral atau intramuskular satu kali sehari tidak memadai untuk menembus sawar darah-otak dalam kadar terapeutik guna mengatasi ensefalopati Wernicke akut dan absorpsi oral terganggu pasca-operasi bariatrik."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki 61 tahun mengalami gerakan menyentak singkat (1–2 detik) pada wajah dan lengan kanan hingga 50 kali sehari sejak 3 minggu lalu hingga benda di tangannya sering terjatuh, disertai gangguan memori episodik baru yang progresif. Terapi levetirasetam 2 x 1.000 mg dan asam valproat 2 x 500 mg selama 2 minggu gagal mengurangi serangan. Pemeriksaan natrium serum 122 mEq/L, MRI otak FLAIR menunjukkan hiperintensitas ringan pada kedua hipokampus, dan cairan serebrospinal menunjukkan 8 sel/µL serta protein 52 mg/dL. Diagnosis sindrom beserta tata laksana definitif yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epilepsi lobus temporalis mesial akibat sklerosis hipokampus; eskalasi ke kombinasi karbamazepin dan lakosamid",
+        "B": "Sindrom Rasmussen dengan epilepsia parsialis kontinua; rencanakan hemisferektomi fungsional elektif",
+        "C": "Kejang metabolik akibat hiponatremia berat; koreksi cepat natrium dengan NaCl 3% hingga 135 mEq/L dalam 12 jam",
+        "D": "Ensefalitis anti-reseptor NMDA paraneoplastik; lakukan skrining keganasan dan pemberian rituksimab sebagai terapi tunggal awal",
+        "E": "Ensefalitis limbik autoimun anti-LGI1 dengan faciobrachial dystonic seizures; berikan metilprednisolon dosis tinggi intravena dan IVIG"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Ensefalitis autoimun anti-LGI1 (leucine-rich glioma-inactivated 1) terutama mengenai pasien paruh baya hingga lanjut usia dengan manifestasi khas berupa amnesia subakut, hiponatremia akibat SIADH (~60–70% kasus), hiperintensitas FLAIR mesial temporal bilateral, dan faciobrachial dystonic seizures (FBDS). FBDS berupa kontraksi distonik singkat 1–3 detik pada wajah dan lengan ipsilateral hingga puluhan kali per hari yang sering mendahului gangguan kognitif berat. Bangkitan pada penyakit ini umumnya resisten terhadap obat antiepilepsi (dan karbamazepin/okskarbazepin justru memperburuk hiponatremia), sehingga imunoterapi dini dengan kortikosteroid dosis tinggi intravena bersama IVIG atau plasmaferesis menjadi tata laksana definitif untuk mencegah atrofi hipokampus permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sklerosis hipokampus tidak menyebabkan kejang distonik fasio-brakial 40–60 kali sehari dengan hiponatremia subakut dan pleositosis LCS; penambahan karbamazepin justru memperberat hiponatremia.",
+        "B": "SALAH. Sindrom Rasmussen merupakan ensefalitis kronis unilateral pada anak/dewasa muda dengan atrofi hemisfer progresif, bukan ensefalitis limbik subakut bilateral dengan hiponatremia pada usia lanjut.",
+        "C": "SALAH. Koreksi cepat natrium hingga 135 mEq/L dalam 12 jam (>8–10 mEq/L per 24 jam) berisiko tinggi menyebabkan sindrom demielinisasi osmotik, selain tidak mengatasi penyebab autoimun primer.",
+        "D": "SALAH. Ensefalitis anti-NMDAR dominan menyerang perempuan muda dengan psikosis, diskinesia orofasial, dan disautonomia yang berkaitan dengan teratoma ovarium, bukan laki-laki 61 tahun dengan FBDS dan hiponatremia.",
+        "E": "BENAR. Ensefalitis autoimun anti-LGI1 ditandai secara patognomonik oleh faciobrachial dystonic seizures (FBDS), penurunan memori subakut, hiponatremia (SIADH), dan hiperintensitas mesial temporal; kondisi ini refrakter terhadap OAE konvensional dan berespons dramatis terhadap imunoterapi."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun dengan myasthenia gravis generalisata anti-AChR positif datang untuk konseling prakonsepsi karena berencana hamil dalam 3 bulan ke depan. Saat ini gejala kelemahan ototnya terkontrol sangat baik dengan regimen piridostigmin 60 mg tiga kali sehari, prednison 10 mg selang sehari, dan mikofenolat mofetil (MMF) 1.000 mg dua kali sehari yang telah dikonsumsinya selama 18 bulan terakhir. Fungsi paru baik dan pemeriksaan fisik tidak menunjukkan defisit neurologis residual. Apakah modifikasi terapi yang paling tepat direkomendasikan sebelum pasien memulai program kehamilan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan mikofenolat mofetil dengan menurunkan dosisnya menjadi 500 mg/hari selama trimester pertama",
+        "B": "Menghentikan mikofenolat mofetil dan menggantinya dengan azatioprin (atau mempertahankan prednison dosis efektif terendah) serta tetap melanjutkan piridostigmin sebelum konsepsi",
+        "C": "Mengganti mikofenolat mofetil dengan siklofosfamid oral dosis rendah sebelum pasien menghentikan kontrasepsi",
+        "D": "Mengganti mikofenolat mofetil dengan metotreksat oral 15 mg/minggu disertai suplementasi asam folat dosis tinggi",
+        "E": "Menghentikan seluruh terapi imunosupresan dan piridostigmin sekaligus saat tes kehamilan positif untuk menghindari paparan obat pada janin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Manajemen myasthenia gravis pada perempuan usia reproduktif menuntut penyesuaian regimen imunosupresan yang cermat sebelum konsepsi untuk mencegah teratogenisitas tanpa memicu relaps maternal. Mikofenolat mofetil (MMF) dan metotreksat bersifat sangat teratogenik—MMF berisiko tinggi memicu keguguran trimester pertama dan sindrom malformasi kongenital (mikrotia, celah bibir/langit-langit, kelainan jantung dan mata)—sehingga harus dihentikan minimal 6 minggu sebelum kehamilan. Piridostigmin oral, prednison dosis efektif terendah, dan azatioprin (bila diperlukan terapi hemat steroid jangka panjang) umumnya dapat digunakan selama kehamilan dengan pemantauan ketat karena risiko teratogenik yang jauh lebih rendah dibanding ancaman krisis miastenik pada ibu dan janin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan mikofenolat mofetil (MMF) selama masa konsepsi dan kehamilan dikontraindikasikan secara absolut karena bersifat teratogenik berat (menyebabkan abortus spontan dan malformasi kongenital khas pada telinga, wajah, dan jantung).",
+        "B": "BENAR. Mikofenolat mofetil harus dihentikan minimal 6 minggu (idealnya sebelum konsepsi) karena risiko teratogenisitas tinggi, dan azatioprin bersama kortikosteroid dosis efektif terendah serta piridostigmin merupakan pilihan imunosupresan pemeliharaan yang relatif aman selama kehamilan pada pasien MG.",
+        "C": "SALAH. Siklofosfamid merupakan agen alkilasi teratogenik dan gonadotoksik yang dapat menyebabkan malformasi janin serta kegagalan ovarium prematur sehingga kontraindikasi untuk perencanaan kehamilan.",
+        "D": "SALAH. Metotreksat juga sangat teratogenik dan bersifat abortifasien sehingga sama sekali tidak boleh digunakan sebagai pengganti MMF pada perempuan yang merencanakan kehamilan.",
+        "E": "SALAH. Penghentian seluruh terapi termasuk piridostigmin dan prednison secara mendadak berisiko tinggi memicu eksaserbasi atau krisis miastenik maternal yang dapat menyebabkan hipoksia berat bagi ibu dan janin."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Referensi : AIPKI Batch Februari 2020 Seorang pria berusia 35 tahun dibawa ke rumah sakit oleh keluarganya dengan keluhan leher terasa kaku dan kedua mata melirik ke atas secara tidak terkendali. Gejala ini muncul dua hari setelah pasien mengonsumsi obat dari psikiater, yang diberikan untuk mengatasi halusinasi berupa bisikan-bisikan. Pasien merasa tidak nyaman dan kesulitan menggerakkan kepalanya secara normal. Pemeriksaan tanda vital dalam batas normal: TD 110/70, HR 78, RR 20, T 36,9. Apakah obat yang paling mungkin menyebabkan keluhan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Fluoksetin",
+        "C": "Alprazolam",
+        "D": "Quetiapin",
+        "E": "Sertraline"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sindrom Ekstrapiramidal\nDefinisi\n• Gangguan motorik akibat efek\nsamping penggunaan antipsikotik\n(terutama antipsikotik tipikal).\nManifestasi Klinis\n• Distonia akut\n• Akatisia\n• Pseudoparkinsonisme\n• Diskinesia tardif\n4\n\nSindrom Ekstrapiramidal\nTatalaksana\n• Turunkan dosis atau ganti ke antipsikotik atipikal\n• Bila gagal, berikan obat tambahan berdasarkan gangguan EPSnya:\nSindrom Ekstrapiramidal Lini pertama Alternatif\nDistonia akut Benztropin 1-2 mg/hari IM atau 2-6 mg/hari PO Difenhidramin 50 mg/hari IMTriheksifenidil 1-15 mg/hari PO\nAkatisia Propranolol 30-90 mg/hari PO\nBenzodiazepin (mis. Lorazepam 1-2\nmg/hari PO)\nTriheksifenidil 1-15 mg/hari PO\nPseudoparkinsonisme Benztropin 2-6 mg/hari PO Amantadine 100-300 mg/hari POTriheksifenidil 1-15 mg/hari PO\nDiskinesia tardif Ganti antipsikotik dengan Klozapin\n4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Haloperidol merupakan jawaban yang paling tepat.",
+        "B": "SALAH. SSRI",
+        "C": "SALAH. benzodiazepine",
+        "D": "SALAH. APG-2 (atipikal). Kemampuan menyebabkan EPS +-",
+        "E": "SALAH. SSRI"
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 44 tahun dengan riwayat diabetes melitus dan penggunaan heroin suntik datang ke IGD karena nyeri punggung bawah berat yang memburuk sejak 5 hari, disertai demam 39°C, retensi urin, serta kelemahan kedua tungkai (kekuatan motorik 2/5) yang memberat dalam 8 jam terakhir. Pemeriksaan neurologis menunjukkan hipestesia setinggi dermatom T12 ke bawah, refleks fisiologis tungkai menurun, dan tonus sfingter ani melemah. Langkah diagnostik dan manajemen darurat manakah yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hindari pungsi lumbal, lakukan MRI tulang belakang dengan kontras gadolinium darurat, mulai vankomisin plus sefepim/seftriakson IV, dan konsultasikan untuk dekompresi bedah segera",
+        "B": "Segera lakukan pungsi lumbal di L4–L5 untuk kultur bakteri sambil menunggu konsultasi fisioterapi dan pemberian seftriakson IV",
+        "C": "Berikan kortikosteroid dosis tinggi IV dan antibiotik oral fluorokuinolon selama 6 minggu secara konservatif tanpa tindakan operasi",
+        "D": "Lakukan pemeriksaan elektromiografi (EMG) emergensi untuk menyingkirkan sindrom Guillain-Barré sebelum memberikan ampisilin plus gentamisin IV",
+        "E": "Lakukan CT-scan tulang belakang non-kontras terlebih dahulu dan tunda antibiotik hingga sampel biopsi tulang belakang diambil di ruang operasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Abses epidural spinal merupakan kegawatdaruratan neurologis yang ditandai secara klasik oleh trias demam, nyeri punggung fokal yang progresif, dan defisit neurologis akibat kompresi mekanik maupun trombosis vaskular medula spinalis atau kauda ekuina. Faktor risiko terkuat meliputi diabetes melitus, bakteremia, prosedur invasif spinal, dan penggunaan obat suntik (sering disebabkan oleh Staphylococcus aureus termasuk MRSA serta basil Gram negatif). Pungsi lumbal pada segmen yang dicurigai harus dihindari karena risiko tinggi menyebarkan infeksi ke ruang subaraknoid, sedangkan MRI tulang belakang dengan kontras merupakan baku emas diagnostik. Bila sudah muncul defisit motorik atau gangguan sfingter akut, dekompresi laminektomi darurat disertai evakuasi abses dan antibiotik IV spektrum luas segera merupakan satu-satunya cara mencegah kelumpuhan permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Trias nyeri punggung lokal progresif, demam, dan defisit neurologis radikular/mielopati akut (terlebih pada pengguna narkoba suntik atau DM) sangat khas untuk abses epidural spinal; pungsi lumbal harus dihindari, dilakukan MRI seluruh kolumna vertebra dengan kontras segera, antibiotik empiris IV (cakupan MRSA dan Gram negatif), dan dekompresi bedah darurat.",
+        "B": "SALAH. Pungsi lumbal di area lumbal pada kecurigaan abses epidural spinal berisiko menembus kantong pus dan menginokulasi bakteri langsung ke ruang subaraknoid hingga menyebabkan meningitis purulenta iatrogenik.",
+        "C": "SALAH. Penatalaksanaan konservatif dengan antibiotik tunggal tanpa dekompresi bedah pada pasien yang sudah mengalami paraparesis berat (kekuatan 2/5) dan disfungsi otonom sfingter hampir selalu berujung pada paralisis permanen.",
+        "D": "SALAH. Elektromiografi bukan pemeriksaan darurat untuk lesi kompresif medula spinalis akut dan tidak dapat mendeteksi abses epidural, sedangkan ampisilin tidak mencakup MRSA (Staphylococcus aureus) sebagai patogen utama.",
+        "E": "SALAH. CT-scan polos tanpa kontras memiliki sensitivitas sangat rendah untuk mengevaluasi ruang epidural dan jaringan lunak medula spinalis dibanding MRI kontras, serta berisiko menunda pembedahan melewati jendela emas pemulihan neurologis."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 49 tahun mengalami serangan vertigo berputar berdurasi 2–4 jam disertai tinitus menderu dan tuli sensorineural frekuensi rendah berfluktuasi pada telinga kanan. Pemeriksaan elektrokokleografi (ECochG) menunjukkan rasio summating potential terhadap action potential (SP/AP) sebesar 0,55 di telinga kanan (nilai normal <0,40). Pasien memiliki riwayat syok anafilaksis berat akibat kotrimoksazol serta artritis gout tofasea kronis dengan kadar asam urat serum 9,4 mg/dL. Penatalaksanaan profilaksis oral yang paling aman dan rasional untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulai terapi profilaksis dengan asetazolamid 2 x 250 mg per hari untuk menurunkan produksi endolimfe",
+        "B": "Menerapkan restriksi natrium ketat dan memberikan terapi rumatan betahistin oral tanpa diuretik golongan tiazid maupun asetazolamid",
+        "C": "Memberikan furosemid 1 x 40 mg pagi hari guna mengatasi hidrops endolimfatik secara cepat",
+        "D": "Memberikan prednison oral 40 mg/hari selama 6 bulan sebagai terapi rumatan antiinflamasi labirin",
+        "E": "Memberikan hidroklorotiazid 1 x 25 mg per hari disertai suplementasi kalium oral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Elektrokokleografi (ECochG) yang menunjukkan rasio summating potential terhadap action potential (SP/AP) di atas 0,4 mengindikasikan peningkatan tekanan hidrops endolimfatik yang mendasari penyakit Meniere. Meskipun diuretik (seperti hidroklorotiazid atau asetazolamid) sering dijadikan terapi profilaksis hidrops, golongan tiazid, diuretik loop, dan asetazolamid merupakan turunan sulfonamid serta secara farmakologis mengurangi klirens asam urat ginjal sehingga dapat memicu serangan gout akut pada pasien dengan hiperurisemia berat. Oleh karena itu, pilihan terapi rumatan oral paling aman pada pasien dengan riwayat anafilaksis sulfa berat dan gout kronis adalah pembatasan asupan natrium ketat yang dikombinasikan dengan betahistin oral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asetazolamid merupakan penghambat karbonik anhidrase golongan sulfonamid yang membawa risiko reaksi alergi pada pasien anafilaksis sulfa dan berpotensi memicu pembentukan batu urat/asidosis metabolik.",
+        "B": "BENAR. Peningkatan rasio SP/AP (>0,4) pada elektrokokleografi mendukung adanya hidrops endolimfatik (penyakit Meniere). Mengingat pasien memiliki riwayat anafilaksis terhadap sulfonamid dan artritis gout aktif dengan hiperurisemia berat, diuretik golongan tiazid, loop, dan asetazolamid sebaiknya dihindari; kombinasi restriksi natrium ketat dan betahistin merupakan terapi rumatan oral yang aman serta efektif.",
+        "C": "SALAH. Furosemid adalah loop diuretic turunan sulfonamid yang juga menghambat ekskresi asam urat di ginjal (memperberat hiperurisemia dan gout) serta memiliki risiko ototoksisitas bila digunakan agresif.",
+        "D": "SALAH. Kortikosteroid sistemik jangka panjang (6 bulan) bukan terapi rumatan lini pertama penyakit Meniere karena profil efek samping metabolik, hipertensi, dan imunosupresi yang berat; steroid umumnya hanya diberikan jangka pendek pada eksaserbasi akut atau secara intratimpanik.",
+        "E": "SALAH. Hidroklorotiazid merupakan diuretik turunan sulfonamid yang selain berisiko pada riwayat alergi sulfa berat, juga secara langsung meningkatkan reabsorpsi asam urat di tubulus proksimal sehingga memicu serangan artritis gout akut."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan, usia 21 tahun datang ke IGD RS diantar keluarganya dengan keluhan penurunan kesadaran sejak 30 menit yang lalu. Menurut ibunya pasien mengalami demam tinggi sejak 5 hari yang lalu. Sudah dibawa ke puskesmas namun keluhan tidak membaik. Keluhan juga disertai nyeri kepala, nyeri otot, 1 hari yang lalu muncul keluhan gusi berdarah (+), mimisan (+), bintik merah di badan dan BAB hitam disangkal . Pemeriksaan fisik didapatkan; Tekanan darah dan nadi tidak terukur, RR 28x/menit, Suhu: 39 C. Pemeriksaan penunjang laboratorium didapatkan Hb: 12 g/dL, HCT 45%, dan Trombosit 42.000/mm3, Foto thorax: efusi pleura minimal (+) Apakah tindakan selanjutnya yang paling tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian Paracetamol 3 x 500 – 1000 mg",
+        "B": "Pemberian cairan kristaloid 5-10 ml/Kgbb/jam dalam 1 jam",
+        "C": "Rujuk",
+        "D": "Pemberian cairan koloid 20 ml/kgBB",
+        "E": "Pemberian cairan kristaloid 20 ml/Kgbb secepatnya dalam 20-30 menit"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Pemberian cairan kristaloid 20 ml/Kgbb secepatnya dalam 20-30 menit). Ringkasan klinis: C. Pemberian cairan kristaloid 20 ml/Kgbb secepatnya dalam 20-30 menit Keyword: ;  Keluhan penurunan kesadaran sejak 30 menit yang lalu. Menurut ibunya pasien mengalami demam tinggi sejak 5 hari yang lalu. Keluhan juga disertai nyeri kepala, nyeri otot, 1 hari yang lalu muncul keluhan gusi berdarah (+), mimisan (+) ;  PF: Tekanan darah dan nadi tidak terukur, , RR 28x/menit, Suhu: 39 C. ;  Pemeriksaan penunjang laboratorium didapatkan Hb: 12 g/dL, HCT 45%, dan Trombosit 42.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian Paracetamol 3 x 500 – 1000 mg kurang tepat karena kurang tepat.",
+        "B": "SALAH. Pemberian cairan kristaloid 5-10 ml/Kgbb/jam dalam 1 jam kurang tepat karena kurang tepat.",
+        "C": "SALAH. Rujuk kurang tepat karena kurang tepat.",
+        "D": "SALAH. Pemberian cairan koloid 20 ml/kgBB kurang tepat karena kurang tepat.",
+        "E": "BENAR. Pemberian cairan kristaloid 20 ml/Kgbb secepatnya dalam 20-30 menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Bayi perempuan usia 7 bulan mengalami gerakan menekuk leher dan kedua lengan ke depan secara mendadak dalam klaster 15–20 kali berturut-turut saat baru bangun tidur sejak 3 minggu lalu, disertai hilangnya kemampuan tengkurap dan kontak mata. Pemeriksaan lampu Wood menunjukkan 5 makula hipopigmentasi berbentuk daun ash-leaf, MRI otak memperlihatkan nodul subependimal terkalsifikasi dan tuber kortikal, serta EEG menunjukkan pola kacau beramplitudo tinggi dengan paku multifokal (hipsaritmia). Terapi lini pertama paling spesifik beserta pemantauan efek samping utamanya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vigabatrin; pantau defek lapang pandang perifer konsentris ireversibel akibat toksisitas retina",
+        "B": "Fenobarbital oral jangka panjang; pantau sedasi berat dan defisiensi vitamin D",
+        "C": "Hormon adrenokortikotropik (ACTH); pantau sindrom Stevens-Johnson dan hiperamonemia",
+        "D": "Asam valproat sirup; pantau hiperamonemia berat dan defek lapang pandang sentral",
+        "E": "Levetirasetam intravena; pantau trombositopenia dan gagal ginjal akut"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Infantile Epileptic Spasms Syndrome (sindrom West) ditandai oleh trias spasme epileptik berkelompok (klaster terutama saat bangun tidur), regresi perkembangan, dan pola hipsaritmia pada EEG. Temuan makula hipopigmentasi daun ash-leaf bersama nodul subependimal dan tuber kortikal mengonfirmasi etiologi Tuberous Sclerosis Complex (TSC). Berbeda dari penyebab lain yang mengutamakan terapi hormonal (ACTH atau prednisolon dosis tinggi), vigabatrin—penghambat ireversibel enzim GABA-transaminase—merupakan pilihan lini pertama paling efektif khusus untuk spasme infantil terkait TSC, dengan syarat pemantauan oftalmologi berkala terhadap efek samping khas berupa penyempitan lapang pandang perifer ireversibel akibat retinotoksisitas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Vigabatrin adalah terapi lini pertama pilihan utama pada Infantile Epileptic Spasms Syndrome (sindrom West) akibat Tuberous Sclerosis Complex (TSC) dengan angka remisi sangat tinggi, dan memerlukan pemantauan toksisitas retina berupa penyempitan lapang pandang perifer konsentris yang ireversibel.",
+        "B": "SALAH. Fenobarbital memiliki efikasi rendah terhadap spasme infantil dan bukan terapi standar lini pertama sindrom West akibat sklerosis tuberosa.",
+        "C": "SALAH. Meski ACTH merupakan lini pertama sindrom West pada etiologi non-TSC, efek samping utamanya adalah hipertensi, imunosupresi, hipertrofi miokard, dan gangguan elektrolit, bukan sindrom Stevens-Johnson sebagai pemantauan khusus utama, serta vigabatrin lebih superior khusus pada TSC.",
+        "D": "SALAH. Asam valproat berisiko hepatotoksisitas dan hiperamonemia terutama pada bayi <2 tahun, namun tidak menjadi terapi definitif lini pertama spasme infantil TSC dan tidak menyebabkan defek lapang pandang sentral.",
+        "E": "SALAH. Levetirasetam bukan terapi lini pertama untuk menghentikan spasme infantil dan hipsaritmia pada sindrom West."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 58 tahun dengan riwayat diabetes melitus tipe 2 selama 12 tahun datang ke poliklinik karena keluhan rasa nyeri seperti terbakar, tertusuk-tusuk, dan baal pada kedua telapak kaki hingga pergelangan kaki sejak 7 bulan terakhir yang terasa makin mengganggu saat malam hari. Pasien mengonsumsi metformin teratur namun HbA1c terakhir 8,9%. Pada pemeriksaan fisik didapatkan TD 128/80 mmHg, pulsasi arteri dorsalis pedis teraba kuat simetris, sensibilitas tes monofilamen 10 g menurun pada kedua kaki dengan pola stocking, dan refleks tendon Achilles menurun bilateral. Terapi farmakologis lini pertama yang paling tepat untuk meredakan nyeri neuropatik pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pregabalin",
+        "B": "Ketorolak",
+        "C": "Tramadol saja",
+        "D": "Kolkisin",
+        "E": "Parasetamol"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Nyeri terbakar, parestesia, dan hipestesia bilateral simetris berpola stocking disertai hilangnya refleks Achilles pada penyandang diabetes melitus lama dengan kontrol glikemik buruk menunjukkan polineuropati diabetik perifer. Selain optimalisasi kendali glukosa darah untuk mencegah progresivitas kerusakan akson, pereda nyeri neuropatik lini pertama meliputi gabapentinoid (pregabalin atau gabapentin), SNRI (duloksetin), atau antidepresan trisiklik pada pasien tanpa kontraindikasi. Edukasi perawatan kaki harian juga wajib diberikan guna mencegah ulkus diabetikum akibat hilangnya sensasi protektif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pregabalin (serta gabapentin, duloksetin, atau amitriptilin) merupakan terapi farmakologis lini pertama nyeri neuropatik diabetik dengan cara berikatan pada subunit alfa-2-delta kanal kalsium presinaps untuk menurunkan pelepasan neurotransmiter nyeri.",
+        "B": "SALAH. Ketorolak adalah OAINS untuk nyeri nosiseptif akut jangka pendek yang tidak efektif pada nyeri neuropatik serta berisiko memicu nefrotoksisitas pada pasien diabetes.",
+        "C": "SALAH. Opioid lemah seperti tramadol bukan pilihan lini pertama pada neuropati diabetik karena risiko ketergantungan dan hanya dipakai sementara pada kasus refrakter.",
+        "D": "SALAH. Kolkisin merupakan obat antiinflamasi spesifik untuk serangan gout artritis akut dan tidak berperan pada nyeri neuropati perifer.",
+        "E": "SALAH. Parasetamol bekerja untuk nyeri nosiseptif ringan hingga sedang dan tidak mampu menekan sensitisasi nyeri neuropatik serabut kecil."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang pria berusia 40 tahun datang ke poliklinik jiwa diantar keluarganya karena keluhan tubuh terasa kaku dan sering mengalami tremor di tangan sejak satu minggu terakhir. Keluarga juga mengeluhkan pasien tampak kaku saat berjalan dan kesulitan menjaga keseimbangan. Diketahui pasien telah menjalani terapi rutin dengan obat antipsikotik karena mengalami halusinasi sejak beberapa bulan lalu. Apakah tatalaksana yang tepat untuk kondisi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Triheksifenidil",
+        "B": "Haloperidol",
+        "C": "Clozapine",
+        "D": "Sertraline",
+        "E": "Quetiapine"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Sindrom Ekstrapiramidal\nDefinisi Definisi\n• Gangguan motorik akibat efek\nsamping penggunaan antipsikotik\n(terutama antipsikotik tipikal).\nManifestasi Klinis\n• Distonia akut\n• Akatisia\n• Pseudoparkinsonisme\n• Diskinesia tardif\n4\n\nSindrom Ekstrapiramidal\nTatalaksana\n• Turunkan dosis atau ganti ke antipsikotik atipikal\n• Bila gagal, berikan obat tambahan berdasarkan gangguan EPSnya:\nSindrom Ekstrapiramidal Lini pertama Alternatif\nDistonia akut Benztropin 1-2 mg/hari IM atau 2-6 mg/hari PO Difenhidramin 50 mg/hari IMTriheksifenidil 1-15 mg/hari PO\nAkatisia Propranolol 30-90 mg/hari PO\nBenzodiazepin (mis. Lorazepam 1-2\nmg/hari PO)\nTriheksifenidil 1-15 mg/hari PO\nPseudoparkinsonisme Benztropin 2-6 mg/hari PO Amantadine 100-300 mg/hari POTriheksifenidil 1-15 mg/hari PO\nDiskinesia tardif Ganti antipsikotik dengan Klozapin\n4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Triheksifenidil hanya bersifat simtomatik jangka pendek untuk mengurangi kekakuan dan tremor, tanpa menggantikan antipsikotik penyebab seperti pengalihan ke quetiapine.",
+        "B": "SALAH. Haloperidol merupakan antipsikotik tipikal berpotensi tinggi yang justru menjadi penyebab tersering timbulnya sindrom ekstrapiramidal.",
+        "C": "SALAH. Clozapine bukan pilihan awal pengganti antipsikotik pada EPS karena umumnya dicadangkan untuk skizofrenia resisten terapi akibat risiko agranulositosis.",
+        "D": "SALAH. Sertraline adalah antidepresan golongan SSRI yang tidak memiliki efek antipsikotik dan tidak mengatasi gejala ekstrapiramidal.",
+        "E": "BENAR. Pada sindrom ekstrapiramidal tipe pseudoparkinsonisme akibat antipsikotik, penggantian obat ke antipsikotik atipikal berisiko efek ekstrapiramidal minimal seperti quetiapine merupakan tata laksana definitif untuk menjaga kontrol psikosis sekaligus menghilangkan efek samping motorik."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "No. 92 Nn. L, seorang remaja berusia 18 tahun, datang ke IGD rumah sakit dengan keluhan tidak bisa menggerakkan kedua kakinya sejak satu minggu yang lalu. Pasien memiliki riwayat diare tetapi tidak memeriksakan diri ke dokter. Pemeriksaan umum menunjukkan GCS 465, tekanan darah 118/75 mmHg, denyut jantung 84 bpm, laju pernapasan 18 x/menit, suhu tubuh 36,9°C, skala nyeri VAS 3-4, dan saturasi oksigen 99%. Pemeriksaan lokal pada kedua tungkai menunjukkan refleks patologis negatif, refleks fisiologis +1/0, dan kelemahan tipe flaccid. Pasien awalnya mengalami kesulitan menggerakkan pergelangan kaki, namun kemudian kedua lutut juga tidak bisa digerakkan. Nervus kranialis dalam batas normal. Usulan terapi yang paling tepat untuk kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi IV mecobalamin",
+        "B": "metilprednisolone oral dosis tinggi",
+        "C": "Plasmaferesis darah",
+        "D": "Injeksi citicoline IV",
+        "E": "IVIG 0,4 gram / KgBB / 5 hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kelemahan flaksid simetris yang menjalar secara asenden dari pergelangan kaki ke lutut, disertai hiporefleksia/arefleksia serta riwayat diare sebelumnya sangat khas untuk sindrom Guillain-Barre (GBS). Kondisi ini terjadi akibat reaksi autoimun pascainfeksi (sering dipicu Campylobacter jejuni) yang merusak selubung mielin saraf perifer melalui mekanisme mimikri molekuler. Tatalaksana definitif utamanya adalah imunoterapi dengan IVIG 0,4 g/kgBB/hari selama 5 hari disertai pemantauan ketat fungsi pernapasan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mekobalamin hanya merupakan vitamin neurotropik suportif dan tidak mengatasi proses autoimun demielinisasi akut pada sindrom Guillain-Barre.",
+        "B": "SALAH. Kortikosteroid oral maupun intravena tidak terbukti efektif pada sindrom Guillain-Barre dan bahkan dapat memperlambat pemulihan.",
+        "C": "SALAH. Meski plasmaferesis juga merupakan modalitas imunoterapi pada sindrom Guillain-Barre, prosedur ini lebih invasif dan kurang praktis dibandingkan pemberian IVIG yang menjadi pilihan standar dalam soal ini.",
+        "D": "SALAH. Sitikolin bersifat neuroprotektor dan tidak memiliki efikasi sebagai terapi definitif polineuropati demielinisasi inflamatorik akut.",
+        "E": "BENAR. Pemberian imunoglobulin intravena (IVIG) dosis 0,4 g/kgBB/hari selama 5 hari merupakan terapi imunomodulator lini pertama yang paling tepat untuk sindrom Guillain-Barre."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Nn. Amarini, usia 25 tahuun datang bersama keluarga dengan keluhan rasa nyeri di pipi kanan yang memberat sejak dua minggu terakhir. Riwayat infeksi dan trauma sebelumnya disangkal. Diketahui bahwa ibu pasien pernah mengalami hal yang sama namun sembuh dengan sendirinya. Pada pemeriksaan status generalis ditemukan GCS 4-5-6, TD 118/80 mmHg, HR 87 bpm, RR 18 x/mnt, Tax 36,70C, VAS 6-7. Pada pemeriksaan status neurologis ditemukan kekuatan motorik dan sensorik pada keempat alat gerak dalam batas normal. Pada pemeriksaan lokalis wajah ditemukan rasa nyeri saat pemeriksaan sensoris menggunakan kapas di pipi kanan. Terapi paling tepat sesuai kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suplementasi oksigen 100% 7 lpm dengan simple mask",
+        "B": "Per oral paracetamol 3 x 500 mg",
+        "C": "Per oral Sumatriptan 100 mg/hari",
+        "D": "Per oral ibuprofen 2 x 400 mg",
+        "E": "Per oral karbamazepin 400 mg/hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Per oral karbamazepin 400 mg/hari). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com SAKIT KEPALA UCIT8483 NEURALGIA TRIGEMINAL PERDOSSI. 2016. Panduan Praktik Klinis Neurologi 3A Medikamentosa → Antikonvulsan Nervus trigeminus (V) UCIT8483 PERDOSSI. 2016. Panduan Praktik Klinis Neurologi FARMAKOLOGIS ;  Karbamazepin (200 – 1200 mg/hari) → lini pertama ;  Oxcarbazepin (600 – 1800 mg/hari) ;  Baclofen ;  Lamotrigin ;  Gabapentin NON FARMAKOLOGIS ;  Outpatients Needle Procedure ;  Radiofrekuensi rhizotomy ;  Glycerol injection ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Suplementasi oksigen 100% 7 lpm dengan simple mask kurang tepat karena TIDAK TEPAT. Terapi ini lebih tepat digunakan pada nyeri kepala kluster..",
+        "B": "SALAH. Per oral paracetamol 3 x 500 mg kurang tepat karena TIDAK TEPAT. TIDAK TEPAT. Terapi ini lebih tepatdigunakan pada nyeri kepala tension. UCIT8483.",
+        "C": "SALAH. Per oral Sumatriptan 100 mg/hari kurang tepat karena TIDAK TEPAT. Terapi ini lebih tepat digunakan pada nyerikepala migrain akut..",
+        "D": "SALAH. Per oral ibuprofen 2 x 400 mg kurang tepat karena TIDAK TEPAT. TIDAK TEPAT. Terapi ini lebih tepatdigunakan pada nyeri kepala tension..",
+        "E": "BENAR. Per oral karbamazepin 400 mg/hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 45 tahun dibawa ke poliklinik dengan keluhan sulit menelan sejak 7 bulan yang lalu. Pada awalnya kesulitan menelan dirasakan hanya pada makanan padat, tetapi semakin memburuk hingga makanan cair tidak bisa masuk. Selain keluhan menelan, pasien juga mengalami kesulitan bernapas 2 bulan terakhir. Terdapat kelemahan terutama pada ekstremitas atas yang semakin berat ketika sore hari. Tidak terdapat keluhan penurunan nafsu makan, penurunan berat badan, dan batuk. Pemeriksaan tanda vital didapatkan tekanan darah 120/90 mmHg, HR 90x/menit, RR 18x/menit, dan suhu 37 C. Pada pemeriksaan foto toraks didapatkan gambaran berikut. Tata laksana yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kortikosteroid",
+        "B": "Intravenous immunoglobulin",
+        "C": "Pembedahan",
+        "D": "Citicoline",
+        "E": "Piridostigmin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Pembedahan). Ringkasan klinis: MYASTHENIA GRAVIS 3A Definisi: ;  Merupakan suatu penyakit autoimun Patofisiologi: ;  Autoantibodi yang merusak reseptor asetilkolin di neuromuscular junction ;  Sering berkaitan dengan timoma ;  Tensilon’s test (edrophonium chloride test → asetilkolinesterase inhibitor) : Jika ada perbaikan kekuatan otot menandakan myasthenia gravis, jika tidak ada perbaikan kekuatan otot menandakan Lambert Eaton syndrome (Antibodi pada sekresi asetilkolin, sehingga sekresi asetilkolin sedikit) Ginsberg, L. 2010.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Intravenous immunoglobulin kurang tepat karena Kurang tepat.",
+        "C": "BENAR. Pembedahan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Citicoline kurang tepat karena Kurang tepat.",
+        "E": "SALAH. Piridostigmin kurang tepat karena Kurang tepat."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki usia 27 tahun datang ke poliklinik dengan keluhan nyeri kepala yang dirasakan semakin memberat sejak 1 bulan terakhir. Nyeri kepala dirasakan seperti berdenyut pada sisi kiri dengan disertai mual dan muntah, paling berat ketika pasien berada di ruangan dengan cahaya terang dan berisik. Keluhan diawali dengan mata berkunang-kunang. Keluhan sudah diobati yang dibeli di apotek, namun keluhan dirasa tidak membaik. Frekuensi terjadi nyeri kepala dikatakan ± 4x dalam seminggu dan mengganggu aktivitas pasien. Pemeriksaan tanda vital TD 110/80 mmHg, HR 80x/menit, RR 20x/menit, dan Suhu 36 C. Pemeriksaan neurologis dalam batas normal. Terapi farmakologi pencegahan yang paling tepat diberikan pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ergotamin",
+        "B": "Propanolol",
+        "C": "Verapamil",
+        "D": "Sumatriptan",
+        "E": "Amitriptilin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Propanolol). Ringkasan klinis: MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A Teori vaskular ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala Teori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ergotamin kurang tepat karena Tata laksana abortif spesifik pada kasus migraine.",
+        "B": "BENAR. Propanolol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Verapamil kurang tepat karena Tata laksana profilaksis pada kasus nyeri kepalaklaster.",
+        "D": "SALAH. Sumatriptan kurang tepat karena Tata laksana abortif spesifik pada kasus migraine.",
+        "E": "SALAH. Amitriptilin kurang tepat karena Tata laksana profilaksis pada kasus TTH kronik."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun bekerja sebagai penjahit datang ke poliklinik dengan keluhan kesemutan dan nyeri pada ibu jari, jari telunjuk, dan jari tengah tangan kanan sejak 4 bulan terakhir. Keluhan sering membangunkan pasien di malam hari dan berkurang apabila tangannya dikibas-kibaskan. Pada pemeriksaan fisik, TD 120/75 mmHg, nadi 80 kali/menit, tampak sedikit pengecilan otot pada pangkal ibu jari kanan. Ketukan ringan pada sisi volar pergelangan tangan kanan menimbulkan sensasi tersetrum menjalar ke jari tengah, dan keluhan juga muncul setelah pergelangan tangan difleksikan maksimal selama 60 detik. Saraf perifer manakah yang mengalami kompresi pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nervus ulnaris",
+        "B": "Nervus radialis",
+        "C": "Nervus aksilaris",
+        "D": "Nervus muskulokutaneus",
+        "E": "Nervus medianus"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Carpal Tunnel Syndrome (CTS) adalah neuropati kompresi perifer yang paling sering terjadi akibat jepitan nervus medianus di bawah ligamentum karpal transversum pada pergelangan tangan. Pasien mengeluhkan kesemutan, kebas, atau nyeri terbakar pada distribusi sensorik nervus medianus (palmar ibu jari, telunjuk, jari tengah, dan separuh radial jari manis) yang memberat malam hari dan berkurang saat tangan dikibaskan (flick sign). Pemeriksaan provokasi khas berupa tes Tinel dan tes Phalen positif, serta dapat ditemukan atrofi otot tenar pada kasus kronik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nervus ulnaris menginervasi jari kelingking dan sisi ulnar jari manis; kompresinya di siku menimbulkan sindrom terowongan kubital, bukan gejala pada tiga jari pertama.",
+        "B": "SALAH. Nervus radialis mempersarafi sisi dorsolateral tangan dan ekstensor pergelangan tangan; lesinya menyebabkan wrist drop, bukan parestesia palmar ibu jari hingga jari tengah.",
+        "C": "SALAH. Nervus aksilaris mempersarafi otot deltoid dan sensibilitas regio bahu lateral, tidak menjangkau jari tangan.",
+        "D": "SALAH. Nervus muskulokutaneus mempersarafi otot kompartemen anterior lengan atas dan sensibilitas sisi lateral lengan bawah (nervus kutaneus antebrakii lateralis).",
+        "E": "BENAR. Nervus medianus melewati terowongan karpal bersama tendon fleksor dan mempersarafi aspek palmar ibu jari, telunjuk, jari tengah, serta separuh lateral jari manis."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 62 tahun dibawa ke IGD karena penurunan kesadaran sejak 1 jam yang lalu. Menurut keluarga pasien, pasien sempat mengeluhkan nyeri kepala hingga muntah. Pasien memiliki riwayat hipertensi sejak 10 tahun yang lalu, tetapi tidak rutin berobat. Tidak terdapat keluhan demam sebelumnya. Tidak ada riwayat trauma. Pemeriksaan tanda vital didapatkan GCS E2V2M5, tekanan darah 210/120 mmHg, HR 80x/menit, RR 21x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan kaku kuduk (-), kesan terdapat lateralisasi dextra, dan refleks babinsky (+). Apa tata laksana yang paling tepat untuk diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "r-TPA 0,6 – 0,9 mg/KgBB",
+        "B": "Nicardipine IV dengan target penurunan tekanan darah 15-20% pada satu jam pertama",
+        "C": "Elevasi kepala 300 dan mannitol 20% IV 1 g/kgBB dalam 20 menit, kemudian observasi",
+        "D": "Nicardipine IV dengan target tekanan darah sistolik 140 mmHg dalam 6 jam",
+        "E": "Aspirin 150-320 mg/hari dan clopidogrel 75 mg/hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Nicardipine IV dengan target tekanan darah sistolik 140 mmHg dalam 6 jam). Ringkasan klinis: K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  Stroke adalah defisit neurologis fokal (atau global) yang terjadi mendadak, berlangsung lebih dari 24 jam dan disebabkan oleh faktor vaskuler ;  Stroke hemoragik dapat disebabkan oleh adanya perdarahan intraserebral (ICH) atau perdarahan subaraknoid (SAH) K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. r-TPA 0,6 – 0,9 mg/KgBB kurang tepat karena Tata laksana stroke iskemik.",
+        "B": "SALAH. Nicardipine IV dengan target penurunan tekanan darah 15-20% pada satu jam pertama kurang tepat karena Target tekanan darah jika tekanan darah sistolik >220 mmHg.",
+        "C": "SALAH. Elevasi kepala 300 dan mannitol 20% IV 1 g/kgBB dalam 20 menit, kemudian observasi kurang tepat karena Perlu diberikan antihipertensi.",
+        "D": "BENAR. Nicardipine IV dengan target tekanan darah sistolik 140 mmHg dalam 6 jam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Aspirin 150-320 mg/hari dan clopidogrel 75 mg/hari kurang tepat karena Tata laksana stroke iskemik."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang ke poliklinik dengan keluhan pergelangan tangan kiri terasa lemas dan menggantung (wrist drop) sehingga tidak dapat mengekstensikan pergelangan tangan maupun jari-jari sejak bangun tidur pagi ini. Semalam pasien sangat lelah dan tertidur di kursi dengan lengan kiri menggantung menekan sandaran kursi kayu selama beberapa jam. Pada pemeriksaan neurologis didapatkan kekuatan ekstensi pergelangan tangan dan jari kiri 1/5, refleks triseps normal, serta hipestesia pada area dorsal antara pangkal ibu jari dan jari telunjuk kiri. Saraf perifer yang paling mungkin mengalami cedera kompresi pada kasus ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nervus medianus",
+        "B": "Nervus aksilaris",
+        "C": "Nervus ulnaris",
+        "D": "Nervus radialis",
+        "E": "Nervus torakalis longus"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Ketidakmampuan melakukan ekstensi pergelangan tangan dan jari-jari tangan (wrist drop) disertai hipestesia di celah dorsal ibu jari-telunjuk pascapenekanan lengan atas di sandaran kursi merupakan gambaran klasik neuropati radialis di sulkus spiralis humerus (Saturday night palsy). Refleks dan kekuatan otot triseps umumnya tetap terjaga karena cabang saraf menuju triseps telah keluar sebelum nervus radialis melingkari sulkus spiralis. Sebagian besar kasus bersifat neuropraksia akibat kompresi sementara dan pulih bertahap dengan pemasangan wrist splint serta fisioterapi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lesi nervus medianus menimbulkan kelemahan fleksi pergelangan tangan serta tiga jari radial (hand of benediction) dan gangguan sensorik sisi palmar, bukan wrist drop.",
+        "B": "SALAH. Lesi nervus aksilaris mengakibatkan kelemahan abduksi bahu oleh otot deltoid dan hipestesia area lateral bahu, tanpa memengaruhi ekstensi pergelangan tangan.",
+        "C": "SALAH. Lesi nervus ulnaris menyebabkan deformitas claw hand pada jari manis dan kelingking serta hilangnya sensasi sisi ulnar tangan.",
+        "D": "BENAR. Kompresi nervus radialis di sulkus spiralis humerus melumpuhkan otot ekstensor pergelangan tangan dan jari (wrist drop) disertai gangguan sensorik di sela dorsal jari ke-1 dan ke-2, sementara otot triseps tetap utuh karena cabang motoriknya keluar lebih proksimal.",
+        "E": "SALAH. Cedera nervus torakalis longus menyebabkan kelemahan otot seratus anterior dengan temuan klinis winged scapula."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 62 tahun datang ke IGD 11 jam setelah mengalami hemiplegia kiri dan pengabaian ruang sisi kiri mendadak (NIHSS 17). CT scan kepala non-kontras menunjukkan skor ASPECTS 8 tanpa perdarahan, sedangkan CT angiografi memperlihatkan oklusi total ujung arteri karotis interna kanan hingga segmen M1. Pemeriksaan CT perfusi menunjukkan volume ischemic core (rCBF <30%) sebesar 18 mL dan area penumbra (Tmax >6 detik) seluas 142 mL (rasio mismatch 7,9). Tidak ditemukan kontraindikasi tindakan invasif maupun koagulopati. Strategi tata laksana utama yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan trombolisis intravena alteplase tunggal tanpa tindakan endovaskular",
+        "B": "Melakukan trombektomi mekanik endovaskular (EVT) darurat segera",
+        "C": "Melakukan kraniektomi dekompresif hemisfer kanan sebagai tindakan pencegahan herniasi dini",
+        "D": "Memulai infus heparin intravena dosis penuh sambil menunggu evaluasi MRI 24 jam kemudian",
+        "E": "Memberikan terapi konservatif dengan aspirin dan statin intensitas tinggi saja"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Seleksi pasien untuk trombektomi mekanik endovaskular (EVT) pada jendela waktu diperpanjang (6–24 jam) didasarkan pada pencitraan perfusi untuk membedakan jaringan mati (ischemic core) dan jaringan yang masih dapat diselamatkan (penumbra), sebagaimana dibuktikan dalam uji klinis DAWN dan DEFUSE-3. Kriteria DEFUSE-3 untuk jendela 6–16 jam mensyaratkan oklusi ICA atau M1, volume core <70 mL, volume mismatch ≥15 mL, serta rasio mismatch ≥1,8. Pada kasus ini, core hanya 18 mL dengan penumbra 142 mL (rasio 7,9), sehingga EVT darurat merupakan terapi definitif terbaik untuk memulihkan aliran darah dan memperbaiki luaran fungsional.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada jam ke-11 pasca-awitan tanpa paradigma penumbra khusus untuk IVT dan dengan adanya oklusi karotis terminal/M1, terapi trombolisis intravena tunggal tidak lagi diindikasikan dan efektivitas rekanalisasinya sangat rendah pada beban trombus besar.",
+        "B": "BENAR. Pasien berada dalam jendela 6–24 jam dengan oklusi pembuluh besar anterior, inti infark kecil (<70 mL), serta rasio mismatch penumbra yang sangat besar (>1,8) sehingga memenuhi kriteria DEFUSE-3 dan DAWN untuk trombektomi mekanik segera.",
+        "C": "SALAH. Kraniektomi dekompresif merupakan tindakan penyelamatan nyawa jika sudah terjadi edema serebral maligna dengan ancaman herniasi, bukan prosedur reperfusi primer pada inti infark yang masih kecil (ASPECTS 8).",
+        "D": "SALAH. Penambahan antikoagulan parenteral dosis terapeutik tidak mampu melisiskan trombus oklusif arteri besar dan meningkatkan risiko perdarahan intrakranial jika kelak dilakukan intervensi.",
+        "E": "SALAH. Tata laksana konservatif dengan antiplatelet saja pada pasien berisiko tinggi dengan penumbra sangat luas (142 mL) dan core kecil (18 mL) akan mengakibatkan infark masif yang menyebabkan kecacatan berat atau kematian."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Referensi : AIPKI Batch Februari 2020 Seorang perempuan datang dengan keluhan sering menjulurkan lidahnya dan menggerakan bibirnya. Gerakan tersebut seperti tidak dapat dikontrol. Chewing motion (+). Pasien sudah rutin konsumsi obat untuk mengatasi keluhan halusinasi selama setahun ini. Tanda vital TD 110/70, HR 78, RR 20, T 36.9. Apakah obat yang paling mungkin menyebabkan keluhan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sertraline",
+        "B": "Fluoksetin",
+        "C": "Haloperidol",
+        "D": "Quetiapin",
+        "E": "Alprazolam"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Sindrom Ekstrapiramidal\nDefinisi Definisi\n• Gangguan motorik akibat efek\nsamping penggunaan antipsikotik\n(terutama antipsikotik tipikal).\nManifestasi Klinis\n• Distonia akut\n• Akatisia\n• Pseudoparkinsonisme\n• Diskinesia tardif\n4\n\nSindrom Ekstrapiramidal\nTatalaksana\n• Turunkan dosis atau ganti ke antipsikotik atipikal\n• Bila gagal, berikan obat tambahan berdasarkan gangguan EPSnya:\nSindrom Ekstrapiramidal Lini pertama Alternatif\nDistonia akut Benztropin 1-2 mg/hari IM atau 2-6 mg/hari PO Difenhidramin 50 mg/hari IMTriheksifenidil 1-15 mg/hari PO\nAkatisia Propranolol 30-90 mg/hari PO\nBenzodiazepin (mis. Lorazepam 1-2\nmg/hari PO)\nTriheksifenidil 1-15 mg/hari PO\nPseudoparkinsonisme Benztropin 2-6 mg/hari PO Amantadine 100-300 mg/hari POTriheksifenidil 1-15 mg/hari PO\nDiskinesia tardif Ganti antipsikotik dengan Klozapin\n4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. SSRI",
+        "B": "SALAH. SSRI",
+        "C": "BENAR. Haloperidol merupakan jawaban yang paling tepat.",
+        "D": "SALAH. APG-2 (atipikal). Kemampuan menyebabkan EPS +-",
+        "E": "SALAH. benzodiazepine"
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien Tn. M, usia 40 tahun datang dengan keluhan rasa nyeri kepala seperti terikat beban berat. Hal ini terjadi sejak pasien mendapat deadline tugas kantor yang terlalu cepat. Berdasarkan pemeriksaan tanda vital didapatkan TD 167/80 mmHg, HR 80 bpm, RR 18 x/mnt, Tax 36,80C. Pada pemeriksaan status lokalis ditemukan pericranial muscle spasm pada daerah leher, temporal, dan regio frontal. Menurut pengakuan pasien, rasa nyeri kepala muncul dalam 3 bulan terakhir bersifat hilang timbul dengan frekuensi 17 hari setiap bulannya. Hemiparese dan gangguan sensorik tidak ditemukan. Terapi yang tepat pada kasus tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TTH episodik frekuen",
+        "B": "TTH episodik infrekuen",
+        "C": "TTH eksaserbasi akut",
+        "D": "TTH serangan akut",
+        "E": "TTH episodik kronik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (TTH episodik kronik). Ringkasan klinis: TENSION TYPE HEADACHE Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4 PATOFISIOLOGI Kontraksi otot yang terus menerus akan menyebabkan turunnya perfusi darah dan melepaskan substansi pemicu nyeri (laktat, asam piruvat, dan sebagainya). Substansi tersebut kemudian menstimulasi saraf yang akan menghasilkan sensasi nyeri pada otot dan ligamen yang dipersarafi. Pada TTH, nyeri terjadi pada insersi otot leher posterior di area oksipital. NAFA0568 TTH EPISODIK INFREKUEN 4 A.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. TTH episodik frekuen kurang tepat karena TIDAK TEPAT, Memiliki frekuensi 1-14 hari/bulan selama >3 bulan.",
+        "B": "SALAH. TTH episodik infrekuen kurang tepat karena TIDAK TEPAT, Memiliki frekuensi <1 hari/bulan.",
+        "C": "SALAH. TTH eksaserbasi akut kurang tepat karena TIDAK TEPAT. Tidak terdapat istilah ini NAFA0568.",
+        "D": "SALAH. TTH serangan akut kurang tepat karena TIDAK TEPAT. Tidak terdapat istilah ini.",
+        "E": "BENAR. TTH episodik kronik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 50 tahun datang IGD dengan kelemahan pada tangan dan kaki kiri tiba-tiba sejak bangun tidur. Keluhan dirasakan sejak 1 jam yang lalu. Keluhan nyeri kepala dan mual muntah tidak ada. Pasien mengatakan bahwa dirinya mempunyai hipertensi dan diabetes mellitus sejak 10 tahun yang lalu, tapi tidak rutin berobat. Pada pemeriksaan fisik didapatkan kesadaran compos mentis, tekanan darah 170/90 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Pemeriksaan neurologis didapatkan hemiparesis sinistra dengan refleks babinsky (+). Dokter merencanakan untuk dilakukan pemberian trombolitik. Apa yang menjadi kontraindikasi absolut untuk tindakan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perdarahan saluran cerna dalam kurun waktu 1 bulan",
+        "B": "Riwayat transient ischemic attack dalam 6 bulan",
+        "C": "Riwayat trauma atau operasi kepala 3 bulan yang lalu",
+        "D": "Riwayat stroke iskemik tanpa melihat kurun waktu",
+        "E": "Dalam terapi antikoagulan oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Perdarahan saluran cerna dalam kurun waktu 1 bulan). Ringkasan klinis: STROKE ISKEMIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B Trombus Emboli Oklusi pembuluh darah kecil otak Terbentuknya plak yang menyumbat pembuluh darah otak. Stroke terjadi saat bangun tidur atau istirahat. Terdapat faktor risiko aterosklerosis PEMERIKSAAN PENUNJANG Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  EKG ;  CT Scan non kontras ;  MRI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Perdarahan saluran cerna dalam kurun waktu 1 bulan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Riwayat transient ischemic attack dalam 6 bulan kurang tepat karena Kontraindikasi relatif untuk terapitrombolitik.",
+        "C": "SALAH. Riwayat trauma atau operasi kepala 3 bulan yang lalu kurang tepat karena Kontraindikasi absolut untuk terapi trombolitik. Namun, seharusnya riwayat trauma atau operasi kepala dalam 3 minggu terakhir.",
+        "D": "SALAH. Riwayat stroke iskemik tanpa melihat kurun waktu kurang tepat karena Kontraindikasi absolut untuk terapitrombolitik. Namun, seharusnya riwayatstroke iskemik dalam 3-6 bulan terakhir.",
+        "E": "SALAH. Dalam terapi antikoagulan oral kurang tepat karena Kontraindikasi relatif untuk terapitrombolitik."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Nn. L, seorang remaja berusia 18 tahun, datang ke IGD rumah sakit dengan keluhan tidak bisa menggerakkan kedua kakinya sejak satu minggu yang lalu. Pasien memiliki riwayat diare tetapi tidak memeriksakan diri ke dokter. Pemeriksaan umum menunjukkan GCS 465, tekanan darah 118/75 mmHg, denyut jantung 84 bpm, laju pernapasan 18 x/menit, suhu tubuh 36,9°C, skala nyeri VAS 3-4, dan saturasi oksigen 99%. Pemeriksaan lokal pada kedua tungkai menunjukkan refleks patologis negatif, refleks fisiologis +1/0, dan kelemahan tipe flaccid. Pasien awalnya mengalami kesulitan menggerakkan pergelangan kaki, namun kemudian kedua lutut juga tidak bisa digerakkan. Nervus kranialis dalam batas normal. Usulan terapi yang paling tepat untuk kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi IV mecobalamin → tidak tepat",
+        "B": "metilprednisolone oral dosis tinggi → tidak tepat",
+        "C": "Plasmaferesis darah → tidak tepat",
+        "D": "IVIG 0,4 gram / KgBB / 5 hari",
+        "E": "Injeksi citicoline IV → tidak tepat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien menunjukkan paralisis flaksid asenden progresif dengan penurunan refleks fisiologis dan riwayat infeksi gastrointestinal sebelumnya, mengarah pada diagnosis sindrom Guillain-Barre. Kerusakan mielin atau akson saraf perifer akibat respons imun silang pascadiare menghambat konduksi impuls motorik secara cepat. Intervensi utama meliputi pemberian IVIG 0,4 g/kgBB/hari selama 5 hari untuk menekan proses imun dan mencegah progresivitas ke otot pernapasan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Injeksi mekobalamin hanyalah suplemen vitamin B12 yang tidak mampu menghentikan proses autoimun pada sindrom Guillain-Barre.",
+        "B": "SALAH. Metilprednisolon dosis tinggi tidak direkomendasikan karena tidak memberi manfaat klinis yang bermakna pada sindrom Guillain-Barre.",
+        "C": "SALAH. Plasmaferesis memerlukan akses vaskular khusus dan alat aferesis sehingga dalam skenario pilihan ini kalah unggul dibandingkan IVIG yang lebih mudah diberikan dan menjadi kunci standar.",
+        "D": "BENAR. IVIG dengan dosis 0,4 gram/kgBB/hari selama 5 hari menetralisir autoantibodi patogen dan merupakan terapi utama sindrom Guillain-Barre.",
+        "E": "SALAH. Sitikolin tidak berperan dalam menekan antibodi antineural pada poliradikuloneuropati demielinisasi akut."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun datang ke poliklinik saraf dengan keluhan kelopak mata kanan dan kiri terasa berat serta penglihatan ganda sejak 3 bulan terakhir. Keluhan terutama muncul menjelang sore hari setelah beraktivitas dan membaik setelah tidur atau beristirahat. Pada pemeriksaan fisik, TD 110/70 mmHg, nadi 78 kali/menit, frekuensi napas 18 kali/menit, suhu 36,6°C. Pemeriksaan neurologis menunjukkan ptosis bilateral saat diminta menatap ke atas selama 60 detik (tes Wartenberg positif), suara menjadi sengau setelah berbicara lama, serta perbaikan kekuatan otot kelopak mata setelah penyuntikan prostigmin. Apakah terapi simtomatik lini pertama yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pirasetam oral",
+        "B": "Piridostigmin oral",
+        "C": "Triheksifenidil oral",
+        "D": "Haloperidol oral",
+        "E": "Levodopa oral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Miastenia gravis merupakan penyakit autoimun yang menyerang reseptor asetilkolin pascasinaps pada taut neuromuskular, ditandai oleh kelemahan otot fluktuatif yang memberat saat beraktivitas atau sore hari dan membaik setelah istirahat. Temuan khas meliputi ptosis bilateral, diplopia, tes Wartenberg positif, serta perbaikan gejala dengan tes prostigmin/edrofonium. Tata laksana simtomatik lini pertama untuk meningkatkan transmisi kolinergik adalah penghambat asetilkolinesterase, yaitu piridostigmin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pirasetam merupakan agen nootropik yang tidak memiliki efek terhadap blokade reseptor asetilkolin pada taut neuromuskular.",
+        "B": "BENAR. Piridostigmin adalah penghambat asetilkolinesterase kerja sedang yang merupakan terapi simtomatik lini pertama pada miastenia gravis untuk meningkatkan ketersediaan asetilkolin di celah sinaps neuromuskular.",
+        "C": "SALAH. Triheksifenidil adalah antikolinergik yang justru memperburuk kelemahan otot pada miastenia gravis karena menurunkan aktivitas kolinergik.",
+        "D": "SALAH. Haloperidol merupakan antipsikotik antagonis dopamin yang tidak berperan dalam tata laksana kelainan taut neuromuskular.",
+        "E": "SALAH. Levodopa digunakan untuk penyakit Parkinson dan tidak memperbaiki gejala kelemahan otot fluktuatif pada miastenia gravis."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "No. 141 Seorang laki-laki usia 25 tahun datang dibawa keluarga karena mengamuk di rumah sejak ½ jam yang lalu. Pasien mengamuk ke ayahnya dan melempar piring beling karena tidak diberikan uang. Selama 1 bulan terakhir, pasien tidak keluar kamar karena merasa semua anggota keluarga jahat sama dia. Pasien juga merasa sedih terus menerus dan mendengar suara yang memerintahkannya untuk tidak keluar kamar. Sehari-hari pasien tidak bekerja karena tidak mau keluar kamar. Makan minum tidak nafsu, dan lebih banyak tidur. Status psikiatri didapat afek terbatas, mood hipotimia. Saat di IGD, pasien tidak dapat ditenangkan dan masih mengamuk. Apa tatalaksana non farmakologi yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cognitive behavioral therapy",
+        "B": "Fiksasi",
+        "C": "Homecare oleh keluarga",
+        "D": "Edukasi psikososial",
+        "E": "Exposure therapy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami episode psikotik akut (skizofrenia dengan waham kejar dan halusinasi perintah) yang bermanifestasi sebagai perilaku agresif dan gaduh gelisah di IGD. Pada fase gawat darurat psikiatri ketika pasien tidak kooperatif dan berpotensi melukai orang sekitar, keselamatan menjadi prioritas utama. Tatalaksana non-farmakologis segera adalah fiksasi fisik sementara secara manusiawi dan terpantau, yang dikombinasikan dengan pemberian antipsikotik atau benzodiazepin intramuskular untuk menenangkan pasien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cognitive behavioral therapy baru dapat dijalankan secara efektif setelah fase agitasi akut teratasi dan pasien mampu berkomunikasi kooperatif.",
+        "B": "BENAR. Fiksasi (restrain mekanik secara aman dan terpantau) merupakan tindakan non-farmakologis segera pada pasien gaduh gelisah yang tidak dapat ditenangkan agar tidak membahayakan diri sendiri maupun staf IGD.",
+        "C": "SALAH. Homecare oleh keluarga pada kondisi gaduh gelisah akut berisiko tinggi menimbulkan bahaya fisik bagi keluarga maupun pasien.",
+        "D": "SALAH. Edukasi psikososial dilakukan pada fase pemulihan ketika pasien dan keluarga sudah tenang dan siap menerima informasi pengobatan.",
+        "E": "SALAH. Exposure therapy merupakan teknik terapi perilaku khusus untuk fobia spesifik atau gangguan cemas, bukan untuk agitasi psikotik akut."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang dibawa keluarga karena mengamuk di rumah sejak ½ jam yang lalu. Pasien mengamuk ke ayahnya dan melempar piring beling karena tidak diberikan uang. Selama 1 bulan terakhir, pasien tidak keluar kamar karena merasa semua anggota keluarga jahat sama dia. Pasien juga merasa sedih terus menerus dan mendengar suara yang memerintahkannya untuk tidak keluar kamar. Sehari-hari pasien tidak bekerja karena tidak mau keluar kamar. Makan minum tidak nafsu, dan lebih banyak tidur. Status psikiatri didapat afek terbatas, mood hipotimia. Saat di IGD, pasien tidak dapat ditenangkan dan masih mengamuk. Apa tatalaksana non farmakologi yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cognitive behavioral therapy → terapi gangguan cemas dan fobia",
+        "B": "Edukasi psikososial → dilakukan setelah pasien dan keluarga bisa kooperatif",
+        "C": "Fiksasi",
+        "D": "Homecare oleh keluarga → pada kondisi akut tidak tepat dilakukan karena berbahaya bagi keluarga",
+        "E": "Exposure therapy → terapi untuk fobia spesifik SKDI 3A DIAGNOSIS: Skizofrenia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gambaran waham kejar, halusinasi auditorik, dan hendaya fungsi sosial selama 1 bulan yang disertai ledakan amarah akut menandakan kegawatdaruratan pada skizofrenia. Saat pasien masih mengamuk di IGD, fiksasi mekanik diperlukan sebagai langkah proteksi non-farmakologis sementara guna mencegah cedera sambil memfasilitasi injeksi antipsikotik (misalnya haloperidol atau olanzapin) dan pemantauan tanda vital berkala. Setelah pasien tenang, fiksasi harus segera dilepaskan dan dilanjutkan terapi rumatan serta psikoedukasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cognitive behavioral therapy membutuhkan konsentrasi dan kesadaran kooperatif pasien sehingga tidak dapat diterapkan saat pasien masih mengamuk.",
+        "B": "SALAH. Edukasi psikososial merupakan intervensi lanjutan untuk mencegah relaps setelah kondisi kegawatdaruratan akut teratasi.",
+        "C": "BENAR. Fiksasi adalah intervensi non-farmakologis darurat yang tepat untuk mengendalikan agitasi berat hingga obat penenang injeksi mulai bekerja.",
+        "D": "SALAH. Perawatan di rumah oleh keluarga tidak aman pada pasien dengan agresi aktif dan halusinasi perintah.",
+        "E": "SALAH. Exposure therapy ditujukan untuk desentisasi bertahap pada fobia spesifik dan tidak relevan pada kegawatdaruratan skizofrenia."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien laki-laki berusia 34 tahun datang ke dokter dengan keluhan nyeri kepala. Nyeri kepala sangat berat dirasakan pada pelipis kanan hingga area sekitar mata. Nyeri dirasakan sekitar 30-45 menit setiap serangan dengan frekuensi 4-5 kali per harinya. Keluhan disertai dengan mata merah, keluar air mata dan hidung tersumbat pada sisi yang nyeri. Riwayat trauma disangkal. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis tidak ditemukan hemiparesis maupun paresis nervus kranialis. Bagaimana tatalaksana abortif pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ergotamin",
+        "B": "Karbamazepin",
+        "C": "Oksigen 100% 7 liter/menit",
+        "D": "Verapamil",
+        "E": "Oksigen 100% 2 liter/menit"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Nyeri kepala unilateral sangat berat di area periorbital/temporal berdurasi 30–45 menit dengan frekuensi beberapa kali sehari disertai gejala otonom ipsilateral (injeksi konjungtiva, lakrimasi, kongesti nasal) merupakan gambaran klasik cluster headache. Patofisiologi nyeri ini melibatkan aktivasi refleks trigeminal-otonom dan hipotalamus yang menyebabkan vasodilatasi pembuluh darah serebral serta pelepasan neuropeptida inflamasi. Tatalaksana abortif lini pertama untuk menghentikan serangan akut adalah oksigen murni 100% aliran tinggi (minimal 7 liter/menit) atau triptan parenteral/intranasal, sementara verapamil digunakan sebagai profilaksis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ergotamin tidak lagi menjadi pilihan utama abortif pada nyeri kepala klaster karena efektivitasnya lebih rendah dibandingkan inhalasi oksigen aliran tinggi atau sumatriptan serta berisiko efek vasospasme.",
+        "B": "SALAH. Karbamazepin merupakan terapi lini pertama untuk neuralgia trigeminal, bukan untuk tatalaksana abortif nyeri kepala klaster.",
+        "C": "BENAR. Terapi abortif lini pertama pada serangan akut cluster headache adalah inhalasi oksigen 100% aliran tinggi (7–15 liter/menit) selama 15 menit melalui sungkup non-rebreathing.",
+        "D": "SALAH. Verapamil merupakan obat lini pertama untuk terapi profilaksis atau pencegahan serangan nyeri kepala klaster, bukan sebagai terapi abortif akut.",
+        "E": "SALAH. Pemberian oksigen 100% dengan laju 2 liter/menit tidak cukup memadai untuk menghentikan serangan akut nyeri kepala klaster."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "SKDI 3A Anak laki-laki 10 tahun dibawa ke poliklinik karena sering melamun saat di sekolah maupun di rumah. Keluhan tersebut terlihat beberapa kali dalam sehari. Ketika pasien sadar, tidak mengingat kejadian sebelumnya. Ibu pasien mengaku tidak ada masalah akademik di sekolah. Pemeriksaan tanda vital HR 90 RR 20 S 36. Pemeriksaan neurologis dalam batas normal. Tatalaksana farmakologis paling sesuai dengan kasus diatas adalah ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diazepam",
+        "B": "Fenitoin",
+        "C": "Karbamazepin",
+        "D": "Asam valproat",
+        "E": "Fenobarbital"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "SKDI 3A\n\nSKDI 3A\nAbsans Tipikal  vs non tipikal\n\nSKDI 3A\nTatalaksana\n\nSKDI 3A\nTatalaksana\nObat Indikasi Kontraindikasi Dosis Efek samping\nCarbamazepine Epilepsi fokal Mioklonik\nAbsans\n10-30 mg/kg/hari Atau 400-1600\nmg/hari\ndibagi 2-3 dosis\nAnemia aplastic,\nLeukopenia,\nAgranulositosis, SSJ\nAsam valproat Epilepsi umum\nEpilepsi fokal\nAbsans\nMioklonik\n- 15-40 mg/kg/hari Atau 500-2500\nmg/hari\ndibagi 2 dosis\nBB naik,\nhepatotoxic,\nteratogenic,\nhirsutisme,\namenore\nFenitoin Epilepsi fokal\nEpilepsi umum\nMioklonik\nAbsans\n5-7 mg/kg/hari Atau 200-400\nmg/hari\ndibagi 2 dosis\nHipertrofi gingiva,\ngg metabolisme vit\nB12\nFenobarbital Epilepsi umum\nEpilepsi fokal\nAbsans 4-6 mg/kg/hari Atau 50-200\nmg/hari\ndibagi 2 dosis\nGangguan kognitif,\nhiperaktivitas\n(anak), depresi,\nimpotensi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pilihan untuk putus kejang akut non neonatus",
+        "B": "SALAH. kontraindikasi untuk absans",
+        "C": "SALAH. epilepsi fokal",
+        "D": "BENAR. Asam valproat merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kontraindikasi untuk absans"
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 54 tahun datang ke poliklinik saraf dengan keluhan nyeri tajam seperti tersengat listrik pada pipi dan rahang kanan sejak 3 minggu terakhir. Nyeri muncul mendadak selama 15–30 detik setiap kali serangan dan berulang beberapa kali sehari, terutama tercetus saat pasien menyikat gigi, mengunyah makanan, atau wajahnya terkena embusan angin. Di luar serangan, pasien merasa bebas nyeri sepenuhnya. Pada pemeriksaan fisik, TD 120/75 mmHg, nadi 76 kali/menit, suhu 36,5°C, dan pemeriksaan saraf kranialis dalam batas normal. Apakah terapi farmakologis lini pertama yang paling tepat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ibuprofen",
+        "B": "Sumatriptan",
+        "C": "Karbamazepin",
+        "D": "Prednison",
+        "E": "Oksigen aliran tinggi 100%"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Neuralgia trigeminal ditandai oleh serangan nyeri wajah unilateral yang sangat tajam seperti tersengat listrik, berlangsung singkat beberapa detik hingga dua menit, dan berulang sepanjang distribusi cabang nervus trigeminus (terutama V2 dan V3). Nyeri umumnya tercetus oleh stimulus taktil ringan pada zona pemicu (trigger zone) seperti menyikat gigi, mengunyah, atau terkena embusan angin, dengan pemeriksaan neurologis antarserangan tetap normal. Karbamazepin (atau okskarbazepin) merupakan terapi farmakologis lini pertama yang memberikan respons klinis paling baik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ibuprofen adalah obat antiinflamasi nonsteroid yang umumnya tidak mampu meredakan nyeri neuropatik tajam paroksismal pada neuralgia trigeminal.",
+        "B": "SALAH. Sumatriptan digunakan sebagai terapi abortif migrain dan nyeri kepala klaster, namun tidak efektif untuk nyeri neuropatik paroksismal pada neuralgia trigeminal.",
+        "C": "BENAR. Karbamazepin merupakan terapi farmakologis lini pertama pada neuralgia trigeminal karena efektif menstabilkan membran neuron dan menekan letupan ektopik pada nervus trigeminus.",
+        "D": "SALAH. Prednison merupakan kortikosteroid antiinflamasi yang digunakan pada Bell's palsy atau arteritis sel raksasa, bukan lini pertama neuralgia trigeminal klasik.",
+        "E": "SALAH. Oksigen aliran tinggi 100% merupakan terapi abortif lini pertama untuk nyeri kepala klaster, bukan neuralgia trigeminal."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang Laki-laki 46 tahun dibawa ke IGD RS oleh keluarga dengan penurunan kesadaran. Pasien sebelumnya sempat mengeluhkan nyeri kepala, mual, hingga muntah. Pasien diketahui memiliki riwayat hipertensi dan diabetes melitus. Pemeriksaan tanda vital didapatkan GCS E1V1M2, tekanan darah 230/130 mmHg, HR 98x/menit, RR 24x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan parese nervus VII dextra UMN, lateralisasi dextra, refleks biceps meningkat, refleks Babinski (+), dan kaku kuduk (-). Tata laksana apa yang dapat diberikan untuk menurunkan tekanan intrakranial?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit",
+        "B": "Elevasi kaki 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit",
+        "C": "Elevasi kaki 30 derajat dan pemberian mannitol 10% 0,25 - 1 g/kgBB dalam 15 menit",
+        "D": "Elevasi kepala 45 derajat dan pemberian dexamethasone 10 mg IV dilanjutkan 4mg tiap 6 jam",
+        "E": "Elevasi kepala 30 derajat dan pemberian furosemide 20-40mg IV secara bolus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit). Ringkasan klinis: K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  Stroke adalah defisit neurologis fokal (atau global) yang terjadi mendadak, berlangsung lebih dari 24 jam dan disebabkan oleh faktor vaskuler ;  Stroke hemoragik dapat disebabkan oleh adanya perdarahan intraserebral (ICH) atau perdarahan subaraknoid (SAH) K L A S I F I K A S I STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Elevasi kaki 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit kurang tepat karena Seharusnya elevasi kepala 30 derajat.",
+        "C": "SALAH. Elevasi kaki 30 derajat dan pemberian mannitol 10% 0,25 - 1 g/kgBB dalam 15 menit kurang tepat karena Seharusnya elevasi kepala 30 derajat dan pemberian mannitol 20% dalam 30-60 menit.",
+        "D": "SALAH. Elevasi kepala 45 derajat dan pemberian dexamethasone 10 mg IV dilanjutkan 4mg tiap 6 jam kurang tepat karena Pada stroke terjadi edema sitotoksik sehingga memerlukan mannitol, sedangkan dexamethasone diberikan pada edema vasogenic (infeksi dan tumor).",
+        "E": "SALAH. Elevasi kepala 30 derajat dan pemberian furosemide 20-40mg IV secara bolus kurang tepat karena Seharusnya pemberian mannitol 20% dalam 30-60 menit."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki, 67 tahun dibawa ke IGD RS karena penurunan kesadaran sejak 1 jam yang lalu saat beraktivias. Pasien sempat mengeluhkan nyeri kepala hebat hingga muntah. Pasien memiliki riwayat hipertensi sejak 8 tahun yang lalu. Tidak terdapat keluhan demam dan riwayat trauma sebelumnya. Pada pemeriksaan didapatkan GCS E2V2M5, tekanan darah 220/120 mmHg, HR 78x/menit, RR 22x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan kaku kuduk (-), kesan terdapat lateralisasi dextra, dan refleks babinsky (+). Apa tata laksana utama yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi tissue plasminogen activator 0,9 mg/kgBB IV",
+        "B": "Posisi Trendelenburg dan manitol 10% 0,25-1 gr/kgBB IV",
+        "C": "Neuroprotektor Citicolin 2-4x250 mg/hari IV",
+        "D": "Berikan Nicardipin 2-10 mcg/kgBB/menit IV dan konsul bedah saraf CITO",
+        "E": "Dual antiplatelet aspirin dan clopidogrel oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Terapi tissue plasminogen activator 0,9 mg/kgBB IV). Ringkasan klinis: SKORING Poungvarin N, Viriyavejakul A, Komontri C. Siriraj stroke score and validation study to distinguish supratentorial intracerebral haemorrhage from infarction. BMJ. 1991; 302: 1565-7. 3B SIRIRAJ SCORE (2,5 X kesadaran) + (2 x vomitus) + (2 x nyeri kepala) + (0,1 x tekanan diastolik) – (3 x ateroma) – 12 Komponen Skor Kesadaran Kompos mentis 0 Somnolen 1 Sopor/koma 2 Vomitus Tidak da 0 Ada 1 Nyeri kepala Tidak ada 0 Ada 1 Ateroma Tidak ada 0 DM, angina, atau penyakit pembuluh darah 1 Skor Interpretasi < -1 Sto.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Terapi tissue plasminogen activator 0,9 mg/kgBB IV merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Posisi Trendelenburg dan manitol 10% 0,25-1 gr/kgBB IV kurang tepat karena Trauma hepar Kurang tepat.",
+        "C": "SALAH. Neuroprotektor Citicolin 2-4x250 mg/hari IV kurang tepat karena Flail Chest Kurang tepat.",
+        "D": "SALAH. Berikan Nicardipin 2-10 mcg/kgBB/menit IV dan konsul bedah saraf CITO kurang tepat karena Trauma ginjal kiri Kurang tepat.",
+        "E": "SALAH. Dual antiplatelet aspirin dan clopidogrel oral kurang tepat karena Trauma colon descenden Kurang tepat."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Sdr. Bim, usia 25 tahun datang dengan ke poli umum puskesmas dengan keluhan rasa nyeri pada bahu kanan yang terus memberat sejak 3 hari terakhir. Pasien mengatakan rasa nyeri terasa seperti tersetrum disertai rasa panas dan bersifat menjalar. Pada pemeriksaan tanda vital ditemukan GCS 456, TD 118/78 mmHg, HR 88 bpm, RR 20 x/mnt, Tax 36,30C, VAS 7-8. Pada pemeriksaan lokalis bahu kanan ditemukan eritema (+), nyeri tekan (+), rabaan halus memberikan rasa nyeri menjalar (+). Pasien mengatakan rasa nyeri tidak berkurang pasca mengkonsumsi kalium diklofenak Di bawah ini terapi yang tepat pada kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian gabapentin 300 mg malam hari",
+        "B": "Injeksi metamizole secara intramuskular",
+        "C": "Injeksi vitamin kompleks secara intramuskular",
+        "D": "Pemberian peroral methylprednisolone 2x4 mg",
+        "E": "Pemberian tramadol 50 mg/hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Pemberian gabapentin 300 mg malam hari). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com NYERI NYERI NEUROPATIK 3A Nyeri yang diakibatkan oleh penyakit disfungsi, kerusakan atau lesi pada sistem somatosensorik, baik pada sistem saraf perifer maupun sentral PERDOSSI., 2019. Konsensus Nasional Penatalaksanaan Nyeri. Yogyakarta: Ar-Ruzz Media ;  Mekanisme sentral → peningkatan sensitisasi ;  Mekanisme perifer → peningkatan eksitabilitas MANIFESTASI KLINIS 3A PERDOSSI., 2019. Konsensus Nasional Penatalaksanaan Nyeri.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pemberian gabapentin 300 mg malam hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Injeksi metamizole secara intramuskular kurang tepat karena TIDAK TEPAT. Alasan sama dengan di atas.",
+        "C": "SALAH. Injeksi vitamin kompleks secara intramuskular kurang tepat karena KURANG TEPAT. Vitamin diberikan sebagai terapi adjuvant (tambahan) dengan dasar bahwa vitamin merubah ambang batas nyeri.",
+        "D": "SALAH. Pemberian peroral methylprednisolone 2x4 mg kurang tepat karena TIDAK TEPAT. Steroid diberikan pada kasus nyeri nosiseptik dengan aktivasi ujung saraf nyeri..",
+        "E": "SALAH. Pemberian tramadol 50 mg/hari kurang tepat karena KURANG TEPAT. Pemberian tramadol dilakukan pasca terapi pertama tidak memberikan perbaikan."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien perempuan berusia 54 tahun dibawa ke IGD dengan keluhan penurunan kesadaran. Selain penurunan kesadaran, pasien juga mengalami sesak dan kelemahan pada anggota tubuh. Beberapa hari sebelumnya, pasien mengalami kesulitan menelan dan mengunyah sehingga beberapa kali tersedak dan kemudian pasien mulai demam dan batuk. Pasien diketahui menderita Myasthenia Gravis sejak 5 tahun yang lalu dan rutin meminum obat pyridostigmine. Kondisi umum tampak sakit berat, GCS E2V2M4, tekanan darah 150/90 mmHg, HR 113x/menit, RR 44x/menit nafas dangkal dan pendek, dan suhu 38,5 C. Apa tata laksana awal yang tepat dilakukan oleh dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kortikosteroid injeksi",
+        "B": "Antikolinesterase",
+        "C": "Intubasi",
+        "D": "Plasmafaresis",
+        "E": "Timektomi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Intubasi). Ringkasan klinis: MYASTHENIA GRAVIS 3A Definisi: ;  Merupakan suatu penyakit autoimun Patofisiologi: ;  Autoantibodi yang merusak reseptor asetilkolin di neuromuscular junction ;  Sering berkaitan dengan timoma ;  Tensilon’s test (edrophonium chloride test → asetilkolinesterase inhibitor) : Jika ada perbaikan kekuatan otot menandakan myasthenia gravis, jika tidak ada perbaikan kekuatan otot menandakan Lambert Eaton syndrome (Antibodi pada sekresi asetilkolin, sehingga sekresi asetilkolin sedikit) Ginsberg, L. 2010.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid injeksi kurang tepat karena Kortikosteroid diberikan pada kasus myasthenia gravis stabil yang tidak merespon pengobatan dengan antikolinesterase dan sebelum timektomi.",
+        "B": "SALAH. Antikolinesterase kurang tepat karena Diberikan pada awal pengobatan myasthenia gravis.",
+        "C": "BENAR. Intubasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Plasmafaresis kurang tepat karena Plasmaferesis atau IVIG diberikan pada kasus myasthenia gravis stabil yang tidak merespon pengobatan dengan kortikosteroid.",
+        "E": "SALAH. Timektomi kurang tepat karena Dipertimbangkan pada kasus myasthenia gravis stabilyang tidak merespon pengobatan dengan kortikosteroid."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 45 tahun datang ke poliklinik dengan keluhan pusing berputar mendadak sejak 2 hari terakhir. Keluhan berlangsung sekitar 20–30 detik setiap kali muncul, terutama saat pasien menoleh ke kanan atau berguling ke sisi kanan di tempat tidur, disertai rasa mual. Pasien menyangkal adanya telinga berdenging maupun penurunan pendengaran. Pada pemeriksaan fisik, TD 120/80 mmHg, nadi 82 kali/menit, suhu 36,5°C. Saat dilakukan uji provokasi posisi kepala ke kanan dari posisi duduk ke berbaring dengan kepala menggantung 30 derajat, muncul nistagmus torsional ke atas setelah jeda 4 detik yang mereda saat diulang. Apakah tata laksana nonfarmakologis definitif yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manuver Epley",
+        "B": "Manuver Dix-Hallpike",
+        "C": "Kompresi tragus berkala",
+        "D": "Manuver Valsalva",
+        "E": "Irigasi telinga dengan air hangat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Benign Paroxysmal Positional Vertigo (BPPV) disebabkan oleh terlepasnya otokonia ke dalam kanalis semisirkularis, paling sering kanalis posterior. Gejala klinisnya berupa vertigo berputar singkat (<1 menit) yang dipicu perubahan posisi kepala tanpa gangguan pendengaran maupun tinitus, dengan tes Dix-Hallpike menunjukkan nistagmus torsional berlatensi dan mengalami fatigabilitas. Tata laksana definitif lini pertama adalah manuver reposisi kanalit menggunakan manuver Epley.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Manuver Epley merupakan prosedur reposisi kanalit yang paling efektif sebagai tata laksana definitif BPPV kanalis semisirkularis posterior untuk mengembalikan otokonia ke utrikulus.",
+        "B": "SALAH. Manuver Dix-Hallpike adalah uji provokasi diagnostik untuk BPPV kanalis semisirkularis posterior, bukan tindakan reposisi definitif.",
+        "C": "SALAH. Kompresi tragus dilakukan untuk menilai fistula perilimfe (tanda Hennebert), bukan terapi vertigo posisional.",
+        "D": "SALAH. Manuver Valsalva digunakan untuk menilai gangguan telinga tengah atau respons otonom, bukan untuk mereposisi otokonia pada BPPV.",
+        "E": "SALAH. Irigasi air hangat digunakan dalam tes kalori untuk menilai fungsi vestibular pada pasien koma atau kecurigaan lesi vestibulokoklear, bukan terapi BPPV."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Wanita berusia 25 tahun datang ke poliklinik dengan keluhan nyeri kepala sebelah sejak 10 hari terakhir. Nyeri kepala dirasakan hilang timbul dan berdenyut pada sisi sebelah kiri disertai dengan mual, muntah. Nyeri kepala dirasakan selama ±4 jam, memberat jika pasien berada di ruangan dengan cahaya terang atau ruangan berisik. Pasien sudah minum obat anti nyeri dari apotek, tapi keluhan tidak membaik. Pemeriksaan tanda vital didapatkan tekanan darah 110/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Pemeriksaan neurologis dalam batas normal. Terapi farmakologi di bawah ini yang paling tepat diberikan pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propranolol 1x80 mg PO",
+        "B": "Amitriptilin 10mg PO",
+        "C": "Paracetamol 3x1000mg",
+        "D": "Sumatriptan 30 mg SC",
+        "E": "Asam Valproat 400mg PO"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Sumatriptan 30 mg SC). Ringkasan klinis: K L A S I F I K A S I MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A Teori vaskular ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala Teori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Propranolol 1x80 mg PO kurang tepat karena Propanolol 1x80 mg PO Tata laksana profilaksis pada kasus migraine.",
+        "B": "SALAH. Amitriptilin 10mg PO kurang tepat karena Tata laksana profilaksis pada kasus migraine.",
+        "C": "SALAH. Paracetamol 3x1000mg kurang tepat karena Parasetamol 3x1000 mg Tata laksana abortif non-spesifik pada kasus migraine. Pada kasus ini, pasien sudah membutuhkan tata laksana abortif spesifik.",
+        "D": "BENAR. Sumatriptan 30 mg SC merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Asam Valproat 400mg PO kurang tepat karena Tata laksana profilaksis pada kasus migraine."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn. Supardi, 66 tahun, datang dibawa oleh keluarga dengan keluhan badan sisi kiri tiba-tiba lemas sejak 1 jam yang lalu. Pasien awalnya sedang duduk-duduk santai di teras dan tiba-tiba merasa lemas. Tangan dan kaki kiri tidak dapat diangkat, pasien bicaranya seperti cadel , dan mulutnya mencong ke kanan. Pasien baru saja tiba dari ibadah haji. Pemeriksaan fisik didapatkan GCS E4M6V5, TD 150/110, N 110, RR 18, S 36.8. Kekuatan motorik ekstremitas atas 5/3, ekstremitas bawah 5/3, sudut nasolabial kiri (-), kerutan dahi kiri (-). Tungkai kanan pasien tampak merah mengkilap, pitting edem (+). Apa tatalaksana awal yang tepat dilakukan oleh dokter IGD?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium, CT scan kepala dengan kontras -> kurang tepat, ct scan kepala non kontras",
+        "B": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium -> kurang tepat, perlu Ct scan non kontras",
+        "C": "Stabilisasi ABC, elevasi kepala 30 derajat, cek laboratorium, CT scan kepala non kontras",
+        "D": "Cek laboratorium dan CT scan kepala non kontras -> kurang tepat, perlu stabilisasi ABCDE",
+        "E": "Cek CT scan kepala non kontras -> kurang tepat, penanganan kurang lengkap SKDI 4A DIAGNOSIS: Stroke iskemik ec emboli pada pasien DVT"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Defisit neurologis fokal mendadak berupa kelemahan sisi tubuh kiri dan kelumpuhan saraf kranialis sentral pasca perjalanan ibadah haji disertai tanda DVT pada tungkai kanan sangat mencurigai stroke iskemik embolik. Prinsip penanganan emergensi stroke akut meliputi stabilisasi jalan napas dan sirkulasi, elevasi kepala 30 derajat, pemeriksaan laboratorium segera, dan pencitraan otak. CT scan kepala non-kontras merupakan modalitas wajib tahap awal untuk membedakan stroke iskemik dan perdarahan sebelum keputusan terapi reperfusi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan CT scan kepala pada fase hiperakut stroke tidak menggunakan kontras karena tujuan utamanya adalah menyingkirkan perdarahan serebral secara cepat.",
+        "B": "SALAH. Pencitraan otak berupa CT scan kepala non-kontras wajib masuk dalam langkah awal IGD agar jenis stroke iskemik maupun hemoragik dapat segera dipastikan.",
+        "C": "BENAR. Stabilisasi ABC, elevasi kepala 30 derajat, pemeriksaan laboratorium penunjang, dan CT scan kepala non-kontras merupakan rangkaian tata laksana awal standar di IGD untuk pasien kecurigaan stroke akut.",
+        "D": "SALAH. Mengabaikan stabilisasi ABC dan posisi elevasi kepala berisiko memperburuk hipoksia serebral atau peningkatan tekanan intrakranial selama proses diagnostik.",
+        "E": "SALAH. Melakukan pencitraan semata tanpa stabilisasi hemodinamik, oksigenasi, dan pemeriksaan laboratorium tidak memenuhi standar kegawatdaruratan stroke."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 69 tahun datang ke poliklinik diantar anaknya karena tangan kanan gemetar saat diletakkan di pangkuan sejak 10 bulan terakhir, disertai gerak tubuh yang melambat dan langkah kaki menjadi pendek-pendek saat berjalan. Pada pemeriksaan fisik didapatkan TD 130/82 mmHg, N 74x/menit; tampak ekspresi wajah kurang (hipomimia), pill-rolling tremor pada tangan kanan saat istirahat yang berkurang ketika meraih benda, rigiditas cogwheel pada ekstremitas atas, dan uji pull test positif. Terapi farmakologis yang paling efektif untuk memperbaiki keluhan motorik pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Risperidon",
+        "B": "Haloperidol",
+        "C": "Propranolol",
+        "D": "Donepezil",
+        "E": "Levodopa-karbidopa"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kombinasi tremor istirahat (pill-rolling), bradikinesia, rigiditas roda gigi (cogwheel), dan instabilitas postural pada pasien lanjut usia merupakan manifestasi kardinal penyakit Parkinson idiopatik akibat degenerasi neuron dopaminergik di substansia nigra pars kompakta. Levodopa yang dikombinasikan dengan karbidopa tetap menjadi terapi farmakologis paling poten untuk memperbaiki disabilitas motorik pasien. Penambahan karbidopa mencegah konversi levodopa menjadi dopamin di jaringan perifer sehingga efek samping mual berkurang dan ketersediaan obat di otak meningkat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Risperidon adalah antipsikotik atipikal yang tetap memiliki efek blokade dopamin sehingga dapat memperberat gejala motorik Parkinson.",
+        "B": "SALAH. Haloperidol adalah antagonis reseptor dopamin D2 yang justru memicu atau memperburuk gejala parkinsonisme secara berat.",
+        "C": "SALAH. Propranolol digunakan untuk tremor esensial yang muncul saat aktivitas atau postur, bukan tremor istirahat pada penyakit Parkinson.",
+        "D": "SALAH. Donepezil adalah penghambat asetilkolinesterase untuk memperbaiki gejala kognitif demensia dan tidak mengatasi bradikinesia maupun rigiditas Parkinson.",
+        "E": "BENAR. Levodopa merupakan prekursor dopamin yang menembus sawar darah-otak dan dikombinasikan dengan karbidopa (penghambat dekarboksilase perifer) untuk menggantikan defisiensi dopamin di jalur nigrostriatal secara paling efektif."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun dibawa keluarganya ke IGD karena berperilaku sangat aktif sejak 1 minggu ini. Pasien tidak tidur selama beberapa hari, berbicara sangat cepat, sulit disela, dan merasa dirinya sangat hebat serta mampu menjadi orang sukses dalam waktu singkat. Pasien juga sering marah-marah dan menghamburkan uang untuk hal yang tidak perlu. Dari riwayat, pasien pernah mengalami episode serupa sekitar 1 tahun yang lalu. Saat ini pasien tampak gelisah, bicara meloncat-loncat, dan menunjukkan ide grandiositas. Pemeriksaan fisik dalam batas normal. Apa tatalaksana farmakologis yang paling tepat untuk kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sertraline",
+        "B": "Fluoksetin",
+        "C": "Lithium",
+        "D": "Amitriptilin",
+        "E": "Diazepam"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Lithium). Ringkasan klinis: Pedoman DiagnosisPedoman Diagnosis ;  Ditandai setidaknya 2 episode yang menunjukkan pada 1 waktu tertentu terjadi peninggian mood dan energi (mania/hipomania), dan pada 1 waktu lain berupa penurunan mood dan energi (depresi). ;  Ada periode penyembuhan sempurna antar episode. ;  Manik terjadi tiba-tiba, lamanya antara 2 minggu- 5 bulan. ;  Depresi biasanya terjadi selama 6 bulan-1 tahun Gangguan Afektif Bipolar Gangguan Afektif Bipolar Bipolar I DisorderBipolar I Disorder ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sertraline kurang tepat pada kasus ini (Antidepresan dapat memperburuk mania.).",
+        "B": "SALAH. Fluoksetin kurang tepat pada kasus ini (Antidepresan dapat memperburuk mania).",
+        "C": "BENAR. Lithium merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Amitriptilin kurang tepat pada kasus ini (Antidepresan TCA, tidak digunakan pada fase manik).",
+        "E": "SALAH. Diazepam kurang tepat pada kasus ini (Benzodiazepin hanya membantu sedasi jangka pendek)."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 68 tahun dirawat di ruang perawatan intensif setelah mengalami stroke berat yang menyebabkan penurunan kesadaran dan kelumpuhan pada sebagian besar tubuhnya. Selama beberapa minggu perawatan, kondisi pasien tidak menunjukkan perbaikan berarti dan pasien tetap tidak sadar sehingga tidak dapat menyampaikan keinginannya sendiri. Keluarga pasien kemudian meminta dokter untuk memberikan tindakan berupa suntikan obat yang dapat mempercepat kematian pasien agar penderitaannya segera berakhir. Tindakan yang diminta keluarga pasien tergolong ke dalam…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Euthanasia pasif volunteer",
+        "B": "Euthanasia pasif involunteer",
+        "C": "Euthanasia pasif non-volunteer",
+        "D": "Euthanasia aktif non-volunteer",
+        "E": "Euthanasia aktif involunteer"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Euthanasia aktif non-volunteer). Ringkasan klinis: → DEFINISI Suatu tindakan mengakhiri dengan sengaja kehidupan mahluk (orang ataupun hewan) yang sakit berat atau luka parah dengan kematian yang tenang dan mudah atas dasar perikemanusiaan EUTHANASIA Euthanasia Atas dasar permintaan Volunteer (dari pasien) Involunteer (dari orang lain) Nonvolunteer (dari orang lain) Atas dasar pelaksanaan Aktif Pasif VOLUNTEER : atas permintaan, persetujuan pasien INVOLUNTEER : atas permintaan/perset ujuan keluarga/orang lain, dan bertentangan permintaan pasien NONVOLUNTEER : atas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Euthanasia pasif volunteer kurang tepat karena Bukan euthanasia pasif.",
+        "B": "SALAH. Euthanasia pasif involunteer kurang tepat karena Bukan euthanasia pasif.",
+        "C": "SALAH. Euthanasia pasif non-volunteer kurang tepat karena Euthanasia pasif nonvolunteer Bukan euthanasia pasif.",
+        "D": "BENAR. Euthanasia aktif non-volunteer merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Euthanasia aktif involunteer kurang tepat karena Seharusnya non volunteer karena merupakan permintaan keluarga pasien karena pasien tidak kompeten memberi consent."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 32 tahun datang ke poliklinik dengan keluhan sering merasa takut keluar rumah sejak 3 bulan terakhir. Pasien mengaku setiap kali hendak keluar rumah, tiba-tiba muncul rasa tercekik, jantung berdebar hebat, berkeringat dingin, pusing, serta perasaan seperti akan mati. Keluhan berlangsung 10–20 menit dan membaik sendiri. Pasien kini menghindari keluar rumah sendirian karena takut serangan berulang. Pemeriksaan fisik dijumpai dalam batas normal. Tidak ditemukan kelainan organic pada pasien. Apakah terapi farmakologis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sertraline 1×50 mg + Alprazolam 2×0,5 mg",
+        "B": "Fluoxetine 1×20 mg + Diazepam 2×5 mg",
+        "C": "Amitriptyline 1×25 mg + Alprazolam 2×0,5 mg",
+        "D": "Haloperidol 2×1 mg + Trihexyphenidyl 2×2 mg",
+        "E": "Propranolol 2×10 mg + Alprazolam 2×0,5 mg"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Sertraline 1×50 mg + Alprazolam 2×0,5 mg). Ringkasan klinis: Gangguan Panik ;  Gangguan panik: Kondisi dimana seseorang mengalami serangan panik berulang dan tidak dapat diprediksi kapan akan terjadi. ;  Serangan panik: Perasaan sangat ketakutan, muncul tiba-tiba, bertahan beberapa menit, disertai rasa akan terjadi malapetaka. ;  Serangan panik tidak hanya terjadi pada gangguan panik → dapat menyertai gangguan psikiatri lain. Gangguan Panik Manifestasi Klinis dan Kriteria Diagnosis ;  Secara singkat, gejala serangan panik dapat dibagi menjadi 3, yaitu: ;  Kecemasan (mis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sertraline 1×50 mg + Alprazolam 2×0,5 mg merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "B": "SALAH. Fluoxetine 1×20 mg + Diazepam 2×5 mg kurang tepat pada kasus ini (diazepam bukan pilihan optimal untuk panic disorder).",
+        "C": "SALAH. Amitriptyline 1×25 mg + Alprazolam 2×0,5 mg kurang tepat pada kasus ini (TCA bukan lini pertama).",
+        "D": "SALAH. Haloperidol 2×1 mg + Trihexyphenidyl 2×2 mg kurang tepat pada kasus ini (Terapi untuk psikosis).",
+        "E": "SALAH. Propranolol 2×10 mg + Alprazolam 2×0,5 mg kurang tepat pada kasus ini (Propranolol hanya mengurangi gejala otonom)."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 20 tahun mahasiswa yang tinggal di asrama dibawa ke IGD karena demam tinggi, nyeri kepala hebat, muntah, dan tampak mengantuk sejak 12 jam terakhir. Pada pemeriksaan fisik didapatkan GCS E3V4M5, TD 110/70 mmHg, N 112x/menit, suhu 39,4°C, kaku kuduk positif, dan tanda Brudzinski I positif. Analisis cairan serebrospinal menunjukkan cairan keruh, leukosit 2.400 sel/µL dengan dominasi polimorfonuklear 90%, kadar glukosa LCS 22 mg/dL (glukosa darah sewaktu 115 mg/dL), dan protein 240 mg/dL. Terapi kausatif empiris intravena yang paling tepat segera diberikan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asiklovir intravena",
+        "B": "Amfoterisin B intravena",
+        "C": "Obat antituberkulosis kategori 1",
+        "D": "Seftriakson intravena",
+        "E": "Pirimetamin dan sulfadiazin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Trias klinis demam tinggi, nyeri kepala hebat, dan perubahan status mental disertai tanda rangsang meningeal pada dewasa muda penghuni asrama sangat mencurigai meningitis bakterialis akut. Analisis cairan serebrospinal yang keruh dengan pleiositosis dominan PMN, hipoglikorakia berat (<40% glukosa darah), dan peningkatan protein tinggi memastikan etiologi bakterial. Terapi antibiotik empiris intravena spektrum luas yang menembus sawar darah-otak seperti seftriakson (sering didahului atau disertai deksametason) harus segera dimulai tanpa penundaan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asiklovir intravena diberikan untuk kecurigaan ensefalitis atau meningitis virus herpes, yang ditandai dominasi limfosit dan kadar glukosa LCS normal.",
+        "B": "SALAH. Amfoterisin B intravena adalah terapi antijamur untuk meningitis kriptokokus pada pasien imunokompromais, bukan meningitis bakterialis purulenta.",
+        "C": "SALAH. OAT kategori 1 ditujukan untuk meningitis tuberkulosis yang umumnya bersifat subakut dengan dominasi limfosit dan cairan serebrospinal jernih atau xantokrom.",
+        "D": "BENAR. Seftriakson intravena merupakan sefalosporin generasi ketiga yang menembus sawar darah-otak dengan baik dan menjadi tulang punggung terapi empiris meningitis bakterialis akut dewasa untuk mengeradikasi Streptococcus pneumoniae maupun Neisseria meningitidis.",
+        "E": "SALAH. Pirimetamin dan sulfadiazin merupakan kombinasi terapi untuk toksoplasmosis serebral, bukan infeksi bakteri meningeal akut."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 31 tahun dibawa ke IGD RS karena nyeri kepala yang tidak tertahankan. Nyeri kepala sudah dirasakan sejak 7 hari yang lalu, semakin memberat hingga pasien berteriak. Selain nyeri kepala, pasien juga mengeluhkan demam yang tidak kunjung sembuh. Pasien diketahui memiliki riwayat keluarnya cairan dari telinga sejak 6 bulan terakhir, tetapi tidak berobat. Pemeriksaan tanda vital didapatkan kesadaran somnolen, TD 120/80 mmHg, Nadi 120 x/menit, RR 23 x/menit, dan suhu 39,8oC. Pemeriksaan kaku kuduk (+). Analisis cairan didapatkan warna keruh, dominan PMN, dan kadar glukosa 1,5. Apakah tatalaksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cotrimoxazole 10 mg/kgBB/hari",
+        "B": "Ceftriaxone 2x2 gr IV",
+        "C": "OAT",
+        "D": "Penicillin G 2,4 IU IV",
+        "E": "Mannitol 20% WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Nyeri kepala hebat, demam tinggi, penurunan kesadaran, kaku kuduk positif, dan riwayat otore kronis disertai cairan serebrospinal keruh dominan PMN serta glukosa sangat rendah menegakkan diagnosis meningitis bakterialis akut. Infeksi diduga menyebar secara perkontinuitatum dari fokus otitis media kronis ke ruang subaraknoid. Tatalaksana utamanya adalah pemberian antibiotik empiris spektrum luas yang menembus sawar darah otak seperti ceftriaxone 2x2 gram intravena (serta deksametason dan evaluasi sumber infeksi THT).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kotrimoksazol bukan merupakan antibiotik empiris lini pertama untuk meningitis bakterialis akut karena penetrasi dan cakupan spektrumnya terhadap patogen utama meningitis kurang memadai dibandingkan sefalosporin generasi ketiga.",
+        "B": "BENAR. Demam tinggi, kaku kuduk, kesadaran somnolen, cairan serebrospinal keruh dengan dominasi PMN dan hipoglikorhakia berat menunjukkan meningitis bakterialis akut (kemungkinan perluasan infeksi telinga kronis) yang diterapi empiris dengan Ceftriaxone 2x2 g IV.",
+        "C": "SALAH. Obat antituberkulosis (OAT) diindikasikan pada meningitis tuberkulosa yang secara khas menunjukkan dominasi sel limfosit/mononuklear pada analisis cairan serebrospinal, bukan dominan PMN.",
+        "D": "SALAH. Penicillin G dosis tunggal 2,4 juta IU IM merupakan terapi sifilis, bukan regimen meningitis bakterialis (pada meningitis memerlukan dosis jauh lebih tinggi terbagi dan bukan pilihan empiris utama tanpa sefalosporin generasi ketiga).",
+        "E": "SALAH. Mannitol 20% merupakan terapi tambahan untuk menurunkan tekanan intrakranial bila terdapat tanda herniasi atau edema serebri berat, bukan terapi etiologi utama meningitis bakterialis."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang wanita usia 24 tahun datang ke poliklinik dengan keluhan cemas berlebihan setiap melihat orang membawa koper hitam. Keluhan ini dialami sejak 6 bulan terakhir. Keluhan disertai jantung berdebar, berkeringat, dan keinginan untuk segera menghindar dari situasi tersebut. Pasien mengaku memiliki pengalaman buruk di masa lalu terkait kejadian kriminal yang melibatkan seseorang dengan koper hitam. Sejak saat itu, pasien menjadi sangat sensitif terhadap stimulus tersebut. Pemeriksaan fisik didapatkan dalam batas normal Apakah tatalaksana non-farmakologis yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Konseling interpersonal",
+        "B": "Exposure Therapy",
+        "C": "Terapi psikodinamik",
+        "D": "Terapi suportif",
+        "E": "Terapi Kontrol Stimulus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Exposure Therapy). Ringkasan klinis: Gangguan Anxietas Fobik Definisi Etiologi ;  Dicetuskan oleh adanya situasi atau objek yang jelas (dari luar individu itu sendiri), yang sebenarnya pada saat kejadian tidak membahayakan. ;  Sebagai akibatnya objek atau situasi tersebut dihindari atau dihadapi dengan rasa terancam AGORAFOBIA ;  Kecemasan timbul ketika berada di tempat atau situasi dimana sulit menyelamatkan diri pada saat terjadi serangan panik. ;  Situasi tersebut mencakup berada di luar rumah, di keramaian, atau berpergian. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Konseling interpersonal kurang tepat pada kasus ini (Terapi tentang hubungan sosial, biasanya pada depresi berat).",
+        "B": "BENAR. Exposure Therapy merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "C": "SALAH. Terapi psikodinamik kurang tepat pada kasus ini (Eksplorasi pikiran bawah sadar, biasanya untuk depresi atau trauma masa kecil).",
+        "D": "SALAH. Terapi suportif kurang tepat pada kasus ini (Tidak tepat).",
+        "E": "SALAH. Terapi Kontrol Stimulus kurang tepat pada kasus ini (Bagoam terapi CBT untuk insomnia)."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 27 tahun datang ke poliklinik dengan keluhan nyeri kepala sejak 10 hari terakhir. Nyeri kepala dirasakan berdenyut pada sisi kepala kiri dengan disertai mual dan muntah. Nyeri kepala dirasakan memberat jika pasien berada di ruangan dengan cahaya terang atau ruangan berisik. Pasien sudah minum obat anti nyeri dari apotek, tapi keluhan tidak membaik. Pemeriksaan tanda vital didapatkan tekanan darah 110/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Pemeriksaan neurologis dalam batas normal. T erapifarmakologi di bawah ini yang paling tepat diberikan pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Propanolol 1x80 mg PO",
+        "B": "Sumatriptan 30 mg SC",
+        "C": "Ergotamin 12 mg PO",
+        "D": "Parasetamol 3x1000 mg PO",
+        "E": "Sumatriptan 12 mg SC"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Parasetamol 3x1000 mg PO). Ringkasan klinis: K L A S I F I K A S I MIGRAIN Aninditha, T. & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 4A T eori vaskular ;  Vasokontriksi pembuluh darah intrakranial menginduksi iskemia jaringan. Kemudian terjadi rebound vasodilatasi yang mengaktifkan saraf nosiseptif perivaskular yang menyebabkan nyeri kepala T eori neurovaskular ;  Proses neurogenik dimana terjadi perubahan perfusi serebral (neuro ke vaskular) Cortical Spreading Depression (Migrain dengan aura) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Propanolol 1x80 mg PO kurang tepat karena USG Kurang tepat. Bukan golds standard.",
+        "B": "SALAH. Sumatriptan 30 mg SC kurang tepat karena Pemeriksaan tumor marker CEA Kurang tepat. Dapat dilakukan pada kasus kecurigaan Ca colorectal.",
+        "C": "SALAH. Ergotamin 12 mg PO kurang tepat karena Pemeriksaan tumor marker CA 19-9 Kurang tepat. Dapati dilakukan pada kasus kecurigaan Ca pancreas, namun bukan gold standard.",
+        "D": "BENAR. Parasetamol 3x1000 mg PO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Sumatriptan 12 mg SC kurang tepat karena Kolangiografi Kurang tepat. Bukan golds standard."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 48 tahun dibawa ke IGD oleh keluarga karena mengeluh adanya kelemahan pada anggota gerak sejak 1 jam yang lalu. Kelemahan terjadi pada ekstremitas atas dan bawah sisi kanan. Kelemahan dirasakan saat pasien bangun tidur. Keluhan mual muntah dan nyeri kepala disangkal. Kesadaran pasien compos mentis. Dari pemeriksaan fisik diketahui tekanan darah 140/90 mmHg, HR 90x/menit irregular, dan RR 20x/menit. Pasien memiliki riwayat diabetes melitus. Terapi utama apakah yang tepat diberikan oleh dokter kepada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "r-TPA 0,6-0,9 mg/kgBB",
+        "B": "Mannitol 0,25-1 g/kgBB",
+        "C": "Antihipertensi intravena",
+        "D": "Antiplatelet aspirin 320 mg/hari dan clopidogrel 75 mg/hari",
+        "E": "Antikoagulan heparin ketika rawat inap dan warfarin ketika rawat jalan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Antikoagulan heparin ketika rawat inap dan warfarin ketika rawat jalan). Ringkasan klinis: STROKE ISKEMIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B Trombus Emboli Oklusi pembuluh darah kecil otak Salah satu penyebab stroke iskemik tipe emboli paling banyak adalah atrial fibrillasi yang ditandai dengan irama jantung yang irreguler PEMERIKSAAN PENUNJANG Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  EKG ;  CT Scan non kontras ;  MRI ;  Doppler karotis dan vertebralis ;  Doppler transkranial ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. r-TPA 0,6-0,9 mg/kgBB kurang tepat karena Tata laksana stroke iskemik tipe thrombus.",
+        "B": "SALAH. Mannitol 0,25-1 g/kgBB kurang tepat karena Tata laksana untuk menurunkan tekananintrakranial.",
+        "C": "SALAH. Antihipertensi intravena kurang tepat karena Tata laksana stroke hemoragik.",
+        "D": "SALAH. Antiplatelet aspirin 320 mg/hari dan clopidogrel 75 mg/hari kurang tepat karena Tata laksana stroke iskemik tipe thrombus.",
+        "E": "BENAR. Antikoagulan heparin ketika rawat inap dan warfarin ketika rawat jalan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 47 tahun datang ke klinik dengan keluhan pusing berputar hebat yang muncul mendadak selama 20–30 detik setiap kali menoleh ke kanan atau bangun dari posisi tidur sejak 3 hari lalu. Keluhan disertai mual, namun tidak ada telinga berdenging maupun penurunan pendengaran. Pada pemeriksaan tanda vital dalam batas normal; uji Dix-Hallpike ke sisi kanan memicu vertigo disertai nistagmus torsi ke atas yang muncul setelah masa laten singkat dan mereda dalam 30 detik. Tatalaksana definitif nonfarmakologis yang paling tepat dilakukan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manuver Romberg",
+        "B": "Manuver Valsava",
+        "C": "Manuver Brudzinski",
+        "D": "Manuver Lasegue",
+        "E": "Manuver Epley"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Vertigo posisional singkat (<1 menit) yang dipicu perubahan posisi kepala tanpa gejala koklear (tinitus atau tuli) dan diikuti nistagmus torsi-upbeat berlatensi pada tes Dix-Hallpike adalah ciri khas benign paroxysmal positional vertigo (BPPV) kanalis semisirkularis posterior. Kondisi ini disebabkan oleh kanalitiasis akibat terlepasnya kristal otokonia dari utrikulus masuk ke kanalis semisirkularis posterior. Manuver reposisi kanalit berupa manuver Epley merupakan terapi definitif lini pertama dengan tingkat keberhasilan tinggi tanpa memerlukan pengobatan jangka panjang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Uji Romberg adalah pemeriksaan keseimbangan statis untuk menilai fungsi proprioseptif atau serebelar, bukan manuver terapi BPPV.",
+        "B": "SALAH. Manuver Valsava digunakan untuk menguji respons otonom atau menyamakan tekanan tuba Eustachius dan tidak mereposisi otokonia di kanalis semisirkularis.",
+        "C": "SALAH. Tanda Brudzinski adalah pemeriksaan rangsang meningeal pada kecurigaan meningitis atau perdarahan subaraknoid.",
+        "D": "SALAH. Tes Lasegue merupakan manuver provokasi nyeri radikular lumbosakral seperti pada herniasi nukleus pulposus.",
+        "E": "BENAR. Manuver Epley merupakan prosedur reposisi kanalit yang bertujuan memindahkan debris otokonia keluar dari kanalis semisirkularis posterior kembali ke utrikulus secara efektif."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 24 tahun dibawa oleh orang tua nya ke poliklinik karena tampak murung, tidak mau makan, dan enggan keluar dari kamar. Kondisi ini sudah dialami sejak 3 minggu yang lalu, ketika pasien mendapatkan pengumuman tidak lulus masuk perguruan tinggi impiannya. Keluhan juga disertai dengan sulit konsentrasi, merasa rendah diri, tidak berenergi, dan malas melakukan hobi yang dahulu ia tekuni. Pada pemeriksaan fisik dan tanda vital dalam batas normal. Pemeriksaan status mental didapatkan mood hipotimik dan afek depresif. Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Alprazolam",
+        "C": "Sertraline",
+        "D": "Risperidon",
+        "E": "Lithium"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Sertraline). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol kurang tepat karena APG 1.",
+        "B": "SALAH. Alprazolam kurang tepat karena BZD, antianxietas.",
+        "C": "BENAR. Sertraline merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Risperidon kurang tepat karena APG 2 x\u0018\u0017 \u001a.",
+        "E": "SALAH. Lithium kurang tepat karena Mood stabilizer, untuk gangguan bipolar."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 18 tahun dibawa oleh orang tua nya ke poliklinik karena tampak murung, tidak mau makan, dan tidak mau keluar dari kamar. Kondisi ini sudah dialami sejak 3 minggu yang lalu, ketika pasien mendapatkan pengumuman tidak lulus masuk universitas. Keluhan juga disertai dengan sulit konsentrasi, merasa rendah diri, tidak berenergi, dan malas melakukan hobi yang dahulu ia tekuni. Pada pemeriksaan fisik dan tanda vital dalam batas normal. Pemeriksaan status mental didapatkan mood hipotimik dan afek depresif. Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Fluoksetin",
+        "C": "Lithium",
+        "D": "Risperidon",
+        "E": "Alprazolam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Fluoksetin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol kurang tepat karena APG 1.",
+        "B": "BENAR. Fluoksetin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Lithium kurang tepat karena Mood stabilizer, untuk gangguan bipolar.",
+        "D": "SALAH. Risperidon kurang tepat karena APG 2.",
+        "E": "SALAH. Alprazolam kurang tepat karena BZD, antianxietas."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 21 tahun dibawa oleh orang tua nya ke poliklinik karena tampak murung, tidak mau makan, dan tidak mau keluar dari kamar. Kondisi ini sudah dialami sejak 3 minggu yang lalu, ketika pasien mendapatkan pengumuman tidak lulus masuk universitas. Keluhan juga disertai dengan sulit konsentrasi, merasa rendah diri, tidak berenergi, dan malas melakukan hobi yang dahulu ia tekuni. Pada pemeriksaan fisik dan tanda vital dalam batas normal. Pemeriksaan status mental didapatkan mood hipotimik dan afek depresif. Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Alprazolam",
+        "C": "Lithium",
+        "D": "Risperidon",
+        "E": "Fluoksetin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Fluoksetin). Ringkasan klinis: Sumber : Rusdi Maslim. Buku Saku Diagnosis Gangguan Jiwa, Rujukan Ringkas dari PPDGJ III dan DSM 5. Jakarta: 2013. DEPRESI DEFINISI GEJALA UTAMA 1. Afek depresi 2. Anhedonia (Kehilangan minat dan kegembiraan) 3. Anenergi (Berkurangnya energi, mudah lelah, menurunnya aktivitas GEJALA LAINNYA 1. Konsentrasi dan perhatian berkurang 2. Harga diri dan kepercayaan diri berkurang 3. Merasa bersalah dan tidak berguna 4. Pandangan masa depan suram dan pesimis 5. Gagasan perbuatan membahayakan diri/ bunuh diri 6.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol kurang tepat karena APG 1.",
+        "B": "SALAH. Alprazolam kurang tepat karena BZD, antianxietas.",
+        "C": "SALAH. Lithium kurang tepat karena Mood stabilizer, untuk gangguan bipolar.",
+        "D": "SALAH. Risperidon kurang tepat karena APG 2.",
+        "E": "BENAR. Fluoksetin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 20 tahun dibawa keluarganya ke IGD setelah mencoba menenggelamkan bayinya saat memandikan di kamar mandi. Sejak melahirkan satu minggu yang lalu, pasien menjadi gelisah, sulit tidur, dan sering terlihat berbicara sendiri. Pasien mengatakan bahwa bayinya bukan anak kandungnya, melainkan “makhluk utusan” yang harus disingkirkan sebelum membawa celaka bagi seluruh keluarga. Pasien tampak ketakutan setiap kali mendengar tangisan bayinya dan terus memohon agar mahluk tersebut dijauhkan dari dirinya. Apakah tatalaksana yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam valproat dan pisahkan bayi",
+        "B": "Alprazolam, dapat masih memberikan ASI",
+        "C": "Chlorpromazine dan pisahkan bayi",
+        "D": "Lithium, dapat masih memberikan pengasuhan",
+        "E": "Konseling"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gangguan Kejiwaan Pasca Kehamilan\nDefinisi\n• Gangguan mood depresif yang terjadi pada wanita post-partum dengan onset\nbeberapa hari post-partum dan dapat menetap hingga 4-6 minggu.\nKlasifikasi\n3A\nDiagnosis Baby Blues Syndrome Depresi Post Partum Psikosis Post Partum\nOnset 0 – 7 haripost-partum 0 – 4 minggu post-partum 0 – 3 minggu post-partum\nManifestasi Masih mau merawat anak Tidak mau merawat anak Keinginan membunuh anak(waham/halusinasi)\nTerapi Swasirna; edukasi & konseling Konseling + SSRI Rawat inap, pisahkan bayi;Litium + Antipsikotik+ Benzodiazepin",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tatalaksana farmakologis salah",
+        "B": "SALAH. bayi dipisahkan",
+        "C": "BENAR. Chlorpromazine dan pisahkan bayi merupakan jawaban yang paling tepat.",
+        "D": "SALAH. bayi dipisahkan",
+        "E": "SALAH. tatalaksana yang tepat pada baby blues 890"
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki berusia 62 tahun dibawa ke IGD RS karena penurunan kesadaran sejak 1 jam yang lalu. Menurut keluarga pasien, pasien sempat mengeluhkan nyeri kepala hingga muntah. Pasien memiliki riwayat hipertensi sejak 10 tahun yang lalu, tetapi tidak rutin berobat. Tidak terdapat keluhan demam sebelumnya. Tidak ada riwayat trauma. Pemeriksaan tanda vital didapatkan GCS E2V2M5, tekanan darah 210/120 mmHg, HR 80x/menit, RR 21x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan kaku kuduk (-), kesan terdapat lateralisasi dextra, dan refleks babinsky (+). Apa tata laksana utama yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi tissu plasminogen activator 0,9 mg/kgBB IV",
+        "B": "Manitol 10% 0,25-1 gr/kgBB IV",
+        "C": "Konsul bedah saraf CITO",
+        "D": "Nicardipin 2-10 mcg/kgBB/menit IV",
+        "E": "Terapi dual antiplatelet aspirin dan clopidogrel"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Nicardipin 2-10 mcg/kgBB/menit IV). Ringkasan klinis: STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  Stroke adalah defisit neurologis fokal (atau global) yang terjadi mendadak, berlangsung lebih dari 24 jam dan disebabkan oleh faktor vaskuler ;  Stroke hemoragik dapat disebabkan oleh adanya perdarahan intraserebral (ICH) atau perdarahan subaraknoid (SAH) STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terapi tissu plasminogen activator 0,9 mg/kgBB IV kurang tepat karena Terapi tissue plasminogen activator 0,9 mg/kgBB IV Tata laksana stroke iskemik.",
+        "B": "SALAH. Manitol 10% 0,25-1 gr/kgBB IV kurang tepat karena Kurang tepat.",
+        "C": "SALAH. Konsul bedah saraf CITO kurang tepat karena Kurang tepat.",
+        "D": "BENAR. Nicardipin 2-10 mcg/kgBB/menit IV merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Terapi dual antiplatelet aspirin dan clopidogrel kurang tepat karena Tata laksana stroke iskemik."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "MED+QUIZ – 6 Seorang Wanita usia 31 tahun datang ke klinik untuk konsultasi. Pasien sebelumnya sudah berobat beberapa kali untuk keluhan nyeri kepala berulang yang membaik ketika minum obat. Nyeri kepala terasa pada seluruh sisi kepala seperti terikat dan terasa berat di leher. Tidak ada riwayat kelemahan / mual muntah sebelumnya. Tanda vital dan pemeriksaan fisik dalam batas normal. Pasien mengatakan dirinya kesal setiap kali nyeri kepala kambuh karena menganggu pekerjaan dan bertanya mengapa masih sering nyeri kepala padahal sudah minum obat. Apakah pilihan terapi yang paling tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amitriptilin 25mg 1x1",
+        "B": "Paracetamol 500-1000mg p.r.n",
+        "C": "Ibuprofen 400-800mg p.r.n.",
+        "D": "Propranolol 20mg 2x1",
+        "E": "Asam valproate 250mg 2x1"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan nyeri kepala bilateral dengan sensasi seperti terikat hingga ke tengkuk tanpa mual, muntah, atau defisit neurologis fokal merupakan gambaran khas tension-type headache (TTH). Karena keluhan sering berulang hingga mengganggu pekerjaan meskipun pasien rutin mengonsumsi obat akut, diperlukan terapi profilaksis untuk menurunkan frekuensi serangan dan mencegah nyeri kepala akibat penggunaan obat berlebih. Antidepresan trisiklik amitriptilin merupakan obat profilaksis lini pertama untuk TTH kronik atau episodik sering.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nyeri kepala bilateral seperti terikat yang terasa berat hingga ke leher merupakan tension-type headache (TTH), dan kekambuhan yang sering serta mengganggu aktivitas memerlukan profilaksis lini pertama berupa amitriptilin.",
+        "B": "SALAH. Parasetamol hanya berfungsi sebagai analgetik akut, dan penggunaan berulang yang terlalu sering berisiko memicu medication overuse headache.",
+        "C": "SALAH. Ibuprofen merupakan terapi abortif serangan akut dan tidak mencegah kekambuhan bila keluhan sudah sering mengganggu aktivitas.",
+        "D": "SALAH. Propranolol merupakan terapi profilaksis lini pertama untuk migrain, bukan tension-type headache.",
+        "E": "SALAH. Asam valproat digunakan sebagai terapi profilaksis pada migrain atau nyeri kepala klaster, bukan pilihan utama untuk TTH."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Laki-laki, 40 tahun, datang ke IGD dibawa oleh keluarga dengan penurunan kesadaran. Pasien sebelumnya sempat mengeluhkan nyeri kepala dan muntah. Pasien diketahui memiliki riwayat hipertensi dan diabetes melitus. Pemerikaan tanda vital didapatkan GCS 112, tekanan darah 230/130 mmHg, HR 98x/menit, RR 24x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan parese nervus VII dextra UMN, lateralisasi dextra, refleks biceps meningkat, refleks Babinski (+), dan kaku kuduk (-). Tata laksana apa yang dapat diberikan untuk menurunkan tekanan intrakranial?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elevasi kepala 30 derajat dan pemberian dexamethasone 0,6-1 mg/kgBB/hari selama 4 hari",
+        "B": "Elevasi kaki 30 derajat dan pemberian dexamethasone 0,6-1 mg/kgBB/hari selama 4 hari",
+        "C": "Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit",
+        "D": "Elevasi kaki 30 derajat dan pemberian mannitol 10% 0,25 - 1 g/kgBB dalam 15 menit",
+        "E": "Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 15 menit"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit). Ringkasan klinis: STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  Stroke adalah defisit neurologis fokal (atau global) yang terjadi mendadak, berlangsung lebih dari 24 jam dan disebabkan oleh faktor vaskuler ;  Stroke hemoragik dapat disebabkan oleh adanya perdarahan intraserebral (ICH) atau perdarahan subaraknoid (SAH) STROKE HEMORAGIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Elevasi kepala 30 derajat dan pemberian dexamethasone 0,6-1 mg/kgBB/hari selama 4 hari kurang tepat karena Pada stroke terjadi edema sitotoksik sehingga memerlukan mannitol, sedangkan dexamethasone diberikan pada edema vasogenic (infeksi dan tumor).",
+        "B": "SALAH. Elevasi kaki 30 derajat dan pemberian dexamethasone 0,6-1 mg/kgBB/hari selama 4 hari kurang tepat karena Seharusnya elevasi kepala 30 derajat dan pemberian mannitol. Dexamethasone diberikan pada edema vasogenic (infeksi dan tumor).",
+        "C": "BENAR. Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 30 – 60 menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Elevasi kaki 30 derajat dan pemberian mannitol 10% 0,25 - 1 g/kgBB dalam 15 menit kurang tepat karena Seharusnya elevasi kepala 30 derajat dan pemberian mannitol dalam 30-60 menit.",
+        "E": "SALAH. Elevasi kepala 30 derajat dan pemberian mannitol 20% 0,25 - 1 g/kgBB dalam 15 menit kurang tepat karena Seharusnya pemberian mannitol dalam 30-60 menit."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki -laki usia 50 tahun dibawa ke IGD RS oleh keluarganya karena berteriak dan membawa parang. Sudah dua bulan ini merasa bahwa keluarganya bersekongkol untuk menjebaknya. Pasien histeris dan hendak melarikan diri, pasien juga mendengar bisikan bahwa orang di sekitarnya membencinya dan akan membunuhnya. Pasien sudah melukai tetangga sebelahn ya dengan parah karena dianggap berkubu dengan keluarganya. Apakah tatalaksana yang tepat untuk kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amitriptilin",
+        "B": "Sertraline",
+        "C": "Triheksifenidil",
+        "D": "Haloperidol",
+        "E": "Lithium"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami gangguan psikotik (skizofrenia/gangguan psikotik lain dengan gejala aktif berupa waham kejar dan halusinasi auditorik selama 2 bulan) yang saat ini berada dalam fase gaduh gelisah akut hingga melukai orang lain. Kondisi kedaruratan psikiatri ini memerlukan pengendalian cepat terhadap agitasi psikomotor sekaligus gejala psikotiknya menggunakan antipsikotik potensi tinggi, seperti haloperidol (dapat diberikan secara injeksi intramuskular di IGD dan dapat dikombinasikan dengan benzodiazepin bila diperlukan). Setelah fase akut terkendali, terapi dilanjutkan dengan antipsikotik rumatan sambil memantau kemungkinan timbulnya sindrom ekstrapiramidal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amitriptilin adalah antidepresan trisiklik yang tidak efektif mengatasi gejala psikotik akut serta berisiko memicu efek samping antikolinergik dan kardiotoksik.",
+        "B": "SALAH. Sertraline adalah antidepresan golongan SSRI yang tidak memiliki efek antipsikotik untuk mengendalikan waham, halusinasi, maupun agitasi akut di IGD.",
+        "C": "SALAH. Triheksifenidil merupakan agen antikolinergik yang hanya berfungsi mengatasi atau mencegah efek samping ekstrapiramidal akibat penggunaan antipsikotik, bukan terapi utama kondisi psikotik.",
+        "D": "BENAR. Pasien menunjukkan gejala psikotik (waham kejar dan halusinasi auditorik selama 2 bulan) disertai kondisi gaduh gelisah akut yang membahayakan orang di sekitarnya, sehingga pemberian antipsikotik potensi tinggi seperti haloperidol merupakan tatalaksana utama yang tepat.",
+        "E": "SALAH. Lithium merupakan penstabil suasana perasaan (mood stabilizer) untuk terapi rumatan gangguan bipolar dengan mula kerja lambat sehingga tidak tepat untuk pengendalian agitasi psikotik akut."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan berusia 29 tahun datang ke Puskesmas dengan keluhan wajah mencong ke sisi kiri secara tiba-tiba saat bangun tidur 6 jam yang lalu. Pasien juga mengeluh mata kanan tidak dapat menutup rapat dan air minum sering menetes dari sudut bibir kanan. Tidak ada keluhan nyeri kepala hebat, demam, penurunan pendengaran, ataupun kelemahan anggota gerak. Pada pemeriksaan fisik, TD 115/75 mmHg, nadi 80 kali/menit, suhu 36,7°C, otoskopi normal. Dahi kanan tidak dapat dikerutkan, tampak lagoftalmos mata kanan, dan lipatan nasolabial kanan mendatar. Apakah terapi farmakologis utama yang paling tepat diberikan segera?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Piridostigmin oral",
+        "B": "Karbamazepin oral",
+        "C": "Amoksisilin oral",
+        "D": "Aspirin oral",
+        "E": "Prednison oral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bell's palsy adalah paresis nervus fasialis (N. VII) perifer idiopatik yang terjadi secara akut dan bersifat unilateral. Keterlibatan neuron motorik bawah menyebabkan kelemahan otot wajah sesisi mencakup bagian atas dan bawah (tidak dapat mengangkat alis, lagoftalmos, serta sudut mulut jatuh) tanpa adanya defisit neurologis fokal lain. Pemberian kortikosteroid oral dosis tappering off dalam 72 jam sejak awitan merupakan terapi utama yang terbukti paling efektif mempercepat pemulihan fungsi saraf.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Piridostigmin merupakan terapi untuk miastenia gravis, bukan kelumpuhan nervus fasialis perifer idiopatik.",
+        "B": "SALAH. Karbamazepin digunakan untuk nyeri neuropatik seperti neuralgia trigeminal, bukan untuk mengurangi inflamasi nervus fasialis pada Bell's palsy.",
+        "C": "SALAH. Amoksisilin tidak diindikasikan karena Bell's palsy bukan disebabkan oleh infeksi bakteri supuratif dan pemeriksaan telinga pasien normal.",
+        "D": "SALAH. Aspirin diberikan sebagai antiplatelet pada stroke iskemik, sedangkan kasus ini menunjukkan lesi nervus fasialis perifer tanpa keterlibatan sentral.",
+        "E": "BENAR. Kortikosteroid oral (seperti prednison) yang diberikan dalam 72 jam pertama merupakan terapi utama Bell's palsy untuk mengurangi edema dan inflamasi nervus fasialis serta meningkatkan angka pemulihan sempurna."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Perempuan berusia 25 tahun datang ke puskesmas dengan keluhan nyeri dan kesemutan tangan kanan sejak 1 bulan yang lalu. Keluhan pada awalnya terasa ringan dan hilang timbul, tetapi semakin memberat dan sering terjadi selama 1 minggu terakhir ini. Kesemutan dirasakan menjalar dari pergelangan tangan hingga jari 1-3 tangan kanan. Keluhan terasa semakin memberat pada malam hari. Pekerjaan pasien sehari-hari banyak menghabiskan waktu didepan computer. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis pasien diminta untuk mengibaskan tangan dan gejala berkurang. Apa terapi farmakologi awal yang paling baik untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kortikosteroid injeksi",
+        "B": "Natrium Diklofenak",
+        "C": "Pregabalin",
+        "D": "Kortikosteroid oral",
+        "E": "Vitamin B kompleks"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Natrium Diklofenak). Ringkasan klinis: CARPAL TUNNEL SYNDROME 3A Neuropati akibat tekanan terhadap nervus medianus di dalam terowongan karpal pada pergelangan tangan Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic GEJALA KLINIS 3A ;  Parestesia, kurang merasa (numbness) atau rasa seperti terkena aliran listrik (tingling) pada jari 1-3. ;  Keluhan parestesia biasanya lebih menonjol di malam hari. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid injeksi kurang tepat karena Tata laksana lanjutan, diberikan bila terapi dengan OAINSatau parasetamol tidak mampu meredakan nyeri.",
+        "B": "BENAR. Natrium Diklofenak merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pregabalin kurang tepat karena Salah satu tata laksana lanjutan.",
+        "D": "SALAH. Kortikosteroid oral kurang tepat karena Umumnya diberikan dalam bentuk injeksi.",
+        "E": "SALAH. Vitamin B kompleks kurang tepat karena Tata laksana suplementasi, umumnya diberikan dalambentuk B6 (piridoksin)."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 22 tahun dibawa keluarganya ke IGD karena mengalami kejang kelojotan seluruh tubuh yang berlangsung terus-menerus sejak 25 menit yang lalu. Menurut keluarga, pasien tidak sempat sadar di antara serangan kejangnya. Pada pemeriksaan di IGD, jalan napas dibebaskan dengan posisi miring, TD 135/85 mmHg, nadi 118 kali/menit, frekuensi napas 24 kali/menit, SpO₂ 95% dengan oksigen nasal kanul, GDS 104 mg/dL. Akses intravena telah berhasil dipasang. Apakah terapi farmakologis lini pertama yang harus segera diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenitoin intravena",
+        "B": "Diazepam intravena",
+        "C": "Asam valproat intravena",
+        "D": "Fenobarbital intravena",
+        "E": "Propofol infus kontinu"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Status epileptikus konvulsif merupakan kegawatdaruratan neurologis berupa kejang terus-menerus selama ≥5 menit atau kejang berulang tanpa pemulihan kesadaran di antara episode kejang. Setelah stabilisasi jalan napas, pernapasan, dan sirkulasi serta pemasangan jalur intravena, terapi lini pertama yang harus segera diberikan adalah golongan benzodiazepin, yakni diazepam intravena. Apabila kejang masih berlanjut setelah pengulangan benzodiazepin, tata laksana dilanjutkan dengan antiepilepsi lini kedua seperti fenitoin, asam valproat, atau levetirasetam intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenitoin intravena merupakan obat antiepilepsi lini kedua pada status epileptikus apabila kejang tidak berhenti setelah pemberian benzodiazepin.",
+        "B": "BENAR. Diazepam intravena (golongan benzodiazepin) merupakan terapi lini pertama pada status epileptikus konvulsif untuk menghentikan kejang secara cepat setelah akses vena tersedia.",
+        "C": "SALAH. Asam valproat intravena digunakan sebagai alternatif terapi lini kedua setelah kegagalan benzodiazepin, bukan obat inisial utama.",
+        "D": "SALAH. Fenobarbital intravena merupakan terapi lini kedua atau ketiga bila benzodiazepin dan fenitoin gagal mengendalikan kejang pada status epileptikus.",
+        "E": "SALAH. Propofol infus kontinu digunakan pada tata laksana status epileptikus refrakter (lini ketiga) di ruang rawat intensif dengan dukungan ventilasi mekanik."
+      },
+      "nomor": 60
+    }
+  ]
+}

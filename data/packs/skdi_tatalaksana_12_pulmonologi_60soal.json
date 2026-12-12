@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-12-pulmonologi",
+    "judul": "SKDI Tatalaksana Paket 12: Pulmonologi & Respirologi (Seri 2 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket lanjutan Seri 2 fokus Tatalaksana berbasis SKDI (Pulmonologi & Respirologi) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal baru (0 tumpang tindih dengan Seri 1) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 70 tahun datang ke poli mengeluhkan sesak napas yang makin memberat. Awalnya keluhan dirasakan sejak 6 bulan lalu. Sesak disertai batuk berdahak putih dan tidak dipengaruhi perubahan posisi. Pasien biasa merasakan sesak ketika berjalan 100 meter. Pasien menyangkal pernah di rawat inap atau pernah mengalami sesak dalam 6 bulan terakhir. Pasien perokok aktif sejak usia 16 tahun. Pemeriksaan tanda vital didapatkan TD 140/90 mmHg, Nadi 95 x/menit, RR 30 x/menit, SpO2 93%, dan Suhu 36,8oC. Pemeriksaan thorax didapatkan barrel chest (+) dan terdengar ronkhi disertai wheezing pada kedua lapang paru. Apa pilihan tatalaksana untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Salbutamol + Tiotropium bromida + Metilprednisolone + Ciprofloxacin",
+        "B": "Fomoterol + Ipratropium bromida + Prednisone + Azitromisin",
+        "C": "Salbutamol + Ipratropium bromida + Metilprednisolone + Azitromisin",
+        "D": "Fomoterol + Tiotropium bromida + Metilprednisolone + Ciprofloxacin",
+        "E": "Salmeterol + Ipratropium bromida + Metilprednisolone + Eritromisin WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien lansia perokok kronis mengeluhkan sesak napas yang makin memberat disertai batuk berdahak, barrel chest, ronkhi, wheezing, takipnea (RR 30x/menit), dan desaturasi (SpO2 93%), yang mengarah pada PPOK eksaserbasi akut. Eksaserbasi memicu bronkokonstriksi dan inflamasi saluran napas akut akibat infeksi atau iritan. Tatalaksana utama adalah oksigen terkontrol, kombinasi bronkodilator kerja singkat (SABA salbutamol + SAMA ipratropium bromida), kortikosteroid sistemik (metilprednisolon), serta antibiotik (azitromisin).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tiotropium bromida merupakan LAMA untuk terapi rumatan dan siprofloksasin bukan pilihan lini pertama eksaserbasi PPOK tanpa faktor risiko Pseudomonas.",
+        "B": "SALAH. Formoterol adalah bronkodilator kerja panjang (LABA) untuk terapi pemeliharaan stabil, bukan bronkodilator kerja cepat penyelamat pada eksaserbasi akut.",
+        "C": "BENAR. Riwayat merokok berat sejak muda, sesak memberat, barrel chest, ronkhi, wheezing, takipnea (RR 30x/menit), dan SpO2 93% menunjukkan PPOK eksaserbasi akut, yang ditatalaksana dengan bronkodilator kerja cepat (salbutamol + ipratropium bromida), kortikosteroid sistemik (metilprednisolon), dan antibiotik makrolida (azitromisin).",
+        "D": "SALAH. Kombinasi formoterol (LABA) dan tiotropium (LAMA) ditujukan untuk terapi pemeliharaan PPOK stabil, bukan penanganan eksaserbasi akut, dan siprofloksasin tidak tepat sebagai lini pertama.",
+        "E": "SALAH. Salmeterol adalah LABA untuk kontrol jangka panjang dengan awitan kerja lambat sehingga tidak tepat untuk eksaserbasi akut, sementara eritromisin memiliki tolerabilitas gastrointestinal lebih buruk dibanding azitromisin."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang anak 5 tahun dibawa dengan keluhan nyeri perut kanan bawah dan demam sejak 3 hari. Setelah diperiksa, dokter mencurigai pasien mengalami appendisitis akut. Dokter kemudian menyarankan untuk segera merujuk pasien ke RS untuk pemeriksaan dan penatalaksanaan lebih lanjut dikarenakan fasilitas di klinik terbatas. Keluarga pasien menolak dirujuk dan hanya meminta pasien untuk diberi obat saja agar nyeri perut berkurang. Dokter menjelaskan lebih detail tentang keadaan pasien, namun keluarga masih tetap menolak. Apa tindakan tepat yang harus dilakukan dokter selanjutnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengikuti kemauan keluarga dan memberi obat -obatan yang tersedia",
+        "B": "Memaksa keluarga pasien sampai setuju dirujuk",
+        "C": "Merujuk tanpa persetujuan keluarga karena merupakan kasus gawat darurat",
+        "D": "Menghubungi bagian manajemen klinik untuk membujuk keluarga",
+        "E": "Meminta keluarga menandatangani surat penolakan rujukan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anak usia 5 tahun dengan kecurigaan apendisitis akut memerlukan rujukan segera ke rumah sakit yang memiliki fasilitas bedah guna mencegah komplikasi perforasi dan peritonitis. Apabila wali sah tetap menolak rujukan setelah dokter memberikan informasi medis secara komprehensif (informed consent), dokter wajib menghormati otonomi keluarga dengan meminta penandatanganan surat penolakan rujukan (informed refusal) serta mencatatnya dalam rekam medis. Selanjutnya dokter tetap memberikan terapi simtomatik yang aman beserta edukasi tanda bahaya agar keluarga segera kembali ke fasilitas kesehatan bila kondisi memburuk.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengikuti kemauan keluarga memberikan obat tanpa dokumentasi penolakan rujukan tertulis berisiko menimbulkan tuntutan hukum apabila terjadi perburukan atau perforasi apendiks.",
+        "B": "SALAH. Memaksa keluarga pasien secara sepihak bertentangan dengan prinsip otonomi pasien/wali dalam pengambilan keputusan medis.",
+        "C": "SALAH. Merujuk tanpa persetujuan wali sah yang hadir tidak diperbolehkan secara hukum dan etika medis.",
+        "D": "SALAH. Menghubungi manajemen klinik untuk membujuk tidak menggantikan kewajiban hukum dokter dalam mendokumentasikan penolakan tindakan medis secara tertulis.",
+        "E": "BENAR. Setelah dokter memberikan penjelasan lengkap mengenai kondisi dan risiko namun keluarga tetap menolak rujukan, langkah tepat sesuai kaidah medikolegal adalah meminta keluarga menandatangani surat penolakan rujukan (informed refusal)."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki – laki berusia 30 tahun datang ke IGD rumah sakit dengan keluhan utama sesak yang dirasakan sejak 1 jam yang lalu. Selain itu pasien juga mengeluhkan batuk dengan sputum yang seperti jelaga. Dari anamnesis diketahui bahwa pasien merupakan salah satu korban kebakaran di suatu pusat perbelanjaan. Pada pemeriksaan fisik didapatkan pasien dengan GCS 7, TD 90/60, Nadi 120x/menit reguler, RR 37x/menit, suhu 37,8 derajat, saturasi 90% room air. Dari pemeriksaan fisik ditemukan bahwa bulu hidung pasien terbakar dan terdengar suara snooring. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intubasi, high flow oxygen",
+        "B": "Intubasi, nebulisasi SABA",
+        "C": "High flow oxygen, nebulisasi saba",
+        "D": "Injeksi kortikosteroid, nebulisasi SABA",
+        "E": "BGA, injeksi kortikosteroid"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Intubasi, high flow oxygen). Ringkasan klinis: K L A S I F I K A S I ETIOLOGI MANIFESTASI KLINIS LOOK LISTEN Inhalasi dari gas panas dan produk pembakaran dari api dapat menyebabkan trauma terhadap saluran pernapasan. Inhalasi dari produk pembakaran juga dapat menyebabkan efek toksik pada tubuh baik lokal maupun sistemik. ;  Luka bakar pada wajah ;  Bulu hidung tampak terbakar ;  Sputum berjelaga ;  Cuping hidung membesar ;  Sesak napas ;  Retraksi trakea ;  Retraksi supraclavicular ;  Retraksi intercostal ;  Suara serak ;  Batuk kasar ;  Stridor inspiratoir ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Intubasi, high flow oxygen merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Intubasi, nebulisasi SABA kurang tepat karena Penggunaan SABA tidak tepat karena penyebab kasusini adalah dikarenakan edema laring.",
+        "C": "SALAH. High flow oxygen, nebulisasi saba kurang tepat karena Penggunaan SABA tidak tepat karena penyebab kasusini adalah dikarenakan edema laring.",
+        "D": "SALAH. Injeksi kortikosteroid, nebulisasi SABA kurang tepat karena Penggunaan SABA tidak tepat karena penyebab kasusini adalah dikarenakan edema laring.",
+        "E": "SALAH. BGA, injeksi kortikosteroid kurang tepat karena Pemeriksaan BGA dapat dilakukan nanti setelah kondisikegawatan teratasi."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun diantar ke IGD oleh keluarga karena gelisah. Sebelumnya pasien mengalami demam tinggi disertai sesak napas. Demam sudah 7 hari, terus menerus tinggi. Sesak mulai memberat 3 hari disertai batuk berdahak warna kekuningan. Sekitar 6 jam SMRS pasien mulai gelisah dan sesak bertambah berat. Riwayat pengobatan hanya obat warung, tidak ada perbaikan. Pemeriksaan kesadaran GCS E3V3M5, dengan tanda vital TD 80/40 mmHg, HR 120 x/menit, RR 36 x/menit, SpO2 87%, dan Suhu 38,7oC. Pemeriksaan fisik thorax ditemukan suara ronki pada kedua lapang paru. Manakah pilihan antibiotik yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Levofloksasin",
+        "B": "Ceftazidime",
+        "C": "Doksisiklin",
+        "D": "Azitromisin",
+        "E": "Ampisilin + Sulbactam WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien lansia datang dengan demam tinggi, batuk dahak kekuningan, ronkhi bilateral, hipoksemia (SpO2 87%), takipnea (RR 36x/menit), gelisah (GCS 11), dan syok (TD 80/40 mmHg), yang menegakkan diagnosis pneumonia komunitas (CAP) berat dengan sepsis. Kondisi ini memiliki skor CURB-65 tinggi yang mengindikasikan kebutuhan perawatan intensif dan terapi antibiotik intravena segera. Di antara pilihan terapi empiris tunggal yang tersedia, fluorokuinolon respirasi (levofloksasin) memberikan cakupan optimal terhadap patogen penyebab CAP tipikal maupun atipikal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien mengalami pneumonia komunitas berat dengan skor CURB-65 tinggi (usia 67 tahun, gelisah/penurunan kesadaran, hipotensi 80/40 mmHg, RR 36x/menit), sehingga di antara pilihan agen tunggal yang tersedia, fluorokuinolon respirasi seperti levofloksasin merupakan pilihan tepat karena mencakup patogen tipikal maupun atipikal secara luas pada CAP rawat inap.",
+        "B": "SALAH. Ceftazidime merupakan sefalosporin generasi ketiga antipseudomonal yang ditujukan untuk pneumonia nosokomial (HAP/VAP) atau pasien dengan faktor risiko infeksi Pseudomonas.",
+        "C": "SALAH. Doksisiklin merupakan terapi alternatif pneumonia komunitas rawat jalan yang tidak cukup kuat untuk pasien sepsis berat di ICU.",
+        "D": "SALAH. Azitromisin tunggal hanya digunakan untuk pneumonia komunitas rawat jalan tanpa komorbiditas berat dan tidak memadai untuk pneumonia berat dengan syok sepsis.",
+        "E": "SALAH. Ampisilin-sulbaktam sebagai agen tunggal tidak mencakup patogen atipikal sehingga pada CAP berat selalu harus dikombinasikan dengan makrolida atau fluorokuinolon respirasi."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki laki berusia 60 tahun datang ke poliklinik dengan batuk sejak 3 bulan lalu, batuk disertai dahak putih. Keluhan disertai dengan sesak yang semakin lama semakin berat. Pasien merasa sesak napas setelah jalan beberapa menit. Pasien tidak memiliki riwayat dirawat di RS karena keluhan serupa. Pasien adalah perokok sejak 15 tahun lalu dan bekerja sebagai pekerja seni. Pada PF didapatkan TD 130/80, HR110, RR 24, T 37.5, SpO2 95% RA, tampak barrel chest hipersonor di seluruh lapang paru, wheezing di akhir ekspirasi. Foto thorax ditemukan gambaran berikut. Menurut GOLD 2023, tatalaksana pasien adalah?",
+      "gambar_soal": "data/images/d_medsense_aipki2_23_p289_38.webp",
+      "opsi": {
+        "A": "Formoterol + Tiopropium bromide",
+        "B": "Salbutamol",
+        "C": "Albuterol + Ipratroprium bromide",
+        "D": "Salmeterol +Fluticasone",
+        "E": "Aminofilin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien menderita penyakit paru obstruktif kronik (PPOK) berdasarkan usia 60 tahun, riwayat merokok 15 tahun, batuk berdahak kronik, sesak saat berjalan beberapa menit (mMRC >= 2), barrel chest, hipersonor, dan wheezing ekspirasi. Karena tidak ada riwayat eksaserbasi berat yang memerlukan rawat inap namun derajat sesaknya tinggi, pasien diklasifikasikan sebagai PPOK grup B. Sesuai pedoman GOLD 2023, terapi awal pilihan untuk PPOK grup B adalah kombinasi dua bronkodilator kerja panjang LABA dan LAMA (formoterol + tiotropium bromide) serta berhenti merokok.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Menurut pedoman GOLD 2023, tata laksana inisial untuk PPOK grup B adalah kombinasi bronkodilator kerja panjang LABA (formoterol) dan LAMA (tiotropium bromide).",
+        "B": "SALAH. Salbutamol merupakan bronkodilator kerja pendek (SABA) yang hanya digunakan sebagai pereda gejala sesak akut, bukan terapi pemeliharaan utama PPOK grup B.",
+        "C": "SALAH. Albuterol dan ipratropium bromide merupakan kombinasi bronkodilator kerja pendek sehingga tidak sesuai sebagai terapi rumatan jangka panjang PPOK grup B.",
+        "D": "SALAH. Kombinasi LABA dan kortikosteroid inhalasi (salmeterol + fluticasone) tidak lagi direkomendasikan sebagai terapi awal PPOK pada pedoman GOLD 2023.",
+        "E": "SALAH. Aminofilin memiliki indeks terapeutik sempit dan banyak efek samping sehingga tidak menjadi pilihan lini pertama pada PPOK stabil."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 38 tahun datang ke puskesmas dengan keluhan mual dan muntah hebat, pasien juga mengeluh batuk sejak 3 minggu, keringat malam hari disertai badan semakin kurus, pasien sudah terdiagnosis tuberkulosis dan mengkonsumsi obat anti tuberkulosis selama 2 minggu dan dinyatakan sembuh. Dari hasil pemeriksaan fisik didapatkan tekanan darah 130/70 mmHg, denyut nadi 76x/menit, laju pernapasan 25x/menit, suhu 37,6oC, sklera ikterik (+). Pada pemeriksaan fungsi liver didapatkan AST 1300 IU/L, ALT 370 IU/L. Bagaimanakah tindakan yang tepat dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan pemberian OAT",
+        "B": "Menghentikan OAT sementara",
+        "C": "Melanjutkan pemberian OAT + hepatoprotektor",
+        "D": "Melanjutkan pemberian OAT + antasida dan metoclopramide",
+        "E": "Mengganti regimen OAT kategori 2"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Menghentikan OAT sementara). Ringkasan klinis: D. Menghentikan OAT sementara Keyword: ;  Keluhan : ;  Mual muntah hebat, sklera ikterik - Pasien batuk darah 3 minggu, penurunan berat badan - mengkonsumsi OAT 2 minggu - RR 25x/menit , suhu 37,6oC - AST 1300 IU/L, ALT 370 IU/L Bagaimanakah tindakan yang tepat dilakukan pada pasien ini? Tuberkulosis Paru Definisi Merupakan penyakit menular yang disebabkan oleh bakteri Mycobacterium tuberculosis yang sebagian besar menyerang paru, namun memungkinkan untuk mengenai organ tubuh yang lain. Gejala Klinis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan pemberian OAT tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "BENAR. Menghentikan OAT sementara merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Melanjutkan pemberian OAT + hepatoprotektor tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "SALAH. Melanjutkan pemberian OAT + antasida dan metoclopramide tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. Mengganti regimen OAT kategori 2 tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan 35 tahun datang ke IGD rumah sakit dengan keluhan utama sesak napas sejak 2 hari terakhir. Keluhan lain berupa batuk berdahak kuning kental yang dirasakan sejak 1 minggu yang lalu disertai nyeri dada dan demam. Pasien memiliki Riwayat diabetes tidak terkontrol. Pada pemeriksaan fisik didapatkan TD 110/70 mmHg, Nadi 80x/menit, RR 26x/menit, suhu 38,7°C. Pada perkusi ditemukan suara pekak. Pemeriksaan foto thorak didapatkan gambaran infiltrate pada lapang paru kiri. Dari pemeriksaan radiologi ditemukan konsolidasi dengan air bronchogram. Tatalaksana pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Levofloxacin 750mg/hari",
+        "B": "Amoksisilin 1 gr / 8 jam",
+        "C": "Doksisiklin 100 mg / 12 jam",
+        "D": "Azitromisin 500 mg",
+        "E": "Klartiromisin 500 mg/12 jam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Levofloxacin 750mg/hari). Ringkasan klinis: K L A S I F I K A S I DEFINISI Suatu peradangan paru yang disebabkan oleh mikroorganisme (bakteri, virus, jamur, parasite) Sumber : Pneumonia Komunitas : Pedoman Diagnosis dan Penatalaksanaan di Indonesia. PDPI. 2014 PNEUMONIA KOMUNITAS 4 MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK PEMERIKSAAN LABORATORIUM ;  Demam ;  Menggigil ;  Batuk dengan dahak mukoid atau purulen ;  Sesak napas ;  Nyeri dada ;  Inspeksi → asimetris, bagian yang sakit tertinggal waktu bernapas ;  Palpasi → fremitus dapat mengeras ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Levofloxacin 750mg/hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Amoksisilin 1 gr / 8 jam kurang tepat karena Amoksisilin 1 gr/8 jam Merupakan terapi pneumonia tanpa komorbid.",
+        "C": "SALAH. Doksisiklin 100 mg / 12 jam kurang tepat karena Merupakan terapi pneumonia tanpa komorbid.",
+        "D": "SALAH. Azitromisin 500 mg kurang tepat karena Merupakan terapi pneumonia tanpa komorbid.",
+        "E": "SALAH. Klartiromisin 500 mg/12 jam kurang tepat karena Merupakan terapi pneumonia tanpa komorbid."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "No. 53 An. F, perempuan usia 4 tahun datang ke IGD dengan keluhan demam tinggi sejak 2 hari, disertai batuk menggonggong, suara serak, dan stridor inspirasi yang semakin memberat. Anak tampak sakit berat, lemas, dan sulit makan. Riwayat pilek ringan beberapa hari sebelumnya. Tidak didapatkan drooling atau posisi tripod. Pemeriksaan fisik menunjukkan suhu 39,5°C, frekuensi napas 32 kali/menit, retraksi suprasternal, dan saturasi oksigen 92% dengan udara ruangan. Pada laringoskopi tampak mukosa trakea hiperemis dengan deposit purulen dan gambaran cherry-red appearance. Apakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seftriakson intravena sebagai monoterapi",
+        "B": "Nebulisasi epinefrin dan deksametason setiap 8 jam",
+        "C": "Klindamisin intravena dapat disertai vankomisin intravena setiap 8 jam",
+        "D": "Amoksisilin per oral dosis tinggi",
+        "E": "Observasi tanpa antibiotik karena self-limiting"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anak tampak sakit berat dengan demam tinggi, batuk menggonggong, stridor inspirasi progresif, hipoksemia, dan temuan laringoskopi berupa mukosa trakea hiperemis dengan sekret purulen menandakan trakeitis bakterialis. Kondisi ini merupakan infeksi sekunder bakteri pada trakea (tersering oleh Staphylococcus aureus) pasca-infeksi virus saluran napas atas yang mengancam patensi jalan napas. Tatalaksana utama meliputi pengamanan jalan napas segera dan pemberian antibiotik intravena spektrum luas anti-stafilokokus seperti klindamisin dan vankomisin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Seftriakson monoterapi kurang optimal sebagai terapi empiris tunggal karena tidak mencakup Staphylococcus aureus resisten metisilin (MRSA) yang sering menjadi patogen utama.",
+        "B": "SALAH. Nebulisasi epinefrin dan deksametason merupakan tatalaksana croup (laringotrakeobronkitis viral), yang biasanya tidak berespons memadai pada trakeitis bakterialis purulen.",
+        "C": "BENAR. Klindamisin intravena yang dapat dikombinasikan dengan vankomisin intravena memberikan cakupan empiris adekuat terhadap Staphylococcus aureus (termasuk MRSA) dan Streptococcus pada trakeitis bakterialis.",
+        "D": "SALAH. Amoksisilin oral tidak memadai untuk kondisi gawat darurat jalan napas dengan toksisitas sistemik berat dan hipoksemia.",
+        "E": "SALAH. Observasi tanpa antibiotik berbahaya karena trakeitis bakterialis merupakan infeksi bakteri progresif yang dapat menyebabkan obstruksi jalan napas total yang fatal."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 60 tahun dibawa ke IGD dengan keluhan sesak napas berat yang muncul tiba-tiba sejak 1 jam sebelum masuk rumah sakit. Pasien tampak gelisah dan sulit berbicara. Pada pemeriksaan fisik TD 80/60 mmHg, HR 124 kali/menit, RR 34 kali/menit, SpO₂ 88%. Pemeriksaan toraks menunjukkan, gerakan dinding dada kiri tertinggal, trakea deviasi ke kanan, perkusi hemitoraks kiri hipersonor, suara napas paru kiri sangat menurun Pasien tampak distres respirasi dan hemodinamik tidak stabil. Apakah tatalaksana awal yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Chest X-ray",
+        "B": "Intubasi endotrakeal segera",
+        "C": "Needle decompression di ICS 2 linea midklavikula",
+        "D": "Pemasangan WSD di ICS 5 linea midaksilaris",
+        "E": "Thoracocentesis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Needle decompression di ICS 2 linea midklavikula). Ringkasan klinis: K L A S I F I K A S I DEFINISI Kumpulan udara dalam rongga pleura dari dada antara paru-paru dan dinding dada PNEUMOTORAKS 4 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 McKnight CL, Burns B. Pneumothorax. [Updated 2020 Nov 16]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK441885/ ETIOLOGI FAKTOR RESIKO SPONTAN PRIMER TIDAK LANGSUNG ;  Traumatik ;  Spontan → primer dan sekunder ;  Merokok ;  Badan kurus dan tinggi pada orang sehat ;  Kehamilan ;  Sindrom Marfan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Chest X-ray kurang tepat karena Ini merupakan pemeriksaan yang bersifat non invasive dan bukan Tindakan yang dapat dilakukan untuk memberikan tatalaksana pada kasus ini.",
+        "B": "SALAH. Intubasi endotrakeal segera kurang tepat karena Kurang tepat.",
+        "C": "BENAR. Needle decompression di ICS 2 linea midklavikula merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Pemasangan WSD di ICS 5 linea midaksilaris kurang tepat karena Tindakan ini merupakan terapi definitif.",
+        "E": "SALAH. Thoracocentesis kurang tepat karena Digunakan pada efusi pleura, bukan tension pneumothorax."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang wanita 64 tahun diantar ke IGD karena sesak napas disertai batuk sejak 7 hari lalu. Keluhan memberat dengan aktivitas dan batuk disertai dahak berwarna kuning kental. Riwayat merokok diakui sejak usia 20 tahun. Pemeriksaan TTV didapatkan TD 142/86 mmHg, Nadi 102 x/menit RR 36 x/menit, SpO2 91%, dan Suhu 36,5oC. Pemeriksaan toraks ditemukan gerak dinding ekspirasi dada simetris, memanjang, perkusi hipersonor, suara vesikuler menurun di kedua lapang paru, dan terdengar wheezing pada akhir ekspirasi. Tatalaksana awal yang tepat untuk kasus di atas adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Salbutamol oral dan prednison oral",
+        "B": "Ipratropium inhalasi dan prednison oral",
+        "C": "Ipratropium inhalasi, salbutamol inhalasi, dan prednison oral",
+        "D": "Salbutamol inhalasi dan aminofilin intravena",
+        "E": "Salbutamol inhalasi, prednison oral, dan aminofilin intravena"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Usia lanjut dengan riwayat merokok jangka panjang, sesak progresif, batuk berdahak purulen, perkusi hipersonor, suara vesikuler menurun, dan ekspirasi memanjang dengan mengi merupakan gambaran khas eksaserbasi akut PPOK. Penanganan awal di IGD mencakup oksigenasi terkontrol (target SpO2 88-92%), kombinasi bronkodilator inhalasi kerja pendek (salbutamol dan ipratropium), serta kortikosteroid sistemik jangka pendek seperti prednison oral. Antibiotik juga perlu dipertimbangkan karena terdapat peningkatan volume dan purulensi sputum (dahak kuning kental).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Salbutamol oral memiliki awitan kerja lebih lambat dan efek samping sistemik lebih besar dibandingkan sediaan inhalasi.",
+        "B": "SALAH. Pemberian ipratropium inhalasi tanpa kombinasi SABA memberikan efek bronkodilatasi yang kurang optimal pada eksaserbasi akut PPOK.",
+        "C": "BENAR. Tatalaksana awal eksaserbasi akut PPOK meliputi pemberian bronkodilator kerja pendek kombinasi SABA (salbutamol inhalasi) dan SAMA (ipratropium inhalasi) disertai kortikosteroid sistemik (prednison oral).",
+        "D": "SALAH. Aminofilin intravena bukan terapi awal eksaserbasi PPOK karena jendela terapeutik yang sempit serta risiko aritmia dan toksisitas, dan regimen ini juga tidak menyertakan kortikosteroid sistemik.",
+        "E": "SALAH. Penggunaan aminofilin intravena sebagai terapi lini pertama tidak direkomendasikan dibandingkan kombinasi bronkodilator inhalasi SABA-SAMA dan prednison oral."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang wanita 54 tahun berkunjung ke poliklinik Rumah Sakit mengeluhkan dada terasa sesak disertai batuk berdahak yang dialami sejak 4 hari yang lalu. Sesak dan batuk dirasakan makin memberat dan tidak dipengaruhi cuaca. Keluhan diawali demam disertai pilek dan bersin -bersin. Pasien memiliki riwayat pekerjaan sebagai peternak ayam dan mengaku telah membersihkan kandang dari ayamnya yang banyak mati mendadak 2 minggu lalu. Pada didapatkan TD 116/84, HR 90, RR 28, SpO2 97%, dan T 38,2. Pada auskukltasi paru terdengar suara ronki basah kasar pada kedua lapang paru. Hasil X -Ray toraks ditemukan gambaran ground glass appearance. Manakah tatalaksana spesifik untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tenofovir 1x300 mg",
+        "B": "Oseltamivir 2x75 mg",
+        "C": "Acyclovir 5x200 mg",
+        "D": "Dexamethasone 3x1mg",
+        "E": "Ciprofloxacin 2x500 mg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien memiliki trias epidemiologis dan klinis khas infeksi flu burung (Avian Influenza A/H5N1), yaitu demam, pneumonia bilateral dengan gambaran ground-glass appearance, serta riwayat kontak dengan unggas yang mati mendadak. Virus menginfeksi epitel saluran napas hingga alveolus dan memicu respons inflamasi paru yang berat. Tatalaksana spesifik lini pertama adalah pemberian antivirus penghambat neuraminidase berupa oseltamivir 2x75 mg per oral selama 5 hari sedini mungkin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tenofovir merupakan antiretroviral golongan NRTI untuk terapi HIV dan hepatitis B kronis, bukan virus influenza.",
+        "B": "BENAR. Riwayat kontak erat dengan unggas mati mendadak disertai demam, gejala infeksi saluran napas bawah, dan gambaran ground-glass appearance mengarah pada infeksi virus Avian Influenza (H5N1) dengan tatalaksana spesifik oseltamivir 2x75 mg.",
+        "C": "SALAH. Acyclovir adalah antivirus untuk infeksi virus herpes (HSV dan VZV) dan tidak efektif terhadap virus influenza A.",
+        "D": "SALAH. Dexamethasone adalah kortikosteroid yang bukan terapi spesifik antivirus influenza dan berisiko memperburuk replikasi virus bila diberikan tanpa indikasi khusus.",
+        "E": "SALAH. Ciprofloxacin merupakan antibiotik golongan fluorokuinolon untuk infeksi bakteri dan tidak memiliki aktivitas terhadap virus H5N1."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 75 tahun dibawa ke IGD Rumah Sakit dengan keluhan sesak napas disertai mengi dan batuk berdahak. Keluhan sesak sudah dirasakan sejak 4 tahun yang lalu, namun semenjak 2 hari yang lalu sesak makin memberat disertai demam dan batuk berdahak purulen. Pasien memiliki riwayat sudah merokok sejak 25 tahun yang lalu dan menghabiskan sekitar 3-4 pak perhari. Dari hasil pemeriksaan fisik didapatkan tekanan darah 150/90 mmHg, denyut nadi 87x/menit, laju pernapasan 32x/menit, suhu 36,7oC. Pada pemeriksaan penunjang foto thorax didapatkan gambaran emfisematous lung dengan pelebaran sela iga. Apakah tatalaksana awal yang tepat sesuai kondisi pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oksigenasi",
+        "B": "Salbutamol inhalasi",
+        "C": "Mukolitik",
+        "D": "LABA",
+        "E": "Ipratropium bromide"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Oksigenasi). Ringkasan klinis: A. Oksigenasi Keyword: ;  Keluhan : - Pasien sesak napas disertai mengi dan batuk produktif - Usia 75 tahun - Sesak sejak 4 tahun memberat 2 hari ini disertai demam dan batuk berdahak purulen - Riwayat merokok sejak 25 tahun - Nyeri dada dan batuk darah disangkal - Laju pernapasan 32x/menit - Xray : emfisematous lung dengan pelebaran sela iga Tatalaksana awal yang tepat sesuai kondisi pada pasien ini adalah ...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Oksigenasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Salbutamol inhalasi kurang tepat karena > benar tapi kurang tepat.",
+        "C": "SALAH. Mukolitik kurang tepat karena > benar tapi kurang tepat.",
+        "D": "SALAH. LABA kurang tepat karena > benar tapi kurang tepat.",
+        "E": "SALAH. Ipratropium bromide kurang tepat karena > benar tapi kurang tepat."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan 55 tahun datang ke IGD rumah sakit dengan keluhan utama batuk berdahak kuning kental yang dirasakan sejak 1 minggu yang lalu. Keluhan disertai nyeri dada dan demam. Pasien memiliki Riwayat diabetes tidak terkontrol. Pada pemeriksaan fisik didapatkan pasien mulai disorientasi, TD 70/50 mmHg, Nadi 150x/menit, RR 40x/menit, suhu 35,4°C. Pada perkusi ditemukan suara pekak. Pemeriksaan foto thorak didapatkan gambaran infiltrate penuh pada lapang paru kanan. Dari pemeriksaan radiologi ditemukan konsolidasi dengan air bronchogram. Tatalaksana pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasien rawat inap  ICU dengan pemberian ventilator, levofloxacin dan ampi-sulbactam",
+        "B": "Pasien rawat inap ICU dengan pemberian oksigen NRBM, doksisikilin dan azitromisin",
+        "C": "Pasien rawat inap ICU dengan pemberian oksigen nasal canul dan amoxicilin",
+        "D": "Pasien rawat jalan dengan pemberian azitromicin dan levofloxacin",
+        "E": "Pasien rawat inap ruang biasa dengan pemberian oksigen nasal canul dan fluoroquinolon"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Pasien rawat inap  ICU dengan pemberian ventilator, levofloxacin dan ampi-sulbactam). Ringkasan klinis: Sumber : Pneumonia Komunitas : Pedoman Diagnosis dan Penatalaksanaan di Indonesia. PDPI. 2014 PNEUMONIA KOMUNITAS 4 DERAJAT KEPARAHAN CURB-65 Klinis Points C Confusion (Penurunan Kesadaran) 1 U BUN > 7 mmol/L atau ≥ 20 mg/dL 1 R RR ≥ 30 x/m 1 B Sistolik ≤ 90 mmHg, Diastolik ≤ 60 mmHg 1 65 Usia > 65 tahun 1 ;  Skor 0-1 : risiko kematian rendah, pasien dapat berobat jalan ;  Skor 2 : risiko kematian sedang, dapat dipertimbangkan untuk dirawat ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien rawat inap  ICU dengan pemberian ventilator, levofloxacin dan ampi-sulbactam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Pasien rawat inap ICU dengan pemberian oksigen NRBM, doksisikilin dan azitromisin kurang tepat karena Tidak tepat, karena pasien sudah terjadi syok sepsis sehingga butuh pemasangan ventilator dan pengobatan golongan Β-Lactam + makrolid atau Β- Lactam + Fluoroquinolone respirasi.",
+        "C": "SALAH. Pasien rawat inap ICU dengan pemberian oksigen nasal canul dan amoxicilin kurang tepat karena Tidak tepat, karena pasien sudah terjadi syok sepsis sehingga butuh pemasangan ventilator dan pengobatan golongan Β-Lactam + makrolid atau Β- Lactam + Fluoroquinolone respirasi.",
+        "D": "SALAH. Pasien rawat jalan dengan pemberian azitromicin dan levofloxacin kurang tepat karena Tidak tepat karena pasien tidak dianjurkan untuk rawat jalan karena sudah terjadi kondisi syok sepsis.",
+        "E": "SALAH. Pasien rawat inap ruang biasa dengan pemberian oksigen nasal canul dan fluoroquinolon kurang tepat karena Tidak tepat, pasien tidak bisa dilakukan pengobatan dan observasi di ruang biasa akrena butuh diberikan ventilator mekanik UCIT8483."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang Wanita usia 40 tahun datang ke poli paru rumah sakit dengan keluhan batuk lama berdahak sejak 1 bulan. Keluhan disertai dengan demam kadang kadang. Keluhan disertai demam dan keringat malam. Pasien juga mengaku mengalami penurunan berat badan yang signifikan. Pemeriksaan fisik didapatkan TD 110/70mmHg, HR 78kali/mnt, RR 22kali/mnt, suhu 37.5C, suara napas terdengar ronkhi basah kasar di apex paru kanan. Hasil pemeriksaan TCM ditemukan M.Tb detected dengan hasil rifampicin resisten. Apa tindakan selanjutnya yg akan dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan uji kepekaan INH",
+        "B": "Mulai terapi OAT lini 2",
+        "C": "Lakukan rujukan untuk pemeriksaan foto thorax",
+        "D": "Cek sputum BTA",
+        "E": "Mulai terapi menggunakan streptomycin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Mulai terapi menggunakan streptomycin). Ringkasan klinis: TUBERKULOSIS PARU Sumber : Keputusan Menteri Kesehatan RI Nomor HK.01.07/MENKES/755/2019 Tentang Pedoman Nasional Pelayanan Kedokteran Tata Laksana Tuberkulosis 4 ETIOLOGI MANIFESTASI KLINIS Mycobacterium tuberculosis, berbentuk batang dan bersifat tahan asam sehingga dikenal dengan Basil Tahan Asam (BTA) ;  Batuk > 2 minggu ;  Batuk berdahak ;  Batuk berdahak dapat bercampur darah ;  Dapat disertai nyeri dada ;  Sesak napas ;  Malaise ;  Penurunan berat badan ;  Penurunan nafsu makan ;  Menggigil ;  Demam ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan uji kepekaan INH kurang tepat karena Cek sputum BTA Pasien sudah dilakukan uji pemeriksaan TCM sehinggatidak perlu dilakukan pengecekan BTA.",
+        "B": "SALAH. Mulai terapi OAT lini 2 kurang tepat karena Mulai terapi menggunakan streptomycin Streptomycin termasuk terapi OAT lini ke-2 dan tidak bisa diberikan sendirian.",
+        "C": "SALAH. Lakukan rujukan untuk pemeriksaan foto thorax kurang tepat karena Mulai terapi OAT lini 2 Pasien belum memulai terapi OAT lini ke 1.",
+        "D": "SALAH. Cek sputum BTA kurang tepat karena Lakukan rujukan untuk pemeriksaan foto thorax Lokasi pemeriksaan di kasus sudah berada di rumah sakit sehingga tidak perlu dilakukan rujukan untuk foto thorax.",
+        "E": "BENAR. Mulai terapi menggunakan streptomycin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria berusia 59 tahun datang ke klinik dengan napas berat bila beraktivitas sejak 3 bulan terakhir, biasa timbul bila berjalan sejauh 100 meter. Gejala diikuti dengan batuk berdahak hilang timbul. Pasien belum pernah dirawat di rumah sakit atau ke IGD akibat sesak. Pemeriksaan fisik TD 110/70 mmHg, nadi 96 x/menit, RR 22 x/menit, suhu 36,7OC, SpO2 98%, pemeriksaan fisik toraks ditemukan sela iga melebar, suara napas vesikular. Pemeriksaan spirometri ditemukan FEV1/FVC 0,56 setelah pemberian bronkodilator, BTA (-/-). Tatalaksana yang tepat adalah …..",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Indacaterol-Glycopyrronium DPI",
+        "B": "Tiotropium bromide DPI",
+        "C": "Fenoterol DPI",
+        "D": "Budesonide DPI",
+        "E": "Albuterol MDI"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tiotropium bromide DPI). Ringkasan klinis: K L A S I F I K A S I PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya disebabkan oleh pajanan gas atau partikel berbahaya Gejala ;  Sesak yang progresif dari waktu ke waktu, persisten dan diperberat dengan aktivitas fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Indacaterol-Glycopyrronium DPI kurang tepat karena Indacaterol- Glycopyrronium DPI Tidak tepat.",
+        "B": "BENAR. Tiotropium bromide DPI merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Fenoterol DPI kurang tepat karena Tidak tepat.",
+        "D": "SALAH. Budesonide DPI kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Albuterol MDI kurang tepat karena Tidak tepat."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 68 tahun datang ke IGD dengan keluhan sesak napas berat sejak 1 hari terakhir. Pasien tampak mengantuk dan sulit diajak berbicara. Pasien memiliki riwayat PPOK selama 10 tahun dan sering dirawat akibat eksaserbasi. Pada pemeriksaan didapatkan TD 90/60 mmHg, HR 118x/menit, RR 32x/menit, suhu 36,5°C, dan SpO₂ 82% FA. Auskultasi paru menunjukkan wheezing difus bilateral. Analisis gas darah menunjukkan pH: 7,30; PaCO₂ : 60 mmHg; PaO₂: 50 mmHg. Dokter akan memberikan terapi oksigen pada pasien. Target saturasi oksigen yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "100%",
+        "B": ">95%",
+        "C": ">80%",
+        "D": ">90%",
+        "E": ">85%"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (>90%). Ringkasan klinis: GAGAL NAPAS 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 DEFINISI Gagal napas → ketidakmampuan sistem pernapasan untuk mempertahankan suatu keadaan pertukaran udara antara atmosfer dengan sel-sel tubuh yang sesuai dengan kebutuhan normal Gagal napas terjadi bila : ;  PO2 arterial (PaO2) < 60 mmHg, atau ;  PCO2 arterial (PaCO2) > 45 mmHg, kecuali jika peningkatan PCO2 merupakan kompensasi dari alkalosis metabolic K L A S I F I K A S I KLASIFIKASI GAGAL NAPAS TIPE 1 GAGAL NAPAS TIPE 2 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 100% kurang tepat karena Kurang tepat.",
+        "B": "SALAH. >95% kurang tepat karena Kurang tepat.",
+        "C": "SALAH. >80% kurang tepat karena Kurang tepat.",
+        "D": "BENAR. >90% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. >85% kurang tepat karena Kurang tepat."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "No. 52 An. G, laki-laki usia 2 tahun, dibawa ke puskesmas dengan keluhan batuk pilek sejak 10 hari, disertai hidung berair banyak dan demam ringan. Ibu mengatakan batuk tidak disertai suara menggonggong dan tidak sesak, tetapi terkadang batuk sangat keras hingga menyebabkan pasien muntah. Tidak ada riwayat kejang. Riwayat imunisasi tidak lengkap. Pada pemeriksaan fisik didapatkan suhu 37,8°C, frekuensi napas sesuai usia, saturasi oksigen 98% udara ruangan, faring hiperemis ringan, sekret nasal meningkat, dan paru tanpa ronki atau wheezing. Apakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin per oral 7 hari",
+        "B": "Eritromisin per oral 14 hari",
+        "C": "Oseltamivir per oral 5 hari",
+        "D": "Salbutamol inhalasi bila batuk",
+        "E": "Antitusif opioid untuk menekan batuk"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak dengan riwayat imunisasi tidak lengkap yang mengalami batuk pilek berkepanjangan (10 hari) disertai serangan batuk berat hingga muntah (post-tussive vomiting) tanpa kelainan auskultasi paru khas mengarah pada pertusis. Infeksi Bordetella pertussis merusak epitel bersilia saluran napas dan menghasilkan toksin pertusis yang memicu refleks batuk paroksismal berat. Tatalaksana pilihan utama adalah antibiotik makrolida, yakni eritromisin per oral selama 14 hari (atau azitromisin 5 hari), disertai isolasi dan kemoprofilaksis kontak erat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoksisilin tidak efektif terhadap Bordetella pertussis karena bakteri tersebut memerlukan golongan makrolida untuk eradikasi intraseluler dan mukosa saluran napas.",
+        "B": "BENAR. Eritromisin per oral selama 14 hari merupakan antibiotik makrolida pilihan utama pada pertusis untuk mengeradikasi Bordetella pertussis dan mencegah penularan.",
+        "C": "SALAH. Oseltamivir merupakan antivirus untuk infeksi influenza dan tidak memiliki aktivitas terhadap bakteri penyebab pertusis.",
+        "D": "SALAH. Salbutamol inhalasi digunakan sebagai bronkodilator pada asma atau bronkiolitis, bukan terapi definitif untuk batuk paroksismal akibat pertusis.",
+        "E": "SALAH. Antitusif opioid dikontraindikasikan pada anak kecil karena berisiko menekan pusat pernapasan dan tidak mengatasi penyebab infeksi."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 56 tahun dibawa ke IGD karena sesak napas berat sejak 6 jam sebelum masuk rumah sakit. Pasien memiliki riwayat asma sejak remaja namun tidak rutin menggunakan obat pengontrol. Saat tiba di IGD pasien tampak gelisah, sulit berbicara, kemudian mulai mengantuk.Pemeriksaan fisik didapatkan TD 140/90 mmHg, nadi 118 x/menit, RR 34 x/menit, SpO₂ 84% tanpa oksigen. Auskultasi terdengar wheezing minimal. Analisis gas darah menunjukkan pH 7,18; PaCO₂ 72 mmHg; PaO₂ 58 mmHg. Tatalaksana yang tepat diberikan kepada pasien saat ini adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metilprednisolone IV",
+        "B": "Nebulisasi Formoterol-budesonide",
+        "C": "Ceftriaxone IV",
+        "D": "Pemasangan ventilator mekanik",
+        "E": "Suplementasi oksigen NRBM 15 lpm"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Pemasangan ventilator mekanik). Ringkasan klinis: GAGAL NAPAS 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 DEFINISI Gagal napas → ketidakmampuan sistem pernapasan untuk mempertahankan suatu keadaan pertukaran udara antara atmosfer dengan sel-sel tubuh yang sesuai dengan kebutuhan normal Gagal napas terjadi bila : ;  PO2 arterial (PaO2) < 60 mmHg, atau ;  PCO2 arterial (PaCO2) > 45 mmHg, kecuali jika peningkatan PCO2 merupakan kompensasi dari alkalosis metabolic K L A S I F I K A S I KLASIFIKASI GAGAL NAPAS TIPE 1 GAGAL NAPAS TIPE 2 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Metilprednisolone IV kurang tepat karena Tidak tepat karena pasien dalam kondisi ancaman gagal nafas sehingga pemasangan ventilator yang dibutuhkan saat ini.",
+        "B": "SALAH. Nebulisasi Formoterol-budesonide kurang tepat karena Tidak tepat karena pasien dalam kondisi ancaman gagal nafas sehingga pemasangan ventilator yang dibutuhkan saat ini.",
+        "C": "SALAH. Ceftriaxone IV kurang tepat karena Tidak tepat karena pasien dalam kondisi ancaman gagal nafas sehingga pemasangan ventilator yang dibutuhkan saat ini.",
+        "D": "BENAR. Pemasangan ventilator mekanik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Suplementasi oksigen NRBM 15 lpm kurang tepat karena Tidak tepat karena pasien dalam kondisi ancaman gagal nafas sehingga pemasangan ventilator yang dibutuhkan saat ini."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria 43 tahun datang ke IGD RS dengan keluhan utama sesak nafas hebat sejak 2 jam yg lalu. Keluhan disertai dengan batuk dan nyeri dada. Pasien sebelumya naik motor dan tertabrak mobil. Pada pemeriksaan fisik ditemukan pergerakan dinding dada bagian kanan tertinggal, auskultasi suara paru menghilang & terdapat peningkatan JVP. Pemeriksaan suhu tubuh 36,2 C, tekanan darah 120/90 mmHg, frekuensi napas 34 kali/menit. Dari pemeriksaan thorax ditemukan gambaran pleural white line. Terapi yang tepat diberikan untuk pasien saat ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intubasi",
+        "B": "Plester 3 sisi",
+        "C": "Suplementasi oksigen",
+        "D": "Needle thorakosintesis saja",
+        "E": "Chest tube dengan WSD"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Chest tube dengan WSD). Ringkasan klinis: K L A S I F I K A S I DEFINISI Kumpulan udara dalam rongga pleura dari dada antara paru-paru dan dinding dada PNEUMOTORAKS 4 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 McKnight CL, Burns B. Pneumothorax. [Updated 2020 Nov 16]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK441885/ ETIOLOGI FAKTOR RESIKO SPONTAN PRIMER TIDAK LANGSUNG ;  Traumatik ;  Spontan → primer dan sekunder ;  Merokok ;  Badan kurus dan tinggi pada orang sehat ;  Kehamilan ;  Sindrom Marfan ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Intubasi kurang tepat karena Intubasi dilakukan pada pasien dengan GCS <8.",
+        "B": "SALAH. Plester 3 sisi kurang tepat karena Plester 3 sisi merupakan terapi pada kasus open pneumotoraks.",
+        "C": "SALAH. Suplementasi oksigen kurang tepat karena Oksigen bukan terapi yang dibutuhkan saat ini karena penyebabnya bukan pada proses difusi udara melainkan karena adanya ketidakseimbangan tekanan dalam rongga dada.",
+        "D": "SALAH. Needle thorakosintesis saja kurang tepat karena Needle thorakosintesis merupakan terapi awal untuk mengurangi tekanan pada paru yang sakit RATNA3770.",
+        "E": "BENAR. Chest tube dengan WSD merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria berusia 67 tahun datang ke IGD dengan keluhan sesak napas dan batuk yang semakin parah selama 4 hari terakhir. Batuk dirasakan terus-menerus dengan jumlah dahak yang semakin banyak dan berubah warna dari putih menjadi kuning kental. Pasien juga mengalami demam ringan. Pasien memiliki riwayat merokok selama 50 tahun dan menghabiskan 1 bungkus rokok per hari. Pemeriksaan tanda vital menunjukkan TD 160/90, HR 97, RR 32, SpO2 82%, dan suhu 37,1°C. Pada pemeriksaan toraks tampak retraksi dan terdengar suara ronki serta wheezing di seluruh lapang paru. Pemeriksaan X-Ray menunjukkan gambaran sebagai berikut. Apa penatalaksanaan kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "SABA dan steroid → kurang lengkap",
+        "B": "SABA, SAMA, dan steroid → kurang lengkap",
+        "C": "SABA, SAMA, steroid, dan antibiotik → kurang lengkap",
+        "D": "Oksigenasi, SABA, SAMA, steroid, dan antibiotik",
+        "E": "Oksigenasi, SABA, SAMA, dan antibiotik → kurang lengkap"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien perokok kronis dengan perburukan sesak napas, produksi dahak meningkat, dahak purulen, serta SpO2 82% mengalami PPOK eksaserbasi akut derajat berat. Inflamasi akut saluran napas akibat infeksi memicu bronkospasme berat, hipersekresi mukus, dan gangguan pertukaran gas yang berujung pada hipoksemia. Penatalaksanaan menyeluruh di IGD mencakup pemberian oksigen terkontrol, kombinasi bronkodilator kerja singkat (SABA dan SAMA), kortikosteroid sistemik, serta antibiotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terapi SABA dan steroid tidak memadai tanpa oksigenasi untuk hipoksemia, SAMA, dan antibiotik.",
+        "B": "SALAH. Penambahan SAMA tetap kurang lengkap karena tidak menyertakan oksigen untuk SpO2 82% maupun antibiotik untuk sputum purulen.",
+        "C": "SALAH. Meskipun sudah mencakup bronkodilator, steroid, dan antibiotik, ketiadaan oksigenasi pada kondisi SpO2 82% membahayakan pasien.",
+        "D": "BENAR. Penatalaksanaan lengkap PPOK eksaserbasi akut berat dengan ketiga gejala kardinal dan hipoksemia terdiri dari oksigenasi terkontrol, SABA, SAMA, kortikosteroid sistemik, dan antibiotik.",
+        "E": "SALAH. Tanpa kortikosteroid sistemik, respons perbaikan inflamasi jalan napas pada eksaserbasi PPOK akut menjadi suboptimal."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn H usia 31 tahun datang ke poliklinik dengan keluhan badan dan mata tampak kuning. Diketahui bahwa Tn H adalah pasien TB dalam pengobatan kategori 1 fase intensif akhir bulan 1. Pasien mengaku batuk sudah berkurang meskipun BB belum bertambah. Dari pemeriksaan fisik TD 120/80; HR 88x/m; RR 22x/m; Suhu 37.2; SaO2 98%, sklera ikterik (+/+), CA ( -/-), rhonki minimal di kedua paru, S1S2 normal. Dilakukan p emeriksaan lab dan didapatkan SGOT & SGPT meningkat 5x dari batas normal. Apakah tatalaksana yang sesuai untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peningkatan dosis bronkodilator kerja pendek",
+        "B": "SABA + SAMA + Antibiotik",
+        "C": "O2 + SABA +  KS Sistemik + AB",
+        "D": "O2 + SABA + Metyhlxantine",
+        "E": "SABA + konsul ICU untuk intubasi 29. Seorang Wanita usia 51 tahun dibawa ke IGD RS karena sesak nafas sejak 2 jam yang lalu. Pasien juga mengalami demam tinggi, batuk dan nyeri tenggorokan sejak 5 hari yang lalu. Pasien juga mengalami demam tinggi, batuk dan nyeri tenggorokan sejak 5 hari yang lalu. Pasien adalah seorang peternak ayam dan 1 minggu yang lalu sem ua ternak mati karena terjangkit flu burung. Dari pemeriksaan fisik TD 135/97, HR 92x/m, RR 28x/m, Suhu 39.3oC, pemeriksaan thorax thonki (+/+), wheezing (-/-), X ray thorax ditemukan gambaran bronkopneumonia."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada batang soal, pasien mengalami drug-induced liver injury (DILI) akibat OAT lini pertama fase intensif yang ditandai sklera ikterik dan peningkatan SGOT/SGPT mencapai 5 kali batas atas normal. Secara klinis, tatalaksana utama DILI akibat OAT adalah menghentikan sementara seluruh OAT hepatotoksik (isoniazid, rifampisin, pirazinamid) hingga fungsi hati membaik dan gejala ikterus mereda sebelum dilakukan reintroduksi bertahap. Namun karena opsi A–E pada naskah ini tergeser dari skenario eksaserbasi PPOK/asma, opsi B dipilih sebagai regimen paling tepat dari kelompok opsi yang tersedia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peningkatan dosis bronkodilator kerja pendek ditujukan untuk obstruksi jalan napas ringan, bukan untuk kondisi hepatotoksisitas akibat OAT.",
+        "B": "SALAH. Kombinasi SABA, SAMA, dan antibiotik tanpa suplementasi oksigen dan kortikosteroid sistemik kurang lengkap untuk eksaserbasi akut berat dan juga tidak mengatasi hepatotoksisitas OAT.",
+        "C": "BENAR. Kombinasi oksigen, SABA, kortikosteroid sistemik, dan antibiotik merupakan tatalaksana standar paling tepat untuk blok opsi eksaserbasi akut PPOK/asma yang tercampur pada soal ini, meski tidak sesuai dengan skenario DILI akibat OAT pada batang soal.",
+        "D": "SALAH. Metilxantin memiliki indeks terapeutik sempit dengan risiko aritmia tinggi sehingga bukan pilihan lini pertama pada eksaserbasi akut dan tidak relevan untuk DILI.",
+        "E": "SALAH. Intubasi ICU hanya diindikasikan bila terjadi gagal napas mengancam nyawa, sementara teks tambahan pada opsi ini merupakan fragmen soal flu burung (H5N1)."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1004 Seorang pria usia 30 tahun datang ke puskesmas dengan keluhan batuk berdahak sejak 7 hari yang lalu. Keluhan batuk awalnya didahului oleh nyeri tenggorokan dan pilek ringan yang kini sudah membaik, tanpa disertai sesak nafas maupun demam. Pemeriksaan tanda vital didapatkan TD 120/80, HR 82, RR 20, T 37.0, SpO2 98%. Pemeriksaan fisik thoraks didapatkan suara napas vesikuler normal, tidak ditemukan wheezing, dan terdapat sedikit ronki yang hilang seketika setelah pasien diminta batuk. Apa terapi yang tepat bagi pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin + Asetilsistein",
+        "B": "Salbutamol + Ambroxol",
+        "C": "Dextromethorphan + Ambroxol",
+        "D": "Amoksisilin + Dextromethorphan",
+        "E": "Rujuk Poli paru untuk X-ray thorax 1.004 / 1.090"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Dextromethorphan + Ambroxol). Ringkasan klinis: Bronkitis Akut Definisi Etiologi ;  Peradangan pada bronkus menyebabkan hipersekresi mucus → batuk produktif ;  Faktor resiko (Asap rokok): ;  Infeksi virus, bakteri ;  Paparan iritan, polutan ;  Refleks gastroesofageal Manifestasi Klnis ;  Batuk berdahak ;  Demam ringan ;  Malaise ;  Myalgia ;  Rasa tidak nyaman di dada Manifestasi Klnis ;  Faring hiperemis ;  Ronki basah kasar 1.005 / 1.090 Bronkitis Akut Pemeriksaan Penunjang ;  Merupakan diagnosis klinis ;  Laboratorium (mild leukositosis) ;  Rontgen paru ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoksisilin + Asetilsistein kurang tepat pada kasus ini (Tidak perlu antibiotic jika tidak ada infeksi bacterial akut).",
+        "B": "SALAH. Salbutamol + Ambroxol kurang tepat pada kasus ini (Tidak ada keperluan bronkodilator).",
+        "C": "BENAR. Dextromethorphan + Ambroxol merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. Amoksisilin + Dextromethorphan kurang tepat pada kasus ini (→ Tidak perlu antibiotic jika tidak ada infeksi bacterial akut).",
+        "E": "SALAH. Rujuk Poli paru untuk X-ray thorax 1.004 / 1.090 kurang tepat pada kasus ini (Tidak ada indikasi klinis untuk di x-ray terlebih dahulu 1.007 / 1.090)."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Anak perempuan usia 10 bulan, datang dibawa ibunya ke RS karena sesak napas. Terdapat riwayat demam tinggi sejak 5 hari yang lalu, Sejak 3 hari ini, anak mulai batuk disertai dahak dan tampak sesak. Pada pemeriksaan fisik didapatkan anak tampak sesak, compos mentis, nadi 130x/menit, RR 60x/menit, suhu 38.9 C, SpO2 95%, napas cuping hidung (+), sianosis (-), retraksi subkostal (+), suara napas terdengar vesikuler (+/+), ronkhi basah halus (+/+), jantung dalam batas normal. Apakah tatalaksana yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ampisilin 50 mg/kg IV, 4x/hari",
+        "B": "Ceftriaxone 80 mg/kg/hari IV",
+        "C": "Amoxicillin 40 mg/kg/kali IV, 2x/hari",
+        "D": "Ampisilin 50 mg/kg IV, 4x/hari dan Gentamisin 7,5 mg/kg/hari",
+        "E": "Amoxicillin 40 mg/kg/kali PO, 2x/hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Amoxicillin 40 mg/kg/kali PO, 2x/hari). Ringkasan klinis: K L A S I F I K A S I Pneumonia adalah infeksi akut parenkim paru yang meliputi alveolus dan jaringan interstitial. World Health Organization (WHO) mendefinisikan pneumonia hanya berdasarkan penemuan klinik yang didapat pada pemeriksaan inspeksi dan frekuensi pernapasan Sumber : Pedoman Pelayanan Medik IDAI, 2011 PNEUMONIA 4 K L A S I F I K A S I ETIOLOGI ;  S. pneumoniae (tersering) ;  Respiratory Syncytial Virus (RSV) tersering pada anak <3 tahun ;  Adenovirus ;  Parainfluenza virus dan influenza virus. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ampisilin 50 mg/kg IV, 4x/hari kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Ceftriaxone 80 mg/kg/hari IV kurang tepat karena Lini kedua pada pneumonia berat Skenario di atas merupakan kasus pneumonia tanpa gejala berat. Tatalaksana yang paling tepat adalah pemberian amoxicillin 40 mg/kg/kali, 2x/hari secara PO..",
+        "C": "SALAH. Amoxicillin 40 mg/kg/kali IV, 2x/hari kurang tepat karena Rute pemberian tidak tepat.",
+        "D": "SALAH. Ampisilin 50 mg/kg IV, 4x/hari dan Gentamisin 7,5 mg/kg/hari kurang tepat karena Pneumonia berat.",
+        "E": "BENAR. Amoxicillin 40 mg/kg/kali PO, 2x/hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan 55 tahun dating ke IGD rumah sakit dengan keluhan utama batuk berdahak kuning kental yang dirasakan sejak 1 minggu yang lalu. Keluhan disertai nyeri dada dan demam. Pasien memiliki Riwayat diabetes tidak terkontrol. Pada pemeriksaan fisik didapatkan TD 110/70 mmHg, Nadi 80x/menit, RR 26x/menit, suhu 38,7°C. Pada perkusi ditemukan suara pekak. Pemeriksaan foto thorak didapatkan gambaran infiltrate pada lapang paru kanan. Dari pemeriksaan radiologi ditemukan konsolidasi dengan air bronchogram. Tatalaksana pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Levofloxacin 750mg/hari",
+        "B": "Amoksisilin 1 gr / 8 jam",
+        "C": "Doksisiklin 100 mg / 12 jam",
+        "D": "Azitromisin 500 mg",
+        "E": "Klartiromisin 500 mg/12 jam"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Levofloxacin 750mg/hari). Ringkasan klinis: DEFINISI Suatu peradangan paru yang disebabkan oleh mikroorganisme (bakteri, virus, jamur, parasite) Sumber : Pneumonia Komunitas : Pedoman Diagnosis dan Penatalaksanaan di Indonesia. PDPI. 2014 PNEUMONIA KOMUNITAS 4 MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK PEMERIKSAAN LABORATORIUM ;  Demam ;  Menggigil ;  Batuk dengan dahak mukoid atau purulen ;  Sesak napas ;  Nyeri dada ;  Inspeksi → asimetris, bagian yang sakit tertinggal waktu bernapas ;  Palpasi → fremitus dapat mengeras ;  Perkusi → redup ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Levofloxacin 750mg/hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Amoksisilin 1 gr / 8 jam kurang tepat karena Amoksisilin 1 gr/8 jam Merupakan terapi pneumonia tanpa komorbid.",
+        "C": "SALAH. Doksisiklin 100 mg / 12 jam kurang tepat karena Merupakan terapi pneumonia tanpa komorbid.",
+        "D": "SALAH. Azitromisin 500 mg kurang tepat karena Merupakan terapi pneumonia tanpa komorbid.",
+        "E": "SALAH. Klartiromisin 500 mg/12 jam kurang tepat karena Merupakan terapi pneumonia tanpa komorbid."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 65 tahun datang ke IGD dengan keluhan sesak napas yang semakin memberat sejak 2 jam terakhir. Pasien memiliki riwayat batuk berdahak dan sesak yang berulang sejak beberapa tahun terakhir. Pasien merupakan perokok berat dengan riwayat merokok 2 bungkus/hari selama 30 tahun. Pada pemeriksaan didapatkan GCS 232;TD 100/70 mmHg; HR 110x/menit;RR 40x/menit; T 36,7°C; SpO₂ 84% FA. Tampak penggunaan otot bantu napas dan retraksi dinding dada, perkusi hipersonor bilateral, dan suara napas vesikuler menurun bilateral Hasil BGA: pH 7,05; PaCO₂ 82 mmHg; HCO₃⁻ 21 mEq/L; PaO₂ 48 mmHg; Leukosit 7.800 sel/mm³.Tatalaksana awal yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan pemeriksaan BGA ulang sebelum memberikan terapi",
+        "B": "Pemberian LAMA sebagai terapi pemeliharaan",
+        "C": "Pemberian LABA sebagai terapi pemeliharaan",
+        "D": "Pemberian antibiotik empiris",
+        "E": "Ventilasi mekanik invasif dengan intubasi endotrakeal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Ventilasi mekanik invasif dengan intubasi endotrakeal). Ringkasan klinis: EKSASERBASI PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS Kondisi akut yang berhubungan dengan peningkatan inflamasi saluran napas, sesak napas, peningkatan produksi mukus dan airtrapping yang membutuhkan terapi tambahan ;  Sesak napas meningkat ;  Produksi sputum meningkat ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melakukan pemeriksaan BGA ulang sebelum memberikan terapi kurang tepat karena Tidak tepat karena ini merupakan pemeriksaan yang digunakan untuk mengukur kadar Ph, O2 dan CO2.",
+        "B": "SALAH. Pemberian LAMA sebagai terapi pemeliharaan kurang tepat karena Tidak tepat, karena pada kondisi ini dibutuhkan terapi yang kerjanya cepat.",
+        "C": "SALAH. Pemberian LABA sebagai terapi pemeliharaan kurang tepat karena Tidak tepat, karena pada kondisi ini dibutuhkan terapi yang kerjanya cepat.",
+        "D": "SALAH. Pemberian antibiotik empiris kurang tepat karena Tidak tepat karena leukosit pasien masih normal.",
+        "E": "BENAR. Ventilasi mekanik invasif dengan intubasi endotrakeal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Perempuan usia 35 tahun datang ke IGD dengan keluhan luka bakar saat memasak di dapur. Pasien datang diantar temannya, saat datang pasien mengeluh pusing dan sesak. Wajah dan kulit pasien berwarna merah seperti buah cherry. Pasien sempat batuk dan mengeluarkan dahak berwarna kehitaman seperti jelaga. Pasien berada di dapur, tanpa ventilasi. Pada pemeriksaan fisik didapatkan pasien somnolen, TD 90/60, Nadi 100 x/menit reguler, RR 40x/menit, suhu 37,5 derajat, saturasi 91% room air. Apakah tatalaksana yang bisa diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intubasi",
+        "B": "Rescue breathing",
+        "C": "Nebulisasi",
+        "D": "Pemberian oksigen high flow",
+        "E": "Kardioversi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Intubasi). Ringkasan klinis: K L A S I F I K A S I ETIOLOGI MANIFESTASI KLINIS LOOK LISTEN Inhalasi dari gas panas dan produk pembakaran dari api dapat menyebabkan trauma terhadap saluran pernapasan. Inhalasi dari produk pembakaran juga dapat menyebabkan efek toksik pada tubuh baik lokal maupun sistemik. ;  Luka bakar pada wajah ;  Bulu hidung tampak terbakar ;  Sputum berjelaga ;  Cuping hidung membesar ;  Sesak napas ;  Retraksi trakea ;  Retraksi supraclavicular ;  Retraksi intercostal ;  Suara serak ;  Batuk kasar ;  Stridor inspiratoir ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Intubasi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Rescue breathing kurang tepat karena Merupakan tatalaksana di mana didapatkan tanda gagal nafas yang ditandai dengan tidak adekuatnya suara nafas.",
+        "C": "SALAH. Nebulisasi kurang tepat karena Merupakan tatalaksana yang diberikan untuk pasien sesak dengan penyebab konstriksi bronkus seperti asma.",
+        "D": "SALAH. Pemberian oksigen high flow kurang tepat karena Merupakan tatalaksana di mana didapatkan tanda gagal nafas tanpa risiko obstruksi jalan napas.",
+        "E": "SALAH. Kardioversi kurang tepat karena Merupakan tatalaksana yang diberikan kepada pasien dengan gangguan irama jantung yang abnormal UCIT8483."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang anak berusia 3 tahun datang dengan keluhan utama batuk berdahak sejak 1 bulan terakhir. Batuk terkadang disertai darah. Keluarga pasien mengaku bahwa pasien tidak nafsu makan akhir – akhir ini dan mengalami penurunan berat badan. Ibu pasien mengatakan saat berusia 1 bulan seluruh badan pasien berwarna kuning. Selain itu juga terdapat Riwayat meconium yang tidak langsung keluar dalam 24 jam kelahiran. Pemeriksaan fisik TD 120/80 mmHg, HR 100 x/menit, RR 20 x/menit, T 36,6˚C serta barrel chest dan ronkhi. Dari pemeriksaan radiologis ditemukan hiperinflasi, diafragma mendatar, dinding bronkus menebal. Apakah pilihan terapi yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anti tuberkulosis",
+        "B": "Anti jamur",
+        "C": "Antibiotik",
+        "D": "Anti piretik",
+        "E": "Anti virus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Antibiotik). Ringkasan klinis: DEFINISI Fibrosis kistik adalah kelainan genetic yang bersifat resesif heterogen dengan gambaran patobiologik yang mencerminkan mutase pada gen CFTR (Cystic Fibrosis Transmembrane Conductance) FIBROSIS KISTIK 1 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 Yu E, Sharma S. Cystic Fibrosis. [Updated 2020 Aug 10]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anti tuberkulosis kurang tepat karena Tidak tepat karena diagnosis pasien adalah kistik fibrosis yang diakibatkan mutase gen CFTR.",
+        "B": "SALAH. Anti jamur kurang tepat karena Tidak tepat karena diagnosis pasien adalah kistik fibrosis yang diakibatkan mutase gen CFTR.",
+        "C": "BENAR. Antibiotik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Anti piretik kurang tepat karena Tidak tepat karena diagnosis pasien adalah kistik fibrosis yang diakibatkan mutase gen CFTR.",
+        "E": "SALAH. Anti virus kurang tepat karena Tidak tepat karena diagnosis pasien adalah kistik fibrosis yang diakibatkan mutase gen CFTR."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 69 tahun datang ke IGD RS dengan keluhan sesak nafas sejak 5 jam yang lalu. Pasien juga mengeluh demam (+), batuk (+) dengan dahak kehijauan sejak 3 hari yang lalu. Pasien memiliki riwayat merokok saat masih muda. Pemeriksaan tanda vital : TD 137/98, HR 92x/m, RR 26x/m, Suhu 38.3C, SaO2 91% dari pemeriksaan thorax ditemukan barrel chest (+), rhonki (+/+), wheezing (+/+) S1S2 reguler, murmum (-). Apakah terapi yang tepat untuk pasien tersebut? (UKMPPD Batch Februari 2021)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkodilator , kortikosteroid dan antibiotik",
+        "B": "Bronkodilator , sel mast inhibitor dan analgesik",
+        "C": "Bronkodilator , antihistamin dan antibiotik",
+        "D": "Bronkodilator , kortikosteroid dan analgesik",
+        "E": "Bronkodilator , mukolitik, antibiotik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Bronkodilator , kortikosteroid dan analgesik). Ringkasan klinis: PENY AKIT P ARU OBSTRUKTIF Limitasi Aliran Udara Ekspirasi Ireversibel Keluhan Progresif PPOK Reversibel Keluhan Bervariasi Asma Asthma COPD Overlap K L A S I F I K A S I PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFEST ASI KLINIS PPOK adalah penyakit yang umum, dapat dicegah, dan dapat ditangani, yang memiliki karakteristik gejala pernapasan yang menetap dan keterbatasan aliran udara, dikarenakan abnormalitas saluran napas dan/atau alveolus yang biasanya diseb.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkodilator , kortikosteroid dan antibiotik kurang tepat karena Observasi Apabila sudut Cobb <20°.",
+        "B": "SALAH. Bronkodilator , sel mast inhibitor dan analgesik kurang tepat karena Penggunaan dennis brown Pada CTEV.",
+        "C": "SALAH. Bronkodilator , antihistamin dan antibiotik kurang tepat karena Penggunaan figure of eight Pada Fraktur klavikula.",
+        "D": "BENAR. Bronkodilator , kortikosteroid dan analgesik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Bronkodilator , mukolitik, antibiotik kurang tepat karena Operasi Apabila sudut Cobb >40°."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "© FDI2020 Seorang laki-laki usia 34 tahun datang ke puskesmas. Laki-laki tersebut merupakan staf laboratorium swasta dan berniat memberikan uang jasa kepada dokter puskesmas karena sudah mengirimkan pasien untuk melakukan pemeriksaan HbA1C selama ini ke laboratorium mereka. Laki-laki tersebut juga menjanjikan bonus menarik apabila dokter tetap mengirim pasien untuk pemeriksaan yang lain ke laboratorium mereka. Apakah tindakan yang tepat untuk dilakukan dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menerima tanpa menghitung uang tersebut dan menjanjikan pasien lagi",
+        "B": "Menolak uang tersebut namun akan menerima bonus yang akan datang",
+        "C": "Menerima uang tersebut bila jumlahnya cocok serta bonus yang akan datang",
+        "D": "Menolak tanpa menghitung uang tersebut dan tidak akan menerima bonus",
+        "E": "Menerima dan menyumbangkan uang tersebut ke panti sosial"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Menolak tanpa menghitung uang tersebut dan tidak akan menerima bonus). Ringkasan klinis: B. Menolak tanpa menghitung uang tersebut dan tidak akan menerima bonus Keyword: ;  Laki-laki tersebut merupakan staf laboratorium swasta dan berniat memberikan uang jasa kepada dokter puskesmas karena sudah mengirimkan pasien untuk melakukan pemeriksaan HbA1C selama ini ke laboratorium mereka. ;  Laki-laki tersebut juga menjanjikan bonus menarik apabila dokter tetap mengirim pasien untuk pemeriksaan yang lain ke laboratorium mereka. Apakah tindakan yang tepat untuk dilakukan dokter tersebut? Kode Etik Kedokteran ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menerima tanpa menghitung uang tersebut dan menjanjikan pasien lagi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Menolak uang tersebut namun akan menerima bonus yang akan datang tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Menerima uang tersebut bila jumlahnya cocok serta bonus yang akan datang tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "BENAR. Menolak tanpa menghitung uang tersebut dan tidak akan menerima bonus merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Menerima dan menyumbangkan uang tersebut ke panti sosial tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang wanita 67 tahun datang ke Rumah Sakit dengan keluhan mual dan muntah terus menerus sejak 3 hari yang lalu. Keluhan dirasakan memberat dengan makan. Pasien juga mengatakan badan dan mata tampak sedikit kuning. Riwayat demam disangkal. Keluhan muncul setelah pasien mengkonsumsi obat anti tuberkulosis lini pertama. Pemeriksaan tanda vital didapatkan TD 128/73, HR 70, RR 20, SPO2 99%, dan T 36,6. Pada pemeriksaan fisik ditemukan sklera ikterik pada kedua mata. Dokter mencurigai pasien mengalami gangguan fungsi liver akibat OAT. Manakah obat berikut yang paling mungkin memicu keluhan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rifampisin dan isoniazid",
+        "B": "Etambutol dan streptomisin",
+        "C": "Pirazinamid dan etambutol",
+        "D": "Isoniazid dan etambutol",
+        "E": "Rifampisin dan streptomisin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami mual, muntah, dan sklera ikterik tanpa demam setelah mengonsumsi OAT lini pertama, yang menandakan terjadinya Drug-Induced Liver Injury (DILI) akibat OAT. Obat antituberkulosis lini pertama yang bersifat hepatotoksik adalah pirazinamid, isoniazid, dan rifampisin, sedangkan etambutol dan streptomisin relatif aman bagi hepar. Tatalaksana awal adalah menghentikan sementara seluruh OAT yang bersifat hepatotoksik dan memantau fungsi hati hingga membaik sebelum dilakukan reintroduksi bertahap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Di antara OAT lini pertama, rifampisin dan isoniazid (bersama pirazinamid) merupakan obat yang bersifat hepatotoksik dan paling sering memicu hepatitis imbas obat (DILI) pada pasien yang sedang menjalani terapi TB.",
+        "B": "SALAH. Etambutol menimbulkan efek samping utama neuritis optik sedangkan streptomisin bersifat ototoksik dan nefrotoksik.",
+        "C": "SALAH. Meskipun pirazinamid memiliki potensi hepatotoksisitas tinggi, etambutol tidak bersifat hepatotoksik sehingga kombinasi keduanya bukan pasangan pemicu utama gangguan hepar.",
+        "D": "SALAH. Isoniazid bersifat hepatotoksik, namun etambutol tidak menyebabkan kerusakan sel hati melainkan toksisitas okular.",
+        "E": "SALAH. Streptomisin bersifat nefrotoksik dan ototoksik (gangguan saraf kranial VIII), bukan hepatotoksik."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "No. 73 Seorang wanita berusia 47 tahun datang ke Puskesmas dengan keluhan batuk berdahak sejak 1 minggu yang lalu. Dahaknya berwarna putih kental. Awalnya batuk disertai demam, tetapi sekarang demamnya sudah berkurang. Pasien sering bepergian dengan angkutan umum dan terpapar asap kendaraan. Pasien tidak memiliki riwayat alergi. Pemeriksaan tanda vital menunjukkan TD 102/85, HR 81, RR 24, SpO2 99%, dan suhu 37,2°C. Pada pemeriksaan auskultasi paru terdengar ronki basah kasar dan wheezing saat ekspirasi pada area parasternal. Apa tatalaksana untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Deksametason saja",
+        "B": "salbutamol & N-asetilsistein",
+        "C": "Cetirizine & N-asetilsistein",
+        "D": "Salbutamol & cetirizine",
+        "E": "Salbutamol saja"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami batuk berdahak putih kental selama 1 minggu pascademam dengan riwayat pajanan polusi asap kendaraan, tanpa riwayat alergi, serta ditemukan ronki basah kasar dan wheezing ekspiratoir parasternal yang khas untuk bronkitis akut. Inflamasi mukosa bronkus pascainfeksi atau iritan memicu hipersekresi mukus dan hiperreaktivitas bronkus ringan tanpa memerlukan antibiotik rutin. Tatalaksana simtomatik utama berupa bronkodilator (salbutamol) untuk meredakan mengi dan mukolitik (N-asetilsistein) untuk mempermudah pengeluaran dahak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian deksametason tunggal tidak mengatasi bronkospasme dan sekret kental pada bronkitis akut, serta steroid sistemik tidak diindikasikan secara rutin.",
+        "B": "BENAR. Kombinasi salbutamol sebagai bronkodilator untuk mengatasi wheezing dan N-asetilsistein sebagai mukolitik untuk mengencerkan dahak kental merupakan terapi simtomatik yang paling sesuai.",
+        "C": "SALAH. Cetirizine tidak diperlukan karena pasien tidak memiliki riwayat alergi dan keluhan dipicu iritasi saluran napas akut.",
+        "D": "SALAH. Kombinasi salbutamol dan cetirizine kurang tepat karena antihistamin tidak mengatasi hipersekresi mukus kental pada bronkitis non-alergi.",
+        "E": "SALAH. Salbutamol saja hanya meredakan bronkokonstriksi tetapi tidak membantu mengencerkan dahak putih kental yang menumpuk."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 28 tahun datang ke UGD dengan keluhan sesak nafas dan batuk sejak 3 bulan lalu. Sesak bersifat kambuh – kambuhan dan sering muncul terutama pada pagi hari atau dini hari. Pasien tidak pernah merokok dan pada saat bernafas sering terdengar suara “ngik-ngik”. Dalam seminggu, keluhan muncul sekitar 1 hari lamanya dan tidak pernah ada gejala malam. Pemeriksaan fisik TD 120/80 mmHg, nadi 82x/m, RR 28x/m, suhu 37 C. auskultasi wheezing (+). Apakah pilihan terapi yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fenoterol-salbutamol",
+        "B": "Budesonide-salbutamol",
+        "C": "Budesonide-fenoterol",
+        "D": "Fluticason-budesonide",
+        "E": "Budesonide-formoterol"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Budesonide-formoterol). Ringkasan klinis: K L A S I F I K A S I ASMA DEFINISI MANIFESTASI KLINIS Asma adalah penyakit heterogen, biasanya ditandai dengan inflamasi kronis saluran napas ;  Riwayat gejala pernapasan seperti wheezing, napas pendek, dada sesak dan batuk, yang bervariasi sepanjang waktu dan variasi dalam intensitas, dan ;  Expiratory airflow limitation yang bervariasi Sumber : Global Strategy for Asthma Management and Prevention (2021 Update) 4 ASMA DIAGNOSIS GEJALA KARAKTERISTIK Wheezing, batuk, sesak napas, dada tertekan, produksi sputum ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenoterol-salbutamol kurang tepat karena Keduanya merupakan SABA sehingga bukan merupakan pilihan terapi.",
+        "B": "SALAH. Budesonide-salbutamol kurang tepat karena Pasien mengalami asma dengan derajat intermiten. Sehingga pilihan terapi masuk ke jenjang 1 yaitu kombinasi antara steroid dan LABA.",
+        "C": "SALAH. Budesonide-fenoterol kurang tepat karena Budesonide-salbutamol Kombinasi dengan SABA bukan merupakan pilihan terapi pada kasus ini.",
+        "D": "SALAH. Fluticason-budesonide kurang tepat karena Keduanya merupakan steroid sehingga bukan merupakan pilihan terapi.",
+        "E": "BENAR. Budesonide-formoterol merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 56 tahun dibawa ke IGD dengan keluhan penurunan kesadaran sejak 2 jam yang lalu. Sebelumnya pasien tampak gelisah dan sesak napas. Pasien memiliki riwayat dirawat di ICU selama 3 hari terakhir karena pneumonia berat. Pada pemeriksaan fisik didapatkan TD 90/60 mmHg, HR 120x/m, RR 32x/menit, T 36,7 dan saturasi 70%. Akral pasien dingin. Dari pemeriksaan spirometri didapatkan hasil PO2 45 mmHg, PaCO2 35 mmHg, pH 7,46. Dokter berniat memberikan terapi oksigen kepada pasien. Berapakah target saturasi yang tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": ">97%",
+        "B": ">94%",
+        "C": ">88%",
+        "D": ">90%",
+        "E": ">80%"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (>90%). Ringkasan klinis: GAGAL NAPAS 3B Sumber : Buku Ajar Ilmu Penyakit Dalam. 6th Ed. 2014 DEFINISI Gagal napas → ketidakmampuan sistem pernapasan untuk mempertahankan suatu keadaan pertukaran udara antara atmosfer dengan sel-sel tubuh yang sesuai dengan kebutuhan normal Gagal napas terjadi bila : ;  PO2 arterial (PaO2) < 60 mmHg, atau ;  PCO2 arterial (PaCO2) > 45 mmHg, kecuali jika peningkatan PCO2 merupakan kompensasi dari alkalosis metabolic K L A S I F I K A S I KLASIFIKASI GAGAL NAPAS TIPE 1 GAGAL NAPAS TIPE 2 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. >97% kurang tepat karena Kurang tepat.",
+        "B": "SALAH. >94% kurang tepat karena Kurang tepat.",
+        "C": "SALAH. >88% kurang tepat karena Kurang tepat.",
+        "D": "BENAR. >90% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. >80% kurang tepat karena Kurang tepat."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Ny. P usia 45 tahun, datang ke Puskesmas untuk kontrol rutin penyakit paru. Pasien mengeluhkan kondisi yang sudah membaik, namun masih terdapat batuk berdahak yang cukup mengganggu dan sulit dikeluarkan. Pasien memiliki riwayat bronkiektasis. Pada pemeriksaan tanda vital didapatkan TD 110/70 mmHg, HR 79 x/menit, RR 23 x/menit, suhu 36,9°C, dan saturasi oksigen 97%. Pemeriksaan fisik menunjukkan suara napas vesikular dengan ronki kasar di kedua lapang paru, terutama di area hilus. Tidak ditemukan tanda distress pernapasan atau komplikasi lainnya. Manakah tatalaksana non-farmakologi yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pursed lip breathing",
+        "B": "Postural drainage",
+        "C": "Isometric breathing training",
+        "D": "Latihan treadmil intensitas aerobik ringan-sedang",
+        "E": "Suctioning trakeal berkala"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dengan riwayat bronkiektasis datang dalam kondisi stabil namun masih mengalami batuk berdahak yang sulit dikeluarkan dengan ronki kasar di area hilus. Pada bronkiektasis, dilatasi bronkus ireversibel menyebabkan gangguan bersihan mukosilier dan penumpukan sekret yang memicu infeksi berulang. Terapi non-farmakologi utama adalah teknik bersihan jalan napas (airway clearance), terutama postural drainage yang memanfaatkan posisi gravitasi untuk memfasilitasi drainase dahak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pursed lip breathing bermanfaat mengurangi air trapping dan sesak pada pasien PPOK atau emfisema, tetapi bukan teknik utama untuk membersihkan sekret kental yang menumpuk pada bronkiektasis.",
+        "B": "BENAR. Postural drainage merupakan teknik fisioterapi dada berbasis gravitasi yang paling tepat sebagai tatalaksana non-farmakologi untuk membantu mengalirkan dan mengeluarkan sekret berlebih pada bronkiektasis.",
+        "C": "SALAH. Latihan pernapasan isometrik tidak berfokus pada mobilisasi dan drainase mukus dari saluran napas yang mengalami dilatasi bronkus.",
+        "D": "SALAH. Latihan aerobik treadmill membantu kebugaran kardiorespirasi umum, namun tidak seefektif teknik bersihan jalan napas (airway clearance) seperti postural drainage untuk mengeluarkan sekret di area hilus.",
+        "E": "SALAH. Suctioning trakeal berkala bersifat invasif dan hanya diindikasikan pada pasien dengan jalan napas buatan atau penurunan refleks batuk berat, bukan pasien stabil di Puskesmas."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki 52 th, datang ke poli paru dengan keluhan batuk berdahak kental sejak 1 minggu yang lalu. Keluhan batuk berdahak sudah sering berulang selama 1 tahun terakhir ini dengan dahak yang berwarna kuning terutama pagi hari. Pasien tidak punya riwayat merokok. Hasil pemeriksaan fisisk TD 130/80, N 98x/m, RR 20x/m, T.ax 37 C, ronki pada basal paru kiri. Kemudian dilakukan pemeriksan foto thorax didapatkan gambaran honeycomb appearance. Apakah diagnosis dan terapi non farmakologi pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkiektasis, mucolytic drugs",
+        "B": "PPOK, fisioterapi dada",
+        "C": "TB, OAT katagori 1",
+        "D": "Bronkiektasis, Fisioterapi dada",
+        "E": "PPOK, LABA inhaler"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Bronkiektasis, Fisioterapi dada). Ringkasan klinis: BRONKIEKTASIS DEFINISI Bronkiektasis adalah suatu penyakit yang ditandai dengan adanya dilatasi dan distorsi bronkus lokal yang bersifat patologis dan berjalan kronik, persisten atau ireversibel. Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 3B MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK ;  Batuk produktif kronik ;  Sputum banyak terutama pagi hari (sputum 3 lapis) ;  Hemoptisis ;  Sesak Napas ;  Demam Berulang ;  Sianosis ;  Jari Tabuh ;  Ronki basah pada lobus bawah ;  Wheezing BRONKIEKTASIS PENCITRAAN ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bronkiektasis, mucolytic drugs kurang tepat karena Terapi yang tepat adalah fisioterapi.",
+        "B": "SALAH. PPOK, fisioterapi dada kurang tepat karena Diagnosis tidak tepat.",
+        "C": "SALAH. TB, OAT katagori 1 kurang tepat karena Diagnosis tidak tepat karena pada foto thorax gambaran khas adalah infiltrate pada bagian apex.",
+        "D": "BENAR. Bronkiektasis, Fisioterapi dada merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. PPOK, LABA inhaler kurang tepat karena Diagnosis tidak tepat."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 62 tahun datang ke IGD dengan keluhan sesak napas berat yang muncul tiba-tiba sejak 1 jam sebelum masuk rumah sakit. Pasien tampak gelisah dan sulit berbicara dalam kalimat panjang. Pada pemeriksaan fisik didapatkan TD 85/60 mmHg, HR 125 x/menit, RR 36 x/menit, SpO₂ 87% Pemeriksaan thoraks, gerakan dinding dada kiri menurun, deviasi trakea ke kanan, perkusi hemitoraks kiri hipersonor, suara napas kiri sangat menurun. Apakah tatalaksana awal yang paling tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Foto toraks posisi AP segera",
+        "B": "Needle decompression di ICS II linea midklavikula",
+        "C": "Intubasi endotrakeal dan ventilasi mekanik",
+        "D": "Chest tube thoracostomy di ICS V linea aksilaris anterior",
+        "E": "Perikardiosintesis segera"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Intubasi endotrakeal dan ventilasi mekanik). Ringkasan klinis: DEFINISI Kumpulan udara dalam rongga pleura dari dada antara paru-paru dan dinding dada PNEUMOTORAKS 4 Sumber : Buku Ajar Ilmu Penyakit Dalam. 6 ed. 2014 McKnight CL, Burns B. Pneumothorax. [Updated 2020 Nov 16]. StatPearls Publishing; 2021 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK441885/ ETIOLOGI FAKTOR RESIKO SPONTAN PRIMER TIDAK LANGSUNG ;  Traumatik ;  Spontan → primer dan sekunder ;  Merokok ;  Badan kurus dan tinggi pada orang sehat ;  Kehamilan ;  Sindrom Marfan ;  COPD ;  Asthma ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Foto toraks posisi AP segera kurang tepat karena Atresia jejenum Triple bubble appearance.",
+        "B": "SALAH. Needle decompression di ICS II linea midklavikula kurang tepat karena Stenosis pilorus hipertrofi Single bubble appearance.",
+        "C": "BENAR. Intubasi endotrakeal dan ventilasi mekanik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Chest tube thoracostomy di ICS V linea aksilaris anterior kurang tepat karena Intususepsi Pseudoportio pada DRE.",
+        "E": "SALAH. Perikardiosintesis segera kurang tepat karena Atresia duodenum Double bubble appearance."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun datang ke puskesmas dengan keluhan batuk berdahak selama 6 minggu disertai penurunan berat badan, keringat malam, dan demam hilang timbul. Pemeriksaan fisik menunjukkan ronki pada apeks paru kanan. Dokter melakukan pemeriksaan Tes Cepat Molekuler (TCM) dan didapatkan hasil Mycobacterium tuberculosis detected dan Rifampicin resistance. Pasien belum pernah menjalani pengobatan tuberkulosis sebelumnya. Apa tindakan selanjutnya yg akan dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulai OAT kategori 1 sambil menunggu hasil kultur",
+        "B": "Menambahkan streptomisin pada regimen OAT kategori 1",
+        "C": "Pemeriksaan uji kepekaan LPA lini kedua",
+        "D": "Cek sputum BTA",
+        "E": "Lakukan rujukan untuk pemeriksaan foto thorax"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Pemeriksaan uji kepekaan LPA lini kedua). Ringkasan klinis: TUBERKULOSIS PARU Sumber : Keputusan Menteri Kesehatan RI Nomor HK.01.07/MENKES/755/2019 Tentang Pedoman Nasional Pelayanan Kedokteran Tata Laksana Tuberkulosis 4 ETIOLOGI MANIFESTASI KLINIS Mycobacterium tuberculosis, berbentuk batang dan bersifat tahan asam sehingga dikenal dengan Basil Tahan Asam (BTA) ;  Batuk > 2 minggu ;  Batuk berdahak ;  Batuk berdahak dapat bercampur darah ;  Dapat disertai nyeri dada ;  Sesak napas ;  Malaise ;  Penurunan berat badan ;  Penurunan nafsu makan ;  Menggigil ;  Demam ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memulai OAT kategori 1 sambil menunggu hasil kultur kurang tepat karena Resistensi rifampisin pada TCM sudah cukup untuk mengarahkan pasien sebagai RR-TB sehingga OAT lini pertama tidak lagi menjadi pilihan..",
+        "B": "SALAH. Menambahkan streptomisin pada regimen OAT kategori 1 kurang tepat karena Bukan terapi standar untuk RR/MDR-TB..",
+        "C": "BENAR. Pemeriksaan uji kepekaan LPA lini kedua merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Cek sputum BTA kurang tepat karena BTA berguna untuk menilai derajat infeksius, tetapi hasil TCM sudah cukup untuk menegakkan diagnosis dan menentukan terapi awal..",
+        "E": "SALAH. Lakukan rujukan untuk pemeriksaan foto thorax kurang tepat karena foto thorax tidak bisa mengetahui resistensi OAT yang lain."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 3 tahun datang diantar ibunya ke IGD RS karena tampak kesulitan bernapas. Anak memiliki Riwayat tidak mau makan sejak 2 hari yang lalu karena merasa nyeri jika menelan. Anak juga mengalami demam sejak 4 hari yang lalu. Keluhan batuk pilek disangkal. Pemeriksaan fisik HR 124x/menit, RR 34x/menit, T 38 C, SpO2 96%, tampak air liur menetes. Pemeriksaan fisik paru tidak ada kelainan. Pemeriksaan rontgen cervical lateral didapat thumb sign (+). Apakah tindakan yang tepat untuk mencegah penyakit yang diderita pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian antibiotik",
+        "B": "Suplementasi oksigen",
+        "C": "Vaksinasi PCV",
+        "D": "Vaksinasi DPT",
+        "E": "Vaksinasi Hib"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Vaksinasi Hib). Ringkasan klinis: Nama lain : Epiglotitis Merupakan radang pada epiglotis dan atau daerah di sekitar epiglotis, meliputi kartilago arytenoid, plica aryepiglottica. Sumber: IDAI. 2008. Buku Ajar Respirologi Anak. Etiologi Infeksi Non infeksi ;  Haemophilus influenza tipe B ;  Haemophilus parainfluenzae ;  Streptococcus pneumoniae ;  Streptococcus pyogenes ;  merokok ;  benda asing, ;  zat2 termal atau toksik PSEUDOCROUP 3B MANIFESTASI KLINIS ;  Radang tenggorokan → Akibat efek inflamasi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian antibiotik kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Suplementasi oksigen kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Vaksinasi PCV kurang tepat karena Tidak tepat, mencegah pneumonia pneumococcus.",
+        "D": "SALAH. Vaksinasi DPT kurang tepat karena Tidak tepat, mencegah difteri, pertussis, dan tetanus.",
+        "E": "BENAR. Vaksinasi Hib merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki usia 30 tahun diantar ke UGD dengan keluhan demam sejak 2 hari yang lalu. Pasien juga mengeluh batuk berdahak sejak 1 minggu yang lalu. Pemeriksaan tanda vital TD 110/80 mmHg, nadi 90x/m, RR 24 x/m, suhu 38 C. Pemeriksaan paru tampak dada kiri tertinggal, perkusi redup di basal paru. Untuk menegakan diagnosis dokter melakukian pungsi pleura. Dokter mencurigai pasien menderita empyema paru. Apakah pemeriksaan penunjang yang dapat dilakukan untuk membedakan jenis cairan pleura tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "D-dimer",
+        "B": "Tes endapan",
+        "C": "Kultur bakteri",
+        "D": "Tes rivalta",
+        "E": "Laju endapan darah"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Tes rivalta). Ringkasan klinis: Empiema Thorax Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS Kondisi terkumpulnya pus dalam rongga toraks atau lebih tepatnya rongga pleura Gejala ;  Demam ;  Sesak ;  Batuk ;  Bisa disertai nyeri dada Etiologi ;  Pneumonia ;  Trauma ;  Pembedaan toraks ;  Ruptur esofagus Empiema Thorax Sumber : Pedoman Diagnosis dan Penatalaksanaan PPOK PDPI 2003 3B PEMERIKSAAN FISIK Inspeksi ;  pergerakan dinding dada yang tertinggal pada saat ekspirasi Palpasi ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. D-dimer kurang tepat karena Pada kasus dvt.",
+        "B": "SALAH. Tes endapan kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Kultur bakteri kurang tepat karena Tidak tepat.",
+        "D": "BENAR. Tes rivalta merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Laju endapan darah kurang tepat karena Tidak tepat."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Ny. K 48 tahun, datang ke IGD dengan keluhan sesak napas yang semakin memberat sejak 3 hari, disertai nyeri dada kanan tumpul yang bertambah saat menarik napas dalam. Tidak ada riwayat trauma. Pada pemeriksaan fisik didapatkan frekuensi napas 28 kali/menit dan saturasi oksigen 91% dengan udara ruangan. Inspeksi toraks kanan tertinggal saat inspirasi. Pada palpasi, fremitus vokal menurun di lapang paru kanan bawah. Pada perkusi lapang paru kanan bawah terdengar redup, dan auskultasi menunjukkan suara napas melemah di area tersebut. Foto toraks proyeksi PA sebagaimana terlampir pada gambar. Apakah tatalaksana awal paling tepat pada pasien ini?",
+      "gambar_soal": "data/images/d_sejawat_feb26_p222_96.webp",
+      "opsi": {
+        "A": "Thoracocentesis",
+        "B": "Pemberian diuretik intravena dosis tinggi",
+        "C": "Needle decompression segera di ruang interkostal II garis midklavikula",
+        "D": "Pemasangan water sealed drainage",
+        "E": "Ventilasi tekanan positif non-invasif SKDI DIAGNOSIS: Efusi pleura kanan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Temuan asimetri gerak napas, penurunan fremitus vokal, perkusi redup, dan melemahnya suara vesikuler pada hemitoraks kanan bawah merupakan karakteristik efusi pleura kanan. Penumpukan cairan di ruang pleura menghambat ekspansi paru kanan sehingga menimbulkan sesak napas dan penurunan saturasi oksigen. Punksi pleura (thoracocentesis) menjadi tindakan awal paling tepat guna meredakan sesak serta menegakkan etiologi cairan pleura.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Thoracocentesis merupakan langkah awal paling tepat untuk dekompresi rongga pleura yang terisi cairan sekaligus keperluan pemeriksaan laboratorium cairan pleura.",
+        "B": "SALAH. Pemberian diuretik intravena dosis tinggi tidak mengatasi efusi pleura unilateral non-kardiogenik secara cepat dan berisiko menyebabkan gangguan elektrolit.",
+        "C": "SALAH. Needle decompression hanya dilakukan pada tension pneumothorax yang memperlihatkan bunyi perkusi hipersonor dan deviasi trakea dengan gangguan hemodinamik.",
+        "D": "SALAH. Pemasangan water sealed drainage segera lebih diperuntukkan bagi kasus pneumotoraks, hemotoraks, atau empiema dibandingkan efusi pleura sederhana yang baru dievaluasi.",
+        "E": "SALAH. Ventilasi non-invasif tidak menghilangkan cairan intrapleura yang menjadi penyebab utama restriksi pengembangan paru."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria berusia 50 tahun datang ke Poli Paru dengan keluhan sesak sejak 3 hari yang lalu. Gejala diikuti dengan demam dan batuk berdahak berwarna kehijauan. Pasien memiliki riawayat penyakit gula dan rutin berobat. Pemeriksaan fisik TD 130/80 mmHg, nadi 96 x/menit, RR 30 x/menit, suhu 38,9OC, SpO2 95%, pemeriksaan fisik toraks terdengar ronki kasar di paru kanan dan kiri. Rontgen toraks ditemukan gambaran infiltrate di kedua lapang paru. Apakah tatalaksana yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin 3x1 gram",
+        "B": "Moxifloxacin 1x400mg",
+        "C": "Doksisiklin 2x100mg",
+        "D": "Azitromycin 1x500mg",
+        "E": "Levofloxacin 1x500mg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Moxifloxacin 1x400mg). Ringkasan klinis: DEFINISI Suatu peradangan paru yang disebabkan oleh mikroorganisme (bakteri, virus, jamur, parasite) Sumber : Pneumonia Komunitas : Pedoman Diagnosis dan Penatalaksanaan di Indonesia. PDPI. 2014 PNEUMONIA KOMUNITAS 4 MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK PEMERIKSAAN LABORATORIUM ;  Demam ;  Menggigil ;  Batuk dengan dahak mukoid atau purulen ;  Sesak napas ;  Nyeri dada ;  Inspeksi → asimetris, bagian yang sakit tertinggal waktu bernapas ;  Palpasi → fremitus dapat mengeras ;  Perkusi → redup ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoksisilin 3x1 gram kurang tepat karena Terapi untuk CAP tanpa komorbid.",
+        "B": "BENAR. Moxifloxacin 1x400mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Doksisiklin 2x100mg kurang tepat karena Terapi untuk CAP tanpa komorbid.",
+        "D": "SALAH. Azitromycin 1x500mg kurang tepat karena Terapi untuk CAP tanpa komorbid.",
+        "E": "SALAH. Levofloxacin 1x500mg kurang tepat karena Dosis kurang tepat."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria usia 62 tahun dibawa ke IGD RS oleh keluarganya dengan keluhan sesak napas tiba-tiba sejak 3 jam yang lalu. Sebelumnya, pasien mengalami demam 2 hari disertai dengan mual muntah dan diare. Pasien mempunyai riwayat DM tipe 2. Pemeriksaan fisik didapatkan CM, TD 88/55 mmHg, HR 122x/menit, RR 30x/menit, T 39.6C, kussmaul breathing (+). Pemeriksaan laboratorium didapatkan GDS 660 mg/dL, urin keton (+), kalium 5.6 mEq/L. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan resusitasi cairan koloid 1000cc per jam",
+        "B": "Berikan resusitasi cairan kristaloid kemudian larutan KCl",
+        "C": "Berikan drip insulin bersamaan dengan larutan KCl",
+        "D": "Berikan bolus insulin 0.1 U/KgBB bersamaan dengan cairan koloid",
+        "E": "Berikan resusitasi cairan kristaloid kemudian bolus insulin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Berikan resusitasi cairan kristaloid kemudian bolus insulin). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HIPERGLIKEMIA KRISIS KRISIS HIPERGLIKEMIA Ketoasidosis Diabetikum ;  Hiperglikemia (300-600 mg/dL) ;  Tanda dan gejala asidosis (+) ;  Plasma keton (+) Hyperglycemic Hyperosmolar State ;  Hiperglikemia berat (600 – 1.200 mg/dL) ;  Tanpa tanda dan gejala asidosis ;  Osmolaritas plasma meningkat (330 – 380 mOsm/mL) ;  Plasma keton (+/-) ;  Anion gap normal/sedikit meningkat 3B Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berikan resusitasi cairan koloid 1000cc per jam kurang tepat karena Resusitasi dengan kristaloid normal saline pada tanda dehidrasi dan hypovolemia.",
+        "B": "SALAH. Berikan resusitasi cairan kristaloid kemudian larutan KCl kurang tepat karena Kurang tepat pasien hiperkalemia.",
+        "C": "SALAH. Berikan drip insulin bersamaan dengan larutan KCl kurang tepat karena Kurang tepat pasien hiperkalemia.",
+        "D": "SALAH. Berikan bolus insulin 0.1 U/KgBB bersamaan dengan cairan koloid kurang tepat karena Resusitasi dengan kristaloid normal saline pada tanda dehidrasi dan hypovolemia 0813 3723 4987.",
+        "E": "BENAR. Berikan resusitasi cairan kristaloid kemudian bolus insulin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pasien laki-laki usia 60 tahun datang ke IGD dengan keluhan sesak napas dan batuk yang memberat sejak pagi ini. Sesak disertai batuk dahak putih sudah dirasakan sejak 2 tahun yang lalu Pasien mengalami demam sejak 3 hari yang lalu, disertai perubahan dahak menjadi kental kehijauan. Pada pemeriksaan fisik didapatkan pasien tampak somnolen, TD 90/60; HR 120x/menit; RR 40x/menit; SpO2 90%,. Rhonki (+/+), wheezing (+/+). Tatalaksana yang tepat pada pasien adalah adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "SABA + oksigen masker 6 lpm",
+        "B": "SABA + SAMA + Antibiotik + masuk ruang ICU",
+        "C": "SABA + SAMA + masuk rawat inap biasa",
+        "D": "SABA + Metyhlxantine",
+        "E": "SABA + konsul ICU untuk intubasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (SABA + SAMA + Antibiotik + masuk ruang ICU). Ringkasan klinis: EKSASERBASI PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS Kondisi akut yang berhubungan dengan peningkatan inflamasi saluran napas, sesak napas, peningkatan produksi mukus dan airtrapping yang membutuhkan terapi tambahan ;  Sesak napas meningkat ;  Produksi sputum meningkat ;  Perubahan warna sputum KLASIFIKASI EKSASERBASI PPOK (GOLD,2020) TANPA GAGAL NAPAS GAGAL NAPAS AKUT(TIDAK MENGANCAM JIWA) GAGAL NAPAS AKUT (MENGANCAM JIWA) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. SABA + oksigen masker 6 lpm kurang tepat karena Terapi efektif bila dikombinasikan dengan SAMA dan steroid.",
+        "B": "BENAR. SABA + SAMA + Antibiotik + masuk ruang ICU merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. SABA + SAMA + masuk rawat inap biasa kurang tepat karena Pasien sudah dalam kondisi gawat sehingga dibutuhkan penatalaksanaan di ICU.",
+        "D": "SALAH. SABA + Metyhlxantine kurang tepat karena Terapi efektif bila dikombinasikan dengan SAMA dan steroid.",
+        "E": "SALAH. SABA + konsul ICU untuk intubasi kurang tepat karena Terapi efektif bila dikombinasikan dengan SAMA dan steroid."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. E usia 52 tahun, datang ke klinik dengan keluhan batuk sejak 2 hari terakhir. Keluhan muncul setelah pasien kehujanan saat pulang kerja. Batuk dirasakan semakin memberat saat mengonsumsi makanan berlemak dan minuman manis. Pasien juga kadang merasa sesak saat batuk memberat. Batuk tidak disertai dahak. Pasien memiliki riwayat perjalanan ke luar kota 1 minggu sebelumnya. Pada pemeriksaan tanda vital didapatkan TD 117/78 mmHg, HR 92 x/menit, RR 22 x/menit, saturasi oksigen 98%, suhu 36,8°C. Pemeriksaan fisik toraks dalam batas normal. Apakah tatalaksana yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mukolitik ekspektoran",
+        "B": "Dekongestan",
+        "C": "Antipiretik",
+        "D": "Analgetik",
+        "E": "Bronkodilator"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami batuk tidak berdahak yang memberat setelah paparan dingin serta konsumsi makanan berlemak atau manis, dan disertai rasa sesak saat batuk memberat tanpa demam maupun kelainan fisik toraks yang nyata. Keluhan batuk kering yang disertai sesak mengarah pada komponen hiperreaktivitas bronkus atau bronkokonstriksi ringan saluran napas. Pemberian bronkodilator bertujuan merelaksasi otot polos bronkus untuk mengurangi frekuensi batuk dan keluhan sesak napas pasien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mukolitik atau ekspektoran digunakan untuk mengencerkan dan membantu pengeluaran dahak pada batuk produktif, sedangkan pasien ini mengalami batuk kering tanpa dahak.",
+        "B": "SALAH. Dekongestan ditujukan untuk meredakan kongesti mukosa hidung pada rinitis atau sinusitis, bukan untuk batuk kering yang disertai rasa sesak.",
+        "C": "SALAH. Antipiretik diindikasikan untuk menurunkan demam, sedangkan suhu tubuh pasien normal (36,8°C).",
+        "D": "SALAH. Analgetik digunakan untuk mengatasi keluhan nyeri, sementara pasien tidak mengeluhkan nyeri dada maupun nyeri tubuh lainnya.",
+        "E": "BENAR. Bronkodilator merupakan pilihan paling tepat untuk meredakan bronkospasme dan hiperreaktivitas saluran napas pada pasien dengan batuk kering yang dicetuskan pemicu dingin/makanan dan disertai sesak napas."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 32 tahun datang ke puskesmas untuk kontrol rutin TB bulan ke-2. Pasien mengatakan dirinya berhenti minum obat sejak 2 minggu yang lalu dikarenakan takut akan BAK yang terus berdarah selama 2 minggu konsumsi obat TB. Pasien menyangkal adanya nyeri BAK atau anyang-anyang. TD 130/70, HR 76, RR 18, T 37.2, SpO2 98%. Pemeriksaan ditemukan dalam batas normal. Dokter mengedukasi terkait keluhan pasien. Apa pernyataan yang tepat untuk kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ethambutol diekskresikan melalui ginjal dan bereaksi dengan urine yang menghasilkan warna oren-merah",
+        "B": "Pyrazinamide memiliki efek samping nefroktoksik yang dapat menyebabkan tubular necrosis pada populasi tertentu",
+        "C": "Isoniazid dapat tersaturasi dalam urine sehingga membentuk nephrolithiasis yang menyebabkan hematuria",
+        "D": "Lakukan pemeriksaan urine lengkap untuk memastikan keluhan pasien",
+        "E": "Urin berwarna merah bukan hematuria dan merupakan efek samping yang wajar dari rifampicin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Urin berwarna merah bukan hematuria dan merupakan efek samping yang wajar dari rifampicin). Ringkasan klinis: Tuberkulosis Paru Definisi EtiologiDefinisi Etiologi ;  Penyakit paru yang disebabkan oleh Mycobacterium tuberculosis ;  Bakteri berbentuk batang dan tahan asam → basil tahan asam (BTA). ;  Sebagian besar kuman TB menyerang paru, namun dapat juga mengenai organ tubuh lainnya Gejala KlinisGejala Klinis ;  Batuk ≥ 2 minggu, batuk darah ;  Sesak nafas, nyeri dada ;  Demam subfebris, malaise ;  Keringat malam ;  BB menurun Pemeriksaan FisikPemeriksaan Fisik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ethambutol diekskresikan melalui ginjal dan bereaksi dengan urine yang menghasilkan warna oren-merah kurang tepat pada kasus ini (Neuritis opthalmicum + buta warna).",
+        "B": "SALAH. Pyrazinamide memiliki efek samping nefroktoksik yang dapat menyebabkan tubular necrosis pada populasi tertentu kurang tepat pada kasus ini (Hepatotoksik).",
+        "C": "SALAH. Isoniazid dapat tersaturasi dalam urine sehingga membentuk nephrolithiasis yang menyebabkan hematuria kurang tepat pada kasus ini (Neuropati perifer).",
+        "D": "SALAH. Lakukan pemeriksaan urine lengkap untuk memastikan keluhan pasien kurang tepat pada kasus ini (Tidak perlu jika tidak ada klinis mendukung).",
+        "E": "BENAR. Urin berwarna merah bukan hematuria dan merupakan efek samping yang wajar dari rifampicin merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Laki-laki, 49 tahun datang ke IGD dengan keluhan nyeri hebat pada area lipat paha kiri sejak 2 jam yang lalu. Pasien mengaku pada daerah tersebut sebelumnya terdapat benjolan yang membesar setiap BAB namun mengecil bila pasien berbaring. Sejak 2 hari yang lalu benjolan tersebut tidak dapat mengecil. Pada pemeriksaan fisi k ditemukan benjolan yang berjalan sejajar dengan ligamentum inguinalis sinistra, bising usus tidak terdengar pada area tersebut serta rasa nyeri hebat pada penekanan. Apakah tata laksana yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fibrokista",
+        "B": "FAM",
+        "C": "Phylloides",
+        "D": "Ca mammae",
+        "E": "Ductal carcinoma in situ (DCIS) 47. Wanita, 35 tahun, datang ke dokter umum dengan keluhan di leher terdapat benjolan yang dirasakan semakin membesar. Nyeri atau kemerahan di sangkal. Pasien memiliki riwayat batuk selama 3 minggu yang tidak kunjung sembuh disertai dengan demam sejak 1 minggu terakhir. Dari status dermatologis di leher kanan anterior terdapat benjolan multipel, berkonfluensi, terfiksir di jaringan sekitar kulit,  konsitensi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada soal utama, benjolan lipat paha sejajar ligamentum inguinale yang tidak dapat direduksi, disertai nyeri tekan hebat dan hilangnya bising usus menunjukkan hernia inguinalis sinistra strangulata akibat jepitan cincin hernia yang menyebabkan iskemia/nekrosis usus. Tatalaksana definitifnya adalah laparotomi/herniotomi dan herniorafi darurat setelah stabilisasi cairan serta antibiotik profilaksis. Pilihan jawaban A–E tidak sesuai karena mengalami pergeseran dari soal tumor payudara dan lanjutan soal skrofuloderma pada opsi E.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fibrokista (perubahan fibrokistik payudara) merupakan kelainan jinak payudara terkait fluktuasi hormonal, bukan tatalaksana hernia inguinalis strangulata ataupun diagnosis skrofuloderma.",
+        "B": "SALAH. Fibroadenoma mammae (FAM) adalah tumor jinak payudara yang kenyal dan mobil pada wanita muda, tidak relevan dengan hernia strangulata.",
+        "C": "SALAH. Tumor filoides adalah neoplasma fibroepitelial payudara yang tumbuh cepat, tidak berkaitan dengan kasus hernia maupun benjolan leher.",
+        "D": "SALAH. Karsinoma mammae merupakan keganasan payudara dan bukan tatalaksana kasus hernia inguinalis strangulata pada soal utama.",
+        "E": "BENAR. Terdapat ketidaksesuaian antara soal utama (hernia inguinalis sinistra strangulata yang memerlukan herniotomi/herniorafi emergensi) dengan opsi A–E yang seluruhnya adalah diagnosis kelainan payudara; opsi E dipilih sebagai penanda dari deretan opsi kelainan payudara yang tersisa sementara teks lanjutan soal skrofuloderma menempel di akhir opsi."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria 68 tahun datang ke IGD dengan keluhan sesak napas yang memberat sejak 2 hari terakhir, disertai peningkatan volume dan purulensi sputum. Pasien tampak menggunakan otot bantu napas. Pemeriksaan tanda vital: RR 32x/menit, HR 118x/menit, SpO2 88% dengan oksigen nasal kanul 3 lpm. Analisis gas darah menunjukkan PaCO2 55 mmHg dan pH 7,30. Foto toraks menunjukkan Gambaran hiperlusen, jantung pendulum dan sela iga melebar. Tatalaksana yang tepat pada pasien adalah adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "O2 + SABA +  KS Sistemik + AB",
+        "B": "Peningkatan dosis bronkodilator kerja pendek",
+        "C": "SABA + SAMA + Antibiotik",
+        "D": "O2 + SABA + Metyhlxantine",
+        "E": "SABA + konsul ICU untuk intubasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (O2 + SABA +  KS Sistemik + AB). Ringkasan klinis: K L A S I F I K A S I EKSASERBASI PPOK Sumber : Global Initiative for Chronic Obstructive Lung Disease (2020 Update) 3B DEFINISI MANIFESTASI KLINIS Kondisi akut yang berhubungan dengan peningkatan inflamasi saluran napas, sesak napas, peningkatan produksi mukus dan airtrapping yang membutuhkan terapi tambahan ;  Sesak napas meningkat ;  Produksi sputum meningkat ;  Perubahan warna sputum Sumber : Global Strategy for Asthma Management and Prevention (2025 Update) EKSASERBASI PPOK 3B TATALAKSANA ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. O2 + SABA +  KS Sistemik + AB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Peningkatan dosis bronkodilator kerja pendek kurang tepat karena Peningkatan dosisbronkodilator kerja pendek Kurang Tepat.",
+        "C": "SALAH. SABA + SAMA + Antibiotik kurang tepat karena Kurang Tepat.",
+        "D": "SALAH. O2 + SABA + Metyhlxantine kurang tepat karena SABA + Metyhlxantine Kurang Tepat.",
+        "E": "SALAH. SABA + konsul ICU untuk intubasi kurang tepat karena Kurang Tepat."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang perempuan usia 58 tahun dibawa ke IGD oleh keluarganya dengan keluhan sesak napas sejak 3 jam lalu. Sebelumnya, pasien mengeluhkan mual, muntah, dan badan terasa lemas. Pasien mempunyai riwayat DM tipe 2 tetapi jarang minum obat. Pemeriksaan fisik didapatkan somnolen, TD 90/60 mmHg, HR 120x/menit, RR 26x/menit, T 36.6C, kussmaul breathing(+). Pemeriksaan laboratorium didapatkan GDS 553 mg/dL, urin keton (+), Kalium 2.5 mEq/L. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Resusitasi cairan       Insulin 0.1 U/kgBB KCl",
+        "B": "Resusitasi cairan KCl Insulin 0.1 U/kgBB",
+        "C": "Insulin 0.1 U/kgBB KCl Resusitasi cairan",
+        "D": "Insulin 0.1 U/kgBB KCl",
+        "E": "Resusitasi cairan Insulin 0.1 U/kgBB"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Resusitasi cairan KCl Insulin 0.1 U/kgBB). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HIPERGLIKEMIA KRISIS KRISIS HIPERGLIKEMIA Ketoasidosis Diabetikum ;  Hiperglikemia (300-600 mg/dL) ;  Tanda dan gejala asidosis (+) ;  Plasma keton (+) Hyperglycemic Hyperosmolar State ;  Hiperglikemia berat (600 – 1.200 mg/dL) ;  Tanpa tanda dan gejala asidosis ;  Osmolaritas plasma meningkat (330 – 380 mOsm/mL) ;  Plasma keton (+/-) ;  Anion gap normal/sedikit meningkat 3B Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Resusitasi cairan       Insulin 0.1 U/kgBB KCl kurang tepat karena Resusitasi cairan Insulin 0.1 U/kgBB KCl Pada kasus ada hipokalemia, jadi berikan KCl dulu sebelum insulin.",
+        "B": "BENAR. Resusitasi cairan KCl Insulin 0.1 U/kgBB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Insulin 0.1 U/kgBB KCl Resusitasi cairan kurang tepat karena KCl & cairan dahulu sebelum insulin.",
+        "D": "SALAH. Insulin 0.1 U/kgBB KCl kurang tepat karena KCl & cairan dahulu sebelum insulin.",
+        "E": "SALAH. Resusitasi cairan Insulin 0.1 U/kgBB kurang tepat karena Berikan KCl sebelum insulin 0813 3723 4987."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. A usia 60 tahun, dibawa ke IGD dengan keluhan sesak napas secara mendadak sejak 1 jam yang lalu. Keluhan disertai dengan batuk yang tidak berhenti. Diketahui pasien memiliki riwayat hipertensi dan penyakit jantung koroner namun tidak rutin kontrol, TD 180/100, HR 110, RR 32, suhu 36.5, SpO2 88%, pada pemeriksaan fisik ditemukan pasien tampak gelisah dan lebih nyaman dalam posisi duduk, terdapat ronkhi basah halus pada kedua basal paru. Hasil x-ray didapatkan gambaran seperti berikut: Apa tatalaksana yang tepat pada kondisi pasien di atas?",
+      "gambar_soal": "data/images/d_uc_mei26_p177_155.webp",
+      "opsi": {
+        "A": "Spironolactone PO + ISDN SL",
+        "B": "Spironolactone PO + Candesartan PO",
+        "C": "Furosemide IV + Bisoprolol PO",
+        "D": "Furosemide IV + ISDN SL",
+        "E": "Furosemide IV + Dobutamine IV"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami sesak napas mendadak disertai batuk, ortopnea, ronki basah halus di kedua basal paru, hipoksemia (SpO₂ 88%), serta krisis hipertensi (TD 180/100 mmHg) dengan latar belakang hipertensi dan PJK. Kondisi ini khas untuk edema paru akut kardiogenik (acute decompensated heart failure tipe wet and warm). Tatalaksana emergensi utama selain oksigenasi adalah pemberian loop diuretic intravena (furosemide IV) dan vasodilator nitrat (ISDN sublingual) untuk menurunkan preload dan afterload secara cepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Spironolactone oral memiliki onset kerja lambat dan tidak efektif sebagai diuretik penyelamat pada kondisi edema paru akut yang mengancam nyawa.",
+        "B": "SALAH. Kombinasi spironolactone oral dan candesartan oral merupakan terapi kronik gagal jantung, bukan tatalaksana emergensi edema paru akut dengan hipoksemia berat.",
+        "C": "SALAH. Pemberian beta-blocker (bisoprolol) pada fase akut gagal jantung dekompensasi atau edema paru akut dikontraindikasikan karena efek inotropik negatif dapat memperburuk kondisi hemodinamik.",
+        "D": "BENAR. Furosemide IV untuk mengurangi beban cairan (preload) secara cepat dikombinasikan dengan ISDN sublingual sebagai vasodilator untuk menurunkan tekanan darah dan preload merupakan tatalaksana lini pertama edema paru akut kardiogenik hipertensif.",
+        "E": "SALAH. Dobutamine IV diindikasikan pada gagal jantung akut dengan hipotensi atau syok kardiogenik (cold and wet), bukan pada pasien dengan hipertensi berat (TD 180/100 mmHg)."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "An. F, perempuan usia 4 tahun datang ke IGD dengan keluhan demam tinggi sejak 2 hari, disertai batuk menggonggong, suara serak, dan stridor inspirasi yang semakin memberat. Anak tampak sakit berat, lemas, dan sulit makan. Riwayat pilek ringan beberapa hari sebelumnya. Tidak didapatkan drooling atau posisi tripod. Pemeriksaan fisik menunjukkan suhu 39,5°C, frekuensi napas 32 kali/menit, retraksi suprasternal, dan saturasi oksigen 92% dengan udara ruangan. Pada laringoskopi tampak mukosa trakea hiperemis dengan deposit purulen dan gambaran cherry-red appearance. Apakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klindamisin intravena dapat disertai vankomisin intravena setiap 8 jam",
+        "B": "Nebulisasi epinefrin dan deksametason setiap 8 jam",
+        "C": "Seftriakson intravena sebagai monoterapi",
+        "D": "Amoksisilin per oral dosis tinggi",
+        "E": "Observasi tanpa antibiotik karena self-limiting SKDI DIAGNOSIS: Trakeitis Bakterialis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Stridor inspirasi progresif, demam tinggi, dan kondisi toksik tanpa drooling atau posisi tripod disertai eksudat purulen pada trakea saat laringoskopi mengonfirmasi diagnosis trakeitis bakterialis. Sumbatan mukopurulen pada lumen trakea menyebabkan distres napas berat yang tidak membaik dengan terapi croup standar. Penatalaksanaan definitif mencakup proteksi jalan napas serta antibiotik intravena segera seperti klindamisin dan vankomisin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Klindamisin intravena disertai vankomisin intravena merupakan regimen antibiotik empiris yang tepat untuk mengatasi patogen tersering trakeitis bakterialis, termasuk Staphylococcus aureus.",
+        "B": "SALAH. Nebulisasi epinefrin dan kortikosteroid adalah terapi utama untuk croup viral, bukan infeksi purulen invasif pada mukosa trakea.",
+        "C": "SALAH. Seftriakson sebagai monoterapi tidak menjangkau Staphylococcus aureus penghasil beta-laktamase maupun MRSA dengan adekuat.",
+        "D": "SALAH. Terapi oral seperti amoksisilin tidak adekuat pada pasien dengan keadaan umum toksik, demam tinggi, dan ancaman gagal napas.",
+        "E": "SALAH. Trakeitis bakterialis bukan penyakit swasirna sehingga penundaan antibiotik meningkatkan risiko sumbatan trakea oleh pseudomembran purulen dan kematian."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "1025 Seorang laki-laki usia 51 tahun datang ke puskesmas untuk mengambil hasil cek dahak-nya. Pasien sebelumnya memiliki keluhan batuk berdahak sejak 1 bulan yang lalu yang disertai dengan penurunan berat badan sebanyak 6 Kg. Hasil pemeriksaan TCM sputum: MTB (+) High detected, rif sens. Pasien kemudian dijalankan pemeriksaan HIV dan gula darah dengan hasil: HIV (-), GDP 181, dan HbA1c 9.7%. Dokter merencanakan terapi pasien. Apa regimen terapi yang tepat pada kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "2RHZE/4RH",
+        "B": "2RHZE/4R3H3",
+        "C": "2RHZE/7RH",
+        "D": "2RHZE/10RH",
+        "E": "2RHZES/5RHE 1.025 / 1.090"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (2RHZE/7RH). Ringkasan klinis: Tuberkulosis Paru Definisi Etiologi ;  Penyakit paru yang disebabkan oleh Mycobacterium tuberculosis ;  Bakteri berbentuk batang dan tahan asam → basil tahan asam (BTA). ;  Sebagian besar kuman TB menyerang paru, namun dapat juga mengenai organ tubuh lainnya 1026 Gejala Klinis ;  Batuk ≥ 2 minggu, batuk darah ;  Sesak nafas, nyeri dada ;  Demam subfebris, malaise ;  Keringat malam ;  BB menurun Pemeriksaan Fisik ;  Inspeksi : Pernapasan tertinggal apabila TB paru unilateral ;  Palpasi : Fremitus meningkat ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 2RHZE/4RH kurang tepat pada kasus ini (Regimen OAT standar TB paru kategori).",
+        "B": "SALAH. 2RHZE/4R3H3 kurang tepat pada kasus ini (Regimen OAT standar TB paru kategori 1 yang sudah tidak digunakan).",
+        "C": "BENAR. 2RHZE/7RH merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "D": "SALAH. 2RHZE/10RH kurang tepat pada kasus ini (Regimen OAT TB ekstaparu berat (e.g. TB SSP / TB tulang)).",
+        "E": "SALAH. 2RHZES/5RHE 1.025 / 1.090 kurang tepat pada kasus ini (Regimen OAT TB Paru kategori 2 yang sudah tidak digunakan 1.030 / 1.090)."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria usia 60 tahun dibawa ke IGD RS oleh keluarganya dengan keluhan sesak napas sejak 2 jam lalu. Sebelumnya, pasien mengeluhkan mual, muntah, dan badan terasa lemas. Pasien mempunyai riwayat DM tipe 2 tetapi tidak kontrol rutin. Pemeriksaan fisik didapatkan CM, TD 90/60 mmHg, HR 120x/menit, RR 27x/menit, T 36.6C, kussmaul breathing(+). Pemeriksaan laboratorium didapatkan GDS 560 mg/dL, urin keton (+), kalium 5.3 mEq/L. Apakah tatalaksana yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Resusitasi cairan       Insulin 0.1 U/kgBB KCl",
+        "B": "Resusitasi cairan KCl Insulin 0.1 U/kgBB",
+        "C": "Insulin 0.1 U/kgBB KCl Resusitasi cairan",
+        "D": "Resusitasi cairan Insulin 0.1 U/kgBB",
+        "E": "Insulin 0.1 U/kgBB KCl"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Resusitasi cairan Insulin 0.1 U/kgBB). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com HIPERGLIKEMIA KRISIS KRISIS HIPERGLIKEMIA Ketoasidosis Diabetikum ;  Hiperglikemia (300-600 mg/dL) ;  Tanda dan gejala asidosis (+) ;  Plasma keton (+) Hyperglycemic Hyperosmolar State ;  Hiperglikemia berat (600 – 1.200 mg/dL) ;  Tanpa tanda dan gejala asidosis ;  Osmolaritas plasma meningkat (330 – 380 mOsm/mL) ;  Plasma keton (+/-) ;  Anion gap normal/sedikit meningkat 3B Sumber : Buku Ajar Ilmu Penyakit Dalam Edisi VI. Interna Publishing.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Resusitasi cairan       Insulin 0.1 U/kgBB KCl kurang tepat karena Resusitasi cairan Insulin 0.1 U/kgBB KCl Berikan KCl sebelum insulin, jika ada hipokalemia.",
+        "B": "SALAH. Resusitasi cairan KCl Insulin 0.1 U/kgBB kurang tepat karena Jika ada hipokalemia.",
+        "C": "SALAH. Insulin 0.1 U/kgBB KCl Resusitasi cairan kurang tepat karena Cairan dahulu.",
+        "D": "BENAR. Resusitasi cairan Insulin 0.1 U/kgBB merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Insulin 0.1 U/kgBB KCl kurang tepat karena Berikan KCl sebelum insulin, jika ada hipokalemia 0813 3723 4987."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Tn. S usia 55 tahun datang ke IGD RS dengan keluhan sesak nafas dan demam. Pasien memiliki riwayat batuk berdahak mukopurulen selama 8 bulan terakhir. Batuk muncul terutama pada pagi hari. Saat ini pasien mengeluhkan peningkatan jumlah dahak, sesak nafas semakin memburuj, dan batuk lebih sering. Pemeriksaan tanda-tanda vital didapatkan TD 130/90, HR 92 x/menit, RR 28 x/menit, suhu 38.3 C, SaO2 95%, dari pemeriksaan thorax ditemukan rhonki basah (+/+), wheezing (+/+), S1S2 reguler, murmur (-), jari tabuh (+). Apakah terapi yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bronkodilator, mukolitik, kortikosteroid inhalasi",
+        "B": "Bronkodilator, mukolitik, antibiotik",
+        "C": "Bronkodilator, antihistamin, antibiotik",
+        "D": "Bronkodilator, sel mast inhibitor, antibiotik",
+        "E": "Bronkodilator, kortikosteroid inhalasi, analgesik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Batuk berdahak mukopurulen kronis selama 8 bulan terutama di pagi hari disertai jari tabuh (clubbing finger), rhonki basah, dan wheezing sangat khas untuk bronkiektasis. Peningkatan volume dahak, sesak memburuk, dan demam (38,3 C) menandakan eksaserbasi akut akibat infeksi bakteri sekunder. Tatalaksana utama meliputi pemberian antibiotik untuk mengeradikasi patogen, bronkodilator untuk meredakan bronkospasme, dan mukolitik atau fisioterapi dada untuk membantu klirens sekret.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid inhalasi bukan terapi utama untuk mengatasi infeksi bakteri akut yang ditandai dengan demam dan peningkatan sputum mukopurulen.",
+        "B": "BENAR. Riwayat batuk berdahak mukopurulen kronis terutama pagi hari, jari tabuh, rhonki basah, demam, dan peningkatan jumlah dahak khas untuk bronkiektasis eksaserbasi akut terinfeksi yang diterapi dengan bronkodilator, mukolitik, dan antibiotik.",
+        "C": "SALAH. Antihistamin tidak diindikasikan pada eksaserbasi bronkiektasis atau PPOK dan berisiko mengentalkan sekret saluran napas.",
+        "D": "SALAH. Inhibitor sel mast digunakan sebagai terapi profilaksis alergi/asma jangka panjang dan tidak berperan dalam tatalaksana eksaserbasi akut purulen.",
+        "E": "SALAH. Analgesik tidak mengatasi obstruksi jalan napas, sekret mukopurulen, maupun infeksi bakteri yang mendasari eksaserbasi pasien."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "An. G, laki-laki usia 2 tahun, dibawa ke puskesmas dengan keluhan batuk pilek sejak 10 hari, disertai hidung berair banyak dan demam ringan. Ibu mengatakan batuk tidak disertai suara menggonggong dan tidak sesak, tetapi terkadang batuk sangat keras hingga menyebabkan pasien muntah. Tidak ada riwayat kejang. Riwayat imunisasi tidak lengkap. Pada pemeriksaan fisik didapatkan suhu 37,8°C, frekuensi napas sesuai usia, saturasi oksigen 98% udara ruangan, faring hiperemis ringan, sekret nasal meningkat, dan paru tanpa ronki atau wheezing. Apakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin per oral 7 hari",
+        "B": "Eritromisin per oral 14 hari",
+        "C": "Oseltamivir per oral 5 hari",
+        "D": "Salbutamol inhalasi bila batuk",
+        "E": "Antitusif opioid untuk menekan batuk SKDI DIAGNOSIS: Pertussis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gambaran batuk keras berulang yang memicu muntah setelah diawali gejala kataral ringan pada anak dengan imunisasi tidak lengkap sangat khas untuk pertusis. Pemberian antibiotik sedini mungkin pada fase kataral hingga awal fase paroksismal bertujuan memutus rantai penularan dan memperpendek durasi penyakit bila diberikan cukup awal. Terapi lini pertama adalah eritromisin per oral selama 14 hari disertai pemantauan status hidrasi dan nutrisi anak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoksisilin bukan terapi pertusis karena tidak efektif mengeradikasi Bordetella pertussis dari saluran napas.",
+        "B": "BENAR. Eritromisin per oral selama 14 hari merupakan antibiotik makrolida pilihan utama untuk mengeradikasi Bordetella pertussis pada kasus pertusis.",
+        "C": "SALAH. Oseltamivir adalah inhibitor neuraminidase khusus untuk virus influenza, bukan untuk infeksi bakteri pertusis.",
+        "D": "SALAH. Salbutamol inhalasi tidak terbukti efektif menghentikan batuk paroksismal pertusis dan pasien tidak menunjukkan tanda bronkospasme atau wheezing.",
+        "E": "SALAH. Antitusif opioid berbahaya pada anak usia 2 tahun karena risiko depresi napas dan sedasi berat."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang wanita berusia 47 tahun datang ke Puskesmas dengan keluhan batuk berdahak sejak 1 minggu yang lalu. Dahaknya berwarna putih kental. Awalnya batuk disertai demam, tetapi sekarang demamnya sudah berkurang. Pasien sering bepergian dengan angkutan umum dan terpapar asap kendaraan. Pasien tidak memiliki riwayat alergi. Pemeriksaan tanda vital menunjukkan TD 102/85, HR 81, RR 24, SpO2 99%, dan suhu 37,2°C. Pada pemeriksaan auskultasi paru terdengar ronki basah kasar dan wheezing saat ekspirasi pada area parasternal. Apa tatalaksana untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Deksametason saja → kurang, perlu diberikan mukolitik/ekspektoran",
+        "B": "Salbutamol saja → kurang tepat",
+        "C": "Salbutamol & N-asetilsistein",
+        "D": "Salbutamol & cetirizine → cetirizine tidak tepat",
+        "E": "Cetirizine & N-asetilsistein → cetirizine tidak tepat"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Temuan klinis batuk berdahak kental selama 1 minggu, ronki basah kasar, dan wheezing parasternal setelah gejala prodromal demam serta pajanan asap kendaraan mengarah pada bronkitis akut. Proses inflamasi saluran napas besar menyebabkan produksi mukus berlebih dan bronkokonstriksi ringan yang sebagian besar bersifat swasirna. Pemberian kombinasi salbutamol dan N-asetilsistein merupakan tatalaksana simtomatik yang efektif untuk membuka jalan napas dan mengencerkan dahak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Deksametason tunggal tidak tepat karena tidak langsung melancarkan pengeluaran sekret mukus kental maupun melebarkan bronkus secara cepat.",
+        "B": "SALAH. Salbutamol saja kurang memadai karena pasien juga mengeluhkan dahak putih kental yang membutuhkan agen mukolitik.",
+        "C": "BENAR. Salbutamol meredakan bronkospasme yang menimbulkan wheezing, sedangkan N-asetilsistein memecah ikatan mukoprotein dahak kental agar lebih mudah dikeluarkan.",
+        "D": "SALAH. Cetirizine tidak relevan diberikan pada bronkitis akut akibat paparan iritan tanpa dasar alergi.",
+        "E": "SALAH. Cetirizine tidak dibutuhkan pada kasus non-alergi dan dapat mengeringkan sekret saluran napas."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun datang ke IGD dengan keluhan sesak napas sejak 3 hari lalu. Pasien mengalami batuk disertai dahak hijau dan berbau. Pasien juga mengalami demam. Pasien pernah mengalami stroke dan sekarang dirawat di rumah. Menurut keluarga, pasien sempat tersedak saat makan. Pada pemeriksaan fisik didapatkan TD 90/60, RR 28, HR 115, T 38, perkusi redup pada lapang paru kanan dan ronkhi basah halus (+/-). Pada pemeriksaan laboratorium didapatkan Hb 12.0, leukosit 15.000/µl. Tatalaksana yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rawat jalan, antibiotik Cefadroxil PO",
+        "B": "Rawat jalan, antibiotik Azithromycin PO",
+        "C": "Rawat ICU, antibiotik Levofloxacin IV",
+        "D": "Rawat inap non-ICU, antibiotik Levofloxacin IV",
+        "E": "Rawat ICU, antibiotik Ceftriaxone IV"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami pneumonia aspirasi pascastroke dengan manifestasi sesak napas, demam, dahak hijau berbau, redup pada paru kanan, leukositosis, serta hipotensi (90/60 mmHg). Berdasarkan sistem skor CURB-65, pasien mendapatkan 2 poin (tekanan darah 90/60 mmHg dan usia >= 65 tahun) yang mengindikasikan perlunya perawatan inap bangsal non-ICU. Tatalaksana utama mencakup resusitasi cairan, oksigenasi, dan pemberian antibiotik intravena seperti levofloxacin yang memiliki penetrasi paru baik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cefadroxil oral tidak memiliki cakupan spektrum yang memadai untuk pneumonia aspirasi berat dengan hipotensi dan pasien membutuhkan rawat inap.",
+        "B": "SALAH. Pasien mengalami hipotensi dan takipnea dengan skor CURB-65 sebesar 2 sehingga tidak aman ditatalaksana secara rawat jalan.",
+        "C": "SALAH. Skor CURB-65 pasien belum mencapai kriteria rawat ICU (>= 3) dan bila dirawat di ICU, monoterapi levofloxacin tidak adekuat karena memerlukan kombinasi antibiotik.",
+        "D": "BENAR. Skor CURB-65 pasien adalah 2 (usia 67 tahun dan tekanan darah 90/60 mmHg) sehingga diindikasikan rawat inap non-ICU dengan monoterapi fluorokuinolon respirasi seperti levofloxacin intravena.",
+        "E": "SALAH. Selain tidak memenuhi skor rawat ICU, pemberian ceftriaxone intravena tunggal tanpa tambahan makrolid atau anti-anaerob tidak adekuat untuk pneumonia aspirasi maupun pneumonia berat."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "© FDI2020 Seorang perempuan usia 58 tahun dibawa ke rumah sakit oleh keluarganya dengan keluhan batuk lebih dari satu bulan dan curiga terinfeksi TBC. Pasien kemudian dianjurkan dokter untuk dilakukan pemeriksaan sputum dahak dan foto rontgen dada. Keluarga menyetujuinya, namun keluarga juga minta dilakukan pemeriksaan lain yang tidak ada hubungannya dengan penyakit pasien. Apakah tindakan yang tepat untuk dilakukan dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengabulkan permintaan keluarga pasien karena keluarga sanggup membayar dan sesuai dengan kaidah autonomy",
+        "B": "Mengabulkan permintaan keluarga pasien karena rumah sakit akan untung dan sesuai dengan kaidah Beneficence",
+        "C": "Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Non-Maleneficence",
+        "D": "Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Beficence",
+        "E": "Menolak permintaan keluarga pasien dan mengedukasinya, karena sesuai kaidah Honestly"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Beficence). Ringkasan klinis: E. Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Beneficence Keyword: ;  dibawa ke rumah sakit oleh keluarganya dengan keluhan batuk lebih dari satu bulan dan curiga terinfeksi TBC. ;  Pasien kemudian dianjurkan dokter untuk dilakukan pemeriksaan sputum dahak dan foto rontgen dada. ;  Keluarga menyetujuinya, namun keluarga juga minta dilakukan pemeriksaan lain yang tidak ada hubungannya dengan penyakit pasien.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengabulkan permintaan keluarga pasien karena keluarga sanggup membayar dan sesuai dengan kaidah autonomy tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Mengabulkan permintaan keluarga pasien karena rumah sakit akan untung dan sesuai dengan kaidah Beneficence kurang tepat karena Mengabulkan permintaan keluarga pasien karena rumah sakit akan untung dan sesuai dengan kaidah Non-Maleficence.",
+        "C": "SALAH. Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Non-Maleneficence kurang tepat karena Menolak permintaan keluarga pasien dan mengedukasinya, karena sesuai kaidah Beneficence.",
+        "D": "BENAR. Menolak permintaan keluarga pasien karena tidak sesuai indikasi, sebagaimana kaidah Beficence merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Menolak permintaan keluarga pasien dan mengedukasinya, karena sesuai kaidah Honestly tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "Seorang pria berusia 30 tahun datang ke Poli Paru dengan keluhan sesak sejak 3 hari yang lalu. Gejala diikuti dengan demam, batuk berdahak berwarna kehijauan dan nyeri dada. Riwayat penyakit lain disangkal. Pemeriksaan fisik TD 110/80 mmHg, nadi 86 x/menit, RR 26 x/menit, suhu 38,9OC, SpO2 98%, pemeriksaan fisik toraks terdengar ronki di paru kanan. Rontgen toraks ditemukan infiltrate pada paru kanan. Apakah tatalaksana yang dapat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Streptomycin PO",
+        "B": "Eritromycin PO",
+        "C": "Moxifloxacin PO",
+        "D": "Fluoroquinolon respirasi",
+        "E": "Azitromycin PO"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Azitromycin PO). Ringkasan klinis: DEFINISI Suatu peradangan paru yang disebabkan oleh mikroorganisme (bakteri, virus, jamur, parasite) Sumber : Pneumonia Komunitas : Pedoman Diagnosis dan Penatalaksanaan di Indonesia. PDPI. 2014 PNEUMONIA KOMUNITAS 4 MANIFESTASI KLINIS GEJALA PEMERIKSAAN FISIK PEMERIKSAAN LABORATORIUM ;  Demam ;  Menggigil ;  Batuk dengan dahak mukoid atau purulen ;  Sesak napas ;  Nyeri dada ;  Inspeksi → asimetris, bagian yang sakit tertinggal waktu bernapas ;  Palpasi → fremitus dapat mengeras ;  Perkusi → redup ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Streptomycin PO kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Eritromycin PO kurang tepat karena Tidak tepat.",
+        "C": "SALAH. Moxifloxacin PO kurang tepat karena Golongan ini biasa diberikan untuk pasien dengan CURB65 >3 yang diindikasikan dirawat inap dan tidak diberikan via oral.",
+        "D": "SALAH. Fluoroquinolon respirasi kurang tepat karena Golongan ini biasa diberikan untuk pasien dengan CURB65 >3 yang diindikasikan dirawat inap.",
+        "E": "BENAR. Azitromycin PO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang laki-laki berusia 35 tahun, datang ke Puskesmas dengan keluhan batuk berdahak lebih dari 1 bulan, terutama malam hari, disertai keringat malam dan penurunan berat badan 5 kg dalam 2bulan terakhir. Pasien memiliki riwayat HIV positif dan telah menjalani terapi ARV selama 3 bulan terakhir. Hasil pemeriksaan dahak BTA 3 kali negatif, tetapi gejala klinis dan gambaran radiologi mendukung tuberkulosis paru. Apa tatalaksana yang paling tepat untuk pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hentikan ARV dan berikan OAT terlebih dahulu",
+        "B": "Berikan OAT dan lanjutkan ARV, dengan pemantauan ketat toleransi obat",
+        "C": "Berikan OAT terlebih dahulu, ARV dimulai setelah 2 bulan",
+        "D": "Lanjutkan ARV saja, OAT tidak perlu diberikan karena BTA negatif",
+        "E": "Tunda semua terapi sampai hasil kultur TB keluar"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dengan HIV positif sering memberikan hasil pemeriksaan BTA negatif karena respons granulomatosa yang melemah, sehingga diagnosis TB paru dapat ditegakkan berdasarkan gejala klinis dan gambaran radiologis yang mendukung. Karena pasien telah mengonsumsi ARV selama 3 bulan, pengobatan OAT harus langsung diberikan tanpa menghentikan ARV. Pemantauan klinis dan laboratorium ketat diperlukan untuk mengantisipasi tumpang tindih toksisitas obat, interaksi rifampisin dengan ARV, serta sindrom pulih imun (IRIS).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan ARV yang sudah berjalan selama 3 bulan berisiko menyebabkan kegagalan virologis, resistensi HIV, dan perburukan imunitas.",
+        "B": "BENAR. Pada pasien HIV yang sudah menjalani terapi ARV dan baru terdiagnosis tuberkulosis paru, OAT harus segera dimulai sambil tetap melanjutkan ARV dengan pemantauan ketat efek samping dan interaksi obat.",
+        "C": "SALAH. Penundaan ARV hanya berlaku bagi pasien HIV yang belum pernah mendapat ARV saat didiagnosis TB, bukan pasien yang sudah rutin mengonsumsi ARV.",
+        "D": "SALAH. Pada pasien HIV dengan gejala klinis dan radiologis khas TB, hasil BTA negatif tidak menyingkirkan diagnosis TB aktif sehingga OAT tetap wajib diberikan.",
+        "E": "SALAH. Menunda terapi OAT hingga hasil kultur keluar dapat memperburuk kondisi klinis dan meningkatkan mortalitas pada ko-infeksi TB-HIV."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Pulmonologi & Respirologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang pria berusia 48 tahun datang ke IGD dengan keluhan demam, batuk berdahak, dan sesak napas sejak 4 hari lalu. Tidak ada riwayat penyakit penyerta, pasien tidak merok. Pemeriksaan fisik menunjukkan TD 100/60 mmHg, Nadi 104 x/menit RR 32 x/menit, SpO2 96%, dan Suhu 38,5oC. Pemeriksaan laboratorium didapatkan ureum 22 mg/dL Foto thorax menunjukkan konsolidasidi lapang paru kanan bawah. Tatalaksana yang paling tepat untuk pasien adalah....",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rawat jalan dengan antibiotik oral",
+        "B": "Rawat di ICU dan mulai ventilasi mekanik",
+        "C": "Rawat inap bangsal biasa dengan antibiotik injeksi",
+        "D": "Observasi 24 jam di IGD lalu pulangkan jika stobil",
+        "E": "Rawat di ruang isolasi dan antibiotik spektrum luas"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penentuan lokasi perawatan pada pneumonia komunitas dilakukan menggunakan skor CURB-65 (Confusion, Urea, Respiratory rate, Blood pressure, usia >=65 tahun). Pada pasien ini didapatkan laju napas 32 x/menit (>=30, skor 1) dan tekanan darah 100/60 mmHg (diastolik <=60 mmHg, skor 1), sedangkan kesadaran baik, ureum 22 mg/dL, dan usia 48 tahun masing-masing bernilai 0, sehingga total skor CURB-65 adalah 2. Skor 2 mengindikasikan kebutuhan rawat inap di bangsal biasa untuk pemberian antibiotik intravena dan pemantauan klinis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rawat jalan dengan antibiotik oral hanya diperuntukkan bagi pasien pneumonia komunitas dengan skor CURB-65 sebesar 0-1 tanpa komplikasi.",
+        "B": "SALAH. Perawatan di ruang intensif dan ventilasi mekanik dipertimbangkan pada pneumonia berat dengan skor CURB-65 >=3, syok septik, atau gagal napas.",
+        "C": "BENAR. Skor CURB-65 pasien adalah 2 (laju napas 32 x/menit bernilai 1 dan tekanan darah diastolik 60 mmHg bernilai 1), yang mengindikasikan pneumonia derajat sedang-berat sehingga memerlukan rawat inap di bangsal biasa dengan antibiotik intravena.",
+        "D": "SALAH. Pasien dengan takipnea berat dan tekanan darah diastolik <=60 mmHg memiliki risiko mortalitas lebih tinggi sehingga tidak aman hanya diobservasi lalu dipulangkan.",
+        "E": "SALAH. Ruang isolasi tidak diindikasikan secara rutin pada pneumonia komunitas tipikal tanpa kecurigaan patogen berpotensi wabah atau infeksi menular udara khusus."
+      },
+      "nomor": 60
+    }
+  ]
+}

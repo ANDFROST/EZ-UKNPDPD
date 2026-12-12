@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-13-neuro-psikiatri",
+    "judul": "SKDI Diagnosis Paket 13: Neurologi & Psikiatri (Seri 2 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket lanjutan Seri 2 fokus Diagnosis berbasis SKDI (Neurologi & Psikiatri) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal baru (0 tumpang tindih dengan Seri 1) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Wanita usia 35 tahun datang ke RS dengan keluhan nyeri dan kesemutan pada jari tangan kanannya. Nyeri dirasakan seperti disetrum yang menjalar hingga ke ibu jari dan jari telunjuknya. Keluhan sudah dirasakan selama 1 tahun namun semakin memberat. Pasien bekerja sebagai penjahit. Pemeriksaan tanda vital dalam batas normal, Phalen test (+). Apakah pemeriksaan paling tepat untuk menegakkan diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nerve conduction velocity",
+        "B": "Rontgen cervical",
+        "C": "Rontgen palmar",
+        "D": "MRI cervical",
+        "E": "USG"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Carpal Tunnel Syndrome\nDefinisi\n• Neuropati akibat tekanan terhadap n.\nmedianus dalam Carpal Tunnel\nFaktor risikoFaktor risiko\n• Obesitas\n• Kehamilan\n• Gerakan repetitif pergelangan tangan\n(mis: mengetik)\n3A\n\nCarpal Tunnel Syndrome\nDerajat\nKeparahan Keterangan\nRingan-\nsedang\nPada sisi palmar jari I-III dan sisi lateral jari IV\n• Parestesia: rasa kesemutan/terbakar\n• Hilangnya sensasi\n• Nyeri\nGejala memberat setelah aktifitas (malam hari)\nBerat Atrofi otot thenarGerakan mencubit/menggenggam melemah\nManifestasi Klinis\n3A\n\nCarpal Tunnel Syndrome\nPemeriksaan Fisik\n• Flick Sign (+) : nyeri berkurang dengan mengibaskan tangan\n• Tes Provokasi : nyeri menjalar saat dilakukan pemeriksaan\n• Elevasi tangan\n• Tinel test\n•Phalen / reverse phalen test\n3A\n\nKompresi Nervus Perifer\nPemeriksaan Penunjang\n• NCV-EMG (NCS) → Gold standard\n• Pemeriksaan penunjang utama\n• Untuk mendeteksi letak kompresi nervus\n• USG atau MRI\n• Untuk mencari penyebab kompresi (mis. tumor)\n• Persiapan Operasi\nTatalaksana\n• Terapi konservatif\n• NSAID (mis. ibuprofen, Na diklofenak, dll.)\n• Pembidaian saat malam hari (night splinting)\n• Terapi pembedahan\n• Bila tidak ada perbaikan/perburukan dengan terapi konservatif selama >6 minggu\n3A\n\nCarpal Tunnel Syndrome\nTatalaksana Khusus\n• Ringan-sedang\n• Terapi konservatif\n• Pembidaian / wrist splinting selama 2-3 minggu → awal\n• Injeksi steroid → lanjutan\n• Prednison 20 mg/hari PO selama 10-14 hari\n• Berat\n• operatif: release fleksor retinaculum\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nerve conduction velocity merupakan jawaban yang paling tepat.",
+        "B": "SALAH. untuk fraktur vertebrae cervical",
+        "C": "SALAH. untuk fraktur",
+        "D": "SALAH. HNP cervical",
+        "E": "SALAH. untuk mengeksklusi etiologi misal tumor 832"
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 53 tahun datang karena kelemahan progresif kedua tungkai dan lengan serta baal hingga setinggi lutut dan siku yang memberat selama 7 bulan terakhir. Pasien sempat didiagnosis CIDP dan mendapatkan dua seri IVIG serta prednison dosis tinggi namun tidak menunjukkan perbaikan berarti. Pemeriksaan fisik menemukan pembesaran hati 3 cm di bawah arkus kosta, splenomegali ringan, hiperpigmentasi kulit difus, ginekomastia, edema tungkai bilateral, dan arefleksia keempat ekstremitas. Pemeriksaan laboratorium menunjukkan trombosit 540.000/µL, testosteron serum rendah, dan cairan serebrospinal memperlihatkan protein 165 mg/dL dengan hitung sel 3/µL. ENMG menunjukkan polineuropati demielinisasi sensorimotor berat dengan kerusakan aksonal sekunder, sedangkan foto polos pelvis memperlihatkan lesi osteosklerotik soliter pada tulang iliaka kiri. Pemeriksaan penunjang lanjutan berupa elektroforesis imunofiksasi serum dan kadar Vascular Endothelial Growth Factor (VEGF) direncanakan. Diagnosis yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CIDP idiopatik dengan komorbiditas sirosis hepatis dan hipotiroidisme subklinis",
+        "B": "Sindrom POEMS (mieloma osteosklerotik) yang diperantarai hipersekresi Vascular Endothelial Growth Factor (VEGF)",
+        "C": "Mieloma multipel klasik tipe IgG kappa dengan neuropati kompresif multipel",
+        "D": "Amiloidosis primer (AL) sistemik dengan infiltrasi amiloid pada epineurium saraf tepi",
+        "E": "Polineuropati demielinisasi akibat sindrom nefrotik dan gagal ginjal kronik tersembunyi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sindrom POEMS sering awalnya salah didiagnosis sebagai CIDP karena sama-sama memperlihatkan polineuropati demielinisasi kronik progresif dengan disosiasi sitoalbumin pada cairan serebrospinal, namun POEMS tidak merespons terapi standar CIDP seperti IVIG atau plasmaferesis tunggal. Keberadaan hepatosplenomegali, hiperpigmentasi kulit, hipogonadisme/endokrinopati, trombositosis, dan lesi osteosklerotik pada tulang mengarahkan kecurigaan pada diskrasia sel plasma monoklonal (hampir selalu rantai ringan lambda). Pengukuran kadar Vascular Endothelial Growth Factor (VEGF) serum yang meningkat drastis serta elektroforesis imunofiksasi serum sangat krusial untuk menegakkan diagnosis POEMS dan memulai terapi anti-sel plasma (misalnya melfalan-deksametason, lenalidomid, atau transplantasi sel punca).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. CIDP klasik memang menunjukkan polineuropati demielinisasi kronik dan disosiasi sitoalbumin, tetapi tidak menyebabkan lesi tulang osteosklerotik, trombositosis, organomegali, hiperpigmentasi kulit, maupun peningkatan masif VEGF serum.",
+        "B": "BENAR. Sindrom POEMS (Polyneuropathy, Organomegaly, Endocrinopathy, Monoclonal plasma cell disorder, Skin changes) merupakan kelainan multisistem paraneoplastik akibat diskrasia sel plasma (umumnya tipe lambda) yang melepaskan sitokin pro-angiogenik VEGF secara masif; peningkatan VEGF dan disosiasi sitoalbumin disertai lesi tulang sklerotik merupakan kunci diagnostik untuk membedakannya dari CIDP agar pasien menerima terapi target sel plasma (bukan sekadar IVIG yang gagal pada POEMS).",
+        "C": "SALAH. Mieloma multipel klasik menimbulkan lesi tulang litik (punched-out lesions), hiperkalsemia, serta anemia, dan jarang sekali diawali polineuropati demielinisasi berat yang disertai sklerosis tulang serta elevasi ekstrem VEGF seperti pada POEMS.",
+        "D": "SALAH. Amiloidosis primer (AL) menyebabkan polineuropati sensorimotor serabut kecil dan otonom berat yang terutama bersifat aksonal (bukan demielinisasi berat dengan konduksi lambat difus) serta tidak ditandai lesi osteosklerotik atau lonjakan VEGF.",
+        "E": "SALAH. Polineuropati uremik bersifat aksonal, simetris, dominan sensorik distal, dan akan membaik secara bertahap bila fungsi ginjal baik; tidak menimbulkan lesi osteosklerotik, organomegali, ataupun gammopati monoklonal IgA lambda."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Pria, 32 tahun, dibawa ke IGD RS Sukakamu dengan penurunan kesadaran sejak 1 hari yang lalu. Pasien sebelumnya sempat mengalami demam menggigil dan berkeringat 5 hari yang lalu, dan kejang sebanyak 1 kali 3 jam yang lalu. Pasien diketahui baru saja pulang Papua. Pemeriksaan fisik didapatkan GCS E2M3V3, TD 100/60, HR 11 x/menit, RR 20 x/menit, suhu 38,5oC, kaku kuduk (-), refleks fisiologis meningkat, refleks patologis (+). Diagnosis kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "T oksoplasmosis",
+        "B": "Meningitis bakterialis",
+        "C": "Abses serebral",
+        "D": "Malaria serebral",
+        "E": "Meningitis TB"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 32 tahun\n• Penurunan kesadaran sejak 1 hari yang lalu\n• Riwayat demam menggigil dan berkeringat 5 hari yang lalu, dan kejang\nsebanyak 1 kali 3 jam yang lalu\n• Riwayat perjalanan ke Papua Pemeriksaan fisik = GCS E2M3V3, suhu 38,5oC, \nkaku kuduk (-), refleks fisiologis meningkat, refleks patologis (+)\n\nMalaria Serebral\n• Malaria serebral = salah satu komplikasi infeksi dari Plasmodium\nfalciparum dan merupakan komplikasi berat yang paling sering\nditemukan serta penyebab kematian utama pada malaria\n• Diagnosis\n5\nSumber : PPK Bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, 2017\nAnamnesis Pemeriksaan Fisik Pemeriksaan Penunjang\n- Triasmalaria \n(menggigil, demam, \nberkeringat)\n- Penurunan\nkesadaran berat\n- Kejang\n- Penurunan kesadaran\n- Kaku kuduk (-)\n- Mata = nistagmus, deviasi conjugee\n- Funduskopi = retina pucat, perdarahan\nretina, edema papil, cotton wool spot\n- Neurologi = gejala lesi UMN, tonus otot\n& reflex tendon meningkat, reflex \nbabinski (+)\n- Pemeriksaan apusan darah\n= ditemukannya\nPlasmodium falciparum \nbentuk aseksual\n- Pemeriksaan darah rutin\ndan gula darah\n\nMalaria Serebral\n• Komplikasi\n• Gagal ginjal akut\n• Ikterus\n• Asidosis metabolik\n• Hipoglikemia\n• Hiperlaktemia\n• Hipovolemia\n• Edema paru\n• Gagal nafas akut\n• Tat a l a ks a n a\n• A (pastikan jalan nafas lancar)\n• B (oksigen)\n• C (pemberian carian)\n• R (rujuk segera ke fasyankes...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Toksoplasmosis serebral umumnya terjadi pada pasien imunokompromais dengan defisit neurologis fokal progresif, bukan demam menggigil akut pascaperjalanan ke Papua.",
+        "B": "SALAH. trias = demam, nyeri kepala, kaku kuduk (+)",
+        "C": "SALAH. demam, tanda TTIK (+)",
+        "D": "BENAR. Malaria serebral merupakan jawaban yang paling tepat.",
+        "E": "SALAH. trias = demam, nyeri kepala, kaku kuduk (+)"
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Referensi : AIPKI Batch Agustus 2025 Seorang pria berusia 18 tahun datang ke puskesmas dengan keluhan merasa tertekan sejak satu bulan terakhir. Pasien mengatakan hal ini terjadi setelah pindah ke kota lain untuk melanjutkan pendidikan di sekolah kedinasan. Ia mengaku kesulitan menyesuaikan diri dengan lingkungan baru dan tekanan akademik yang tinggi. Ia juga merasa sulit bergaul dengan teman-teman barunya. Tidak ditemukan adanya gejala halusinasi, waham, maupun riwayat gangguan jiwa sebelumnya. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan penyesuaian",
+        "B": "Gangguan stres akut",
+        "C": "Depresi",
+        "D": "Gangguan panik",
+        "E": "Post-traumatic stress disorder"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gangguan Psikiatri Setelah Peristiwa\nTraumatik\n920\nReaksi Stress Akut Gangguan Penyesuaian PTSD\nGejala\nGejala terpaku (daze), sedih,\ncemas, marah, kecewa,\noveraktif, penarikan diri,\ndisorientasi\nManifestasi dari gangguan\nbervariasi Reexperiencing/flashback, avoidance, hyperarousal\nTipe Stressor Berat (Kejadian traumatis, kehilangan orang dekat) Ringan-Sedang (Pindah rumah) Berat (kejadian traumatis, kehilangan orang terdekat)\nWaktu antara stressor\ndan gejalan\nBeberapa hari hingga\nmaksimal 4 minggu 1-6 bulan Muncul dalam 6 bulan setelah trauma\nTatalaksana SSRI (fluoxetine, sertraline) + Psikoterapi suportif (ventilasi atau verbalisasi perasaan)\n4\n3B\n\nGangguan Psikiatri Setelah Peristiwa Traumatik\n921\n2 Minggu 1 Bulan 2 Bulan 6 BulanTrauma\nReaksi Stress Akut\nBerkabung\nDepresi\nGangguan Anxietas\nPTSD\nPsikosis, Skizofrenia, Gangguan Bipola\nGangguan Penyesuaian\nEksaserbasi Gangguan Mental Sebelumnya\nPenyalahgunaan zat, Gangguan Makan, Gangguan Tidur\n\nGangguan Psikiatri Setelah Peristiwa\nTraumatik\nTatalaksana\n• Psikoterapi → trauma-focused CBT adalah lini pertama\n• Farmakologis → tambahan sesuai gejala dominan:\n• SSRI → dominan gejala depresi\n• Fluoksetin 20-40 mg/hari PO\n• Sertralin 50 mg/hari PO\n• Benzodiazepin → dominan ansietas akut\n• Klobazam 2 x 5-10 mg/hari PO\n• Lorazepam 0,5-1 mg/hari PO\n4\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Gangguan penyesuaian merupakan jawaban yang paling tepat.",
+        "B": "SALAH. bukan diakibatkan stressor berat",
+        "C": "SALAH. tidak terdapat gangguan afek dan memenuhi kriteria diagnosis depresi",
+        "D": "SALAH. tidak ada gejala panik, berdebar, sesak, dll",
+        "E": "SALAH. tidak ada kejadian traumatic, gejala nightmare, flashback, reexperiencing"
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Ny. Jenny, usia 30 tahun dibawa ke IGD akibat keluhan lemas dan tidak dapat berjalan sejak 1 hari lalu. Pasien juga mengeluhkan pandangan ganda 3 hari yang lalu disertai dengan rasa kebas pada mulutnya. Pasien tidak dapat merasakan apapun yang dimakan. Pada PF didapatkan oftalmoplegia, pronator drift (+), dan dismetria. Kelemahan ekstremitas bawah lebih besar dibandingkan dengan ekstremitas atas disertai dengan arefleksia. Diagnosis yang tepat adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Myasthenia gravis",
+        "B": "GBS tipe AIDP",
+        "C": "GBS tipe Miller-Fischer",
+        "D": "GBS tipe AMSAN",
+        "E": "GBS tipe AMAN"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Wanita, usia 30 tahun\n• Lemas dan tidak dapat berjalan\n• Pandangan ganda → diplopia\n• Tidak dapat merasakan apapun yang dimakan → gangguan rasa\n• PF: pronator drift (+), dysmetria → tanda ataksia\n• Arefleksia\nJawaban:\nE. GBS tipe Miller-Fischer\n\nDefinisi: Polineuropati demielinisasi pada sistem saraf perifer yang biasanya\nbermanifestasi sebagai paralisis flaccid simetris dan bersifat ascending\nMerupakan suatu proses autoimun dan didahului infeksi\nEtiologi:\n• Riwayat infeksi 2-4 minggu sebelumnya\n• Campylobacter jejuni → gejala awal diare\n• Cytomegalovirus (CMV)\n• Ebstein-Barr Virus (EBV) → gejala awal batuk-pilek\nGuillain-Barré Syndrome\n\nPatofisiologi:\n1. Reaksi autoimun post-infeksi yang menyebabkan adanya molecular\nmimicry\n2. Terbentuk autoantibodi terhadap ganglioside di sel Schwann atau\nakson\n3. Terjadi demyelinisasi dan degenerasi akson\nGuillain-Barré Syndrome\n\nManifestasi Klinis\nGuillain-Barré Syndrome\nParameter Upper Motor Neuron (UMN) Lower Motor Neuron (LMN)\nTonus Otot Spastis/Hipertonus Flaccid/Hipotonus\nFasikulasi Tidak ada Bisa ada (akibat kerusakanbadan sel di kornu anterior)\nRefleks Fisiologis Hiperefleksia Hipo/arefleksia\nRefleks Patologis Ada Tidak\nAtrofi Awalnya (-), kemudian muncul disuse atrophy Atrofi (+)\n\nManifestasi Klinis\n• Parestesia\n• Paralisis ascending\n• Paling sering bermula dari tungkai bawah\n• Bersifat flaccid simetris → GBS merupakan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Myasthenia gravis menyebabkan kelemahan otot fluktuatif yang memberat saat aktivitas tanpa disertai gangguan sensorik, ataksia, maupun arefleksia.",
+        "B": "SALAH. GBS tipe acute inflammatory demyelinating polyneuropathy (AIDP) umumnya bermanifestasi sebagai paralisis flaksid asenden simetris pada ekstremitas dibandingkan trias oftalmoplegia-ataksia-arefleksia.",
+        "C": "BENAR. Adanya trias klasik berupa oftalmoplegia (pandangan ganda), ataksia (pronator drift dan dismetria), serta arefleksia disertai keterlibatan saraf kranial merupakan ciri khas sindrom Guillain-Barré varian Miller-Fisher.",
+        "D": "SALAH. GBS tipe acute motor and sensory axonal neuropathy (AMSAN) menimbulkan kerusakan aksonal motorik dan sensorik berat pada ekstremitas, bukan varian kranial dengan trias oftalmoplegia, ataksia, dan arefleksia.",
+        "E": "SALAH. GBS tipe acute motor axonal neuropathy (AMAN) menyebabkan kelemahan motorik murni tanpa gangguan sensorik maupun trias klasik Miller-Fisher."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Nn. Lollia, usia 18 tahun datang ke poliklinik mengeluhkan nyeri kepala sejak 1 tahun yang lalu. Keluhan ini seringkali disertai rasa kesemutan dan baal pada lengan sisi kanan terutama jika sedang melakukan aktivitas fisik berat. Pasien memiliki riwayat demam yang hilang timbul sejak 2 tahun ini. Pada lengan kanan 96/50 mmHg sedangkan lengan kiri 142/76 mmHg. Pemeriksaan lab menujukkan peningkatan LED dan CRP . Diagnosis yang tepat untuk pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Poliarteritis nodosa",
+        "B": "Arteritis Takayasu",
+        "C": "Giant cell arteritis",
+        "D": "Penyakit Kawasaki",
+        "E": "Granulomatosis Wegener"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Wanita usia 18 tahun\n• Nyeri kepala, klaudikasio lengan kanan, demam hilang timbul\n• TD lengan kanan 96/50 mmHg, TD lengan kiri 142/76 mmHg\n• Lab: peningkatan CRP dan LED  inflamasi\nJawaban:\nB. Arteritis Takayasu\n\nArteritis Takayasu\nDefinisi: Penyakit inflamasi vaskulitis kronis yang menyerang arteri\nberukuran besar dan sedang terutama aorta dan cabang utama aorta\nEtiologi: belum diketahui dengan pasti\nPenyebab yang diduga menyebabkan inflamasi:\n• Sirkulasi antibodi akibat proses autoimun\n• Infeksi: Spirochetes, Mycobacterium tuberculosis, Streptokokus\n\nArteritis Takayasu\nPatofisiologi\nUnknown\nEtiology\nMekanisme Autoimun\nyang menyerang dinding\narteri sedang-besar\nPenebalan dinding arteri\n stenosis\n\nArteritis Takayasu\nManifestasi Klinis:\n• Gejala sistemik: demam, malaise, nyeri kepala, artralgia, penurunan BB\n• Gejala kulit: eritema nodosum, urtikaria\n• Pemeriksaan fisik:\n• Bruit  dapat di mana saja, paling mudah terdengar di a. karotis\n• Perbedaan TD lengan kiri dan kanan\n• Pulsasi nadi melemah\n\nArteritis Takayasu\nA. Koroner\nNyeri dada angina, peningkatan risiko\nACS\nA. Karotis dan vertebralis\nGangguan penglihatan,\ninsufisiensi vertebrobasilar\n(sinkop, dizziness, TIA/stroke)\nA. Subklavia\nSubclavian steal syndrome\n(perbedaan TD antar\nlengan > 10 mmHg)\nA. Mesenterika\nNyeri perut akibat iskemik\nArteri pada ekstremitas\nKlaudikasio, denyut nadi\nteraba lemah,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Poliarteritis nodosa adalah vaskulitis pembuluh darah sedang yang khas menyerang arteri viseral dan perifer (hipertensi renovaskular, nyeri abdomen, mononeuritis multipleks) dan jarang menimbulkan diskrepansi tekanan darah antar-lengan pada wanita muda.",
+        "B": "BENAR. Arteritis Takayasu merupakan vaskulitis granulomatosa pembuluh darah besar (aorta dan cabang utamanya) yang khas menyerang wanita muda (<40 tahun) dengan gejala sistemik, klaudikasio lengan, peningkatan LED/CRP, serta perbedaan tekanan darah signifikan antar-lengan.",
+        "C": "SALAH. Giant cell arteritis (arteritis temporalis) hampir selalu menyerang pasien usia lanjut (>50 tahun) dengan nyeri kepala temporal, nyeri tekan arteri temporalis, klaudikasio rahang, dan risiko kebutaan mendadak.",
+        "D": "SALAH. Penyakit Kawasaki adalah vaskulitis akut pada anak usia <5 tahun yang ditandai demam >=5 hari, konjungtivitis bilateral, perubahan mukosa oral, ruam polimorfik, dan limfadenopati servikal.",
+        "E": "SALAH. Granulomatosis Wegener (granulomatosis dengan poliangiitis) merupakan vaskulitis pembuluh darah kecil terkait ANCA yang khas melibatkan saluran napas atas, paru, dan ginjal."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Laki-laki berusia 68 tahun datang ke RS dibawa oleh keluarga karena seringkali tampak kesulitan melangkah sejak 2 bulan yang lalu. Keluhan terutama terlihat saat pasien hendak masuk ruangan maupun saat hendak berbalik arah. Keluarga juga menyadari tangan sering bergetar sendiri. Pemeriksaan tanda vital didapatkan TD 140/100, HR 88, RR 18, T 36. Saat diminta berjalan pasien terlihat kaku, tampak shuffling gait, dan sesekali tampak hampir terjatuh. Pemeriksaan pull test (+). Apa diagnosis topis kondisi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Korteks cerebri",
+        "B": "Cerebellum",
+        "C": "Pons",
+        "D": "Ganglia basalis",
+        "E": "Medulla spinalis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Parkinson Disease\nDefinisi Etiologi\nParkinson Disease : Hilangnya neuron dopaminergik\npada substansia nigra pars compacta (SNc) akibat\npenumpukan badan Lewy\nParkinsonism : Disebabkan oleh penyebab lain seperti\nobat antipsikotik, antiemetik (metoclorpramide),\nriwayat stroke\nManifestasi Klinis\n• Gejala utama berupa TRAP\n• Tremor (resting tremor)\n• Rigiditas (cogwheel rigidity)\n• Akinesia / bradikinesia\n• Postural Instability\nTatalaksana\n• Levodopa\n\nParkinson Disease\nManifestasi Deskripsi\nHypomimia (mask-face) ekspresi wajah datar, sulit diubah\nMicrografia Tulisan semakin mengecil ukurannya\nShuffling gait Kaki tidak diangkat tinggi saat berjalan, namun hanya digeser ke depan\nFestinating gait Pasien cenderung membungkuk ke depan hingga ingin terjatuh, sehingga terjadi kompensasi gerakan kaki yang cepat\nDisfagia Kesulitan menelan\nSialorrhea Air liur menumpuk dan mengalir melalui bibir\nManifestasi klinis lainnya\n3A\n\nParkinson Disease\nCogwheel\nAkatisia\nTremor\nParkinson dan Neurotransmitter\n3A\n\nParkinson Disease\nPemeriksaan Penunjang → merupakan diagnosis klinisPemeriksaan Penunjang → merupakan diagnosis klinis\n• Levodopa challenge test\n• MRI: untuk ekslusi parkinsonisme akibat stroke atau tumor\n• Histopatologi post-mortem → diagnosis definitif\n• Lewy bodies\n• Depigmentasi substansia nigra pars compacta\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kelainan Parkinson pada substantia nigra pars compacta (ganglia basalis)",
+        "B": "SALAH. kelainan Parkinson pada substantia nigra pars compacta (ganglia basalis)",
+        "C": "SALAH. kelainan Parkinson pada substantia nigra pars compacta (ganglia basalis)",
+        "D": "BENAR. Ganglia basalis merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kelainan Parkinson pada substantia nigra pars compacta (ganglia basalis)"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Pria, 55 tahun, dibawa ke IGD RS Sukadia dengan kelemahan sisi tubuh sebelah kanan mendadak sejak 1 jam yang lalu. Keluhan terjadi tiba-tiba saat pasien sedang bekerja. Kelemahan dirasakan lebih berat pada bagian tubuh atas dibanding bawah. Pasien sulit untuk berbicara, tetapi mengerti isi pembicaraan orang lain dan bisa mengulangi kata-kata. Kesadaran pasien kompos mentis, TD 170/100 mmHg, HR 96x/menit. Diagnosis pada pasien ini adalah ...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stroke hemoragik e.c pecah arteri serebri anterior",
+        "B": "Stroke hemoragik e.c pecah arteri serebri posterior",
+        "C": "Stroke iskemik e.c sumbatan arteri serebri media",
+        "D": "Stroke iskemik e.c sumbatan arteri serebri anterior",
+        "E": "Stroke iskemik e.c sumbatan arteri serebri posterior"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 55 tahun\n• Kelemahan sisi tubuh sebelah kanan mendadak sejak 1 jam → stroke\n• Lebih berat pada bagian tubuh atas dibanding bawah → daerah vaskularisasi MCA\n• Pasien sulit untuk berbicara, tetapi mengerti isi pembicaraan orang lain dan bisa\nmengulangi kata-kata → afasia\n• Kesadaran pasien kompos mentis → stroke iskemik\n\nStroke\n• Stroke = Keadaan hilangnya sebagian/seluruh fungsi neurologis secara\nmendadak, berlangsung >24 jam atau menyebabkan kematian, akibat\ngangguan peredaran darah otak karena kurangnya suplai darah (iskemik) \natau pecahnya pembuluh darah (hemoragik)\n• Faktor Risiko\n11\nSumber : PPK Neurologi, PERDOSSI 2016; Guideline Stroke PERDOSSI 2011\nDapat Dimodifikasi Tidak Dapat DimodifikasiMayor Minor\nUsia tua\nJenis kelamin (laki-laki)\nRas\nRiwayat stroke/TIA\nRiwayat keluarga\nHipertensi\nPenyakit jantung\nDM\nAF\nHiperlipidemia\nAktivitas fisik kurang\nObesitas\nMerokok\nAlkohol\nPil kontrasepsi\n\nStroke\n• Te r m in o l o g i\n11\nSumber : PPK Neurologi, PERDOSSI 2016; Guideline Stroke PERDOSSI 2011\nTransient\nIschemic Attack (TIA)\ndefisit neurologis fokal akut yang timbul karena gangguan aliran darah\notak sepintas dan menghilang kembali secara lengkap tanpa sisa dalam\nwaktu <24 jam\nStroke in Evolution \n(Progressing Stroke)\ndefisit neurologik fokal akut karena gangguan peredaran darah otak yang \nberlangsung progresif dan mencapai...\n\n11\nSumber : Learning...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kesadaran ↓",
+        "B": "SALAH. kesadaran ↓",
+        "C": "BENAR. Stroke iskemik e.c sumbatan arteri serebri media merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kelemahan ekstremitas bawah > ekstremitas atas",
+        "E": "SALAH. gangguan penglihatan"
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Perempuan, 25 tahun, datang dengan keluhan sulit untuk memulai tidur. Pasien merasa terlalu banyak masalah yang dipikirkannya sebelum tidur, sehingga baru dapat tidur sekitar pukul 03.00 WIB. Namun, ketika sudah mulai tidur, tidak ada keluhan tiba-tiba terbangun maupun terbangun dan tidak dapat tidur lagi. Keluhan di atas sudah terjadi selama 2 bulan dan mengganggu pekerjaannya karena sering mengantuk. Diagnosis yang tepat adalah ...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nightmare",
+        "B": "Middle insomnia",
+        "C": "Late insomnia",
+        "D": "Night terror",
+        "E": "Early insomnia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Perempuan, 25 tahun\n• Keluhan sulit untuk memulai tidur\n• Ketika sudah mulai tidur, tidak ada keluhan tiba-tiba terbangun maupun\nterbangun dan tidak dapat tidur lagi → bukan Middle/Late Insomnia\n• Keluhan sudah terjadi selama 2 bulan dan mengganggu pekerjaannya\n\nInsomnia\n• Kriteria Diagnosis\n• keluhan adanya kesulitan memulai tidur atau mempertahankan tidur, atau\nkualitas tidur yang buruk;\n• gangguan terjadi minimal 3 kali dalam seminggu selama minimal 1 bulan;\n• ketidak-puasan terhadap kuantitas dan/atau kualitas tidur menyebabkan\npenderitaan yang cukup berat dan mempengaruhi fungsi dalam sosial dan \npekerjaan.\n24\nSumber : PPDGJ III\n• Jenis Insomnia\n• Early insomnia → sulit memulai tidur\n• Middle insomnia → berulang kali terbangun dari tidur, bisa tidur lagi\n• Late insomnia → mudah terbangun , setelah bangun sulit untuk tidur kembali\n\nUNIVERSAL SLEEP HYGIENE\nDILAKUKAN TIDAK DILAKUKAN\nWaktu tidur bangun teratur Tidur siang\nJika lapar, makan snack ringan\nsebelum tidur\nTe r u s melihat jam ketika tidak bisa tidur\nOlahraga teratur Olahraga tepat sebelum tidur agar lebih\nLelah\nJaga kamar tetap dingin Menonton TV di tempat tidur ketika sulit\ntidur\nJaga kamar tetap gelap Makan berat sebeleum tidur\nJaga kamar tetap sunyi Minum kopi di sore/malam hari\nBeraktivitas di tempat tidur\nMinum alkohol/merokok untuk membantu\ntidur\nTat a l a ks a n aInsomnia\n•...\n\n24\nSumber :...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. terbangun karena mimpi buruk, bisa diingat jelas",
+        "B": "SALAH. sering terbangun, bisa tidur lagi",
+        "C": "SALAH. terbangun, tak bisa tidur lagi",
+        "D": "SALAH. terbangun karena mimpi buruk, tak bisa diingat",
+        "E": "BENAR. Early insomnia merupakan jawaban yang paling tepat."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Laki-laki usia 70 tahun dibawa ke poli karena ditemukan tersesat di jalanan. Pasien pergi sendiri dan lupa arah jalan pulang. Pasien juga kesulitan dalam mengidentifikasi anggota keluarga dan memerlukan bantuan dalam kegiatan sehari-hari. Pada pemeriksaan MMSE ditemukan skor 20. Apakah diagnosis yang tepat sesuai kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Demensia ringan",
+        "B": "Demensia sedang",
+        "C": "Demensia sedang-berat",
+        "D": "Demensia berat",
+        "E": "Mild cognitive imprairment"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Demensia\n951\nDerajat Nilai MMSE\nNormal >27\nRingan 21 – 26\nSedang 15 – 20\nSedang – Berat 10 – 14\nBerat 0 – 9\nDefinisi\n• Sindroma akibat penyakit / gangguan otak yang bersifat kronik progresif Ditandai dengan\npenurunan fungsi kognitif dan adanya gangguan dalam fungsi eksekutif (fungsiharian/ADL)\nEtiologi\n• Penurunan sekresi neurotransmitter asetilkolin\n3A\nJika tidak ada gangguan dalam fungsi eksekutif (fungsiharian/ADL) : Mild Cognitive impairment\n\nNeurotransmiter dan Fungsinya\n952\nNeurotransmiter Fungsi Masalah\nSerotonin Mood, hunger, sleep and arousal\nDepresi, cemas,\nOCD\n(Beberapa\nantidepresan\nmeningkatkan level\nSerotonin)\nDopamin\nMovement, thought\nprocesses (learning,\nattention), and\nemotion\nBila berlebihan :\nSkizofrenia\nBila kurang: ADHD,\nmobilitas menurun\n→ Parkinson, Depresi\nAsetilkolin Learning and memoryMuscle contraction Alzheimer, gangguan otot\nTatalaksana Demensia merupakan golongan asetilkolinestrase inhibitor (Donepezil)\n\nDiagnosa Banding Demensia\nJenis Demensia Manifestasi klinis khas Penunjang\nAlzheimer Dominan gangguan memori dan bahasa Atrofi cerebri,Plak beta-amiloid\nVaskular Riwayat Defisit neurologis fokal (mis. Stroke) Terkait gangguan vaskular (mis. stroke)\nFrontotemporal\nDominan gangguan\nkepribadian (mis. Marah-\nmarah)\nAtrofi korteks fokal pada\ndaerah frontotemporal, Pick\nbodies\nLewy Bodies Halusinasi visual,Parkinsonisme Lewy Bodies (agregasi alpha- sinuklein)\n\nDemensia\nManifestasi Klinis\n• Gangguan kognitif:\n• Gangguan memori progresif\n• Gangguan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MMSE 21-26",
+        "B": "BENAR. Demensia sedang merupakan jawaban yang paling tepat.",
+        "C": "SALAH. MMSE 10-14",
+        "D": "SALAH. MMSE 0-9",
+        "E": "SALAH. tanpa gangguan ADL Jawaban lainnya"
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 59 tahun dengan riwayat diabetes melitus tipe 2 selama 6 tahun (HbA1c terakhir 7,1%) datang dengan keluhan nyeri sangat hebat seperti diremas di paha anterior kanan yang menjalar dari pinggul ke lutut sejak 7 minggu lalu. Tiga minggu setelah nyeri muncul, pasien mengalami kesulitan menaiki tangga dan tungkai kanannya mendadak terasa lemas hingga sering menekuk saat berjalan. Ia juga mengalami penurunan berat badan sebesar 11 kg dalam 2 bulan terakhir tanpa demam ataupun gangguan berkemih. Pemeriksaan fisik menunjukkan atrofi nyata otot kuadrisep kanan, kekuatan fleksi panggul kanan 3/5 dan ekstensi lutut kanan 2/5, hilangnya refleks patela kanan, serta penurunan sensasi raba pada dermatom L3–L4 kanan; refleks patela kiri dan kekuatan tungkai kiri normal, sedangkan refleks Achilles menghilang bilateral. Kadar kreatin kinase (CK) 110 U/L, laju endap darah 48 mm/jam, dan MRI tulang belakang lumbosakral dengan kontras tidak memperlihatkan herniasi diskus maupun kompresi radiks yang bermakna. Diagnosis dan patofisiologi utama yang mendasari kasus ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Radikulopati kompresif L3–L4 akibat herniasi nukleus pulposus lateral",
+        "B": "Sindrom cauda equina parsial akibat stenosis kanalis spinalis lumbalis",
+        "C": "Polimiositis idiopatik dengan keterlibatan selektif otot panggul dan paha",
+        "D": "Abses epidural lumbal awitan subakut akibat imunosupresi diabetik",
+        "E": "Amiotrofi diabetik (neuropati radikulopleksus lumbosakral) akibat mikrovaskulitis iskemik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Amiotrofi diabetik, yang juga dikenal sebagai neuropati radikulopleksus lumbosakral diabetik atau sindrom Bruns-Garland, paling sering menyerang pasien DM tipe 2 usia pertengahan hingga lanjut, bahkan pada pasien dengan kontrol glikemik yang relatif terkendali. Patofisiologinya berupa mikrovaskulitis iskemik yang dimediasi imun pada vasa nervorum radiks dan pleksus lumbosakral, bermanifestasi sebagai nyeri paha/pinggul unilateral berat yang diikuti kelemahan serta atrofi otot kuadrisep/iliopsoas, hilangnya refleks patela, dan penurunan berat badan >5–10 kg. Pencitraan MRI lumbosakral yang menyingkirkan lesi kompresif mekanik dan kadar CK yang normal memastikan diagnosis dibanding radikulopati diskogenik maupun miopati.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Herniasi nukleus pulposus L3–L4 jarang menyebabkan penurunan berat badan drastis (>10 kg dalam 2 bulan) disertai peningkatan laju endap darah dan penurunan refleks Achilles kontralateral/distal tanpa temuan kompresi radiks yang bermakna pada MRI lumbosakral.",
+        "B": "SALAH. Sindrom cauda equina merupakan kegawatdaruratan kompresi radiks sentral di bawah konus medularis yang ditandai anestesia pelana (saddle anesthesia), retensi urin/inkontinensia alvi akut, dan tampak pada MRI lumbosakral, bukan atrofi kuadrisep unilateral dengan MRI bersih dari kompresi.",
+        "C": "SALAH. Miopati inflamatorik (polimiositis) menyebabkan kelemahan otot proksimal yang hampir selalu simetris tanpa nyeri radikuler tajam unilateral dan disertai peningkatan mencolok kadar kreatin kinase (CK) serum serta refleks tendon dalam yang umumnya tetap terjaga.",
+        "D": "SALAH. Abses epidural spinal selalu disertai demam, nyeri tekan lokal pada prosesus spinosus vertebra, leukositosis atau sumber infeksi sistemik, dan akan tampak jelas sebagai massa kompresif pada MRI lumbosakral.",
+        "E": "BENAR. Amiotrofi diabetik (neuropati radikulopleksus lumbosakral diabetik atau sindrom Bruns-Garland) khas menimbulkan nyeri paha/panggul unilateral berat yang diikuti atrofi serta kelemahan kuadrisep, hilangnya refleks patela, dan penurunan berat badan signifikan akibat proses mikrovaskulitis iskemik non-sistemik pada vasa nervorum pleksus lumbosakral."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 78 tahun yang tidak memiliki riwayat hipertensi (tekanan darah saat diperiksa 128/76 mmHg) dibawa ke IGD akibat perdarahan intraserebral spontan di lobus frontal kanan bervolume 22 mL. Empat belas bulan sebelumnya, pasien pernah dirawat akibat perdarahan lobus parietal kiri. Rekaman MRI otak terdahulu (sekuens SWI/T2* GRE) memperlihatkan banyak fokus *cerebral microbleeds* yang seluruhnya terbatas di area lobar kortikal-subkortikal kedua hemisfer disertai *cortical superficial siderosis* (cSS), dengan ganglia basalis, talamus, dan pons sepenuhnya bebas dari lesi mikroperdarahan. Pasien juga diketahui menderita fibrilasi atrium non-valvular dengan skor CHA₂DS₂-VASc 4. Apakah diagnosis etiologi yang mendasari perdarahan berulang ini dan implikasi terhadap pencegahan tromboemboli jangka panjang?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Arteriolosklerosis hipertensif (mikroaneurisma Charcot-Bouchard); mulai rivaroksaban dosis penuh setelah minggu kedua karena tekanan darah pasien normotensif",
+        "B": "Malformasi kavernosa multipel familial; indikasi eksisi bedah terhadap seluruh fokus mikroperdarahan pada MRI SWI",
+        "C": "Transformasi hemoragik berulang akibat infark kardioemboli; mulai heparinisasi intravena dosis rendah pada hari ke-3 perawatan",
+        "D": "*Cerebral amyloid angiopathy* (CAA); merupakan kontraindikasi relatif kuat terhadap antikoagulasi jangka panjang dan pasien menjadi kandidat *left atrial appendage closure* (LAAC)",
+        "E": "Vaskulitis sistem saraf pusat primer; mulai terapi kortikosteroid denyut dilanjutkan antikoagulasi warfarin target INR 2,0–3,0"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "*Cerebral amyloid angiopathy* (CAA) disebabkan oleh deposisi progresif peptida beta-amiloid di tunika media dan adventisia pembuluh darah kortikal serta leptomeningeal, menyebabkan kerapuhan vaskular pada usia lanjut tanpa riwayat hipertensi. Berdasarkan kriteria Boston (versi 2.0), kombinasi perdarahan intraserebral lobar berulang dengan temuan MRI *susceptibility-weighted imaging* (SWI/T2* GRE) berupa *cerebral microbleeds* yang terbatas di daerah lobar dan *cortical superficial siderosis* (cSS) menegakkan diagnosis *probable CAA*. Risiko perdarahan ulang spontan pada CAA jauh lebih tinggi dibandingkan ICH hipertensif deep, dan paparan antikoagulan oral memperbesar risiko perdarahan intrakranial fatal secara dramatis. Pada pasien dengan fibrilasi atrium berisiko tromboemboli tinggi (CHA₂DS₂-VASc ≥2) yang mengalami CAA, strategi non-farmakologis seperti penutupan apendiks atrium kiri (*left atrial appendage closure*) direkomendasikan daripada terapi antikoagulan jangka panjang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan akibat hipertensi kronik (mikroaneurisma Charcot-Bouchard) secara khas berlokasi di struktur dalam (putamen, talamus, pons, serebelum), bukan rekuren di lobus kortikal pada pasien normotensif dengan *microbleeds* lobar dan siderosis superfisial kortikal.",
+        "B": "SALAH. Kavernoma multipel memiliki gambaran khas *popcorn-like* dengan cincin hemosiderin pada T1/T2, bukan mikroperdarahan lobar difus dan cSS khas CAA.",
+        "C": "SALAH. Transformasi hemoragik dari infark kardioemboli tidak menjelaskan riwayat dua kali perdarahan lobar spontan yang terpisah 14 bulan beserta siderosis superfisial difus; memulai heparin hari ke-3 akan memicu rebleeding masif.",
+        "D": "BENAR. Perdarahan lobar berulang pada pasien usia lanjut dengan *cerebral microbleeds* strictly lobar dan *cortical superficial siderosis* pada MRI SWI memenuhi kriteria diagnostik *cerebral amyloid angiopathy* (CAA); kondisi ini membawa risiko sangat tinggi rekurensi ICH bila diberi antikoagulan, sehingga penutupan apendiks atrium kiri (LAAC) merupakan alternatif pencegahan emboli pada AFib.",
+        "E": "SALAH. Tidak ada bukti vaskulitis SSP primer pada skenario ini, dan memulai warfarin target INR 2–3 merupakan kontraindikasi yang sangat berbahaya pada CAA."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria usia 46 tahun diantar ke untuk kontrol ke poliklinik saraf. Pasien mengalami kelemahan otot bertahun-tahun yang semakin memberat sehingga seluruh aktifitas harus dibantu. Pasien juga mengalami kesulitan menelan dan berbicara. Awalnya keluhan hanya berupa kelemahan anggota gerak yang secara perlahan makin berat dan menyebar ke otot lain. Riwayat DM dan hipertensi disangkal. Pada pemeriksaan fisik kesadaran compos mentis, tanda vital TD 130/90, HR 80, RR 18, T 36. Pemeriksaan neurologis didapatkan otot-otot atrofi, refleks fisiologis ekstremitas menurun, Babinski sign (+). CT scan non kontras didapatkan atrofi parenkim cerebri. Apakah patomekanisme yang mendasari penyakit pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Neurodegenerasi idiopatik",
+        "B": "Ekstravasasi darah ke parenkim cerebri",
+        "C": "Desakan radiks karena keganasan",
+        "D": "Infark parenkim cerebri akibat proses iskemia",
+        "E": "Neurodegenerasi akibat deposisi protein beta-amiloid"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Amyotropic Lateral Sclerosis\nDefinisi\n• Penyakit neurodegeneratif progresif dengan kerusakan lower dan upper motor neuron\n• Nama lain: Lou Gehrig Disease\nEtiopatofisiologi\n• Penyebabnya masih belum diketahui.\n• Gangguan transplantasi RNA\nmenyebabkan degenerasi pada UMN\ndan LMN\n2\n\nAmyotropic Lateral Sclerosis\nManifestasi Klinis\n• Terdapat gejala UMN dan LMN\n• Biasanya mulai di satu sisi dan menyebar ke sisi kontralateral\n• Tahap awal\n• Kelemahan ekstremitas asimetris\n• Disartria, disfagia, atrofi lidah\n• Fasikulasi, kekakuan otot (spastisitas)\n• Gejala tahap akhir\n• Penurunan fungsi kognitif\n• Gejala otonom: inkontinensia, konstipasi, dsb.\n• Gagal napas: paralisis otot pernafasan\n2\n\nAmyotropic Lateral Sclerosis\nPemeriksaan penunjangPemeriksaan penunjang\n• Kreatinin kinase meningkat → akibat kerusakan otot\n• NCV-EMG → ekslusi penyakit lain\nTatalaksana\n• Riluzol (glutamat antagonis)\n• Memperpanjang survival rate pasien ALS sekitar 3\nbulan\n• Simtomatis\nPrognosis\n• Kebanyakan pasien meninggal dalam 3 – 5 tahun\nStephen Hawkings\nHidup 50 tahun menderita ALS\nStephen Hawkings\nHidup 50 tahun menderita ALS\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Neurodegenerasi idiopatik merupakan jawaban yang paling tepat.",
+        "B": "SALAH. stroke hemoragik. Defisit neurologis mendadak penurunan kesadaran, fx risiko vascular: aneurisma, HT",
+        "C": "SALAH. disertai tanda keganasan: penurunan BB, tanda SOL atau peningkatan TIK, massa pada CT scan",
+        "D": "SALAH. stroke iskemik. Defisit neurologis hemiparesis mendadak, fx risiko vascular, aterosklerosis, HT",
+        "E": "SALAH. alzheimer"
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Russo, usia 50 tahun dibawa ke poli karena mengaku melihat roh berbentuk api di sudut kamarnya sejak 3 minggu lalu. Pasien mengaku ditunjuk menjadi orang terpilih untuk memimpin dunia oleh roh tersebut. Beberapa hari setelahnya, pasien kemudian menjadi sedih, sulit tidur, dan berpikiran ingin bunuh diri karena merasa terbebani dengan tanggung jawab tersebut. Diagnosis yang tepat pada pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan bipolar episode depresi dengan gejala psikotik",
+        "B": "Gangguan depresi berat dengan gejala psikotik",
+        "C": "Skizofrenia paranoid",
+        "D": "Depresi neurosis",
+        "E": "Skizoafektif tipe depresi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 50 tahun\n• Melihat roh berbentuk api sejak 3 minggu lalu\n• Mengaku ditunjuk menjadi orang terpilih untuk memimpin dunia\n• Pasien menjadi sedih, sulit tidur, dan berpikiran ingin bunuh diri\nJawaban:\nC. Skizoafektif tipe depresi\n\nDefinisi: Gangguan psikiatri yang ditandai dengan\n• Gejala definitif skizofrenia DAN\n• Gejala definitif gangguan afektif (mood)\nUmumnya gejala psikotik muncul terlebih dahulu baru diikuti gejala afektif,\nsetelah itu keduanya menetap dan berlangsung bersamaan.\nEtiologi dan faktor risiko belum dapat dipastikan, namun dicurigai terkait\nfaktor genetik dan psikososial\nGangguan Skizoafektif\n\nManifestasi Klinis\n• Gejala skizofrenia\n• Waham\n• Halusinasi\n• Menetap >2 minggu\nGangguan Skizoafektif\n• Gejala afektif:\n• Tipe mania → afek meningkat\n• Tipe depresi → afek menurun\nDiagnosis:\n• PPDGJ-III: kedua gangguan menonjol pada saat bersamaan, tidak\nmemenuhi kriteria diagnosis baik skizofrenia, episode depresi/mania\n• DSM-5: gejala psikotik muncul dahulu dan menetap min. 2 minggu,\nsetelah itu gangguan afektif muncul dan sama menonjol dengan\npsikotik\n\nTata Laksana\n• Kondisi agitasi akut → antipsikotik\n• Haloperidol HCl injeksi 2,5-5 mg IM/IV, diulang tiap 30 menit, max. 20\nmg/hari\n• Olanzapin injeksi 10 mg IM/IV, diulang tiap 2 jam, max. 30 mg/hari\n• Skizoafektif tipe manik: antipsikotik + mood stabilizer\n• Skizoafektif tipe depresi: antipsikotik...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan bipolar episode depresi dengan gejala psikotik mensyaratkan adanya riwayat episode manik atau hipomanik sebelumnya serta tidak didahului gejala psikotik murni.",
+        "B": "SALAH. Pada gangguan depresi berat dengan gejala psikotik, gejala afektif depresif muncul lebih dahulu atau dominan sebelum timbulnya gejala psikotik yang umumnya bernuansa depresif.",
+        "C": "SALAH. Skizofrenia paranoid didominasi oleh waham dan halusinasi tanpa adanya episode gangguan mood depresi atau mania yang menonjol secara bersamaan.",
+        "D": "SALAH. Depresi neurosis (distimia) merupakan gangguan afektif depresi kronis berintensitas ringan tanpa adanya waham ataupun halusinasi.",
+        "E": "BENAR. Gejala psikotik khas skizofrenia (halusinasi visual dan waham kebesaran) yang berlangsung minimal 2 minggu lalu disertai episode depresi berat (sedih, sulit tidur, dan ide bunuh diri) memenuhi kriteria gangguan skizoafektif tipe depresi."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria 48 tahun dibawa ke RS karena kelumpuhan pada seluruh anggota gerak. Keluhan dirasakan perlahan lahan memberat. Diketahui pasien pernah cedera leher akibat kecelakaan lalu lintas 2 tahun yang lalu, namun setelah itu pasien masih bisa bergerak seperti biasa. 1 tahun terakhir keluhan lumpuh mulai muncul perlahan. Pada pemeriksaan fisik didapatkan didapatkan TD 120/80, HR 90, RR 20, T 36.5. Pemeriksaan neurologis didapatkan kekuatan motorik 2222/2222. Terdapat gangguan sensoris pada area bahu. Pada MRI didapatkan cavitas pada medulla spinalis. Apa diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anterior cord syndrome",
+        "B": "Myelitis transversa",
+        "C": "Syringomyelia",
+        "D": "Multiple Sclerosis",
+        "E": "Amyotropic lateral sclerosis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Syringomyelia\nDefinisi\n• Pertumbuhan rongga yang berisi cairan serebrospinal (syring) pada kanalis sentralis\nmedula spinalis yang menyebabkan deficit motorik dan sensorik progresif\n1\n\nSyringomyelia\nEtiopatofisiologi\nObstruksi kanalis sentralis medula spinalis\n(biasanya di vertebra servikal)\nObstruksi kanalis sentralis medula spinalis\n(biasanya di vertebra servikal)\nGangguan drainase CSFGangguan drainase CSF\nPembentukan rongga berisi cairan yang melebar\ndi medula spinalis sentral (syrinx)\nPembentukan rongga berisi cairan yang melebar\ndi medula spinalis sentral (syrinx)\nKompresi medulla spinalisKompresi medulla spinalis\nGangguan motorik dan sensorikGangguan motorik dan sensorik\nBeberapa Penyebab / Etiologi\n• Arnold Chiari Malformation type I → tersering\n• Post-traumatic Spinal Cord Injury\n• Multiple sclerosis\n• Meningitis, dll\n1\n\nSyringomyelia\nManifestasi Klinis\n• Kelemahan motoric dan sensorik progresif → menyerupai central cord syndrome\n• Cape-like distribution (Leher, bahu, lengan) → Pada C4 – C2\n• Gangguan sensorik\n• Nyeri\n1\n\nSyringomyelia\nPemeriksaan Penunjang\n• MRI → Gold Standard\n• Untuk melihat cavitas / syrinx dan keterlibatan medulla spinalis\nTatalaksana\n• Dekompresi dan drainase cairan CSF\n1",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada trauma medulla spinalis, gangguan pada sensorik propioseptif",
+        "B": "SALAH. Peradangan bagian saraf tulang belakang: nyeri, kebas atau mati rasa, lemah di tungkai atau lengan, serta gangguan BAK dan BAB",
+        "C": "BENAR. Syringomyelia merupakan jawaban yang paling tepat.",
+        "D": "SALAH. deficit neurologis episodik (berulang) melibatkan gangguan motoric, sensorik, keseimbangan, fungsi visual",
+        "E": "SALAH. penyakit degenerasi SSP"
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang perempuan usia 21 tahun dibawa ibunya karena selalu muntah setelah makan dalam jumlah berlebih. Pasien mengaku sengaja memuntahkan makanan tersebut karena takut berat badan naik. Saat ini BMI pasien 20 kg/m2. Pada pemeriksaan rongga mulut ditemukan enamel gigi rusak. Apakah diagnosis yang sesuai untuk kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bulimia nervosa tipe restriktif",
+        "B": "Anoreksia nervosa tipe restriktif",
+        "C": "Bulimia nervosa tipe purging",
+        "D": "Anoreksia nervosa tipe purging",
+        "E": "Binge-eating disorder nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Definisi\n• Gangguan makan dengan ciri utama:\n• Episode makan berlebihan (binge-eating), diikuti dengan\n• Kompensasi untuk menjaga berat badan, berupa:\n• Tipe purging à mengeluarkan makanan dengan cara muntah/menggunakan\nlaksatif\n• Tipe non-purging à berusaha “membakar” makanan menjadi energi dengan\nolahraga secara berlebihan/berpuasa sementara\nnurin19001@mail.unpad.ac.id\n\nManifestasi Klinis dan Kriteria Diagnosis\n• Tidak ada kriteria waktu\n• Berat badan umumnya normal atau overweight à akibat tidak mampu melawan keinginan binge\neating\n• Pada tipe purging dapat ditemukan enamel gigi yang rusak dan sialadenosis akibat muntah\nberlebihan\n• Ketakutan berlebihan terhadap kegemukan à dapat memicu depresi\nTatalaksana\n• Lini pertama à CBT\n• Tata laksana farmakologis:\n• SSRI: Fluoksetin (membantu menghentikan siklus binge-eating dan purging)\nnurin19001@mail.unpad.ac.id\n\nDiagnosa Banding Gangguan Makan\nGangguan Makan\nAnoreksia\nNervosa\nBullimia\nNervosa\nBinge Eating\nDisorder PICA\n• BMI rendah (<17,5 kg/m2)\n• Binge Eating (+/-)\n• Gangguan Hormonal (mis: amenorrhea)\n• BMI normal / tinggi\n• Binge Eating (+)\nRestriktif Binge / Purging\n• Menghindari\nmakan\n• Binge Eating( - )\n• Binge Eating( + )\n• Muntah / laksatif\nPurging Non-Purging\n• Muntah / laksatif • Olahraga / puasa\nKonsumsi benda\naneh\nEpisode:\n• Makan sampai\nterlalu kenyang\n• Merasa bersalah\nsetelahnya\nCBT + SSRI CBT\nBody dysmorphic disorder termasuk kedalam gangguan somatoform : merasa tidak suka dengan bagian...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klasifikasi bulimia nervosa hanya terdiri atas tipe purging dan non-purging (puasa atau olahraga berlebihan), bukan tipe restriktif.",
+        "B": "SALAH. Anoreksia nervosa tipe restriktif ditandai pembatasan asupan ekstrem hingga berat badan sangat rendah (IMT <18,5 kg/m2) tanpa episode binge-eating maupun perilaku muntah.",
+        "C": "BENAR. Bulimia nervosa tipe purging ditandai episode makan berlebihan (binge-eating) yang diikuti perilaku kompensasi pengeluaran paksa seperti muntah berulang (menyebabkan erosi enamel gigi akibat asam lambung) dengan indeks massa tubuh tetap normal.",
+        "D": "SALAH. Anoreksia nervosa tipe purging mensyaratkan berat badan sangat rendah secara klinis, sedangkan IMT pasien ini masih berada dalam rentang normal (20 kg/m2).",
+        "E": "SALAH. Binge-eating disorder ditandai episode makan dalam jumlah sangat banyak tanpa disertai perilaku kompensasi seperti sengaja memuntahkan makanan."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Ivan, usia 46 tahun dibawa oleh istrinya ke IGD akibat perubahan perilaku sejak 1 bulan lalu yang semakin memburuk. Pasien mudah marah dan saat ini sering mengeluarkan kata-kata akan membunuh istrinya. Keluhan disertai dengan kesulitan berbicara. Pada PF didapatkan tremor pada kedua tangan. Tidak ditemukan tanda halusinasi maupun waham pada pemeriksaan status mental. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pick’s disease",
+        "B": "Demensia Alzheimer",
+        "C": "Demensia vaskular",
+        "D": "Penyakit Parkinson",
+        "E": "Demensia Lewy bodies"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 46 tahun\n• Mudah marah dan mengeluarkan kata-kata akan membunuh istrinya →\nperubahan perilaku\n• Disertai dengan kesulitan berbicara\n• PF: tremor pada kedua tangan (+), halusinasi (-), waham (-)\nJawaban:\nE. Pick’s disease\n\nNama lain: Pick’s disease\nDefinisi: Penyakit neurodegeneratif progresif yang melibatkan korteks\nfrontalis, insula, dan temporal akibat mutasi protein pada otak (mis.\nprotein Tau, progranulin )\nMemiliki etiologi faktor genetik dan sering terjadi pada usia 40-60 tahun\n(lebih muda dari demensia Alzheimer)\nPatofisiologi\n• Terbentuknya badan inklusi intraselular (Pick bodies) → menyebabkan\nmutasi protein tau dan progranulin\nDemensia Frontotemporal\n\nAnatomi dan Fungsi Otak\n• Problem solving\n• Emosi\n• Pengambilan keputusan\n• Berbicara\n• Aktivitas motorik\nvolunter\n• Mengerti Bahasa\n• Perilaku\n• Memori\n• Pendengaran\n• Membedakan kiri dan kanan\n• Sensasi\n• Membaca\n• Orientasi tubuh\n• Penglihatan\n• Persepsi warna\n• Keseimbangan\n• Koordinasi dan kendali\ngerakan volunter\n• Motorik halus\n• Pernapasan\n• Suhu tubuh\n• Pencernaan\n• Kesadaran\n\nManifestasi Klinis\n• Perubahan kepribadian dan perilaku\n• Apatis\n• Binge-eating (terutama makanan manis/tinggi karbohidrat )\n• Disinhibisi (perilaku foya-foya, hiperseksual , dll)\n• Iritabel (mudah marah)\n• Perubahan fungsi kognitif\n• Afasia\n• Memori, kognitif, orientasi baik\nDemensia Frontotemporal\n\nManifestasi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pick’s disease (demensia frontotemporal) khas muncul pada usia presenil (sekitar 45–65 tahun) dengan perubahan kepribadian dan perilaku yang mencolok (mudah marah, disinhibisi, perilaku mengancam) disertai gangguan berbahasa/kesulitan berbicara progresif serta dapat disertai gejala ekstrapiramidal seperti tremor tanpa halusinasi maupun waham.",
+        "B": "SALAH. Demensia Alzheimer umumnya berawitan pada usia lebih lanjut (>65 tahun) dengan keluhan awal dominan berupa gangguan memori episodik progresif, bukan perubahan perilaku agresif dan gangguan bicara di usia 46 tahun.",
+        "C": "SALAH. Demensia vaskular berkaitan dengan riwayat penyakit serebrovaskular dan penurunan fungsi kognitif secara bertahap (stepwise) disertai defisit neurologis fokal.",
+        "D": "SALAH. Penyakit Parkinson terutama bermanifestasi sebagai gangguan motorik berupa bradikinesia, rigiditas, tremor istirahat, dan instabilitas postural tanpa perubahan perilaku agresif serta gangguan bicara sebagai gejala awal yang dominan.",
+        "E": "SALAH. Demensia Lewy bodies ditandai oleh fluktuasi kesadaran atau kognisi yang menonjol disertai halusinasi visual yang jelas, sedangkan pada pasien ini tidak ditemukan halusinasi maupun waham."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 46 tahun datang karena kaki kanan mendadak tidak dapat diangkat disertai rasa nyeri tajam di punggung kaki kanan sejak 3 minggu lalu, kemudian 5 hari terakhir tangan kirinya mendadak tidak mampu merapatkan jari-jari disertai baal pada jari IV–V kiri. Pasien memiliki riwayat asma yang baru muncul pada usia 41 tahun dan sering kambuh dalam setahun terakhir, disertai rinosinusitis kronik berulang. Pada pemeriksaan fisik tampak lesi purpura teraba pada kedua tungkai bawah, kelemahan dorsifleksi kaki kanan (2/5), kelemahan abduksi-adduksi jari tangan kiri (2/5), dan hipoestesia sesuai distribusi nervus peroneus kanan serta nervus ulnaris kiri; kekuatan sisi kontralateral masing-masing saraf normal. Laboratorium menunjukkan leukosit 14.800/µL dengan hitung jenis eosinofil 28% (eosinofil absolut 4.144/µL), LED 76 mm/jam, dan p-ANCA (anti-MPO) positif. ENMG menunjukkan pola mononeuritis multipleks aksonal asimetris. Diagnosis serta langkah diagnostik dan terapeutik paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Polineuropati diabetik simetris distal dengan komplikasi dermatitis stasis; lakukan uji toleransi glukosa oral",
+        "B": "Sindrom Guillain-Barre varian AIDP atipikal; berikan IVIG tunggal tanpa steroid",
+        "C": "Sindrom hipereosinofilik idiopatik non-vaskulitik; berikan imatinib setelah aspirasi sumsum tulang",
+        "D": "Mononeuritis multipleks akibat Eosinophilic Granulomatosis with Polyangiitis (EGPA); konfirmasi dengan biopsi saraf suralis dan mulai kortikosteroid sistemik (dengan atau tanpa siklofosfamid/rituksimab)",
+        "E": "Hereditary Neuropathy with Liability to Pressure Palsies (HNPP); lakukan uji genetik delesi gen PMP22"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Defisit sensorimotor akut-subakut yang asimetris dan muncul bertahap (stepwise) mengikuti distribusi saraf tunggal yang tidak berdekatan—seperti nervus peroneus kanan lalu nervus ulnaris kiri—merupakan ciri khas mononeuritis multipleks akibat vaskulitis vasa nervorum. Adanya triad asma awitan dewasa, sinusitis/polip nasi, eosinofilia perifer >10%, purpura teraba, dan p-ANCA (anti-MPO) positif menegakkan kecurigaan Eosinophilic Granulomatosis with Polyangiitis (EGPA). Biopsi gabungan saraf suralis dan otot peroneus brevis memberikan kepastian histopatologis berupa vaskulitis nekrotikans dengan infiltrat eosinofil, sementara tata laksana segera membutuhkan kortikosteroid dosis tinggi ditambah agen imunosupresan seperti siklofosfamid pada keterlibatan saraf tepi yang berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Polineuropati diabetik simetris distal berkembang lambat secara kronik dalam pola panjang-bergantung (stocking-glove) simetris dan umumnya tanpa nyeri akut bertahap yang melompat dari satu saraf tunggal ke saraf tunggal lainnya dalam hitungan hari-minggu, disertai purpura dan eosinofilia berat.",
+        "B": "SALAH. GBS varian AIDP menimbulkan kelemahan asenden yang relatif simetris dalam hitungan hari hingga maksimal 4 minggu tanpa eosinofilia darah tepi yang ekstrem, lesi purpura kulit, maupun riwayat asma awitan dewasa.",
+        "C": "SALAH. Sindrom hipereosinofilik idiopatik dapat menimbulkan trombosis atau neuropati, tetapi tidak memiliki riwayat klasik asma awitan dewasa, sinusitis kronik, p-ANCA positif, dan pola vaskulitis nekrotikans mononeuritis multipleks khas EGPA.",
+        "D": "BENAR. Mononeuritis multipleks pada Eosinophilic Granulomatosis with Polyangiitis (EGPA / sindrom Churg-Strauss) disebabkan oleh vaskulitis nekrotikans pembuluh darah kecil-sedang (termasuk epineurial vasa nervorum) yang sering terkait MPO/p-ANCA, menyebabkan infark saraf tepi asimetris bertahap (stepwise), dan biopsi saraf suralis merupakan baku emas untuk membuktikan infiltrasi inflamasi transmural serta nekrosis fibrinoid dinding vaskular.",
+        "E": "SALAH. Neuropati jebakan multipel herediter (HNPP) menyebabkan paralisis rekuren tidak nyeri setelah penekanan mekanik ringan dan memiliki pola perlambatan konduksi fokal di titik-titik jebakan anatomis tanpa peningkatan LED, eosinofilia berat, atau purpura kulit."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Nn. Nila, usia 27 tahun datang ke poli dengan keluhan nyeri kepala sejak 8 jam lalu. Nyeri dirasakan berdenyut pada pelipis kiri. Keluhan disertai dengan mual dan muntah. Dalam sebulan nyeri kepala dapat terjadi sebanyak 7 kali. Biasanya sebelum nyeri muncul pasien akan melihat garis-garis zig-zag. Pada pemeriksaan fisik tidak ditemukan kelainan. Diagnosis yang paling tepat pada kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hemipelgic migraine",
+        "B": "Migraine dengan aura atipikal",
+        "C": "Migraine tanpa aura",
+        "D": "Migraine dengan aura batang otak",
+        "E": "Migraine dengan aura tipikal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Wanita, usia 27 tahun\n• Nyeri kepala berdenyut pada pelipis kiri → pulsatil unilateral\n• Nyeri kepala 7 kali dalam sebulan\n• Sebelum nyeri kepala, ada garis-garis zig-zag → auara visual\nJawaban:\nA. Migraine dengan aura tipikal\n\nNyeri Kepala Primer\nParameter Tension-type headache (TTH) Migraine Cluster headache\nKualitas Terikat/tertekan Berdenyut Tajam\nDurasi 30 menit – beeberapa hari 4 – 72 jam 30 – 180 menit\nIntensitas Ringan-sedang Sedang-berat Sangat berat\nLokasi Bilateral Unilateral Unilateral\nGejala penyerta - Dapat disertai aura\nDisertai gejala otonom\nunilateral (lakrimasi, rinore,\ninjeksi konjungtiva)\n\nFaktor Pencetus\n• Makanan: alkohol, coklat, keju, MSG, buah-buahan\n• Hormonal (PMS atau menstruasi hari pertama) → menstrual migraine\n• Cahaya kilat atau berkedip\n• Banyak tidur atau kurang tidur\n• Stress psikologis\nMigraine\n\nKlasifikasi\n• Berdasarkan aura\n• Common migraine : aura (-) → nama sudah diubah menjadi migren\ntanpa aura (ICHD-3)\n• Classic migraine : aura (+) → nama sudah diubah menjadi migren\ndengan aura (ICHD-3)\n• Berdasarkan frekuensi\n• Migren kronis → ≥15 hari/bulan selama >3 bulan\n• Migren episodik → selain kriteria migren kronis\nMigraine\n\nPatofisiologi:\nMigraine\nVasokonstriksi dan\nVasodilatasi\nCortical Spreading\nDepression\n\nVasokonstriksi & Vasodilatasi\nMigraine\nSerotonin\nPembuluh\ndarah otak\n• Fase Aura:\nKelebihan serotonin\nmenyebabkan\nvasokonstriksi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hemiplegic migraine harus disertai kelemahan motorik sesisi tubuh yang bersifat reversibel sebagai bagian dari gejala aura.",
+        "B": "SALAH. Tidak terdapat kategori diagnosis migrain dengan aura atipikal untuk gejala gangguan penglihatan klasik berupa garis zig-zag menjelang nyeri kepala.",
+        "C": "SALAH. Migrain tanpa aura dapat disingkirkan karena pasien mengalami fenomena neurologis visual reversibel sebelum serangan nyeri kepala muncul.",
+        "D": "SALAH. Migrain dengan aura batang otak ditandai oleh gejala disfungsi batang otak seperti disartria, vertigo, diplopia, ataksia, atau penurunan kesadaran, bukan hanya aura visual.",
+        "E": "BENAR. Nyeri kepala berdenyut unilateral selama 8 jam yang disertai mual, muntah, dan didahului oleh aura visual klasik berupa garis-garis zig-zag (skotoma scintilasi) sesuai dengan diagnosis migrain dengan aura tipikal."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 6 tahun yang sebelumnya belum pernah memeriksakan riwayat ototnya secara khusus dijadwalkan menjalani operasi pelepasan kontraktur tendon Achilles bilateral. Sebelumnya orang tua hanya mencatat anak lambat berlari dan betisnya tampak besar. Induksi anestesi dilakukan menggunakan sevofluran inhalasi dan suksinilkolin intravena untuk intubasi. Lima menit setelah induksi, monitor menunjukkan kekakuan rahang (spasme masseter), takikardia yang diikuti pelebaran kompleks QRS serta gelombang T tinggi memuncak (peaked T waves), dan segera berlanjut menjadi fibrilasi ventrikel. Pemeriksaan gas darah dan elektrolit cito menunjukkan pH 7,12, PaCO2 58 mmHg, kalium serum 7,9 mEq/L, dan kreatin kinase meningkat tajam menjadi 48.000 U/L. Manakah diagnosis kegawatan dan intervensi spesifik segera yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Syok anafilaktik refrakter terhadap agen induksi propofol; berikan epinefrin intramuskular dan difenhidramin sebagai tata laksana tunggal",
+        "B": "Blokade reseptor asetilkolin nikotinik berkepanjangan akibat penggunaan obat non-depolarisasi; berikan neostigmin dan atropin intravena segera",
+        "C": "Rabdomiolisis akut dan henti jantung hiperkalemik akibat paparan suksinilkolin dan anestetik volatil pada sarkolema defisien distrofin; segera berikan kalsium glukonat IV serta insulin-dekstrosa",
+        "D": "Bradikardia refleks vagal akibat manipulasi jalan napas saat intubasi; cukup berikan atropin sulfat 0,02 mg/kgBB tanpa koreksi elektrolit",
+        "E": "Miokarditis virus fulminan yang tidak berhubungan dengan agen anestesi; segera lakukan trombolisis sistemik dan hentikan resusitasi cairan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien Duchenne dan Becker Muscular Dystrophy memiliki kontraindikasi absolut terhadap penggunaan pelemas otot depolarisasi (suksinilkolin) serta berisiko tinggi mengalami reaksi mirip hipertermia maligna/rabdomiolisis yang diinduksi anestesi (anesthesia-induced rhabdomyolysis) bila terpapar gas anestetik volatil seperti halotan atau sevofluran. Membran sarkolema yang kehilangan distrofin mengalami kebocoran masif ion kalium dan kreatin kinase saat terdepolarisasi oleh suksinilkolin, memicu hiperkalemia mengancam jiwa dengan perubahan EKG (gelombang T tinggi/peaked, pelebaran QRS) hingga henti jantung dalam hitungan menit pasca-induksi. Resusitasi berfokus pada stabilisasi membran jantung segera menggunakan kalsium glukonat/kalsium klorida intravena, penurunan kalium ekstraseluler (insulin-dekstrosa, hiperventilasi, natrium bikarbonat), penghentian agen pemicu, dan penggunaan Total Intravenous Anesthesia (TIVA) pada operasi berikutnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anafilaksis terhadap propofol umumnya ditandai bronkospasme, ruam urtikaria, dan vasodilatasi hipotensif berat tanpa lonjakan kalium serum mendadak hingga 7,9 mEq/L atau kenaikan CK akut ribuan unit.",
+        "B": "SALAH. Krisis asetilkolin akibat blokade non-depolarisasi seperti rokuronium tidak menyebabkan hiperkalemia masif maupun gelombang T memuncak; rokuronium justru merupakan alternatif yang relatif aman dibanding suksinilkolin jika blokade neuromuskular mutlak diperlukan.",
+        "C": "BENAR. Pada distrofinopati seperti DMD, sarkolema serat otot sangat rapuh sehingga pelemas otot depolarisasi (suksinilkolin) dan anestetik volatil memicu influks kalsium intraseluler tak terkendali, rabdomiolisis masif akut, dan pelepasan kalium masif ke sirkulasi yang menyebabkan henti jantung hiperkalemik (ditangani segera dengan kalsium glukonat IV untuk stabilisasi membran miokardium serta insulin-dekstrosa).",
+        "D": "SALAH. Sindrom blokade adrenergik beta tidak menyebabkan spasme masseter, rabdomiolisis akut, ataupun hiperkalemia fatal mendadak pasca-induksi anestesi umum.",
+        "E": "SALAH. Miokarditis fulminan virus tidak bermanifestasi secara mendadak tepat beberapa menit setelah induksi suksinilkolin dan sevofluran disertai kadar kalium 7,9 mEq/L dan spasme otot masseter."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Pria, 35 tahun, dibawa keluarga ke IGD RSUD Sukakamu karena nyeri kepala kemudian sekarang kesadaran berkurang. Riwayat demam 3 minggu yang lalu, disertai batuk dan keringat malam. Tidak ada riwayat konsumsi obat TB. Pemeriksaan fisik didapatkan TD 120/80 mmHg, nadi 88x/menit, napas 18x/menit, dan suhu 37,8oC. Pemeriksaan neurologis didapatkan kaku kuduk (+). Diagnosis pada kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ensefalitis",
+        "B": "Ensefalopati hepatikum",
+        "C": "Ensefalopati uremikum",
+        "D": "Ensefalopati hipertensi",
+        "E": "Meningitis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 35 tahun, nyeri kepala, penurunan kesadaran\n• Riwayat demam 3 minggu yang lalu, disertai batuk dan keringat malam → gejala\nTB paru\n• Pemeriksaan fisik = suhu 37 ,8oC → demam\n• Pemeriksaan neurologis = kaku kuduk (+)\n\nMeningitis\nMeningitis\n• Peradangan yang terjadi pada \nselaput leptomeningens\n• Manifestasi Klinis (Trias\nMeningitis) \n• Nyeri kepala\n• Demam\n• Rangsang meningeal (+) → kaku\nkuduk, Brudzinski sign, Laseque\nsign, Kernig sign\nEnsefalitis\n• Peradangan yang terjadi pada \nparenkim otak\n• Manifestasi Klinis (Trias\nEnsefalitis)\n• Demam\n• Penurunan kesadaran\n• Kejang\n5\nSumber : PPK Neurologi, PERDOSSI 2016\n\nMeningitis\n• Manifestasi Klinis\n5\nSumber : PPK Neurologi, PERDOSSI 2016\nMeningitis Bakteri Meningitis Virus Meningitis TB Meningitis Fungal\nOnset Akut Akut Kronik Akut/kronik\nDemam <7 hari < 7 hari > 7 hari </> 7 hari\nKesadaran Apatis CM-apatis Apatis-sopor Apatis-somnolen\nEtiologi Pneumococcus, \nMeningococcus (N. \nmeningitidis), S. aureus, H. \ninfluenza\nEnterovirus, HIV , \nHerpes simpleks\nMycobacterium \ntuberculosis\nCryptococcus , \nHistoplasma\nFaktor risiko Usia, kondisi mendis penyerta, \npaparan patogen, travelling \n(meningococcal)\nTB/ kontak TB HIV , kanker, \npenggunaan steroid\nTat a l a ks a n a Antibiotik Simptomatik ±\nantiviral\nOAT Antifungal\n\nMeningitis\n• Hasil Pemeriksaan CSS berdasarkan Etiologi\n5\nSumber : PPK Neurologi, PERDOSSI...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. trias = demam, penurunan kesadaran, kejang Catatan Ensefalopati = disfungsi kortikal umum yang memiliki karakteristik perjalanan akut hingga sub akut, terdapat fluktuasi tingkat kesadaran, atensi minimal, halusinasi , delusi dan perubahan tingkat aktifitas psikomotor",
+        "B": "SALAH. ensefalopati karena kelainan fungsi hati",
+        "C": "SALAH. ensefalopati karena kelainan fungsi ginjal",
+        "D": "SALAH. ensefalopati pada hipertensi kronis",
+        "E": "BENAR. Meningitis merupakan jawaban yang paling tepat."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria berusia 19 tahun dibawa ke rumah sakit dalam keadaan tidak sadarkan diri. Keluarga menemukan beberapa tablet obat tidur di dekatnya. Pada pemeriksaan fisik pasien tampak letargis, respon lambat, TD 90/80, HR 50, RR 16, T 36,5. Apakah diagnosis yang mungkin pada kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intoksikasi opioid",
+        "B": "Intoksikasi benzodiazepine",
+        "C": "Intoksikasi alkohol",
+        "D": "Intoksikasi amfetamin",
+        "E": "Withdrawal amfetamin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gangguan Penggunaan Zat\nEfek Cara kerja Contoh\nDepresan ↓ aktifitas SSP\nAlkohol, metadon, sedatif-hipnotik,\nopioid (morfin, heroin, kodein), ganja\ndosis rendah\nStimulan ↑ aktifitas SSP\nRingan: Kafein, nikotin\nSedang: Efedrin\nKuat: Amfetamin, kokain, MDMA\nHalusinogen\nMengubah dan menyebabkan\ndistrosi persepsi, kondisi pikiran, dan\nlingkungan\nLSD, PCP, ganja dosis tinggi, magic\nmushroom, kecubung\nMED+EASY Golongan Opioid:\nMek Homo\nMetadon, Kodein\nHeroin Morfin\nKlasifikasi berdasarkan efek\n2\n\nVital Sign ↓\nMiosis (pinpoint pupil)\nDepresi napas\nGangguan CNS\nKonstipasi (GI tract terganggu)\nNeedle track\nKlinis\nVital Sign ↑\nSemangat\nTakikardi\nMidriasis\nAgitasi psikomotor\nJenis NAPZA\nDepresan:\nAlcohol (dosis rendah), Sleeping pills\n(Benzodiazepine), Opioid (heroin, morphine,\ntramadol, kodein)\nStimulan:\nMetamfetamin, Amfetamin, Kafein, Nikotin,\nKokain (dihirup), MDMA\nGangguan Penyalahgunaan Zat\nOnset\nIntoksikasi\n(habis pakai)\nVital Sign ↑ Stimulan\nVital Sign ↓ Depresan\nWithdrawal\n(sedang tidak memakai)\nVital Sign ↑\nVital Sign ↓ Stimulan\nSupportif\nNaloxone 0,4-2 mg IV\n(Opioid)\nFlumazenil 0,2 mg IV\n(BZD)\nBromokriptin 0,625-2,5 mg\nPO 3x1/hari\nFenobarbital 60 mg 3x1\n(BZD)\nDepresan\nMetadone 20-30 mg/hari SD\n(Opioid)\nTatalaksana\n\nGangguan Penyalahgunaan Zat\nZat\nAlkohol\nIntoksikasi Euforia, cadel, bradikardi\nWithdrawal\nHalusinogen\nIntoksikasi\nWithdrawal Flashback, anxietas\nHalusinasi\nRokok\n”Coat”\nWernicke Encephalopathy\n“Rack”\nKorsakoff Syndrome\nDelirium Tremens\n• Thiamin 100mg IV...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. needle track marks",
+        "B": "BENAR. Intoksikasi benzodiazepine merupakan jawaban yang paling tepat.",
+        "C": "SALAH. konsumsi peroral",
+        "D": "SALAH. TTV meningkat",
+        "E": "SALAH. sedang tidak memakai"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 44 tahun mengeluhkan penglihatan ganda miring dan vertikal yang makin mengganggu dalam 6 bulan terakhir, terutama saat membaca buku atau menuruni tangga. Pasien tampak selalu memiringkan kepalanya ke bahu kiri. Pada uji tiga langkah Parks-Bielschowsky ditemukan: (1) hipertropia mata kanan pada posisi primer, (2) hipertropia bertambah berat saat melirik ke kiri, dan (3) hipertropia memburuk saat kepala dimiringkan ke bahu kanan serta membaik saat dimiringkan ke kiri. Peninjauan foto keluarga pasien 15 tahun lalu juga memperlihatkan kebiasaan miring kepala ke kiri, dan pengukuran prisma menunjukkan amplitudo fusi vertikal sebesar 14 dioptri prisma (normal 2–4 dioptri prisma). Apakah diagnosis dan interpretasi klinis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parese N. III parsial dekstra akuisita akibat aneurisma arteri komunikans posterior yang memerlukan CTA segera",
+        "B": "Parese N. IV dekstra kongenital yang mengalami dekompensasi pada usia dewasa, dibuktikan oleh hasil uji Parks-Bielschowsky dan amplitudo fusi vertikal yang besar",
+        "C": "Sindrom Brown pada orbita dekstra akibat restriksi mekanis tendon otot oblikus superior di troklea",
+        "D": "Parese N. IV sinistra kongenital terdekompensasi dengan hiperaktivitas kompensatorik otot oblikus inferior sinistra",
+        "E": "Miastenia gravis okular dengan keterlibatan selektif otot rektus inferior dekstra tanpa disertai ptosis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penegakan diagnosis parese N. IV (troklearis) yang menginervasi m. oblikus superior dilakukan menggunakan uji tiga langkah Parks-Bielschowsky: adanya hipertropia kanan pada posisi primer, perburukan hipertropia saat melirik ke sisi kontralateral (kiri, ketika m. oblikus superior kanan bekerja maksimal sebagai depresor), dan perburukan saat memiringkan kepala ke sisi ipsilateral (kanan, karena refleks intorsi gagal dilakukan oleh m. oblikus superior sehingga m. rektus superior kanan menarik mata lebih tinggi). Sebagai kompensasi, pasien memiringkan kepala ke bahu kontralateral (kiri) guna mengurangi diplopia. Pembedaan klinis terpenting antara parese N. IV akuisita akut dengan parese kongenital yang baru terdekompensasi pada usia dewasa adalah amplitudo fusi vertikal yang sangat besar (>10 dioptri prisma, dibandingkan normal 2–4 dioptri prisma) serta bukti asimetri wajah atau posisi miring kepala pada foto lama, sehingga menghindari pemeriksaan pencitraan dan intervensi vaskular yang tidak perlu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Parese N. III parsial akan menimbulkan ptosis atau keterbatasan aduksi/elevasi/depresi yang lebih luas dan tidak sesuai dengan hasil uji tiga langkah Parks-Bielschowsky maupun amplitudo fusi vertikal sebesar 14 dioptri prisma.",
+        "B": "BENAR. Uji Parks-Bielschowsky positif pada sisi kanan (hipertropia dekstra memburuk saat melirik ke kiri dan memiringkan kepala ke kanan) memastikan parese N. IV dekstra, sementara temuan miring kepala kronik di foto lama dan amplitudo fusi vertikal besar (14 PD) membuktikan etiologi kongenital yang terdekompensasi.",
+        "C": "SALAH. Sindrom Brown adalah restriksi mekanis selubung tendon m. oblikus superior yang menyebabkan keterbatasan elevasi saat mata berada dalam posisi aduksi, bukan hipertropia yang memburuk saat miring kepala ke sisi ipsilateral.",
+        "D": "SALAH. Uji tiga langkah dengan hipertropia kanan yang memburuk pada lirikan ke kiri dan miring kepala ke kanan secara spesifik melokalisasi kelemahan m. oblikus superior kanan (N. IV dekstra), bukan N. IV sinistra.",
+        "E": "SALAH. Miastenia gravis okular dapat meniru berbagai gangguan gerak mata, tetapi tidak menghasilkan kompensasi amplitudo fusi vertikal kronik sebesar 14 PD maupun riwayat miring kepala konsisten sejak 15 tahun silam."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 63 tahun dengan riwayat merokok 45 bungkus-tahun datang dengan keluhan sulit bangkit dari posisi jongkok dan menaiki tangga sejak 5 bulan terakhir. Pasien juga mengeluhkan mulut sangat kering, sulit buang air besar, serta pusing saat berdiri dari posisi tidur. Pemeriksaan fisik menunjukkan tekanan darah 125/80 mmHg saat berbaring dan 95/60 mmHg saat berdiri, kekuatan otot panggul 3+/5, tanpa ptosis maupun diplopia yang jelas. Refleks tendon patela dan Achilles awalnya tidak teraba, namun setelah pasien diminta mengontraksikan otot kuadrisep secara maksimal selama 10 detik, refleks patela muncul kembali (+2) dan kekuatan otot meningkat sesaat. Pemeriksaan Repetitive Nerve Stimulation (RNS) nervus ulnaris menunjukkan amplitudo CMAP dasar sangat rendah (1,2 mV), dekrement 22% pada stimulasi 3 Hz, dan inkrement sebesar 180% pada stimulasi 50 Hz. Apakah mekanisme patofisiologi utama yang mendasari kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Destruksi reseptor asetilkolin nikotinik pascasinaps yang dimediasi komplemen oleh antibodi IgG1/IgG3",
+        "B": "Blokade fosforilasi protein MuSK pascasinaps oleh autoantibodi IgG4 yang mengganggu klasterisasi reseptor asetilkolin",
+        "C": "Mutasi hilangnya fungsi gen pengkode protein distrofin pada kompleks glikoprotein sarkolema",
+        "D": "Kanalopati natrium pascasinaps yang memicu inaktivasi lambat potensial aksi sarkolema",
+        "E": "Autoantibodi terhadap kanal kalsium berpintu voltase tipe P/Q di terminal saraf presinaps yang menghambat pelepasan asetilkolin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Sindrom Miastenik Lambert-Eaton (LEMS) adalah gangguan taut neuromuskular presinaps yang disebabkan oleh autoantibodi terhadap kanal kalsium berpintu voltase (VGCC) tipe P/Q di terminal motorik dan otonom. Secara klinis, pasien mengalami kelemahan otot proksimal ekstremitas bawah, gejala otonom kolinergik (mulut kering, konstipasi, disfungsi ereksi, hipotensi ortostatik), serta hiporefleksia/arefleksia yang mengalami potensiasi sementara setelah kontraksi otot maksimal selama 10 detik (post-exercise facilitation). Pada pemeriksaan elektrodiagnostik, stimulasi saraf repetitif (RNS) frekuensi tinggi (20-50 Hz) memperlihatkan peningkatan dramatis amplitudo CMAP (>100%) karena akumulasi kalsium presinaps; sekitar 50-60% kasus LEMS bersifat paraneoplastik, terutama berkaitan erat dengan karsinoma paru sel kecil (SCLC).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Autoantibodi terhadap reseptor asetilkolin pascasinaps khas untuk myasthenia gravis, di mana gejala memburuk setelah aktivitas (fatigabilitas), refleks tendon tetap normal, mulut kering tidak lazim, dan RNS frekuensi tinggi tidak menunjukkan peningkatan amplitudo >100%.",
+        "B": "SALAH. Antibodi anti-MuSK juga bekerja di pascasinaps dan tidak menimbulkan gejala otonom berat seperti mulut kering atau fenomena fasilitasi pasca-latihan pada refleks tendon serta CMAP.",
+        "C": "SALAH. Defisiensi distrofin menyebabkan distrofi otot herediter progresif sejak masa kanak-kanak dengan peningkatan CK masif, bukan sindrom paraneoplastik usia lanjut dengan gangguan otonom.",
+        "D": "SALAH. Gangguan kanal natrium otot (seperti pada paralisis periodik hiperkalemik atau miotonia kongenita) tidak menunjukkan respons inkremental khas pada stimulasi saraf repetitif frekuensi tinggi maupun kaitannya dengan kanker paru.",
+        "E": "BENAR. Pasien mengalami Sindrom Miastenik Lambert-Eaton (LEMS) yang ditandai kelemahan proksimal tungkai, disfungsi otonom (mulut kering, hipotensi ortostatik, konstipasi), arefleksia yang membaik setelah kontraksi isometrik 10 detik (post-exercise facilitation), serta respons inkremental >100% pada RNS frekuensi tinggi akibat autoantibodi terhadap kanal kalsium tipe P/Q presinaps (sering berkaitan dengan karsinoma paru sel kecil/SCLC)."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Robert, usia 25 tahun merupakan seorang penjaga perpustakaan. Ia datang konsultasi karena sering merasa gelisah bila buku yang dibaca oleh pengunjung tidak dirapikan kembali sesuai abjad. Setiap harinya pasien dapat menghabiskan waktu berjam-jam hanya untuk memastikan seluruh buku tersusun rapi sesuai abjad dan warna sampul. Diagnosis yang tepat untuk pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gangguan obsesif kompulsif tipe kontaminasi",
+        "B": "Gangguan obsesif kompulsif tipe checking",
+        "C": "Gangguan obsesif kompulsif tipe hoarding",
+        "D": "Gangguan obsesif kompulsif tipe simetri",
+        "E": "Gangguan obsesif kompulsif tipe lain"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 25 tahun\n• Merasa gelisah bila buku tidak dirapikan sesuai abjad\n• Dapat menghabiskan waktu berjam-jam hanya untuk memastikan seluruh\nbuku tersusun rapi sesuai abjad dan warna sampul\nJawaban:\nC. Gangguan obsesif kompulsif tipe simetri\n\nDefinisi: Gangguan cemas spesifik yang ditandai dengan adanya obsesi\ndan/atau kompulsi\nObsesi → pikiran berulang yang biasanya tidak diinginkan, namun sulit\ndihilangkan /dikendalikan dan menimbulkan rasa cemas\nKompulsi → tindakan berulang yang dilakukan untuk mengurangi\nkecemasan akibat obsesi. Kompulsi dapat menjadi ritual yang memakan\nwaktu dan mengganggu\nGangguan Obsesif-Kompulsif (OCD)\n\nManifestasi Klinis:\n• Tipe kontaminasi → berulang kali\nmembersihkan tangan atau benda sekitarnya\nkarena takut akan kuman\nGangguan Obsesif-Kompulsif (OCD)\n• Tipe checking → berulang kali memeriksa suatu\nhal (mis. gembok pagar) karena selalu merasa\ntidak aman dan ragu-ragu\n\nManifestasi Klinis:\n• Tipe symmetry-order → selalu menyusun\nsegala sesuatu berdasarkan urutan tertentu\n(mis. berdasarkan warna atau alfabet)\nGangguan Obsesif-Kompulsif (OCD)\n• Tipe hoarding → mengumpulkan atau\n“mengoleksi” benda yang tidak berfungsi/bernilai\n(mis. kantong plastik bekas, karet gelang)\n\nKriteria Diagnosis\n• Terjadi hampir setiap hari selama min. 2 minggu\n• Terdapat obsesi, kompulsi, atau keduanya\n• Harus disadari sebagai pikiran atau impuls diri sendiri\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. OCD tipe kontaminasi ditandai obsesi takut kotor atau kuman yang diikuti kompulsi mencuci tangan atau membersihkan diri secara berulang.",
+        "B": "SALAH. OCD tipe checking ditandai oleh keraguan berulang sehingga penderita terus memeriksa hal-hal seperti kunci pintu atau kompor karena takut celaka.",
+        "C": "SALAH. OCD tipe hoarding ditandai oleh ketidakmampuan membuang barang tidak terpakai sehingga menumpuk secara berlebihan.",
+        "D": "BENAR. Kebutuhan obsesif terhadap keteraturan, ketepatan, dan keserasian (menyusun buku sesuai abjad dan warna sampul) disertai rasa gelisah bila tidak rapi merupakan gejala khas OCD tipe simetri.",
+        "E": "SALAH. Gejala yang dialami pasien secara spesifik menggambarkan obsesi keteraturan dan kompulsi merapikan yang termasuk dalam OCD tipe simetri."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki, 50 tahun, dibawa oleh istrinya karena berperilaku aneh. Pasien selalu memaksa istrinya berhubungan dengan pria lain. Pasien mengatakan mendapatkan kepuasan seksual jika melihat istrinya dengan orang lain berhubungan seksual. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Frotteurisme",
+        "B": "Troilisme",
+        "C": "Ekshibisionisme",
+        "D": "Fetihisme",
+        "E": "Voyeurisme"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "946\nDiagnosis Karakteristik\nFetihism Fantasi, nafsu, atau kepuasan seksual yang didapatkan dengan melibatkan benda-benda tak hidup (misal : celana dalam wanita)\nFrotteurisme Fantasi, nafsu, atau kepuasan seksual yang didapatkan apabila bersentuhan atau bergesekan terhadap seseorang (tanpa consent/ijin dari orang tersebut)\nMasokisme\nFantasi, nafsu atau kepuasan seksual yang didapatkan apabila dirinya (secara nyata, bukan pura-\npura) dilecehkan, dipukuli, diikat, atau mendapat tindakan lain yang menyakiti atau\nmempermalukan dirinya.\nSadisme\nFantasi, nafsu, atau kepuasan seksual yang didapatkan apabila dirinya (secara nyata, bukan\npura-pura) melecehkan, memukuli, mengikat, atau melakukan tindakan lain yang menyakiti atau\nmempermalukan pasangan seksualnya.\nVoyeurisme Fantasi, nafsu, atau kepuasan seksual yang didapatkan dengan mengamati/mengintip secara diam-diam orang lain yang sedang telanjang atau melakukan aktivitas seksual\nEkshibisionisme Dorongan rekuren/berulang untuk memamerkan alat genitalia pada orang asing atau orang yang tidak menaruh curiga, dengan tujuan untuk mencapai kepuasan seksual\nTroilisme\n(triolisme/threesome)\nFantasi, nafsu, atau kepuasan seksual yang didapatkan apabila melihat pasangan seksualnya\nberaktivitas seksual dengan orang lain\nNecrofilia Obsesi untuk melakukan aktivitas/hubungan seksual dengan jenazah\nSexual Disorders\n\n947\nDiagnosis Karakteristik\nBestialitas/ Zoophilia Kenikmatan seksual saat bersetubuh dengan hewan\nPedofilia\nPreferensi seksual...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. menggesekan",
+        "B": "BENAR. Troilisme merupakan jawaban yang paling tepat.",
+        "C": "SALAH. memamerkan genitalia",
+        "D": "SALAH. didapatkan dengan melibatkan benda-benda tak hidup",
+        "E": "SALAH. mengamati/mengintip secara diam-diam orang lain yang sedang telanjang/berhubungan seksual"
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Anak, 2 tahun, BB 14 kg, dibawa ke IGD RSUD Sukasaya karena kejang kelojotan seluruh tubuh selama 10 menit saat di rumah. Saat ini pasien sudah tidak kejang. Kejang pertama kali dan ibu pasien mengatakan bahwa sejak 4 hari yang lalu pasien mengalami demam dengan suhu tinggi tapi belum minum obat. Suhu pasien saat ini 39,5ºC. Diagnosis yang tepat pada pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Status epileptikus",
+        "B": "Kejang demam kompleks",
+        "C": "Kejang demam sederhana",
+        "D": "Epilepsi parsial",
+        "E": "Epilepsi umum"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Anak, 2 tahun, BB: 14 kg\n• Kejang kelojotan seluruh tubuh selama 10 menit, saat ini tidak kejang\n• Kejang baru 1x, tidak ada riwayat kejang sebelumnya\n• Riwayat demam sejak 4 hari lalu, suhu saat ini 39,5ºC\n\nKejang Demam\n• KD = bangkitan kejang yang terjadi pada anak berumur 6 bulan sampai 5 \ntahun yang mengalami kenaikan suhu tubuh (suhu >380C, dengan metode\npengukuran suhu apa pun) yang tidak disebabkan oleh proses intrakranial.\n• Klasifikasi\n4\nSumber : Rekomendasi PenatalaksanaanKejang Demam, IDAI 2016\nKejang Demam Sederhana (KDS) Kejang Demam Kompleks (KDK)\nKejang demam yang berlangsung singkat (<15’) Kejang lama (>15’)\nKejang umum (tonik dan/atau klonik) Kejang fokal atau parsial satu sisi, atau kejangumum didahului kejang parsial\nTidak berulang (1x) dalam waktu 24 jam Berulang (>1x) dalam waktu 24 jam\nada 1 saja tanda di atas = KDK\n\nKejang Demam\n• T atalaksanasaat Kejang\n• Apabila saat pasien datang dalam keadaan kejang, obat yang paling cepat untuk\nmenghentikan kejang adalah diazepam IV 0,2 -0,5 mg/kg perlahan-lahan dengan\nkecepatan 2 mg/menit atau dalam waktu 3-5 menit, maksimal 10 mg. \n• Obat yang praktis dan dapat diberikan oleh orangtua di rumah (prehospital) adalah\ndiazepam rektal 0,5-0,75 mg/kg atau diazepam rektal 5 mg untuk anak <12 kg dan 10 \nmg anak >12 kg. \n• Bila setelah pemberian diazepam rektal kejang belum berhenti, dapat diulang...\n\n4...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kejang >30 menit",
+        "B": "SALAH. kejang >1x dalam 24 jam, kejang fokal, kejang >15’",
+        "C": "BENAR. Kejang demam sederhana merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Epilepsi parsial merupakan bangkitan kejang fokal berulang tanpa pencetus demam atau kelainan metabolik akut.",
+        "E": "SALAH. Epilepsi umum merupakan bangkitan kejang umum berulang tanpa didahului demam atau gangguan metabolik akut."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "An. Brie, perempuan usia 15 tahun dibawa ke dokter karena sering mengantuk di kelas. Ia mengaku tidur dari jam 9 malam dan bangun pada jam 6 pagi setiap harinya, namun masih merasa selalu mengantuk dan tidak segar hingga ia membutuhkan waktu lebih untuk sadar sebelum beraktivitas. Keluhan ini sudah dirasakan selama 2 bulan. Diagnosis yang tepat untuk pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Somnabulisme",
+        "B": "Hipersomnia",
+        "C": "Insomnia",
+        "D": "Narkolepsi",
+        "E": "Parasomnia"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Anak perempuan, usia 15 tahun\n• Sering mengantuk di kelas\n• Tidur cukup namun masih merasa selalu mengantuk dan tidak segar\n• Membutuhkan waktu lebih untuk sadar sebelum beraktivitas → sleep\ndrunkenness\n• Keluhan dirasakan selama 2 bulan\nJawaban:\nA. Hipersomnia\n\nDefinisi: Gangguan tidur yang ditandai dengan rasa kantuk pada siang hari\nyang berlebihan yang tidak disebabkan oleh jumlah tidur yang kurang.\nEtiologi: Idiopatik\nFaktor Risiko:\n• Stresor psikis (mis. reaksi stress akut, ggn. penyesuaian )\n• Gangguan psikiatri lainnya\nHipersomnia\n\nManifestasi Klinis:\n• Rasa kantuk berlebihan pada siang hari meskipun tidur malam tidak\nkurang atau cenderung berlebih (hingga 12 – 14 jam)\n• Tidur malam dan tidur sejenak saat siang hari (naps) tidak memberikan\nrasa segar\n• Transisi yang memanjang dari saat mulai bangun tidur sampai sadar\nsepenuhnya (sleep drunkenness )\nHipersomnia\n\nKriteria Diagnosis\n• Terjadi setiap hari selama min. 1 bulan\n• Bukan akibat tidur malam yang kurang\n• Dapat disertai sleep drunkenness\nHipersomnia\nSumber: PPDGJ-III\n\nTata Laksana\n• Farmakologis\n• Tujuan: mengurangi kantuk di siang hari\n• Gol. psikostimulan → Modafinil ( lini pertama), Metilfenidat , dll.\n• Gol. depresan SSP → Sodium oksibat\n• Non-farmakologis\n• CBT\n• Sleep hygiene therapy\nHipersomnia\n\nDiagnosis Banding\nNarkolepsi Hipersomnia\nMasuk ke dalam fase tidur REM\ndengan cepat (<15 menit)\nTidak masuk...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Somnambulisme (sleepwalking) adalah parasomnia berupa aktivitas bangun dan berjalan saat fase tidur non-REM tanpa keluhan utama kantuk berat di siang hari meski durasi tidur cukup.",
+        "B": "BENAR. Keluhan kantuk berlebihan di siang hari (excessive daytime sleepiness) disertai rasa tidak segar dan kesulitan bangun penuh (sleep drunkenness) yang berlangsung lebih dari 1 bulan (2 bulan) meskipun durasi tidur malam sudah adekuat (9 jam) merupakan gambaran khas hipersomnia.",
+        "C": "SALAH. Insomnia ditandai oleh kesulitan memulai tidur, mempertahankan tidur, atau bangun terlalu dini sehingga kuantitas maupun kualitas tidur malam pasien menjadi kurang.",
+        "D": "SALAH. Narkolepsi ditandai oleh serangan tidur mendadak yang tak tertahankan di siang hari disertai gejala khas berupa katapleksi, paralisis tidur, atau halusinasi hipnagogik, yang tidak ditemukan pada pasien ini.",
+        "E": "SALAH. Parasomnia mencakup perilaku atau peristiwa fisik abnormal selama tidur seperti mimpi buruk atau teror tidur, bukan gangguan rasa kantuk berlebihan sepanjang hari setelah tidur yang cukup."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang wanita usia 40 tahun datang ke Puskesmas dengan keluhan nyeri dan kesemutan pada tangan kanan. Nyeri dan kesemutan dirasakan pada pergelangan tangan, menjalar sampai jari tangan. Nyeri dirasakan tajam dan mengganggu pekerjaan paisen sebagai juru masak. Pemeriksaan fisik didapatkan GCS 15, TD 130/90, HR 90, RR 20, T 36.5. Pemeriksaan neurologi didapatkan kekuatan motorik baik, saat area pergelangan tangan diketuk, didapatkan parestesia dari ibu jari hingga jari manis bagian dalam. Apakah pemeriksaan penunjang utama untuk menegakkan diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "EMG",
+        "B": "USG",
+        "C": "EEG",
+        "D": "X-Ray palmar",
+        "E": "MRI Palmar"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Carpal Tunnel Syndrome\nDefinisi\n• Neuropati akibat tekanan terhadap n.\nmedianus dalam Carpal Tunnel\nFaktor risikoFaktor risiko\n• Obesitas\n• Kehamilan\n• Gerakan repetitif pergelangan tangan\n(mis: mengetik)\n3A\n\nCarpal Tunnel Syndrome\nDerajat\nKeparahan Keterangan\nRingan-\nsedang\nPada sisi palmar jari I-III dan sisi lateral jari IV\n• Parestesia: rasa kesemutan/terbakar\n• Hilangnya sensasi\n• Nyeri\nGejala memberat setelah aktifitas (malam hari)\nBerat Atrofi otot thenarGerakan mencubit/menggenggam melemah\nManifestasi Klinis\n3A\n\nCarpal Tunnel Syndrome\nPemeriksaan Fisik\n• Flick Sign (+) : nyeri berkurang dengan mengibaskan tangan\n• Tes Provokasi : nyeri menjalar saat dilakukan pemeriksaan\n• Elevasi tangan\n• Tinel test\n•Phalen / reverse phalen test\n3A\n\nKompresi Nervus Perifer\nPemeriksaan Penunjang\n• NCV-EMG (NCS) → Gold standard\n• Pemeriksaan penunjang utama\n• Untuk mendeteksi letak kompresi nervus\n• USG atau MRI\n• Untuk mencari penyebab kompresi (mis. tumor)\n• Persiapan Operasi\nTatalaksana\n• Terapi konservatif\n• NSAID (mis. ibuprofen, Na diklofenak, dll.)\n• Pembidaian saat malam hari (night splinting)\n• Terapi pembedahan\n• Bila tidak ada perbaikan/perburukan dengan terapi konservatif selama >6 minggu\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. EMG merupakan jawaban yang paling tepat.",
+        "B": "SALAH. untuk mencari etiologi seperti tumor",
+        "C": "SALAH. penunjang untuk epilepsi",
+        "D": "SALAH. untuk menyingkirkan kemungkinan trauma, fraktur",
+        "E": "SALAH. bukan penunjang untuk CTS"
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Mantis, usia 47 tahun datang ke IGD dengan keluhan bibir sisi kanan lebih turun sejak 1 hari lalu. Pasien merupakan tukang bangunan dan semalam tertidur di lantai rumah yang sedang dibangunnya. Pada pemeriksaan fisik ditemukan kelopak mata kanan yang tidak dapat menutup sempurna disertai dengan paresis m. risorius dekstra. Nervus yang mengalami kerusakan adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "N. VII sentral sinistra",
+        "B": "N. VII perifer sinistra",
+        "C": "N. VII sentral dextra",
+        "D": "N. VII perifer dextra",
+        "E": "N. oftalmikus"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 47 tahun\n• Bibir sisi kanan lebih turun\n• Tertidur di lantai rumah\n• Kelopak mata kanan tidak dapat menutup sempurna → kelemahan wajah atas\n• Paresis m. risorius dekstra → kelemahan wajah bawah\nJawaban:\nA. N. VII perifer dextra\n\nFungsi Nervus Kranialis\nNervus Fungsi Sensorik Fungsi Motorik\nI. N. Olfaktorius Penghidu -\nII. N. Optik Penglihatan -\nIII. N. Oculomotor -\n• Otot penggerak mata kecuali m.\nobliquus superior dan m. rectus\nlateralis\n• Membuka kelopak mata (m. levator\npalpebra)\n• Konstriksi pupil (m. sphincter\npupillae)\n• Akomodasi (m. siliaris)\nIV. N. Trochlear - Otot penggerak mata (m. obliquus superior)\n\nFungsi Nervus Kranialis\nNervus Fungsi Sensorik Fungsi Motorik\nV. N. Trigeminus Sensorik pada wajah, hidung, dan cavum oris Otot pengunyah (m. masseter, m. pterygoideus, m. temporalis)\nVI. N. Abducens - Otot penggerak mata (m. rectus lateralis)\nVII. N. Fasialis\n• Pengecap 2/3 anterior lidah\n• Telinga luar, sebagian CAE, dan\nsebagian membran timpani\n• Otot ekspresi wajah\n• Kelenjar air mata\n• Salivasi selain kelenjar parotis\nVIII. N. Vestibulokoklear • Keseimbangan• Pendengaran\nIX. N. Glossofaringeus\n• Pengecap 1/3 posterior lidah\n• Sensorik gag reflex\n• Telinga tengah, tuba eustachius\n• Otot stylopharyngeus dan otot\nfaring\n• Salivasi kelenjar parotis\n\nFungsi Nervus Kranialis\nNervus Fungsi Sensorik Fungsi Motorik\nX. N. Vagus\n• Sensasi visceral GIT\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lesi N. VII sentral sinistra menyebabkan paresis wajah bagian bawah sisi kanan saja, sedangkan kelopak mata kanan tetap mampu menutup sempurna karena inervasi kortikobulbar bilateral.",
+        "B": "SALAH. Kerusakan N. VII perifer sinistra akan menyebabkan kelumpuhan otot wajah atas dan bawah pada sisi kiri, bukan sisi kanan.",
+        "C": "SALAH. Lesi N. VII sentral dextra hanya menimbulkan kelemahan otot wajah bagian bawah sisi kiri kontralateral tanpa memengaruhi penutupan kelopak mata.",
+        "D": "BENAR. Kelemahan otot wajah sisi kanan bagian atas (kelopak mata kanan gagal menutup sempurna) dan bagian bawah (bibir kanan turun dan paresis m. risorius dekstra) menandakan lesi tipe lower motor neuron pada N. VII perifer dekstra.",
+        "E": "SALAH. Nervus oftalmikus (N. V1) merupakan saraf sensorik untuk dahi, mata, dan hidung bagian atas sehingga tidak mengatur gerakan motorik otot wajah."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Wanita, 26 tahun, dibawa ke IGD dengan keluhan suka berteriak-teriak dan memaki tetangganya karena merasa diguna-guna. Keluarga pasien mengatakan sejak 5 hari yang lalu pasien ingin melabrak tetangganya karena merasa mendengar bisikan-bisikan yang menghina dirinya, terutama di malam hari saat sepi. Pemeriksaan fisik dalam batas normal. Diagnosis yang sesuai adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skizoafektif",
+        "B": "Skizofrenia",
+        "C": "Psikotik akut",
+        "D": "Bipolar dengan gejala psikotik",
+        "E": "Manik dengan gejala psikotik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Wanita, 26 tahun\n• Suka berteriak-teriak dan memaki tetangganya karena merasa diguna-guna\n• Sejak 5 hari yang lalu pasien ingin melabrak tetangganya karena merasa\nmendengar bisikan-bisikan yang menghina dirinya\n• Pemeriksaan fisik dalam batas normal\n\nGangguan Psikotik Akut dan Sementara\n• Kriteria Diagnosis Umum\n• Onset yang akut (dalam masa 2 minggu atau kurang = jangka waktu gejala-\ngejala psikotik menjadi nyata dan mengganggu sedikitnya beberapa aspek\nkehidupan dan pekerjaan sehari-hari, tidak termasuk periode prodromal yang \ngejalanya sering tidak jelas) \n• adanya sindrom yang khas (berupa “polimorfik’= beraneka ragam dan berubah\ncepat, atau skizofrenia-like = gejala skizofrenik yang khas);\n• adanya stress akut yang berkaitan (tidak selalu ada), Kesulitan atau problem \nyang berkepanjangan tidak boleh dimasukkan sebagai sumber stress dalam\nkonteks ini;\n• tanpa diketahui berapa lama gangguan akan berlangsung.\n17\nSumber : PPDGJ III\n\nTat a l a ks a n aGangguan Psikotik Akut\n• Farmakologis\n• Fase akut = obat injeksi (Haloperidol , Olanzapine, Aripiprazol, Diazepam)\n• Fase stabilisasi & rumatan = obat oral\n17\nSumber : PNPK Jiwa 2012\nObat Antipsikotik Rentang DosisAnjuran (mg/hari) Bentuk Sediaan\nAPG-I\nKlorpromazin 300-1000 tablet (25 mg,100 mg) \nPerfenazin 16-64 tablet (4 mg) \nTrifluoperazin 15-50 tablet (1 mg, 5 mg) \nHaloperidol 5-20 tablet (0.5, 1 mg, 1.5 mg,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. gejala afektif (+)",
+        "B": "SALAH. durasi ≥1 bulan",
+        "C": "BENAR. Psikotik akut merupakan jawaban yang paling tepat.",
+        "D": "SALAH. gejala afektif (+)",
+        "E": "SALAH. gejala mania (+)"
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki, 50 tahun, dibawa oleh istrinya karena berperilaku aneh. Pasien selalu memaksa istrinya menggunakan high heels ketika berhubungan seksual. Hal ini menyebabkan istri merasa tidak nyaman dan mengganggu hubungan suami istri. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Frotteurisme",
+        "B": "Voyeurisme",
+        "C": "Ekshibisionisme",
+        "D": "Troilisme",
+        "E": "Fetihisme"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "970\nDiagnosis Karakteristik\nFetihism Fantasi, nafsu, atau kepuasan seksual yang didapatkan dengan melibatkan benda-benda tak hidup (misal : celana dalam wanita)\nFrotteurisme Fantasi, nafsu, atau kepuasan seksual yang didapatkan apabila bersentuhan atau bergesekan terhadap seseorang (tanpa consent/ijin dari orang tersebut)\nMasokisme\nFantasi, nafsu atau kepuasan seksual yang didapatkan apabila dirinya (secara nyata, bukan pura-\npura) dilecehkan, dipukuli, diikat, atau mendapat tindakan lain yang menyakiti atau\nmempermalukan dirinya.\nSadisme\nFantasi, nafsu, atau kepuasan seksual yang didapatkan apabila dirinya (secara nyata, bukan\npura-pura) melecehkan, memukuli, mengikat, atau melakukan tindakan lain yang menyakiti atau\nmempermalukan pasangan seksualnya.\nVoyeurisme Fantasi, nafsu, atau kepuasan seksual yang didapatkan dengan mengamati/mengintip secara diam-diam orang lain yang sedang telanjang atau melakukan aktivitas seksual\nEkshibisionisme Dorongan rekuren/berulang untuk memamerkan alat genitalia pada orang asing atau orang yang tidak menaruh curiga, dengan tujuan untuk mencapai kepuasan seksual\nTroilisme\n(triolisme/threesome)\nFantasi, nafsu, atau kepuasan seksual yang didapatkan apabila melihat pasangan seksualnya\nberaktivitas seksual dengan orang lain\nNecrofilia Obsesi untuk melakukan aktivitas/hubungan seksual dengan jenazah\nSexual Disorders\n\n971\nDiagnosis Karakteristik\nBestialitas/ Zoophilia Kenikmatan seksual saat bersetubuh dengan hewan\nPedofilia\nPreferensi seksual...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. menggesekan",
+        "B": "SALAH. mengamati/mengintip secara diam-diam orang lain yang sedang telanjang/berhubungan seksual",
+        "C": "SALAH. memamerkan genitalia",
+        "D": "SALAH. senang melihat beraktivitas dengan orang lain",
+        "E": "BENAR. Fetihisme merupakan jawaban yang paling tepat."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang wanita berusia 25 tahun datang dengan keluhan sering merasa sedih tanpa alasan jelas. Hal ini sudah berlangsung selama 3 tahun terakhir. Pasien adalah seorang pekerja kantoran yang masih bisa menyelesaikan pekerjaannya. Apakah diagnosis yang tepat untuk kondisi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Depresi neurosis",
+        "B": "Depresi berat",
+        "C": "Depresi sedang",
+        "D": "Siklotimia",
+        "E": "Bipolar tipe 2"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Definisi\n• Merupakan gangguan mood depresif kronis yang tidak memenuhi kriteria diagnosis\nepisode atau gangguan depresi. Menetap minimal 2 tahun\n• Nama lain: Depresi Neurosis\nKriteria Diagnosis (DSM V)\n• Adanya mood depresi di sepanjang hari berdasarkan perasaan subyektif atau dilihat\noleh orang lain.\n• Selama sekurang-kurangnya 2 tahun (1 tahun pada anak dan remaja digambarkan\nsebagai mood iritabel).\n• Tidak didapatkan episode depresi mayor dan gejala bukan merupakan remisi parsial\ndari depresi mayor.\n\nTatalaksana\nNon-farmakologis\n• Terapi kognitif dan perilaku (CBT)\n• Terapi keluarga\nFarmakologis\nSTEP I\n•Golongan SSRI\n(Fluoxetine, Sertraline,\ndll.)\nSTEP II\n•Golongan Trisiklik\n(Amitriptyline, dll)\nSTEP III\n•Golongan Tetrasiklik\n(Maprotiline, dll),\nGolongan “Atypical”\n(Trazodone, dll),\nGolongan MAOI\nReversible\n(Moclobemide)\n\nNama Obat Dosis awal (PO) Dosis anjuran per hari (PO)\nSSRI à lini pertama\nFluoksetin 20 mg/hari 20-80 mg/hari\nSertralin 50 mg/hari 50-200 mg/hari\nEscitalopram 10 mg/hari 10-20 mg/hari\nFluvoksamin 50 mg/hari 100-200 mg/hari\nParoksetin 20 mg/hari 20-40 mg/hari\nSNRI\nVenlafaksin 37,5-75 mg/hari 75-225 mg/hari\nDuloksetin 30-60 mg/hari 60 mg/hari\nTrisiklik/tetrasiklik\nAmitriptilin 25 mg/hari 150-300 mg/hari\nImipramin 25 mg/hari 150-300 mg/hari\n4\n3A\n\nAlgoritma Diagnosis Gangguan Mood\nMood depresi,\nmeningkat, atau irritable\nAkibat penggunaan obat\n/ keadaan medis\nTerjadi bersamaan\ndengan gejala-gejala\nskizofrenia\nGangguan Skizoafektif\nGangguan Mood...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Depresi neurosis (distimia atau persistent depressive disorder) ditandai dengan mood depresif kronis yang menetap minimal 2 tahun tanpa memenuhi kriteria episode depresi mayor sehingga pasien umumnya masih mampu menyelesaikan pekerjaannya.",
+        "B": "SALAH. Depresi berat memiliki kriteria gejala depresif berat selama minimal 2 minggu yang secara signifikan melumpuhkan fungsi sosial dan pekerjaan pasien, sedangkan pasien ini masih dapat bekerja.",
+        "C": "SALAH. Depresi sedang berlangsung sebagai episode akut minimal 2 minggu yang disertai hambatan nyata dalam aktivitas sehari-hari dan pekerjaan, tidak sesuai dengan perjalanan kronis 3 tahun yang masih fungsional.",
+        "D": "SALAH. Siklotimia ditandai oleh fluktuasi kronis minimal 2 tahun antara episode gejala hipomanik dan gejala depresif ringan, sedangkan pasien hanya mengalami kesedihan menetap.",
+        "E": "SALAH. Gangguan bipolar tipe 2 ditegakkan bila terdapat riwayat minimal satu episode hipomania disertai minimal satu episode depresi mayor, yang tidak ditemukan pada kasus ini."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Wanita, 30 tahun datang dibawa suaminya karena sejak 1 bulan terakhir tampak sangat bersemangat hingga mengganggu anggota keluarga di rumah. Pasien hanya tidur 1 jam per hari dan sering menyanyi tengah malam. Pasien juga berlebihan dalam belanja harian. Sebelum terjadi kondisi ini, pasien tampak sedih dan tidak punya semangat hidup selama 2 bulan. Diagnosis yang tepat pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bipolar episode kini depresi",
+        "B": "Bipolar episode kini manik",
+        "C": "Bipolar episode kini campuran",
+        "D": "Gangguan manik",
+        "E": "Skizoafektif tipe manik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Wanita, 30 tahun\n• Ta m p a ksangat bersemangat , tidur 1 jam/hari, sering menyanyi malam hari, \nbelanja berlebihan → gejala manik, 1 bulan yang lalu\n• Riwayat sebelumnya tampak sedih dan tidak punya semangat hidup → gejala\ndepresi, 2 bulan yang lalu\n\nManik + Manik = Bipolar\nManik + Depresi = Bipolar\nDepresi + Manik = Bipolar\nDepresi + Depresi = Depresi Berulang\nGangguan Bipolar\n• Gangguan Bipolar I\n≥1 episode manik ± episode depresi\n• Gangguan Bipolar II\n≥1 episode hipomanik + episode depresi mayor tanpa episode manik\n18\nSumber : PPDGJ III\n\nEpisode Gangguan Bipolar\n• Episode Hipomanik → tidak mengganggu fungsi sehari-hari\n• Derajat gangguan lebih ringan dari mania; afek meninggi atau berubah disertai\npeningkatan aktivitas; menetap minimal beberapa hari berturut-turut pada \nsuatu derajat intensitas dan bertahan melebihi siklotimia dan tidak ada\nhalusinasi dan waham\n• Pengaruh pada pekerjaan & aktivitas sosial, namun bila kekacauan berat dan \nmenyeluruh → mania\n18\nSumber : PPDGJ III\n\nEpisode Gangguan Bipolar\n• Episode Mania → menganggu fungsi sehari-hari\n• Episode ≥ 1 minggu & cukup berat sampai mengacaukan seluruh atau hampir \nseluruh pekerjaan & aktivitas sosial yang biasa dilakukan\n• Perubahan afek harus disertai energi yang bertambah sehingga terjadi aktivitas\nberlebihan, percepatan & kebanyakan bicara, kebutuhan tidur berkurang,...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bipolar episode kini depresi menunjukkan gejala utama berupa afek depresif, anhedonia, dan kelelahan yang sedang berlangsung saat pemeriksaan.",
+        "B": "BENAR. Riwayat episode depresi sebelumnya yang diikuti episode peningkatan energi, penurunan kebutuhan tidur, dan perilaku belanja berlebihan saat ini sesuai dengan gangguan afektif bipolar episode kini manik.",
+        "C": "SALAH. Bipolar episode kini campuran ditandai oleh munculnya gejala manik dan depresi secara bersamaan atau bergantian sangat cepat dalam satu episode.",
+        "D": "SALAH. Gangguan manik tunggal hanya ditegakkan apabila pasien mengalami episode manik tanpa adanya riwayat episode depresi sebelumnya.",
+        "E": "SALAH. Gangguan skizoafektif tipe manik mensyaratkan adanya gejala skizofrenia berupa waham atau halusinasi yang menonjol selama minimal 2 minggu di luar episode mood."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki, 30 tahun, dibawa oleh keluarga karena penurunan kesadaran. Keluarga mengatakan bahwa pasien baru saja menenggak 10 tablet obat tidur karena putus cinta. Pada pemeriksaan fisik TD 100/70, HR 60, RR 16, T 36,5. Apaka diagnosis yang tepat dari kondisi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intoksikasi zat depresan",
+        "B": "Intoksikasi zat stimulan",
+        "C": "Withdrawal zat stimulan",
+        "D": "Intoksikasi halusinogen",
+        "E": "Ketergantungan zat Referensi : AIPKI Batch Februari 2023 nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Misuse Abuse Psychological Dependence Habituation\nPhysical\nDependenceAddictionAbstinenceTolerance\n2\nnurin19001@mail.unpad.ac.id\n\nKriteria Diagnosis\nKlasifikasi\nPenyalahgunaan\nIntoksikasi Akut\nWithdrawal\nAbuse\nKetergantungan\nIntoksikasi akut\n•Terjadi gangguan kesadaran, fungsi kognitif, perilaku, respon psikofisiologis lain\n•Intensitas intoksikasi berkurang seiring waktu\n•Pengguna dapat kembali ke kondisi semula/normal\nWithdrawal\n•Kondisi akibat berhenti menggunakan zat\n•Gejala tergantung jenis zat yang digunakan\nAbuse\n•Pola penggunaan merusak kesehatan\n•Ada konsekuensi sosial\n2\nnurin19001@mail.unpad.ac.id\n\nKlasifikasi\nPenyalahgunaan\nIntoksikasi Akut\nWithdrawal\nAbuse\nKetergantungan\nKetergantungan à (> 2 gejala dalam 1 tahun)\n•Keinginan kuat menggunakan zat\n•Terdapat gejala putus zat\n•Terjadi toleransi zat: butuh dosis lebih besar untuk mencapai efek yang sama\n•Mengabaikan minat/kesenangan lain\n•Tetap menggunakan meski menyadari kerugiannya\n2\nKriteria Diagnosis\nnurin19001@mail.unpad.ac.id\n\nManifestasi Klinis\n• Manifestasi intoksikasi\n• Depresi SSP à ggn. pengambilan keputusan, ggn. berbicara (slurred speech),\npenurunan kesadaran\n• Pada overdosis ditemukan penurunan kesadaran berat tanpa perubahan bermakna\npada tanda vital (“coma with normal vitals”)\n• Manifestasi putus zat (withdrawal)\n• Hiperaktivitas otonom (diaforesis, takikardia, hipertensi)\n• Tremor dan agitasi psikomotor\n• Ilusi atau halusinasi yang bersifat sementara\n• Dapat terjadi kejang tonik-klonik...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Obat tidur (seperti golongan benzodiazepin atau barbiturat) merupakan zat depresan sistem saraf pusat yang pada konsumsi dosis berlebih menimbulkan intoksikasi akut berupa penurunan kesadaran disertai tanda vital yang cenderung melambat atau menurun.",
+        "B": "SALAH. Intoksikasi zat stimulan menimbulkan gejala hiperaktivitas simpatis seperti agitasi, hipertensi, takikardia, dan midriasis, bukan penurunan kesadaran pascakonsumsi obat tidur.",
+        "C": "SALAH. Withdrawal zat stimulan terjadi akibat penghentian pemakaian stimulan dengan keluhan kelelahan, disforia, dan hipersomnia, bukan akibat menelan obat tidur dalam jumlah banyak.",
+        "D": "SALAH. Intoksikasi halusinogen ditandai gangguan persepsi sensorik seperti halusinasi atau ilusi disertai aktivitas otonom meningkat, tidak sesuai dengan riwayat konsumsi obat tidur.",
+        "E": "SALAH. Ketergantungan zat merupakan kondisi penggunaan kronis yang ditandai toleransi dan gejala putus zat, sedangkan kasus ini menunjukkan kondisi intoksikasi akut akibat overdosis."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 37 tahun mengeluhkan nyeri berdenyut di sisi kiri leher dan belakang mata kiri sejak 2 hari setelah menjalani manipulasi tulang leher. Pada pemeriksaan fisik ditemukan ptosis ringan kelopak mata atas kiri (2 mm) dengan sedikit elevasi kelopak mata bawah kiri, pupil kiri 2 mm dan kanan 4 mm (anisokoria makin nyata di ruang gelap disertai keterlambatan dilatasi pupil kiri). Produksi keringat pada dahi dan pipi kiri sepenuhnya normal. Empat puluh lima menit setelah penetesan apraklonidin 0,5% pada kedua mata, pupil kiri berdilatasi menjadi 4,5 mm sedangkan pupil kanan menjadi 3,5 mm. Dua hari kemudian, uji hidroksiamfetamin 1% gagal mendilatasi pupil kiri sementara pupil kanan berdilatasi hingga 7 mm. Apakah lokalisasi anatomis dan etiologi yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lesi neuron simpatis orde ketiga (postganglionik) pada pleksus perikarotis akibat diseksi arteri karotis interna sinistra",
+        "B": "Lesi neuron simpatis orde kedua (preganglionik) pada sulkus superior paru akibat limfoma mediastinum",
+        "C": "Lesi neuron simpatis orde pertama (sentral) pada medula dorsolateral akibat oklusi arteri serebelaris inferior posterior",
+        "D": "Lesi nukleus Edinger-Westphal sinistra akibat infark lakunar mesensefalon paramedian",
+        "E": "Pupil tonik Adie akibat degenerasi ganglion siliaris pasca-infeksi viral subklinis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sindrom Horner akibat diseksi arteri karotis interna (AKI) sering didahului trauma leher ringan atau manipulasi servikal dan ditandai nyeri kepala/leher ipsilateral bersama trias ptosis ringan, miosis dengan dilation lag, dan terpeliharanya keringat wajah. Ketiadaan anhidrosis terjadi karena serabut sudomotor menuju wajah memisahkan diri pada bifurkasio karotis dan berjalan menyusuri arteri karotis eksterna, sehingga tidak ikut tercedera pada diseksi AKI. Secara farmakologis, tetes apraklonidin 0,5% mengonfirmasi sindrom Horner melalui pembalikan anisokoria akibat hipersensitivitas denervasi reseptor alfa-1 pada m. dilatator pupila. Selanjutnya, kegagalan hidroksiamfetamin 1% (yang bekerja melepaskan norepinefrin endogen dari terminal saraf postganglionik yang utuh) untuk mendilatasi pupil kiri melokalisasi lesi secara pasti pada neuron orde ketiga (postganglionik), sehingga wajib segera dilakukan CTA/MRA leher dan otak untuk menegakkan diseksi AKI.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tidak adanya anhidrosis wajah dan kegagalan dilatasi pupil pasca-hidroksiamfetamin 1% membuktikan degenerasi terminal saraf postganglionik (orde ketiga) di pleksus perikarotis akibat diseksi arteri karotis interna pasca-manipulasi servikal.",
+        "B": "SALAH. Lesi neuron orde kedua (preganglionik) tetap mempertahankan integritas neuron postganglionik sehingga pemberian hidroksiamfetamin 1% akan mendilatasi pupil yang terkena, bukan gagal berdilatasi.",
+        "C": "SALAH. Lesi neuron orde pertama pada medula dorsolateral (sindrom Wallenberg) hampir selalu disertai anhidrosis hemifasial ipsilateral serta defisit batang otak lain (vertigo, ataksia, gangguan nyeri-suhu bersilang) dan tetap berdilatasi pada uji hidroksiamfetamin.",
+        "D": "SALAH. Lesi nukleus Edinger-Westphal (parasimpatis N. III) menyebabkan midriasis (dilatasi pupil), bukan miosis disertai ptosis ringan dan inversi anisokoria pada uji apraklonidin.",
+        "E": "SALAH. Pupil tonik Adie akibat lesi ganglion siliaris ditandai oleh pupil yang berdilatasi (midriasis) dengan respons cahaya sangat lambat, bukan miosis dengan dilation lag."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Mace, usia 30 tahun datang ke poli dengan keluhan merasa semakin gemuk. Pasien juga merasa mudah kedinginan dan sulit BAB beberapa minggu ini. Pada pemeriksaan ditemukan benjolan pada leher, afek depresif dan refleks fisiologis yang melambat. Pemeriksaan biopsi histopatologi dari benjolan menunjukkan sel Hurthle. Kemungkinan diagnosis pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Goiter endemic",
+        "B": "Tiroiditis de Quervain",
+        "C": "Tiroiditis Riedel",
+        "D": "Kretinisme",
+        "E": "Tiroiditis Hashimoto"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 30 tahun\n• Semakin gemuk, mudah kedinginan dan sulit BAB → gejala hipotiroid\n• PF: benjolan pada leher\n• Histopatologi: sel Hurthle\nJawaban:\nA. Tiroiditis Hashimoto\n\nTiroiditis Hashimoto\nDefinisi: Penyakit autoimun yang menyerang sel tiroid sehingga terjadi\nkeadaan hipotiroidisme\nEpidemiologi :\n• Perempuan > Laki-laki → 7:1 , usia 30-50 tahun\n• Penyebab hipotiroidisme no.1 di negara maju (mis. Amerika)\n\nTiroiditis Hashimoto\nEtiologi:\n• Idiopatik\n• Aktivasi respon imun selular dan humoral → aktivasi limfosit B →\nproduksi antibodi thyroid peroxidase (TPO) dan thyroglobulin ( Tg)\n• Berhubungan dengan non-Hodgkin limfoma dan penyakit autoimun lain\n(DM tipe 1, SLE, penyakit Grave, penyakit Addison)\n\nTiroiditis Hashimoto\nManifestasi Klinis:\n• Tahap awal\n• Asimtomatis\n• Goiter\n• Hashitoxicosis → hipertiroidisme transien akibat kerusakan sel\ntiroid\n• Tahap lanjut\n• Ukuran tiroid normal atau kecil (fibrosis)\n• Hipotiroidisme\n• Gejala hipotiroidisme → lihat slide berikutnya\n• Woltman sign → relaksasi otot tertunda pada tes refleks tendon\n\nGejala Hipotiroidisme\nKonstipasi\nNafsu Makan Berkurang\nMyxedema\nedema non -pitting akibat\npenumpukan glikosaminoglikan\nIntoleransi\nsuhu dingin\nMenorrhagia Bradikardia\n\nBillewicz Score\nManifestasi Ada Tidak ada\nKeringat berkurang +6 -2\nKulit kering +3 -6\nIntoleransi dingin +4 -5\nPeningkatan BB +1 -1\nKonstipasi +2 -1\nSuara serak +5...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Goiter endemik disebabkan defisiensi yodium kronis dengan gambaran hiperplasia folikuler tiroid tanpa temuan khas sel Hurthle.",
+        "B": "SALAH. Tiroiditis de Quervain (subakut) umumnya didahului infeksi virus dan ditandai nyeri tekan tiroid serta gambaran sel datia berinti banyak pada biopsi.",
+        "C": "SALAH. Tiroiditis Riedel ditandai tiroid yang teraba sangat keras seperti batu/kayu akibat fibrosis padat, bukan dominasi sel Hurthle.",
+        "D": "SALAH. Kretinisme merupakan hipotiroidisme kongenital yang bermanifestasi sejak masa bayi/anak dengan keterlambatan tumbuh kembang dan retardasi mental.",
+        "E": "BENAR. Gejala hipotiroidisme disertai struma dan temuan histopatologi khas berupa sel Hurthle (sel Askanazy) serta infiltrasi limfositik mengarah pada tiroiditis Hashimoto."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Modifikasi: UKMPPD Batch Agustus 2023 Seorang pria, petugas teknisi listrik laki-laki usia 47 tahun diantar IGD dengan keluhan tangan kanan tidak bisa digerakkan. Keluhan ini dirasakan setelah mengalami kecelakaan kerja. Pasien terjatuh dari tiang listrik dan bergelantung beberapa saat sebelum jatuh. Benturan pada area tubuh lain disangkal. Pemeriksaan TTV dalam batas normal, pemeriksaan fisik didapatkan lengan atas, lengan bawah, dan tangan kanan tidak dapat digerakan sama sekali, krepitasi (- ), deformitas. Apakah diagnosis yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klumpke palsy",
+        "B": "Erb palsy",
+        "C": "Cervical root syndrome",
+        "D": "Total palsy pleksus brachialis",
+        "E": "Fraktur klavikula"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Cedera Plexus Brachialis\n• Erb-Duchenne palsy (C5 – C6)\n• Klumpke palsy (C7-8, T1)\n• Total plexus palsy (Kerer’s palsy)\n3A\n\nErb’s Palsy\nManifestasi Klinis\n3A\n• Waiter’s tip hand\n• Pergelangan tangan: fleksi →\nkelemahan otot ekstensor tangan\n• Lengan bawah: ekstensi →\nkelemahan m. biceps brachii\n• Lengan atas: adduksi dan rotasi\ninterna → kelemahan otot deltoid\n• dan infraspinatus\n• Moro reflex (-) pada sisi ipsilateral,\ngrasp reflex (+)\n• Hilangnya sensasi pada dermatom C5-\nC6\n• Lokasi: jempol dan sisi lateral lengan\n\nKlumpke’s Palsy\nManifestasi Klinis\n• Total claw hand\n• Fleksi PIP dan DIP persisten\n• Ekstensi sendi metakarpofalangeal\n• Reflek genggam (-)\n• Hilangnya sensasi pada dermatom C8-T1\n• Lokasi: jari kelingking dan sisi medial lengan\n3A\n\nCedera Plexus Brachialis\nUpper Erb’s Palsy Klumpke’s Palsy Total\nMekanisme\nTrauma\nFleksi lateral leher berlebihan, distosia\nbahu, trauma\nHiperabduksi lengan (misalnya\nmenahan jatuh dengan\nmenggenggam ranting pohon)\n-\nSegmen C5-C6 C8-T1 C5-T1\nTampilan\nKlinis\nRotasi interna dan abduksi lengan\natas, ekstensi dan pronasi lengan\nbawah\nWaiter’s tip hand\nTotal claw hand Seluruh lengan paralisis flaccid\nRefleks Genggam (+), Moro (-) Genggam (-) Genggam (-)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. claw hand",
+        "B": "SALAH. waiter’s tip hand",
+        "C": "SALAH. Naffzifger sign (+)",
+        "D": "BENAR. Total palsy pleksus brachialis merupakan jawaban yang paling tepat.",
+        "E": "SALAH. deformitas, ROM terbatas 896"
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang anak laki-laki berusia 14 tahun dikonsulkan karena perawakan pendek, keterlambatan pubertas, sering haus serta buang air kecil dalam jumlah sangat banyak sejak 1 tahun terakhir (osmolalitas urin 110 mOsm/kg, natrium serum 149 mEq/L), dan penyempitan lapang pandang sisi temporal kedua mata sejak 3 bulan terakhir. Pemeriksaan CT dan MRI otak menunjukkan massa lobulated di regio supraselar yang terdiri dari komponen solid dan kistik berisi cairan gelap kental kaya kolesterol, disertai kalsifikasi perifer dan nodular yang menonjol. Apabila spesimen reseksi nantinya menunjukkan sel epitel adamantinomatosa dengan fokus \"wet keratin\" dan mutasi gen CTNNB1, apakah diagnosis dan risiko komplikasi perioperatif terpenting yang harus diantisipasi?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Germinoma supraselar; radioterapi kraniospinal tunggal tanpa perlu evaluasi aksis kortisol maupun risiko diabetes insipidus pasca-terapi",
+        "B": "Kista celah Rathke; hanya memerlukan drainase sederhana karena tidak pernah berinteraksi dengan tangkai hipofisis maupun hipotalamus",
+        "C": "Kraniopharyngioma tipe adamantinomatosa; memiliki risiko tinggi disfungsi hipotalamus dan pola diabetes insipidus trifasik pasca-operasi serta wajib dilakukan skrining defisiensi hormon hipofisis pra-bedah",
+        "D": "Glioma jalur optik; ditandai oleh mutasi BRAF V600E tanpa kalsifikasi dan jarang disertai gangguan pertumbuhan maupun diabetes insipidus",
+        "E": "Meningioma tuberkulum sela; merupakan lesi dural yang tidak berhubungan dengan mutasi jalur Wnt/beta-katenin maupun defisit endokrin supraselar"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kraniopharyngioma merupakan tumor epitelial derajat rendah regio sela-supraselar yang berasal dari sisa kantong Rathke, dengan subtipe adamantinomatosa dominan pada anak-anak dan ditandai oleh mutasi aktivasi gen CTNNB1 (jalur Wnt/beta-katenin). Gambaran radiologis klasiknya meliputi massa campuran solid-kistik dengan kalsifikasi nodular atau melingkar (\"eggshell\"), cairan kistik gelap kaya kristal kolesterol menyerupai oli mesin (\"machinery oil\"), serta temuan histopatologis berupa keratin basah (\"wet keratin\") dan epitel palisade. Secara klinis, kompresi kiasma optikum menyebabkan hemianopsia bitemporal, sedangkan keterlibatan aksis hipotalamus-hipofisis memicu perawakan pendek, keterlambatan pubertas, dan diabetes insipidus sentral. Evaluasi penuh fungsi hipofisis (termasuk koreksi defisiensi kortisol dan tiroid pra-operasi) sangat esensial, disertai pemantauan ketat pasca-operasi terhadap kemungkinan terjadinya respons diabetes insipidus trifasik akibat cedera tangkai hipofisis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Germinoma supraselar bersifat radiosensitif dan umumnya tidak memiliki kalsifikasi \"eggshell\" maupun cairan kental seperti oli mesin serta tidak membawa mutasi CTNNB1.",
+        "B": "SALAH. Kista celah Rathke (Rathke's cleft cyst) merupakan lesi jinak non-neoplastik tanpa mutasi CTNNB1 dan jarang menunjukkan kalsifikasi perifer masif atau keratin basah (\"wet keratin\").",
+        "C": "BENAR. Kraniopharyngioma tipe adamantinomatosa ditandai massa supraselar kistik-solid berkalsifikasi, cairan gelap kental kaya kolesterol (\"machinery oil\"), gambaran histologi keratin basah (\"wet keratin\"), dan mutasi gen CTNNB1 (jalur Wnt/beta-katenin); reseksi area supraselar berisiko tinggi memicu gangguan hipotalamus dan diabetes insipidus trifasik pasca-operasi (poliuria → SIADH → diabetes insipidus permanen) serta memerlukan evaluasi aksis kortisol dan tiroid pra-operasi.",
+        "D": "SALAH. Glioma jalur optik/kiasma (umumnya astrocytoma pilositik terkait NF1 atau fusi BRAF) muncul sebagai massa solid/kistik tanpa mutasi CTNNB1 dan tanpa pola kalsifikasi khas kraniopharyngioma.",
+        "E": "SALAH. Meningioma tuberkulum sela merupakan massa ekstra-aksial berbasis dura yang menyangat homogen, jarang menyebabkan diabetes insipidus berat maupun mengandung mutasi CTNNB1 dan cairan \"machinery oil\"."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Laki-laki, 42 tahun, datang dengan keluhan sering merasa cemas terutama bila mendengar suara klakson mobil. Keluhan dirasakan sejak 4 bulan yang lalu, setelah pasien dan keluarganya mengalami kecelakaan dan semua anggota keluarganya meninggal di tempat. Pasien sering mengalami mimpi buruk tentang kecelakaan tersebut. Diagnosis pasien ini adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Reaksi stress akut",
+        "B": "PTSD",
+        "C": "Gangguan penyesuaian",
+        "D": "Gangguan panik",
+        "E": "Gangguan cemas menyeluruh"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki, 42 tahun\n• Sering merasa cemas terutama bila mendengar suara klakson mobil sejak 4 \nbulan yang lalu\n• Riwayat pasien dan keluarganya mengalami kecelakaan dan semua anggota\nkeluarganya meninggal di tempat\n• Sering mengalami mimpi buruk tentang kecelakaan tersebut → flashback\n\nGangguan Stress Pasca Trauma / Post Traumatic Stress \nDisorder (PTSD)\n• Onset dalam kurun waktu 6 bulan setelah kejadian traumatik berat (masa laten \nyang berkisar antara beberapa minggu sampai beberapa bulan, jarang sampai \nmelampaui 6 bulan). \n• Diagnosis masih dapat ditegakkan apabila tertundanya waktu mulai saat kejadian\ndan onset gangguan melebihi waktu 6 bulan, asal saja manifestasi klinisnya khas\ndan tidak didapat alternatif kategori gangguan lainnya. \n• Sebagai bukti tambahan selain trauma, harus didapatkan bayang-bayang atau\nmimpi mimpi dari kejadian traumatik tersebut secara berulang-ulang kembali\n(flashbacks ).\n• Gangguan otonomik, gangguan afek dan kelainan tingkah laku semuanya dapat\nmewarnai diagnosis tetapi tidak khas.\n18\nSumber : PPDGJ III\n\nPTSD vs Gg. Stress Akut vs Gg. Penyesuaian\nPTSD Gangguan Stress Akut Gangguan Penyesuaian\nDidahului stressor yang \nberat/mengancam jiwa\nDidahului stressor yang \nberat/mengancam jiwa\nDidahului stressor yang \ntidak bersifat berat\nGejala muncul dalam <6 \nbulan dan dapat menetap\nuntuk waktu lama\nGejala menetap minimal 3 \nhari...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. menetap maksimal 1 bulan",
+        "B": "BENAR. PTSD merupakan jawaban yang paling tepat.",
+        "C": "SALAH. stressor ringan",
+        "D": "SALAH. ada gejala simpatis, hilang timbul",
+        "E": "SALAH. > 6 bulan, ada kecemasan tentang masa depan"
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 18 tahun dibawa ibunya ke poliklinik jiwa karena sering memuntahkan kembali makanan yang telah dimakan. Ibu pasien menyatakan bahwa setelah setiap kali makan, pasien hampir selalu langsung pergi ke kamar mandi dan terdengar suara muntah. Pasien mengaku sangat takut menjadi gemuk dan merasa tubuhnya masih besar meskipun menurut keluarga, ia terlihat sangat kurus. Pasien juga melakukan olahraga berlebihan setiap hari, bahkan saat kondisi tubuhnya lemas. Pasien tidak haid selama dua bulan terakhir. Pada pemeriksaan fisik ditemukan berat badan jauh di bawah normal, rambut tampak tipis dan kusam, serta tanda-tanda dehidrasi. Apakah diagnosis yang tepat untuk keadaan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bulimia nervosa",
+        "B": "Anoreksia nervosa tipe purging",
+        "C": "Anoreksia nervosa tipe restriktif",
+        "D": "Gangguan obsesif kompulsif",
+        "E": "Binge eating disorder"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anoreksia Nervosa\nDefinisi Definisi\n• Gangguan makan dengan ciri utama:\n• Sangat membatasi asupan makan\n• Ketakutan berlebihan akan peningkatan berat badan\n• Gangguan citra tubuh → selalu merasa gemuk\nFaktor risikoFaktor risiko\n• Faktor psikologis (mis. trauma saat kanak-kanak, verbal abuse) dan faktor sosial (mis.\npekerjaan, tekanan dan norma sosial)\nPenderita anoreksia umumnya memiliki BMI yang rendah (<17,5 kg/m2)\n\nAnoreksia Nervosa\nKlasifikasi\n• Tipe restriktif\n• Menghindari makan agar dapat menurunkan berat badannya\n• Tidak disertai periode makan banyak (binge eating)\n• Tipe binge/purging\n• Terdiri dari periode makan banyak (binge eating) kemudian dimuntahkan kembali (purging)\natau menggunakan laksatif\nTatalaksana\n• Lini pertama → rehabilitasi nutrisi dan CBT\n• Rehabilitasi nutrisi (re-feeding)\n• Meningkatkan BB secara gradual melalui perencanaan diet\n• Peningkatan BB 0,7-1 kg/minggu pada pasien rawat inap dan 0,5 kg/minggu pada pasien\nrawat jalan\n• Bila lini pertama gagal, dapat diberikan olanzapin atau SSRI",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. episode binge eating, BB normal/overweight",
+        "B": "BENAR. Anoreksia nervosa tipe purging merupakan jawaban yang paling tepat.",
+        "C": "SALAH. menghindari makan",
+        "D": "SALAH. gejala obsesif dan kompulsif",
+        "E": "SALAH. makan banyak hingga terlalu kenyang 925"
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Tn. Claude, usia 40 tahun dibawa ke IGD karena tidak sadar sejak 2 jam lalu. Sebelumnya pasien diketahui mengalami kejang selama 20 menit. Pada PF didapatkan suhu 39C dan kaku kuduk negatif. Dokter melakukan MRI kepala dan pada sekuens T2 ditemukan lesi hiperintens di lobus temporalis. Diagnosis yang paling tepat pada kasus ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ensefalitis herpes",
+        "B": "Ensefalitis toxoplasma",
+        "C": "Meningitis bakteri",
+        "D": "Meningitis tuberkulosis",
+        "E": "Abses serebri"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 40 tahun\n• Riwayat kejang\n• Suhu 39 C  pikirkan infeksi atau inflamasi\n• Rangsang meningeal (-)\n• MRI: lesi hiperintens di lobus temporalis\nJawaban:\nB. Ensefalitis herpes\n\nDefinisi: Inflamasi pada parenkim otak (biasanya pada sisi medial lobus\ntemporalis) akibat virus HSV- 1 atau HSV- 2\nEtiologi: Virus Herpes Simpleks\n• Pada neonatus : HSV-1 dan HSV- 2\n• Pada orang dewasa: mayoritas HSV-1\nEnsefalitis HSV\n\nPatofisiologi:\n• Patogen ini dapat menyerang pasien imunokompeten maupun\nimunokompromais\n• Cara infeksi\n• Infeksi primer: HSV dari orofaring menyebar ke otak melalui nervus\ntrigeminalis atau olfaktorius\n• Reaktivasi: HSV yang Kembali aktif dari ganglion trigeminalis atau\nbulbus olfaktorius\n• HSV kemudian akan menyerang area lobus temporalis sisi medial\nEnsefalitis HSV\n\nManifestasi Klinis:\n• Fase prodromal (beberapa jam – beberapa hari): Demam, nyeri kepala,\nmuntah\n• Fase ensefalopati\n• Defisit neurologis fokal\n• hilangnya sensasi penciuman dan penglihatan\n• Afasia\n• Hemiparesis\n• Ataksia\n• Kejang\n• Penurunan kesadaran\nEnsefalitis HSV\n\nPemeriksaan Penunjang:\n• Pungsi lumbal & PCR  baku emas\nEnsefalitis HSV\nParameter Temuan\nWarna Jernih\nLeukosit Limfosit meningkat\nProtein Biasanya meningkat\nGlukosa Biasanya normal\n\nPemeriksaan Penunjang:\n• MRI kepala  pencitraan terbaik pada kasus ensefalitis\n• T1: hipointens pada area temporalis yang terlibat\n• T2:...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Demam tinggi, kejang, dan penurunan kesadaran tanpa tanda rangsang meningeal menunjukkan ensefalitis, sementara lesi hiperintens T2 pada lobus temporalis merupakan temuan MRI patognomonik ensefalitis herpes simpleks (HSV).",
+        "B": "SALAH. Ensefalitis toksoplasma umumnya menyerang pasien imunokompromais dengan gambaran lesi multipel menyengat kontras berbentuk cincin (ring-enhancing lesion) terutama di ganglia basalis, bukan lesi lobus temporalis.",
+        "C": "SALAH. Meningitis bakterialis hampir selalu disertai tanda rangsang meningeal positif seperti kaku kuduk dan tidak memberikan lesi khas pada parenkim lobus temporalis.",
+        "D": "SALAH. Meningitis tuberkulosis ditandai perjalanan subakut-kronis dengan kaku kuduk positif serta penyengatan eksudat basal otak pada pencitraan.",
+        "E": "SALAH. Abses serebri tampak sebagai lesi fokal berkapsul dengan ring enhancement dan edema perifokal disertai defisit neurologis fokal progresif."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Laki-laki, 23 tahun, datang karena merasa tidak nyaman setiap kali berada pada ketinggian. Ketika berada dalam kondisi tersebut, pasien selalu merasa gelisah, berdebar-debar, berkeringat dingin, terkadang histeris meminta pertolongan. Keluhan ini telah dialami pasien sejak usia 10 tahun. Diagnosis yang paling tepat adalah ...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klaustrofobia",
+        "B": "Araknofobia",
+        "C": "Tripofobia",
+        "D": "Akrofobia",
+        "E": "Ailurofobia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki, 23 tahun\n• Merasa gelisah, berdebar -debar, berkeringat dingin, terkadang histeris meminta\npertolongan setiap kali berada pada ketinggian → fobia spesifik terhadap\nketinggian\n\nFobia Spesifik/Khas/Te r i s o l a s i\n• Kriteria Diagnosis (semua kriteria harus dipenuhi) \n• gejala psikologis, perilaku atau otonomik yang timbul harus merupakan manifestasi\nprimer dari anxietasnya dan bukan sekunder dari gejala-gejala lain seperti misalnya\nwaham atau pikiran obsesif;\n• anxietas hrus terbatas pada adanya objek atau situasi fobik tertentu (highly specific \nsituations ); dan\n• situasi fobik tersebut sedapat mungkin dihindarinya\n• T atalaksana\n• Exposure therapy ( terapi paparan ) → desensititasi bertahap\n• Flooding therapy → desensitisasi ekstrim (kurang etis)\n• CBT\n• Te r a p irelaksasi\n20\nSumber : PPDGJ III\n\nFobia Spesifik\n20\nNama Fobia Objek Spesifik\nAviato- Te r b a n g\nAcro-/Hyper- Ketinggian\nClaustro - Ruangan sempit & \ntertutup\nCeno- Ruang kosong\nNycto-/Achluo- Kegelapan\nPhoto- Cahaya\nGlosso- Bicara depan umum\nXeno- Orang asing\nAndro- Laki-laki\nIatro- Dokter\nDento- Dokter gigi\nTr y pano- Jarum suntik\nNama Fobia Objek Spesifik\nOphidi- Ular\nKatsarida- Kecoa\nCeta- Lumba-lumba\nTripo- Lubang yang banyak\nLachano- Sayur-sayuran\nDendro- Pohon\nBiblio- Buku\nCibo- Makanan\nHydro- Air\nAntlo- Banjir\nAstra- Petir\nNama Fobia Objek Spesifik\nHemo- Darah/cedera\nDemento-...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klaustrofobia adalah ketakutan irasional dan berlebihan terhadap ruang tertutup atau sempit.",
+        "B": "SALAH. Araknofobia adalah fobia spesifik terhadap laba-laba.",
+        "C": "SALAH. Tripofobia adalah rasa jijik atau takut terhadap pola lubang-lubang kecil yang berdekatan.",
+        "D": "BENAR. Akrofobia merupakan fobia spesifik berupa ketakutan berlebihan dan menetap disertai gejala otonom saat berada di ketinggian.",
+        "E": "SALAH. Ailurofobia adalah ketakutan irasional yang menetap terhadap kucing."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang wanita, usia 25 tahun datang ke poli karena mengeluhkan nyeri saat berhubungan sejak awal menikah. Pada pemeriksaan anatomi genitalia tidak ditemukan kelainan. Apakah diagnosis yang paling tepat untuk kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Disfungsi orgasme",
+        "B": "Vaginismus",
+        "C": "Dispareunia",
+        "D": "Gangguan aversi seksual",
+        "E": "Gangguan seksual hipoaktif"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Disfungsi Seksual (DSM V)\nDefinisi\n• Sekelompok gangguan fisik dan kejiwaan yang ditandai dengan kesulitan dalam\nmengalami kenikmatan seksual.\nKriteria Diagnosis (DSM V)Kriteria Diagnosis (DSM V)\n• Gejala minimal 6 bulan\n• Kondisi menyebabkan gangguan yang signifikan terhadap penderita\n• Tidak terkait terhadap penyakit mental, medis, atau penggunaan obat-obatan\n1\n\nDisfungsi Seksual (DSM V)\nDisfungsi Seksual Pria\nGangguan Kriteria Diagnosis Tatalaksana\nMale hypoactive\nsexual desire\ndisorder\nKekurangan atau tidak adanya pemikiran seksual dan\nkeinginan untuk aktivitas seksual yang persisten atau\nberulang\n• CBT\n• Testosterone\nreplacement\ntherapy\nGangguan Ereksi\nKesulitan dalam ≥ 1 dari:\n• Mencapai ereksi\n• Mempertahankan ereksi\n• Rigiditas ereksi berkurang\n• CBT\nEjakulasi Dini Ejakulasi < 1 menit • CBT• SSRI\nDelayed\nEjaculation\nAda ≥ 1 dari:\n• Ejakulasi terhambat\n• Tidak mencapai ejakulasi\n• CBT\n1\n\nDisfungsi Seksual (DSM V)\nDisfungsi Seksual Pria DSV IV → DSM V\n1\n\nDisfungsi Seksual (DSM V)\nDisfungsi Seksual Wanita\nGangguan Kriteria Diagnosis Tatalaksana\nFemale sexual\ninterest/arousal disorder\n• Bentuk dari penolakan dan kurangnya kenikmatan seskual\n• Adanya perasaan negatif terhadap interaksi seksual, sehingga aktivitas\nseksual dihindarkan\n• CBT\n• Hormone replacement\ntherapy\nGenito-pelvic\npain/penetration disorder\nGenito-pelvic pain (sebelumnya vaginismus dan dyspareunia):\n• Vaginismus: Spasme otot vagina yang membuat tertutupnya\npembukaan vagina sehingga penis menjadi...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kesulitan mencapai kepuasan seksual",
+        "B": "SALAH. gancet, penis sulit masuk/nyeri karena kaku vagina",
+        "C": "BENAR. Dispareunia merupakan jawaban yang paling tepat.",
+        "D": "SALAH. penolakan/avoidance terhadap aktivitas seksual",
+        "E": "SALAH. berkurangnya ketertarikan terhadap aktivitas seskual 944"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Laki-laki, 24 tahun, dibawa oleh polisi karena terekam CCTV sedang mencuri makanan ringan di sebuah minimarket. Pasien mengaku sudah melakukan hal tersebut sejak SMA karena merasa puas setelah mencuri barang orang lain. Pasien merupakan anak konglomerat di daerahnya. Berdasarkan kondisi di atas, diagnosis pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Trikotilomania",
+        "B": "Gangguan kepribadian skizotipal",
+        "C": "Gangguan kepribadian antisosial",
+        "D": "Gangguan kepribadian ambang",
+        "E": "Kleptomania"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki, 24 tahun\n• Kebiasaan mencuri sejak SMA\n• Motif mencuri untuk kepuasan diri dan bukan karena dorongan ekonomi\n\nGangguan Kebiasaan & Impuls\n• Judi Patologis\n• Gambaran esensial = berjudi secara berulang yang menetap (persistently repeated \ngambling ), berlanjut dan seringkali meningkat meskipun ada konsekuensi sosial yang merugikan\nseperti menjadi miskin, hubungan dalam keluarga terganggu, dan kekacauan kehidupan pribadi.\n• Bakar Patologis (Piromania )\n• Gambaran esensial :\n• berulang -ulang melakukan pembakaran tanpa motif yang jelas;\n• sangat tertarik menonton peristiwa kebakaran; dan\n• perasaan tegang ↑ sebelum melakukan, dan sangat terangsang (intense excitement) \nsegera setelah berhasil dilaksanakan\n24\nSumber : PPDGJ III\n\nGangguan Kebiasaan & Impuls\n• Curi Patologis (Kleptomania)\n• Gambaran esensial :\n• adanya ↑ rasa tegang sebelum dan rasa puas selama dan sesudah melakukan tindakan\npencurian;\n• meskipun upaya untuk menyembunyikan biasanya dilakukan, tetapi tidak setiap\nkesempatan yang ada digunakan\n• pencurian biasanya dilakukan sendiri (solitary act), tidak bersama-sama dengan\npembantunya;\n• mungkin tampak cemas, murung dan rasa bersalah pada waktu di antara episode \npencurian, tetapi hal ini tidak mencegahnya mengulangi perbuatan tersebut\n24\nSumber : PPDGJ III\n\nGangguan Kebiasaan & Impuls\n• Trikotilomania → kebiasaan mencabut rambut\n• Gambaran...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Trikotilomania adalah gangguan kontrol impuls berupa dorongan berulang untuk mencabuti rambut sendiri hingga menimbulkan kebotakan.",
+        "B": "SALAH. gangguan kepribadian yang memiliki pikiran, persepsi, dan perilaku aneh",
+        "C": "SALAH. gangguan kepribadian yang senang melanggar peraturan dan tidak peduli hak orang lain",
+        "D": "SALAH. gangguan kepribadian berupa impulsivitas serta hubungan interpersonal dan mood yang intens namun tidak stabil",
+        "E": "BENAR. Kleptomania merupakan jawaban yang paling tepat."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 46 tahun tanpa riwayat diabetes maupun sinusitis mengalami nyeri hebat menusuk di belakang mata kiri selama 10 hari, diikuti munculnya ptosis kiri, diplopia ke segala arah, dan hipoestesia pada dahi kiri. Tajam penglihatan kedua mata 6/6 tanpa RAPD. Pemeriksaan laboratorium menunjukkan LED 22 mm/jam, CRP normal, HbA1c 5,3%, ANA/ANCA negatif, serta analisis LCS (termasuk sitologi, kultur bakteri/jamur, dan kadar ACE) dalam batas normal. MRI otak dengan kontras gadolinium memperlihatkan penebalan fokal dan penyengatan kuat pada dinding sinus kavernosus kiri yang meluas ke fissura orbitalis superior. Pemberian prednison oral 60 mg/hari menghilangkan nyeri orbita secara total dalam 48 jam. Bagaimana klasifikasi diagnostik dan prinsip tindak lanjut yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Migrain oftalmoplegik rekuren; hentikan prednison setelah 5 hari dan mulai profilaksis topiramat harian",
+        "B": "Aneurisma arteri karotis interna segmen kavernosus; kortikosteroid hanya meredakan edema sekunder sehingga perlu coiling endovaskular cito",
+        "C": "Limfoma primer sinus kavernosus; perbaikan nyeri cepat akibat steroid bersifat diagnostik patognomonik sehingga tidak memerlukan pencitraan ulang",
+        "D": "Arteritis sel raksasa okular; lanjutkan terapi kortikosteroid minimal 2 tahun meskipun penanda inflamasi sistemik normal",
+        "E": "Sindrom Tolosa-Hunt sebagai diagnosis eksklusi; perbaikan nyeri dalam 72 jam mendukung diagnosis, namun wajib dilakukan pemantauan klinis serta MRI ulang (atau biopsi bila relaps/tidak membaik) untuk menyingkirkan neoplasma dan infeksi granulomatosa"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Sindrom Tolosa-Hunt adalah peradangan granulomatosa idiopatik pada sinus kavernosus, fissura orbitalis superior, atau apeks orbita yang bermanifestasi sebagai nyeri retro-orbital/periorbital hebat mendahului atau menyertai parese N. III, N. IV, N. VI, dan cabang V1. Kriteria diagnostik utama mencakup gambaran MRI berupa penebalan serta penyengatan kontras di sinus kavernosus dan respons penghilangan nyeri yang sangat cepat (dalam 48–72 jam) setelah inisiasi kortikosteroid dosis tinggi. Meski demikian, sindrom Tolosa-Hunt mutlak merupakan diagnosis eksklusi karena limfoma, meningioma, sarkoidosis, maupun infeksi jamur kronik juga dapat menunjukkan perbaikan nyeri sementara pasca-steroid. Oleh sebab itu, evaluasi laboratorium, LCS, serta tindak lanjut MRI ulang hingga resolusi lesi dan biopsi bila gejala relaps atau parese saraf kranial tidak membaik merupakan langkah pengamanan klinis yang wajib dijalankan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Migrain oftalmoplegik (neuropati oftalmoplegik nyeri rekuren) biasanya muncul sejak usia anak/dewasa muda tanpa penebalan menyengat masif di dinding sinus kavernosus yang menetap, dan tidak menjadi diagnosis utama pada kasus baru usia 46 tahun.",
+        "B": "SALAH. MRI otak menunjukkan penebalan dan penyengatan difus dinding sinus kavernosus hingga fissura orbitalis superior, bukan massa kantong vaskular aneurismal yang memerlukan coiling cito.",
+        "C": "SALAH. Respons nyeri yang dramatis terhadap kortikosteroid bukan temuan patognomonik karena limfoma primer SSP, sarkoidosis, maupun granulomatosis dapat membaik sementara setelah pemberian steroid (steroid-responsive masqueraders).",
+        "D": "SALAH. Arteritis sel raksasa jarang menimbulkan penebalan fokal sinus kavernosus dengan nilai LED 22 mm/jam dan CRP normal pada usia 46 tahun.",
+        "E": "BENAR. Sindrom Tolosa-Hunt ditegakkan sebagai diagnosis eksklusi berdasarkan nyeri orbita hebat disertai oftalmoplegia, lesi inflamasi sinus kavernosus pada MRI, dan hilangnya nyeri dalam 72 jam pasca-steroid; pemantauan klinis serta MRI ulang (atau biopsi bila relaps/resisten) wajib dilakukan untuk menyingkirkan neoplasma dan infeksi granulomatosa."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria usia 51 tahun diantar ke poliklinik saraf dengan keluhan lemah dan semakin sering lupa serta seringkali tidak menyambung saat diajak komunikasi. Selama beberapa tahun ini, perlahan lahan otot pasien menjadi lemah, awalnya keluhan hanya sulit menelan dan serak, lama kelamaan otot semakin lemah sehinga kesulitan berjalan dan kepala jatuh terkulai. Riwayat trauma, DM, HT disangkal. Pada pemeriksaan fisik didapati kesadaran compos mentis, tanda vital TD 120/80, HR 85, RR 18, T 36,7. Pemeriksaan neurologis didapatkan muscle wasting, refleks fisiologis ekstremitas atas menurun, Chaddock sign (+). Apakah pemeriksaan penunjang yang dapat membantu diagnosis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "CT scan kepala non kontras",
+        "B": "Kreatinin kinase",
+        "C": "Lumbal pungsi",
+        "D": "MRI cervical",
+        "E": "CT scan kepala kontras"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Amyotropic Lateral Sclerosis\nDefinisi\n• Penyakit neurodegeneratif progresif dengan kerusakan lower dan upper motor neuron\n• Nama lain: Lou Gehrig Disease\nEtiopatofisiologi\n• Penyebabnya masih belum diketahui.\n• Gangguan transplantasi RNA\nmenyebabkan degenerasi pada UMN\ndan LMN\n2\n\nAmyotropic Lateral Sclerosis\nManifestasi Klinis\n• Terdapat gejala UMN dan LMN\n• Biasanya mulai di satu sisi dan menyebar ke sisi kontralateral\n• Tahap awal\n• Kelemahan ekstremitas asimetris\n• Disartria, disfagia, atrofi lidah\n• Fasikulasi, kekakuan otot (spastisitas)\n• Gejala tahap akhir\n• Penurunan fungsi kognitif\n• Gejala otonom: inkontinensia, konstipasi, dsb.\n• Gagal napas: paralisis otot pernafasan\n2\n\nAmyotropic Lateral Sclerosis\nPemeriksaan penunjang\n• Kreatinin kinase meningkat → akibat kerusakan otot\n• NCV-EMG → ekslusi penyakit lain\nTatalaksana\n• Riluzol (glutamat antagonis)\n• Memperpanjang survival rate pasien ALS sekitar 3\nbulan\n• Simtomatis\nPrognosis\n• Kebanyakan pasien meninggal dalam 3 – 5 tahun\nStephen Hawkings\nHidup 50 tahun menderita ALS\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada kasus stroke dan kelainan vaskular",
+        "B": "BENAR. Kreatinin kinase merupakan jawaban yang paling tepat.",
+        "C": "SALAH. pada meningitis, GBS",
+        "D": "SALAH. pada HNP, tumor, riw trauma",
+        "E": "SALAH. pada kasus neuroinfeksi (abses serebri, dll), tumor SSP"
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 40 tahun sedang menjalani pengobatan OAT dan deksametason minggu ke-2 untuk meningitis TB grade II. Hari ini pasien tampak apatis dan letargis, dengan kadar natrium serum turun menjadi 118 mEq/L (awal masuk 136 mEq/L). Pemeriksaan fisik menunjukkan tekanan darah 94/60 mmHg, nadi 108 kali/menit, mukosa kering, turgor kulit menurun, dan balans cairan negatif 900 mL dalam 24 jam terakhir. Hasil lab menunjukkan osmolalitas serum 252 mOsm/kg, osmolalitas urin 480 mOsm/kg, natrium urin 115 mEq/L, asam urat serum 2,1 mg/dL, kalium serum 3,9 mEq/L, serta fungsi tiroid dan kortisol pagi normal. Diagnosis penyebab gangguan elektrolit dan koreksi yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pseudohiponatremia dan intoksikasi air iatrogenik; berikan infus furosemid intravena untuk memaksa diuresis bebas natrium",
+        "B": "Syndrome of Inappropriate Antidiuretic Hormone (SIADH); lakukan restriksi cairan ketat <800 mL/hari dan tambahkan tolvaptan oral",
+        "C": "Insufisiensi adrenal akut akibat penyebaran TB ke kelenjar adrenal; berikan hidrokortison dosis stres dan restriksi cairan isotonik",
+        "D": "Diabetes insipidus sentral parsial akibat araknoiditis basalis; berikan desmopresin intranasal dan infus dekstrosa 5%",
+        "E": "Cerebral Salt Wasting (CSW); lakukan resusitasi volume dengan NaCl 0,9% atau NaCl hipertonik 3% terkontrol serta pertimbangkan fludrokortison"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hiponatremia merupakan komplikasi metabolik tersering pada meningitis tuberkulosis, terutama akibat Syndrome of Inappropriate Antidiuretic Hormone (SIADH) atau Cerebral Salt Wasting (CSW). Meskipun keduanya sama-sama menunjukkan hiponatremia hipoosmolar dengan osmolalitas urin tinggi, peningkatan natrium urin, dan asam urat serum rendah, pembeda klinis paling menentukan adalah status volume ekstraseluler. Pada CSW, pelepasan peptida natriuretik otak (BNP/ANP) dan disregulasi tonus simpatis ginjal menyebabkan pembuangan natrium dan air secara masif melalui urin sehingga pasien mengalami hipovolemia nyata (turgor menurun, takikardia, hipotensi, balans cairan negatif). Membedakan keduanya sangat fatal-krusial karena terapi SIADH berupa restriksi cairan justru memperparah deplesi volume pada CSW dan meningkatkan risiko arteritis atau infark serebri; CSW diterapi dengan penggantian cairan serta natrium (NaCl 0,9% / NaCl 3% dengan batas koreksi maksimal 8–10 mEq/L per 24 jam) dan fludrokortison bila refrakter.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hiponatremia pada CSW bukan disebabkan retensi air bebas murni yang diobati furosemid; pemberian diuretik loop akan memperberat deplesi volume intravaskular dan kolaps hemodinamik pasien.",
+        "B": "SALAH. SIADH ditandai oleh status volume euvolemik (atau sedikit hipervolemik), sedangkan pasien ini menunjukkan bukti klinis hipovolemia nyata; restriksi cairan pada CSW di meningitis TB sangat berbahaya karena memperburuk hipoperfusi dan memicu infark serebri.",
+        "C": "SALAH. Insufisiensi adrenal primer umumnya disertai hiperkalemia akibat defisiensi aldosteron dan hasil kortisol yang rendah, sedangkan pasien memiliki kadar kalium dan kortisol normal serta ekskresi natrium urin yang tinggi karena mekanisme natriuretik sentral.",
+        "D": "SALAH. Diabetes insipidus sentral menyebabkan kehilangan air bebas berlebih yang memicu hipernatremia dan urin sangat encer (osmolalitas urin rendah), berlawanan dengan temuan hiponatremia dan osmolalitas urin tinggi pada kasus ini.",
+        "E": "BENAR. Pasien mengalami hiponatremia hipovolemik dengan natriuresis masif (Na urin 115 mEq/L, balans cairan negatif, hipotensi, takikardia, turgor turun) yang khas untuk Cerebral Salt Wasting (CSW); tata laksananya adalah rehidrasi natrium/cairan dengan NaCl 0,9% atau NaCl 3% terkontrol plus pertimbangan fludrokortison, bukan restriksi cairan."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 64 tahun dengan riwayat diabetes melitus tipe 2 (HbA1c 9,1%; eGFR 68 mL/menit/1,73 m²) datang ke poliklinik saraf karena wajah sisi kanan lumpuh mendadak sejak 24 jam terakhir. Pasien mengeluhkan nyeri telinga kanan yang menusuk, rasa berputar saat membuka mata, dan kesulitan menutup mata kanan maupun mengerutkan dahi kanan (skor House-Brackmann derajat V). Pada otoskopi tampak vesikel berkelompok di atas dasar eritematosa pada konka aurikula dan dinding posterior meatus akustikus eksternus dekstra, disertai nistagmus horizontal ke kiri. Tidak ditemukan hemiparesis maupun defisit sensorik wajah. Apakah tatalaksana definitif dan dasar patofisiologi yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Salep asiklovir topikal pada liang telinga dan penundaan kortikosteroid sistemik hingga HbA1c terkendali di bawah 7,0%",
+        "B": "Monoterapi prednison oral 1 mg/kgBB/hari selama 10 hari tanpa antivirus karena proses inflamasi idiopatik pada foramen stilomastoideus",
+        "C": "Valasiklovir 3×1000 mg/hari selama 7–10 hari dikombinasikan dengan prednison oral disertai pemantauan ketat glikemik, karena reaktivasi virus varisela-zoster pada ganglion genikulatum",
+        "D": "Dekompresi bedah kanalis fasialis segera dalam 24 jam pertama tanpa terapi medikamentosa antivirus maupun steroid",
+        "E": "Doksisiklin oral 2×100 mg selama 21 hari untuk eradikasi infeksi spiroketa yang menyerang nukleus motorik N. VII di pons"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Sindrom Ramsay Hunt (herpes zoster otikus) terjadi akibat reaktivasi virus varisela-zoster (VZV) laten di ganglion genikulatum nervus fasialis dan kerap mengenai cabang kokleovestibularis (N. VIII) yang berdekatan. Secara klinis, kondisi ini dibedakan dari Bell's palsy idiopatik melalui adanya otalgia hebat, vertigo atau penurunan pendengaran, serta erupsi vesikular pada pinna, konka, atau meatus akustikus eksternus (walaupun pada varian zoster sine herpete vesikel dapat absen). Pemberian antivirus sistemik dosis tinggi (valasiklovir 3×1000 mg/hari selama 7–10 hari; aman tanpa penyesuaian dosis renal pada eGFR 68 mL/menit/1,73 m²) yang dikombinasikan dengan kortikosteroid oral dalam 72 jam pertama terbukti memperbaiki luaran motorik fasialis dibandingkan steroid tunggal. Pada pasien diabetes melitus tipe 2 dengan HbA1c 9,1%, kortikosteroid tetap diberikan disertai pemantauan glukosa darah kapiler berkala dan titrasi insulin/antidiabetik sementara untuk mencegah krisis hiperglikemia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antivirus topikal tidak mencapai ganglion genikulatum dengan konsentrasi terapeutik yang memadai, sedangkan penundaan kortikosteroid melewati jendela awal justru menurunkan peluang pemulihan fungsi motorik N. VII.",
+        "B": "SALAH. Monoterapi prednison hanya ditujukan untuk Bell's palsy idiopatik dan tidak adekuat mengatasi replikasi aktif VZV pada sindrom Ramsay Hunt yang memiliki prognosis pemulihan saraf lebih buruk tanpa antivirus.",
+        "C": "BENAR. Kombinasi paralisis fasialis perifer akut, otalgia berat, vertigo, dan vesikel di konka/meatus akustikus eksternus khas untuk sindrom Ramsay Hunt akibat reaktivasi virus varisela-zoster (VZV) pada ganglion genikulatum, sehingga membutuhkan terapi ganda valasiklovir 3×1000 mg dan prednison dengan pemantauan ketat gula darah.",
+        "D": "SALAH. Dekompresi bedah kanalis fasialis bukanlah terapi lini pertama dalam 24 jam dan tidak menggantikan eradikasi virus maupun kontrol inflamasi sistemik.",
+        "E": "SALAH. Doksisiklin merupakan terapi untuk neuroborreliosis (penyakit Lyme) yang tidak menimbulkan erupsi vesikular herpetiformis di liang telinga maupun reaktivasi VZV di ganglion genikulatum."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Wanita, 35 tahun, dibawa ke IGD dengan riwayat kejang kelojotan seluruh tubuh selama 15 menit 1 jam yang lalu. Selama kejang pasien tidak sadar. Pemeriksaan fisik didapatkan GCS E4M6V5, suhu 38,5oC. Pemeriksaan CT Scan dengan kontras tampak lesi hipodens dengan penyengatan kontras. Kemungkinan diagnosis pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Epilepsi parsial idiopatik",
+        "B": "Epilepsi parsial simptomatik",
+        "C": "Epilepsi umum idiopatik",
+        "D": "Epilepsi umum simptomatik",
+        "E": "Status epileptikus"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Wanita, 35 tahun\n• Kejang kelojotan seluruh tubuh selama 15 menit 1 jam yang lalu\n• Selama kejang pasien tidak sadar\n• Pemeriksaan fisik didapatkan GCS E4M6V5, suhu 38,5oC\n• Pemeriksaan CT Scan dengan kontras = lesi hipodens dengan penyengatan\nkontras → lesi struktural (+)\n\nEpilepsi\n• Definisi Konseptual = kelainan otak yang ditandai dengan kecenderungan untuk\nmenimbulkan bangkitan epileptik (terjadinya tanda/gejala yang bersifat sesaat\nakibat aktivitas neuronal yang abnormal dan berlebihan di otak) yang terus\nmenerus, dan konsekuensi neurobiologis, kognitif, psikologis, dan sosial. \n• Kriteria Diagnosis = penyakit otak yang ditandai oleh gejala atau kondisi sebagai\nberikut;\n• ≥ 2 kejang tanpa provokasi atau 2 bangkitan refleks yang berselang >24 jam\n• 1 bangkitan tanpa provokasi atau 1 bangkitan reflek dengan adanya kemungkinan bangkitan \nberulang dengan risiko rekurensi sama dengan 2 bangkitan tanpa provokasi (setidaknya 60%), \nyang dapat timbul hingga 10 tahun ke depan (Bangkitan refleks adalah bangkitan yang muncul\nakibat induksi oleh faktor pencetus tertentu seperti stimulasi visual, auditorik, somatosensitif, \ndan somatomotorik)\n• Dapat ditegakkannya diagnosis sindrom epilepsi\n1\nSumber : PPK Neurologi, PERDOSSI 2016; Pedoman Tat a l a ks a n aEpilepsi, PERDOSSI 2014\n\nEpilepsi\n• Etiologi\n• Idiopatik = tidak terdapat les struktural di otak atau...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. bila kejang parsial dan penyebab struktural (-)",
+        "B": "SALAH. bila kejang parsial dan penyebab struktural (+)",
+        "C": "SALAH. bila penyebab struktural (-)",
+        "D": "BENAR. Epilepsi umum simptomatik merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kejang berlangsung > 30 menit"
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 62 tahun mengalami kemunduran kognitif sangat cepat dalam 9 minggu terakhir hingga tidak mampu mengenali anggota keluarganya, disertai cara berjalan sempoyongan berat (ataksia) dan sentakan otot mendadak seluruh tubuh setiap kali mendengar suara pintu tertutup (startle myoclonus). MRI otak sekuens DWI menunjukkan hiperintensitas restriksi difusi pita kortikal ('cortical ribboning') pada korteks parieto-oksipital dan frontal bilateral serta keterlibatan nukleus kaudatus dan putamen anterior. Rekaman EEG memperlihatkan kompleks gelombang tajam periodik generalisata dengan frekuensi sekitar 1 Hz. Analisis CSS menunjukkan jumlah sel normal, protein sedikit meningkat, kadar tau total sangat tinggi (>4.500 pg/mL), protein 14-3-3 positif, dan uji RT-QuIC positif. Mekanisme patofisiologi utama yang mendasari kondisi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ensefalitis autoimun yang dimediasi antibodi IgG terhadap reseptor NMDA di sinaps hipokampus",
+        "B": "Perubahan konformasi protein prion seluler normal (PrP^C, kaya alfa-heliks) menjadi isoform patologis resisten-protease (PrP^Sc, kaya lembar beta-berlipat) yang memicu vakuolasi spongiform tanpa respons inflamasi",
+        "C": "Akumulasi cepat alfa-sinuklein pada korteks serebri yang memicu aktivasi mikroglia fulminan",
+        "D": "Mikroemboli kardiogenik berulang yang menyumbat arteriol kortikal dan nukleus kaudatus secara simultan",
+        "E": "Deposisi akut plak beta-amiloid ekstraseluler akibat mutasi gen APP dengan peradangan vaskular berat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penyakit Creutzfeldt-Jakob sporadis (sCJD) merupakan ensefalopati spongiformis transmisibel fatal yang bermanifestasi sebagai demensia progresif sangat cepat (hitungan minggu hingga bulan) disertai ataksia serebelar, gangguan visual, mutisme akinetik, serta mioklonus yang tercetus oleh rangsang kejut (startle myoclonus). Pemeriksaan MRI sekuens DWI sangat sensitif memperlihatkan restriksi difusi pada korteks serebri ('cortical ribboning') dan striatum (nukleus kaudatus serta putamen anterior), sedangkan EEG menunjukkan kompleks gelombang tajam periodik (PSWC) bifasik/trifasik 1 Hz dan pemeriksaan RT-QuIC CSS memiliki spesifisitas mendekati 99–100%. Patogenesisnya melibatkan konversi autocatalytic protein prion fisiologis PrP^C menjadi PrP^Sc berstruktur beta-sheet yang membentuk vakuolasi spongiform neuron tanpa infiltrasi sel radang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penyakit Creutzfeldt-Jakob bukan merupakan ensefalitis autoimun maupun infeksi virus yang dimediasi antibodi anti-NMDA.",
+        "B": "BENAR. Demensia progresif cepat (<6 bulan) dengan mioklonus startle, ataksia serebelar, 'cortical ribboning' pada MRI DWI, kompleks gelombang tajam periodik (PSWC) ~1 Hz pada EEG, serta RT-QuIC CSS positif adalah patognomonik penyakit Creutzfeldt-Jakob sporadis yang didasari perubahan konformasi protein prion PrP^C (alfa-heliks) menjadi PrP^Sc (lembar beta-berlipat) yang resisten protease.",
+        "C": "SALAH. Agregasi alfa-sinuklein pada badan Lewy menyebabkan penyakit Parkinson dan DLB dengan perjalanan progresif kronis tahunan, bukan demensia fulminan 9 minggu dengan PSWC 1 Hz.",
+        "D": "SALAH. Infark emboli multipel menunjukkan lesi sesuai teritori vaskular dengan penyumbatan arteri pada MRA dan tidak menghasilkan uji RT-QuIC positif maupun pola EEG PSWC menyeluruh progresif.",
+        "E": "SALAH. Demensia progresif cepat dalam hitungan minggu disertai 'cortical ribboning' pada DWI, PSWC 1 Hz pada EEG, dan RT-QuIC positif tidak disebabkan oleh toksisitas beta-amiloid ekstraseluler melainkan penyakit prion."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 31 tahun datang ke IGD karena suara sengau, sulit menelan makanan padat maupun cair, dan kesulitan mengangkat kepala dari bantal serta mengangkat kedua lengan sejak 3 hari terakhir, setelah mengalami infeksi tenggorokan 12 hari sebelumnya. Tidak ada keluhan penglihatan ganda maupun kesulitan berjalan. Pada pemeriksaan fisik, pasien sadar penuh, tanda vital stabil, terdapat kelemahan palatum mole bilateral, refleks muntah negatif, kekuatan fleksor leher 2/5, dan kekuatan otot deltoid serta biseps bilateral 2/5 dengan hilangnya refleks biseps dan triseps; namun kekuatan seluruh otot tungkai bawah tetap 5/5 dengan refleks patela dan Achilles +2 bilateral serta tidak ada ataksia. Uji es (ice pack test) pada kelopak mata dan stimulasi saraf repetitif 3 Hz pada otot abduktor digiti minimi tidak menunjukkan kelainan, MRI otak-servikal normal, dan LCS pada hari ke-10 menunjukkan protein 94 mg/dL dengan leukosit 1/µL. Diagnosis yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sindrom Guillain-Barre varian faringo-serviko-brakial (PCB) yang terkait antibodi anti-GT1a",
+        "B": "Mielitis flaksid akut akibat infeksi virus neurotropik pada kornu anterior segmen servikal",
+        "C": "Infark medula oblongata bilateral akibat diseksi arteri vertebralis pasca-infeksi",
+        "D": "Sindrom miastenik Lambert-Eaton (LEMS) paraneoplastik dengan keterlibatan bulbar predominan",
+        "E": "Krisis miastenia gravis bulbar dengan keterlibatan selektif otot-otot servikal dan bahu"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Varian faringo-serviko-brakial (PCB) merupakan varian lokal sindrom Guillain-Barre yang relatif jarang namun kerap salah didiagnosis sebagai miastenia gravis bulbar, botulisme, atau stroke batang otak. Gambaran klinisnya meliputi kelemahan progresif akut otot bulbar (disfagia, disartria), fleksor leher, dan ekstremitas atas disertai penurunan atau hilangnya refleks lengan, sedangkan kekuatan otot serta refleks pada kedua tungkai tetap normal atau hampir normal. Secara imunologis, varian PCB berhubungan erat dengan antibodi IgG anti-GT1a (yang sering berikatan silang dengan GQ1b) dan membutuhkan kewaspadaan tinggi terhadap gagal napas maupun aspirasi serta tata laksana segera dengan IVIG atau plasmaferesis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Varian faringo-serviko-brakial (Pharyngeal-Cervical-Brachial / PCB) merupakan bentuk regional sindrom Guillain-Barre yang ditandai kelemahan akut otot orofaringeal, fleksor leher, dan ekstremitas atas disertai arefleksia lengan sementara kekuatan dan refleks tungkai bawah tetap terjaga, berkaitan kuat dengan antibodi IgG anti-GT1a dan dapat bereaksi silang dengan anti-GQ1b.",
+        "B": "SALAH. Poliomielitis maupun infeksi enterovirus/West Nile menyebabkan paralisis flaksid asimetris akibat kerusakan neuron motorik kornu anterior yang disertai demam, pleositosis limfositik nyata pada LCS (>50 sel/µL), dan tidak menimbulkan disosiasi sitoalbumin ataupun sindrom antibodi anti-GT1a simetris.",
+        "C": "SALAH. Stroke batang otak (misal sindrom Wallenberg/medula lateral) muncul mendadak (hiperakut), bersifat unilateral dengan pola bersilang (crossed sensory/motor deficit) dan refleks lengan ipsilateral tidak menghilang secara simetris bilateral bersama kelemahan fleksi leher yang progresif dalam beberapa hari.",
+        "D": "SALAH. Sindrom Eaton-Lambert (LEMS) ditandai kelemahan otot proksimal tungkai bawah yang membaik sementara setelah kontraksi (post-exercise facilitation), gejala otonom mulut kering, dan umumnya mengenai tungkai terlebih dahulu dengan gambaran klasik pada stimulasi saraf repetitif frekuensi tinggi, bukan paralisis orofaring-serviko-brakial dengan tungkai utuh.",
+        "E": "SALAH. Pada miastenia gravis, refleks tendon dalam pada ekstremitas atas selalu normal, tidak terdapat disosiasi sitoalbumin pada LCS, dan antibodi terhadap gangliosida tidak terlibat."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Perempuan, 24 tahun, dibawa dengan keluhan tidak bisa tidur sejak 3 minggu terakhir. Pasien mengeluhkan tidak selera makan, sulit berkonsentrasi, selalu merasa sedih dan lelah. Keluhan di atas menyebabkan pasien kesulitan melakukan tugasnya sebagai ibu rumah tangga. Diagnosis tepat pada pasien adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Distimia",
+        "B": "Siklotimia",
+        "C": "Bipolar",
+        "D": "Depresi",
+        "E": "Skizoafektif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Perempuan, 24 tahun\n• Tidak bisa tidur sejak 3 minggu terakhir\n• Tidak selera makan, sulit berkonsentrasi , selalu merasa sedih dan lelah\n• Kesulitan melakukan tugasnya sebagai ibu rumah tangga\n\nEpisode Depresi\n• Gejala utama (M)\n• Afek depresif\n• Anhedonia (kehilangan minat dan kegembiraan)\n• Anergia (berkurangnya energi yang mengakibatkan keadaan mudah lelah dan penurunan\naktivitas) \n• Gejala lain (m)\n• ↓konsentrasi & perhatian\n• ↓harga diri dan kepercayaan diri\n• Gagasan tentang rasa bersalah dan tidak berguna\n• Pandangan masa depan suram dan pesimistis\n• Gagasan/perbuatan membahayakan diri\n• Tidur terganggu\n• ↓nafsu makan\n• Gejala ≥2 minggu (bisa lebih pendek jika gejala luar biasa berat dan berlangsung cepat)\n19\nSumber : PPDGJ III\nBila nafsu makan meningkat dan \nhypersomnia → depresi atipikal\n\nEpisode Depresi\n• Episode depresif ringan\n• ≥2M + ≥2m\n• Tidak boleh ada gejala yang berat di antaranya\n• Episode depresif sedang\n• ≥2M + ≥3m (sebaiknya 4m)\n• Episode depresif berat (dengan/tanpa gejala psikotik)\n• 3M + ≥4m dan beberapa diantaranya harus berintensitas berat\n19\nSumber : PPDGJ III\n\nTat a l a ks a n aEpisode Depresi\n• Non-Farmakologis\n• CBT (cognitive behavioral therapy)\n• Farmakologis\n19\nSumber : PPDGJ III\nObat Dosis Harian\n(mg)\nEfek Samping\nSSRI\nEscitalopram\nFluoxetin\nSetralin\nFluvoxamin\n20-60\n10-40\n50-150\n150-300\ninsomnia, agitasi, sedasi, \ngangguan...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. depresi ringan berkepanjangan",
+        "B": "SALAH. mood swing, depresi ringan & hipomania",
+        "C": "SALAH. ada riwayat episode mania",
+        "D": "BENAR. Depresi merupakan jawaban yang paling tepat.",
+        "E": "SALAH. psikosis (+)"
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Pria, 40 tahun, dibawa dengan keluhan sensitif terhadap suara air sehingga pasien menyembunyikan diri di kamar. Sebelumnya pasien sempat mengeluhkan nyeri, panas dan kesemutan di tungkai kiri yang tergigit anjing liar 1 bulan yang lalu, namun hanya dibersihkan di rumah saja. Diagnosis kasus di atas adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "T etanus",
+        "B": "Polio",
+        "C": "Ensefalitis",
+        "D": "Meningitis",
+        "E": "Rabies"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 40 tahun\n• Sensitif terhadap suara air sehingga pasien menyembunyikan diri di kamar → hidrofobia\n• Nyeri, panas dan kesemutan di tungkai kiri yang tergigit anjing liar 1 bulan yang \nlalu\n\nRabies\n• Rabies adalah penyakit infeksi akut SSP yang disebabkan oleh virus rabies yang termasuk\ngenus Lyssa -virus, family Rhabdoviridae dan menginfeksi manusia melalui gigitan\nhewan yang terinfeksi (anjing, monyet, kucing, serigala, kelelawar). Virus rabies bergerak ke\notak melalui saraf perifer. \n• Masa inkubasi sekitar 3-4 bulan (95%), bervariasi antara 7 hari-7 tahun. Lamanya masa \ninkubasi dipengaruhi oleh dalam dan besarnya luka gigitan, dan lokasi luka gigitan ( jarak \nke SSP , derajat patogenitas virus dan persarafan daerah luka gigitan). Luka pada kepala\ninkubasi 25-48 hari, dan pada ekstremitas 46-78 hari.\n• Pada pasien terdapat riwayat tergigit, tercakar, atau kontak dengan binatang yang:\n• Positif rabies (hasil pemeriksaan otak hewan tersangka)\n• Mati dalam waktu 10 hari sejak menggigit (bukan dibunuh)\n• Ta kdapat diobservasi setelah menggigit (dibunuh, lari, dan sebagainya).\n• Te r s a n g karabies (hewan berubah sifat, malas makan, dan lain-lain).\n8\nSumber : PPK Neurologi, PERDOSSI 2016\n\nRabies\n• Stadium Penyakit\n8\nSumber : PPK Neurologi, PERDOSSI 2016\nSt. prodromal/ \nmelankolik gejala awal = demam, malaise, mual, nyeri tenggorokan\nSt....\n\nRabies\n•...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. spasme",
+        "B": "SALAH. paralisis flaccid asimetris",
+        "C": "SALAH. trias = demam, kejang , penurunan kesadaran",
+        "D": "SALAH. trias = demam, nyeri kepala, kaku kuduk",
+        "E": "BENAR. Rabies merupakan jawaban yang paling tepat."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Pria, 20 tahun, dibawa dengan keluhan bersikap aneh sejak 2 bulan terakhir. Pasien selalu menyendiri dan tidak mau berbicara dengan orang lain. Pasien tidak mau mandi dalam 1 bulan terakhir, merokok tanpa henti, tidak bisa tidur malam hari dan tidak mau makan. Diagnosis pada pasien ini adalah ...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skizofrenia simpleks",
+        "B": "Skizofrenia residual",
+        "C": "Skizofrenia katatonik",
+        "D": "Skizofrenia hebefrenik",
+        "E": "Skizofrenia paranoid"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kata Kunci:\n• Pria, 20 tahun\n• Bersikap aneh sejak 2 bulan terakhir\n• Selalu menyendiri dan tidak mau berbicara dengan orang lain, tidak mau mandi \ndalam 1 bulan terakhir, merokok tanpa henti, tidak bisa tidur malam hari dan tidak\nmau makan → disorganisasi\n\nSkizofrenia\n• Kriteria Diagnostik Umum\n• Minimal 1 gejala jelas (atau minimal 2 gejala bilang kurang jelas):\n• Thought echo; thought insertion/withdrawal; thought broadcasting\n• Delusion of control (dikendalikan oleh kekuatan luar); delusion of influence (dipengaruhi kekuatan luar); \ndelusion of passivity (tidak berdaya dan pasrah oleh kekuatan luar); delusional perception (pengalaman\ninderawi yang tidak wajar biasa bersifat mistik atau mukjizat)\n• Halusinasi audiotorik\n• Waham menetap lainnya yang menurut budaya setempat tidak wajar\n• Atau minimal 2 gejala ini harus ada:\n• Halusinasi menetap\n• Arus pikiran terputus atau mengalami sisipan → inkoherensi atau neologisme\n• Perilaku katatonik\n• Gejala negatif (apatis, jarang bicara, penarikan diri, penurunan kinerja sosial)\n• Berlangsung minimal 1 bulan\n• Fungsi sosial atau pekerjaan terganggu\n20\nSumber : PPDGJ III\n\nSkizofrenia\n• Skizofrenia Paranoid\n• Kriteria umum skizofrenia +\n• Halusinasi dan/atau waham harus\nmenonjol\n• Gangguan afektif, dorongan kehendak\ndan pembicaraan, serta gejala\nkatatonik tidak menonjol\n• Skizofrenia Hebefrenik\n• Kriteria...\n\nTat a l a ks a n...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Skizofrenia simpleks ditandai gejala negatif yang berkembang perlahan tanpa riwayat perilaku disorganisasi yang menonjol seperti tidak merawat diri dan perilaku aneh dalam 1–2 bulan terakhir.",
+        "B": "SALAH. Skizofrenia residual merupakan fase kronis setelah episode psikotik sebelumnya yang kini hanya menyisakan gejala negatif menonjol dalam jangka panjang.",
+        "C": "SALAH. Skizofrenia katatonik didominasi oleh gangguan psikomotor berat seperti stupor, mutisme, negativisme, rigiditas, atau fleksibilitas serea.",
+        "D": "BENAR. Muncul pada usia muda (15–25 tahun) dengan gambaran dominan disorganisasi perilaku, sikap menyendiri, serta pengabaian perawatan diri (tidak mau mandi dan makan) selama ≥1 bulan, yang khas untuk skizofrenia hebefrenik.",
+        "E": "SALAH. Skizofrenia paranoid terutama ditandai oleh waham dan halusinasi auditorik yang dominan, bukan disorganisasi perilaku sebagai gejala utama."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Nn. Tessa, usia 25 tahun datang ke poli dengan keluhan rambut botak. Ia mengaku sulit mengendalikan diri untuk tidak menarik-tarik rambutnya dan merasa sangat puas setelah rambutnya tercabut. Bila dipaksa menahan diri, ia merasa sangat cemas. Diagnosis yang tepat pada pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Trikotilomania",
+        "B": "Piromania",
+        "C": "Kleptomania",
+        "D": "Siklotimia",
+        "E": "Alopesia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Wanita, usia 25 tahun\n• Rambut botak karena sering mencabut rambutnya\n• Sulit mengendalikan diri dan merasa sangat puas setelah rambutnya tercabut.\n• Bila dipaksa menahan diri, ia merasa sangat cemas\nJawaban:\nB. Trikotilomania\n\nDefinisi: Kegagalan menahan impuls, dorongan, atau godaan untuk\nmelakukan tindakan yang membahayakan diri sendiri dan/atau orang lain\nBeberapa jenis gangguan impuls yang paling sering:\n• Kleptomania (curi patologis)\n• Piromania (bakar patologis)\n• Trikotilomania\nGangguan Impuls\n\nManifestasi Klinis dan Diagnosis\n• Ada kerontokan rambut kepala yang tampak jelas\n• Kegagalan menahan impuls mencabut rambut\n• Merasa tegang sebelum dan sangat puas setelah mencabut rambut\n• Tidak boleh ada riwayat peradangan kulit rambut sebelumnya\nTrikotilomania\nKebotakan pada trikotilomania dikenal dengan istilah “traction alopecia ”\n\nTrikotilomania\nPola kebotakan rambut\nkepala tidak jelas\n\nTata Laksana\n• Non-farmakoterapi\n• Habit reversal therapy\n• Cognitive behavioural therapy (CBT)\n• Hipnoterapi\n• Farmakoterapi\n• SSRI (mis. Fluoksetin, Fluvoksamine, Escitalopram, dll.)\n• Antipsikotik atipikal (mis. Olanzapine, Aripiprazole)\nTrikotilomania\n\n= Curi patologis\nManifestasi Klinis dan Diagnosis\n• Pencurian dilakukan sendirian dan tanpa motif mencari keuntungan\n• Pelaku dapat merasa bersalah, namun akan mengulangi pencurian\n• Merasa tegang sebelum dan sangat puas setelah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ketidakmampuan menahan impuls untuk mencabuti rambut sendiri hingga botak yang didahului kecemasan dan diikuti perasaan puas setelah mencabut merupakan gambaran khas trikotilomania.",
+        "B": "SALAH. Piromania adalah gangguan pengendalian impuls berupa dorongan berulang untuk menyulut api secara sengaja demi memperoleh kepuasan.",
+        "C": "SALAH. Kleptomania adalah gangguan pengendalian impuls berupa dorongan berulang untuk mencuri barang yang tidak dibutuhkan secara pribadi maupun ekonomi.",
+        "D": "SALAH. Siklotimia merupakan gangguan mood kronis berupa fluktuasi antara episode hipomania dan depresi ringan selama minimal dua tahun.",
+        "E": "SALAH. Alopesia hanya mendeskripsikan kondisi kerontokan atau kebotakan rambut tanpa merujuk pada gangguan impuls psikiatri yang mendasarinya."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang wanita berusia berusia 21 tahun dibawa ke IGD rumah sakit dengan keluhan nyeri dan tangan kanan sulit digerakkan. Sebelumnya pasien berkelahi dengan tetangganya, pasien mengaku leher dan lengan pasien ditarik cukup keras sehingga terasa nyeri. Pemeriksaan tanda vital didapatkan TD 130/80, HR 93, RR 22 , T 37. Ditemukan lengan bawah dalam posisi ekstensi dengan pergelangan tangan fleksi, jari-jari fleksi tapi tidak dapat menggenggam. Sensasi raba pada ibu jari dan sisi lateral pergelangan tangan berkurang. Apakah diagnosis klinis yang terjadi pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cedera plexus brachialis trunkus inferior",
+        "B": "Cedera nervus radialis",
+        "C": "Cedera nervus medialis",
+        "D": "Cedera plexus brachialis trunkus superior",
+        "E": "Cedera nervus axillaris"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Cedera Plexus Brachialis\n• Erb-Duchenne palsy (C5 – C6)\n• Klumpke palsy (C7-8, T1)\n• Total plexus palsy (Kerer’s palsy)\n3A\n\nKlumpke’s Palsy\nDefinisi\n• Cedera pada trunkus inferior pleksus brakialis (C8-T1)\nEtiologi\n• Hiperabduksi lengan\n• Trauma jalan lahir: traksi lengan janin saat persalinan\n• Terjatuh dengan menjulurkan tangan untuk menggapai sesuatu\n• Kompresi pleksus brakialis (mis. akibat Tumor Pancoast)\n3A\n\nKlumpke’s Palsy\nManifestasi Klinis\n• Total claw hand\n• Fleksi PIP dan DIP persisten\n• Ekstensi sendi metakarpofalangeal\n• Reflek genggam (-)\n• Hilangnya sensasi pada dermatom C8-T1\n• Lokasi: jari kelingking dan sisi medial lengan\n3A\n\nCedera Plexus Brachialis\nUpper Erb’s Palsy Klumpke’s Palsy Total\nMekanisme\nTrauma\nFleksi lateral leher berlebihan, distosia\nbahu, trauma\nHiperabduksi lengan (misalnya\nmenahan jatuh dengan\nmenggenggam ranting pohon)\n-\nSegmen C5-C6 C8-T1 C5-T1\nTampilan\nKlinis\nRotasi interna dan abduksi lengan\natas, ekstensi dan pronasi lengan\nbawah\nWaiter’s tip hand\nTotal claw hand Seluruh lengan paralisis flaccid\nRefleks Genggam (+), Moro (-) Genggam (-) Genggam (-)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Cedera plexus brachialis trunkus inferior merupakan jawaban yang paling tepat.",
+        "B": "SALAH. drop hand",
+        "C": "SALAH. nyeri pergelangan tangan hingga jari 1-2, tinel test (+)",
+        "D": "SALAH. Erb’s palsy",
+        "E": "SALAH. ROM bahu terbatas"
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria berusia 41 tahun dengan riwayat cedera lecutan leher (whiplash) berat 8 tahun lalu datang karena sering mengalami luka bakar tanpa disadari pada jari-jari kedua tangan saat memasak sejak 1 tahun terakhir. Pemeriksaan menunjukkan atrofi otot tenar, hipotenar, dan interoseus bilateral dengan fasikulasi, penurunan refleks biseps serta trisep bilateral, namun refleks patela +3 dan refleks Babinski positif pada kedua tungkai. Pemeriksaan sensorik memperlihatkan hilangnya sensasi nyeri dan suhu bilateral dari bahu hingga kedua tangan menyerupai distribusi selendang, sedangkan sensasi getar dan posisi sendi tetap utuh di keempat ekstremitas. Struktur anatomis manakah yang pertama kali rusak sehingga menimbulkan disosiasi sensorik tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kolumna dorsalis (fasikulus kuneatus) bilateral di aspek posterior medula spinalis servikal",
+        "B": "Ganglion radiks dorsalis segmen C5-T1 yang memediasi seluruh modalitas sensorik primer",
+        "C": "Serabut traktus spinotalamikus yang menyilang di komisura alba anterior medula spinalis servikal",
+        "D": "Traktus kortikospinalis lateralis bagian lateral yang membawa serabut motorik ekstremitas bawah",
+        "E": "Lemniskus medialis di batang otak yang menghubungkan nukleus grasilis dan kuneatus ke talamus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Siringomielia pascatrauma muncul berbulan-bulan hingga bertahun-tahun setelah cedera servikal akibat pembentukan kista berisi cairan (syrinx) di kanalis sentralis medula spinalis. Ekspansi kista dari bagian tengah korda paling dini memutus serabut saraf nyeri dan suhu yang sedang menyilang melalui komisura alba anterior sebelum menuju traktus spinotalamikus lateralis kontralateral. Akibatnya muncul pola klasik disosiasi sensorik \"cape-like\" (hilangnya nyeri dan suhu bilateral di leher, bahu, dan lengan sehingga memicu luka bakar tanpa rasa sakit, sementara raba halus, vibrasi, dan propriosepsi dari kolumna dorsalis tetap utuh). Seiring pembesaran kista, kerusakan meluas ke ventral menuju kornu anterior C5-T1 (menimbulkan atrofi otot tangan, fasikulasi, dan hiporefleksia lengan) dan ke lateral menekan traktus kortikospinalis (menimbulkan spastisitas serta tanda Babinski positif pada kedua tungkai).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kolumna dorsalis membawa sensasi raba halus, vibrasi, dan propriosepsi yang justru tetap utuh pada siringomielia dini ini.",
+        "B": "SALAH. Kerusakan ganglion radiks dorsalis merusak semua modalitas sensorik (termasuk getar dan propriosepsi) secara dermatomal tanpa menimbulkan tanda UMN di tungkai.",
+        "C": "BENAR. Siringomielia sentral pada medula servikotorakal pertama kali meregangkan dan merusak serabut traktus spinotalamikus yang menyilang di komisura alba anterior. Hal ini menimbulkan anestesi disosiasi tipe selendang/jubah (hilangnya nyeri dan suhu bilateral di bahu-lengan, sementara vibrasi dan propriosepsi kolumna dorsalis tetap utuh), sebelum meluas ke kornu anterior (atrofi/fasikulasi otot intrinsik tangan dan penurunan refleks lengan) serta menekan traktus kortikospinalis (hiperrefleksia dan Babinski positif di tungkai).",
+        "D": "SALAH. Kerusakan traktus kortikospinalis lateralis menimbulkan tanda UMN (kelemahan spastik, hiperrefleksia, Babinski +), bukan hilangnya sensasi nyeri dan suhu terdisosiasi.",
+        "E": "SALAH. Lemniskus medialis terletak di batang otak dan membawa modalitas kolumna dorsalis (getar dan propriosepsi), bukan serabut nyeri dan suhu."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria 36 tahun dirawat di ICU dengan keadaan tidak dapat diajak bicara dan tidak dapat bergerak. Sebelumnya pasien kecelakaan saat sedang bekerja sebagai buruh bangunan. Saat ini pasien terpasang ventilator, sesekali masih dapat membuka dan menutup mata, namun pasien tidak ada respon ketika diajak bicara. Pemeriksaan fisik TD 170/100, HR 130, RR 18, T 37. Kekuatan motorik seluruh ekstremitas 0. Refleks patologis (+). Apa kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mati batang otak",
+        "B": "Rapid eye movement state",
+        "C": "Locked-in syndrome",
+        "D": "Persistent vegetative state",
+        "E": "Mati seluler"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Refleks Batang Otak\n849\nRefleks\nPupil\nRefleks\nKornea\nRefleks\nOculocephalic\n(doll’s Eye)\nRefleks\nOculovestibular\n(caloric)\nApneu Test\n(lepas ventilator)\nTest Atropin\n(2 – 3 mg Atropin\nRefleks\nMuntah\nRefleks\nBatuk\nN II N III\nS M\nN IX N X\nS M\nN V N VII\nS M\nN IX N X\nS M\nNormal\nLesi pons /\nM.\nOblongata\n+ – opposite same\nC O W S\nBO Intak Lesi BO\n+ –\nNafas\nSpontan\nBO Intak Lesi BO\nHR >>\n+ –\n\nMati Batang Otak\nPemeriksaan awalPemeriksaan awal\n• Doll’s Eye Phenomenon (-)\n• Caloric Test abnormal → Nistagmus (-)\nDoll’s eye phenomenonDoll’s eye phenomenon\nCaloric Test\n2\nPemeriksaan Penunjang\n• EEG → gambaran Flat EEG\n• Test Apnoe\n• Pemberian CO2 → Lepaskan ventilator → Nafas\nspontan (-) → Test apnoe (+)\n• Test Atropin\n• Injeksi SA 2mg → kenaikan HR <3% → Test atropine (-)\n\nDiagnosa Banding Mati Batang Otak\nDiagnosis Keterangan\nMati Batang Otak Test ApnoeTest Atropin ( + )( – )\nPersistent Vegetative\nState (Brainstem Intak)\nTest Apnoe\nTest Atropin\nKesadaran\nSleep-wake cycle\nMotorik\n( – )\n( + )\n( – ) (> 4 Minggu)\n( + )\n( – )\nKoma\n(Brainstem Intak)\nKesadaran\nSleep-wake cycle\nMotorik\n( – )\n( – )\n( – )\nLocked in Syndrome\nKesadaran\nSleep-wake cycle\nMotorik\n( + )\n( + )\nQuadriplegi,\nPergerakan Mata (+)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tes apnoe (+), tes atropine (-)",
+        "B": "SALAH. tes apnoe (-), tes atropine (+), tidak sadar > 4 minggu, sleep wake cycle (+), motorik (-)",
+        "C": "BENAR. Locked-in syndrome merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tahapan tidur",
+        "E": "SALAH. proses kematian tingkat sel, sudah terdapat tanda penuruhan suhu, kekakuan tubuh, lebam mayat"
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Neurologi & Psikiatri",
+      "pertanyaan": "Seorang pria 36 tahun dirawat di ICU dengan keadaan tidak sadar. Sudah 1 bulan ini keadaan paisen tidak membaik setelah tidak sadarkan diri pasca kecelakaan lalu lintas. Pasien tidak dapat diajak bicara dan tidak dapat bergerak, saat ini pasien terpasang ventilator, sesekali masih ada pergerakan mata membuka dan menutup, namun pasien tidak ada respon ketika diajak bicara. Pemeriksaan fisik TD 180/90, HR 130, RR 18, T 37. Kekuatan motorik seluruh ekstremitas 0. Refleks patologis (+). Apa kemungkinan diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stroke hemoragik",
+        "B": "Space occupying lesion",
+        "C": "Mati batang otak",
+        "D": "Locked-in syndrome",
+        "E": "Persistent vegetative state"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Mati Batang Otak\nDefinisi\n• Rusaknya secara irreversible seluruh jaringan otak (total brain death) termasuk mesencephalon,\npons, dan medulla oblongata\nEtiologi\n• Trauma\n• Tumor\n• Perdarahan\n2\nKlinis\n• Gerakan otot spontan (-)\n• Respons saraf kranial (-)\n• Pergerakan, nyeri dan respirasi (-)\n• Jantung (+)\n• Dianggap “Cadaver”\n\nMati Batang Otak\nPemeriksaan awalPemeriksaan awal\n• Doll’s Eye Phenomenon (-)\n• Caloric Test abnormal → Nistagmus (-)\nDoll’s eye phenomenonDoll’s eye phenomenon\nCaloric Test\n2\nPemeriksaan Penunjang\n• EEG → gambaran Flat EEG\n• Test Apnoe\n• Pemberian CO2 → Lepaskan ventilator → Nafas\nspontan (-) → Test apnoe (+)\n• Test Atropin\n• Injeksi SA 2mg → kenaikan HR <3% → Test atropine (-)\n\nDiagnosa Banding Mati Batang Otak\nDiagnosis Keterangan\nMati Batang Otak Test ApnoeTest Atropin ( + )( – )\nPersistent Vegetative\nState (Brainstem Intak)\nTest Apnoe\nTest Atropin\nKesadaran\nSleep-wake cycle\nMotorik\n( – )\n( + )\n( – ) (> 4 Minggu)\n( + )\n( – )\nKoma\n(Brainstem Intak)\nKesadaran\nSleep-wake cycle\nMotorik\n( – )\n( – )\n( – )\nLocked in Syndrome\nKesadaran\nSleep-wake cycle\nMotorik\n( + )\n( + )\nQuadriplegi,\nPergerakan Mata (+)",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. deficit neurologis mendadak, penurunan kesadaran, muntah, penyebab vascular",
+        "B": "SALAH. efek penekanan otak akibat tumor, perdarahan, herniasi, dll → peningkatan TIK: trias Cushing",
+        "C": "SALAH. tes apnoe (+), tes atropine (-)",
+        "D": "BENAR. Locked-in syndrome merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tes apnoe (-), tes atropine (+), tidak sadar > 4 minggu, sleep wake cycle (+), motorik (-)"
+      },
+      "nomor": 60
+    }
+  ]
+}

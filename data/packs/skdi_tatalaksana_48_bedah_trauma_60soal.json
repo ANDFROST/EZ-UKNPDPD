@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-48-bedah-trauma",
+    "judul": "SKDI Tatalaksana Paket 48: Ilmu Bedah, Trauma (ATLS) & Ortopedi (Seri 5 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 5 fokus Tatalaksana berbasis SKDI (Ilmu Bedah, Trauma (ATLS) & Ortopedi) tingkat kesulitan UKNPDPD, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. K usia 30 tahun, datang ke poli psikiatri karena keluhan mimpi buruk. Pasien selalu bermimpi terkait truk merah yang menabrak anaknya. Pasien selalu teringat-ingat truk merah yang menabrak anaknya dan kerap kali teriak jika melihat mobil truk. Hal ini sangat mengganggu kegiatan sehari- hari pasien karena pasien jadi takut keluar rumah dan melihat jalanan. Apakah tatalaksana yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nightmare",
+        "B": "Agorafobia",
+        "C": "Night terror",
+        "D": "Fobia sosial",
+        "E": "Posttraumatic stress disorder"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami peristiwa traumatis menyaksikan kecelakaan anaknya dan kini menunjukkan tiga kelompok gejala khas berupa pengalaman ulang trauma melalui mimpi buruk dan ingatan intrusif, perilaku menghindar untuk keluar rumah dan melihat jalanan, serta peningkatan reaktivitas berupa berteriak saat melihat truk. Keluhan tersebut berlangsung persisten dan mengganggu fungsi kehidupan sehari-hari. Gambaran klinis ini menegakkan diagnosis posttraumatic stress disorder (PTSD) sebagai dasar penentuan psikoterapi dan farmakoterapi lebih lanjut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan mimpi buruk (nightmare disorder) hanya berupa mimpi menakutkan berulang saat tidur REM tanpa gejala penghindaran jalanan dan reaktivitas berlebihan saat terjaga akibat trauma spesifik.",
+        "B": "SALAH. Agorafobia merupakan ketakutan berada di tempat ramai atau ruang terbuka karena khawatir sulit menyelamatkan diri, bukan reaksi spesifik terhadap pemicu trauma kecelakaan.",
+        "C": "SALAH. Night terror ditandai episode terbangun mendadak dari tidur non-REM dengan panik hebat dan amnesia terhadap isi mimpi saat pagi hari.",
+        "D": "SALAH. Fobia sosial merupakan ketakutan intens terhadap situasi interaksi sosial atau pengawasan orang lain, bukan ketakutan terhadap pemicu trauma kecelakaan.",
+        "E": "BENAR. Gejala mimpi buruk dan ingatan intrusif berulang tentang kecelakaan anaknya, penghindaran keluar rumah dan melihat jalanan, serta hiperarousal saat melihat truk memenuhi kriteria gangguan stres pascatrauma (PTSD)."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang dokter muda diminta untuk memasangkan infus glukosa D5 pada pasien anak yang dirawat di bangsal RS. Namun karena ceroboh, dokter muda itu malah memasangkan infus NaCl kepada anak tersebut. Saat visite pasien esok hari, dokter muda itu baru sadar bahwa infus yang diberikannya salah. Kondisi pasien saat ini baik tanpa keluhan apapun. Jenis Insiden yang terjadi pada kasus itu adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian tidak cedera",
+        "B": "Kejadian nyaris cedera",
+        "C": "Kejadian potensial cedera",
+        "D": "Kejadian tidak diharapkan",
+        "E": "Kejadian sentinel"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Kejadian tidak cedera). Ringkasan klinis: K L A S I F I K A S I KONDISI POTENSIAL CEDERA (KPC kondisi yang sangat berpotensi untuk menimbulkan cedera, tetapi belum terjadi insiden. Misalnya: ventilator di ICU rusak, tetapi belum ada pasien yang membutuhkan ventilator KEJADIAN NYARIS CEDERA (KNC) Terjadinya insiden yang belum sampai terpapar ke pasien. Misalnya: hendak salah memberikan obat tetapi diketahui sebelum terlanjur terjadi. KEJADIAN TIDAK CEDERA (KTC) Insiden yang sudah terpapar ke pasien, tetapi tidak timbul cedera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kejadian tidak cedera merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Kejadian nyaris cedera kurang tepat karena Sudah terjadi insiden belum terpapar ke pasien.",
+        "C": "SALAH. Kejadian potensial cedera kurang tepat karena Belum ada insiden.",
+        "D": "SALAH. Kejadian tidak diharapkan kurang tepat karena Sudah terjadi insiden, pasien terpapar, dan ada cedera(reversible).",
+        "E": "SALAH. Kejadian sentinel kurang tepat karena Insiden yang mengancam nyawa/menyebabkan kecacatan (ireversibel)."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Sebuah kecelakaan beruntun terjadi di sebuah jalan tol. Kecelakaan melibatkan 1 buah bus pariwisata dan 3 mobil pribadi. Dari hasil penyisiran di lokasi, ditemukan ada 5 korban meninggal dunia dan 10 orang menderita luka berat. Supir bus ditemukan dalam kondisi cedera ringan dan dibawa juga ke rumah sakit. Saat diperiksa, hasil tes etanol darah supir bus (+). Pihak yang seharusnya menanggung biaya pengobatan supir bus adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "BP JS kesehatan",
+        "B": "Jasa Raharja",
+        "C": "Asuransi Swasta",
+        "D": "Mandiri",
+        "E": "BP JS ketenagakerjaan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Mandiri). Ringkasan klinis: JASA RAHARJA https://www.jasaraharja.co.id ;  memberikan perlindungan dasar kepada masyarakat terkait kecelakaan lalu lintas UCIT8483 JENIS KECELAKAAN Y ANG DIT ANGGUNG JASA RAHARJA ;  Pejalan kaki ditabrak kendaraan bermotor ;  Penumpang kendaraan bermotor dan sepeda motor pribadi yang ditabrak ;  T abrakan dua atau lebih kendaraan bermotor ;  T abrak lari ;  Kecelakaan lalu lintas jalan kereta api https://www.jasaraharja.co.id/layanan/lingkup-jaminan UU No.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BP JS kesehatan kurang tepat karena BPJS ketenagakerjaan Pada soal tidak disebutkan jika kecelakaan terjadi di waktu pergi/pulang dari tempat kerja.",
+        "B": "SALAH. Jasa Raharja kurang tepat karena Asuransi Swasta Pada soal tidak disebutkan jika supir bus memilikiasuransi swasta.",
+        "C": "SALAH. Asuransi Swasta kurang tepat karena Jasa Raharja Tidak mencakup kasus kecelakaan beruntun jika sisupir penyebabnya dalam kondisi mabuk.",
+        "D": "BENAR. Mandiri merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. BP JS ketenagakerjaan kurang tepat karena BPJS kesehatan Tidak mencakup kasus kecelakaan beruntun seperti di soal UCIT8483."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Setelah menyuntikan analgetik IM pada seorang pria 45 tahun, pria ini mengeluh lemah, pandangan berkunang-kunang, dan akral dingin. Penanganan yang tepat untuk pasien ini adalah: SOAL",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,1 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya.",
+        "B": "Posisi pasien berbaring dengan kaki ditinggikan, suntik difenhidramin iv yang diencerkan dengan aquabides 1:1000 dengan dosis 50 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya.",
+        "C": "Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,3-0,5 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya.",
+        "D": "Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,01 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya.",
+        "E": "Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,001 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikansebelumnya."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,3-0,5 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya.). Ringkasan klinis: Setelah menyuntikan analgetik IM pada seorang pria 45 tahun, pria ini mengeluh lemah, pandangan berkunang-kunang, dan akral dingin. Penanganan yang tepat untuk pasien ini adalah: KATAKUNCI DIAGNOSIS KERJA:Syok anafilaktik JAWABAN A. Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,3-0,5 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya. ;  Merupakan reaksi hipersensitifitas tipe 1 ;  EMERGENCY & LIFE THREATENING ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,1 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya. kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Posisi pasien berbaring dengan kaki ditinggikan, suntik difenhidramin iv yang diencerkan dengan aquabides 1:1000 dengan dosis 50 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya. kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,3-0,5 ml dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya. merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,01 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikan sebelumnya. kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Posisi pasien berbaring dengan kaki ditinggikan, suntik epinefrin im yang diencerkan dengan aquabides 1:1000 dengan dosis 0,001 ml/kgbb dengan lokasi suntikan yang berbeda dengan bekas suntikansebelumnya. kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Pasien laki-laki 29 tahun datang ke IGD dengan keluhan adanya benjolan pada pipi sebelah kanan sejak 1 minggu yang lalu. Pasien mengatakan ada benjolan yang semakin hari semakin besar pada bagian punggung pasien yang muncul tiba-tiba sejak 1 bulan terakhir. Pasien mengatakan awalnya benjolan tidak terasa nyeri, namun 1 minggu terakhir terasa gatal sehingga pasien sering menggaruk dan menekan-nekan benjolan tersebut. Pada pemeriksaan tanda vital TD: 110/70 mmHg, N: 80x/menit, RR: 20x/menit, S: 36,5oC. Pemeriksaan status lokalis ditemukan adanya benjolan pada punggung dengan permukaan eritema disertai adanya punctate (+). Apakah terapi yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ekstirpasi",
+        "B": "Insisi drainase",
+        "C": "Eksisi",
+        "D": "Kauterisasi",
+        "E": "Bedah listrik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah C (Eksisi) (Kista Ateroma). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Eksisi dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ekstirpasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Insisi drainase kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Eksisi merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Kauterisasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Bedah listrik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Ilmu Bedah - Traumatologi & Infeksi Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang ke klinik setelah tertusuk paku 3 jam yang lalu saat survei lokasi pembangunan. Luka tampak nyeri dengan bekuan darah, tanda infeksi belum tampak, dan luka telah dibersihkan di IGD. Tanda vital TD 130/80 mmHg, HR 80x/menit, RR 18x/menit, suhu afebris. Pasien tidak ingat kapan terakhir mendapat vaksin tetanus. Apakah profilaksis tetanus yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cukup pembersihan luka saja",
+        "B": "Kombinasi vaksin TT dan HTIG",
+        "C": "Hanya Human Tetanus Immunoglobulin (HTIG)",
+        "D": "Hanya vaksin Tetanus Toksoid (TT)",
+        "E": "Pemberian antibiotik penisilin profilaksis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Luka tusuk akibat paku di lokasi pembangunan tergolong luka berisiko tinggi (contaminated/tetanus-prone wound) karena jaringan nekrotik/bekuan darah dan lingkungan anaerob/kontaminasi tanah/logam memfasilitasi pertumbuhan Clostridium tetani. Karena riwayat imunisasi tetanus pasien tidak diketahui/tidak lengkap, profilaksis yang tepat adalah imunisasi aktif (vaksin tetanus toksoid/TT) dikombinasikan dengan imunisasi pasif (Human Tetanus Immunoglobulin/HTIG) di tempat suntikan yang berbeda, di samping perawatan luka yang adekuat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pembersihan luka saja tidak cukup pada luka berisiko tinggi dengan riwayat vaksinasi tetanus yang tidak diketahui.",
+        "B": "BENAR. Kombinasi vaksin TT dan HTIG pada luka berisiko tinggi dengan status imunisasi tidak diketahui memberikan perlindungan pasif segera sekaligus induksi imunitas aktif.",
+        "C": "SALAH. HTIG saja memberikan proteksi pasif jangka pendek, sedangkan vaksin TT tetap diperlukan untuk stimulasi imun aktif jangka panjang.",
+        "D": "SALAH. Vaksin TT saja merangsang imunitas aktif yang membutuhkan waktu untuk membentuk antibodi protektif, sehingga pada luka berisiko tinggi dengan status vaksinasi tidak jelas perlu ditambah HTIG.",
+        "E": "SALAH. Antibiotik bukan pengganti imunoprofilaksis tetanus (TT dan HTIG) dalam mencegah tetanus."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. Ali usia 40 tahun dibawa ke UGD setelah mengalami kecelakaan lalu lintas. Pasien mengeluh adanya nyeri dan sesak napas. Pada pemeriksaan fisik TD 90/60 mmHg, HR 130x/menit, RR 40x/menit. Pada dada kanan didapatkan gerak napas paradoksal dan bunyi napas melemah. Pada foto thorax menunjukkan gambaran radiolusen paru kanan dan fraktur iga 3-6 kanan. Apa tatalaksana definitif untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Plester 3 sisi",
+        "B": "Needle Decompression",
+        "C": "Fiksasi",
+        "D": "WSD",
+        "E": "Oksigenasi Soal 23"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami trauma toraks berat berupa pneumothorax dekstra (suara napas melemah dan gambaran radiolusen paru kanan) yang menyertai flail chest (gerak napas paradoksal serta fraktur iga 3-6 kanan) dengan tanda syok dan distres napas. Akumulasi udara di rongga pleura menyebabkan kolaps paru dan gangguan ventilasi-perfusi yang memperburuk kondisi flail chest. Tatalaksana definitif untuk mengevakuasi udara intrapleura dan mengembalikan ekspansi paru adalah pemasangan Water Sealed Drainage (WSD) disertai oksigenasi dan analgesik adekuat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Plester tiga sisi merupakan tatalaksana awal pada open pneumothorax dengan luka dada menghisap (sucking chest wound), bukan pneumothorax tertutup dengan fraktur iga.",
+        "B": "SALAH. Needle decompression merupakan tindakan darurat awal untuk menurunkan tekanan pada tension pneumothorax sebelum pemasangan WSD, bukan tatalaksana definitifnya.",
+        "C": "SALAH. Fiksasi eksternal pada flail chest justru tidak dianjurkan karena membatasi ekspansi dinding dada dan memperburuk hipoventilasi, sedangkan penanganan utama kelainan intrapleura (radiolusen paru) pada pasien ini adalah WSD.",
+        "D": "BENAR. Pasien mengalami pneumothorax kanan (bunyi napas melemah dan gambaran radiolusen paru kanan) yang menyertai flail chest (fraktur iga 3-6 kanan dengan gerak napas paradoksal), sehingga tatalaksana definitif untuk mengevakuasi udara pleura dan mengembangkan paru kembali adalah pemasangan Water Sealed Drainage (WSD).",
+        "E": "SALAH. Pemberian oksigen merupakan terapi suportif awal untuk mengatasi hipoksia, bukan tindakan definitif untuk mengosongkan rongga pleura pada pneumothorax."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 55 tahun dibawa ke instalasi gawat darurat setelah tertabrak mobil 15 menit yang lalu. Pasien tampak tidak sadar. Menurut keluarga, pasien memiliki riwayat gagal jantung dan sementara menjalani pengobatan. GCS E2M4V3. Pemeriksaan tanda vital TD 170/80 mmHg, HR 58x/menit, RR 30x/menit, afebris, pupil anisokor. Apakah tatalaksana farmakologis awal yang dapat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elevasi kepala",
+        "B": "Infus salin hipertonik 3%",
+        "C": "Infus manitol 20%",
+        "D": "Intubasi",
+        "E": "Craniotomy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Infus salin hipertonik 3%). Ringkasan klinis: K L A S I F I K A S I DEFINISI PATOF. CEDERA KEPALA PRIMER Kerusakan yang disebabkan oleh trauma mekanis (trauma langsung) terhadap tulang kepala dan jaringan otak, bisa dalam bentuk ;  Fraktur tulang tengkorak → ft. depressed, fr. Basis cranii ;  Concusio/comosio (geger otak) → deficit fungsional otak sesaat tanpa ada kerusakan jaringan otak, CT scan normal ;  Contusio → memar otak, bisa hemorhagik (bercak-bercak hyperdense → salt & pepper app.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Elevasi kepala kurang tepat karena Bukan tatalaksana farmakologis.",
+        "B": "BENAR. Infus salin hipertonik 3% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Infus manitol 20% kurang tepat karena Tidak dapat diberikan pada penyakit gagal jantung, gagal ginjal, hipotensi, dan lain-lain.",
+        "D": "SALAH. Intubasi kurang tepat karena Tidak ada indikasi. Bukan tatalaksana farmakologis.",
+        "E": "SALAH. Craniotomy kurang tepat karena Bukan tatalaksana farmakologis NAFA0568."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun datang ke IGD karena tertusuk paku berkarat saat mencangkul di kebun 2 jam yang lalu. Pemeriksaan pada telapak kaki kanan menunjukkan luka tusuk sedalam 2 cm dengan tepi tidak rata dan terkontaminasi tanah. Tanda vital dalam batas normal. Pasien mengaku belum pernah menerima imunisasi tetanus sejak kecil maupun suntikan booster. Setelah dilakukan irigasi dan debridemen luka, apakah profilaksis tetanus yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian vaksin tetanus toksoid dan imunoglobulin tetanus pada lokasi suntikan berbeda",
+        "B": "Pemberian vaksin tetanus toksoid dosis tunggal tanpa imunoglobulin tetanus",
+        "C": "Pemberian imunoglobulin tetanus saja tanpa disertai vaksinasi tetanus toksoid",
+        "D": "Pemberian antibiotik metronidazol oral selama 7 hari tanpa vaksin maupun imunoglobulin",
+        "E": "Observasi luka selama 24 jam sebelum menentukan kebutuhan imunisasi tetanus"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penentuan profilaksis tetanus bergantung pada karakteristik luka dan riwayat imunisasi pasien. Luka tusuk sedalam 2 cm yang terkontaminasi tanah tergolong luka kotor berisiko tinggi (*tetanus-prone wound*). Karena pasien tidak memiliki riwayat vaksinasi yang adekuat (< 3 dosis atau tidak diketahui), tata laksana wajib mencakup pembersihan luka diikuti pemberian vaksin tetanus (Td/Tdap) dan imunoglobulin tetanus (HTIG/ATS) secara simultan di sisi kontralateral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Luka tusuk dalam (> 1 cm) yang terkontaminasi tanah pada pasien dengan status imunisasi tetanus tidak jelas atau kurang dari 3 dosis memerlukan pemberian vaksin tetanus dan imunoglobulin tetanus (HTIG/ATS) di lokasi suntikan berbeda.",
+        "B": "SALAH. Pemberian vaksin tetanus saja hanya memadai untuk luka bersih atau luka kotor pada pasien yang telah mendapat minimal 3 dosis vaksin dengan booster terakhir sesuai batas waktu.",
+        "C": "SALAH. Imunoglobulin hanya memberikan proteksi pasif sementara sehingga tetap harus dikombinasikan dengan vaksin tetanus untuk merangsang kekebalan aktif jangka panjang.",
+        "D": "SALAH. Antibiotik tidak dapat menggantikan peran imunisasi aktif maupun pasif dalam menetralisir toksin *Clostridium tetani* pada luka rentan tetanus.",
+        "E": "SALAH. Menunda profilaksis selama 24 jam meningkatkan risiko germinasi spora *Clostridium tetani* menjadi bakteri penghasil tetanospasmin di jaringan anaerob."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pasien terkena luka bakar akibat kompor meledak. Luka bakar terdapat pada tubuh pasien. Pada pemeriksaan tanda vital didapatkan, tekanan darah 110/70 mmHg, nadi 80x, nafas 20x, suhu 36 C. Sementara BB pasien 50kg, diagnosis luka bakar grade IIB 10%. Pasien diterapi Baxter, berapa jumlah tetesan RL berdasarkan rumus Baxter tahap I terapi ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "41-42/menit",
+        "B": "95-96/menit",
+        "C": "83-84/menit",
+        "D": "90-91/menit",
+        "E": "55-56/menit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (41-42/menit). Ringkasan klinis: Seorang pasien terkena luka bakar akibat kompor meledak. Luka bakar terdapat pada tubuh pasien. Pada pemeriksaan tanda vital didapatkan, tekanan darah 110/70 mmHg, nadi 80x, nafas 20x, suhu 36 C. Sementara BB pasien 50kg, diagnosis luka bakar grade IIB 10%. Pasien diterapi Baxter, berapa jumlah tetesan RL berdasarkan rumus Baxter tahap I terapi ? KATAKUNCI DIAGNOSIS KERJA:Luka bakar JAWABAN A. 41-42/menit KLASIFIKASI DIAGNOSIS KERJA:Luka bakar Jeschke MG, van Baar ME, Choudhry MA, Chung KK, Gibran NS, Logsetty S.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 41-42/menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. 95-96/menit kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. 83-84/menit kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. 90-91/menit kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. 55-56/menit kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Perempuan, usia 65 tahun datang ke tempat praktik dokter dengan keluhan nyeri pada kedua lutut dan tidak bisa ditekuk sejak 3 minggu yang lalu. Nyeri sering memberat jika dibuat aktivitas seperti naik turun tangga dan berjalan. Pasien mengaku memiliki riwayat nyeri lambung sejak 30 tahun yang lalu yang kumat-kumatan. Pada pemeriksaan fisik didapatkan hasil krepitasi (+), hiperemia (-), edema (-), teraba hangat (-). Dari hasil X-ray genu didapatkan penyempitan celah sendi dan osteofit pada sendi lutut bagian medial. Dari hasil pemeriksaan TTV dalam batas normal, BB 90kg, TB 162CM. Apakah diagnosis dan tatalaksana yang tepat diberikan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "OA Grade IV + Aspirin",
+        "B": "OA Grade II + Indometasin",
+        "C": "OA Grade II + Celecoxib",
+        "D": "OA Grade III + Piroksikam",
+        "E": "OA Grade V +Ketorolac"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Ilmu Bedah ini, jawaban yang paling tepat adalah C (OA Grade II + Celecoxib). Temuan klinis utama pada skenario secara langsung mendukung pilihan OA Grade II + Celecoxib dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. OA Grade IV + Aspirin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. OA Grade II + Indometasin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. OA Grade II + Celecoxib merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. OA Grade III + Piroksikam kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. OA Grade V +Ketorolac kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Seorang perawat ruangan hendak menyuntikkan antibiotik pada pasien A. Obat yang hendak disuntikkan telah disiapkan. Ketika obat hendak disuntikkan ternyata pasien yang akan disuntik memakai gelang identitas B, sehingga perawat segera sadar bahwa ia salah pasien dan antibiotik tersebut belum masuk kejalur intravena pasien B. Kesalahan yang terjadi adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian sentinel",
+        "B": "Kejadian tidak diharapkan",
+        "C": "Kondisi potensi cedera",
+        "D": "No harm incident",
+        "E": "Near miss"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Near miss). Ringkasan klinis: A. NEAR MISS Keyword: ;  Seorang perawat ruangan hendak menyuntikkan antibiotik pada pasien A. ;  Ketika obat hendak disuntikkan ternyata pasien yang akan disuntik memakai gelang identitas B, sehingga perawat segera sadar bahwa ia salah pasien dan antibiotik tersebut belum masuk kejalur intravena pasien B. Kesalahan yang terjadi adalah... Insiden Terkait Patient Safety ;  Kondisi potensial cedera: merupakan kondisi yang sangat berpotensi untuk menimbulkan cedera, tetapi belum terjadi insiden.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian sentinel kurang tepat karena kejadian tidak diharapkan yang mengakibatkan kematian.",
+        "B": "SALAH. Kejadian tidak diharapkan kurang tepat karena advers event.",
+        "C": "SALAH. Kondisi potensi cedera kurang tepat karena kondisi yang sangat berpotensi menimbulkan cedera tetapi belum terjadi insiden.",
+        "D": "SALAH. No harm incident kurang tepat karena kejadian tidak cedera.",
+        "E": "BENAR. Near miss merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Dokter di bangsal meminta tolong perawat untuk memberikan loading ringer laktat sebesar 150cc pada pasien syok hipovolemik. Karena sedang sibuk dengan pekerjaannya, perawat tersebut lupa untuk menghentikan infus yang sedang berjalan pada pasien. Pasien akhirnya mendapat infus sebannyak 500cc, dan mengalami tanda edema paru akut. Insiden tersebut termasuk ke dalam….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian potensial cedera",
+        "B": "Kejadian nyaris cedera",
+        "C": "Kejadian tidak cedera",
+        "D": "Kejadian sentinel",
+        "E": "Kejadian tidak diharapkan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kejadian tidak diharapkan). Ringkasan klinis: KONDISI POTENSIAL CEDERA (KPC kondisi yang sangat berpotensi untuk menimbulkan cedera, tetapi belum terjadi insiden. Misalnya: ventilator di ICU rusak, tetapi belum ada pasien yang membutuhkan ventilator KEJADIAN NYARIS CEDERA (KNC) Terjadinya insiden yang belum sampai terpapar ke pasien. Misalnya: hendak salah memberikan obat tetapi diketahui sebelum terlanjur terjadi. KEJADIAN TIDAK CEDERA (KTC) Insiden yang sudah terpapar ke pasien, tetapi tidak timbul cedera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian potensial cedera kurang tepat karena Belum terjadi insiden.",
+        "B": "SALAH. Kejadian nyaris cedera kurang tepat karena Sudah terjadi Insiden, belum terpapar ke pasien.",
+        "C": "SALAH. Kejadian tidak cedera kurang tepat karena Sudah terjadi Insiden, sudah terpapar ke pasien, tidakada dampak negative.",
+        "D": "SALAH. Kejadian sentinel kurang tepat karena Insiden yang berujung pada kematian / kecacatanpermanen.",
+        "E": "BENAR. Kejadian tidak diharapkan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang anak laki laki berusia 5 tahun diantar orangtuanya ke IGD Puskesmas dengan keluhan nyeri saat BAK. Keluhan dialami sejak 4 hari ini, semakin lama keluhan semakin parah. Sebelumnya pasien senang menarik kebelakang kulit ujung kemaluannya, tetapi sejak 4 hari ini tidak dapat dikembalikan. Pasien mengatakan bahwa saat BAK ujung penis membesar. Pemeriksaan tanda vital didapatkan HR 93x, RR 24x, suhu 37.0. Pemeriksaan fisik didapatkan edema (+), cincin konstriksi (+). Apakah tatalaksana yang dapat dilakukan pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sirkumsisi emergency",
+        "B": "Anastesi lokal dan penarikan manual",
+        "C": "Pijat hingga edema hilang",
+        "D": "Pemasangan kateter",
+        "E": "Kompres dan rujuk"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Fimosis & Parafimosis\n530\nFIMOSIS PARAFIMOSIS\nBukan emergensi Kasus Emergensi\nPreputium tidak bisa ditarik\nkebelakang\nPreputium tidak bisa ditarik kembali\n– terjepit dan edema\nTanda Klinis : ujung penis\nmenggembung\nTanda Klinis : edema, terdapat\ncincin konstriksi – iskemia dan\nnekrosis\nTatalaksana definitif : sirkumsisi\nelektif\nTatalaksana : kompres, sirkumsisi\ncito\n4 3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. dilakukan ketika reduksi manual gagal, kompetensi dokter spesialis",
+        "B": "SALAH. dapat dilakukan di igd rs",
+        "C": "SALAH. tidak tepat",
+        "D": "SALAH. tidak menyelesaikan etiologi (jeratan)",
+        "E": "BENAR. Kompres dan rujuk merupakan jawaban yang paling tepat."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki usia 38 th dibawa dengan keluhan sesak nafas setelah kecelakaan. Tanda vital: TD 90/60 N: 110 RR: 34x. Pemeriksaan fisik menunjukkan JVP meningkat, pengembangan dada sebelah kiri tertinggal, stem fremitus meningkat, perkusi hipersonor, auskultasi tidak ada suara paru . Bagaimana penatalaksanaan awal yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cricoroidoctomi.",
+        "B": "Infus",
+        "C": "Needle thoracosintesis",
+        "D": "Oksigen",
+        "E": "Kompresi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Needle thoracosintesis). Ringkasan klinis: Laki-laki usia 38 th dibawa dengan keluhan sesak nafas setelah kecelakaan. Tanda vital: TD 90/60 N: 110 RR: 34x. Pemeriksaan fisik menunjukkan JVP meningkat, pengembangan dada sebelah kiri tertinggal, stem fremitus meningkat, perkusi hipersonor, auskultasi tidak ada suara paru . Bagaimana penatalaksanaan awal yang tepat? KATAKUNCI DIAGNOSIS KERJA:Tension Pneumothorax JAWABAN D. Needle thoracosintesis ;  Pneumothorax: Adanya udara pada kavitas pleura yang yang dapat mengganggu oksigenasi dan/atauventilasi. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cricoroidoctomi. kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Infus kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Needle thoracosintesis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Oksigen kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Kompresi kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Seorang pasien meminta perawat mengganti infusnya tengah malam, karena perawat mengantuk, cairan yang seharusnya diberikan NaCl, keliru dengan RL, perawat baru sadar keesokan harinya, saat hendak mengganti cairan lagi. Pasien dalam keadaan baik, dan tidak ada keluhan apapun. Kejadian itu disebut dengan ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian potensi cedera",
+        "B": "Kejadian nyaris cedera",
+        "C": "Kejadian tidak diharapkan",
+        "D": "Kejadian tidak cedera",
+        "E": "Kejadian sentinel"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kejadian tidak cedera). Ringkasan klinis: B. Kejadian tidak cedera Keyword: ;  cairan yang seharusnya diberikan NaCl, keliru dengan RL, perawat baru sadar keesokan harinya, saat hendak mengganti cairan lagi. ;  Pasien dalam keadaan baik, dan tidak ada keluhan apapun Kejadian itu disebut dengan ? ;  Kejadian Tidak Diharapkan (KTD) / Adverse Event ;  Suatu kejadian yang mengakibatkan cedera yang tidak diharapkan pada pasien karena suatu tindakan (“commission”) atau karena tidak bertindak (“omission”), bukan karena underlying disease atau kondisi pasien ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian potensi cedera tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Kejadian nyaris cedera tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Kejadian tidak diharapkan tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "BENAR. Kejadian tidak cedera merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Kejadian sentinel tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang anak 6 tahun dibawa ke IGD oleh ibunya karena mengalami sesak. Dari anamnesis diketahui sebelumnya pasien sedang makan rambutan dan tanpa sengaja bijinya tertelan. Pada pemeriksaan didapatkan pasien sadar, tampak sesak, napas cuping hidung (+), retraksi intercostal dan stridor (+). Telah dilakukan backblow sebanyak 5 kali. Apakah tindakan selanjutnya yang sesuai pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manuver vagal",
+        "B": "Chest thrust",
+        "C": "Resusitasi jantung paru",
+        "D": "Abdominal thrust",
+        "E": "Backblow ulang"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sumbatan Benda Asing\n444\nLaring Trakea Bronkus\nSesak, rasa tercekik, stridor Batuk, audible slap, palpatory thud Batuk, wheezing, suara napas menurun\nLOKASI\n\nSumbatan Benda Asing\nTATALAKSANA\nBATUK EFEKTIF\nBantu Korban\nuntuk Batuk\nAwasi Tanda\nPenurunan Kesadaran\nBATUK TIDAK EFEKTIF\nTIDAK SADAR SADAR\nANAK DEWASA\nRJPBuka Jalan Napas\n5x Napas Buatan\nRJP\n<1 THN >1 THN DEWASA OBESITAS\n& HAMIL\nChest\nThrust\n5x back\nblow\n5x chest\nthrust\n5x\nabdominal\nthrust\n5x\nabdominal\nthrust\n5x back\nblow\n5x back\nblow",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kurang tepat",
+        "B": "SALAH. anak usia <1 th",
+        "C": "SALAH. untuk kondisi pasien tidak sadar",
+        "D": "BENAR. Abdominal thrust merupakan jawaban yang paling tepat.",
+        "E": "SALAH. kurnag tepat 446"
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. B usia 35 tahun, dibawa ke IGD dengan penurunan kesadaran setelah mengalami kecelakaan lalu lintas saat sedang menuju ke tempat kerja. Pasien tersebut diberi fasilitas BPJS kesehatan dan ketenagakerjaan oleh perusahaannya. RS tersebut bekerjasama dengan BPJS kesehatan dan BPJS ketengakerjaan. Siapa yang menanggung biaya pengobatan pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "BPJS kesehatan",
+        "B": "Asuransi swasta",
+        "C": "Jasa raharja",
+        "D": "Perusahaan tempat bekerja",
+        "E": "BPJS ketenagakerjaan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami kecelakaan lalu lintas saat sedang dalam perjalanan menuju tempat kerja dan memiliki kepesertaan BPJS Kesehatan serta BPJS Ketenagakerjaan yang bekerja sama dengan rumah sakit. Sesuai peraturan ketenagakerjaan di Indonesia, kecelakaan yang terjadi dalam perjalanan berangkat dari rumah ke tempat kerja atau sebaliknya termasuk dalam cakupan kecelakaan kerja. Oleh karena itu, penanggung biaya pengobatan pasien adalah BPJS Ketenagakerjaan melalui program Jaminan Kecelakaan Kerja (JKK), bukan BPJS Kesehatan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. BPJS Kesehatan mengecualikan penjaminan untuk kasus kecelakaan kerja dan kecelakaan lalu lintas yang termasuk dalam lingkup jaminan kecelakaan kerja atau Jasa Raharja.",
+        "B": "SALAH. Tidak terdapat keterangan adanya polis asuransi swasta, dan penjaminan kecelakaan kerja merupakan tanggung jawab utama BPJS Ketenagakerjaan.",
+        "C": "SALAH. Jasa Raharja hanya menanggung kecelakaan lalu lintas angkutan umum atau tabrakan yang melibatkan pihak lain (kecelakaan ganda) sesuai ketentuan UU Lalu Lintas hingga batas plafon tertentu, sedangkan kasus kecelakaan menuju tempat kerja secara spesifik masuk lingkup JKK BPJS Ketenagakerjaan.",
+        "D": "SALAH. Perusahaan telah mengalihkan risiko pembiayaan kecelakaan kerja pegawainya dengan mendaftarkan pasien sebagai peserta BPJS Ketenagakerjaan dan bekerja sama dengan rumah sakit tersebut.",
+        "E": "BENAR. Kecelakaan lalu lintas yang terjadi dalam perjalanan dari rumah menuju tempat kerja melalui rute yang wajar termasuk dalam kategori kecelakaan kerja, sehingga biaya pengobatannya ditanggung oleh BPJS Ketenagakerjaan melalui program Jaminan Kecelakaan Kerja (JKK)."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Seorang laki laki berusia 45thn datang ke poliklinik dengan keluhan BAB berdarah sejak 1 tahun ini, keluhan ini dirasakan hilang timbul, darah merah segar, pasien mengaku terdapat benjolan yang keluar dari anus dan harus dimasukkan dengan tangan setiap kali selesai BAB. Apakah penanganan yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rendam duduk",
+        "B": "Debulking feses",
+        "C": "Perawatan Hemoroid",
+        "D": "Rubber band",
+        "E": "Skleroterapi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Rubber band). Ringkasan klinis: E. Rubber band Keyword: ;  benjolan yang keluar dari anus ;  harus dimasukkan dengan tangan setiap kali selesai BAB → Hemoroid gr III Penanganan pada pasien ini? Hemoroid Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC Hemoroid Interna (ditutupi mukosa) → Pelebaran pleksus vena hemoroidalis superior ;  Derajat I : berdarah, tidak menonjol keluar anus ;  Derajat II : berdarah, menonjol keluar anus, masuk spontan ;  Derajat III : berdarah, menonjol keluar anus, masuk harus dibantu ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rendam duduk tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Debulking feses tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Perawatan Hemoroid tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "BENAR. Rubber band merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Skleroterapi kurang tepat karena Tindakan non operatif untuk hemoroid gr I - II."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 42 tahun saat ini sedang dirawat di ICU selama 14 hari setelah cedera otak berat akibat kecelakaan lalu lintas dan saat ini pasien dalam kondisi terintubasi serta terpasang ventilator. Saat melakukan visite dokter mencurigai pasien sudah mengalami kematian batang otak. Pemeriksaan apakah yang dapat dilakukan untuk memastikan hal tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Refleks Pupil",
+        "B": "Doll eye movement",
+        "C": "Refleks Kornea",
+        "D": "Tes Kalori",
+        "E": "Gag reflex"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Doll eye movement). Ringkasan klinis: KOMA DAN MATI BATANG OTAK 2 Aninditha dan Wiratman. 2014. Buku Ajar Neurologi FKUI Jones, H. R., 2012. Netter’s Neurology. 2nd Ed. Philadelphia: Elsevier ;  Koma dalam bahasa yunani berarti ”tidur nyenyak” ;  Merupakan kondisi yang ditandai dengan tidak adanya respon terhadap rangsang nyeri, tidak memberikan respon normal terhadap rasa sakit atau rangsangan cahaya, tidak memiliki siklus tidur-bangun, dan tidak dapat melakukan tindakan sukarela ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Refleks Pupil kurang tepat karena CT-Scan non kontras Gold standard.",
+        "B": "BENAR. Doll eye movement merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Refleks Kornea kurang tepat karena IVP Pemeriksaan BNO terlebih dahulu.",
+        "D": "SALAH. Tes Kalori kurang tepat karena Barium enema Kurang tepat.",
+        "E": "SALAH. Gag reflex kurang tepat karena MRI Kurang tepat."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria berusia 25 tahun dibawa ke IGD RS setelah mengalami kecelakaan lalu lintas 2 jam yang lalu. Pasien mengeluhkan tidak dapat BAK dan perut bagian bawah terasa sangat nyeri. Pemeriksaan tanda vital didapatkan TD 110/80, HR 110x, RR 20x, suhu 36,7. Pemeriksaan fisik lokalis didapatkan gambaran sebagai berikut: Apakah tatalaksana awal yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemasangan kateter folley",
+        "B": "Observasi",
+        "C": "Sistektomi",
+        "D": "Uretroplasti",
+        "E": "Pungsi suprapubic"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Klasifikasi\n• Ruptur uretra anterior\n• Pars bulbosa\n• Pars pendularis\n• Pars naviculare\n• Ruptur uretra posterior\n• Pars prostatica\n• Pars membranacea\n500\n3B\n\n501\nRuptur uretra anterior\n• Straddle Injury\n• Butterfly Hematoma, sleeve\nhematoma\nRuptur uretra posterior\n• Fraktur Pelvis\n• Floating Prostate\nKlasifikasi\n3B\n\nPemeriksaan Penunjang\n• Retrograde uretrografi\n• Bipolar urethrocystography\nTatalaksana\n• Simtomatis\n• Retensi urin à Pungsi suprapubik\n• Kateter : KONTRAINDIKASI\n• Rujuk\n502\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan kateter Foley merupakan kontraindikasi mutlak pada kecurigaan ruptur uretra karena dapat memperparah robekan uretra dan membentuk jalur palsu (false route).",
+        "B": "SALAH. Observasi saja tidak tepat karena pasien mengalami retensi urin akut yang harus segera didrainase untuk mencegah distensi berat dan kerusakan vesika urinaria.",
+        "C": "SALAH. Sistektomi merupakan tindakan pengangkatan kandung kemih yang tidak memiliki indikasi pada kasus trauma uretra maupun retensi urin akut.",
+        "D": "SALAH. Uretroplasti merupakan tindakan bedah rekonstruksi definitif yang dilakukan setelah kondisi akut teratasi dan peradangan mereda, bukan penanganan awal di IGD.",
+        "E": "BENAR. Pada pasien trauma dengan kecurigaan ruptur uretra dan retensi urin akut, tatalaksana awal yang paling tepat dan aman untuk mengalihkan aliran urin adalah diversi urin melalui pungsi atau sistostomi suprapubik."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki 22 tahun datang ke IGD karena nyeri perut kanan bawah sejak 6 jam yang lalu. Awalnya nyeri dirasakan di ulu hati, kemudian nyeri dirasakan hingga perut kanan bawah. Pasien juga mengeluh mual dan sempat muntah 3 kali serta tidak nafsu makan. Pemeriksaan fisik didapatkan TD: 120/80mmHg, N: 100x/menit, RR: 20x/menit, T: 38,8oC. Nyeri pada perut kanan bawah (+), nyeri tekan lepas (+). Pemeriksaan Laboratorium: Leukosit 14.000, Hb 12g/dL, PLT 200.000. Urinalisis dalam batas normal. Apakah tatalaksana yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan analgetik",
+        "B": "Rencanakan appendectomy cito",
+        "C": "Rencanakan appendectomy elektif setelah 14 hari",
+        "D": "Berikan anti-inflamasi dan analgetik",
+        "E": "Berikan antibiotic"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Rencanakan appendectomy cito) (Appendisitis Akut). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Rencanakan appendectomy cito dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berikan analgetik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Rencanakan appendectomy cito merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Rencanakan appendectomy elektif setelah 14 hari kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Berikan anti-inflamasi dan analgetik kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Berikan antibiotic kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria 27 tahun datang ke IGD setelah jatuh dari sepeda motor. Ia mengeluh nyeri hebat pada bahu kanan dan sulit mengangkat tangan. Tanda vital dalam batas normal. Pada pemeriksaan status lokalis tampak deformitas pada bahu kanan (+), edema (+), nyeri tekan (+), neurovascular baik, ROM terbatas nyeri. Pada pemeriksaan x-ray tampak gambar berikut. Apa tatalaksana awal yang paling tepat di IGD?",
+      "gambar_soal": "data/images/tn_bedah2_p198.jpg",
+      "opsi": {
+        "A": "Imobilisasi dengan gips",
+        "B": "Intramedullary fixation",
+        "C": "ORIF",
+        "D": "Arm sling",
+        "E": "Analgetik IV & e flaure of d. ⑯ fr . clav is mod. / C"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien laki-laki muda mengalami trauma bahu akibat kecelakaan motor dengan temuan deformitas, edema, nyeri tekan, keterbatasan ROM, dan status neurovaskular intak yang mengarah pada fraktur klavikula. Sebagian besar fraktur klavikula sepertiga tengah dengan status neurovaskular baik ditangani secara konservatif. Tatalaksana awal di IGD berfokus pada imobilisasi ekstremitas menggunakan arm sling untuk mengurangi nyeri dan mencegah pergeseran fragmen lebih lanjut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imobilisasi dengan gips tidak digunakan pada fraktur klavikula karena posisi anatomis bahu dan klavikula tidak memungkinkan pemasangan gips secara efektif.",
+        "B": "SALAH. Fiksasi intrameduler merupakan tindakan pembedahan definitif untuk indikasi tertentu, bukan tatalaksana awal di IGD.",
+        "C": "SALAH. Open reduction internal fixation (ORIF) hanya diindikasikan pada kasus tertentu seperti fraktur terbuka, ancaman skin tenting, cedera neurovaskular, atau pemendekan berat, bukan langkah awal rutin di IGD.",
+        "D": "BENAR. Pada fraktur klavikula tanpa gangguan neurovaskular atau indikasi operasi mendesak, tatalaksana awal yang tepat di IGD adalah imobilisasi menggunakan arm sling (atau figure-of-eight bandage).",
+        "E": "SALAH. Analgetik membantu meredakan nyeri secara simtomatik, tetapi stabilisasi dan imobilisasi fraktur dengan arm sling merupakan tata laksana ortopedi awal utama di IGD."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria 25 tahun datang dengan keluhan nyeri pada lengan kanan setelah jatuh saat mencuci mobil dengan posisi tangan menahan badan. Pasien mengeluhkan nyeri dan sulit menggerakkan tangannya. Pasien sudah berobat ke ahli urut dan disarankan ke IGD untuk melakukan foto rontgen. Pada foto rontgen didapatkan hasil sebagai berikut. Apa diagnosis dan penanganan awal yang tepat?",
+      "gambar_soal": "data/images/d_mediko_akbar_agu24_p131_61.webp",
+      "opsi": {
+        "A": "Fraktur Galleazi dan Wrist Splinting",
+        "B": "Fraktur Monteggia dan Pembidaian",
+        "C": "Fraktur Colles dan Arm Sling",
+        "D": "Fraktur Smith dan casting",
+        "E": "Fraktur Boxer dan ORIF Soal 32"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengeluhkan nyeri pada lengan kanan setelah jatuh dengan mekanisme tangan menahan beban tubuh (fall on outstretched hand). Kelainan pada tulang lengan bawah seperti fraktur Monteggia memerlukan imobilisasi segera yang mencakup dua sendi (sendi pergelangan tangan dan siku) untuk mencegah pergeseran fragmen serta cedera neurovaskular lebih lanjut. Penanganan awal di IGD adalah pembidaian, pemberian analgesik, dan konsultasi bedah ortopedi untuk reduksi serta fiksasi definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Galeazzi merupakan fraktur sepertiga distal radius disertai dislokasi sendi radioulnar distal, yang membutuhkan imobilisasi melewati sendi siku (long arm splint) dan bukan sekadar wrist splinting.",
+        "B": "BENAR. Fraktur Monteggia (fraktur sepertiga proksimal ulna disertai dislokasi kaput radius) dapat terjadi akibat jatuh bertumpu pada tangan (FOOSH), dengan penanganan awal di IGD berupa pembidaian melewati dua sendi sebelum koreksi definitif.",
+        "C": "SALAH. Fraktur Colles merupakan fraktur distal radius dengan angulasi dorsal, dan penanganan awalnya adalah imobilisasi bidai/gips pada pergelangan tangan serta reduksi tertutup, bukan hanya pemasangan arm sling.",
+        "D": "SALAH. Fraktur Smith terjadi akibat jatuh pada pergelangan tangan dalam posisi fleksi (punggung tangan), dan pemasangan gips sirkuler penuh bukan tata laksana awal di IGD karena risiko sindrom kompartemen akibat pembengkakan akut.",
+        "E": "SALAH. Fraktur Boxer adalah fraktur leher metakarpal V akibat mekanisme meninju dengan kepalan tangan, dan ORIF merupakan tindakan definitif bukan penanganan awal di IGD."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki laki 50 tahun korban kecelakaan lalu lintas dibawa ke IGD dengan penurunan kesadaran dan pasien tampak sesak. Pemeriksaan tanda vital didapatkan TD: 80/50mmHg, N: 100x/menit, RR: 30x/menit. Pada primary survey didapatkan suara nafas pasien terdengar snorring. Pada secondary survey, inspeksi thorax didapatkan adanya jejas pada dada kanan pasien disertai pergerakan dinding dada yang asimetris, perkusi dada kanan terdengar redup di ICS V sampai batas hepar, pada auskultasi didapatkan adanya penurunan suara nafas pada dinding dada kanan. Apakah tatalaksana yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Plester 3 sisi",
+        "B": "WSD",
+        "C": "Needle decompression",
+        "D": "Antibiotik dan antinyeri",
+        "E": "Pericardial decompression"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (WSD). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan WSD dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Plester 3 sisi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. WSD merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Needle decompression kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Antibiotik dan antinyeri kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Pericardial decompression kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang perempuan usia 25 tahun dibawa ke IGD RS paska kecelakaan lalu lintas mengeluh nyeri di lutut kiri setelah terbentur trotoar. Pemeriksaan fisik didapatkan luka robek pada lutut kiri dan perdarahan yang masif. Tanda vital didapatkan TD: 60/palpasi, N: 140x/menit, RR: 30x/menit, T: 36,5oC. Dokter melakukan resusitasi dan tanda vital didapatkan TD: 100/80mmHg, N: 76x/menit, RR 20x/menit, T: 36.8oC. Selang beberapa menit tanda vital berubah TD: 80/60 mmHg, N: 135x/menit, RR: 25x/menit, T: 36,7oC. Termasuk dalam kategori respon terapi apakah pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transient response",
+        "B": "Minimal response",
+        "C": "Slow response",
+        "D": "No response",
+        "E": "Rapid response"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah A (Transient response). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Transient response dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Transient response merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Minimal response kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Slow response kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. No response kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Rapid response kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang perempuan 52 tahun mengeluhkan benjolan yang hilang timbul di selangkangan kiri sejak 2 minggu terakhir. Pasien mengatakan awalnya benjolan hanya muncul jika pasien batuk dan mengedan, namun saat ini benjolan tidak hilang walaupun pasien sedang tidak batuk dan mengedan. Pasien mengatakan ia mengalami mual, muntah dan demam. Pada pemeriksaan fisik TD: 120/60mmHg, N: 92x/menit, RR: 20x/menit T: 37,8oC. Pada pemeriksaan lokalis didapatkan adanya benjolan dibawah ligamentum inguinale. Apa tatalaksana definitif yang tepat untuk kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Herniotomi",
+        "B": "Hernioraphy",
+        "C": "Herniotomi + hernioraphy",
+        "D": "Observatif",
+        "E": "Antibiotik intravena"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah C (Herniotomi + hernioraphy). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Herniotomi + hernioraphy dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Herniotomi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Hernioraphy kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Herniotomi + hernioraphy merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Observatif kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Antibiotik intravena kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria 25 tahun datang ke IGD setelah tersiram air panas 2 jam yang lalu. Pada pemeriksaan didapatkan luka bakar pada seluruh tangan kanan dan tangan kiri bagian depan. Berat badan pasien 70 kg. Dokter akan melakukan pemberian cairan dengan ringer laktat. Berapakah banyak cairan ringer laktat yang diberikan pada 6 jam pertama?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "2.520 cc",
+        "B": "1.260 cc",
+        "C": "1.890 cc",
+        "D": "945 cc",
+        "E": "3.780 cc 189 MED+QUIZ-9 - φ 45 _ Parkland = 2 x 13 ,5 x70 = 1890a dalam 6imum Ycam· 24 jam 945x 945c"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berdasarkan *Rule of Nines*, luas luka bakar pasien adalah 13,5% TBSA, yang berasal dari seluruh ekstremitas atas kanan (9%) dan bagian depan ekstremitas atas kiri (4,5%). Mengikuti pedoman resusitasi cairan luka bakar termal dewasa ATLS edisi ke-10 (2 mL × berat badan × %TBSA), total kebutuhan cairan dalam 24 jam adalah 2 × 70 × 13,5 = 1.890 cc. Separuh dari total cairan tersebut (945 cc) harus diberikan dalam 8 jam pertama sejak waktu kejadian, yaitu selama 6 jam tersisa setelah pasien tiba di IGD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Volume 2.520 cc merupakan hasil perhitungan yang keliru baik dalam penentuan luas TBSA maupun faktor pengali cairan.",
+        "B": "SALAH. Volume 1.260 cc tidak sesuai dengan perhitungan kebutuhan cairan berdasarkan 13,5% TBSA maupun pembagian separuh cairan pada fase 8 jam pertama.",
+        "C": "SALAH. Volume 1.890 cc merupakan total kebutuhan cairan 24 jam menurut formula ATLS 2 mL/kgBB/%TBSA (atau separuh volume bila menggunakan formula Parkland lama 4 mL/kgBB/%TBSA yang telah direvisi pada ATLS edisi 10).",
+        "D": "BENAR. Dengan luas luka bakar 13,5% (lengan kanan penuh 9% + lengan kiri sisi anterior 4,5%), rumus ATLS edisi ke-10 (2 mL × 70 kg × 13,5) menghasilkan kebutuhan 24 jam sebesar 1.890 cc, sehingga separuhnya (945 cc) diberikan pada 8 jam pertama pascatrauma (tersisa 6 jam sejak tiba di IGD).",
+        "E": "SALAH. Volume 3.780 cc merupakan total kebutuhan cairan 24 jam jika dihitung menggunakan formula Parkland klasik 4 mL/kgBB/%TBSA, bukan volume yang diberikan dalam 6 jam pertama."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pasien laki-laki 32 tahun datang ke poli bedah dengan keluhan muncul benjolan pada telapak tangan kanan sejak 1 bulan terakhir. Sehari-hari pasien bekerja sebagai koki di sebuah restoran ternama yang selalu ramai. Menurut pasien, ukuran benjolan tidak bertambah besar seiring berjalan nya waktu namun membuat pasien merasa pegal. Pada pemeriksaan fisik didapatkan TD: 110/70 mmHg, N: 80x/menit, RR: 20x/menit, S: 36,5oC. Pemeriksaan status lokalis didapatkan tumor ukuran 3x2 cm, berbentuk bulat, mobile, berwarna kekuningan. Apakah tatalaksana yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eksisi",
+        "B": "Insisi",
+        "C": "Ekstirpasi",
+        "D": "Biopsi",
+        "E": "Kemoterapi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah A (Eksisi). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Eksisi dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Eksisi merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Insisi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Ekstirpasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Biopsi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Kemoterapi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Perempuan, usia 43 tahun, datang ke tempat praktek dokter dengan membawa hasil general check up rutin dari kantor. Dari hasil tersebut didapatkan GDP 90 mg/dl, GD2PP 120 mg/dl, kolesterol total 130 mg/dl, asam urat 11.5 mg/dl. Saat ini pasien tidak memiliki keluhan. Pasien mengatakan 2 bulan lalu sendi jempol kaki kanan pernah bengkak, merah dan nyeri. Pemeriksaan fisik tekanan darah 100/60 mmHg, nadi 90 kali/menit, laju napas 28 kali/menit dari pemeriksaan sendi kaki tidak didapatkan kelainan maupun deformitas. Apakah tatalaksana yang tepat diberikan kepada pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Na-diclofenac + allupurinol + kolkisin",
+        "B": "Parasetamol + allupurinol + metilprednisolon",
+        "C": "Kolkisin + allupurinol",
+        "D": "Metilprednisolon + Na-diclofenac + Kolkisin",
+        "E": "Kolkisin + Na-diclofenac"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Ilmu Bedah ini, jawaban yang paling tepat adalah C (Kolkisin + allupurinol). Temuan klinis utama pada skenario secara langsung mendukung pilihan Kolkisin + allupurinol dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Na-diclofenac + allupurinol + kolkisin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Parasetamol + allupurinol + metilprednisolon kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Kolkisin + allupurinol merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Metilprednisolon + Na-diclofenac + Kolkisin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Kolkisin + Na-diclofenac kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "64. Seorang laki-laki usia 30 tahun datang dengan keluhan sesak sejak 1 jam yang lalu, pasca kecelakaan dan tertabrak stang motor. Pada pemeriksaan fisik didapatkan TD: 90/70 mmHg, N: 90x/menit, RR: 30x/menit. Pada inspeksi didapatkan adanya jejas pada dada kiri, dan pengembangan dada kiri tertinggal, perkusi redup, auskultasi didapatkan suara nafas pada dada kiri menghilang. Pasien mendapatkan penanganan berupa pemasangan chest tube. Apakah lokasi yang tepat untuk pemasangan chest tube pada pasien diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ICS V linea axilaris anterior sinistra",
+        "B": "ICS VI linea axilaris anterior",
+        "C": "ICS VI linea axilaris medial",
+        "D": "ICS V linea midclavicula",
+        "E": "ICS V linea axilaris anterior dextra"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah A (ICS V linea axilaris anterior sinistra). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan ICS V linea axilaris anterior sinistra dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. ICS V linea axilaris anterior sinistra merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. ICS VI linea axilaris anterior kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. ICS VI linea axilaris medial kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. ICS V linea midclavicula kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. ICS V linea axilaris anterior dextra kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "An. J, 16 tahun, datang dibawa oleh warga sekitar ke IGD RS setelah KLL. Pasien tidak sadarkan diri. Setelah diperiksa, ternyata pasien mengalami syok hipovolemik akibat perdarahan dari fraktur terbuka yang dialami. Pasien harus segera dioperasi CITO namun kedua orang pasien tidak bisa dihubungi. Pihak yang memberikan persetujuan tindakan untuk pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunggu orang tua korban datang dan memberi persetujuan → tidak bisa, terlalu lama, butuh tindakan CITO",
+        "B": "Pasien sendiri → tidak sadarkan diri",
+        "C": "Adik kandung pasien → pasien 16 tahun, adik pasien juga di bawah umur",
+        "D": "Tidak perlu persetujuan karena tindakan life saving",
+        "E": "Polisi → tidak ada hubungan SKDI 4A"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kondisi syok hipovolemik akibat perdarahan fraktur terbuka merupakan kegawatdaruratan bedah yang mengancam nyawa jika tidak segera ditangani. Apabila orang tua atau wali sah pasien anak tidak dapat dihubungi, dokter dapat langsung menjalankan tindakan life-saving tanpa menunggu persetujuan tertulis terlebih dahulu. Dokumentasi klinis tetap dicatat lengkap dan penjelasan kepada orang tua diberikan segera setelah wali berhasil dihubungi atau hadir di rumah sakit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penundaan tindakan demi menunggu kedatangan orang tua berisiko fatal karena pasien sedang mengalami perdarahan aktif dan syok hipovolemik.",
+        "B": "SALAH. Pasien tidak sadarkan diri dan masih berstatus anak (16 tahun), sehingga tidak dapat dimintai persetujuan tindakan kedokteran.",
+        "C": "SALAH. Adik kandung pasien yang juga masih di bawah umur tidak cakap hukum untuk memberikan persetujuan tindakan medis.",
+        "D": "BENAR. Pada keadaan gawat darurat yang mengancam jiwa, tindakan penyelamatan nyawa seperti operasi cito dilakukan segera tanpa memerlukan persetujuan terlebih dahulu dari wali yang berhalangan hadir.",
+        "E": "SALAH. Pihak kepolisian bukan keluarga atau wali sah pasien sehingga tidak berwenang menandatangani persetujuan tindakan medis."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun dibawa ke IGD setelah hampir seluruh tubuhnya terbakar karena tersengat listrik 1 jam SMRS. Pemeriksaan fisik didapatkan TD: 70/50 mmHg, N: 140x/menit, RR: 40x/menit, S: 36,9oC. Pada pemeriksaan status lokalis didapatkan luka bakar dengan dasar merah tanpa bula pada bagian wajah, dada dan punggung. Pada kedua lengan dan kaki tampak luka bakar dengan dasar pucat dan bula (+). Jalur napas dan pernapasan tidak ada masalah. Apakah tatalaksana awal yang harus dilakukan oleh petugas IGD?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasang oksigen",
+        "B": "Pasang intubasi dan siapkan ruang operasi",
+        "C": "Pasang kateter",
+        "D": "Hitung kebutuhan cairan sesuai baxter",
+        "E": "Pasang infus dan loading cairan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah E (Pasang infus dan loading cairan). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Pasang infus dan loading cairan dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasang oksigen kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Pasang intubasi dan siapkan ruang operasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Pasang kateter kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Hitung kebutuhan cairan sesuai baxter kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Pasang infus dan loading cairan merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pria berusia 25 tahun dibawa ambulance ke IGD RS dengan keluhan nyeri perut sejak 1 jam yang lalu setelah mengalami kecelakaan lalu lintas. Pasien tidak dapat BAK. Perut pasien terbentur trotoar dengan kencang. Pemeriksaan tanda vital didapatkan TD 130/80, HR 100x, RR 18x, suhu afebris. Pemeriksaan fisik didapatkan terdapat darah pada meatus urethra, hematoma suprapubik, dan pemeriksaan radiologis didapatkan sebagai berikut: Apakah tatalaksana yang paling tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sistotomi",
+        "B": "Pungsi suprapubik",
+        "C": "Kontrol perdarahan",
+        "D": "Repair laparoscopic",
+        "E": "Kateter Foley"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Repair laparoscopic). Ringkasan klinis: Ruptur Buli DefinisiDefinisi ;  Sering berkaitan dengan fraktur pelvis ;  Bagian kubah kandung kemih (dome) merupakan daerah terlemah dan tersering mengalami ruptur Gejala Klinis Gejala Klinis ;  Gross Hematuria ;  Distensi abdomen ;  Jejas pada suprapubik ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sistotomi kurang tepat pada kasus ini (tidak tepat).",
+        "B": "SALAH. Pungsi suprapubik kurang tepat pada kasus ini (tidak tepat).",
+        "C": "SALAH. Kontrol perdarahan kurang tepat pada kasus ini (tidak tepat).",
+        "D": "BENAR. Repair laparoscopic merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Kateter Foley kurang tepat pada kasus ini (untuk ruptur buli ekstraperitoneal)."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 38 tahun dibawa ke IGD dengan kondisi tidak sadarkan diri setelah kecelakaan lalu lintas 1 jam lalu. Pasien mengendarai motor dengan kecepatan tinggi dan menabrak pembatas jalan. Pada primary survey, suara napas mengorok, RR 36 dan saturasi 85%. Pada pemeriksaan ditemukan jejas pada leher dan kepala. Apakah tindakan awal yang sesuai untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan manuver head tilt dan chin lift → tidak dilakukan pada kecurigaan cedera cervical",
+        "B": "Mmberikan oksigenasi 8 lpm dengan NRM → setelah manuver airway",
+        "C": "Melakukan manuver jaw thrust",
+        "D": "Pemasangan IV line 2 jalur dan loading kristaloid → setelah manuver airway",
+        "E": "Melakukan dekompresi jarum → untuk kecurigaan tension pneumothorax SKDI 4A Tatalaksana: Melakukan manuver jaw thrust"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Suara napas mengorok pada pasien tidak sadarkan diri pascakecelakaan menunjukkan obstruksi jalan napas atas oleh lidah, sedangkan jejas di kepala dan leher mewajibkan kewaspadaan terhadap cedera servikal. Sesuai prinsip ATLS, urutan prioritas dimulai dari *Airway with cervical spine protection*. Manuver *jaw thrust* menjadi tindakan awal pilihan untuk membuka jalan napas sebelum melanjutkan pemberian oksigen dan pemasangan penyangga leher.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Head tilt-chin lift menyebabkan ekstensi leher yang berbahaya pada pasien dengan kecurigaan fraktur servikal.",
+        "B": "SALAH. Oksigenasi diberikan setelah obstruksi jalan napas diatasi terlebih dahulu agar oksigen dapat mencapai paru secara efektif.",
+        "C": "BENAR. Manuver jaw thrust membebaskan jalan napas akibat jatuhnya pangkal lidah tanpa menggerakkan tulang leher pada pasien trauma dengan jejas kepala-leher.",
+        "D": "SALAH. Akses intravena dan loading kristaloid termasuk manajemen sirkulasi yang dilakukan setelah airway dan breathing stabil.",
+        "E": "SALAH. Dekompresi jarum ditujukan untuk tension pneumothorax dan tidak terdapat tanda klinisnya pada kasus ini."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki usia 48 tahun datang dengan keluhan dada berdebar sejak 2 jam yang lalu. Pada pemeriksaan fisik didapatkan Nadi 155x/m lemah, TD 60/40 mmHg, RR 28 x/m. EKG menunjukkan gelombang ventrikular teratur. Tatalaksana yang tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Defibrilasi 300 J",
+        "B": "Kardioversi 100 J",
+        "C": "Amiodarone",
+        "D": "Lidocaine",
+        "E": "Verapamil"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kardioversi 100 J). Ringkasan klinis: Seorang laki-laki usia 48 tahun datang dengan keluhan dada berdebar sejak 2 jam yang lalu. Pada pemeriksaan fisik didapatkan Nadi 155x/m lemah, TD 60/40 mmHg, RR 28 x/m. EKG menunjukkan gelombang ventrikular teratur. Tatalaksana yang tepat pada pasien adalah? KATA KUNCI DIAGNOSIS KERJA: Symptomatic ventricular tachycardia with pulse JAWABAN Kardioversi 100 J ;  Gambaran = kompleks QRS lebar (durasi QRS > 0,12 detik). ;  Nadi >100x/menit. ;  Klasifikasi: ;  Sustained vs non-sustained ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Defibrilasi 300 J kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Kardioversi 100 J merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Amiodarone kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Lidocaine kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Verapamil kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang anggota parlemen diduga terlibat dalam kasus dugaan pemalsuan surat keterangan sakit. Demi kepentingan peradilan, rumah sakit tempat terduga melakukan pemeriksaan diminta untuk membukakan berkas rekam medis pasien. Maka sesuai Permenkes no. 269/Menkes/PER/III/2008 tentang rekam medis, tindakan yang tepat dilakukan oleh rumah sakit adalah….",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menanyakan dahulu persetujuan dari pasien",
+        "B": "Memberikan rekam medis secara lisan",
+        "C": "Memberikan rekam medis secara tertulis",
+        "D": "Menolak karena rekam medis pasien bersifat rahasia",
+        "E": "Memberikan resume medis pasien"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Memberikan resume medis pasien). Ringkasan klinis: PERMENKES NO 269/MENKES/PER/III/2008 TENTANG REKAM MEDIS REKAM MEDIS SOALSOAL Seorang laki-laki berusia 35 tahun dibawa keluarganya setelah mengalami kecelakaan lalu lintas. Menurut keluarganya dada sebelah kiri pasien membentur bagian setir mobil dan pasien merasakan nyeri pada bagian tersebut. Pada pemeriksaan tanda vital TD 100/60 mHg, HR 100x/menit RR 25x/menit, suhu afebris.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menanyakan dahulu persetujuan dari pasien kurang tepat karena Tamponade jantung Trias beck.",
+        "B": "SALAH. Memberikan rekam medis secara lisan kurang tepat karena Syok obstruktif Gangguan hemodinamik akibatbendungan aliran balik vena.",
+        "C": "SALAH. Memberikan rekam medis secara tertulis kurang tepat karena Open pneumothorax Sucking chest wound.",
+        "D": "SALAH. Menolak karena rekam medis pasien bersifat rahasia kurang tepat karena Hemothorax Perkusi redup.",
+        "E": "BENAR. Memberikan resume medis pasien merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang laki-laki berusia 15 tahun diantar ambulance ke IGD setelah mengalami kecelakaan 30 menit yang lalu. Pasien datang dengan tidak sadarkan diri. Pemeriksaan fisik ditemukan GCS pasien E1V1M3 dan terdapat hematom pada area cervical dan temporal kanan. Dokter mendengar suara snoring pada pasien. Apakah tatalaksana awal pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Head tilt Chin Lift",
+        "B": "Suction",
+        "C": "Pemasangan IV Line",
+        "D": "Pemberian Oksigen",
+        "E": "Jaw Trust"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Gangguan Airway\n• Adanya cairan atau material semisolid di jalan\nnapas → tatalaksana dengan suctionGurgling\n• Faring tertutup sebagian (oleh soft palate atau\nepiglottis) → tatalaksana dengan OPASnoring\n• Suara yang dihasilkan akibat spasme laring\n(sering terjadi pada trauma inhalasi) →\ntatalaksana dengan intubasi\nCrowing\n\nAirway Manoeuvre\nPrecautions :\n• Jejas di atas clavicula\n• Trauma maxilofacial\n• Jatuh dari ketinggian >5 m\nHead Tilt\nJaw Thrust\nChin Lift",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kontraindikasi, ada jejas di atas clavicula",
+        "B": "SALAH. untuk suara gurgling",
+        "C": "SALAH. bukan tatalaksana airway",
+        "D": "SALAH. bukan tatalaksana airway",
+        "E": "BENAR. Jaw Trust merupakan jawaban yang paling tepat."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pasien perempuan berusia 42 tahun datang ke IGD rumah sakit dalam kondisi tidak sadar setelah mengalami kecelakaan. Pasien sudah bercerai dan memiliki 1 orang anak berusia 15 tahun. Pada saat itu di IGD hanya terdapat anak, paman, dan ayah dari pasien. Maka jika ingin memberitahu rencana Tindakan operasi, orang yang paling tepat dalam konteks tersebut adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anak pasien",
+        "B": "Ibu pasien",
+        "C": "Ayah pasien",
+        "D": "Paman pasien",
+        "E": "Semua salah"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Ayah pasien). Ringkasan klinis: YANG BERKOMPETEN ;  Pada prinsipnya yang berhak memberikan persetujuan/ penolakan tindakan medis = pasien yang bersangkutan. Namun, apabila pasien tidak dalam kondisi yang stabil → persetujuan/penolakan tindakan medis dapat diberikan oleh keluarga terdekat. ;  Jika pasien adalah anak-anak/orang yang tidak sadar → penjelasan diberikan kepada keluarganya/yang mengantar. ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anak pasien kurang tepat karena Diprioritaskan orang tua >> anak kandung.",
+        "B": "SALAH. Ibu pasien kurang tepat karena Saat itu sedang tidak ada di IGD.",
+        "C": "BENAR. Ayah pasien merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Paman pasien kurang tepat karena Diprioritaskan orang tua >> saudara kandung.",
+        "E": "SALAH. Semua salah kurang tepat karena Yanng paling benar : Ayah pasien."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Pasien post KLL dibawa ke UGD dengan keluhan keluar cairan urin bercampur dengan darah, setelah dilakukan pemeriksaan retrograde cystogram , didapatkan gambaran sebagai berikut. Penatalaksanaan pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penjahitan Buli",
+        "B": "Repair Laparoskopi",
+        "C": "Laparotomi",
+        "D": "Kateter Foley 7-14hari",
+        "E": "Operasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kateter Foley 7-14hari). Ringkasan klinis: A. Kateter Foley 7-14hari Keyword: ; cairan urin bercampur dengan darah ; setelah dilakukan pemeriksaan retrograde cystogram Diagnosa pasien ini? Ruptur Buli ;  Ruptur Buli Intraperitoneal ;  Cedera dinding perut yang mengakibatkan ruptur intraperitoneal kandung kemih yang penuh ;  Kandung kemih ruptur ;  Rongga perut kemasukan urin dan darah ;  Tidak terdapat perdarahan retroperineal kecuali bila terjadi trauma tulang panggul → Laparotomi Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC Ruptur Buli ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penjahitan Buli tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Repair Laparoskopi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Laparotomi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "BENAR. Kateter Foley 7-14hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Operasi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2019 Pasien post KLL dibawa ke UGD dengan keluhan keluar cairan urin bercampur dengan darah, setelah dilakukan pemeriksaan retrograde cystogram , didapatkan gambaran sebagai berikut. Penatalaksanaan pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Repair Laparoskopi",
+        "B": "Kateter Foley 7-14hari",
+        "C": "Laparotomi",
+        "D": "Penjahitan Buli",
+        "E": "Operasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Kateter Foley 7-14hari). Ringkasan klinis: A. Kateter Foley 7-14hari Keyword: ; cairan urin bercampur dengan darah ; setelah dilakukan pemeriksaan retrograde cystogram Diagnosa pasien ini? Ruptur Buli ;  Ruptur Buli Intraperitoneal ;  Cedera dinding perut yang mengakibatkan ruptur intraperitoneal kandung kemih yang penuh ;  Kandung kemih ruptur ;  Rongga perut kemasukan urin dan darah ;  Tidak terdapat perdarahan retroperineal kecuali bila terjadi trauma tulang panggul → Laparotomi Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC Ruptur Buli ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Repair Laparoskopi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "BENAR. Kateter Foley 7-14hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Laparotomi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "SALAH. Penjahitan Buli tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. Operasi tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki 58 tahun dibawa ke IGD RS setelah mengalami kecelakaan mobil dengan dada terbentur stir mobil ketika menabrak trotoar. Pemeriksaan tanda vital TD: 140/90mmHg, N: 112x/menit, RR: 26x/menit, T: 36oC. Pemeriksaan primary survey tidak ditemukan kelainan. Pada pemeriksaan fisik ditemukan adanya jejas pada dada kiri disertai dengan segmen costae 4,5,6, sinistra tampak masuk ke dalam saat pasien inspirasi dan menonjol keluar saat pasien ekspirasi. Apakah tatalaksana yang dapat dilakukan seorang dokter umum pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suportif",
+        "B": "Pericardiocentesis",
+        "C": "Needle thoracocentesis",
+        "D": "Pemasangan WSD",
+        "E": "Plester 3 sisi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah A (Suportif). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Suportif dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Suportif merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Pericardiocentesis kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Needle thoracocentesis kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Pemasangan WSD kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Plester 3 sisi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Ilmu Bedah - Toraks & Trauma",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun diantar ke IGD setelah kecelakaan lalu lintas mobil 30 menit lalu dengan dada terbentur setir. Pasien sadar penuh dan mengeluh sesak napas. Pemeriksaan fisik menunjukkan hematom luas pada hemitoraks kiri tanpa krepitasi. Foto toraks menunjukkan udara di rongga pleura dengan kolaps paru kiri sebesar 10%. Apakah tatalaksana yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi dan oksigenisasi",
+        "B": "Pemasangan WSD (Water Sealed Drainage)",
+        "C": "Perikardiosintesis",
+        "D": "Needle thoracocentesis",
+        "E": "Torakotomi emergensi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami pneumotoraks traumatik kecil (kolaps paru 10%) dengan kondisi hemodinamik/kesadaran stabil tanpa tanda tension pneumothorax. Pada pneumotoraks traumatik kecil (<15–20%) yang stabil dan asimtomatik/ringan, observasi ketat dengan suplementasi oksigen aliran tinggi (untuk mempercepat reabsorpsi udara pleura) serta evaluasi klinis/radiologis serial merupakan pendekatan yang tepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pneumotoraks kecil (10%) yang stabil tanpa tanda tension dapat ditatalaksana dengan observasi ketat dan pemberian oksigen.",
+        "B": "SALAH. Pemasangan WSD/chest tube diindikasikan pada pneumotoraks berukuran besar, simtomatik berat, tension pneumothorax pasca-dekompresi, atau pneumotoraks yang memburuk/gagal observasi.",
+        "C": "SALAH. Perikardiosintesis dilakukan untuk tamponade jantung, bukan udara pada rongga pleura.",
+        "D": "SALAH. Needle thoracocentesis (dekompresi jarum) diindikasikan untuk tension pneumothorax darurat, bukan pneumotoraks kecil stabil 10%.",
+        "E": "SALAH. Torakotomi emergensi diindikasikan pada perdarahan masif/syok hemoragik persisten atau trauma toraks berat tertentu, bukan pneumotoraks kecil stabil 10%."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang bayi perempuan berusia 4 bulan dibawa ke IGD RS dengan keluhan sesak nafas. Sesak nafas terjadi 15 menit yang lalu setelah minum ASI. Pemeriksaan HR 140, RR 60, sianosis (+) dibibir. Dokter menduga adanya sumbatan jalan nafas akibat tersedak. Apakah penanganan pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Back blow",
+        "B": "Finger swab",
+        "C": "Heimlich manuver",
+        "D": "Chest thrust",
+        "E": "CPR"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sumbatan Benda Asing\n510\nLaring Trakea Bronkus\nSesak, rasa tercekik, stridor Batuk, audible slap, palpatory thud Batuk, wheezing, suara napas menurun\nLOKASI\n\nSumbatan Benda Asing\nTATALAKSANA\nBATUK EFEKTIF\nBantu Korban\nuntuk Batuk\nAwasi Tanda\nPenurunan Kesadaran\nBATUK TIDAK EFEKTIF\nTIDAK SADAR SADAR\nANAK DEWASA\nRJPBuka Jalan Napas\n5x Napas Buatan\nRJP\n<1 THN >1 THN DEWASA OBESITAS\n& HAMIL\nChest\nThrust\n5x back\nblow\n5x chest\nthrust\n5x\nabdominal\nthrust\n5x\nabdominal\nthrust\n5x back\nblow\n5x back\nblow",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Back blow merupakan jawaban yang paling tepat.",
+        "B": "SALAH. bila ada benda asing dimulut",
+        "C": "SALAH. dewasa",
+        "D": "SALAH. apabila 5x back blow gagal",
+        "E": "SALAH. tidak sadar 512"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Ilmu Bedah - Luka Bakar & Trauma",
+      "pertanyaan": "Seorang pria berusia 24 tahun datang ke IGD dengan luka bakar akibat petasan 1 jam yang lalu. Pasien sadar penuh dengan TD 120/70 mmHg, HR 98x/menit, RR 22x/menit, suhu afebris. Pemeriksaan fisik menunjukkan eritema, bula luas, dan nyeri hebat pada seluruh lengan kanan dan dada depan. Berat badan pasien 60 kg. Berapa jumlah cairan yang diberikan pada pasien dalam 8 jam pertama menurut rumus Parkland?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "1.080 ml",
+        "B": "5.400 ml",
+        "C": "4.320 ml",
+        "D": "2.160 ml",
+        "E": "8.640 ml"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berdasarkan Rule of Nines pada dewasa, seluruh lengan kanan bernilai 9% TBSA dan dada depan (anterior chest) bernilai 9% TBSA, sehingga total luas luka bakar adalah 18% TBSA. Rumus Parkland: Kebutuhan cairan 24 jam = 4 ml x BB (kg) x %TBSA = 4 x 60 x 18 = 4.320 ml. Separuhnya (50%) diberikan dalam 8 jam pertama terhitung sejak waktu kejadian luka bakar: 4.320 ml / 2 = 2.160 ml.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 1.080 ml adalah seperempat dari kebutuhan total 24 jam (4.320 ml / 4), bukan porsi 8 jam pertama.",
+        "B": "SALAH. 5.400 ml berasal dari perhitungan luas area yang tidak sesuai (misalnya 22,5% TBSA).",
+        "C": "SALAH. 4.320 ml adalah total kebutuhan cairan selama 24 jam penuh, bukan hanya 8 jam pertama.",
+        "D": "BENAR. Total kebutuhan 24 jam adalah 4 x 60 kg x 18% = 4.320 ml, sehingga 50% yang diberikan dalam 8 jam pertama adalah 2.160 ml.",
+        "E": "SALAH. 8.640 ml merupakan dua kali lipat kebutuhan total 24 jam."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang perempuan berusia 40 tahun dibawa ke IGD RS setelah ditusuk oleh orang tidak dikenal. Pasien merasakan nyeri dada kanan dan sesak napas. Pasien sadar penuh. Pemeriksaan tanda vital BP 110/70, HR 110x, RR 26, suhu afebris. Pemeriksaan fisik didaparkan adanya luka terbuka denganperkiraan ukuran 4x1x5cm setinggi ICS 4 hemithorax dextra, sucking chest wound (+). Perkusi hipersonor dan suara napas menurun pada hemothorax dextra. Apakah tatalaksana yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "WSD",
+        "B": "Perikardiosintesis",
+        "C": "Needle decompression",
+        "D": "Hecting situasional",
+        "E": "Plester 3 sisi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Banding\nAkumulasi Udara di Cavum Pleura\nTraumatik\nSimple Open Tension\nNon Traumatik\nPrimer Sekunder\nTanda vital dbn Sucking Chest Wound Deviasi Trakea & Hipotensi Asthenic Body Habitus Komplikasi Penyakit Paru\nTerapi\nAwal\nNeedle\nDecom\nPlester 3\nsisi\nNeedle\nDecom\nTerapi\nDefinitif WSD",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. WSD merupakan jawaban yang paling tepat.",
+        "B": "SALAH. untuk cardiac tamponade",
+        "C": "SALAH. tatalaksana awal untuk tension dan simple pneumothorax",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. untuk tatalaksana awal"
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang ibu hamil berusia 25 tahun datang dengan keluhan nyeri saat berkemih sejak 2 hari SMRS. Pasien juga mengeluh kencing yang tak tertahankan. Pemeriksaan tanda vital ditemukan TD: 120/85 mmHg, N: 85x/menit, RR: 22x/menit, T: 37,9oC. Hasil pemeriksaan fisik didapatkan nyeri tekan di bagian perut bagian bawah. Dari kultur urin pasien, didapatkan jumlah bakteri 107 CFU/mL. Apa tatalaksana farmakologis yang tepat pada kasus ini jika pasien diketahui alergi terhadap obat golongan penicillin ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ampicilin",
+        "B": "Cefadroxil",
+        "C": "Gentamicin",
+        "D": "Tetrasiklin",
+        "E": "Amoxicillin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Cefadroxil) (ISK ibu hamil). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Cefadroxil dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ampicilin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Cefadroxil merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Gentamicin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Tetrasiklin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Amoxicillin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki terjatuh dari tangga rumahnya yang sedang turun terburu-buru dan tidak sadarkan diri. Pemeriksaan tanda vital TD: 110/70mmHg, N: 80x/menit, RR: 27x/menit, T: 36,7oC. Tampak darah mengalir dari pelipis, keluar darah dari hidung dan nafasnya berbunyi. Setelah dilakukan manuver jaw thrust, suara nafas normal. Orangtua sudah membebat luka di pelipisnya dan menyumbat dengan kapas dihidungnya. Apa tindakan selanjutnya yang bisa dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menekan perdarahan",
+        "B": "Mencari jejas selain di pelipis",
+        "C": "Pasang ETT",
+        "D": "Pertahankan jaw thrust",
+        "E": "Oksigenisasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Mencari jejas selain di pelipis) (Exposure). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Mencari jejas selain di pelipis dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menekan perdarahan kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Mencari jejas selain di pelipis merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Pasang ETT kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Pertahankan jaw thrust kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Oksigenisasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Perempuan usia 34 tahun datang ke IGD setelah kecelakaan terjatuh dari sepeda motor dan terdapat luka lecet dan gesek di kaki seperti pada gambar. Apakah penatalaksanaan awal pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bebat luka",
+        "B": "Cuci dengan larutan povidon iodine",
+        "C": "Cuci dengan larutan permanganat",
+        "D": "Cuci dengan larutan NaCl 0,9%",
+        "E": "Cuci dengan alkohol"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Cuci dengan larutan NaCl 0,9%). Ringkasan klinis: Perempuan usia 34 tahun datang ke IGD setelah kecelakaan terjatuh dari sepeda motor dan terdapat luka lecet dan gesek di kaki seperti pada gambar. Apakah penatalaksanaan awal pada pasien? KATA KUNCI TOPIK PEMBAHASAN:Perawatan Luka JAWABAN A. Cuci dengan larutan NaCl0,9% PEMBAHASAN TOPIK PEMBAHASAN:Perawatan Luka 1. Brunicardi F, Andersen D, Schwartz S. Schwartz's principles of surgery. New York: McGraw-Hill Education; 2015. ;  Apa saja yang diperhatikan pada luka? ;  Dalamnya ;  konfigurasinya ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bebat luka kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Cuci dengan larutan povidon iodine kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Cuci dengan larutan permanganat kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini.",
+        "D": "BENAR. Cuci dengan larutan NaCl 0,9% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Cuci dengan alkohol kurang tepat dan tidak sesuai dengan diagnosis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Seorang perawat A mengambil obat gol. Penicillin dan menyuntikan kepada pasien, perawat B yang melihat , ingat pasien tersebut alergi terhadap penicillin namun obat sudah terlanjur dimasukkan, segera ia menyuruh perawat A yang sudah terlanjur menyuntikkan untuk memberi anti dotum nya.Kejadian itu disebut dengan ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kejadian potensi cedera",
+        "B": "Kejadian sentinel",
+        "C": "Kejadian tidak diharapkan",
+        "D": "Kejadian nyaris cedera",
+        "E": "Kejadian tidak cedera"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kejadian tidak cedera). Ringkasan klinis: B. Kejadian tidak cedera Keyword: ;  pasien tersebut alergi terhadap penicillin namun obat sudah terlanjur dimasukkan, segera ia menyuruh perawat A yang sudah terlanjur menyuntikkan untuk memberi anti dotum nya. → Sudah terpapar → “peringanan” , diketahu secara dini dan diberi antidotum Kejadian itu disebut dengan ? ;  Kejadian Tidak Diharapkan (KTD) / Adverse Event ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian potensi cedera tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. Kejadian sentinel tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Kejadian tidak diharapkan tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "D": "SALAH. Kejadian nyaris cedera tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "BENAR. Kejadian tidak cedera merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria usia 17 tahun datang dengan keluhan nyeri hebat pada lutut kanan sejak 8 jam terakhir. Sebelumnya, pasien mengatakan sempat jatuh saat bermain sepak bola 3 hari lalu. Pada pemeriksaan fisik didapatkan TD: 120/90 mmHg, N: 110x/menit, RR: 20x/menit, S: 36,9oC. pada pemeriksaan status lokalis lutut kanan didapatkan adanya pembengkakan, kemerahan. Setelah itu dilakukan pemeriksaan penunjang McMurray test dan didapatkan adanya ruptur meniscus lateral. Apakah terapi awal yang tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan NSAID dan kompres air hangat",
+        "B": "Berikan steroid",
+        "C": "PRICE",
+        "D": "Kompres air hangat",
+        "E": "Berikan NSAID"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah C (PRICE). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan PRICE dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berikan NSAID dan kompres air hangat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Berikan steroid kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. PRICE merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Kompres air hangat kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Berikan NSAID kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki usia 50 tahun datang ke puskesmas dengan keluhan nyeri sendi lutut kanannya. Nyeri dirasakan hilang timbul, memberat dengan aktivitas dan membaik dengan istirahat. Keluhan disertai dengan kekakuan sendi selama 30 menit pada pagi hari setelah bangun tidur. Saat sendi di gerakan berbunyi kretak. Pada pemeriksaan fisik didapatkan tanda-tanda vital dalam batas normal. Status lokalis didapatkan bengkak, kemerahan, teraba hangat, dan nyeri tekan. Apakah tatalaksana yang dapat diberikan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prednison",
+        "B": "Glukosamin",
+        "C": "Antalgin",
+        "D": "Aspirin",
+        "E": "Meloksikam"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus Ilmu Bedah ini, jawaban yang paling tepat adalah E (Meloksikam). Temuan klinis utama pada skenario secara langsung mendukung pilihan Meloksikam dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prednison kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Glukosamin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Antalgin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Aspirin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Meloksikam merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang anak laki-laki berusia 3 tahun dibawa ke IGD RS oleh ibunya dengan keluhan ujung kemaluan bengkak dan sakit terutama ketika BAK. Pasien mempunyai kebiasaan sering menarik ujung kemaluannya saat BAK dan saat ini tidak dapat dikembalikan. Pemeriksaan ditemukan edema pada glans penis, dan preputium menjepit pada korona penis. Apakah tatalaksana yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik",
+        "B": "Antiinflamasi",
+        "C": "Sirkumsisi CITO",
+        "D": "Reduksi manual",
+        "E": "Kompres dingin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Fimosis & Parafimosis\n539\nFIMOSIS PARAFIMOSIS\nBukan emergensi Kasus Emergensi\nPreputium tidak bisa ditarik\nkebelakang\nPreputium tidak bisa ditarik kembali\n– terjepit dan edema\nTanda Klinis : ujung penis\nmenggembung\nTanda Klinis : edema, terdapat\ncincin konstriksi – iskemia dan\nnekrosis\nTatalaksana definitif : sirkumsisi\nelektif\nTatalaksana : kompres, sirkumsisi\ncito\n4 3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "SALAH. tidak tepat",
+        "C": "BENAR. Sirkumsisi CITO merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. untuk tatalaksana awal"
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Pasien laki-laki 53 tahun datang ke IGD dengan keluhan kencing tidak lampias. Keluhan dirasakan sejak 1 minggu terakhir. Keluhan disertai nyeri pinggang kanan yang dirasakan hilang timbul, keluhan juga disertai menjalar sampai ke sekitar pusar. Riwayat trauma disangkal. Pemeriksaan fisik TD: 110/80mmHg, N: 89 kali/menit, RR: 18 kali/menit, T: 36.6OC. Pemeriksaan x-ray tampak gambaran radioopaq setinggi thoracal XII kanan ukuran 3 mm. Bagaimana penatalaksanaan untuk kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ESWL",
+        "B": "Alfa blocker",
+        "C": "PNL",
+        "D": "URS",
+        "E": "Open surgery"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Alfa blocker). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Alfa blocker dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ESWL kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Alfa blocker merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. PNL kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. URS kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Open surgery kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang perempuan 35 tahun datang dengan keluhan nyeri sendi jari kedua tangan sejak 2 bulan yang lalu disertai dengan kekakuan di pagi hari yang berlangsung lebih dari 1 jam. Nyeri membaik ketika dibuat aktivitas. Pemeriksaan fisik TTV dalam batas normal, suhu 37.8°C, hiperemi MCP I dan II dextra dan sinistra. Hasil pemeriksaan laboratorium ANA test (+) dan Rheumatoid factor (+), asam urat 5.2 mg/dl. Apa tatalaksana yang paling tepat untuk pasien saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Allopurinol + Na diclofenac",
+        "B": "Kolkisin + indometasin",
+        "C": "Paracetamol",
+        "D": "Meloksikam",
+        "E": "Metilprednisolon + methotrexate"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada kasus Ilmu Bedah ini, jawaban yang paling tepat adalah E (Metilprednisolon + methotrexate). Temuan klinis utama pada skenario secara langsung mendukung pilihan Metilprednisolon + methotrexate dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Allopurinol + Na diclofenac kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Kolkisin + indometasin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Paracetamol kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Meloksikam kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "BENAR. Metilprednisolon + methotrexate merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Seorang laki laki berusia 35thn dibawa ke IGD setelah mengalami luka bakar akibat ledakan gas LPG. Pasien mengatakan kejadiannya sekitar 1 jam SMRS. Pada pemeriksaan fisik didapatkan luas luka bakar grade II-III 25%. BB pasien 80kg. Berapakah cairan yang harus diberikan berdasarkan formula baxter dalam 8 jam pertama?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "4000 ml",
+        "B": "3600 ml",
+        "C": "5600 ml",
+        "D": "7200 ml",
+        "E": "8000 ml"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (4000 ml). Ringkasan klinis: B. 4000 Keyword: ;  ditemukan luka bakar grade II-III 25%. ;  BB pasien 80kg. Berapa cairan yang harus diberikan berdasar formula baxter dalam 8 jam pertama? →50% dari total cairan (50% x 4 x 80 kg x 25) →50% x 8000 ml = 4000 mL Formula Baxter Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC ;  Dewasa : RL 4cc x BB x % luas Luka Bakar / 24jam ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. 4000 ml merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. 3600 ml kurang tepat karena tidak tepat.",
+        "C": "SALAH. 5600 ml kurang tepat karena tidak tepat.",
+        "D": "SALAH. 7200 ml kurang tepat karena tidak tepat.",
+        "E": "SALAH. 8000 ml kurang tepat karena total cairan 24 jam."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Pasien laki-laki 47 tahun datang ke IGD RS dengan keluhan nyeri perut, kembung dan tidak bisa BAB sejak 3 hari yang lalu. Dari pemeriksaan fisik didapatkan TD: 130/90 mmHg, N: 92x/menit, RR: 20x/menit, T: 36,9oC. Pemeriksaan abdomen didapatkan gambaran darm contour (+), darm steifung (+) dan bising usus meningkat. Pemeriksaan penunjang BNO 3 posisi ditemukan gambaran step ladder dan herring bone appearance. Apakah tatalaksana awal yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasang NGT",
+        "B": "Pasang oksigen",
+        "C": "Pasang kateter urin",
+        "D": "Pasang OPA",
+        "E": "Laparotomi eksplorasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah A (Pasang NGT). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Pasang NGT dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasang NGT merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "B": "SALAH. Pasang oksigen kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "SALAH. Pasang kateter urin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Pasang OPA kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Laparotomi eksplorasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang perempuan usia 20 tahun diantar ke IGD puskesmas dengan penurunan kesadaran 2 jam setelah tabrakan bermotor kecepatan tinggi. Pemeriksaan tanda vital TD: 70/palpasi, N: 100x/menit, RR: 25x/menit, T: 36,6oC. Tampak ada deformitas pada femur dan perdarahan aktif. Setelah dilakukan bebat tekan pada perdarahan, dokter gagal melakukan pemasangan infus melalui vena perifer. Cara apakah yang dilakukan untuk resusitasi pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasang infus secara vena seksi",
+        "B": "Pasang infus intraoseus",
+        "C": "Berikan minum oralit per oral saja",
+        "D": "Pasang NGT lalu berikan cairan sebanyak-banyaknya",
+        "E": "Pasang bidai untuk immobilisasi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Pasang infus intraoseus). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Pasang infus intraoseus dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasang infus secara vena seksi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Pasang infus intraoseus merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Berikan minum oralit per oral saja kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Pasang NGT lalu berikan cairan sebanyak-banyaknya kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Pasang bidai untuk immobilisasi kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "© FDI2020 Wanita 25thn dibawa ke IGD setelah terperangkap dalam kebakaran gedung. Pasien mengalami luka bakar 65% grade II-III . BB 45kg. Berapa cairan yang harus diberikan berdasarkan formula baxter dalam 8 jam pertama?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "3600",
+        "B": "7200",
+        "C": "4500",
+        "D": "5500",
+        "E": "3500"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (4500). Ringkasan klinis: C. 4500 Keyword: ;  luka bakar 65% grade II-III . ;  BB 45 Berapa cairan yang harus diberikan berdasar formula baxter dalam 8 jam pertama? → 4 x 50 (maks Luka Bakar) x 45 x ½ Formula Baxter Buku Ajar Ilmu Bedah, ed. Hidayat S., de Jong. EGC ;  Dewasa : RL 4cc x BB x % luas Luka Bakar / 24jam ;  Anak : RL : Dextran = 17 : 3 2 cc x BB x % luas Luka Bakar + Kebutuhan Faali Kebutuhan Faali : < 1thn : BB x 100cc 1-3thn : BB x 75cc 3-5thn : BB x 50cc ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 3600 tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "B": "SALAH. 7200 tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "BENAR. 4500 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. 5500 tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. 3500 tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki, usia 78 tahun, dibawa ke IGD dengan keluhan nyeri hebat pada panggul kanan dan kaki kanan tidak dapat digerakkan setelah terjatuh dari tangga 1 jam yang lalu. Pasien selama ini memiliki pola hidup sedentary activities. Pada pemeriksaan fisik TTV dalam batas normal, didapatkan krepitasi pada sendi panggul dextra. Pada foto didapatkan fraktur os coxae dan collum femur dextra. Terapi yang dapat digunakan untuk menekan aktivitas osteoklas dan merangsang osteoblas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Vitamin D",
+        "B": "Calcitriol",
+        "C": "Zolendronat",
+        "D": "Osteocalcin",
+        "E": "Suplementasi calcium"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada kasus Ilmu Bedah ini, jawaban yang paling tepat adalah C (Zolendronat). Temuan klinis utama pada skenario secara langsung mendukung pilihan Zolendronat dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi UKMPPD.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vitamin D kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "SALAH. Calcitriol kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "C": "BENAR. Zolendronat merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "D": "SALAH. Osteocalcin kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Suplementasi calcium kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 60
+    }
+  ]
+}

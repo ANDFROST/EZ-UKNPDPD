@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-diagnosis-28-bedah-akut-abdomen",
+    "judul": "SKDI Diagnosis Paket 28: Diagnosis Bedah, Akut Abdomen & Muskuloskeletal (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Diagnosis",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Diagnosis Bedah, Akut Abdomen & Muskuloskeletal) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki usia 40 seorang supir bus dilarikan ke IGD rumah sakit setelah mengalami kecelakaan di jalan tol 2 jam yang lalu. Pasien mengeluhkan nyeri perut yang hebat yang dirasakan menjalar hingga ke bahu sebelah kiri. Kesadaran tampak turun. Tanda vital TD 90/60 mmHg, N 118x/menit, P 26x/menit, S 37 C. Inspeksi tampak perut distensi dan jejas pada perut kiri atas.. Palpasi nyeri tekan, defans muskuler. Perkusi redup pada traube space. Apakah diagnosis yang paling mungkin dialami pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peritonitis primer",
+        "B": "Ruptur lien",
+        "C": "Flail chest",
+        "D": "Ruptur hepar",
+        "E": "Peritonitis TB"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ruptur lien). Ringkasan klinis: ETIOLOGI ANAMNESIS & PEMERIKSAAN FISIK ;  Trauma tajam 🡪 luka tusuk, tembak, fragmen tulang ;  Trauma tumpul 🡪 KLL, jatuh dari ketinggian ;  Anamnesis : riwayat trauma, nyeri abd., perdarahan per rectum ;  TTV tidak stabil, syok 🡪 terutama jika cedera hepar (vaskularisasi banyak) ;  Inspeksi : distensi abdomen, ecchymoses, seat belt sign ;  Auskultasi : bising usus ↓/- (perforasi/peritonitis), bruit (cedera aorta/arteri) ;  Perkusi : dullness (darah), hipertimpani&pekak hepar turun (perforasi) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peritonitis primer kurang tepat karena Peritonitis spontan oleh penyebaran infeksi bakteri.",
+        "B": "BENAR. Ruptur lien merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Flail chest kurang tepat karena Pernapasan paradoksal.",
+        "D": "SALAH. Ruptur hepar kurang tepat karena Jejas dan nyeri kuadran kanan atas. Pekak hepar menurun / menghilang.",
+        "E": "SALAH. Peritonitis TB kurang tepat karena Termasuk peritonitis primer. Khas : fenomena papan catur."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 146 Seorang laki-laki, usia 19 tahun, datang dengan keluhan nyeri di seluruh lapang perut sejak 1 hari yang lalu. Sebelumnya nyeri di ulu hati berpindah ke kanan bawah dan akhirnya ke seluruh bagian perut. Keluhan disertai dengan demam, mual muntah, dan pipis berwarna merah. Pemeriksaan fisik didapatkan TD 110/70, N 110x/menit, RR 20x/menit, SpO2 98%, S 39,3 derajat Celsius. Pemeriksaan abdomen didapatkan distensi, nyeri tekan di seluruh lapang abdomen, defans muscular (+), Bu menurun. Hasil laboratorium didapatkan leukositosis dan shift to the left. Apa diagnosis yang sesuai untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peritonitis generalisata ec perforasi apendiks",
+        "B": "Apendisitis akut",
+        "C": "Peritonitis generalisata ec perforasi gaster",
+        "D": "Ileus obstruktif ec perforasi apendiks",
+        "E": "Peritonitis TB"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Riwayat nyeri epigastrium yang berpindah ke kuadran kanan bawah (tanda klasik apendisitis akut) lalu menyebar ke seluruh perut disertai demam 39,3°C, distensi, defans muskular positif, dan penurunan bising usus menunjukkan peritonitis generalisata akibat perforasi apendiks. Pecahnya dinding apendiks yang mengalami nekrosis melepaskan bakteri dan pus ke seluruh rongga peritoneum sehingga memicu peradangan difus dan ileus paralitik sekunder. Tatalaksana darurat meliputi resusitasi cairan intravena, antibiotik spektrum luas empiris, dekompresi NGT, serta laparotomi eksplorasi/apendektomi cito.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peritonitis generalisata ec perforasi apendiks sesuai dengan riwayat migrasi nyeri khas apendisitis yang berkembang menjadi nyeri tekan seluruh perut, defans muskular, demam tinggi, dan penurunan bising usus.",
+        "B": "SALAH. Apendisitis akut merupakan kondisi awal penyakit (nyeri ulu hati berpindah ke kanan bawah), tetapi kini sudah mengalami komplikasi perforasi dan peritonitis difus.",
+        "C": "SALAH. Perforasi gaster umumnya berawal dari nyeri epigastrium mendadak seperti ditusuk pisau akibat riwayat ulkus peptikum/NSAID, tanpa pola migrasi ke kuadran kanan bawah.",
+        "D": "SALAH. Ileus obstruktif ditandai oleh peningkatan bising usus bernada tinggi (metallic sound) pada fase awal dan tidak menyebabkan defans muskular difus kecuali disertai perforasi.",
+        "E": "SALAH. Peritonitis TB bersifat kronis dengan gejala khas seperti demam subfebris berkepanjangan, asites, dan fenomena papan catur pada palpasi abdomen."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang perempuan usia 60 tahun diantar ke IGD puskesmas karena tidak bisa buang air besar sejak 3 hari yang lalu. Keluhan disertai mual, muntah, dan nyeri pada perut. Pasien juga mengeluhkan lemas seluruh badan. Tidak ada demam. Pasien memiliki riwayat gagal jantung dan rutin konsumsi diuretik. Tanda vital : TD 130/100 mmHg, HR 90x/menit, RR 22x/menit, S 37 C. PF : tampak perut distensi, perkusi timpani, auskultasi bising usus menurun, dan pemeriksaan RT ampulla recti intak. Dilakukan pemeriksaan foto polos abdomen dengan hasil berikut. Apakah diagnosis dan gambaran yang ditemukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ileus paralitik ; udara usus diffuse & uniform",
+        "B": "Ileus obstruktif ; step ladder appearance",
+        "C": "Ileus paralitik ; herring bone appearance",
+        "D": "Ileus obstruksi ; string of beads apperance",
+        "E": "Peritonitis; psoas sign menghilang"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Ileus paralitik ; udara usus diffuse & uniform). Ringkasan klinis: GEJALA DAN PEMERIKSAAN ILEUS OBSTRUKTIF ILEUS PARALITIK / FUNGSIONAL ;  Sumbatan mekanik lumen usus (+) 🡪 tumor, volvulus, hernia, intususepsi ;  Otot peristaltik bekerja 🡪 nyeri kolik ;  Inspeksi : darm contour, darm steifung ;  Auskultasi: bising usus meningkat, metalic sound, borborhigni ;  RT : ampula recti kolaps ;  Sumbatan (-) ;  Otot peristaltik tidak bekerja 🡪 Post operasi , obat-obatan (anestesi, opioid, anticholinergic), inflamasi / perforasi, gg. Elektrolit (hypokalemia) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ileus paralitik ; udara usus diffuse & uniform merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Ileus obstruktif ; step ladder appearance kurang tepat karena Kurang tepat.",
+        "C": "SALAH. Ileus paralitik ; herring bone appearance kurang tepat karena Kurang tepat.",
+        "D": "SALAH. Ileus obstruksi ; string of beads apperance kurang tepat karena Kurang tepat.",
+        "E": "SALAH. Peritonitis; psoas sign menghilang kurang tepat karena Kurang tepat."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "BEDAH nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang pria 25 tahun dibawa ke UGD puskesmas oleh keluarganya karena mengeluhkan nyeri perut hebat 1 hari yang lalu. Pasien merasa tidak bisa kentut. Sebelumnya pasien mengeluhkan demam naik turun selama 10 hari, naik turun, meningkat terutama saat malam dan disertai mual muntah. Pemeriksaan tanda vital TD 120/80, HR 112, RR 22, T 39,1 C. Pemeriksaan abdomen bising usus (-), nyeri tekan seluruh lapang abdomen (+), defens muscular (+) Apakah diagnosis kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peritonitis primer",
+        "B": "Ileus obstruktif",
+        "C": "Ileus paralitik",
+        "D": "Peritonitis tersier nurin19001@mail.unpad.ac.id",
+        "E": "Peritonitis sekunder"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Peritonitis\nInflamasi pada jaringan peritoneum\nGejala Klinis Pemeriksaan\nPeritonitis\n• Nyeri perut\n• Fenomena papan catur\n(Peritonitis TB)\n• Demam\n• Distensi abdomen\n• Defans muscular\n• Tidak berkaitan dengan organ\nintraabdomen\nTatalaksana\n• Dekompresi\n• Puasa\n• IV Line\n• Laparatomi\nKlasifikasi\nPrimer\n• Akibat perforasi hollow viscous\n(organ intraabdomen)\nSekunder\n• Gejala peritonitis menetap\nsetelah tatalaksana adekuat\nTersier\nPneumoperitoneum\nPsoas line\nmenghilang\nCupula Sign\nFootball Sign\nnurin19001@mail.unpad.ac.id\n\nFoto Polos Abdomen Peritonitis\nRontgen Abdomen\nNormal\nPsoas line\nmenghilang\nCupula Sign\nFootball Sign\nGambaran Pneumoperitoneum à Udara di rongga peritoneum\n3B\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peritonitis primer terjadi akibat penyebaran bakteri secara hematogen atau limfatik tanpa adanya perforasi organ intraabdomen, seperti pada pasien sirosis dengan asites.",
+        "B": "SALAH. Ileus obstruktif pada fase awal ditandai dengan peningkatan bising usus (metallic sound) dan tidak menimbulkan defans muskular difus sebelum terjadi komplikasi perforasi.",
+        "C": "SALAH. Ileus paralitik ditandai dengan distensi abdomen dan hilangnya bising usus tanpa adanya tanda iritasi peritoneal seperti defans muskular di seluruh lapang abdomen.",
+        "D": "SALAH. Peritonitis tersier merupakan infeksi peritoneum persisten atau rekuren yang terjadi setelah kegagalan terapi adekuat pada peritonitis sekunder.",
+        "E": "BENAR. Nyeri tekan seluruh lapang abdomen, defans muskular, dan bising usus yang menghilang pascademam tifoid selama 10 hari menunjukkan perforasi saluran cerna yang menyebabkan peritonitis sekunder."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 89 Seorang pria 30 tahun datang ke IGD setelah terjatuh ke belakang saat bermain futsal dan menahan tubuhnya dengan tangan kanan. Setelah kejadian, ia tidak mampu menggerakkan bahunya dengan bebas dan mengeluhkan nyeri hebat terutama saat mencoba melakukan rotasi eksternal. Pemeriksaan fisik menunjukkan bahu kanan tampak lebih “rata”, lengan berada dalam posisi rotasi internal, fleksi, dan adduksi, serta terdapat keterbatasan hampir total untuk rotasi eksternal. Foto X- ray AP bahu menunjukkan gambaran “light bulb sign” pada kepala humerus. Diagnosis yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dislokasi bahu anterior",
+        "B": "Rotator cuff tear",
+        "C": "Fraktur collum chirurgicum humerus",
+        "D": "Dislokasi bahu posterior",
+        "E": "AC joint separation"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami dislokasi bahu posterior yang sering terjadi akibat trauma jatuh dengan tangan terentang dalam posisi fleksi-adduksi-rotasi internal (atau akibat kejang/sengatan listrik). Temuan khas meliputi kontur bahu anterior tampak rata, korakoid menonjol, lengan terkunci pada rotasi internal dengan hambatan total rotasi eksternal, serta gambaran \"light bulb sign\" pada foto AP bahu akibat rotasi internal kaput humerus. Penatalaksanaannya meliputi reduksi tertutup segera di bawah sedasi/analgesia yang adekuat diikuti imobilisasi bahu dan rujukan ortopedi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dislokasi bahu anterior umumnya bermanifestasi sebagai lengan dalam posisi abduksi, sedikit ekstensi, dan rotasi eksternal, serta tidak membentuk gambaran light bulb sign.",
+        "B": "SALAH. Rotator cuff tear menyebabkan kelemahan abduksi aktif bahu tanpa deformitas sendi glenohumeral maupun gambaran radiologis light bulb sign.",
+        "C": "SALAH. Fraktur collum chirurgicum humerus menimbulkan nyeri, bengkak, dan krepitasi pada proksimal humerus tanpa tanda posisi terkunci rotasi internal dan light bulb sign khas dislokasi posterior.",
+        "D": "BENAR. Posisi lengan rotasi internal, adduksi, fleksi, ketidakmampuan rotasi eksternal, dan gambaran radiologis \"light bulb sign\" merupakan temuan patognomonik dislokasi bahu posterior.",
+        "E": "SALAH. Pemisahan sendi akromioklavikular (AC joint separation) ditandai oleh step-off deformity pada klavikula distal dan bukan dislokasi kaput humerus."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang wanita berusia 35 tahun dibawa oleh ambulance ke IGD RS setelah mengalami kecelakaan lalu lintas 30 menit yang lalu. Saat kejadian perut dan kelamin pasien terbentur bagian motor. Saat tiba pasien sadar penuh. Pasien mengeluhkan nyeri pada perut bawah, tidak dapat BAK. Pemeriksaan tanda vital didapatkan TD 120/80, HR 100x, RR 20x, suhu 36,0. Pemeriksaan fisik didapatkan hematom suprapubik dan nyeri tekan suprapubik. Pemeriksaan cystografi didapatkan gambaran flame shaped. Apakah diagnosis yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Striktur uretra",
+        "B": "Ruptur ginjal",
+        "C": "Ruptur buli ekstraperitoneal",
+        "D": "Ruptur buli intraperitoneal",
+        "E": "Ruptur uretra"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Ruptur Buli\nDefinisi\n• Sering berkaitan dengan fraktur pelvis\n• Bagian kubah kandung kemih (dome) merupakan daerah terlemah dan tersering\nmengalami ruptur\nGejala Klinis Gejala Klinis\n• Gross Hematuria\n• Distensi abdomen\n• Jejas pada suprapubik\n• Sulit BAK\n3B\n\nRuptur Buli\nRuptur buli ekstraperitoneal Ruptur buli intraperitoneal\nBerkaitan dengan fraktur pelvis Trauma saat vu sedang full blast\nTatalaksana : folley 7-14 hari Tatalaksana : repair laparoscopic\nGold standard : sistografi retrograde\nEkstraperitoneal\n“flame shape”\nEkstraperitoneal\n“flame shape”\nIntraperitoneal\n“molar teeth”\nIntraperitoneal\n“molar teeth”\nKlasifikasi\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, tidak dapat bak tetapi tidak ada tanda-tanda trauma",
+        "B": "SALAH. tidak tepat, tidak ditemukan hematuria",
+        "C": "BENAR. Ruptur buli ekstraperitoneal merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak tepat, gambaran mollar teeth",
+        "E": "SALAH. tidak tepat, tidak sesuai dengan hasil pemeriksaan"
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Bedah - 2",
+      "pertanyaan": "Seorang anak laki-laki 9 tahun dibawa ke IGD setelah jatuh dari sepeda. Ibu mengatakan pasien menahan tubuh dengan tangan terentang saat jatuh. Pasien mengeluhkan nyeri hebat pada lengan bawah kanannya dan sulit menekuk siku. Pada pemeriksaan tampak deformitas pada bagian proksimal ulna, edema (+), ROM terbatas nyeri, pemeriksaan neurovaskular dalam batas normal. Pemeriksaan radiologis menunjukkan gambaran berikut. Apa diagnosis yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Monteggia fracture",
+        "B": "Galeazzi fracture",
+        "C": "Colles fracture",
+        "D": "Smith fracture",
+        "E": "Barton fracture"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Fraktur Antebrachii\n584\nFraktur Monteggia Fraktur Galeazzi\n• Garis fraktur di ulna\n• Dislokasi caput radius\n• Fraktur 1/3 distal radius\n• Dislokasi ulna\nColles Smith\nJatuh dengan pergelangan\ntangan ekstensi\nJatuh dengan pergelangan\ntangan fleksi\nDinner fork deformity Garden spade deformity\nFraktur distal radius\ndisplacement ke arah dorsal\nFraktur distal\nradiusdisplacemen\nt ke arah anterior\nColles : Dorsal\nVentral : Smith\nColles : Dorsal\nVentral : SmithMED+EASY CODan Si VENo\n3B\n\n585\nFraktur Antebrachii\nBarton’s Fracture Chauffeur’s Fracture Boxer’s Fracture Bennett Fracture\nDistal radius +\ndislokasi\nradiocarpal\nStyloid radius MCP 5 distal\n(neck)\nMCP 1 proximal\n(base)\nDiagnosa Banding\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Monteggia fracture merupakan jawaban yang paling tepat.",
+        "B": "SALAH. fraktur radius distal dengan dislokasi ulna distal",
+        "C": "SALAH. fraktur distal radius, displacement dorsal, dinner fork deformity",
+        "D": "SALAH. fraktur distal radius, displacement volar, garden spade deformity",
+        "E": "SALAH. fraktur intraartikuklar distsal radius, dislokasi radiokarpal 586"
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 57 tahun datang ke IGD dengan keluhan nyeri perut melilit hilang timbul sejak 3 hari yang lalu, disertai muntah berwarna hijau kecokelatan serta tidak bisa kentut dan buang air besar sejak 2 hari terakhir. Pasien memiliki riwayat laparotomi eksplorasi akibat perforasi apendiks 5 tahun yang lalu. Tekanan darah 105/70 mmHg, nadi 106 kali/menit, frekuensi napas 22 kali/menit, suhu 37,3°C. Pemeriksaan abdomen menunjukkan distensi, tampak kontur usus, dan bising usus meningkat bernada tinggi (*metallic sound*). Foto polos abdomen 3 posisi memperlihatkan gambaran *step-ladder* dan *air-fluid level* bertingkat. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Apendisitis akut perforata",
+        "B": "Ileus paralitik pascainfeksi",
+        "C": "Peritonitis generalisata primer",
+        "D": "Volvulus kolon sigmoid",
+        "E": "Ileus obstruktif akibat adhesi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Ileus obstruktif mekanik ditandai oleh empat gejala kardinal berupa nyeri perut kolik, mual muntah, distensi abdomen, dan kegagalan flatus atau defekasi (obstipasi). Pada pasien dengan riwayat operasi abdomen sebelumnya, perlengketan atau adhesi merupakan etiologi tersering terjadinya obstruksi usus halus. Temuan auskultasi *metallic sound* dan radiologi *step-ladder appearance* menegakkan diagnosis obstruksi mekanik dibanding ileus paralitik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pasien telah menjalani laparotomi atas indikasi perforasi apendiks 5 tahun lalu dan presentasinya saat ini lebih mengarah ke obstruksi mekanik pascaoperasi.",
+        "B": "SALAH. Ileus paralitik ditandai dengan abdomen distensi namun bising usus menghilang atau sangat menurun, tanpa *metallic sound* maupun nyeri kolik hebat.",
+        "C": "SALAH. Peritonitis generalisata ditandai oleh nyeri tekan seluruh lapang perut, defans muskular (*board-like rigidity*), dan bising usus menurun atau hilang.",
+        "D": "SALAH. Volvulus kolon sigmoid biasanya terjadi pada lansia dengan gambaran radiologis khas *coffee bean sign*, bukan dominasi usus halus pascaoperasi apendiks.",
+        "E": "BENAR. Riwayat laparotomi sebelumnya disertai nyeri kolik, muntah bilier, obstipasi, *metallic sound*, dan gambaran *step-ladder* menunjukkan ileus obstruktif yang paling sering disebabkan oleh adhesi pascaoperasi."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Pria berusia 23 tahun dibawa ke IGD rumah sakit setelah kecelakaan lalu lintas dengan posisi pasien mengendarai motor dan tertabrak dari sisi samping kanan. Saat ini mengeluhkan nyeri pada beberapa bagian, namun pinggang kanan dikatakan paling nyeri. Tanda vital : BP 80/60 mmHg, HR 116x/menit, RR 24x/menit, tax 36,6 C. Pemeriksaan fisik tampak jejas hematom pada flank dextra, nyeri tekan (+) dan nyeri ketok CVA dextra (+). Saat dipasangkan kateter, tampak urin bercampur darah. Apakah pemeriksaan penunjang awal yang dapat dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pyelografi",
+        "B": "BNO",
+        "C": "CT scan",
+        "D": "USG FAST",
+        "E": "Uretrografi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (USG FAST). Ringkasan klinis: DEFINISI GEJALA & PEMFIS ;  Ginjal merupakan organ urogenital yang paling sering cedera pada trauma, dimana 80-95% cedera ginjal disertai cedera di tempat lain ;  Ruptur ginjal dapat disebabkan oleh: ;  Trauma tumpul (71-95%) : KLL, jatuh, cedera olahraga, kekerasan ;  Trauma tajam (tembus) : luka tembak, luka tusuk → cedera cenderung lebih parah dan sulit diprediksi ;  Riwayat trauma pada dada, abdomen, atau pelvis ;  Nyeri, NT, ekimosis, atau massa terpalpasi pada pinggang (flank pain) atau abdomen ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pyelografi kurang tepat karena Kurang tepat.",
+        "B": "SALAH. BNO kurang tepat karena Kurang tepat.",
+        "C": "SALAH. CT scan kurang tepat karena Kurang tepat. Pasien harus stabil.",
+        "D": "BENAR. USG FAST merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Uretrografi kurang tepat karena Kurang tepat."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Ty. H usia 35 tahun datang ke IGD RS mengeluh demam, nyeri perut dan tidak bisa BAB sejak kemarin. Sebelumnya pasien mengeluh nyeri pada perut sekitar pusat kemudian berpindah ke kanan bawah. Pada pemeriksaan tanda-tanda vital didapatkan TD 120/80 mmHg, HR 100x/menit, RR 22x/menit, suhu 39 C. Pada pemeriksaan fisik, abdomen teraba seperti papan, nyeri tekan pada seluruh kuadran abdomen (+). Berdasarkan pemeriksaan foto polos abdomen 3 posisi ditemukan udara bebas di bawah diafragma. Apa diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Appendisitis",
+        "B": "Peritonitis",
+        "C": "Sepsis",
+        "D": "Peritonitis e.c apendisitis",
+        "E": "Demam typhoid"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien menunjukkan riwayat migrasi nyeri dari periumbilikal ke kuadran kanan bawah yang khas untuk apendisitis akut, kemudian memburuk menjadi nyeri seluruh abdomen, perut teraba seperti papan (defans muskuler), dan demam tinggi. Temuan udara bebas di bawah diafragma pada foto polos abdomen 3 posisi menandakan terjadinya perforasi viskus berongga yang menyebabkan peritonitis generalisata et causa apendisitis perforata. Tatalaksana utama meliputi resusitasi cairan, antibiotik spektrum luas intravena, dan laparotomi atau apendektomi emergensi beserta pencucian rongga peritoneum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diagnosis apendisitis tanpa komplikasi belum menjelaskan defans muskuler seluruh abdomen dan adanya udara bebas di bawah diafragma.",
+        "B": "SALAH. Peritonitis saja kurang lengkap karena riwayat nyeri berpindah dari periumbilikal ke kanan bawah menunjukkan apendisitis sebagai etiologi primernya.",
+        "C": "SALAH. Sepsis merupakan sindrom disfungsi organ akibat infeksi sistemik dan bukan diagnosis anatomis spesifik untuk perforasi apendiks.",
+        "D": "BENAR. Riwayat nyeri berpindah ke kanan bawah yang berlanjut menjadi defans muskuler difus dan pneumoperitoneum subdiafragma menegakkan diagnosis peritonitis akibat perforasi apendisitis.",
+        "E": "SALAH. Demam tifoid memang dapat menyebabkan perforasi ileum, tetapi keluhan khas nyeri berpindah dari sekitar pusat ke kanan bawah lebih mengarah pada apendisitis perforata."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Pria 30 tahun datang diantar keluarganya ke IGD RS dengan keluhan nyeri perut hebat. Pasien memiliki riwayat mengonsumsi obat anti nyeri yang dibeli di warung. Pemeriksaan tanda vital TD 100/70, HR 110, RR 22, T 39.2oC. Pemeriksaan abdomen didapatkan perut tampak tegang, bising usus ( -), nyeri tekan seluruh kuadran (+). Pemeriksaan BNO 3 posisi ditemukan pneumoperitoneum. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ileus paralitik",
+        "B": "Peritonitis tersier",
+        "C": "Peritonitis primer",
+        "D": "Peritonitis sekunder",
+        "E": "Tifoid fever"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami peritonitis sekunder akibat perforasi gaster atau duodenum yang dipicu riwayat konsumsi obat antinyeri (OAINS), ditandai nyeri perut hebat, demam tinggi, perut papan/tegang, nyeri tekan difus seluruh kuadran, hilangnya bising usus, dan pneumoperitoneum pada foto BNO 3 posisi. Perforasi saluran cerna menyebabkan keluarnya udara bebas serta isi lambung/usus ke rongga peritoneum sehingga memicu reaksi inflamasi dan infeksi peritoneal menyeluruh. Tatalaksana darurat meliputi resusitasi cairan, pemasangan NGT dan kateter urin, antibiotik spektrum luas intravena, serta laparotomi eksplorasi segera untuk memperbaiki sumber perforasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ileus paralitik ditandai distensi abdomen dan bising usus menghilang akibat gangguan peristaltik tanpa adanya pneumoperitoneum maupun tanda iritasi peritoneal difus.",
+        "B": "SALAH. Peritonitis tersier adalah peritonitis persisten atau rekuren yang muncul setelah terapi peritonitis sekunder tidak berhasil mengeradikasi infeksi.",
+        "C": "SALAH. Peritonitis primer merupakan infeksi rongga peritoneum tanpa sumber perforasi organ intraabdomen (misalnya spontaneous bacterial peritonitis pada sirosis) sehingga tidak ditemukan pneumoperitoneum.",
+        "D": "BENAR. Peritonitis sekunder terjadi akibat kontaminasi langsung rongga peritoneum dari perforasi organ berongga (seperti perforasi ulkus peptikum akibat konsumsi antinyeri/OAINS), yang ditandai defans muskular/perut tegang, nyeri tekan seluruh kuadran, bising usus menghilang, demam tinggi, serta temuan pneumoperitoneum pada BNO 3 posisi.",
+        "E": "SALAH. Demam tifoid tanpa komplikasi bermanifestasi sebagai demam bertahap dan gangguan gastrointestinal tanpa pneumoperitoneum, sedangkan bila sudah terjadi perforasi akan bermanifestasi sebagai peritonitis sekunder."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang perempuan usia 30 tahun diantar ke IGD puskesmas karena tidak bisa buang air besar sejak 3 hari yang lalu. Keluhan disertai mual, muntah, dan nyeri pada perut. Tidak ada demam. 1 minggu yang lalu pasien mengalami BAB encer dan minum obat sendiri melampaui dosis anjuran. Tanda vital : TD 100/60 mmHg, HR 90x/menit, RR 22x/menit, S 37 C.. PF : tampak perut distensi, perkusi timpani, auskultasi bising usus menurun, dan pemeriksaan RT ampulla recti intak Apakah kemungkinan diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Peritonitis primer",
+        "B": "Peritonitis sekunder",
+        "C": "Kolitis ulseratif",
+        "D": "Ileus obstruksi",
+        "E": "Ileus paralitik"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Ileus paralitik). Ringkasan klinis: GEJALA DAN PEMERIKSAAN ILEUS OBSTRUKTIF ILEUS PARALITIK / FUNGSIONAL ;  Sumbatan mekanik lumen usus (+) 🡪 tumor, volvulus, hernia, intususepsi ;  Otot peristaltik bekerja 🡪 nyeri kolik ;  Inspeksi : darm contour, darm steifung ;  Auskultasi: bising usus meningkat, metalic sound, borborhigni ;  RT : ampula recti kolaps ;  Sumbatan (-) ;  Otot peristaltik tidak bekerja 🡪 Post operasi , obat-obatan (anestesi, opioid, anticholinergic), inflamasi / perforasi, gg. Elektrolit (hypokalemia) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Peritonitis primer kurang tepat karena Penyebaran infeksi dari peredaran darah dan system lifatik ke peritoneum.",
+        "B": "SALAH. Peritonitis sekunder kurang tepat karena Terjadi oleh ruptur/perforasi dari organ.",
+        "C": "SALAH. Kolitis ulseratif kurang tepat karena Tinja berdarah & berlendir, lesi continuous. RO : lead pipe sign.",
+        "D": "SALAH. Ileus obstruksi kurang tepat karena Oleh karena sumbatan mekanik usus, nyeri kolik. Darm contour & steifung, metallic sound,. RT : ampula recti kolaps.",
+        "E": "BENAR. Ileus paralitik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "BEDAH",
+      "pertanyaan": "Modifikasi AIPKI OKTOBER 2025 Seorang wanita berusia 25 tahun dibawa ke IGD RS oleh ambulance setelah mengalami kecelakaan 30 menit yang lalu. Dada pasien terbentur trotoar. Nyeri pada dada kanan. Pemeriksaan tanda vital didapatkan TD 120/80, HR 110x, RR 30x, Suhu 36,0, JVP 5+2. Pemeriksaan fisik thorax didapatkan adanya jejas pada dada sebelah kanan, gerak napas kanan tertinggal, perkusi hipersonor pada lapang paru kanan, auskultasi vesikuler menurun. Apakah tatalaksana awal dan diagnosis yang tepat pada kondisi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "WSD, tension pneumothorax",
+        "B": "WSD, open pneumothorax",
+        "C": "Fiksasi, flail chest",
+        "D": "Needle thoracosintesis, pneumothorax",
+        "E": "Pericardiosintesis, hemothorax"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Trauma Toraks\nDefinisi\n• Pada kavum toraks terdapat organ-organ vital seperti jantung, paru-paru, pembuluh\ndarah besar; sehingga trauma pada regio toraks depan sangat membahayakan jiwa\nTrauma Toraks\nObstruksi Jalan\nNapas\nObstruksi Jalan\nNapas\nHematoraks\nMasif\nHematoraks\nMasif Flail Chest Pneumotoraks Tamponade Jantung\nPerkusi : RedupBunyi napas tambahan Pernapasan paradoksal Perkusi : Hipersonor Trias Beck\n\nDiagnosis Banding\nAkumulasi Udara di Cavum Pleura\nTraumatik\nSimple Open Tension\nNon Traumatik\nPrimer Sekunder\nTanda vital dbn Sucking Chest Wound Deviasi Trakea & Hipotensi Asthenic Body Habitus Komplikasi Penyakit Paru\nTerapi\nAwal\nNeedle\nDecom\nPlester 3\nsisi\nNeedle\nDecom\nTerapi\nDefinitif WSD",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. bukan tatalaksana awal",
+        "B": "SALAH. bukan tatalaksana awal, dx tidak sesuai; tidak ditemukan adanya luka",
+        "C": "SALAH. tidak tepat, tidak ditemukan adanya krepitasi dan napas paradoksal",
+        "D": "BENAR. Needle thoracosintesis, pneumothorax merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak tepat. Pericardiosintesis untuk tamponade jantung."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang wanita berusia 57 tahun dibawa ke IGD dengan keluhan nyeri pada pergelangan tangan kanan setelah jatuh dari sepeda motor 2 jam yang lalu. Pergelangan tangan kanan terasa nyeri dan bengkak. Pemeriksaan tanda vital TD 110/75 mmHg, HR 99 x/menit, RR 22 x/menit, Suhu 36.6°C, didapatkan deformitas (+), dan krepitasi (+) pada wrist dekstra. Hasil pemeriksaan x-ray didapatkan fraktur transversal pada tulang radius dekstra 2 cm proksimal dari garis sendi, ujung tulang menuju arah dorsal, angulasi arah radius, dan avulsi processus styloideus ulna. Apakah diagnosis tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur Supracondyler Humeri",
+        "B": "Fraktur Smith",
+        "C": "Fraktur Colles",
+        "D": "Fraktur Galeazzi",
+        "E": "Fraktur Monteggia"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami fraktur Colles, yakni fraktur metafisis radius distal ekstrakapsular dengan pergeseran fragmen distal ke arah dorsal dan radial yang sering disertai avulsi prosesus stiloideus ulna. Cedera ini umumnya terjadi pada wanita pascamenopause akibat jatuh bertumpu pada telapak tangan dengan pergelangan tangan dalam posisi dorsofleksi (FOOSH), sehingga secara klinis tampak deformitas seperti garpu makan malam (dinner fork deformity). Prinsip tatalaksana awal adalah imobilisasi, reduksi tertutup untuk mengembalikan kesegarisan anatomis, dan fiksasi dengan gips (below-elbow cast) atau fiksasi operatif bila tidak stabil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur suprakondiler humeri terjadi pada humerus bagian distal di area siku, bukan pada radius distal pergelangan tangan.",
+        "B": "SALAH. Fraktur Smith merupakan fraktur radius distal dengan pergeseran fragmen distal ke arah volar (anterior) yang membentuk gambaran garden spade deformity.",
+        "C": "BENAR. Fraktur transversal pada radius distal sekitar 2 cm proksimal garis sendi dengan pergeseran/angulasi fragmen distal ke arah dorsal serta avulsi prosesus stiloideus ulna merupakan karakteristik klasik fraktur Colles.",
+        "D": "SALAH. Fraktur Galeazzi adalah fraktur pada sepertiga distal diafisis radius yang disertai dislokasi sendi radioulnar distal (DRUJ).",
+        "E": "SALAH. Fraktur Monteggia adalah fraktur pada sepertiga proksimal ulna yang disertai dislokasi kaput radius."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 52 tahun dibawa ke IGD dengan keluhan nyeri hebat pada perut kanan atas yang menjalar ke bahu kanan sejak 2 hari yang lalu, disertai demam menggigil dan mata menguning sejak 1 hari terakhir. Pemeriksaan fisik menunjukkan kesadaran kompos mentis, tekanan darah 100/65 mmHg, nadi 114 kali/menit, frekuensi napas 22 kali/menit, suhu 39,1°C, sklera ikterik, serta nyeri tekan kuadran kanan atas abdomen tanpa defans muskular difus. Hasil laboratorium menunjukkan leukosit 19.400/µL, bilirubin total 6,8 mg/dL, bilirubin direk 5,4 mg/dL, dan peningkatan bermakna alkali fosfatase. Diagnosis yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kolesistitis akut",
+        "B": "Kolangitis akut",
+        "C": "Hepatitis virus akut",
+        "D": "Pankreatitis akut",
+        "E": "Abses hepar amebik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kolangitis akut merupakan infeksi bakterial pada sistem bilier yang terjadi akibat obstruksi aliran empedu, tersering oleh batu duktus koledokus. Diagnosis klinisnya bertumpu pada Trias Charcot yang terdiri atas nyeri perut kuadran kanan atas, demam menggigil, dan ikterus, disertai leukositosis serta pola kolestatik (hiperbilirubinemia direk dan peningkatan alkali fosfatase). Penanganan segera membutuhkan resusitasi cairan, antibiotik intravena spektrum luas, serta dekompresi bilier melalui ERCP untuk mencegah progresi menjadi sepsis bilier (Pentad Reynolds).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kolesistitis akut menyebabkan nyeri kuadran kanan atas dan demam, tetapi jarang disertai ikterus obstruktif bermakna kecuali bila terjadi sindrom Mirizzi atau sumbatan duktus koledokus.",
+        "B": "BENAR. Kombinasi nyeri perut kanan atas, demam menggigil, dan ikterus membentuk Trias Charcot yang khas untuk kolangitis akut akibat obstruksi dan infeksi saluran empedu.",
+        "C": "SALAH. Hepatitis virus akut umumnya didominasi gejala prodromal dan peningkatan tinggi transaminase (SGOT/SGPT) dengan bilirubin direk maupun indirek meningkat bersamaan tanpa kolestasis obstruktif dominan.",
+        "D": "SALAH. Pankreatitis akut bermanifestasi sebagai nyeri epigastrium menembus ke punggung disertai peningkatan amilase dan lipase serum bermakna.",
+        "E": "SALAH. Abses hepar amebik menimbulkan nyeri hipokondrium kanan dan demam dengan hepatomegali nyeri tekan, tetapi umumnya tanpa ikterus obstruktif berat dan lonjakan alkali fosfatase sejelas kolangitis."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pria berusia 28 tahun datang ke IGD dengan keluhan nyeri pada pergelangan tangan kanan setelah kecelakaan motor 2 jam yang lalu. Pemeriksaan vital menunjukkan TD 120/80 mmHg, HR 95 x/menit, RR 20 x/menit, Suhu 36,7°C. Terdapat deformitas, nyeri, dan krepitasi pada antebrachii dextra. Pemeriksaan x-ray menunjukkan fraktur 1/3 distal radius disertai dislokasi radioulnar distal. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur Galeazzi",
+        "B": "Fraktur Smith",
+        "C": "Fraktur Colles",
+        "D": "Fraktur Supracondyler Humeri",
+        "E": "Fraktur Monteggia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Fraktur Galeazzi). Ringkasan klinis: D. Fraktur Galeazzi 3B SKDI Diagnosis→suspSLEketerlibatansendi,mukokutan,ginjal Seorang pria berusia 28 tahun datang ke IGD dengan keluhan nyeri pada pergelangan tangan kanan setelah kecelakaan motor 2 jam yang lalu. Pemeriksaan vital menunjukkan TD 120/80 mmHg, HR 95 x/menit, RR 20 x/menit, Suhu 36,7°C. Terdapat deformitas, nyeri, dan krepitasi pada antebrachii dextra. Pemeriksaan x-ray menunjukkan fraktur 1/3 distal radius disertai dislokasi radioulnar distal. Apakah diagnosis yang tepat pada kasus tersebut? A.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Fraktur Galeazzi merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "B": "SALAH. Fraktur Smith kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. Fraktur Colles kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Fraktur Supracondyler Humeri kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Fraktur Monteggia kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang laki-laki usia 36 tahun dibawa keluarganya ke IGD dengan keluhan nyeri pada lengan bawah kanan setelah mengalami kecelakaan lalu lintas sejak 1 jam yang lalu. Pada pemeriksaan fisik TD: 100/70 mmHg, N: 88x/menit, RR: 22x/menit, S: 37C. Pada status lokalis didapatkan didapatkan deformitas, nyeri, dan krepitasi pada antebrachii dextra. Pada pemeriksaan radiologis didapatkan fraktur 1/3 proximal ulna disertai dislokasi caput radius. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur smith",
+        "B": "Fraktur montegia",
+        "C": "Fraktur radius 1/3 distal",
+        "D": "Fraktur colles",
+        "E": "Fraktur galleazi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami fraktur Monteggia yang ditegakkan dari gambaran radiologis berupa fraktur 1/3 proksimal ulna disertai dislokasi kaput radius. Cedera ini umumnya disebabkan oleh benturan langsung pada aspek posterior lengan bawah atau jatuh bertumpu pada tangan dengan pronasi paksa, yang dapat berisiko mencederai nervus interoseus posterior. Penatalaksanaan definitif pada pasien dewasa umumnya berupa reduksi terbuka dan fiksasi interna (ORIF) pada ulna yang biasanya diikuti reposisi spontan atau tertutup kaput radius.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Smith merupakan fraktur metafisis distal radius dengan pergeseran fragmen distal ke arah volar tanpa keterlibatan ulna proksimal.",
+        "B": "BENAR. Fraktur pada sepertiga proksimal tulang ulna yang disertai dislokasi kaput radius merupakan definisi klasik dari fraktur Monteggia.",
+        "C": "SALAH. Fraktur radius 1/3 distal tidak menggambarkan temuan radiologis pasien berupa patah tulang ulna proksimal dengan dislokasi kaput radius.",
+        "D": "SALAH. Fraktur Colles merupakan fraktur radius distal dengan angulasi fragmen distal ke arah dorsal, bukan fraktur ulna proksimal.",
+        "E": "SALAH. Fraktur Galeazzi ditandai oleh fraktur pada sepertiga distal radius disertai dislokasi sendi radioulnar distal (DRUJ)."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 23 tahun datang dengan keluhan tungkai kiri tidak bisa digerakkan setelah kecelakaan lalu lintas. Kejadian terjadi 1 jam yang lalu. Setelah terjatuh, pasien masih sadar, tapi tidak dapat menggerakan kaki kiri sama sekali. Selain keluhan tersebut, pasien juga mengatakan bahwa kaki kanannya terasa kebas. Pemeriksaan tanda vital didapatkan tekanan darah 120/70 mmHg, HR 90x/menit, RR 18x/menit, dan suhu 37 C. Pemeriksaan neurologis didapatkan monoplegi ekstremitas inferior sinistra dengan penurunan fungsi sensoris pada ekstremitas inferior dextra. Apakah diagnosis yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transverse Cord Syndrome",
+        "B": "Hemisection Syndrome",
+        "C": "Posterior Cord Syndrome",
+        "D": "Anterior Cord Syndrome",
+        "E": "Cornu Medullaris Syndrome"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Hemisection Syndrome). Ringkasan klinis: TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 ETIOLOGI 3A PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI ;  Kecelakaan bermotor ;  Terjatuh saat beraktivitas ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transverse Cord Syndrome kurang tepat karena Nama lain complete spinal transection. Gejala khas: gangguan seluruh fungsi motorik dan sensorik di bawah lesi.",
+        "B": "BENAR. Hemisection Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan proprioseptif bilateral, paresthesia pada punggung leher bokong, dan gejala motorik paresis ringan.",
+        "D": "SALAH. Anterior Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, proprioseptif normal.",
+        "E": "SALAH. Cornu Medullaris Syndrome kurang tepat karena Gejala khas: gangguan motorik ringan simetris, terdapat saddle anestesia."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 34 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas motor dengan mobil. Pasien menggunakan helm, sadar penuh selama perjalanan, dan tidak ada muntah. Pasien mengeluhkan nyeri hebat di panggul dan tidak dapat menggerakkan tungkai kanannya. Pemeriksaan fisik TD 120/70, HR 110, RR 20, T 36,7. Pada inspeksi tampak tungkai kanan dalam posisi fleksi, aduksi, dan rotasi internal. Tidak ditemukan luka atau deformitas lainnya. Pemeriksaan neurovascular ditemukan penurunan sensasi pada bagian lateral tungkai dan dorsum kaki. Apa diagnosis yang paling tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur column fibula dengan cedera n. peroneus",
+        "B": "Dislokasi panggul anterior dengan cedera n. obturator",
+        "C": "Dislokasi panggul posterior dengan cedera n. ischiadicus",
+        "D": "Fraktur panggul posterior dengan cedera n. peroneus",
+        "E": "Fraktur pelvis tanpa komplikasi neurologis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dislokasi\n566\nPanggul Bahu\nPosterior:\nLebih sering\nEc: Dashbord\nInjury\nPosterior:\nLebih sering\nEc: Dashbord\nInjury\nAnterior:\nJarang\nAnterior:\nJarang\nPosterior:\nJarang\nPosterior:\nJarang\nAnterior:\nLebih sering\nCaput humeri teraba di\nbawah clavicula\nAnterior:\nLebih sering\nCaput humeri teraba di\nbawah clavicula\n- Adduksi\n- Endorotasi\n- Fleksi panggul\n- Abduksi\n- Eksorotasi\n- Fleksi panggul\n- Adduksi\n- Endorotasi\n- X-Ray : Light Bulb Appereance\n- Abduksi\n- Eksorotasi\nDisklokasi\nBagian anterior : ligamentum iliofemoral & pubofemoral\nBagian posterior : ligamentum ischiofemoral\nMed+Easy\nABang depan\nADek belakang",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak ada tanda fraktur fibula, cedera peroneus menyebabkan drop foot.",
+        "B": "SALAH. dislokasi panggul anterior menyebabkan fleksi, abduksi, reduksi eksternal dengan risiko cedera n. obturator memengaruhi sensasi medial paha",
+        "C": "BENAR. Dislokasi panggul posterior dengan cedera n. ischiadicus merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak tepat. Gangguan n. peroneus menyebabkan drop foot.",
+        "E": "SALAH. tidak tepat. Disebutkan ada gangguan sensori."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. R usia 24 tahun, dibawa ke IGD rumah sakit setelah mengalami kecelakaan lalu lintas mobil dengan truk. Pasien berada di tempat duduk sopir dan terhimpit oleh stang setir. Saat ini pasien mengeluh nyeri hebat di perut kiri atas dan tampak gelisah. Pada pemeriksaan tanda-tanda vital didapatkan TD 90/60, HR 128, RR 26, suhu 36.5, tampak jejas pada regio hipokondrium sinistra, abdomen distensi, nyeri tekan (+). Kehr sign positif. Apa pemeriksaan diagnostik yang paling tepat untuk menegakkan diagnosis pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "USG abdomen",
+        "B": "CT scan abdomen",
+        "C": "MRI abdomen",
+        "D": "USG FAST",
+        "E": "Rontgen abdomen"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Trauma tumpul akibat benturan setir pada regio hipokondrium kiri disertai tanda Kehr positif (nyeri alih ke bahu kiri akibat iritasi diafragma) sangat mengarah pada cedera atau ruptur limpa. Mengingat pasien sudah jatuh ke dalam kondisi syok hemoragik (TD 90/60 mmHg, nadi 128x/menit), pasien tidak aman untuk dibawa ke ruang CT scan. Pemeriksaan diagnostik pilihan yang dapat dikerjakan segera di sisi tempat tidur untuk mendeteksi cairan bebas intraabdomen adalah USG FAST.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. USG abdomen komprehensif membutuhkan waktu lebih lama dan kurang terfokus untuk skrinning cepat perdarahan kavum peritoneum pada kondisi syok trauma.",
+        "B": "SALAH. CT scan abdomen merupakan baku emas pada trauma tumpul abdomen, namun dikontraindikasikan pada pasien dengan hemodinamik tidak stabil seperti TD 90/60 mmHg.",
+        "C": "SALAH. MRI abdomen memakan waktu terlalu lama dan tidak praktis untuk evaluasi trauma abdomen akut pada kondisi syok.",
+        "D": "BENAR. Jejas hipokondrium kiri, tanda Kehr positif, dan syok hemoragik (TD 90/60, nadi 128) mengarah pada ruptur limpa sehingga pemeriksaan diagnostik awal tercepat adalah USG FAST.",
+        "E": "SALAH. Rontgen abdomen memiliki sensitivitas yang sangat rendah untuk mendeteksi perdarahan intraabdomen maupun cedera organ padat seperti limpa."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang anak perempuan 3 tahun diantar orang tua ke poliklinik karena nyeri pada lutut kanan dan siku kanan sejak 3 bulan. Keluhan dikatakan makin memberat dan pasien makin sulit beraktivitas karena keluhan tersebut. Nyeri terkadang disertai bengkak. Riwayat demam dan trauma disangkal. Riwayat radang tenggorokan berulang disangkal. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan sendi elbow dan genu dextra tampak bengkak serta ROM terbatas karena nyeri dan kaku. Hasil pemeriksaan laboratorium didapatkan peningkatan titer ANA. Apakah kemungkinan diagnosis kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Systemic lupus erythematosus",
+        "B": "Juvenile idiopathic arthritis poliartikuler",
+        "C": "Juvenile rheumatoid arthritis sistemik",
+        "D": "Juvenile idiopathic arthritis oligoartikuler",
+        "E": "Polimialgia rheumatika"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak perempuan berusia 3 tahun mengalami artritis kronis (durasi 3 bulan, >6 minggu) yang mengenai kurang dari atau sama dengan 4 sendi (lutut kanan dan siku kanan) tanpa keluhan demam sistemik disertai hasil ANA positif, yang sangat khas untuk Juvenile Idiopathic Arthritis (JIA) tipe oligoartikuler. Tipe ini merupakan subtipe JIA tersering pada anak perempuan usia dini dan memiliki risiko tinggi komplikasi uveitis kronis asimtomatik terutama bila ANA positif. Tatalaksana meliputi OAINS, injeksi kortikosteroid intraartikular atau DMARD (metotreksat) bila diperlukan, serta skrining slit-lamp mata berkala.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Systemic lupus erythematosus (SLE) bermanifestasi multisistem seperti ruam malar, fotosensitivitas, ulkus oral, serositis, atau kelainan ginjal/hematologi, bukan artritis terisolasi pada 2 sendi.",
+        "B": "SALAH. JIA tipe poliartikuler melibatkan peradangan pada 5 sendi atau lebih dalam 6 bulan pertama penyakit, sedangkan pasien hanya mengalami keluhan pada 2 sendi.",
+        "C": "SALAH. JIA sistemik (penyakit Still) selalu disertai demam kuotidian menetap minimal 2 minggu, ruam salmon-pink, limfadenopati, atau hepatosplenomegali yang disangkal pada pasien ini.",
+        "D": "BENAR. Nyeri dan pembengkakan kronis (>6 minggu, sudah 3 bulan) pada 2 sendi (lutut kanan dan siku kanan) pada anak perempuan usia muda dengan peningkatan titer ANA tanpa gejala sistemik khas untuk Juvenile Idiopathic Arthritis (JIA) tipe oligoartikuler.",
+        "E": "SALAH. Polimialgia reumatika merupakan penyakit inflamasi yang khas menyerang usia lanjut (>50 tahun) dengan nyeri dan kaku pada otot proksimal bahu dan panggul."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 27 tahun dibawa ke IGD setelah kecelakaan motor. Menurut saksi, pasien sempat tidak sadar selama 3 menit. Saat di IGD, pasien sadar penuh tetapi bingung, dan tidak dapat mengingat kejadian sebelum dan ketika kecelakaan. Pada pemeriksaan GCS 15, TD 120/70, HR 100, RR 22, pemeriksaan neurologis tidak ditemukan defisit neurologis fokal. Tidak ada darah maupun cairan dari hidung dan telinga. Pemeriksaan CT scan menunjukkan gambar di bawah. Apa diagnosis yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kontusio cerebri",
+        "B": "EDH",
+        "C": "Komosio",
+        "D": "SDH",
+        "E": "IVH"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Traumatic Brain Injury\n577\nDerajat cedera kepala (GCS)\nRingan : >13\nSedang : 9-12\nBerat : <9\n3B\n\n579\nTraumatic Brain Injury\nEDH SDH SAH ICH IVH\nEtiologi Rupture arteri meningea media Rupture bridging vein Rupture Aneurisma Berry Rupture arteri cerebri Perluasan ICH / SAH\nKlinis khas • Lucid interval• Pupil unilateral Sering pada orang tua Thunderclap headache\nCT Scan Bikonveks / lentikuler Crescent / bulan sabit / semilunar Stelata Hipedens di hemisfer cerebri Hiperdens di ventrikel lateral\nCT SCAN\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ada defisit neurologis (+), CT scan tampak gambar salt and pepper",
+        "B": "SALAH. lesi hiperdens bikonveks / lentikuler",
+        "C": "BENAR. Komosio merupakan jawaban yang paling tepat.",
+        "D": "SALAH. lesi hiperdens crescent / bulan sabit / semilunar",
+        "E": "SALAH. lesi hiperdens di ventrikel"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 28 tahun datang ke poliklinik RS dengan keluhan kelemahan pada tangan dan kaki sejak 1 bulan SMRS. Keluhan awalnya dirasakan hanya pada kedua tangan, kemudian meluas hingga kedua tungkai. Pasien riwayat kecelakaan lalu lintas 1 bulan sebelumnya. Ketika kejadian, pasien hanya mengeluhkan nyeri pada area leher. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan neurologis didapatkan kekuatan motoric superior 2222/2222 inferior 4444/4444, deficit sensoris (+), refleks fisiologis menurun, refleks patologis (-), atrofi otot (+) pada ekstremitas atas. Pemeriksaan penunjang yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Electromyography",
+        "B": "MRI vertebra",
+        "C": "Electroencephalography",
+        "D": "CT Scan vertebra",
+        "E": "Rontgen vertebra"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (MRI vertebra). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com TRAUMA UCIT8483 K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Electromyography kurang tepat karena Sudah cukup jelas.",
+        "B": "BENAR. MRI vertebra merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Electroencephalography kurang tepat karena Sudah cukup jelas.",
+        "D": "SALAH. CT Scan vertebra kurang tepat karena Sudah cukup jelas UCIT8483.",
+        "E": "SALAH. Rontgen vertebra kurang tepat karena Sudah cukup jelas."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. G usia 51 tahun dibawa ke IGD dengan keluhan nyeri pada lengan kanan setelah tertimpa pohon tumbang. Keluhan disertai bengkak pada pergelangan tangan kanan. Pada pemeriksaan fisik, kulit dan jaringan lunak intak, terdapat deformitas lengan bawah kanan disertai krepitasi, ROM aktif dan pasif terbatas karena nyeri. Pada X-ray antebrachii dextra tampak fraktur ulna 1/3 proksimal dengan dislokasi sendi radioulna proksimal. Diagnosis yang paling tepat pada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur Colles",
+        "B": "Fraktur Monteggia Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club",
+        "C": "Fraktur Boxer",
+        "D": "Fraktur Galeazzi",
+        "E": "Fraktur Smith"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Benturan langsung pada lengan bawah menyebabkan fraktur ulna 1/3 proksimal disertai terlepasnya kaput radii dari sendi radioulna proksimal, yang secara khas didefinisikan sebagai fraktur Monteggia. Kelainan ini memerlukan evaluasi teliti terhadap integritas nervus interoseus posterior yang rentan mengalami cedera akibat dislokasi kaput radii. Tatalaksana definitif pada pasien dewasa umumnya berupa reduksi terbuka dan fiksasi interna (ORIF) pada ulna yang diikuti reduksi stabil kaput radii.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Colles merupakan fraktur radius distal dengan pergeseran fragmen distal ke arah dorsal (gambaran dinner fork deformity) tanpa dislokasi sendi radioulna proksimal.",
+        "B": "BENAR. Fraktur pada sepertiga proksimal tulang ulna yang disertai dislokasi kaput radii pada sendi radioulna proksimal merupakan definisi klasik dari fraktur Monteggia.",
+        "C": "SALAH. Fraktur Boxer merupakan fraktur pada leher tulang metakarpal V akibat trauma kepalan tangan saat memukul benda keras.",
+        "D": "SALAH. Fraktur Galeazzi adalah fraktur pada sepertiga distal tulang radius yang disertai dislokasi sendi radioulna distal (DRUJ).",
+        "E": "SALAH. Fraktur Smith adalah fraktur radius distal dengan angulasi atau pergeseran fragmen distal ke arah volar/anterior (kebalikan dari fraktur Colles)."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berumur 55 tahun dibawa ke IGD karena kecelakaan mobil. Pada pemeriksaan, pasien tampak tidak sadar, menutup mata, tidak menjawab saat dipanggil. TD 110/80, HR 78 x/menit, RR 20x/menit, suhu afebris. Pemeriksaan fisik didapatkan dalam batas normal. Pemeriksaan GCS didapatkan nilai E1M5V1. Refleks siku dan lutut dalam batas normal. Terdapat perdarahan minimal dari hidung kanan. Pemeriksaan CT Scan tidak ditemukan fraktur ataupun perdarahan kepala. Foto thorax dalam batas normal. Pasien diketahui adalah tersangka korupsi yang sedang dipanggil KPK. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Konversi",
+        "B": "Cedara kepala berat",
+        "C": "Hipokondriasis",
+        "D": "Malingering",
+        "E": "Cedera kepala ringan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien tampak menutup mata dan tidak menjawab saat dipanggil (E1V1) namun respons motoriknya baik (M5), refleks neurologis normal, tanda vital stabil, dan CT scan kepala normal tanpa kelainan organik. Adanya ketidaksesuaian temuan klinis dengan status motivasi eksternal berupa status tersangka korupsi yang sedang dipanggil KPK mengonfirmasi diagnosis malingering. Penanganannya dilakukan secara profesional tanpa konfrontasi agresif, mendokumentasikan temuan objektif pemeriksaan medis secara akurat, serta menyatakan kondisi pasien layak secara medis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan konversi menimbulkan defisit neurologis akibat konflik psikologis secara tidak sadar tanpa adanya motif keuntungan eksternal yang disadari.",
+        "B": "SALAH. Cedera kepala berat disingkirkan karena skor GCS tidak konsisten (E1M5V1), tidak ada kelainan pemeriksaan fisik maupun refleks neurologis, dan hasil CT scan kepala normal tanpa perdarahan atau fraktur.",
+        "C": "SALAH. Hipokondriasis ditandai oleh preokupasi atau ketakutan terus-menerus menderita penyakit serius tanpa berpura-pura tidak sadarkan diri.",
+        "D": "BENAR. Malingering adalah pemalsuan atau melebih-lebihkan gejala fisik/neurologis secara sadar demi memperoleh keuntungan eksternal yang jelas, yakni menghindari panggilan pemeriksaan sebagai tersangka korupsi KPK.",
+        "E": "SALAH. Cedera kepala ringan memiliki skor GCS 13–15, sehingga tidak sesuai dengan tampilan klinis pasien yang berpura-pura koma dengan CT scan normal."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 35 tahun datang dengan keluhan tidak bisa BAB selama beberapa hari. Pasien juga mengeluhkan nyeri perut. Keluhan ini baru pertama kali dirasakan. Beberapa bulan yang lalu pasien didiagnosis terdapat tumor pada usunya. Dari pemeriksaan fisik ditemukan adanya metalic sound dan perut tegang. Dari hasil foto xray abdomen terdapat gambaran sebagai berikut : Apakah diagnosis dan gambaran yang ditemukan pada pasien di atas?",
+      "gambar_soal": "data/images/d_medsense_aipki1_23_p911_117.webp",
+      "opsi": {
+        "A": "Ileus obstruktif, herringbone appearance",
+        "B": "Ileus paralitik, herringbone appearance",
+        "C": "Ileus obstruktif, air fluid level",
+        "D": "Ileus paralitik, stepladder appearance",
+        "E": "Peritonitis, psoas sign menghilang"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien dengan riwayat tumor usus yang datang dengan tidak bisa BAB, nyeri perut, perut tegang, dan suara bising usus bernada tinggi (metallic sound) mengalami ileus obstruktif mekanik. Pada foto polos abdomen, dilatasi lumen usus proksimal obstruksi disertai penebalan lipatan mukosa (valvulae conniventes) menimbulkan gambaran khas tulang ikan (herringbone appearance). Tatalaksana awal mencakup dekompresi dengan NGT, puasa, koreksi cairan dan elektrolit intravena, serta evaluasi bedah untuk mengatasi penyebab obstruksi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Riwayat tumor usus disertai konstipasi, nyeri perut, metallic sound pada auskultasi, dan perut tegang menunjukkan ileus obstruktif dengan gambaran radiologis klasik berupa dilatasi usus dan penebalan plika sirkularis menyerupai tulang ikan (herringbone appearance).",
+        "B": "SALAH. Ileus paralitik ditandai dengan bising usus yang menghilang/menurun tanpa metallic sound dan tidak menimbulkan herringbone appearance yang khas untuk obstruksi mekanik.",
+        "C": "SALAH. Gambaran air-fluid level saja bersifat kurang spesifik karena juga dapat dijumpai pada ileus paralitik, sedangkan obstruksi usus klasik menunjukkan multipel air-fluid level bertingkat (step-ladder) atau herringbone appearance.",
+        "D": "SALAH. Stepladder appearance merupakan gambaran khas ileus obstruktif pada foto posisi tegak/LLD, bukan ileus paralitik.",
+        "E": "SALAH. Peritonitis ditandai nyeri tekan seluruh lapang perut dan defans muskular difus dengan hilangnya bising usus serta pneumoperitoneum bila akibat perforasi, bukan metallic sound."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 23 tahun datang dengan keluhan tungkai kiri tidak bisa digerakkan setelah mengalami kecelakaan lalu lintas 1 jam yang lalu. Setelah terjatuh, pasien masih sadar, tapi tidak dapat menggerakan kaki kiri sama sekali. Pasien juga mengatakan bahwa kaki kanannya terasa kebas. Pemeriksaan tanda vital didapatkan TD 120/70 mmHg, Nadi 90 x/menit, RR 18 x/menit, dan suhu 37oC. Pemeriksaan neurologis didapatkan monoplegi ekstremitas inferior sinistra dengan penurunan fungsi sensoris pada ekstremitas inferior dextra. Apakah diagnosis yang paling tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transverse Cord Syndrome",
+        "B": "Anterior Cord Syndrome",
+        "C": "Hemisection Syndrome",
+        "D": "Posterior Cord Syndrome",
+        "E": "Cornu Medullaris Syndrome WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kelemahan motorik ekstremitas bawah kiri disertai gangguan sensoris (nyeri/suhu) pada ekstremitas bawah kanan pascatrauma menunjukkan cedera hemiseksi medula spinalis kiri atau sindrom Brown-Sequard. Hal ini terjadi karena traktus kortikospinalis menyilang di medula oblongata (memberikan defisit motorik ipsilateral), sedangkan traktus spinotalamikus menyilang di medula spinalis (memberikan defisit nyeri-suhu kontralateral). Tatalaksana meliputi imobilisasi tulang belakang, stabilisasi hemodinamik, pencitraan MRI/CT medula spinalis, serta dekompresi bedah bila terindikasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transverse cord syndrome menyebabkan hilangnya seluruh fungsi motorik dan sensorik secara bilateral di bawah level lesi.",
+        "B": "SALAH. Anterior cord syndrome menyebabkan paralisis motorik bilateral dan hilangnya sensasi nyeri-suhu bilateral di bawah lesi dengan fungsi kolumna posterior tetap utuh.",
+        "C": "BENAR. Hemisection syndrome (sindrom Brown-Sequard) terjadi akibat cedera separuh sisi medula spinalis sehingga menimbulkan paralisis motorik ipsilateral (ekstremitas bawah kiri) dan hilangnya sensasi nyeri-suhu kontralateral (ekstremitas bawah kanan).",
+        "D": "SALAH. Posterior cord syndrome menyebabkan gangguan propriosepsi dan vibrasi bilateral tanpa kelumpuhan motorik berat.",
+        "E": "SALAH. Sindrom konus medularis umumnya memberikan defisit campuran UMN-LMN bilateral simetris disertai gangguan sfingter dini dan anestesi pelana."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang bayi laki-laki 7 bulan dibawa ke IGD karena muntah sejak pagi. Setiap diberi ASI, bayi langsung muntah dan tampak sangat rewel. Bayi lemas dan BAB terakhir keluar lendir bercampur darah. Pada pemeriksaan bayi tampak pucat, menangis lemah, teraba massa seperti sosis di kuadran kanan atas abdomen. Pada pemeriksaan USG tampak lesi berbentuk target sign, diameter 6,6 mm, panjang 19mm. Apa diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Intususepsi",
+        "B": "Stenosis pilorus",
+        "C": "Malrotasi volvulus",
+        "D": "Gastroenteritis akut",
+        "E": "Atresia duodenum"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Invaginasi\nDefinisi\n• Masukknya segmen usus proksimal ke segmen usus\ndistal yang dapat menyebabkan obstruksi usus\n• “Intususepsi”\nManifestasi Klinis\n• Bayi menangis kesakitan (crying spells), nyeri perut,\nletargi, muntah\n• Teraba massa berbentuk sosis pada kuadran kanan\nbawah perut (sausage like)\n• Pemeriksaan DRE → portio like\n• BAB berdarah disertai lender (red current jelly stool)\n3B\nMED+EASY\nTRIAS :\n-Muntah\n-Red current jelly stool\n-Nyeri perut\n\nInvaginasi\nEtiologi\n• Idiopatik\n• Infeksi\n• Post Operatif\n3B\n\nInvaginasi\nUSGUSG\n• Target sign /doughnut sign/ bull’s eye\n• Pseudokidney sign\nBarium Enema : coiled springBarium Enema : coiled spring\nReduksi Hidrostatik\n• Dengan kontras barium dapat diulang 3 kali selama 3 menit\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Intususepsi merupakan jawaban yang paling tepat.",
+        "B": "SALAH. muntah proyektil non bilous, olive sign pada epigastrium",
+        "C": "SALAH. muntah bilous, tidak dapat BAB, USG whirlpool sign",
+        "D": "SALAH. mual muntah demam",
+        "E": "SALAH. muntah bilous, meconium <24 jam 609"
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 40 tahun datang ke IGD dengan keluhan nyeri pada bagian pinggang sejak 6 jam. Keluhan nyeri dirasakan tiba-tiba setelah mengangkat galon. Pasien memiliki riwayat HNP dan telah dilakukan operasi laminektomi. Pasien saat ini tidak dapat menahan BAK. Pemeriksaan tanda vital didapatkan GCS 456, tekanan darah 115/70 mmHg, HR 95x/menit, RR 20x/menit dan suhu 37 C. Pada pemeriksaan neurologis didapatkan kekuatan motorik 2222/5555, hyperalgesia (+) pada tungkai, hipoestesi pada daerah skrotum dan perianal, refleks patella +1/+2, refleks achilles +1/+2. Apa diagnosis pasien ini? (UKMPPD batch 2 2024)",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Stenosis spinalis lumbal",
+        "B": "Cauda Equina Syndrome",
+        "C": "Lumbar strain",
+        "D": "Ischialgia",
+        "E": "Radikulopati lumbal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Cauda Equina Syndrome). Ringkasan klinis: TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Stenosis spinalis lumbal kurang tepat karena Penyempitan ruas tulang belakang sehingga menimbulkan penekanan saraf. Paling sering degenerative..",
+        "B": "BENAR. Cauda Equina Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Lumbar strain kurang tepat karena Kerusakan tendon dan otot yang dapat menimbulkan nyeri dan spasme.",
+        "D": "SALAH. Ischialgia kurang tepat karena Nyeri menjalar pada saraf skiatika. Umumnya tidakdidapatkan kelemahan.",
+        "E": "SALAH. Radikulopati lumbal kurang tepat karena Sindrom nyeri akibat kompresi atau iritasi radikssaraf."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pria 30 tahun dibawa ke IGD setelah mengalami kecelakaan 4 jam yang lalu. Pasien sempat tidak sadar selama ±15 menit, kemudian sadar kembali. Saat ini pasien mengeluh sakit kepala, mual muntah, serta tampak bingung. Keluarga mengatakan pasien juga mengeluh lemah pada tangan kanan, namun masih dapat menggerakkannya. Pemeriksaan fisik GCS E4V4M6 , TD 135/85, HR 92, P 20, T 36.5, pupil isokor, refleks cahaya (+/+), kekuatan ekstremitas kanan 4/5. CT scan ditemukan gambaran “salt and pepper” pada lobus frontal sinistra. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Komosio cerebri",
+        "B": "Subdural hematoma",
+        "C": "Epidural hematoma",
+        "D": "Kontusio cerebri",
+        "E": "Subarachnoid hemorrhage"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Kontusio cerebri). Ringkasan klinis: Traumatic Brain Injury Derajat cedera kepala (GCS) Ringan : >13 Sedang : 9-12 Berat : <9 Traumatic Brain Injury Traumatic Brain Injury EDH SDH SAH ICH IVH Etiologi Rupture arteri meningea media Rupture bridging vein Rupture Aneurisma Berry Rupture arteri cerebri Perluasan ICH / SAH Klinis khas ;  Lucid interval;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Komosio cerebri kurang tepat pada kasus ini (tidak ada kerusakan anatomis otak dan defisit neurologis).",
+        "B": "SALAH. Subdural hematoma kurang tepat pada kasus ini (gejala neurologis bersifat progresif, CT-scan: hiperdens berbentuk crescent).",
+        "C": "SALAH. Epidural hematoma kurang tepat pada kasus ini (lucid interval, CT-scan: hiperdens berbentuk bikonveks).",
+        "D": "BENAR. Kontusio cerebri merupakan pilihan yang paling tepat dan sesuai dengan temuan klinis pada skenario.",
+        "E": "SALAH. Subarachnoid hemorrhage kurang tepat pada kasus ini (thunderclap headache, CT-scan: hiperdens di sulcus/cisterna berbentuk stelata)."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. K usia 45 tahun dibawa ke IGD RS setelah mengalami kecelakaan lalu lintas 30 menit SMRS. Pasien sedang dalam perjalanan dengan kecepatan tinggi, kemudian ditabrak oleh truk bermuatan berat, pasien terjatuh dan wajahnya membentur aspal. Pada Pemeriksaan tanda-tanda vital didapatkan TD 100/60 mmHg, HR 120x/menit, RR 24x/menit, suhu 37 ̊C. Pada pemeriksaan wajah dijumpai floating pallatum. Apa diagnosis yang paling sesuai berdasarkan kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Le Fort IV",
+        "B": "Le Fort II",
+        "C": "Le Fort III",
+        "D": "Le Fort I",
+        "E": "Le Fort V"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Temuan floating palatum pada pasien pascatrauma wajah kecepatan tinggi merupakan tanda patognomonik fraktur Le Fort I (fraktur Guerin). Garis fraktur berjalan secara horizontal di atas apeks gigi maksila melewati dinding sinus maksilaris dan prosesus pterigoideus sehingga memisahkan palatum dan arkus dentalis atas dari kranium. Tatalaksana meliputi pengamanan jalan napas dari perdarahan maupun edema faring, pemeriksaan CT-scan wajah, serta reduksi terbuka dan fiksasi interna (ORIF).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klasifikasi Le Fort secara klasik hanya terdiri dari tiga tipe (I, II, dan III), sedangkan istilah Le Fort IV tidak digunakan untuk menggambarkan floating palate.",
+        "B": "SALAH. Fraktur Le Fort II berbentuk piramidal melalui sutura nasofrontalis, dinding medial orbita, dan rima infraorbita dengan mobilitas pada segmen piramid nasomaksila.",
+        "C": "SALAH. Fraktur Le Fort III merupakan disjungsi kraniofasial transversal melalui sutura zigomatikofrontalis dan nasofrontalis yang menyebabkan seluruh kompleks wajah melayang (floating face).",
+        "D": "BENAR. Fraktur Le Fort I merupakan fraktur maksila transversal setinggi dasar hidung yang memisahkan palatum durum dan prosesus alveolaris sehingga menimbulkan tanda floating palate.",
+        "E": "SALAH. Le Fort V bukan merupakan bagian dari klasifikasi fraktur maksilofasial standar menurut Le Fort."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Laki-laki, 48 tahun, datang dengan cara berjalan yang tampak aneh. Pasien sebelumnya memiliki riwayat trauma dan patah pada tungkai bawah kanannya. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan status lokalis: tidak ada nyeri dan tidak ditemukan edema. Pada pemeriksaan radiologi ditemukan: gambaran pseudoartrosis. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non union",
+        "B": "Union",
+        "C": "Mal union",
+        "D": "Delayed union",
+        "E": "Konsolidasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami komplikasi penyembuhan tulang berupa *non-union* akibat kegagalan penyambungan fragmen fraktur dalam jangka waktu lama (umumnya >6–9 bulan). Hilangnya nyeri dan edema lokal disertai gambaran radiologi pseudoartrosis (pembentukan sendi palsu dengan ujung tulang sklerotik dan rongga medula tertutup) merupakan ciri khas kondisi ini, yang menyebabkan gangguan cara berjalan (*gait*). Tatalaksana definitif memerlukan intervensi bedah ortopedi berupa debridemen jaringan fibrosa, fiksasi interna yang stabil, serta pemberian *bone graft* bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Non-union ditandai oleh kegagalan penyatuan tulang pascafraktur secara permanen, hilangnya nyeri tekan lokal serta edema, dan temuan radiologis khas berupa gambaran pseudoartrosis (sendi palsu).",
+        "B": "SALAH. Union menunjukkan proses penyembuhan fraktur telah berlangsung sempurna secara klinis dan radiologis tanpa celah sendi palsu.",
+        "C": "SALAH. Mal-union adalah penyatuan fragmen tulang yang telah terjadi namun dalam posisi anatomis atau kesegarisan yang salah tanpa pembentukan pseudoartrosis.",
+        "D": "SALAH. Delayed union merupakan penyembuhan tulang yang lebih lambat dari waktu normal namun masih berpotensi menyambung dan umumnya masih disertai nyeri tanpa pseudoartrosis.",
+        "E": "SALAH. Konsolidasi adalah fase akhir penyembuhan tulang normal saat kalus matur telah mengalami pengerasan sempurna."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang pria berusia 20 tahun dibawa ambulance ke IGD RS setelah mengalami kecelakaan tunggal 1 jam yang lalu. Pinggang kiri pasien terbentur oleh tiang rambu-rambu. Pasien dalam keadaan sadar. Pemeriksaan tanda vital BP 90/60, HR 110, RR 23, suhu 37,3. Pemeriksaan fisik didapatkan hematoma pada costovetebra sinistra, nyeri ketok CVA sinistra (+). Apakah pemeriksaan penunjang untuk memastikan diagnosis pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MRI",
+        "B": "CT-Scan",
+        "C": "USG",
+        "D": "BNO-IVP",
+        "E": "BNO"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Trauma Ginjal\nEtiologi\n• Trauma tumpul, penetrating trauma pada\ndaerah pinggang\nGejala Klinis\n• Hematuria dan Abdominal (flank) pain\n3B\n\nTrauma Ginjal\nDerajat Jenis Deskripsi\nI Kontusio Hematuria gross/mikroskopis\nHematoma Hematoma subcapsular\n(-) laserasi\nII Hematoma Hematoma perirenal terbatas pada daerah\nretroperitoneal\nLaserasi Laserasi < 1 cm pada korteks ginjal\n(-) kebocoran urin\nIII Laserasi Laserasi > 1 cm pada korteks ginjal\n(-) kebocoran urin\nIV Laserasi Laserasi parenkim pada korteks, medulla, dan duktus\nkolektivus\n(+) kebocoran urin\nVaskular Cedera sebagian arteri/vena utama, perdarahan lokal\nV Laserasi Ginjal hancur total\nVaskular Avulsi hillus ginjal, kerusakan total pembuluh darah ginjal",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. untuk soft tissueI",
+        "B": "BENAR. CT-Scan merupakan jawaban yang paling tepat.",
+        "C": "SALAH. bukan modalitas utama",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. tidak tervisualisasi"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Wanita berusia 54 tahun datang ke puskesmas dengan keluhan nyeri punggung bawah menjalar sampai ke kaki kiri yang disertai kesulitan untuk menggerakan kedua tungkai sejak 1 minggu yang lalu. Saat ini pasien sering mengompol dan BAB di celana tanpa disadari, keluhan ini tidak pernah dialami sebelumnya. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan neurologis didapatkan kekuatan motoric ekstremitas bawah 444/333, refleks patella dan achilles menurun, dan terdapat defisist sensoris pada kedua tungkai. Apa diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Central Cord Syndrome",
+        "B": "Brown equard Syndrome",
+        "C": "Conus Medullaris Syndrome",
+        "D": "Posterior Cord Syndrome",
+        "E": "Cauda Equina Syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Cauda Equina Syndrome). Ringkasan klinis: K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Central Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis lebih berat pada ekstremitas atas dibandingkan bawah dan terdapat gejala otonom (disfungsi miksi, defekasi, seksual).",
+        "B": "SALAH. Brown equard Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN ipsilateral di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, gangguan proprioseptif ipsilateral.",
+        "C": "SALAH. Conus Medullaris Syndrome kurang tepat karena Gejala khas: gangguan motorik ringan simetris, terdapat saddle anestesia, tidak ada penurunan refleks fisiologis.",
+        "D": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan motorik ringan, gangguan sensasi nyeri dan suhu pada punggung leher dan bokong, propioseptif gangguan bilateral.",
+        "E": "BENAR. Cauda Equina Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "ModifikasiAIPKI Batch Februari2025 Seorang pria 60 tahun dibawa ke IGD karena setelah terjatuh dari motor. Pasien diketahui tidak menggunakan helm. Pasien dibawa dalam kondisi tidak sadar, muntah (+) 1x dalam perjalanan. Dari PF ditemukan GCS E2M3V2, tekanan darah 200/110mmHg, Nadi 100x/menit, RR 28x/menit. Hasil CT scans kepala menunjukkan gambaran di samping. Apa diagnosa yang paling tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Perdarahan intraventrikular",
+        "B": "Perdarahan subaraknoid",
+        "C": "Perdarahan subdural",
+        "D": "Infark lakuner dengan transformasi hemoragik",
+        "E": "Hematoma intraserebral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Traumatic Brain Injury\n613\nDerajat cedera kepala (GCS)\nRingan : >13\nSedang : 9-12\nBerat : <9\n3B\n\n614\nTraumatic Brain InjuryEDH SDH SAH ICH IVH\nEtiologi Rupture arteri meningea media Rupture bridging vein Rupture Aneurisma Berry Rupture arteri cerebri Perluasan ICH / SAH\nKlinis khas • Lucid interval• Pupil unilateral Sering pada orang tua Thunderclap headache\nCT Scan Bikonveks / lentikuler Crescent / bulan sabit / semilunar Stelata Hipedens di hemisfer cerebri Hiperdens di ventrikel lateral\nCT SCAN\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Perdarahan intraventrikular merupakan jawaban yang paling tepat.",
+        "B": "SALAH. lesi hiperdens di sisterna basal",
+        "C": "SALAH. lesi hiperdens berbentuk bulan sabit",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. lesi hiperdens di parenkim otak"
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun datang ke poliklinik ortopedi dengan keluhan keluar cairan nanah bercampur serpihan tulang kecil dari lubang di tungkai bawah kiri sejak 6 bulan terakhir. Pasien memiliki riwayat patah tulang terbuka tungkai kiri akibat kecelakaan kerja 2 tahun lalu yang tidak ditangani hingga tuntas. Pada pemeriksaan fisik didapatkan tanda vital normal serta tampak sinus tract dengan sekret purulen pada regio kruris sinistra. Foto polos kruris sinistra memperlihatkan fragmen tulang nekrotik terpisah (sekuestrum) yang dikelilingi pembentukan tulang baru menebal (involukrum). Diagnosis yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteomielitis kronik",
+        "B": "Osteosarkoma tibia",
+        "C": "Sarkoma Ewing",
+        "D": "Tuberkulosis tulang",
+        "E": "Osteoid osteoma"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Osteomielitis kronik kerap timbul sebagai komplikasi fraktur terbuka yang penanganannya tidak adekuat sehingga infeksi bakteri menetap di jaringan tulang. Ciri khas klinisnya berupa fistula atau sinus tract menahun yang mengeluarkan pus bercampur fragmen tulang mati. Pada pemeriksaan radiografi polos, tulang yang mengalami nekrosis dan terlepas tampak sebagai sekuestrum radiopak yang dikelilingi selubung pembentukan tulang baru periosteal yang disebut involukrum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Osteomielitis kronik ditandai oleh sinus tract persisten yang mengeluarkan pus dan serpihan tulang mati (sekuestrum) yang dikelilingi tulang reaktif baru (involukrum) pada radiografi.",
+        "B": "SALAH. Osteosarkoma merupakan tumor tulang ganas primer pada metafisis tulang panjang anak atau remaja dengan gambaran sun-burst dan segitiga Codman, bukan sinus purulen pascafraktur terbuka.",
+        "C": "SALAH. Sarkoma Ewing adalah keganasan tulang diafisis pada usia muda dengan gambaran radiologis onion-skin appearance, bukan pembentukan sekuestrum-involukrum.",
+        "D": "SALAH. Tuberkulosis tulang paling sering menyerang vertebra (spondilitis TB) dan jarang menimbulkan sekuestrum-involukrum klasik pascafraktur terbuka tibia.",
+        "E": "SALAH. Osteoid osteoma merupakan tumor tulang jinak yang menimbulkan nyeri malam hari membaik dengan salisilat dan gambaran nidus radiolusen tanpa keluarnya nanah."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 35 tahun dibawa ke IGD dengan keluhan tidak bisa menggerakan tungkai bawah sejak 3 jam yang lalu. Pasien merupakan korban kecelakaan lalu lintas. Selain kelemahan, pasien mengatakan sulit menaham BAB dan BAK. Pemeriksaan tanda vital didapatkan GCS E4V5M6 tekanan darah 115/75 mmHg, HR 90x/menit, RR 21x/menit, dan suhu 36 C. Pemeriksaan neurologis kekuatan motorik bawah didapatkan 0/0 dengan sensoris dermatom T4 terganggu, refleks fisiologis menurun, refleks patologis (-). Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anterior Cord Syndrome",
+        "B": "Complete Spinal Transection",
+        "C": "Brown Sequard Syndrome",
+        "D": "Central Cord Syndrome",
+        "E": "Posterior Cord Syndrome"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Complete Spinal Transection). Ringkasan klinis: TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 ETIOLOGI 3A PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI ;  Kecelakaan bermotor ;  Terjatuh saat beraktivitas ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anterior Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN di bawah lesidan LMN setinggi lesi, gangguan sensasi nyeri dansuhu kontralateral, proprioseptif normal.",
+        "B": "BENAR. Complete Spinal Transection merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Brown Sequard Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN ipsilateral di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, gangguan proprioseptif ipsilateral.",
+        "D": "SALAH. Central Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis lebih berat padaekstremitas atas dibandingkan bawah dan terdapatgejala otonom (disfungsi miksi, defekasi, seksual).",
+        "E": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan proprioseptif bilateral, paresthesia pada punggung leher bokong, dan gejalamotorik paresis ringan."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang ke IGD RS dengan keluhan kedua tungkai sulit digerakkan setelah kecelakaan lalu lintas 30 menit yang lalu. Pasien ditabrak oleh motor dari samping. Pemeriksaan fisik didapatkan GCS 14, tekanan darah 120/70 mmHg, HR 90x/menit, RR 21x/menit, dan suhu 36.5 C. Tidak didapatkan adanya luka. Pemeriksaan neurologis didapatkan anestesi setinggi umbilikus ke bawah dan kekuatan motorik kedua tungkai bawah 2. Pemeriksaan penunjang yang paling tepat untuk mengetahui lokasi topis pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MRI kepala",
+        "B": "Rontgen vertebra lumbosakral 2 posisi",
+        "C": "CT Scan kepala tanpa kontras",
+        "D": "CT Scan vertebra lumbosakral",
+        "E": "MRI vertebra lumbosakral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (MRI vertebra lumbosakral). Ringkasan klinis: Your Lifelong Learning Partner futuredoctorindonesia.com TRAUMA TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MRI kepala kurang tepat karena Sudah cukup jelas.",
+        "B": "SALAH. Rontgen vertebra lumbosakral 2 posisi kurang tepat karena Sudah cukup jelas.",
+        "C": "SALAH. CT Scan kepala tanpa kontras kurang tepat karena Sudah cukup jelas.",
+        "D": "SALAH. CT Scan vertebra lumbosakral kurang tepat karena Sudah cukup jelas.",
+        "E": "BENAR. MRI vertebra lumbosakral merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang pria berusia 50 tahun datang ke puskesmas dengan keluhan tungkai bawah kanan bengkok sejak 2 minggu yang lalu, namun tidak disertai dengan nyeri. Sebelumnya pasien mengalami patah tulang 4 bulan yang lalu namun pasien tidak rutin kontrol. Pada pemeriksaan fisik didapatkan TD 120/80, HR 80x/menit, Tax 36,8C, RR 20x/menit. Pemeriksaan foto rontgen cruris dextra didapatkan adanya angulasi pada 1/3 distal tibia dextra. Apakah diagnosis yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Non union",
+        "B": "Mal union",
+        "C": "Delayed union",
+        "D": "Pseudoarthosis",
+        "E": "Infected union"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami malunion pada fraktur 1/3 distal tibia dekstra, ditunjukkan oleh riwayat patah tulang 4 bulan sebelumnya yang tidak terkontrol dan kini tampak tungkai bengkok (angulasi) tanpa rasa nyeri. Malunion terjadi ketika proses konsolidasi kalus selesai dengan sempurna, tetapi kedua fragmen tulang berada pada kesegarisan (alignment) yang tidak anatomis akibat imobilisasi tidak adekuat atau tidak rutin kontrol. Apabila angulasi menimbulkan gangguan fungsi mekanis atau risiko osteoartritis sekunder yang bermakna, tatalaksana definitifnya berupa tindakan koreksi bedah seperti osteotomi korektif dan fiksasi interna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Non-union adalah kegagalan total penyatuan tulang setelah melewati batas waktu penyembuhan normal yang masih menimbulkan nyeri dan gerakan abnormal pada lokasi fraktur.",
+        "B": "BENAR. Penyambungan tulang pascafraktur 4 bulan yang menghasilkan deformitas berupa angulasi tanpa disertai nyeri menandakan tulang telah menyatu pada posisi anatomis yang salah (malunion).",
+        "C": "SALAH. Delayed union merujuk pada proses penyatuan tulang yang berjalan lebih lambat dari waktu normal namun penyembuhan belum selesai sempurna dengan nyeri yang masih persisten.",
+        "D": "SALAH. Pseudoarthrosis merupakan komplikasi lanjut dari non-union berupa terbentuknya sendi palsu berisi jaringan fibrosa di antara fragmen tulang yang tidak menyatu.",
+        "E": "SALAH. Infected union merupakan kondisi penyembuhan fraktur yang disertai infeksi tulang atau jaringan lunak aktif seperti pus, eritema, atau fistula, yang tidak ditemukan pada pasien ini."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 32 tahun penumpang kursi depan mobil mengalami kecelakaan tabrakan dari depan sehingga lutut kanannya membentur dashboard dengan keras 1 jam yang lalu. Pasien mengeluh nyeri hebat di pangkal paha kanan dan tidak dapat menggerakkan tungkai kanannya. Pemeriksaan fisik menunjukkan tekanan darah 125/80 mmHg, nadi 102 kali/menit, tungkai kanan tampak memendek dengan sendi panggul berada dalam posisi fleksi, adduksi, dan rotasi interna. Pemeriksaan neurologis menunjukkan kelemahan dorsofleksi pergelangan kaki kanan. Diagnosis dan komplikasi cedera saraf yang paling mungkin dialami pasien adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur kolum femoris dengan cedera nervus obturatorius",
+        "B": "Dislokasi panggul anterior dengan cedera nervus femoralis",
+        "C": "Dislokasi panggul posterior dengan cedera nervus iskiadikus",
+        "D": "Dislokasi panggul posterior dengan cedera nervus femoralis",
+        "E": "Fraktur diafisis femur dengan cedera nervus peroneus komunis di kaput fibula"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Mekanisme dashboard injury meneruskan gaya aksial sepanjang femur ketika panggul dalam posisi fleksi dan adduksi sehingga kaput femur terdorong keluar ke posterior asetabulum. Secara klinis, dislokasi panggul posterior tampak sebagai tungkai memendek dalam posisi fleksi, adduksi, dan rotasi interna. Karena nervus iskiadikus melintas tepat di sebelah posterior sendi panggul, cedera pada cabang peronealnya sering menimbulkan kelemahan dorsofleksi pergelangan kaki (foot drop).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur kolum femoris umumnya memposisikan tungkai dalam keadaan memendek dan rotasi eksterna tanpa pola fleksi-adduksi-rotasi interna khas dislokasi posterior.",
+        "B": "SALAH. Dislokasi panggul anterior justru memperlihatkan posisi abduksi dan rotasi eksterna dengan risiko cedera pembuluh darah maupun nervus femoralis.",
+        "C": "BENAR. Benturan lutut terhadap dashboard mendorong kaput femur ke posterior sehingga panggul tampak memendek, fleksi, adduksi, dan rotasi interna, serta berisiko mencederai nervus iskiadikus yang berjalan di posterior sendi panggul.",
+        "D": "SALAH. Nervus femoralis berada di kompartemen anterior panggul sehingga jarang cedera pada dislokasi ke arah posterior; defisit dorsofleksi pergelangan kaki berasal dari komponen peroneal nervus iskiadikus.",
+        "E": "SALAH. Mekanisme trauma pasien adalah impaksi aksial lutut pada dashboard tanpa cedera langsung kaput fibula, sehingga cedera sarafnya berasal dari nervus iskiadikus di panggul."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki 75 tahun datang ke Rumah Sakit mengeluhkan nyeri pada leher sejak 2 tahun terakhir. Nyeri dirasakan makin sering dan memberat. Pasien juga sering merasa kaku di bagian leher. Nyeri tidak menjalar ke kedua tangan. Riwayat terjatuh disangkal pasien. Pasien dahulu bekerja sebagai petani. Pemeriksaan tanda vital TD 133/82, HR 84, RR 18, SpO2 99%, dan T 37,1. Pada pemeriksaan X -Ray servikal, ditemukan gambaran berikut. Manakah diagnosis yang paling tepat untuk kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Spondilolistesis",
+        "B": "Fraktur kompresi",
+        "C": "Spondilolisis",
+        "D": "Spondilosis",
+        "E": "Ankylosing spondylitis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Keluhan nyeri dan kekakuan leher kronik selama 2 tahun pada lansia usia 75 tahun dengan riwayat pekerjaan petani tanpa riwayat trauma maupun penjalaran nyeri ke ekstremitas atas (tanpa radikulopati) mengarah kuat pada spondilosis servikalis. Kondisi ini merupakan proses degeneratif (osteoartritis) pada diskus intervertebralis dan sendi faset servikal yang pada foto polos X-ray tampak sebagai penyempitan celah diskus, pembentukan osteofit, serta sklerosis subkondral. Tatalaksana awal bersifat konservatif meliputi analgesik/OAINS sesuai profil keamanan lansia, fisioterapi, dan edukasi postur leher.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Spondilolistesis merupakan pergeseran korpus vertebra ke anterior atau posterior terhadap segmen di bawahnya yang sering menimbulkan nyeri menjalar akibat penekanan saraf atau didahului trauma/defek pars.",
+        "B": "SALAH. Fraktur kompresi umumnya muncul akut akibat trauma atau osteoporosis berat dengan penurunan tinggi korpus vertebra, bukan keluhan kekakuan leher kronik 2 tahun tanpa riwayat jatuh.",
+        "C": "SALAH. Spondilolisis adalah defek pada *pars interartikularis* vertebra yang umumnya ditemukan pada regio lumbal usia muda akibat aktivitas hiperekstensi berulang.",
+        "D": "BENAR. Nyeri dan kekakuan leher kronik progresif pada pasien usia lanjut dengan riwayat pekerjaan fisik berat (petani) tanpa gejala radikulopati maupun riwayat jatuh sangat khas untuk spondilosis servikalis (osteoartritis vertebra servikal).",
+        "E": "SALAH. *Ankylosing spondylitis* umumnya beronset pada usia dewasa muda (<40 tahun) dengan nyeri punggung bawah inflamatif dan gambaran *bamboo spine*, bukan degenerasi servikal pada usia 75 tahun."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 26 tahun dibawa ke IGD setelah tabrakan sepeda motor 5 jam yang lalu. Pasien terjatuh di posisi terduduk dan tertindih motor. Keluhan kelemahan anggota gerak, pingsan, nyeri kepala dan muntah disangkal pasien. Hanya saja pasien merasakan penisnya tegang setelah terjatuh sampai saat ini. Riwayat menggunakan obat kuat disangkal. Pada pemeriksaan didapatkan penis ereksi, berwarna merah, dan nyeri sedang. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Priapismus non iskemik",
+        "B": "Impotensi",
+        "C": "Priapismus venaoklusi",
+        "D": "Priapismus iskemik",
+        "E": "Hernia scrotalis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Priapismus adalah ereksi penis menetap lebih dari 4 jam tanpa rangsangan seksual, yang terbagi menjadi tipe iskemik (low-flow) dan non-iskemik (high-flow). Riwayat trauma tumpul perineum (terjatuh terduduk tertindih motor) disertai penis ereksi berwarna merah dan nyeri yang tidak terlalu berat mengarah pada priapismus non-iskemik akibat robekan arteri kavernosa membentuk fistula arteriovena. Berbeda dengan priapismus iskemik yang merupakan kegawatdaruratan urologi, priapismus non-iskemik umumnya dikonfirmasi dengan USG Doppler dan dapat ditata laksana konservatif atau embolisasi arteri selektif bila menetap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Priapismus non-iskemik (high-flow) sering dipicu oleh trauma tumpul perineum (straddle injury) yang membentuk fistula arteri-kavernosa, ditandai dengan ereksi menetap berwarna merah cerah dan nyeri ringan hingga sedang.",
+        "B": "SALAH. Impotensi adalah ketidakmampuan mencapai atau mempertahankan ereksi, berkebalikan dengan keluhan ereksi berkepanjangan pada kasus ini.",
+        "C": "SALAH. Priapismus venaoklusi (iskemik) ditandai oleh penis yang sangat kaku, nyeri hebat, dan berwarna gelap akibat stasis darah vena tanpa oksigenasi.",
+        "D": "SALAH. Priapismus iskemik merupakan jenis low-flow yang sangat nyeri dan berwarna kebiruan/gelap karena iskemia jaringan kavernosa, bukan pascatrauma tumpul perineum dengan warna kemerahan.",
+        "E": "SALAH. Hernia skrotalis bermanifestasi sebagai benjolan pada skrotum yang berasal dari masuknya isi abdomen melalui kanalis inguinalis, bukan ereksi menetap."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Bedah Saraf",
+      "pertanyaan": "Seorang laki-laki usia 18 tahun dibawa ke IGD post kecelakaan lalu lintas 1 jam lalu akibat ditabrak truk. Saat di lokasi kejadian pasien sempat pingsan beberapa menit lalu sadar dan dapat berbicara, namun dalam perjalanan ke rumah sakit mengalami penurunan kesadaran progresif. Pemeriksaan fisik IGD: GCS E3M4V3, TD 130/85 mmHg, HR 99x/mnt, pupil anisokor (kanan 4 mm refleks lambat, kiri 3 mm). Pemeriksaan CT scan kepala non-kontras menunjukkan gambaran berikut. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "data/images/ct_scan_edh.svg",
+      "opsi": {
+        "A": "Intracerebral Hemorrhage (ICH)",
+        "B": "Intraventricular Hemorrhage (IVH)",
+        "C": "Subdural Hematoma (SDH)",
+        "D": "Subarachnoid Hemorrhage (SAH)",
+        "E": "Epidural Hematoma (EDH)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Epidural hematoma (EDH) paling sering terjadi akibat ruptur arteri meningea media sekunder terhadap fraktur os temporal (pterion). Perjalanan klinis klasik ditandai dengan riwayat lucid interval (periode sadar di antara dua penurunan kesadaran). Pada CT scan kepala non-kontras tampak gambaran khas lesi hiperdens berbentuk bikonveks / lentikuler yang tidak melewati garis sutura kranialis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Intracerebral Hemorrhage (ICH) tampak sebagai lesi hiperdens yang berada di dalam parenkim jaringan otak itu sendiri, sering kali disertai edema perifokal.",
+        "B": "SALAH. Intraventricular Hemorrhage (IVH) memperlihatkan akumulasi cairan darah hiperdens di dalam ventrikel lateralis/tertia/kuarta.",
+        "C": "SALAH. Subdural Hematoma (SDH) terjadi akibat robekan bridging veins, gambaran CT scan berupa lesi hiperdens berbentuk bulan sabit (crescent / konkaf) yang dapat melintasi garis sutura.",
+        "D": "SALAH. Subarachnoid Hemorrhage (SAH) ditandai perdarahan di sulkus dan sisterna basalis dengan gejala klasik thunderclap headache mendadak.",
+        "E": "BENAR. Riwayat lucid interval dan temuan lesi hiperdens berbentuk bikonveks (lentikuler) yang dibatasi garis sutura kranialis adalah gambaran patognomonik EDH."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang perempuan berusia 50 tahun datang ke rumah sakit dengan keluhan nyeri punggung bawah sejak 3 hari yang lalu setelah terjatuh dari tangga. Pasien sudah mengalami menopause selama 6 tahun. Riwayat penggunaan obat-obatan disangkal. Pemeriksaan fisik menunjukkan TD 135/85 mmHg, HR 75 kali/menit, RR 20 kali/menit, suhu 36,8°C. Pada pemeriksaan x-ray vertebra ditemukan fraktur kompresi. Hasil pengukuran bone mass density menunjukkan T-Score sebesar -2,8. Diagnosis yang tepat bagi pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteomalasia",
+        "B": "Osteopenia",
+        "C": "Osteoporosis sekunder",
+        "D": "Osteoporosis primer tipe 2",
+        "E": "Osteoporosis primer tipe 1"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Osteoporosis primer tipe 1). Ringkasan klinis: D. Osteoporosis primer tipe 1 3A SKDI Diagnosis→rubella Seorang perempuan berusia 50 tahun datang ke rumah sakit dengan keluhan nyeri punggung bawahsejak 3 hari yang lalu setelahterjatuh dari tangga. Pasien sudah mengalami menopause selama 6 tahun. Riwayat penggunaan obat-obatan disangkal. Pemeriksaan fisik menunjukkan TD 135/85 mmHg, HR 75 kali/menit, RR 20 kali/menit, suhu 36,8°C. Pada pemeriksaan x-ray vertebra ditemukan fraktur kompresi. Hasil pengukuran bone mass density menunjukkan T-Score sebesar -2,8.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteomalasia kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "SALAH. Osteopenia kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "C": "SALAH. Osteoporosis sekunder kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Osteoporosis primer tipe 2 kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "BENAR. Osteoporosis primer tipe 1 merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 50 tahun datang ke poli saraf dengan keluhan nyeri punggung bawah menjalar sampai ke kaki kanan. Pasien juga mengalami kesulitan untuk menggerakan kedua tungkai sejak 1 minggu yang lalu. Saat ini pasien kesulitan buang air besar dan buang air kecil. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan neurologis didapatkan kekuatan motoric ekstremitas bawah 3333/4444, refleks patella dan achilles menurun, dan terdapat defisist sensoris pada kedua tungkai. Apa diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hernia Nukleus Pulposus",
+        "B": "Guillain Barre Syndrome",
+        "C": "Cauda Equina Syndrome",
+        "D": "Conus Medullaris Syndrome",
+        "E": "Anterior Cord Syndrome"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Cauda Equina Syndrome). Ringkasan klinis: K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hernia Nukleus Pulposus kurang tepat karena Kondisi ketika bantalan ruas tulang belakang bergeser dan menekan saraf tulang belakang. Biasanya ada faktor sering mengangkat beban berat dan tidak ada gejala otonom.",
+        "B": "SALAH. Guillain Barre Syndrome kurang tepat karena Penyakit autoimun pada saraf tepi dengan gejala trias: riwayat infeksi, kelemahan simetris dan ascending, gejala LMN.",
+        "C": "BENAR. Cauda Equina Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Conus Medullaris Syndrome kurang tepat karena Gejala khas: gangguan motorik ringan simetris, terdapat saddle anestesia, tidak ada penurunan refleks fisiologis.",
+        "E": "SALAH. Anterior Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, proprioseptif normal."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Laki-laki, 35 tahun, dibawa ke IGD RS Sukadia karena mengeluhkan lengan kiri nyeri saat digerakkan setelah terjatuh dari motor. Pemeriksaan rontgen didapatkan gambaran berikut. Diagnosis yang tepat adalah …",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur skapula",
+        "B": "Fraktur klavikula 1/3 lateral",
+        "C": "Fraktur klavikula 1/3 tengah",
+        "D": "Fraktur klavikula 1/3 medial",
+        "E": "Fraktur humerus"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kata Kunci:\n• Laki-laki, 35 tahun\n• Lengan kiri nyeri saat digerakkan setelah\nterjatuh dari motor\n• Pemeriksaan rontgen =\n\nFraktur Klavikula\n• Mekanisme = jatuh atau tangan yang terulur\n• Manifestasi klinis = lengan dijepit ke dada untuk mencegah pergerakan, \nbenjolan subkutan\n• Klasifikasi\n120\nSumber : Apley’s System of Orthopaedics and Fracture, 10E\nGrup Fraktur Tat al a ks ana\nI 1/3 tengah Undisplaced = sling 1-3 minggu atau figure of 8Displaced = internal fixation (plating)\nII 1/3 lateral Undisplaced = sling 2-3 mingguDisplaced = internal fixation (plating)\nIII 1/3 medial Undisplaced = slingDisplaced = internal fixation (K-wire)\n\nFraktur Klavikula\n• Komplikasi\n• Dini\n§ Pneumotoraks\n§ Kerusakan pembuluh darah subclavian/ karotis\n§ Kerusakan pleksus brachialis\n• Lanjut\n§ Non-union\n§ Malunion\n§ Kekakuan bahu\n120\nSumber : Apley’s System of Orthopaedics and Fracture, 10E",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur skapula umumnya terjadi akibat trauma langsung berenergi sangat tinggi pada regio punggung atau bahu dan jarang muncul sebagai cedera tunggal akibat jatuh biasa.",
+        "B": "SALAH. Fraktur klavikula 1/3 lateral jauh lebih jarang terjadi (sekitar 15%) dan sering berkaitan dengan ruptur ligamen korakoklavikula.",
+        "C": "BENAR. Fraktur klavikula 1/3 tengah (midshaft) merupakan lokasi fraktur klavikula tersering (sekitar 80%) akibat mekanisme jatuh dari motor karena segmen ini paling sempit dan tidak memiliki perlekatan otot atau ligamen yang tebal.",
+        "D": "SALAH. Fraktur klavikula 1/3 medial sangat jarang terjadi (<5%) karena terlindungi dengan baik oleh ligamen sternoklavikula dan kostoklavikula yang kuat.",
+        "E": "SALAH. Fraktur humerus menimbulkan nyeri tekan dan deformitas pada regio lengan atas, bukan pada tulang klavikula."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 50 Seorang laki-laki berusia 30 tahun dibawa oleh warga ke IGD setelah mengalami kecelakaan tunggal saat mengendarai motor dengan kecepatan tinggi. Pasien mengeluhkan nyeri pada daerah wajahnya. Pada pemeriksaan tanda vita TD 120/60, HR 118, RR 23, Suhu 37.2. Pada pemeriksaan regio fasial didapatkan krepitasi (+), floating palate. Apakah diagnosis pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fraktur Le Fort 3",
+        "B": "Fraktur Le Fort 2",
+        "C": "Fraktur Le Fort 1",
+        "D": "Fraktur Le Fort 4",
+        "E": "Fraktur Le Fort 5"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami trauma fasial akibat kecelakaan motor kecepatan tinggi dengan temuan krepitasi wajah dan *floating palate* yang khas untuk fraktur Le Fort I. Garis fraktur berjalan secara transversal melewati maksila bagian bawah di atas apeks gigi sehingga memisahkan palatum durum dan prosesus alveolaris dari tulang wajah bagian tengah. Tata laksana awal berfokus pada pengamanan jalan napas dari perdarahan atau fragmen tulang, diikuti konsultasi bedah plastik atau bedah mulut untuk fiksasi reduksi terbuka.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Le Fort III menyebabkan disjungsi kraniofasial komplit sehingga menimbulkan tanda floating face.",
+        "B": "SALAH. Fraktur Le Fort II berbentuk piramidal melalui sutura nasofrontalis dan rima orbita inferior yang secara khas menimbulkan tanda floating maxilla.",
+        "C": "BENAR. Fraktur Le Fort I merupakan fraktur horizontal maksila bawah di atas prosesus alveolaris yang secara klasik menghasilkan tanda floating palate.",
+        "D": "SALAH. Klasifikasi fraktur maksilofasial Le Fort standar hanya terdiri atas tipe I, II, dan III, sehingga istilah Le Fort IV bukan klasifikasi klasik untuk floating palate.",
+        "E": "SALAH. Klasifikasi Le Fort V tidak dikenal dalam klasifikasi standar fraktur maksilofasial Le Fort."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 22 tahun berkelahi dengan pacarnya karena ketahuan selingkuh. Pacar pasien lalu memukul tangan kanan pasien dengan balok kayu. Pasien lalu melaporkan kejadian ke polisi untuk dilakukan visum. Sesampai di RS, dokter melakukan pemeriksaan pada pasien dan ditemukan lengan atas kanan memar serta terdapat krepitasi. Dokter melakukan pemeriksaan radiologi dan pasien didiagnosa dengan fraktur tertutup. Pasien disarankan sementara dirawat dan izin sakit dari pekerjaannya. Pasal hukum yang sesuai dengan kondisi luka pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "KUHP pasal 351",
+        "B": "KUHP pasal 352",
+        "C": "KUHAP pasal 351",
+        "D": "KUHAP pasal 352",
+        "E": "KUHAP pasal 90 1113"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Korban penganiayaan mengalami fraktur tertutup pada lengan atas kanan sehingga harus dirawat sementara dan izin tidak bekerja, yang dalam forensik klinik diklasifikasikan sebagai luka derajat sedang. Secara hukum pidana di Indonesia, penganiayaan yang menimbulkan penyakit atau halangan sementara dalam menjalankan pekerjaan atau jabatan diatur dalam KUHP Pasal 351 ayat (1). Dokter wajib mendokumentasikan derajat luka dan jenis kekerasan benda tumpul secara objektif dalam Visum et Repertum sesuai permintaan penyidik kepolisian.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Fraktur tertutup akibat pemukulan yang menyebabkan korban harus dirawat sementara dan mendapat izin sakit (halangan sementara menjalankan pekerjaan) termasuk luka derajat sedang yang diatur dalam KUHP Pasal 351.",
+        "B": "SALAH. KUHP Pasal 352 mengatur penganiayaan ringan yang tidak menimbulkan penyakit atau halangan untuk menjalankan pekerjaan atau jabatan.",
+        "C": "SALAH. KUHAP mengatur hukum acara pidana (prosedur penyidikan hingga peradilan), bukan ketentuan pidana mengenai derajat luka penganiayaan yang terdapat dalam KUHP.",
+        "D": "SALAH. Tidak ada pasal mengenai penganiayaan ringan di dalam KUHAP; ketentuan tersebut tercantum dalam KUHP Pasal 352.",
+        "E": "SALAH. Definisi luka berat (seperti jatuh sakit tidak ada harapan sembuh atau cacat permanen) diatur dalam KUHP Pasal 90, bukan KUHAP Pasal 90, dan pada kasus ini korban hanya dirawat serta izin sakit sementara."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 35 tahun dibawa ke IGD setelah kecelakaan lalu lintas. Pasien sempat kehilangan kesadaran selama 10 menit dan sekarang sudah sadar namun mengeluhkan nyeri kepala hebat serta pendengaran berkurang di telinga kiri. Pada pemeriksaan fisik GCS E4V4M6, TD 130/80, HR 86, RR 20, T 36,8, tampak battle’s sign (+), otorea dari telinga kiri, kekuatan motorik normal. Pemeriksaan penunjang apa yang paling tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Foto polos kepala AP dan lateral",
+        "B": "MRI kepala",
+        "C": "CT scan kepala dengan bone window",
+        "D": "CT scan kepala tanpa kontras",
+        "E": "Foto waters view"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Fraktur Basis Cranii\n• Basilar skull fracture, merupakan bagian dari cedera kepala yang melibatkan\npaling sedikit 1 tulang pada basis cranium\n• Terdiri dari os temporal, oksipital, sfenoid, ethmoid dan orbital part pada os frontal\n• Pemeriksaan: ct scan kepala non kontras (melihat perdarahan) + bone window\n591\nBasis Cranii\nLOKASI (FOSSA) TANDA & GEJALA\nANTERIOR • Raccoon eyes\n• Halo sign\n• Gangguan penghidu\n• Defek pergerakan bola mata\nMEDIA • Gangguan pendengaran\n• Gangguan keseimbangan\n• Battle sign\nPOSTERIOR • Cervical spine injury\n• Gejala kurang khas\n3B\n\nFraktur Basis Cranii\n592\nHalo Sign\nRhinorrhea\nOtorrhea\nRaccoon’s eyes\nBattle’s sign\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak sensitif dalam mendeteksi fraktur basis cranii, untuk fraktur kalvaria yang besar",
+        "B": "SALAH. menilai jaringan otak (soft tissue, perdarahan, edema), bukan tulang",
+        "C": "BENAR. CT scan kepala dengan bone window merupakan jawaban yang paling tepat.",
+        "D": "SALAH. kurang lengkap, untuk menilai jaringan otak",
+        "E": "SALAH. untuk fraktur tulang maksila/orbita"
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun dibawa ke IGD dengan keluhan tungkai bawah tidak bisa digerakkan sejak 3 jam yang lalu. Pasien merupakan korban kecelakaan lalu lintas. Pasien juga mengeluhkan sulit menahan BAB dan BAK. Pemeriksaan tanda vital didapatkan GCS E4V5M6, TD 110/70 mmHg, HR 88x/menit, RR 20x/menit, dan suhu 36.5 C. Pemeriksaan neurologis ditemukan kekuatan motorik bawah 0/0 dengan sensoris dermatom T4 terganggu, refleks fisiologis menurun, refleks patologis (-). Apakah diagnosis pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Posterior Cord Syndrome",
+        "B": "Brown Sequard Syndrome",
+        "C": "Complete Spinal Transection",
+        "D": "Cauda Equina Syndrome",
+        "E": "Anterior Cord Syndrome"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Complete Spinal Transection). Ringkasan klinis: K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan proprioseptif bilateral, paresthesia pada punggung leher bokong, dan gejala motorik paresis ringan.",
+        "B": "SALAH. Brown Sequard Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN ipsilateral di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, gangguan proprioseptif ipsilateral.",
+        "C": "BENAR. Complete Spinal Transection merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Cauda Equina Syndrome kurang tepat karena Gejala khas: gejala motorik sedang-berat, asimetris, atropi (+), reflex fisiologis turun dan terdapat gejala nyeri menonjol, hebat, asimetris, serta gangguan reflex.",
+        "E": "SALAH. Anterior Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, proprioseptif normal."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang wanita usia 32 tahun dibawa ke IGD setelah mengalami kecelakaan terjatuh dari motor 1 jam yang lalu. Pasien mengeluhkan nyeri pada paha kiri. BP 110/75 mmHg, HR 110x/menit, RR 20x/menit, dan T 37 C. Status lokalis tampak luka terbuka pada femur sinistra dengan panjang luka 8 cm, kerusakan otot dengan kontamisasi minimal dan kulit masih intak serta neruovaskularisasi distal kesan normal. Pemeriksaan foto xray femur sinistra menunjukan gambaran fraktur oblique 1/3 middle. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Open fracture grade 1",
+        "B": "Open fracture grade 3C",
+        "C": "Open fracture grade 3A",
+        "D": "Open fracture grade 3B",
+        "E": "Open fracture grade 2"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Open fracture grade 2). Ringkasan klinis: OPEN FRACTURE ;  = ada hubungan antara fragmen fr. dengan dunia luar ;  Klasifikasi Gustilo Anderson FRAKTUR 3B Sumber : Apley’s System of Orthopaedics and Fractures. 9th edition. 2010. London : Hodder Arnold. McRae’s Orthopaedic Trauma and Emergency Fracture Mangement. 3rd edition. 2016. Elsevier. Sumber : Apley’s System of Orthopaedics and Fractures. 9th edition. 2010. London : Hodder Arnold. McRae’s Orthopaedic Trauma and Emergency Fracture Mangement. 3rd edition. 2016. Elsevier.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Open fracture grade 1 kurang tepat karena Ukuran < 1 cm, konfigurasi simpel atau tidak ada, soft tissue coverage intak.",
+        "B": "SALAH. Open fracture grade 3C kurang tepat karena Ukuran >10cm, Soft tissue coverage tidak intak, gangguan vaskular.",
+        "C": "SALAH. Open fracture grade 3A kurang tepat karena Ukuran >10cm, Soft tissue coverage masih intak, tidak ada gangguan vaskular.",
+        "D": "SALAH. Open fracture grade 3B kurang tepat karena Ukuran >10cm, Soft tissue coverage tidak intak, tidak ada gangguan vaskular.",
+        "E": "BENAR. Open fracture grade 2 merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki usia 50 tahun datang setelah terjatuh dari lantai dua bangunan 3 jam yang lalu. Pasien jatuh dengan posisi lutut kiri lateral membentur ubin di lantai dasar. Pada pemeriksaan fisik didapatkan dorsofleksi (-), plantarflexi (+), hipestesia pada regio anterior dan lateral cruris sinistra. Pada foto cruris didapatkan fraktur pada caput fibulla. Apakah diagnosis pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tarsal tunnel syndrome",
+        "B": "Guyon tunnel syndrome",
+        "C": "Saturday night palsy",
+        "D": "Tibial nerve palsy",
+        "E": "Peroneal nerve palsy"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Benturan pada aspek lateral lutut yang menyebabkan fraktur kaput fibula berisiko tinggi mencederai nervus peroneus komunis karena saraf ini berjalan superfisial melingkari kolum fibula. Kerusakan saraf tersebut menyebabkan paralisis otot kompartemen anterior dan lateral tungkai bawah sehingga muncul hilangnya kemampuan dorsofleksi kaki (foot drop) serta gangguan sensasi di sisi anterolateral cruris dan dorsum pedis, sedangkan fungsi plantarfleksi (nervus tibialis) tetap utuh. Tatalaksana meliputi imobilisasi dan penanganan ortopedi fraktur, pemasangan ankle-foot orthosis (AFO) untuk mencegah kontraktur ekuinus, serta fisioterapi dan eksplorasi saraf bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom terowongan tarsal terjadi akibat jebakan nervus tibialis posterior di sisi medial pergelangan kaki yang menimbulkan nyeri dan parestesia pada telapak kaki.",
+        "B": "SALAH. Sindrom kanal Guyon disebabkan oleh kompresi nervus ulnaris di pergelangan tangan yang memengaruhi jari keempat dan kelima.",
+        "C": "SALAH. Saturday night palsy adalah kelumpuhan nervus radialis di sulkus spiralis humerus yang menyebabkan wrist drop pada ekstremitas atas.",
+        "D": "SALAH. Cedera nervus tibialis mengganggu gerakan plantarfleksi pergelangan kaki dan sensasi di telapak kaki, padahal pada pasien ini fungsi plantarfleksi masih baik.",
+        "E": "BENAR. Fraktur kaput fibula mencederai nervus peroneus komunis yang melingkari leher fibula sehingga mengakibatkan kelumpuhan dorsofleksi (foot drop) dan hipestesia cruris anterolateral."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Laki-laki berusia 28 tahun datang ke IGD RS dengan keluhan kedua tungkai sulit digerakkan setelah kecelakaan lalu lintas. Pasien ditabrak oleh motor dari samping. Pemeriksaan fisik didapatkan GCS 14, tekanan darah 120/80 mmHg, HR 95x/menit, RR 21x/menit, dan suhu 36 C. Tidak didapatkan adanya luka. Pemeriksaan neurologis didapatkan anestesi setinggi umbilikus ke bawah dan kekuatan motorik kedua tungkai bawah 2. Pemeriksaan penunjang yang paling tepat untuk mengetahui lokasi topis pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "MRI kepala",
+        "B": "Rontgen vertebra lumbosakral AP dan Lateral",
+        "C": "CT Scan kepala",
+        "D": "CT Scan vertebra lumbosakral",
+        "E": "MRI vertebra lumbosakral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (MRI vertebra lumbosakral). Ringkasan klinis: K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. MRI kepala kurang tepat karena Sudah cukup jelas.",
+        "B": "SALAH. Rontgen vertebra lumbosakral AP dan Lateral kurang tepat karena Sudah cukup jelas.",
+        "C": "SALAH. CT Scan kepala kurang tepat karena Sudah cukup jelas.",
+        "D": "SALAH. CT Scan vertebra lumbosakral kurang tepat karena Sudah cukup jelas.",
+        "E": "BENAR. MRI vertebra lumbosakral merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Pasien laki-laki 55 tahun dibawa ke IGD RS setelah kecelakaan lalu lintas 30 menit yang lalu. Pasien tidak bisa menggerakan dan merasakan kedua tungkai bawah. Pada pemeriksaan fisik didapatkan tekanan darah 120/80 mmHg, HR 100x/menit, RR 20x/menit, dan suhu 36,6 C. Pemeriksaan neurologis kekuatan motoric ekstremitas bawah 2222/2222, terdapat gangguan sensasi nyeri dan suhuh, tetapi sensasi getar dalam batas normal. Pemeriksaan diskriminasi dua titik pada kedua tungkai normal. Apakah diagnosis pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Complete Spinal Transection",
+        "B": "Central Cord Syndrome",
+        "C": "Posterior Cord Syndrome",
+        "D": "Hemisection Syndrome",
+        "E": "Anterior Cord Syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Anterior Cord Syndrome). Ringkasan klinis: K L A S I F I K A S I TRAUMA MEDULLA SPINALIS 3A Trauma pada tulang belakang yang menyebabkan lesi di medulla spinalis sehingga menimbulkan gangguan neurologis, dapat menyebabkan kecacatan menetap atau kematian PERDOSSI., 2006. Konsensus Nasional Penanganan Trauma Kapitis dan Trauma Spinal. Jakarta: PERDOSSI Lokasi cedera tersering 1. C5 2. C4 3. C6 4. T12 5. L1 6. T10 Etiologi 1. Kecelakaan bermotor 2. Mengalami kekerasan 3. Kecelakaan saat olahraga 4. Terjatuh saat beraktivitas 5.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Complete Spinal Transection kurang tepat karena Gejala khas: gangguan seluruh fungsi motorik dan sensorik di bawah lesi.",
+        "B": "SALAH. Central Cord Syndrome kurang tepat karena Gejala khas: gejala motorik paresis lebih berat pada ekstremitas atas dibandingkan bawah dan terdapat gejala otonom (disfungsi miksi, defekasi, seksual).",
+        "C": "SALAH. Posterior Cord Syndrome kurang tepat karena Gejala khas: gangguan proprioseptif bilateral, paresthesia pada punggung leher bokong, dan gejala motorik paresis ringan.",
+        "D": "SALAH. Hemisection Syndrome kurang tepat karena Gejala khas: gejala motorik paresis UMN ipsilateral di bawah lesi dan LMN setinggi lesi, gangguan sensasi nyeri dan suhu kontralateral, gangguan proprioseptif ipsilateral.",
+        "E": "BENAR. Anterior Cord Syndrome merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 29 tahun datang ke IGD dengan keluhan demam dan mengigil. Saat dilakukan anamnesis diketahui 2 minggu yang lalu pasien mengalami kecelakaan bermotor yang menyebabkan patah tulang terbuka pada kaki kanan dan hanya dibawa berobat alternatif oleh keluarganya. Pada pemeriksaan fisik pada cruris kanan pasien tampak mengeluarkan pus, bengkak dan eritem. Pemeriksaan X-Ray tampak adanya abses subperiosteal. Apakah diagnosis yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Osteomielitis kronik",
+        "B": "Osteomielitis subakut",
+        "C": "Osteomielitis akut",
+        "D": "Osteosarkoma",
+        "E": "Osteokondroma"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pria 29 tahun mengalami demam dan menggigil dengan pus, bengkak, dan eritema pada tungkai kanan 2 minggu setelah fraktur terbuka yang tidak mendapat tata laksana medis adekuat, serta foto X-ray memperlihatkan abses subperiosteal. Inokulasi bakteri langsung melalui luka fraktur terbuka memicu infeksi tulang supuratif akut dengan pembentukan eksudat yang mengangkat periosteum sebelum terbentuknya sekuestrum atau involukrum. Tata laksana utama meliputi pemberian antibiotik intravena spektrum luas yang sesuai kultur, debridemen bedah beserta drainase abses, dan stabilisasi fraktur.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Osteomielitis kronik berlangsung lebih dari 6 minggu dengan tanda radiologis khas berupa sekuestrum (fragmen tulang nekrotik) dan involukrum (pembentukan tulang baru).",
+        "B": "SALAH. Osteomielitis subakut umumnya berlangsung lebih dari 2 minggu dengan gejala klinis ringan tanpa demam/menggigil yang menonjol serta gambaran radiologis khas abses Brodie.",
+        "C": "BENAR. Osteomielitis akut terjadi dalam kurun waktu hingga 2 minggu dengan manifestasi infeksi sistemik akut (demam, menggigil), nyeri, bengkak, keluarnya pus pada fraktur terbuka, serta gambaran awal berupa abses subperiosteal sebelum terbentuk sekuestrum.",
+        "D": "SALAH. Osteosarkoma merupakan tumor tulang ganas primer yang ditandai reaksi periosteal sunburst atau segitiga Codman, bukan pus dan demam pascafraktur terbuka.",
+        "E": "SALAH. Osteokondroma adalah tumor tulang jinak bertangkai atau sesil pada metafisis yang tidak berkaitan dengan infeksi supuratif pascafraktur terbuka."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "BEDAH nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang pria berusia 35 tahun datang ke puskesmas dengan keluhan terdapat benjolan di lipat paha kiri sampai buah zakar. Riwayat muncul benjolan berulang sejak 3 tahun yang lalu, benjolan muncul ketika pasien berdiri dan akan hilang kembali ketika ia berbaring. Sejak pagi hari ini, muncul benjolan di lipat paha dan tidak hilang Kembali, disertai dengan mual muntah dan gangguan BAB. Benjolan di scrotum sinistra tampak berwarna merah, dan kehitaman. Nyeri (+). Apakah diagnosis yang tepat pada kasus diatas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hernia inguinalis lateralis inkarserata",
+        "B": "Hernia inguinalis medialis inkarserata nurin19001@mail.unpad.ac.id",
+        "C": "Hernia inguinalis lateralis irreponible",
+        "D": "Hernia inguinalis medialis strangulate",
+        "E": "Hernia inguinalis lateralis strangulate"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Klasifikasi\nHernia Inguinalis Indirek\n• Mengikuti kanalis inguinalis\n• Terjadi akibat adanya prosesus vaginalis persisten\n• Dapat turun hingga mencapai skrotum\nHernia Inguinalis Direk\n• Terjadi akibat adanya defek atau lemahnya fasia transversal dari trigonum Hasselbach\nDERAJAT DEFINISI\nReponibel\n(2)\n• Bisa keluar dan masuk Kembali\n• DIREPOSISI\nIreponibel\n(2)\n• Tidak bisa masuk Kembali\n• (-) DIREPOSISI\nInkarserata\n(3B) • IREPONIBEL + Gangguan Pasase usus\nStrangulata\n(3B) • INKARSERATA + Gangguan Vaskularisasi\n2\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada hernia inkarserata sudah terjadi obstruksi usus dan tidak dapat dimasukkan kembali, namun belum terjadi gangguan vaskularisasi atau tanda iskemia/nekrosis seperti kulit skrotum kemerahan hingga kehitaman.",
+        "B": "SALAH. Selain jarang turun ke skrotum seperti hernia medialis pada umumnya, kondisi dengan perubahan warna merah kehitaman pada skrotum menandakan strangulasi, bukan sekadar inkarserata.",
+        "C": "SALAH. Hernia ireponibilis hanya berarti isi hernia tidak dapat direduksi kembali tanpa disertai gangguan pasase usus maupun gangguan vaskularisasi.",
+        "D": "SALAH. Hernia inguinalis medialis (direk) menonjol melalui trigonum Hesselbach dan umumnya berbentuk bulat tanpa turun mencapai skrotum.",
+        "E": "BENAR. Benjolan lipat paha yang turun hingga ke skrotum menunjukkan hernia inguinalis lateralis (indirek), sedangkan sifatnya yang tidak dapat masuk kembali disertai tanda obstruksi usus (mual, muntah, gangguan BAB), nyeri, dan perubahan warna kemerahan hingga kehitaman menandakan komplikasi iskemia vaskular (strangulata)."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "BEDAH nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang pria berusia 40 tahun, datang dibawa ke IGD karena nyeri pada daerah kemaluan 1 jam yang lalu. Dari anamnesis diketahui pasien saat bermain bola tanpa sengaja lawannya menendang dengan keras ke arah kemaluan pasien. Keluhan disertai dengan sulit kencing. Pemeriksaan fisik didapatkan adanya darah menetes pada orifisium uretra eksternum dan penis tampak eggplant deformity seperti gambar dibawah ini : Apakah kemungkinan diagnosa yang terjadi pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parafimosis",
+        "B": "Striktur uretra",
+        "C": "Peyronie disease",
+        "D": "Ruptur uretra anterior",
+        "E": "Ruptur uretra posterior nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Klasifikasi\n• Ruptur uretra anterior\n• Pars bulbosa\n• Pars pendularis\n• Pars naviculare\n• Ruptur uretra posterior\n• Pars prostatica\n• Pars membranacea\n508\n3B\nnurin19001@mail.unpad.ac.id\n\n509\nRuptur uretra anterior\n• Straddle Injury\n• Butterfly Hematoma, sleeve\nhematoma\nRuptur uretra posterior\n• Fraktur Pelvis\n• Floating Prostate\nKlasifikasi\n3B\nnurin19001@mail.unpad.ac.id\n\nPemeriksaan Penunjang\n• Retrograde uretrografi\n• Bipolar urethrocystography\nTatalaksana\n• Simtomatis\n• Retensi urin à Pungsi suprapubik\n• Kateter : KONTRAINDIKASI\n• Rujuk\n510\n3B\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Parafimosis ditandai preputium yang terjepit di proksimal glans penis disertai edema glans, bukan perdarahan dari OUE dan hematoma penis pascatrauma tumpul.",
+        "B": "SALAH. Striktur uretra merupakan penyempitan lumen uretra yang menyebabkan pancaran urin kecil kronik, bukan trauma akut dengan darah menetes dari OUE.",
+        "C": "SALAH. Penyakit Peyronie bermanifestasi sebagai plak fibrotik penis dan kelengkungan penis saat ereksi, bukan hematoma akut dan perdarahan uretra.",
+        "D": "BENAR. Trauma tumpul langsung pada area kemaluan/perineum disertai perdarahan menetes dari OUE, retensi urin, dan gambaran eggplant deformity (hematoma penis terbatas pada fasia Buck) khas untuk ruptur uretra anterior.",
+        "E": "SALAH. Ruptur uretra posterior umumnya berkaitan dengan fraktur pelvis akibat trauma berenergi tinggi dan pada colok dubur ditandai high-riding prostate, bukan eggplant deformity akibat tendangan langsung."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki 50 tahun datang ke poliklinik dengan keluhan benjolan di lipat paha kanan sejak 1 tahun yang lalu. Benjolan awalnya kecil, namun semakin membesar 6 bulan terakhir. Benjolan muncul saat pasien berdiri lama, atau batuk. Pasien mengeluhkan rasa tidak nyaman pada daerah benjolan, tetapi tidak ada nyeri hebat, mual atau muntah. Pemeriksaan fisik ditemukan benjolan pada regio inguinalis dextra berukuran 5 cm yang dapat direposisi. Saat dilakukan finger test, benjolan dirasakan pada ujung jari. Apakah patofisiologi yang mendasari kondisi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kelemahan fasia transversal dari trigonum Hasselbach",
+        "B": "Persisten prosesus vaginalis",
+        "C": "Kelemahan Fascia Richet",
+        "D": "Proliferasi jaringan limfoid pada kelenjar getah bening inguinal",
+        "E": "Kelemahan femoral ring &HIL reponible = Hudvocelo -"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Benjolan pada regio inguinalis kanan yang muncul saat tekanan intraabdomen meningkat, dapat direposisi, dan menyentuh ujung jari pemeriksa saat *finger test* mengonfirmasi diagnosis hernia inguinalis lateralis (HIL / indirek) reponibilis. Kelainan ini terjadi karena kantong hernia masuk melalui anulus inguinalis internus menyusuri kanalis inguinalis akibat prosesus vaginalis yang tetap terbuka (*persisten prosesus vaginalis*) atau gagal mengalami obliterasi sempurna.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kelemahan fasia transversalis pada trigonum Hesselbach merupakan patofisiologi hernia inguinalis medialis (direk), yang pada *finger test* benjolan akan teraba pada sisi jari.",
+        "B": "BENAR. Benjolan yang teraba di ujung jari pada *finger test* menandakan hernia inguinalis lateralis (indirek), yang keluar melalui anulus inguinalis internus akibat gagal menutupnya prosesus vaginalis (persisten prosesus vaginalis).",
+        "C": "SALAH. Kelemahan fascia Richet pada cincin umbilikus mendasari terjadinya hernia umbilikalis, bukan hernia inguinalis.",
+        "D": "SALAH. Proliferasi jaringan limfoid kelenjar getah bening menyebabkan limfadenopati inguinal yang bersifat padat dan tidak dapat direposisi saat berbaring.",
+        "E": "SALAH. Kelemahan atau pelebaran cincin femoral (*femoral ring*) di bawah ligamentum inguinale merupakan mekanisme terjadinya hernia femoralis."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Pasien perempuan usia 65 tahun datang ke poliklinik diantar keluarganya dengan keluhan nyeri pada punggung belakang. Nyeri dirasakan memberat sejak 7 hari terakhir. Nyeri dirasakan menjalar dari punggung ke tungkai. Tidak ada riwayat trauma maupun infeksi. Pemeriksaan tanda vital dalam an fisik batas normal. Dilakukan pemeriksaan X-ray, didapatkan seperti gambar. Apakah diagnosis pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Spondilitis",
+        "B": "Spondilolitesis",
+        "C": "Spondilosis",
+        "D": "Spondilolisis",
+        "E": "Spondilitis TB Referensi : AIPKI Batch Agustus 2022"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kelainan Vertebra\n553\nSpondylolisis Spondylolisthesis Spondilitis\nDefinisi\nInterupsi yang terjadi\ndibagian pars interarticularis\npada lumbar vertebra\nPergeseran vertebrae\nkedepan terhadap segmen\nyang lebih rendah, yang biasa\nterjadi pada L4 atau L5\nInflamasi pada tulang\nvertebrae yang bisa\ndisebabkan oleh beberapa\nhal misalnya proses infeksi,\nimunitas\nKlinis\n• Nyeri radikuler, seperti gejala tersengat listrik yang menjalar dari punggung ke tungkai\n• Baal, kesemutan\n• Kelemahan otot tungkai bawah\n• Muscle tightness\n• Stiffness\n• Tenderness in the area of the slipped disc\n2\n\nKelainan Vertebra\n554\nSpondylolisis Spondylolisthesis Spondilitis\n2",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. infeksi pada tulang vertebrae",
+        "B": "BENAR. Spondilolitesis merupakan jawaban yang paling tepat.",
+        "C": "SALAH. OA di spine",
+        "D": "SALAH. interupsi yang terjadi dibagian pars interarticularis",
+        "E": "SALAH. gibbus (+) 555"
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 29 tahun yang duduk di kursi penumpang depan mobil tanpa sabuk pengaman dibawa ke IGD setelah mengalami tabrakan frontal sehingga lutut kirinya membentur dashboard dengan keras. Pasien mengeluh nyeri hebat pada panggul kiri dan tidak mampu menggerakkan tungkainya. Tekanan darah 120/80 mmHg, nadi 102 kali/menit, frekuensi napas 22 kali/menit. Pada pemeriksaan fisik ekstremitas bawah kiri tampak tungkai memendek dibandingkan sisi kanan dengan posisi panggul fleksi, adduksi, dan rotasi interna. Apakah diagnosis yang paling mungkin?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dislokasi panggul posterior sinistra",
+        "B": "Dislokasi panggul anterior sinistra",
+        "C": "Fraktur leher femur sinistra",
+        "D": "Fraktur diafisis femur sinistra",
+        "E": "Dislokasi lutut posterior sinistra"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dislokasi panggul posterior paling sering terjadi akibat benturan berenergi tinggi pada lutut dalam posisi fleksi ke arah dashboard mobil (*dashboard injury*). Gaya aksial sepanjang batang femur mendorong kaput femur keluar dari asetabulum ke arah posterior sehingga pasien mengalami posisi ekstremitas memendek, fleksi, adduksi, dan rotasi interna. Reduksi tertutup segera dalam 6 jam sangat krusial untuk menekan risiko nekrosis avaskular kaput femur dan cedera nervus skiatikus.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Mekanisme *dashboard injury* mendorong kaput femur keluar ke arah posterior asetabulum, menghasilkan posisi khas tungkai lebih pendek, fleksi, adduksi, dan rotasi interna.",
+        "B": "SALAH. Dislokasi panggul anterior memperlihatkan posisi tungkai fleksi, abduksi, dan rotasi eksterna akibat benturan atau abduksi paksa panggul.",
+        "C": "SALAH. Fraktur leher femur biasanya menimbulkan pemendekan tungkai disertai posisi rotasi eksterna, bukan adduksi dan rotasi interna.",
+        "D": "SALAH. Fraktur diafisis femur menyebabkan deformitas angulasi dan pembengkakan masif pada paha tengah dengan instabilitas tulang paha, bukan fiksasi posisi FADIR di sendi panggul.",
+        "E": "SALAH. Dislokasi lutut posterior menampilkan deformitas nyata pada sendi lutut dengan risiko cedera arteri poplitea, tanpa perubahan posisi khas pada sendi panggul."
+      },
+      "nomor": 60
+    }
+  ]
+}

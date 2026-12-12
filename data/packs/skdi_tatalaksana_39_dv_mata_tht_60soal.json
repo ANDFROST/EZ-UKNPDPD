@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-39-dv-mata-tht",
+    "judul": "SKDI Tatalaksana Paket 39: Dermatovenerologi, Oftalmologi & THT-KL (Seri 4 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Seri 4 fokus Tatalaksana berbasis SKDI (Dermatovenerologi, Oftalmologi & THT-KL) tingkat kesulitan AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan seri sebelumnya) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun, pensiunan petani, datang dengan keluhan bercak kemerahan mengeras menyerupai bekas luka pada kantus medial kanan yang meluas perlahan sejak 3 tahun terakhir. Pada pemeriksaan fisik dijumpai plak kekuningan berindurasi berukuran 1,4 × 1,1 cm dengan tepi tidak tegas, sedikit cekung di tengah, dan telangiektasia halus. Biopsi plong menunjukkan untaian tipis sel basaloid atipik yang menginfiltrasi stroma kolagen padat di dermis retikularis disertai fenomena retraksi stroma. Tindakan definitif paling tepat untuk pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eksisi bedah konvensional dengan batas tepi klinis 4 mm di sekitar lesi",
+        "B": "Bedah mikrografik Mohs dengan evaluasi margin tepi beku komplit",
+        "C": "Elektrodesikasi dan kuretase bertingkat hingga mencapai dermis retikularis",
+        "D": "Krioterapi nitrogen cair siklus beku-cair ganda pada area lesi dan tepinya",
+        "E": "Aplikasi topikal krim imikuimod 5% lima kali seminggu selama enam minggu"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Karsinoma sel basal (KSB) subtipe morfeaformis atau sklerosing kerap tampil sebagai plak induratif menyerupai jaringan parut dengan batas klinis yang kabur dan telangiektasia halus di permukaan. Secara histopatologis, subtipe ini ditandai oleh untaian tipis sel basaloid atipik dalam stroma fibrotik padat yang menyusup jauh melampaui batas klinis yang tampak, berbeda dengan subtipe nodular klasik yang membentuk lobulus berbatas tegas dengan palisading perifer. Karena lokasinya berada di kantus medial dan lipatan nasolabial yang termasuk zona H berisiko tinggi kekambuhan serta berdekatan dengan struktur vital mata, diperlukan metode reseksi dengan kontrol margin 100% secara histologis. Bedah mikrografik Mohs memberikan angka kesembuhan tertinggi sekaligus mempertahankan jaringan sehat di sekitar kelopak mata dan duktus lakrimalis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eksisi luas dengan margin 4 mm hanya memadai untuk karsinoma sel basal subtipe nodular atau superfisial berisiko rendah, sedangkan subtipe morfeaformis memiliki perluasan subklinis ekstensif yang sering menyisakan residu tumor.",
+        "B": "BENAR. Lesi ini merupakan karsinoma sel basal subtipe morfeaformis/sklerosing yang berada di zona H (area risiko tinggi), sehingga Bedah Mikrografik Mohs merupakan baku emas untuk memastikan tepi bebas tumor sembari mempertahankan jaringan periorbital semaksimal mungkin.",
+        "C": "SALAH. Elektrodesikasi dan kuretase dikontraindikasikan pada lesi wajah zona H maupun subtipe morfeaformis karena tidak memungkinkan evaluasi batas histopatologis dan memiliki angka rekurensi yang tinggi.",
+        "D": "SALAH. Krioterapi dengan nitrogen cair tidak dapat mengontrol batas invasi dalam pada tumor berpola infiltratif dan berisiko merusak struktur aparatus lakrimalis di kantus medial.",
+        "E": "SALAH. Terapi topikal seperti krim imikuimod 5% hanya diindikasikan pada karsinoma sel basal superfisial berukuran kecil di area berisiko rendah, bukan untuk lesi morfeaformis yang menginvasi dermis retikularis."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 72 tahun datang ke poliklinik dengan nyeri terbakar hebat di hemitoraks kanan sejak 3 hari lalu yang disusul munculnya vesikel berkelompok di atas makula eritematosa pada dermatom T5–T6 kanan sejak 36 jam terakhir. Pasien memiliki riwayat hipertensi lama dan penyakit ginjal kronik stadium 4 akibat nefropati diabetik, tanpa keluhan gangguan kesadaran saat ini. Pemeriksaan laboratorium terbaru menunjukkan kreatinin serum 3,1 mg/dL dengan estimasi laju filtrasi glomerulus (eGFR) 20 mL/menit/1,73 m². Tidak ada lesi di luar dermatom primer maupun keterlibatan okular. Manakah strategi tatalaksana antivirus yang paling tepat dan aman untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunda seluruh pemberian antivirus sistemik hingga seluruh vesikel pecah dan mengering agar tidak memperberat fungsi filtrasi ginjal.",
+        "B": "Memberikan valasiklovir oral dosis standar 3 x 1000 mg/hari selama 7 hari agar kadar puncak antivirus di kulit tetap tercapai optimal.",
+        "C": "Memberikan asiklovir intravena dosis penuh 10 mg/kgBB setiap 8 jam tanpa penyesuaian dosis karena kondisi geriatri berisiko diseminasi.",
+        "D": "Memulai valasiklovir oral dengan penyesuaian dosis ginjal 1000 mg setiap 24 jam selama 7 hari disertai pemantauan status hidrasi yang adekuat.",
+        "E": "Memberikan brivudin oral yang dikombinasikan dengan krim 5-fluorourasil topikal pada lesi kulit untuk mempercepat involusi vesikel."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Asiklovir dan valasiklovir (prodrug L-valyl ester asiklovir) dieliminasi terutama melalui filtrasi glomerulus dan sekresi tubulus ginjal dalam bentuk tidak berubah. Pada pasien penyakit ginjal kronik stadium 4 (eGFR 20 mL/menit/1,73 m²), pemberian dosis standar dapat menimbulkan akumulasi metabolit neurotoksik (CMMG) yang memicu ensefalopati, tremor, dan gangguan kesadaran, serta presipitasi kristal asiklovir di tubulus renalis. Pedoman penyesuaian dosis merekomendasikan valasiklovir 1000 mg per oral setiap 24 jam (atau asiklovir 800 mg setiap 12 jam) untuk klirens kreatinin 10–29 mL/menit selama 7 hari. Pemberian tetap harus dilakukan sedini mungkin dalam 72 jam pertama awitan ruam disertai hidrasi yang terkontrol.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menunda terapi antivirus hingga fase krusta akan menghilangkan jendela terapi optimal (<72 jam), sehingga meningkatkan risiko penyembuhan lambat dan neuralgia pasca herpes secara bermakna.",
+        "B": "SALAH. Dosis penuh valasiklovir 3 x 1000 mg/hari pada gangguan ginjal berat menyebabkan akumulasi asiklovir dan metabolit 9-carboxymethoxymethylguanine (CMMG) yang memicu ensefalopati, mioklonus, halusinasi, serta gagal ginjal akut akibat kristalisasi tubulus.",
+        "C": "SALAH. Asiklovir intravena dosis penuh tanpa penyesuaian klirens kreatinin berisiko sangat tinggi mengendap di tubulus ginjal dan memperburuk gagal ginjal akut pada pasien penyakit ginjal kronik stadium 4.",
+        "D": "BENAR. Pada laju filtrasi glomerulus (eGFR) 10–29 mL/menit/1,73 m², dosis valasiklovir untuk herpes zoster harus diturunkan menjadi 1000 mg setiap 24 jam selama 7 hari disertai hidrasi adekuat guna mencegah neurotoksisitas dan nefropati kristal.",
+        "E": "SALAH. Meskipun brivudin tidak memerlukan penyesuaian dosis pada insufisiensi ginjal ringan-sedang, kombinasinya dengan 5-fluorourasil (5-FU) merupakan kontraindikasi absolut yang bersifat letal karena inhibisi ireversibel enzim dihidropirimidin dehidrogenase (DPD)."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 54 tahun dirawat karena endokarditis infektif akibat MRSA dan telah mendapat vankomisin intravena selama 10 hari. Ia mendadak mengalami erupsi vesikel dan bula tegang berkelompok membentuk pola cincin (\"cluster of jewels\" / \"string of pearls\") di batang tubuh dan lipat paha disertai sedikit erosi oral. Biopsi menunjukkan bula subepidermal dengan dominasi neutrofil di puncak papila dermis, dan DIF memperlihatkan pita IgA linear homogen yang kontinu di sepanjang dermoepidermal junction. Langkah penatalaksanaan paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan vankomisin dan menggantinya dengan alternatif anti-MRSA (seperti daptomisin atau linezolid), yang umumnya diikuti resolusi lesi dalam 2-4 minggu",
+        "B": "Menurunkan dosis vankomisin sebesar 50%, menambahkan metronidazol, dan memberikan metilprednisolon 1 mg/kgBB/hari",
+        "C": "Menghentikan seluruh antibiotik secara permanen hingga bula mengering sempurna lalu memberikan imunoglobulin A intravena (IgA-IV)",
+        "D": "Melanjutkan vankomisin dengan menambahkan difenhidramin intravena dan memulai protokol desensitisasi cepat vankomisin",
+        "E": "Mempertahankan vankomisin dan memulai infus rituximab segera karena gambaran klinis menyerupai pemfigus vulgaris yang dimediasi antibodi IgA"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Linear IgA bullous dermatosis (LABD) terinduksi obat paling sering dipicu oleh vankomisin dengan awitan biasanya 1 hingga 14 hari setelah paparan pertama atau ulangan. Secara klinis, lesi sering membentuk susunan anular atau arsinar yang khas berupa vesikel/bula di tepi plak eritematosa (\"string of pearls\" atau \"cluster of jewels\"), dengan biopsi menunjukkan celah subepidermal kaya neutrofil dan DIF berupa pita IgA linear homogen di zona membran basal. Berbeda dengan bentuk idiopatik yang kerap memerlukan dapson jangka panjang, LABD terinduksi obat hampir selalu mengalami regresi spontan dalam beberapa minggu setelah agen penyebab dihentikan. Mengingat pasien mengidap endokarditis MRSA aktif, penggantian segera ke kelas anti-MRSA non-glikopeptida (seperti daptomisin) adalah langkah teraman dan paling efektif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Vankomisin merupakan pemicu paling sering dari linear IgA bullous dermatosis (LABD) terinduksi obat; penghentian obat pemicu dan substitusi dengan alternatif anti-MRSA (seperti daptomisin atau linezolid) merupakan langkah krusial yang umumnya diikuti penyembuhan lesi dalam 2-4 minggu.",
+        "B": "SALAH. Metronidazol tidak efektif untuk MRSA dan kombinasi prednison dengan tetap melanjutkan vankomisin tidak menghilangkan sumber stimulus antigenik utama.",
+        "C": "SALAH. Menunggu hasil kultur darah negatif tanpa mengganti antibiotik anti-MRSA berisiko menyebabkan relaps endokarditis bakterialis fatal, sedangkan IgA intravena bukan terapi standar LABD.",
+        "D": "SALAH. Pemberian vankomisin tidak boleh dilanjutkan dengan alasan desensitisasi pada reaksi bulosa mukokutan terinduksi obat seperti LABD karena paparan berkelanjutan memicu perluasan bula dan keterlibatan mukosa berat.",
+        "E": "SALAH. Diagnosis pasien adalah LABD (deposisi IgA linear di DEJ), bukan pemfigoid bulosa ataupun pemfigus vulgaris, sehingga rituximab tidak diindikasikan sebagai terapi lini awal pada kasus terinduksi obat akut."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun didiagnosis pemfigus vulgaris mukokutan derajat berat (skor PDAI 48) dengan erosi luas di rongga mulut, faring, dan badan. Tim klinis merencanakan terapi lini pertama berupa rituximab intravena kombinasi prednison sistemik tapering. Hasil skrining pra-terapi menunjukkan: HBsAg negatif, anti-HBc total positif, anti-HBs negatif, HBV DNA serum tidak terdeteksi, IGRA negatif, foto toraks normal, serta fungsi hati dan ginjal dalam batas normal. Langkah manajemen paling tepat terkait status serologi pasien sebelum memulai rituximab adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Langsung memberikan infus rituximab tanpa profilaksis antiviral karena HBsAg negatif dan HBV DNA tidak terdeteksi menyingkirkan risiko reaktivasi virus",
+        "B": "Memberikan vaksinasi hepatitis B dosis ganda terlebih dahulu dan menunda rituximab hingga kadar anti-HBs mencapai >100 mIU/mL sebelum terapi dimulai",
+        "C": "Memulai profilaksis entecavir atau tenofovir sebelum infus rituximab dan melanjutkannya hingga minimal 12-18 bulan pascaterapi rituximab terakhir disertai pemantauan HBV DNA dan transaminase berkala",
+        "D": "Membatalkan rituximab secara permanen dan menggantinya dengan prednison monoterapi dosis 2 mg/kgBB/hari jangka panjang untuk menghindari risiko gagal hati fulminan",
+        "E": "Memberikan lamivudin selama 4 minggu bersamaan dengan siklus infus rituximab saja karena risiko reaktivasi hanya berlangsung selama fase infus akut"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Rituximab (antibodi monoklonal anti-CD20) bersama tapering kortikosteroid merupakan terapi lini pertama untuk pemfigus vulgaris sedang-berat karena menghasilkan remisi lengkap lebih tinggi dan beban steroid kumulatif lebih rendah dibandingkan steroid dosis tinggi konvensional. Namun, deplesi sel B jangka panjang membawa risiko reaktivasi hepatitis B yang dapat berakibat fatal pada pasien dengan bukti infeksi lampau (anti-HBc positif meskipun HBsAg negatif dan HBV DNA tak terdeteksi). Pedoman internasional mewajibkan profilaksis antiviral dengan nukleosida/nukleotida berpotensi tinggi dan barier resistensi tinggi (entecavir atau tenofovir) sebelum memulai rituximab. Pemberiannya harus dilanjutkan minimal 12 hingga 18 bulan setelah dosis terakhir karena pemulihan populasi sel B perifer berlangsung lambat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan HBsAg negatif tidak menyingkirkan infeksi HBV tersamar (occult HBV) pada pasien dengan anti-HBc positif; terapi anti-CD20 berisiko tinggi memicu reaktivasi HBV fulminan meskipun HBV DNA awal tidak terdeteksi.",
+        "B": "SALAH. Vaksinasi hepatitis B sebelum infus tidak cukup cepat maupun efektif untuk mencegah reaktivasi cccDNA intrahepatik pada individu yang sudah memiliki anti-HBc positif dan akan menjalani deplesi sel B.",
+        "C": "BENAR. Status HBsAg(-)/anti-HBc(+)/anti-HBs(-) menunjukkan paparan HBV lampau tanpa imunitas protektif yang berisiko sangat tinggi mengalami reaktivasi berat selama deplesi sel B akibat rituximab, sehingga profilaksis entecavir atau tenofovir wajib diberikan sejak sebelum infus hingga minimal 12-18 bulan setelah dosis terakhir.",
+        "D": "SALAH. Terapi kortikosteroid dosis tinggi berkepanjangan pada pemfigus berat juga meningkatkan risiko reaktivasi HBV dan toksisitas metabolik; menunda rituximab tanpa profilaksis antiviral bukanlah pendekatan aman atau standar.",
+        "E": "SALAH. Lamivudin memiliki barier resistensi genetik yang rendah untuk profilaksis jangka panjang pada imunosupresi anti-CD20, dan durasi 4 minggu pascaterapi jauh terlalu singkat karena pemulihan sel B membutuhkan waktu berbulan-bulan."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun datang dengan keluhan benjolan datar basah dan berbau tidak sedap di sekitar anus serta lipat paha sejak 1 bulan terakhir, tidak nyeri namun membuat pakaian dalam sering basah. Pemeriksaan fisik di regio perianal menunjukkan beberapa plak lebar berbatas tegas dengan permukaan datar, lembap, berwarna keabuan, dan tidak bertangkai; pada telapak kaki kanan tampak beberapa makula eritematosa dengan skuama tipis di tepinya. Pemeriksaan laboratorium menunjukkan RPR reaktif 1:64 dan TPHA reaktif. Apa diagnosis lesi perianal tersebut beserta penatalaksanaan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kondiloma akuminata akibat infeksi HPV-6/11; diterapi dengan krioterapi atau tingtur podofilin 25%",
+        "B": "Herpes simpleks genitalis hipertrofik; diterapi dengan valasiklovir 1 gram dua kali sehari selama 14 hari",
+        "C": "Bowenoid papulosis terkait HPV-16; dilakukan eksisi bedah atau aplikasi krim imiquimod 5%",
+        "D": "Kondiloma lata sebagai manifestasi sifilis sekunder; diterapi dengan injeksi benzathine penicillin G 2,4 juta unit IM dosis tunggal",
+        "E": "Moluskum kontagiosum anogenital; dilakukan kuretase atau ekstraksi badan moluskum"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kondiloma lata adalah lesi mukokutan khas sifilis sekunder yang sering keliru didiagnosis sebagai kondiloma akuminata karena sama-sama berlokasi di area anogenital atau lipatan intertriginosa yang lembap. Berbeda dengan kondiloma akuminata yang bertangkai, kering, dan berpermukaan runcing seperti kembang kol, kondiloma lata berbentuk papul atau plak lebar berpermukaan datar (flat-topped), basah, berwarna keabuan hingga merah pucat, tidak nyeri, dan mengandung spiroketa dalam jumlah sangat tinggi sehingga amat menular. Pemeriksaan lapang gelap menunjukkan pergerakan Treponema pallidum dan serologi RPR/TPHA reaktif; lesi akan mengalami regresi sempurna hanya dengan terapi benzathine penicillin G 2,4 juta unit IM dosis tunggal tanpa perlu tindakan ablasi lokal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kondiloma akuminata berupa papul atau plak verukosa bertangkai dengan permukaan berjonjot menyerupai kembang kol dan kering, serta serologi sifilis negatif; terapi dengan podofilin keliru bila lesinya sebenarnya kondiloma lata.",
+        "B": "SALAH. Herpes genitalis hipertrofik pada pasien imunokompromais berupa plak ulseratif nyeri dengan tepi berbatas tegas dan Tzanck smear positif sel raksasa berinti banyak, bukan plak datar basah berbau dengan RPR 1:64.",
+        "C": "SALAH. Bowenoid papulosis merupakan lesi intraepitel skuamosa akibat HPV risiko tinggi (terutama HPV-16) berupa papul datar hiperpigmentasi atau merah kecokelatan yang kering, bukan plak basah keabuan pada lipatan perianal dengan titer RPR tinggi.",
+        "D": "BENAR. Papul dan plak datar (flat-topped), lembap, berwarna keabuan-merah muda yang sangat infeksius di daerah lipatan anogenital disertai ruam telapak kaki dan serologi RPR 1:64 merupakan gambaran khas kondiloma lata pada sifilis sekunder; tata laksananya adalah benzathine penicillin G 2,4 juta unit IM dosis tunggal, bukan terapi ablasi HPV.",
+        "E": "SALAH. Moluskum kontagiosum tampak sebagai papul berbentuk kubah dengan cekungan sentral (delle) berisi badan moluskum putih, berbeda jauh dari plak verukosa lembap berbau disertai lesi plantar."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang petani berusia 45 tahun datang dengan keluhan kaki kanan membengkak tanpa nyeri yang memberat secara progresif selama 4 tahun. Pada pemeriksaan fisik tampak massa indurasi dengan beberapa muara sinus yang mengeluarkan sekret seropurulen berisi butiran granul berwarna hitam berdiameter 1–2 mm. Foto polos pedis menunjukkan adanya erosi korteks tulang metatarsal. Biopsi jaringan dengan pewarnaan PAS memperlihatkan granul yang tersusun dari hifa bersepta lebar berdiameter 2–6 mikrometer dengan klamidospora di tepinya. Mengingat perbedaan etiologi pada kasus ini, tatalaksana yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kombinasi kotrimoksazol oral dan amikasin intravena selama 3 siklus tanpa tindakan bedah",
+        "B": "Kombinasi streptomisin intramuskular dan dapson oral selama 6 bulan",
+        "C": "Pemberian itrakonazol oral jangka panjang (6–12 bulan) dikombinasikan dengan debridemen atau eksisi bedah lesi",
+        "D": "Monoterapi flukonazol dosis mingguan selama 6 bulan tanpa intervensi bedah",
+        "E": "Eksisi bedah luas segera sebagai terapi definitif tanpa antijamur adjuvan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Misetoma ditandai oleh trias klinis berupa pembengkakan subkutan indolen, saluran sinus multipel, dan keluarnya granul (grains). Membedakan eumisetoma (jamur sejati, misalnya Madurella mycetomatis) dari aktinomisetoma (bakteri filamen seperti Nocardia spp. atau Actinomadura spp.) krusial karena tata laksananya bertolak belakang: granul hitam dengan hifa sejati bersepta lebar 2–6 mikrometer dan klamidospora memastikan diagnosis eumisetoma. Tidak seperti aktinomisetoma yang merespons baik terhadap kombinasi antibiotik tanpa operasi wajib, eumisetoma berespons buruk terhadap obat saja dan membutuhkan kombinasi itrakonazol (400 mg/hari) selama berbulan-bulan hingga tahunan disertai debridemen atau eksisi bedah untuk mengeradikasi fokus infeksi hingga tulang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kombinasi kotrimoksazol dan amikasin intravena merupakan rejimen standar untuk aktinomisetoma yang disebabkan oleh bakteri filamen seperti Nocardia atau Actinomadura, bukan eumisetoma akibat jamur sejati.",
+        "B": "SALAH. Streptomisin dan dapson juga merupakan regimen antibakteri historis/alternatif untuk aktinomisetoma dan tidak memiliki efektivitas terhadap hifa jamur sejati penyebab eumisetoma.",
+        "C": "BENAR. Granul hitam yang tersusun atas hifa bersepta lebar (2–6 mikrometer) menandakan eumisetoma, sehingga memerlukan kombinasi terapi antijamur azol jangka panjang (seperti itrakonazol) bersama tindakan debridemen atau eksisi bedah.",
+        "D": "SALAH. Flukonazol memiliki aktivitas yang sangat lemah terhadap Madurella mycetomatis dan monoterapi antijamur tanpa debridemen bedah jarang mampu menembus matriks semen granul eumisetoma secara tuntas.",
+        "E": "SALAH. Tindakan eksisi bedah saja tanpa terapi antijamur adjuvan pada eumisetoma hampir selalu berakhir dengan kekambuhan lokal yang agresif akibat sisa elemen hifa di jaringan lunak maupun tulang."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 54 tahun dengan riwayat diabetes melitus tidak terkontrol datang dengan keluhan dua buah luka koreng nyeri di tungkai bawah kanan sejak 2 minggu setelah menggaruk bekas gigitan serangga. Pada pemeriksaan dermatologis didapatkan ulkus berdiameter 1,5 cm berbentuk \"punched-out\" dengan tepi induratif dan tertutup krusta tebal kuning keabu-abuan yang melekat erat di atas jaringan granulasi kotor. Pulsasi arteri dorsalis pedis dan tibialis posterior teraba kuat dan simetris, serta pasien tidak tampak toksik. Diagnosis dan langkah awal penatalaksanaan yang paling tepat adalah:",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pioderma gangrenosum; berikan metilprednisolon oral dosis tinggi segera disertai debridemen bedah luas pada tepi ulkus.",
+        "B": "Impetigo krustosa; berikan salep asam fusidat 2% tanpa mengangkat krusta agar epitelisasi di bawah krusta berlangsung spontan.",
+        "C": "Ulkus venosum; pasang balut tekan elastis segera sambil menunda antibiotik karena bukan proses infeksi bakteri aktif.",
+        "D": "Ektima; lakukan kompres terbuka untuk melunakkan dan mengangkat krusta secara perlahan diikuti pemberian antibiotik oral yang mencakup Streptococcus pyogenes dan Staphylococcus aureus.",
+        "E": "Furunkel; lakukan insisi silang di tengah krusta menggunakan pisau bedah untuk mengevakuasi inti nekrotik folikel."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Ektima adalah bentuk pioderma profunda yang menembus lapisan dermis, umumnya disebabkan oleh Streptococcus beta-hemolitikus grup A dan sering disertai ko-infeksi Staphylococcus aureus. Faktor predisposisi meliputi higiene buruk, malnutrisi, diabetes melitus, serta trauma minor seperti gigitan serangga di ekstremitas bawah yang digaruk. Secara klinis tampak ulkus berbatas tegas berbentuk \"punched-out\" yang tertutup krusta tebal kekuningan atau keabu-abuan yang melekat erat pada dasarnya. Tata laksana mencakup kompres terbuka untuk melunakkan dan mengangkat krusta secara hati-hati, perbaikan higiene serta kontrol gula darah, dan pemberian antibiotik sistemik oral yang mencakup kedua patogen tersebut seperti sefaleksin, dikloksasilin, atau amoksisilin-klavulanat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pioderma gangrenosum memiliki tepi violaceous menggaung (undermined) yang memburuk jika didebridemen (fenomena patergi) dan tidak khas berupa krusta kuning melekat pasca-trauma serangga dengan respons infeksi bakteri.",
+        "B": "SALAH. Membiarkan krusta tebal pada ektima menghambat penetrasi terapi lokal dan pembersihan eksudat, serta antibiotik topikal tunggal tidak memadai untuk infeksi yang menembus dermis.",
+        "C": "SALAH. Ulkus venosum biasanya berlokasi di sekitar maleolus medialis dengan tanda insufisiensi vena kronis, bukan ulkus punched-out berkrusta tebal akibat garukan gigitan serangga.",
+        "D": "BENAR. Ektima merupakan pioderma ulseratif hingga dermis yang tertutup krusta tebal melekat erat sehingga membutuhkan pengangkatan krusta secara lembut (kompres terbuka) disertai antibiotik sistemik antistrepto-stafilokokus.",
+        "E": "SALAH. Furunkel bermanifestasi sebagai nodul eritematosa folikular berfluktuasi berisi pus dan inti nekrotik, bukan ulkus dangkal punched-out berkrusta melekat erat."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Kulit  Kelamin - 2",
+      "pertanyaan": "Seorang pria berusia 42 tahun datang ke IGD dengan keluhan luka nyeri pada alat kelamin sejak 4 hari yang lalu. Awalnya muncul papul kecil yang cepat pecah dan menjadi ulkus. Pasien juga mengeluhkan nyeri dan pembesaran kelenjar di lipat paha kanan. Riwayat hubungan seksual tanpa kondom dengan lebih dari satu pasangan. Pada pemeriksaan tanda vital dalam batas normal. Pemeriksaan genitalia menunjukkan ulkus tunggal, nyeri tekan, tepi tidak teratur, dasar kotor pada glans penis, disertai limfadenopati inguinal nyeri. Apakah terapi intravena yang paling tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Azitromisin 1 g SD",
+        "B": "Penisilin G benzatin 2,4 juta unit SD",
+        "C": "Doksisiklin 2 × 100 mg per oral",
+        "D": "Seftriakson 250 mg SD",
+        "E": "Seftriakson 500 mg SD 128"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Ulkus Mole\nDefinisi\n• Penyakit ulkus genital yang disebabkan oleh Haemophyllus ducreyi\n• Nama lain : “chancroid”\nManifestasi Klinis\n• Luka pada kelamin yang nyeri dengan riwayat kontak seksual\nsebelumnya\n• Ulkus multipel, perabaan lunak dan nyeri, tepi tidak teratur,\ndasar kotor dan dinding bergaung\nDiagnosis Banding\n• Herpes genitalis\n• Sifilis stadium I\n• Limfogranuloma venerum\n• Granuloma inguinale\n4\n\nUlkus Mole\nPemeriksaan Penunjang\n• Sediaan apus dari dasar ulkus diwarnai dengan pewarnaan gram/ Unna pappenheim ditemukan\ncoccobacillus negatif gram yang berderet seperti rantai (school of fish)\nTatalaksana\n• Siprofloksasin 2x500 mg PO 3 hari\n• Azitromisin 1 gram PO SD\n• Eritromisin 4x500 mg PO 7 hari\n• Seftriakson 250 mg IM SD\n4\nMED+EASY\nSchool of “FISH in the SEAS”",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. terapi peroral",
+        "B": "SALAH. bukan untuk ulkus mole",
+        "C": "SALAH. bukan untuk ulkus mole",
+        "D": "BENAR. Seftriakson 250 mg SD merupakan jawaban yang paling tepat.",
+        "E": "SALAH. salah dosis 132"
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki usia 47 tahun datang dengan keluhan muncul bercak kemerahan pada mata kiri dialami 2 hari lalu. Keluhan disertai dengan batuk keras, kadang demam. Gangguan penglihatan disangkal. Pasien baru saja mulai konsumsi OAT. Pemeriksaan TTV TD 130/80, HR 77, RR 20, T 36,5. VODS 6/6. Pemeriksaan oftalmologis OS seperti pada gambar. Tatalaksana yang tepat pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Artificial tears",
+        "B": "Kortikosteroid tetes mata",
+        "C": "Kompres dingin",
+        "D": "Hentikan OAT",
+        "E": "Antibiotik tetes mata"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Perdarahan Subkonjungtiva\nDefinisi\n•Ekstravasasi darah akibat robekan pembuluh darah, terlokalisir pada subkonjungtiva\nEtiologi Faktor ResikoEtiologi Faktor Resiko\n•Manuver Valsava (mis. batuk, bersin, mengejan)\n•Trauma (pada konjungtiva)\n•Konsumsi antiplatelet atau antikoagulan\n•Riwayat gangguan koagulasi (mis. hemofilia)\n•Riwayat penyakit sistemik (mis. HT, DM)\n4A\nManifestasi Klinis\n• Asimtomatis\n• Mata merah fokal tanpa nyeri, visus tenang\n• Terkadang disertai rasa mengganjal\n\nPerdarahan Subkonjungtiva\nPemeriksaan Penunjang → eksklusi penyebab lainPemeriksaan Penunjang → eksklusi penyebab lain\n• Pemeriksaan TIO → eksklusi glaukoma\n• Laboratorium → eklusi gangguan koagulasi (mis. hemofilia)\n4A\nTatalaksana\n• Bersifat swasirna dalam 1-2 minggu (self-limiting)\n• Artificial tears 3-4x/hari\n• Kompres dingin (pada 24 jam pertama)\n• Mencegah perluasan perdarahan\n• Kompres hangat (setelah 24 jam pertama)\n• Membantu meringankan gejala dan mempercepat penyembuhan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Artificial tears merupakan jawaban yang paling tepat.",
+        "B": "SALAH. kurang tepat",
+        "C": "SALAH. jika perdarahan timbul <24 jam",
+        "D": "SALAH. penyebab karena peningkatan tekanan (batuk keras), bukan efek samping OAT",
+        "E": "SALAH. penyebab bukan karena infeksi 10"
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun datang dengan keluhan dua buah luka sangat nyeri pada batang penis sejak 6 hari lalu setelah berhubungan seksual dengan pekerja seks komersial 10 hari sebelumnya. Pemeriksaan fisik menunjukkan dua ulkus dalam berdiameter 1,5 cm dengan tepi menggaung tidak teratur, dasar kotor kekuningan yang mudah berdarah saat disentuh, tanpa indurasi yang jelas. Di regio inguinal kanan teraba pembesaran kelenjar getah bening tunggal berukuran 5,5 cm, sangat nyeri tekan, eritematosa, dan teraba fluktuasi di bagian tengah. Apa penatalaksanaan yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan injeksi benzathine penicillin G 2,4 juta unit IM dosis tunggal dan membiarkan benjolan inguinal pecah spontan",
+        "B": "Memberikan doksisiklin 100 mg oral dua kali sehari selama 21 hari serta melakukan insisi dan drainase terbuka pada benjolan inguinal",
+        "C": "Melakukan biopsi plong pada tepi ulkus dan mengoleskan tingtur podofilin 25% pada dasar ulkus",
+        "D": "Memberikan siprofloksasin 500 mg dosis tunggal disertai eksisi total kelenjar getah bening inguinal yang membesar",
+        "E": "Memberikan azitromisin 1 gram oral dosis tunggal dan melakukan aspirasi jarum pada bubo fluktuatif melalui kulit sehat di sekitarnya"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Ulkus mole (chancroid) disebabkan oleh kokobasil Gram-negatif Haemophilus ducreyi yang tersusun berderet seperti kawanan ikan (school of fish) pada pewarnaan Gram atau Giemsa. Secara klinis, lesi berupa ulkus multipel sangat nyeri (dolor), bertopi tidak rata dan menggaung (undermined), dasar granulasi kotor keabu-abuan yang mudah berdarah, serta sering diikuti limfadenitis inguinal unilateral supuratif (bubo) yang nyeri. Terapi antimikroba pilihannya adalah azitromisin 1 gram oral dosis tunggal atau seftriakson 250 mg IM dosis tunggal; pada bubo berdiameter >=5 cm atau fluktuatif, aspirasi menggunakan jarum besar melalui kulit sehat di atasnya lebih diutamakan dibandingkan insisi-drainase guna mencegah terbentuknya sinus kronik yang sukar sembuh.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian benzathine penicillin G ditujukan untuk sifilis (ulkus durum tidak nyeri, tepi rata, dasar bersih) dan tidak efektif terhadap Haemophilus ducreyi yang merupakan batang Gram-negatif penghasil beta-laktamase.",
+        "B": "SALAH. Insisi dan drainase terbuka pada bubo ulkus mole dikontraindikasikan karena penyembuhan sangat lambat dan sering menimbulkan ulkus kronik atau fistula persisten yang sulit sembuh.",
+        "C": "SALAH. Biopsi tidak diperlukan sebagai langkah awal pada ulkus mole akut dan penggunaan podofilin merupakan terapi kondiloma akuminata yang justru bersifat kaustik bila dioleskan ke ulkus terbuka.",
+        "D": "SALAH. Siprofloksasin dapat menjadi opsi pada ulkus mole, tetapi tindakan eksisi total kelenjar getah bening inguinal akut berisiko memicu limfedema kronik, infeksi sekunder berat, dan penyembuhan luka yang buruk.",
+        "E": "BENAR. Ulkus genital multipel yang sangat nyeri dengan tepi menggaung, dasar kotor mudah berdarah, serta limfadenitis supuratif unilateral khas untuk ulkus mole (chancroid); tata laksana lini pertama adalah azitromisin 1 gram dosis tunggal (atau seftriakson 250 mg IM) disertai aspirasi jarum bubo melalui kulit sehat di sekitarnya guna mencegah ruptur spontan atau pembentukan sinus kronik."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "e-MODUL SOAL LATIHAN GINEKOLOGI 1. Seorang wanita, datang ke praktek dokter dengan keluhan keputihan. Keputihan berwarna kuning kental, banyak, berbau busuk, tidak gatal. Ada demam, namuntidak ada nyeri saat kencing. Suami pasien juga mengeluhkan hal yang sama. Dari pemeriksaan didapatkan pembesaran kelenjar inguinal kanan dan kiri (+), labia mayor dan minor dalam batas normal, dan orificium urethra eksterna dalam batas normal. Terdapat sekret kekuningan pada muara vagina, dan pada in spekulo didapatkan cairan kuning kental, bau, portio hiperemis dan edema, dinding vagina hiperemis. Pemeriksaan laboratorium sederhana yang dapat dilakukan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pil kombinasi",
+        "B": "Endometriosis",
+        "C": "Cervicitis",
+        "D": "Ca cervix",
+        "E": "Vaginitis 7. Wanita 40 tahun P5A0 datang ke dokter umum untuk berkonsultasi KB yang tepat, wanita tersebut menolak dilakukan MOW, dan suami menolak menggunakan kondom, riwayat hipertensi (+) sudah 10 tahun. Pilihan kontrasepsi yang tepat adalah?"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien perempuan dengan keputihan kuning kental, banyak, berbau, demam, keluhan serupa pada suami, pembesaran kelenjar inguinal bilateral, serta temuan inspekulo portio hiperemis dan edema mengarah kuat pada diagnosis servisitis akut (umumnya akibat infeksi gonore dan/atau klamidia). Pemeriksaan laboratorium sederhana yang paling tepat sesuai pertanyaan stem adalah apusan duh endoserviks dengan pewarnaan Gram untuk melihat diplokokus Gram negatif intraseluler, disertai terapi kombinasi sefiksim/seftriakson dengan doksisiklin atau azitromisin serta pengobatan pasangan seksual. Di antara pilihan jawaban yang tersedia, servisitis (opsi D) merupakan diagnosis klinis yang tepat bagi skenario tersebut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pil kombinasi adalah salah satu metode kontrasepsi hormonal yang berasal dari daftar pilihan soal kontrasepsi pada opsi E, bukan diagnosis maupun pemeriksaan kasus keputihan.",
+        "B": "SALAH. Endometriosis ditandai oleh nyeri haid berat (dismenore), dispareunia, atau infertilitas akibat jaringan endometrium ektopik, bukan duh tubuh kuning kental purulen dengan portio hiperemis.",
+        "C": "BENAR. Duh tubuh mukopurulen kuning kental yang berbau, keluhan serupa pada pasangan, serta temuan inspekulo berupa portio hiperemis dan edema paling sesuai dengan diagnosis servisitis (sering disebabkan Neisseria gonorrhoeae atau Chlamydia trachomatis).",
+        "D": "SALAH. Karsinoma serviks umumnya bermanifestasi sebagai perdarahan pascakoitus, keputihan berbau busuk bercampur darah, dan massa serviks rapuh yang mudah berdarah.",
+        "E": "SALAH. Vaginitis terutama melibatkan mukosa vagina tanpa tanda radang mencolok berupa portio hiperemis dan edema seperti pada kasus servisitis (dan opsi ini tercampur teks soal nomor 7)."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Kulit Kelamin - 2",
+      "pertanyaan": "Seorang wanita berusia 26 tahun datang ke puskesmas dengan keluhan keputihan berbau amis seperti ikan sejak 1 minggu yang lalu. Keputihan tampak homogen, berwarna putih keabu-abuan, dan tidak disertai gatal atau nyeri. Pemeriksaan pH vagina menunjukkan pH >4,5. Tes amine dengan KOH menghasilkan bau amis yang khas (whiff test positif). Pemeriksaan mikroskopis menunjukkan adanya clue cells. Apakah tatalaksana yang paling tepat untuk kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seftriakson 500 mg IM dosis tunggal",
+        "B": "Doksisiklin 100 mg PO 2x/hari selama 14 hari",
+        "C": "Metronidazol 500 mg PO 2x/hari selama 7 hari",
+        "D": "Azitromisin 1 g PO dosis tunggal",
+        "E": "Flukonazol 150 mg PO dosis tunggal"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bakterial Vaginosis\n119\nKriteria AMSEL\n1. Clue sel >20 %\n2. Whiff test positif\n3. Sekret keabuan\n4. pH >4.5\n• Disebabkan oleh bakteri anaerob (Gardnerella vaginalis)\n• Penggunaan bilas vagina (meningkatkan PH)\n44\n3A\nEtiologi Faktor Resiko\nPenegakan Diagnosis → Kriteria AMSEL\n\nBakterial Vaginosis\n120\n• Pilihan Utama\n• Metronidazole 2g PO dosis tunggal\n• Alternatif\n• Metronidazole 2 x 500mg PO selama 7 hari\n• Klindamisin 2 x 300mg PO selama 7 hari\n44\n3A\nTatalaksana\n\nDuh Tubuh Vagina\n121\nMED+EASY\nKOKO FIN\n44\n3A\nTrikomoniasis Bakterial Vaginosis Kandidiasis\nMetronidazole 2 g SD, PO Metronidazole 2 g SD, PO Klotrimazol 200 mg 3 hari, intravagina\nMetronidazole 2x500 mg 7 hari, PO Metronidazole 2x500 mg 7 hari, PO Klotrimazol 500 mg SD, intravagina\nKlindamisin 2x300 mg/hari selama 7\nhari, PO Flukonazol 150 mg SD, PO\nItrakonazol 200 mg SD, PO\nNistatin 100.000 IU 7 hari, intravagina\nTatalaksana",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Untuk gonore (Neisseria gonorrhoeae)",
+        "B": "SALAH. Untuk infeksi Chlamydia trachomatis (Limfogranuloma venereum/LGV)",
+        "C": "BENAR. Metronidazol 500 mg PO 2x/hari selama 7 hari merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Untuk infeksi granuloma inguinale",
+        "E": "SALAH. Untuk kandidiasis vaginalis (infeksi jamur) 122"
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang ibu hamil berusia 27 tahun dengan usia kehamilan 9 minggu (G1P0A0) datang dengan keluhan dua alur serpiginosa kemerahan sangat gatal di dorsum pedis kanan yang memanjang sekitar 1,5 cm per hari setelah berkebun di pekarangan rumah yang sering dilalui kucing liar. Pemeriksaan dermatologis menunjukkan papul dan plak linear berkelok eritematosa dengan vesikel kecil di tepi lesi, tanpa gejala sistemik maupun tanda infeksi sekunder. Pasien khawatir mengenai keamanan obat terhadap janinnya. Apakah pilihan tata laksana definitif yang paling tepat bagi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi topikal salep tiabendazol 10–15% (atau albendazol topikal) 3 kali sehari selama 5–7 hari bersama manajemen simtomatik tanpa antihelmintik sistemik",
+        "B": "Ivermectin oral dosis tunggal 200 mcg/kgBB sebagai pilihan teraman di seluruh trimester kehamilan",
+        "C": "Mebendazol oral 2 x 100 mg selama 5 hari dikombinasikan dengan kortikosteroid oral dosis rendah",
+        "D": "Albendazol oral 400 mg/hari selama 3 hari karena waktu paruhnya singkat dan tidak menembus sawar plasenta",
+        "E": "Eksisi bedah elips seluas 2 cm pada ujung lesi serpiginosa di bawah anestesi lokal lidokain tanpa epinefrin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penatalaksanaan cutaneous larva migrans pada ibu hamil trimester pertama membutuhkan kehati-hatian khusus terhadap aspek teratogenisitas. Albendazol, mebendazol, dan ivermectin oral merupakan obat yang dihindari/dikontraindikasikan pada kehamilan (khususnya trimester I selama organogenesis) karena potensi efek embriotoksik dan teratogenik. Mengingat larva Ancylostoma pada manusia bersifat swasirna dan akhirnya mati dalam 4–8 minggu, tata laksana paling tepat adalah terapi topikal yang memiliki absorpsi sistemik minimal seperti salep tiabendazol 10–15% (atau salep albendazol 10%) yang dioleskan di atas dan sekitar tepi terdepan lesi, disertai pemberian antipruritus yang aman bagi kehamilan seperti kompres dingin atau antihistamin kategori aman bila gatal mengganggu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Karena CLM bersifat swasirna (self-limiting) dalam beberapa minggu dan antihelmintik oral (albendazol, ivermectin) dikontraindikasikan pada trimester pertama kehamilan, terapi topikal menggunakan salep tiabendazol 10–15% (atau albendazol topikal 10%) merupakan pilihan aman dan efektif dengan absorpsi sistemik minimal, dikombinasikan terapi simtomatik antihistamin yang aman untuk kehamilan.",
+        "B": "SALAH. Ivermectin oral dihindari pada kehamilan (terutama trimester pertama) karena keterbatasan data keamanan dan potensi risiko teratogenisitas/toksisitas perkembangan janin.",
+        "C": "SALAH. Mebendazol oral juga dikontraindikasikan pada trimester pertama kehamilan karena risiko teratogenik dan memiliki bioavailabilitas sistemik yang rendah untuk larva kulit.",
+        "D": "SALAH. Albendazol oral dikontraindikasikan pada kehamilan trimester pertama karena terbukti bersifat teratogenik dan embriotoksik pada studi hewan serta data klinis awal.",
+        "E": "SALAH. Eksisi bedah lokal di punggung kaki tidak direkomendasikan karena larva berada di epidermis di depan batas lesi eritematosa sehingga sering gagal mengambil larva serta menimbulkan luka bedah dan infeksi sekunder yang tidak perlu."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Tn. G usia 43 tahun datang ke RS dengan keluhan hidung sering tersumbat sejak 11 hari yang lalu. Keluhan disertai demam, nyeri pada area pipi dan rasa mudah lelah. Keluhan diawali pilek disertai ingus bening, namun beberapa hari terakhir ingus berubah menjadi keruh kekuningan. Pasien sudah mengonsumsi dekongestan dan asetaminofen, namun tidak ada perbaikan. Pemeriksaan tanda vital TD 138/86 mmHg, HR 96 x/menit, RR 20 x/menit, suhu 38,5°C. Pada pemeriksaan fisik, tampak sekret purulen di mukosa nasal dan faring. Pada pemeriksaan telinga, tidak didapatkan kelainan. Terdapat nyeri tekan pada kedua tulang pipi. Pemeriksaan lab menunjukkan Hb 14,6 g/dL, leukosit 10.800/mikroliter, trombosit 260.000/mikroliter, LED 22 mm/jam. Tatalaksana yang paling tepat pada kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksiklav oral",
+        "B": "Amfoterisin B",
+        "C": "Rontgen sinus",
+        "D": "CT-scan sinus paranasal",
+        "E": "Levofloksasin oral Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami gejala rinosinusitis selama 11 hari (> 10 hari) disertai perburukan setelah sempat membaik (double sickening), demam 38,5°C, nyeri tekan kedua pipi, serta sekret nasal purulen yang memenuhi kriteria rinosinusitis bakterialis akut. Infeksi bakteri sekunder pascainfeksi virus umumnya disebabkan oleh Streptococcus pneumoniae, Haemophilus influenzae, atau Moraxella catarrhalis. Tatalaksana antibiotik empiris lini pertama yang direkomendasikan adalah amoksisilin-klavulanat (amoksiklav) oral disertai terapi suportif dekongestan/irigasi salin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan rinosinusitis akut lebih dari 10 hari dengan perburukan gejala (double sickening), demam, nyeri pipi, dan sekret purulen menunjukkan rinosinusitis bakterialis akut dengan terapi lini pertama amoksiklav oral.",
+        "B": "SALAH. Amfoterisin B merupakan antijamur untuk sinusitis jamur invasif, sedangkan gejala klinis pasien (demam, sekret purulen > 10 hari, double sickening) mengarah pada infeksi bakteri akut.",
+        "C": "SALAH. Rontgen sinus tidak dianjurkan pada rinosinusitis akut tanpa komplikasi karena diagnosis ditegakkan secara klinis dan sensitivitas foto polos rendah.",
+        "D": "SALAH. CT-scan sinus paranasal hanya diindikasikan pada kecurigaan komplikasi orbita/intrakranial, rinosinusitis kronik, atau persiapan pembedahan, bukan kasus akut tanpa komplikasi.",
+        "E": "SALAH. Levofloksasin oral merupakan antibiotik lini kedua atau alternatif pada pasien alergi penisilin berat atau gagal terapi lini pertama."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun datang dengan keluhan penurunan tajam penglihatan progresif pada mata kanan dan nyeri kepala tumpul sejak 2 minggu terakhir. Pemeriksaan oftalmologi menunjukkan panuveitis posterior, sementara pemeriksaan laboratorium serum menunjukkan RPR reaktif 1:32 dan TPHA reaktif, dengan hasil tes HIV negatif. Pungsi lumbal dilakukan dengan hasil: hitung leukosit CSF 38 sel/mikroliter (dominan mononuklear), protein CSF 82 mg/dL, glukosa normal, VDRL CSF non-reaktif, dan FTA-ABS CSF reaktif. Apa tata laksana definitif yang paling tepat bagi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan penicillin G kristal akuosa 18-24 juta unit per hari secara intravena terbagi setiap 4 jam selama 10-14 hari",
+        "B": "Memberikan benzathine penicillin G 2,4 juta unit IM dosis tunggal ditambah doksisiklin oral selama 14 hari",
+        "C": "Menunda terapi dan mengulang pungsi lumbal 1 bulan lagi karena kontaminasi eritrosit mengacaukan interpretasi protein CSF",
+        "D": "Memberikan benzathine penicillin G 2,4 juta unit IM per minggu selama 3 minggu karena CSF VDRL non-reaktif menyingkirkan neurosifilis",
+        "E": "Memberikan metilprednisolon intravena dosis denyut disertai seftriakson 250 mg IM dosis tunggal"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis neurosifilis tidak dapat disingkirkan hanya dengan hasil VDRL cairan serebrospinal (CSF) yang non-reaktif karena sensitivitas uji tersebut berkisar 30-70% saja. Pada pasien dengan RPR serum reaktif dan manifestasi neurologis atau gangguan penglihatan (sifilis okular), temuan pleiositosis limfositik CSF (>5 sel/mikroliter pada pasien imunokompeten atau >20 sel/mikroliter pada HIV dengan supresi imun), peningkatan protein CSF, serta uji FTA-ABS CSF yang reaktif sangat mendukung keterlibatan sistem saraf pusat. Regimen benzathine penicillin G intramuskular tidak menembus sawar darah-otak maupun sawar darah-retina dengan kadar terapeutik, sehingga terapi baku emas adalah penicillin G kristal akuosa intravena 18-24 juta unit/hari selama 10-14 hari.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. VDRL cairan serebrospinal memiliki spesifisitas tinggi tetapi sensitivitas rendah; adanya gejala neurologis atau okular disertai pleiositosis dan hiperproteinorakia CSF dengan FTA-ABS CSF reaktif cukup untuk menegakkan neurosifilis sehingga wajib mendapat penicillin G kristal akuosa IV selama 10-14 hari.",
+        "B": "SALAH. Penambahan doksisiklin oral pada regimen IM tidak menggantikan kebutuhan konsentrasi antibiotik intravena dosis tinggi di kompartemen sistem saraf pusat.",
+        "C": "SALAH. Menunda terapi neurosifilis berbahaya karena progresivitas neuropati optik atau kerusakan saraf kranial dapat bersifat ireversibel meskipun hasil CSF VDRL non-reaktif.",
+        "D": "SALAH. Dosis benzathine penicillin G intramuskular tidak mampu mencapai kadar treponemosidal yang adekuat di dalam cairan serebrospinal dan jaringan okular/saraf pusat.",
+        "E": "SALAH. Sifilis okular atau neurosifilis dengan keterlibatan saraf kranial memerlukan terapi penicillin G IV penuh, sedangkan metilprednisolon tunggal tanpa antibiotik intravena memperburuk infeksi."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang petani bunga mawar berusia 58 tahun datang dengan keluhan benjolan kemerahan yang sebagian pecah menjadi borok dan tersusun berderet sepanjang lengan kanan sejak 6 minggu setelah tertusuk duri. Pasien memiliki riwayat gagal jantung kronis dengan fraksi ejeksi ventrikel kiri 30% (NYHA kelas III) yang rutin mengonsumsi furosemid, bisoprolol, dan ramipril. Pemeriksaan aspirasi pus dan biopsi jaringan menunjukkan sel ragi berbentuk cerutu (cigar-shaped yeasts) serta struktur eosinofilik berbentuk bintang (asteroid body). Apa regimen antijamur sistemik yang paling tepat diberikan dengan mempertimbangkan kondisi komorbid pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Itrakonazol 1 x 200 mg per oral selama 3–6 bulan",
+        "B": "Ketokonazol 1 x 200 mg per oral selama 3–6 bulan",
+        "C": "Vorikonazol 2 x 200 mg per oral selama 3–6 bulan",
+        "D": "Griseofulvin 1 x 500 mg per oral selama 3–6 bulan",
+        "E": "Terbinafin 2 x 500 mg per oral selama 3–6 bulan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami sporotrikosis limfokutaneus akibat inokulasi traumatik Sporothrix spp. yang ditandai penyebaran nodul berulserasi sepanjang saluran limfatik serta temuan ragi berbentuk cerutu dan asteroid body. Meskipun itrakonazol 200 mg/hari selama 3–6 bulan merupakan standar lini pertama, penggunaannya dikontraindikasikan pada pasien dengan gagal jantung kongestif karena efek inotropik negatif yang dapat memicu dekompensasi jantung akut. Sesuai panduan IDSA, terbinafin 500 mg dua kali sehari menjadi pilihan sistemik lini kedua yang efektif dan aman untuk kasus limfokutaneus dengan kontraindikasi itrakonazol, sedangkan amfoterisin B dicadangkan untuk bentuk diseminata atau pulmonal berat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Itrakonazol memang merupakan terapi lini pertama untuk sporotrikosis limfokutaneus pada pasien imunokompeten, namun obat ini memiliki efek inotropik negatif dan peringatan kotak hitam (black box warning) yang mengontraindikasikan penggunaannya pada pasien dengan gagal jantung kongestif atau disfungsi ventrikel kiri (EF 30%).",
+        "B": "SALAH. Ketokonazol oral memiliki efikasi yang jauh lebih rendah dibanding itrakonazol maupun terbinafin terhadap Sporothrix spp., serta memiliki risiko hepatotoksisitas berat dan inhibisi CYP3A4 yang tidak diperlukan jika tersedia alternatif lebih aman.",
+        "C": "SALAH. Vorikonazol menunjukkan aktivitas in vitro yang buruk terhadap Sporothrix spp. dan bukan merupakan terapi pilihan untuk sporotrikosis limfokutaneus maupun diseminata.",
+        "D": "SALAH. Griseofulvin hanya memiliki spektrum sempit terhadap dermatofita (Trichophyton, Microsporum, Epidermophyton) dan tidak memiliki aktivitas klinis terhadap jamur dimorfik penyebab mikosis profunda seperti Sporothrix schenckii.",
+        "E": "BENAR. Terbinafin oral dosis tinggi (500 mg dua kali sehari) merupakan alternatif lini kedua yang direkomendasikan pedoman klinis untuk sporotrikosis limfokutaneus pada pasien yang tidak dapat menerima itrakonazol akibat kontraindikasi gagal jantung kongestif."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun dengan HIV putus obat (CD4 terakhir 65 sel/mikroliter) datang dengan keluhan massa bertangkai menyerupai kembang kol yang membesar progresif di regio perianal dan perineum sejak 1,5 tahun terakhir, disertai bau busuk, perdarahan kontak, dan kesulitan duduk. Pemeriksaan fisik menunjukkan massa verukosa eksopitik berukuran 11 x 8 cm berlobulasi dengan bagian dasar terfiksasi ke jaringan subkutis serta beberapa sinus yang mengeluarkan sekret purulen. Hasil pemeriksaan VDRL dan TPHA negatif. Apa langkah penatalaksanaan yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Biopsi jaringan dalam untuk menyingkirkan karsinoma sel skuamosa invasif dilanjutkan eksisi bedah luas atau tata laksana multimodalitas bedah onkologi",
+        "B": "Aplikasi asam trikloroasetat (TCA) 90% di seluruh permukaan massa tumor setiap 2 minggu",
+        "C": "Observasi dan optimalisasi terapi ARV saja selama 6 bulan karena lesi akan mengalami regresi spontan seiring naiknya CD4",
+        "D": "Pengolesan tingtur podofilin 25% di klinik setiap minggu hingga seluruh massa mengalami nekrosis",
+        "E": "Pemberian krim imiquimod 5% tiga kali seminggu selama 16 minggu untuk merangsang imunitas lokal terhadap HPV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tumor Buschke-Löwenstein atau giant condyloma acuminatum adalah varian langka kondiloma akuminata yang paling sering dihubungkan dengan HPV tipe 6 atau 11, namun berkembang secara agresif pada pasien imunokompromais (misalnya HIV dengan CD4 rendah). Secara histologis tampak hiperplasia papilomatosa yang mendesak ke dalam jaringan subepitel (pushing margins), dengan risiko tinggi mengalami transformasi maligna menjadi karsinoma sel skuamosa atau pembentukan fistula dan sepsis lokal. Terapi topikal maupun ablasi dangkal tidak memadai dan bahkan berbahaya akibat luas permukaan lesi; penatalaksanaan definitif memerlukan biopsi dalam pada beberapa titik untuk menilai invasi ganas, diikuti eksisi bedah luas dengan batas bebas tumor.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Massa verukosa raksasa berbentuk kembang kol yang tumbuh agresif secara lokal pada pasien imunokompromais merupakan ciri tumor Buschke-Löwenstein (giant condyloma acuminatum); meskipun kerap terkait HPV risiko rendah (6/11), lesi ini berperilaku destruktif lokal dan berisiko transformasi keganasan sehingga membutuhkan biopsi dalam serta eksisi bedah luas.",
+        "B": "SALAH. Asam trikloroasetat topikal hanya efektif untuk kutil kelamin kecil dan superfisial; penggunaannya pada massa raksasa berdiameter 11 cm tidak efektif dan menyebabkan nekrosis jaringan tidak terkendali.",
+        "C": "SALAH. Membiarkan massa tumor raksasa hanya dengan ARV tanpa evaluasi histopatologi dan intervensi bedah berisiko menyebabkan invasi lokal destruktif ke rektum/uretra maupun transformasi menjadi karsinoma sel skuamosa invasif.",
+        "D": "SALAH. Tingtur podofilin 25% kontraindikasi untuk lesi ekstensif karena risiko absorpsi sistemik yang bersifat neurotoksik dan mielosupresif, serta tidak mampu mengatasi tumor Buschke-Löwenstein yang menginvasi dermis dalam.",
+        "E": "SALAH. Imiquimod 5% hanya bersifat imunomodulator superfisial dan tidak akan menembus massa verukosa raksasa yang menginvasi jaringan submukosa, terutama pada pasien dengan supresi imun berat."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang buruh perkebunan kelapa sawit berusia 52 tahun mengeluhkan bercak meninggi berpermukaan kasar menyerupai kembang kol di punggung kaki hingga tungkai bawah kanan sejak 3 tahun terakhir. Pada pemeriksaan dermatologis tampak plak verukosa berbatas tegas disertai bintik-bintik hitam di permukaannya. Kerokan pada area bintik hitam dengan larutan KOH 20% memperlihatkan kelompok sel bulat berdinding tebal berwarna cokelat keemasan dengan septasi melintang dan membujur (muriform bodies). Organisme penyebab tersering beserta strategi tatalaksana yang paling sesuai untuk kondisi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sporothrix schenckii; monoterapi flukonazol oral dosis tinggi selama 3 bulan",
+        "B": "Fonsecaea pedrosoi; kombinasi itrakonazol oral jangka panjang dengan krioterapi nitrogen cair",
+        "C": "Madurella mycetomatis; eksisi radikal disertai kotrimoksazol oral selama 6 bulan",
+        "D": "Exophiala jeanselmei; monoterapi griseofulvin oral selama 12 minggu",
+        "E": "Blastomyces dermatitidis; amfoterisin B deoksikolat intravena selama 14 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gambaran plak verukosa menyerupai kembang kol dengan bintik-bintik hitam (black dots) yang saat dikerok menunjukkan sel sklerotik atau Medlar bodies berdinding tebal berwarna cokelat keemasan (copper pennies) bersifat patognomonik untuk kromoblastomikosis. Penyakit ini disebabkan oleh jamur dematiaceous (berpigmen melanin), dengan Fonsecaea pedrosoi sebagai etiologi tersering di daerah tropis lembap dan Cladophialophora carrionii di wilayah kering. Karena tingginya angka kekambuhan dan rendahnya angka kesembuhan dengan monoterapi, tata laksana optimal memadukan itrakonazol (200–400 mg/hari) atau terbinafin jangka panjang bersama terapi fisik lokal seperti krioterapi nitrogen cair atau eksisi bedah pada lesi kecil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sporothrix schenckii menyebabkan sporotrikosis dengan temuan sel ragi cerutu dan penyebaran limfangitik, bukan plak verukosa kronis dengan sel muriform berwarna cokelat keemasan.",
+        "B": "BENAR. Kromoblastomikosis paling sering disebabkan oleh Fonsecaea pedrosoi di iklim tropis lembap, dan sifatnya yang sangat refrakter membutuhkan terapi jangka panjang kombinasi antijamur sistemik (seperti itrakonazol) dengan modalitas fisik berupa krioterapi nitrogen cair.",
+        "C": "SALAH. Madurella mycetomatis menyebabkan eumisetoma yang ditandai trias pembengkakan, sinus multipel, dan granul hitam; kotrimoksazol sendiri adalah terapi bakteri untuk aktinomisetoma, bukan infeksi jamur.",
+        "D": "SALAH. Exophiala jeanselmei lebih sering menyebabkan feohifomikosis subkutan berupa kista tanpa badan sklerotik, serta griseofulvin sama sekali tidak efektif untuk jamur dematiaceous penyebab kromoblastomikosis.",
+        "E": "SALAH. Blastomyces dermatitidis adalah jamur dimorfik penyebab blastomikosis yang ditandai sel ragi bertunas pangkal lebar (broad-based budding) tanpa pigmen melanin cokelat pada dinding selnya."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang perempuan usia 29 tahun datang ke Poli Mata dengan keluhan mata kanan merah sejak 3 hari lalu. Pasien juga merasa mata kanannya menjadi sangat sensitif terhadap cahaya. VOD 6/15, VOS 6/6. Tanda vital dalam batas normal. Tampak vesikel bergerombol dengan dasar eritema pada labium oris. Pemeriksaan OD dengan slit lamp tampak lesi ulseratif berbentuk cabang pohon pada kornea setelah dilakukan pewarnaan fluorescein. Tatalaksana yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asiklovir 5 x 400 mg",
+        "B": "Asiklovir 5 x 200 mg",
+        "C": "Asiklovir 5 x 100 mg",
+        "D": "Asiklovir 5 x 600 mg",
+        "E": "Asiklovir 5 x 800 mg"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keratitis Viral\nHerpes Simplex Herpes Zoster\nEtiologi Herpes simplex Virus Varicella-Zoster Virus\nDistribusi lesi Herpetic Dermatomal\nEpitel Punctate epithelial keratitis Punctate epithelial keratitisNumular keratitis\nUlkus Dendritik Pseudo-dendritik\nTatalaksana\n- Salep mata Acyclovir\n- Gel mata Ganciclovir 0.15% 5x1\n- Acyclovir 5x400 mg selama 7 hari\n- Salep mata Acyclovir\n- Gel mata Ganciclovir 0.15% 5x1\n- Acyclovir 5x800 mg selama 7-10 hari\nPemeriksaan Penunjang\n• Fluorescin test\n• Corneal Sensitivity test\n• Tzank smear\n3A\n\nKeratitis Viral\nTatalaksana\n• Adenovirus: Povidone iodine 1% topikal + Dexamethasone 0,1%\n• HSV & VZV\n• Oral:\n• HSV → Asiklovir 5 x 400 mg PO selama 3-5 hari\n• HZV → Asiklovir 5 x 800 mg PO selama 7-10 hari\n• Topikal:\n• Gansiklovir topikal 0,15%, 5x/hari sampai ulkus hilang\n• Asiklovir topikal 3%, 5x/hari selama 7-10 hari\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Asiklovir 5 x 400 mg merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Tidak tepat",
+        "C": "SALAH. Tidak tepat",
+        "D": "SALAH. Tidak tepat",
+        "E": "SALAH. Tidak tepat 21"
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang anak laki-laki usia 12 tahun dibawa ibunya ke Poli THT dengan keluhan nyeri tenggorokan dialami sejak 4 hari lalu. HR 119, P 20, T 38. Pemeriksaan faringoskop didapatkan tonsil T3-T3 hiperemis dengan pseudomembran yang bila diangkat mudah berdarah. Tatalaksana yang tepat pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ADS + Paracetamol",
+        "B": "ADS + Eritromisin",
+        "C": "ADS + Levofloksasin",
+        "D": "ADS + Metilprednisolon",
+        "E": "ADS"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "TonsilitisDifteri\nDefinisi\n• Peradangan pada tonsil oleh Corynebacterium diphteriae\nEtiologi\n• Corynebacterium diphteriae, dengan karakteristik:\n• Gram positif, berbentuk batang (drum stick), non motil\n• Menghasilkan ektotoksin\nManifestasi Klinis\n• Demam\n• Pembengkakan tonsil\n• Terdapat pseudomembran yang apabila diangkat mudah berdarah\n• Bullneck\n• Eksotoksin → miokarditis, kelumpuhan otot pernapasan\n775\n3\nB\n\nTonsilitis Difteri\nPemeriksaan Penunjang\n• Kultur dengan media blood tellurite → Gold standard\n• Pemeriksaan gram\n• EKG → menilai komplikasi pada jantung\nTatalaksana\n• Isolasi\n• Amankan jalan napas\n• Antibiotik\n- Penicilin Prokain 25.000 – 50.000 IU/KgBB/hari selama\n14 hari\n- Eritromisin 40 mg/KgBB/hari selama 14 hari\n• Anti Difteri Serum (ADS)\n776\nTipe Dosis\nKulit dan Hidung 20.000 IU\nTonsil, faring, laring 40.000 IU\nNasofaring 60.000 IU\nKombinasi diatas,\ntanpa melibatkan\nhidung/ nasal\n80.000 IU\n(+) penyulit/disertai\nbullneck\n80.000-100.000 IU\nTerlambat berobat\n(>72 jam)\n80.000-100.000 IU\n3\nB",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "BENAR. ADS + Eritromisin merupakan jawaban yang paling tepat.",
+        "C": "SALAH. tidak tepat",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. tidak tepat 777"
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 47 tahun dengan obesitas dan dislipidemia yang rutin mengonsumsi simvastatin 40 mg/hari serta memiliki riwayat steatohepatitis non-alkoholik (AST 142 U/L, ALT 168 U/L) datang dengan makula hiperpigmentasi berskuama halus sangat luas meliputi hampir seluruh batang tubuh dan leher sejak 6 bulan. Pemeriksaan kerokan kulit dengan KOH 20% memperlihatkan gambaran hifa pendek bengkok dan kelompok spora bulat (\"spaghetti and meatballs\"). Pasien meminta obat minum agar lebih praktis. Pendekatan tata laksana yang paling aman dan efektif untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ketokonazol 1 x 200 mg per oral selama 10 hari dengan pemantauan fungsi hati mingguan",
+        "B": "Griseofulvin 1 x 500 mg per oral selama 4 minggu untuk eradikasi menyeluruh lesi luas",
+        "C": "Terbinafin 1 x 250 mg per oral selama 14 hari sebagai pengganti azol yang hepatotoksik",
+        "D": "Itrakonazol 1 x 200 mg per oral selama 7 hari karena lebih aman terhadap enzim CYP3A4 dibanding ketokonazol",
+        "E": "Sampo selenium sulfida 2,5% dioleskan pada lesi selama 15–20 menit sebelum mandi sekali sehari selama 7–14 hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada pitiriasis versikolor yang luas, antijamur sistemik (ketokonazol, itrakonazol, atau flukonazol) umumnya dipertimbangkan untuk kemudahan aplikasi; namun profil keamanan dan interaksi obat harus dievaluasi secara cermat. Ketokonazol dan itrakonazol dimetabolisme di hati dan merupakan inhibitor kuat CYP3A4 yang dikontraindikasikan pada steatohepatitis dengan peningkatan AST/ALT signifikan serta penggunaan bersama simvastatin karena risiko miopati hingga rabdomiolisis. Selain itu, terbinafin oral maupun griseofulvin tidak efektif terhadap Malassezia sp., sehingga alternatif terbaik yang aman pada pasien ini adalah sampo selenium sulfida 2,5% atau sampo ketokonazol 2% yang dioleskan merata ke seluruh lesi sebelum mandi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ketokonazol oral memiliki risiko hepatotoksisitas idosinkratik yang signifikan sehingga kontraindikasi pada pasien dengan peningkatan transaminase lebih dari tiga kali batas atas normal, serta menghambat CYP3A4 secara poten sehingga memicu toksisitas simvastatin.",
+        "B": "SALAH. Griseofulvin hanya efektif untuk dermatofita dan sama sekali tidak aktif terhadap jamur ragi lipofilik seperti Malassezia sp.",
+        "C": "SALAH. Terbinafin oral tidak efektif untuk mengobati pitiriasis versikolor karena kadar obatnya yang diekskresikan ke permukaan kulit melalui sebum tidak mencapai konsentrasi fungisidal yang memadai terhadap Malassezia sp.",
+        "D": "SALAH. Itrakonazol oral juga merupakan inhibitor poten CYP3A4 yang secara tajam meningkatkan kadar simvastatin plasma dan berisiko tinggi memicu rabdomiolisis, di samping berpotensi memperberat gangguan fungsi hati.",
+        "E": "BENAR. Karena gangguan hati dan penggunaan simvastatin mengontraindikasikan antijamur azol sistemik, terapi topikal yang menjangkau area luas seperti sampo selenium sulfida 2,5% yang didiamkan 15–20 menit sebelum mandi selama 7–14 hari merupakan pilihan teraman dan efektif."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Kulit  Kelamin",
+      "pertanyaan": "Seorang pria 38 tahun datang ke poliklinik RS dengan keluhan nyeri pada penis yang memburuk sejak 5 hari lalu. Lesi diawali dengan benjolan kecil yang nyeri, kemudian berubah menjadi luka. Nyeri penis disertai benjolan pada lipat pahanya. Pasien aktif berhubungan seksual dengan pasangan multipel tanpa kondom. Pemeriksaan fisik didapatkan TD 120/80, HR 78, RR 24, T 36.5. Pada pemeriksaan fisik ditemukan UKK berupa ulkus soliter berbatas tegas pada shaft penis dengan batas ireguler. Apakah terapi yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seftriakson 250 mg IM SD",
+        "B": "Azitromisin 1 g PO SD",
+        "C": "Doksisiklin 2x100 mg selama 7 hari",
+        "D": "Penisilin G 2.4 juta IM SD",
+        "E": "Asiklovir 3x400 mg selama 7 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Ulkus Mole\nDefinisi\n• Penyakit ulkus genital yang disebabkan oleh Haemophyllus ducreyi\n• Nama lain : “chancroid”\nManifestasi Klinis\n• Luka pada kelamin yang nyeri dengan riwayat kontak seksual\nsebelumnya\n• Ulkus multipel, perabaan lunak dan nyeri, tepi tidak teratur,\ndasar kotor dan dinding bergaung\nDiagnosis Banding\n• Herpes genitalis\n• Sifilis stadium I\n• Limfogranuloma venerum\n• Granuloma inguinale\n4\n\nUlkus Mole\nPemeriksaan Penunjang\n• Sediaan apus dari dasar ulkus diwarnai dengan pewarnaan gram/ Unna pappenheim ditemukan\ncoccobacillus negatif gram yang berderet seperti rantai (school of fish)\nTatalaksana\n• Siprofloksasin 2x500 mg PO 3 hari\n• Azitromisin 1 gram PO SD\n• Eritromisin 4x500 mg PO 7 hari\n• Seftriakson 250 mg IM SD\n4\nMED+EASY\nSchool of “FISH in the SEAS”",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tatalaksana ulkus mole lini keempat",
+        "B": "BENAR. Azitromisin 1 g PO SD merupakan jawaban yang paling tepat.",
+        "C": "SALAH. tatalaksana sifilis, namun selama 30 hari bukan 7 hari",
+        "D": "SALAH. tatalaksana sifilis",
+        "E": "SALAH. tatalaksana herpes genitalis"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Modifikasi: AIPKI Batch Agustus 2022 Seorang anak perempuan usia 15 tahun datang ke Poli Mata dengan keluhan bengkak dan nyeri pada ujung mata kiri dekat hidung dialami sejak 3 hari lalu. Mata merah (-), mata gatal (-), penglihatan kabur (-), riwayat trauma (-), penggunaan kacamata (-). TD 100/60, HR 78, RR 18, T 37. VODS 6/6. Pemeriksaan oftalmologis OS didapatkan swelling, erythematous dan nyeri tekan pada lipatan kantus medial disertai epifora. Tes regurgitasi positif. Tatalaksana awal yang tepat untuk kasus di atas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik oral",
+        "B": "Lacrimal probing",
+        "C": "Dacryocystorhinostomy",
+        "D": "Crigler massage",
+        "E": "Antibiotik IV"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Infeksi Kelenjar Air Mata\n22\nDakrioadenitis Dakriosistitis Dakriostenosis\nDefinisi Radang pada glandula lacrimalis Radang pada saccus lacrimalis Penyempitan saccus lacrimalis\nManifestasi Klinis Kelopak mata berbentuk S terbalik di bagian temporal superior - Bengkak dan nyeri tekan pada daerah nasal- Epifora - Epifora- Sekret sejak lahir (congenital)\nPemeriksaan\nPenunjang Tes Anel (+) , Regurgitasi (-) Tes Anel (-) , Regurgitasi (+) Tes Anel (-) , Regurgitasi (+)\nEtiologi Mumps, EBV, Stafilokokus, GO Staphylococcus aureus, Strep β hemolitikus, H. influenza CongenitalAcquired → trauma\nTatalaksana • Kompres hangat• Bila bakteri: antibiotik\n• Antibiotik lokal\n• Antibiotik sistemik\n• Irigasi saccus lakrimal\n• Dakriosistorinotomi\n• Pijat daerah sakus\n• AB topikal\nGambar",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tatalaksana definitif dakriosistitis akut kasus ringan",
+        "B": "SALAH. Dakriosistitis kronik",
+        "C": "SALAH. Dakriosistitis kronik",
+        "D": "BENAR. Crigler massage merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Tatalaksana definitif dakriosistitis akut kasus berat 23"
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang perempuan usia 24 tahun datang ke Poli Mata dengan keluhan mata kanan merah dan sedikit nyeri sejak 3 hari lalu. Pasien menderita SLE yang saat ini sedang dalam remisi. Pasien sudah menggunakan artificial tears selama beberapa minggu tapi belum ada perbaikan. Visus ODS 6/6. Tekanan intraokular OD 18, OS 16. Pemeriksaan OD tampak hiperemia lokal konjungtiva bulbar daerah temporal. Pemeriksaan slit-lamp menunjukkan pembuluh darah superfisial memucat saat diberikan fenilefrin 2.5%. Tatalaksana yang paling tepat diberikan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tobramycin",
+        "B": "Ibuprofen",
+        "C": "Ciprofloksasin",
+        "D": "Paracetamol",
+        "E": "Asiklovir"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Episkleritis\nDefinisi\n• Inflamasi pada episklera, umumnya disebabkan oleh penyakit autoimun.\nEtiologi\n• Idiopatik (43%)\n• Sekunder (57%)\n• Autoimun → RA, SLE, ankylosing spondylitis, dll.\n• Infeksi → bakteri, virus, jamur, parasit\n• Lain-lain → atopi, trauma, penggunaan obat, dll.\n4A\nManifestasi Klinis\n• Mata merah (pinkish red)\n• Nyeri ringan sedang / tidak nyeri\n• Visus tidak terganggu\n\nEpiskleritis\nKlasifikasi\n• Difus (tersering, sekitar 84% kasus)\n• Nodular (jarang)\nDifus\nNodular\n4A\nPemeriksaan Penunjang\n• Tes phenilefrin 2,5% → menghilangkan kongesti pembuluh darah konjungtiva dan episklera.\n(blanching +)\nTatalaksana\n• Self-limiting\n• Simtomatis:\n• Kompres dingin\n• Artificial tears\n• NSAID / kortikosteroid oral → pada keadaan kronis / persisten",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Jika dicurigai penyebabnya adalah bakteri",
+        "B": "BENAR. Ibuprofen merupakan jawaban yang paling tepat.",
+        "C": "SALAH. Jika dicurigai penyebabnya adalah bakteri",
+        "D": "SALAH. Tidak tepat",
+        "E": "SALAH. Jika dicurigai penyebabnya adalah virus 31"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang perempuan usia 34 tahun datang ke klinik umum dengan keluhan hidung tersumbat sebelah kiri sejak 1 bulan yang lalu disertai sekret hidung berwarna kuning kehijauan dan berbau. Pasien juga mengeluhkan nyeri pada pipi kiri yang memberat saat menunduk. Sejak beberapa minggu terakhir pasien merasakan nyeri pada gigi geraham atas kiri yang berlubang, namun belum pernah berobat. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan lain, didapatkan nyeri tekan pada pipi kiri, rinoskopi cavum nasi sinistra mukosa hiperemis (+), konka edema (+), sekret mukopurulen (+). Pemeriksaan faring tampak post nasal drip. Pada gigi molar II kiri atas ditemukan karies. Apa tatalaksana yang dapat diberikan pada pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "KIE cuci hidung dan pemberian antihistamin",
+        "B": "Pemberian steroid topikal, observasi selama 48 jam",
+        "C": "Pemberian antibiotik spektrum luas + Antihistamin",
+        "D": "Antibiotik oral dan dekongestan saja",
+        "E": "Pemberian dekongestan topikal, observasi 48 jam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Pemberian steroid topikal, observasi selama 48 jam). Ringkasan klinis: K L A S I F I K A S I RHINOSINUSITIS 3A Definisi Inflamasi pada selaput mukosa hidung dan sinus paranasal. Umumnya disertai atau dipicu oleh rinitis sehingga sering disebut rhinosinusitis Etiologi ;  Berbagai macam rhinitis ;  Polip hidung ;  Kelainan anatomi seperti deviasi septum atau hipertrofi konka, sumbatan kompleks osti-meatal (KOM), infeksi tonsil, infeksi gigi, Pada anak, hipertrofi adenoid ;  lingkungan berpolusi, udara dingin dan kering serta kebiasaan merokok.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. KIE cuci hidung dan pemberian antihistamin kurang tepat karena Tatalaksana pada rhinitis alergi.",
+        "B": "BENAR. Pemberian steroid topikal, observasi selama 48 jam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pemberian antibiotik spektrum luas + Antihistamin kurang tepat karena Diberikan pada gejala berat, yaitu bila terdapat nyeri hebat dan demam tinggi atau bila setelah obsevasi 48 jam tidak terjadi perbaikan, tidak ada indikasi antihistamin.",
+        "D": "SALAH. Antibiotik oral dan dekongestan saja kurang tepat karena Hanya mengatasi infeksi sinus sementara. Selama sumber infeksi dari gigi masih ada, sinusitis berisiko kambuh.",
+        "E": "SALAH. Pemberian dekongestan topikal, observasi 48 jam kurang tepat karena Tidak tepat, tidak disarankan pemberian dekongestan pada rhinosinusitis akut."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "No. 95 Seorang wanita 38 tahun datang ke poliklinik karena nyeri pergelangan tangan kanan sejak 3 minggu yang semakin memberat. Nyeri terutama terasa saat mengangkat barang dan ketika melakukan gerakan meraih atau menggenggam. Pasien bekerja sebagai ibu rumah tangga dan sering melakukan aktivitas repetitif dengan pergelangan tangan. Pada pemeriksaan, terdapat nyeri tekan pada area styloid radius dan Finkelstein test (+). Tidak ada pembengkakan signifikan dan kekuatan genggam masih dalam batas normal, namun nyeri membatasi aktivitas sehari-hari. Pasien telah menggunakan analgesik oral selama 1 bulan tanpa perbaikan bermakna. Tatalaksana yang paling tepat untuk kondisi pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan NSAID oral saja selama 1–2 minggu lagi",
+        "B": "Imobilisasi pergelangan tangan dengan thumb spica splint",
+        "C": "Injeksi kortikosteroid intratendon",
+        "D": "Fisioterapi penguatan (strengthening exercise) segera",
+        "E": "Pembedahan dekompresi tendon yang terkena"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami tenosinovitis de Quervain akibat aktivitas repetitif pergelangan tangan, ditandai nyeri pada processus styloideus radii dan hasil Finkelstein test positif. Kondisi ini disebabkan oleh penebalan serta inflamasi selubung tendon kompartemen dorsal pertama pergelangan tangan (tendon abductor pollicis longus dan extensor pollicis brevis). Karena analgesik oral tidak memberikan perbaikan, tatalaksana yang paling tepat adalah mengistirahatkan tendon melalui imobilisasi dengan thumb spica splint, yang dapat dikombinasikan dengan injeksi kortikosteroid peritendon bila keluhan menetap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan NSAID oral saja tidak tepat karena pasien telah mengonsumsinya selama satu bulan tanpa perbaikan bermakna dan faktor mekanis gesekan tendon tetap berlangsung.",
+        "B": "BENAR. Pada tenosinovitis de Quervain dengan tes Finkelstein positif yang tidak membaik dengan analgesik oral, imobilisasi ibu jari dan pergelangan tangan dengan thumb spica splint merupakan langkah tata laksana utama untuk mengistirahatkan tendon kompartemen ekstensor pertama.",
+        "C": "SALAH. Injeksi kortikosteroid tidak boleh disuntikkan secara intratendon karena berisiko memicu ruptur tendon, melainkan secara peritendon bila terapi imobilisasi gagal.",
+        "D": "SALAH. Latihan penguatan pada fase akut/simtomatik akan meningkatkan gesekan tendon abduktor polisis longus dan ekstensor polisis brevis di dalam selubungnya sehingga memperberat inflamasi.",
+        "E": "SALAH. Pembedahan pelepasan (release) kompartemen ekstensor pertama hanya diindikasikan sebagai pilihan terakhir bila terapi konservatif, bidai, dan injeksi peritendon gagal."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Perempuan berusia 30 tahun datang ke klinik dengan keluhan nyeri kepala sejak 1 bulan yang lalu. Keluhan nyeri dirasakan sangat berat terutama pada area sekitar mata hingga pelipis sisi kiri. Nyeri dirasakan selama 40 menit setiap serangan dan dalam sehari bisa terjadi 2-3 kali serangan. Selain nyeri kepala, pasien juga mengeluhkan mata kiri merah berair disertai dengan hidung tersumbat pada sisi kiri. Riwayat trauma dan anggota keluarga dengan keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan kesadaran compos mentis, tekanan darah 120/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Tidak didapatkan adanya defisiti neurologis. Terapi abortif yang tepat untuk diberikan kepada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inhalasi oksigen 100% 2L/menit selama 60 menit",
+        "B": "Verapamil 240 mg",
+        "C": "Dihidroergotamin (DHE) 6 mg IV",
+        "D": "Lithium 600 mg",
+        "E": "Sumatriptan SC 6 mg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Sumatriptan SC 6 mg). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inhalasi oksigen 100% 2L/menit selama 60 menit kurang tepat karena Inhalasi oksigen 100% 2L/menit selama 15 menit Dosis salah. Dosis yang benar adalah inhalasioksigen 100% 7L/menit.",
+        "B": "SALAH. Verapamil 240 mg kurang tepat karena Tata laksana preventif nyeri kepala klaster.",
+        "C": "SALAH. Dihidroergotamin (DHE) 6 mg IV kurang tepat karena Dosis salah. Dosis yang benar adalah DHE 0,5-1,5mg IV.",
+        "D": "SALAH. Lithium 600 mg kurang tepat karena Tata laksana preventif nyeri kepala klaster.",
+        "E": "BENAR. Sumatriptan SC 6 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Laki-laki berusia 25 tahun datang ke klinik dengan keluhan nyeri kepala sejak 1 bulan yang lalu. Keluhan nyeri dirasakan sangat berat terutama pada area sekitar mata hingga pelipis sisi kiri. Nyeri dirasakan selama 40 menit setiap serangan dan dalam sehari bisa terjadi 2-3 kali serangan. Selain nyeri kepala, pasien juga mengeluhkan mata kiri merah berair disertai dengan hidung tersumbat pada sisi kiri. Riwayat trauma dan anggota keluarga dengan keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan kesadaran compos mentis, tekanan darah 120/80 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Tidak didapatkan adanya defisit neurologis. Terapi abortif yang tepat untuk diberikan kepada pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Inhalasi oksigen 100%",
+        "B": "Nimodipin 240mg/hari",
+        "C": "Dihidroergotamin (DHE) 6 mg IV",
+        "D": "Parasetamol 1000 mg",
+        "E": "Sumatriptan injeksi IV"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Parasetamol 1000 mg). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Inhalasi oksigen 100% kurang tepat karena Penyakit paget Keganasan pada sekitar areola mammae.",
+        "B": "SALAH. Nimodipin 240mg/hari kurang tepat karena Tumor filoides Tumor ukuran besar dan histoPA berbentuk palisade.",
+        "C": "SALAH. Dihidroergotamin (DHE) 6 mg IV kurang tepat karena Karsinoma mammae Keganasan payudara & red flags sign (+).",
+        "D": "BENAR. Parasetamol 1000 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Sumatriptan injeksi IV kurang tepat karena Fibroadenoma mammae Massa jinak, tanpa nyeri pada wanita 20-30 tahun."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Perempuan berusia 28 tahun datang ke klinik dokter karena nyeri kepala. Nyeri kepala dirasakan pada sisi kepala kiri terutama pada area mata sejak 7 hari yang lalu. Nyeri tidak berdenyut dan dirasakan terjadi berulang kali bisa sampai 5 kali/hari. Pasien juga mengeluhkan mata kiri berair dan kelopak mata kiri turun. Pemeriksaan tanda vital didapatkan tekanan darah 120/90 mmHg, HR 82x/menit, RR 15x/menit, dan suhu 37 C. Pemeriksaan fisik didapatkan adanya ptosis dan edema palpebra sinistra. Pemeriksaan neurologis dalam batas normal. Dokter memutuskan memberikan pasien obat verapamil untuk mencegah terjadinya serangan nyeri kepala. Pemeriksaan apa yang perlu rutin dilakukan selama pengobatan pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan fungsi ginjal",
+        "B": "Pemerikaan darah lengkap",
+        "C": "Pemeriksaan fungsi hati",
+        "D": "Pemeriksaan albumin",
+        "E": "Elektrokardiografi (EKG)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Elektrokardiografi (EKG)). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan fungsi ginjal kurang tepat karena Kurang tepat.",
+        "B": "SALAH. Pemerikaan darah lengkap kurang tepat karena Kurang tepat.",
+        "C": "SALAH. Pemeriksaan fungsi hati kurang tepat karena Kurang tepat.",
+        "D": "SALAH. Pemeriksaan albumin kurang tepat karena Kurang tepat.",
+        "E": "BENAR. Elektrokardiografi (EKG) merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "TELINGA",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun datang dibawa kedua orang tuanya ke puskesmas karena keluhan pendengaran yang menurun sejak 1 bulan yang lalu. Riwayat demam, keluar cairan dari telinga ,nyeri disangkal. Pada pemeriksaan otoskopi ditemukan massa kecoklatan berminyak dengan konsistensi keras yang menutupi kedua liang telinga. Apakah tatalaksana yang tepat pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Suction (Modifikasi UKMPPD Agustus 2023)",
+        "B": "Pengambilan dengan cotton applicator",
+        "C": "Pengambilan dengan cerumen hook",
+        "D": "Irigasi air hangat",
+        "E": "Pengambilan benda asing"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Serumen Prop- SKDI 4A\nFaktor Risiko\n1. Dermatitis kronik liang telinga luar\n2. Liang telinga sempit\n3. Produksi serumen banyak dan kering\n4. Adanya benda asing di liang telinga\n5. Kebiasaan mengorek telinga\nTanda dan Gejala:\nvertigo\n\nSerumen Prop- SKDI 4A\nKomplikasi\n• Otitis Eksterna\n• Trauma pada liang telinga dan atau membrane\ntimpani saat pengeluran serumen\nDiagnosa Banding\nBenda asing di telinga\n\nSerumen Prop- SKDI 4A\nTatalaksana\n- Serumen lembek → bersihkan dengan kapas yang dililitkan pada cotton\napplicator\n- Serumen yang keras → dikeluarkan dengan cerumen hook/scoop\n- Serumen yang sulit dikeluarkan → dilunakkan dengan tetes\ncarbogliserin 10% selama 3 hari\n- Serumen yang terdorong jauh ke dalam liang tenlinga → irigasi air\nhangat sesuai suhu tubuh (KONTRAINDIKASI PADA MEMBRAN TIMPANI\nPERFORASI) Cotton applicator\nCerumen hook and scoop\nDianjurkan mengeluarkan\nserumen setiap 6-12 bulan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Suction hanya efektif untuk mengevakuasi sekret cair atau serumen lunak, tidak adekuat untuk massa serumen yang keras.",
+        "B": "SALAH. Pengambilan dengan cotton applicator atau lidi kapas justru berisiko mendorong serumen lebih dalam dan mencederai dinding liang telinga maupun membran timpani.",
+        "C": "SALAH. Pengambilan dengan cerumen hook merupakan metode ekstraksi mekanis untuk serumen keras apabila tersedia celah atau sudah dilunakkan, namun tidak menjadi kunci jawaban pada paket soal ini.",
+        "D": "SALAH. Irigasi air hangat tidak boleh langsung dilakukan pada serumen yang keras dan menyumbat penuh sebelum dilunakkan serta dipastikan membran timpani intak.",
+        "E": "BENAR. Sesuai kunci jawaban resmi paket ini adalah pengambilan benda asing yang mengacu pada tindakan ekstraksi massa oklusif di liang telinga luar (catatan klinis: massa kecoklatan berminyak keras adalah serumen prop sehingga tatalaksana tepatnya adalah pelunakan serumen atau ekstraksi menggunakan cerumen hook bila masih ada celah)."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Perempuan berusia 40 tahun datang ke puskesmas dengan keluhan mulut mencong ke sebelah kanan sejak 4 hari yang lalu. Wajah pasien mencong ke kanan saat pasien mencoba tersenyum. Pasien merasa saat bercemin dan mengerutkan dahi, kerutan kanan dan kiri tidak sama. Pasien mengatakan bahwa keluhan tersebut terjadi secara tiba-tiba. Riwayat trauma, DM, dan hipertensi disangkal. Pada pemeriksaan fisik didapatkan tekanan darah 120/80 mmHg, HR 88x/menit, RR 20x/menit, suhu 36,6 C, BB 45 kg. Pada pemeriksaan fisik dan neurologis didapatkan dahi kanan tidak terdapat kerutan ketika diangkat, pasien mampu menutup mata, kekuatan motorik ekstremitas dalam batas normal. Tata laksana farmakologi yang tepat pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prednison 45 mg selama 7 hari",
+        "B": "Asiklovir 5x400 mg selama 4 hari",
+        "C": "Aspirin 1x325 mg dan clopidogrel 1x75 mg selama 14 hari",
+        "D": "Piridostigmin 3x30 mg",
+        "E": "Prednison 60 mg selama 10 hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Prednison 45 mg selama 7 hari). Ringkasan klinis: BELL’S PALSY Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic 4 ;  Paralisis fasialis (N. VII) perifer idiopatik, yang merupakan penyebab tersering dari paralisis fasialis perifer unilateral. ;  Dikaitkan dengan infeksi HSV tipe I dan reaktivasi VZV BELL’S PALSY Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016. Panduan Praktik Klinis Neurologic 4 KLASIFIKASI Perhimpunan Dokter Spesialis Saraf Indonesia (PERDOSSI). 2016.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Prednison 45 mg selama 7 hari merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Asiklovir 5x400 mg selama 4 hari kurang tepat karena Seharusnya diberikan selama 5-10 hari.",
+        "C": "SALAH. Aspirin 1x325 mg dan clopidogrel 1x75 mg selama 14 hari kurang tepat karena Tata laksana stroke iskemik tipe trombus.",
+        "D": "SALAH. Piridostigmin 3x30 mg kurang tepat karena Tata laksana myasthenia gravis.",
+        "E": "SALAH. Prednison 60 mg selama 10 hari kurang tepat karena Seharusnya diberikan selama 7 hari."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 38 tahun datang ke puskesmas dengan keluhan suara serak yang tidak membaik sejak ±3 minggu. Keluhan dirasakan lebih berat pada pagi hari dan sering disertai rasa mengganjal di tenggorok.Pasien memiliki riwayat penyakit refluks gastroesofageal (GERD) sejak 2 tahun lalu dan sering merasakan rasa asam di mulut, terutama setelah makan malam dan saat berbaring. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan status lokalis laringoskopi indirek didapatkan mukosa laring hiperemis, sekret (-), pada aritenoid dijumpai edema dan hiperemis. Epiglottis, valekula dan plika vokalis tidak ditemukan hiperemis dan edema. Apa tatalaksana farmakologi yang dapat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik",
+        "B": "Antipiretik",
+        "C": "Anti Jamur",
+        "D": "Analgetik",
+        "E": "Proton Pump Inhibitor"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Proton Pump Inhibitor). Ringkasan klinis: LARINGITIS 4A Definisi Peradangan di daerah laring dan mukosa pita suara, merupakan kelanjutan dari rinofaringitis (common cold), dimana pada anak sering menyebabkan sumbatan jalan napas. Etiologi ;  Ec Virus (Rhinovirus, Adenovirus,Influenza) ;  Ec Bakteri (S. pneumonia, S. pyogenes, S. aureus) Laringitis tuberculosis (4 stadium: infiltrasi, ulserasi, perikondritis, fibrotuberkulosis), Laringitis luetika ;  GERD Manifestasi Klinis ;  Suara serak atau hilang suara (afonia) ;  Sesak napas dan stridor ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik kurang tepat karena Terapi pada laryngitis akibat infeksi GABHS.",
+        "B": "SALAH. Antipiretik kurang tepat karena Terapi pada laringitis akut dengan demam.",
+        "C": "SALAH. Anti Jamur kurang tepat karena Terapi pada faringitis fungal.",
+        "D": "SALAH. Analgetik kurang tepat karena Terapi pada laringitis untuk membantu nyeri.",
+        "E": "BENAR. Proton Pump Inhibitor merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "By. J usia 5 hari dibawa ibunya ke Puskesmas dengan keluhan terdapat cairan kekuningan di kedua mata sejak 2 hari yang lalu. Ibu mengatakan pada awalnya mata bayi tampak sedikit berair, namun semakin lama sekret yang keluar menjadi banyak dan berwarna kuning kental. Pada pemeriksaan, tampak konjungtiva hiperemis, kelopak mata bengkak, dan sekret mukopurulen dari kedua mata. Tidak ditemukan demam atau tanda infeksi sistemik lainnya. Riwayat kehamilan menunjukkan bahwa ibu sempat mengalami keputihan berwarna kekuningan saat hamil, namun tidak sempat berobat. Bayi lahir secara spontan pervaginam dan tidak langsung diberikan salep mata profilaksis setelah lahir. Apakah terapi yang tepat diberikan untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Erythromycin",
+        "B": "Azithromycin",
+        "C": "Ceftriaxone",
+        "D": "Acyclovir",
+        "E": "Doxycycline"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi baru lahir tanpa profilaksis salep mata dengan riwayat ibu keputihan kekuningan mengalami konjungtivitis purulen bilateral hebat pada usia 3 hari, yang merupakan gambaran khas konjungtivitis gonore akibat penularan intrapartum Neisseria gonorrhoeae. Infeksi ini berisiko tinggi menembus epitel kornea yang utuh dan menyebabkan perforasi kornea serta kebutaan bila tidak ditangani cepat. Tatalaksana definitif meliputi pemberian ceftriaxone dosis tunggal intramuskular atau intravena disertai irigasi sekret mata berkala dengan larutan salin normal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eritromisin oral diberikan pada konjungtivitis klamidia neonatorum yang umumnya muncul lebih lambat (usia 5-14 hari) dengan sekret mukoid atau mukopurulen ringan.",
+        "B": "SALAH. Azitromisin juga ditujukan untuk konjungtivitis akibat Chlamydia trachomatis, bukan konjungtivitis hiperakut gonokokal pada hari-hari pertama kehidupan.",
+        "C": "BENAR. Sekret mukopurulen kental berwarna kuning disertai edema palpebra berat pada bayi berusia 5 hari (onset hari ke-3) dari ibu dengan riwayat keputihan menunjukkan oftalmia neonatorum gonore yang diterapi lini pertama dengan ceftriaxone.",
+        "D": "SALAH. Asiklovir adalah terapi untuk konjungtivitis atau keratitis akibat virus herpes simpleks yang biasanya ditandai lesi vesikel atau ulkus dendritik kornea.",
+        "E": "SALAH. Doksisiklin dikontraindikasikan pada neonatus dan anak di bawah usia 8 tahun karena risiko gangguan pertumbuhan tulang serta pewarnaan permanen gigi."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Perempuan berusia 25 tahun datang ke IGD dengan keluhan nyeri kepala yang dirasakan sejak 3 hari yang lalu. Nyeri kepala dirasakan terutama pada sisi kepala kanan di area sekitar mata dan semakin memberat, nyeri berlangsung selama 30-45 menit dengan frekuensi 2-3x dalam sehari. Selain nyeri kepala, pasien juga mengeluhkan adanya mata merah dan hidung berair. Riwayat trauma dan anggota keluarga dengan keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan kesadaran compos mentis, tekanan darah 140/90 mmHg, HR 88x/menit, RR 20x/menit, dan suhu 36.5 C. Pada pemeriksaan neurologi, tidak didapatkan adanya defisiti neurologis. Apakah tata laksana awal yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sumatriptan 30 mg",
+        "B": "Verapamil 160 mg",
+        "C": "Ibuprofen 200 mg",
+        "D": "Antihipertensi IV",
+        "E": "Inhalasi oksigen 100% 10 L/menit"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Inhalasi oksigen 100% 10 L/menit). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sumatriptan 30 mg kurang tepat karena Digunkan untuk terapi spesifik migraine.",
+        "B": "SALAH. Verapamil 160 mg kurang tepat karena Terapi profilaksis pada kasus cluster headache.",
+        "C": "SALAH. Ibuprofen 200 mg kurang tepat karena Lebih banyak digunakan sebagai terapi abortif pada TTH dan migraine.",
+        "D": "SALAH. Antihipertensi IV kurang tepat karena Pada kasus ini tidak diperlukan antihipertensi intravena.",
+        "E": "BENAR. Inhalasi oksigen 100% 10 L/menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 45 tahun datang ke puskesmas dengan keluhan suara serak sejak 3 minggu terakhir. Keluhan dirasakan semakin memberat terutama saat pagi hari. Pasien juga mengeluhkan rasa mengganjal di tenggorokan dan sering berdehem. Pasien tidak merokok dan tidak memiliki riwayat penggunaan suara berlebihan. Namun, pasien sering mengeluhkan rasa panas di dada terutama setelah makan malam dan saat berbaring Pemeriksaan status lokalis laringoskopi indirek didapatkan mukosa laring hiperemis, sekret (-), pada atenoid dijumpai edema dan hiperemis. Epiglotis, valekula dan plika vokalis tidak ditemukan hiperemis dan edema. Apa tatalaksana farmakologi yang dapat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik",
+        "B": "Antipiretik",
+        "C": "Proton Pump Inhibitor",
+        "D": "Vocal rest",
+        "E": "Anti histamin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Proton Pump Inhibitor). Ringkasan klinis: LARINGITIS 4A Definisi Perdangan di daerah laring dan mukosa pita suara, merupakan kelanjutan dari rinofaringitis (common cold), dimana pada anak sering menyebabkan sumbatan jalan napas. Etiologi ;  Ec Virus (Rhinovirus, Adenovirus,Influenza) ;  Ec Bakteri (S. pneumonia, S. pyogenes, S. aureus) Laringitis tuberculosis (4 stadium: infiltrasi, ulserasi, perikondritis, fibrotuberkulosis), Laringitis luetika ;  GERD Manifestasi Klinis ;  Suara serak atau hilang suara (afonia) ;  Sesak napas dan stridor ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik kurang tepat karena Terapi pada laryngitis akibat infeksi GABHS.",
+        "B": "SALAH. Antipiretik kurang tepat karena Terapi pada laringitis akut dengan demam.",
+        "C": "BENAR. Proton Pump Inhibitor merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Vocal rest kurang tepat karena Vokal rest Terapi non farmakologis.",
+        "E": "SALAH. Anti histamin kurang tepat karena Terapi pada rhinitis alergi."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "No. 39 An. K, laki-laki 11 tahun, datang ke IGD dengan keluhan demam hilang timbul sejak 3 minggu, disertai nyeri dan bengkak pada lutut dan pergelangan kaki yang berpindah-pindah. Orang tua juga mengeluhkan munculnya gerakan tidak terkontrol pada tangan sejak 5 hari terakhir. Pada pemeriksaan fisik didapatkan suhu 38,2°C, frekuensi nadi 110 kali/menit, dan bunyi jantung S3 gallop. Tampak ruam kemerahan berbatas tegas dengan bagian tengah pucat di trunkus. Pemeriksaan laboratorium didapatkan Anti-Streptolysin O (ASTO) 600 IU/mL (N: < 200 IU/mL). Foto toraks menunjukkan kardiomegali. Apakah tatalaksana paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin oral 50 mg/kgBB/hari selama 10 hari",
+        "B": "Benzatin penisilin G 1,2 juta unit IM dosis tunggal",
+        "C": "Benzatin penisilin G 600.000 unit IM dosis tunggal",
+        "D": "Eritromisin oral 40 mg/kgBB/hari selama 7 hari",
+        "E": "Seftriakson intravena 75 mg/kgBB/hari selama 5 hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien memenuhi kriteria Jones untuk diagnosis demam rematik akut dengan ditemukannya empat kriteria mayor (karditis berupa S3 gallop dan kardiomegali, poliartritis migrans, korea Sydenham, serta eritema marginatum) disertai demam dan peningkatan ASTO sebagai bukti infeksi Streptokokus beta-hemolitikus grup A. Eradikasi kuman pencetus diperlukan segera untuk menghentikan stimulasi antigenik yang memicu reaksi autoimun silang terhadap jaringan jantung dan sendi. Pilihan utama pada pasien anak usia 11 tahun adalah injeksi intramuskular dosis tunggal benzatin penisilin G 1,2 juta unit yang sekaligus menjamin kepatuhan terapi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amoksisilin oral selama 10 hari merupakan regimen alternatif bila injeksi tidak tersedia atau pasien menolak suntikan, bukan pilihan utama untuk menjamin kepatuhan eradikasi streptokokus pada demam rematik akut.",
+        "B": "BENAR. Benzatin penisilin G 1,2 juta unit intramuskular dosis tunggal merupakan terapi pilihan utama eradikasi Streptokokus beta-hemolitikus grup A pada pasien demam rematik akut dengan berat badan 27 kg atau lebih (usia 11 tahun).",
+        "C": "SALAH. Dosis benzatin penisilin G 600.000 unit IM diperuntukkan bagi anak dengan berat badan di bawah 27 kg, sehingga kurang adekuat untuk anak usia 11 tahun yang umumnya memiliki berat badan lebih besar.",
+        "D": "SALAH. Eritromisin oral diberikan sebagai terapi alternatif pada pasien dengan riwayat alergi penisilin, dan durasi pemberiannya umumnya 10 hari.",
+        "E": "SALAH. Seftriakson intravena bukan merupakan antibiotik lini pertama untuk eradikasi infeksi tenggorok streptokokus pada kasus demam rematik akut."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang Wanita berusia 55 tahun datang dengan keluhan utama sesak yang dirasakan sejak 3 hari yang lalu. Sesak bertambah berat terutama Ketika pasien berbaring. Diketahui pasien sering batuk dan pilek berulang dengan dahak kental berwarna kuning. Selain itu pasien sering mengeluhkan nyeri di seluruh sendinya. Dari pemeriksaan tanda vital didapatkan TD 120/80 mmHg, HR 100x./menit, RR 20x/menit dan T 39 C. Dari auskultasi ditemukan bising sistolik pada MCL sinsitra ICS V. Diketahui kulit pasien kemerahan dan terdapat benjolan di lengan pasien sewarna kulit. Dari pemeriksaan ASTO didapatkan hasil yang positif. Terapi yang tepat untuk pasien pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penicilin G 5 juta unit selama 10 hari",
+        "B": "Kloramfenikol 3x250 mg selama 7 hari",
+        "C": "Aspirin 100mg/kg/hari dibagi 4-5 dosis",
+        "D": "Eritromisin 1x1000 mg selama 5 hari",
+        "E": "Amoxicilin 3x500 mg selama 7 hari"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Aspirin 100mg/kg/hari dibagi 4-5 dosis). Ringkasan klinis: EKSTRAKARDIAK 3A PJR DESKRIPSI MAYOR MINOR Infeksi Streptokokus beta-hemolitikus grup A Kriteria diagnosis (JONES) Bukti infeksi streptokokus atau ASTO yang meningkat + 2 kriteria mayor / 1 mayor & 2 minor Penunjang ;  Kultur tenggorok ;  Leukosit, CRP, ASTO ;  EKG ;  Biopsi jtg → Aschoff body & anitschkow cells Low Risk: ;  Karditis ;  Artritis ;  Korea ;  Eritema marginatum ;  Nodul subkutan Moderate-High Risk: ;  Karditis ;  Artritis (mono/poliartritis, poliatralgia) ;  Korea ;  Eritema marginatum ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Penicilin G 5 juta unit selama 10 hari kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Kloramfenikol 3x250 mg selama 7 hari kurang tepat karena Tidak tepat.",
+        "C": "BENAR. Aspirin 100mg/kg/hari dibagi 4-5 dosis merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Eritromisin 1x1000 mg selama 5 hari kurang tepat karena Dosis eritromisin yang tepat adalah 2x250 mg.",
+        "E": "SALAH. Amoxicilin 3x500 mg selama 7 hari kurang tepat karena Tidak tepat."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 44 tahun dengan leukemia mieloid akut pascakemoterapi mengeluhkan nyeri menelan hebat disertai plak putih kekuningan di orofaring meski telah mendapatkan profilaksis flukonazol 400 mg/hari selama 3 minggu. Endoskopi menunjukkan plak pseudomembran multipel di sepanjang mukosa esofagus. Biakan usap lesi menghasilkan koloni ragi dengan uji germ tube negatif yang kemudian teridentifikasi sebagai Candida krusei. Apakah penyebab kegagalan terapi profilaksis tersebut serta pilihan terapi intravena yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Malabsorpsi flukonazol akibat kemoterapi; ganti ke kapsul itrakonazol 1 x 200 mg per oral",
+        "B": "Candida krusei mengalami resistensi bergantung dosis; naikkan dosis flukonazol intravena menjadi 800 mg/hari",
+        "C": "Uji germ tube negatif menandakan Candida albicans mutan; ganti ke suspensi nistatin oral dosis tinggi",
+        "D": "Pembentukan biofilm esofagus; lanjutkan flukonazol 400 mg/hari ditambah terbinafin oral 250 mg/hari",
+        "E": "Candida krusei memiliki resistensi intrinsik terhadap flukonazol; ganti terapi ke ekinokandin intravena (mikafungin atau kaspofungin)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kandidiasis esofagus terobosan (breakthrough) selama profilaksis flukonazol pada pasien keganasan hematologi harus segera mengarahkan kecurigaan pada spesies Candida non-albicans yang resisten, terutama Candida krusei atau Candida glabrata. Tidak seperti Candida albicans yang membentuk tabung kecambah (germ tube positif), C. krusei memberikan hasil uji germ tube negatif dan diketahui secara intrinsik resisten terhadap flukonazol berapa pun dosisnya. Sesuai pedoman IDSA, kandidiasis esofagus akibat galur resisten flukonazol pada pasien imunokompromais ditatalaksana dengan ekinokandin intravena (mikafungin, kaspofungin, atau anidulafungin) atau vorikonazol/amfoterisin B liposomal hingga perbaikan klinis tercapai.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kapsul itrakonazol memiliki absorpsi yang sangat buruk dan bervariasi pada pasien dengan mukositis pascakemoterapi, serta azol tidak disarankan sebagai langkah pertama saat terjadi kegagalan klinis pada spesies C. krusei dibandingkan ekinokandin IV.",
+        "B": "SALAH. Peningkatan dosis flukonazol hingga 800 mg/hari tidak akan mengatasi resistensi intrinsik Candida krusei terhadap flukonazol (berbeda dengan C. glabrata yang sebagian dapat bersifat dose-dependent).",
+        "C": "SALAH. Uji germ tube positif justru khas untuk Candida albicans dan C. dubliniensis, sedangkan spesies non-albicans seperti C. krusei memberikan hasil negatif; selain itu nistatin topikal tidak efektif untuk kandidiasis esofagus.",
+        "D": "SALAH. Penambahan terbinafin tidak memberikan efek klinis yang memadai untuk mengobati kandidiasis esofagus invasif pada pasien neutropenia/kemoterapi.",
+        "E": "BENAR. Candida krusei memiliki resistensi intrinsik terhadap flukonazol sehingga profilaksis gagal, dan pada pasien imunokompromais dengan kandidiasis esofagus dibutuhkan terapi intravena golongan ekinokandin seperti mikafungin atau kaspofungin."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun datang ke poliklinik RS dengan keluhan bercak putih tebal pada rongga mulut yang terasa perih dan mengganggu saat menelan sejak 1 minggu yang lalu. Pasien diketahui memiliki riwayat infeksi HIV namun putus obat antiretroviral selama 6 bulan terakhir. Pada pemeriksaan tanda vital didapatkan tekanan darah 110/70 mmHg, nadi 88 kali/menit, frekuensi napas 20 kali/menit, dan suhu 37,2°C. Pemeriksaan intraoral tampak plak putih kekuningan menyerupai gumpalan susu pada lidah, mukosa bukal, dan palatum mole yang dapat diangkat dengan spatel kayu dan meninggalkan dasar eritematosa mudah berdarah. Pemeriksaan KOH 10% dari apusan mukosa menunjukkan pseudohifa dan blastospora. Apakah terapi topikal lini pertama yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klorheksidin glukonat 0,2% obat kumur tiga kali sehari",
+        "B": "Triamsinolon asetonid 0,1% pasta oral dua kali sehari",
+        "C": "Asiklovir salep 5% dioleskan empat kali sehari",
+        "D": "Nistatin suspensi oral 100.000 IU/mL diteteskan 2–4 kali sehari",
+        "E": "Tetrasiklin suspensi oral dikumur tiga kali sehari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien menunjukkan gejala klasik kandidiasis pseudomembran akut (oral thrush) berupa plak putih tebal pada mukosa mulut yang meninggalkan dasar merah mudah berdarah saat dikerok. Hasil kerokan KOH 10% yang menunjukkan pseudohifa dan blastospora menegakkan infeksi Candida sp. yang kerap terjadi pada pasien imunokompromais. Terapi topikal pilihan utama adalah suspensi nistatin 100.000 IU/mL atau gentian violet 1%, disertai perbaikan kebersihan oral dan pengendalian penyakit dasar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klorheksidin merupakan cairan antiseptik kumur yang tidak memiliki aktivitas antijamur spesifik untuk mengeradikasi koloni Candida pada mukosa oral.",
+        "B": "SALAH. Kortikosteroid topikal mukosa justru menekan imunitas lokal dan memperberat proliferasi jamur pada kandidiasis oral.",
+        "C": "SALAH. Asiklovir adalah agen antivirus untuk infeksi herpes orolabial dan tidak efektif terhadap spesies Candida.",
+        "D": "BENAR. Nistatin suspensi oral 100.000 IU/mL merupakan terapi topikal lini pertama untuk kandidiasis oral pseudomembran akut yang diteteskan atau dikumur sebelum ditelan.",
+        "E": "SALAH. Pemberian antibiotik spektrum luas seperti tetrasiklin tidak membunuh jamur, bahkan dapat memperparah kandidiasis akibat gangguan flora normal rongga mulut."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "No. 57 Laki-laki, 52 tahun, datang dengan keluhan nyeri hebat pada ibu jari kaki kanan sejak 6 jam yang lalu. Nyeri dirasakan semakin lama semakin memberat hingga sulit berjalan. Pasien memiliki hipertensi dan mendapatkan pengobatan berupa amlodipine dan hidroklorotiazid secara rutin. Pasien belum pernah memeriksakan kadar asam urat dan kolesterolnya. Pada PF, didapatkan TD 150/90 mmHg, HR 88x/m, RR 20x/m, suhu afebris, tampak edema dan eritema pada digiti I pedis sinistra, tofus (+), nyeri tekan (+), ROM terbatas. Pada pemeriksaan darah, didapatkan kadar asam urat 11 mg/dl. Tatalaksana yang tepat untuk pasien saat ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kolkisin 1 mg, lanjutkan pemberian antihipertensi",
+        "B": "Allopurinol 100 mg, hentikan hidroklorotiazid",
+        "C": "Kolkisin 1 mg, allopurinol 100 mg, lanjutkan pemberian antihipertensi",
+        "D": "Kolkisin 1 mg, hentikan hidroklorotiazid",
+        "E": "Kolkisin 1 mg, allopurinol 100 mg, hentikan hidroklorotiazid"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami serangan gout artritis akut (podagra) yang ditandai nyeri hebat mendadak, eritema, edema pada sendi metatarsofalangeal I, tofus, dan hiperurisemia (11 mg/dL). Penggunaan hidroklorotiazid jangka panjang dapat menurunkan ekskresi asam urat di tubulus ginjal sehingga memperburuk hiperurisemia dan memicu serangan gout. Tatalaksana akut adalah pemberian antiinflamasi seperti kolkisin (dosis awal 1 mg dilanjutkan 0,5 mg 1 jam kemudian) tanpa memulai allopurinol pada fase akut, disertai penghentian atau penggantian hidroklorotiazid dengan antihipertensi lain seperti losartan atau mempertahankan CCB.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melanjutkan hidroklorotiazid kurang tepat karena diuretik tiazid mengurangi ekskresi asam urat di ginjal dan memicu hiperurisemia serta kekambuhan gout.",
+        "B": "SALAH. Memulai allopurinol pada fase serangan gout akut dapat memicu fluktuasi kadar asam urat serum yang justru memperberat atau memperpanjang reaksi inflamasi sendi.",
+        "C": "SALAH. Pemberian allopurinol saat fase akut dan mempertahankan hidroklorotiazid tidak sesuai dengan prinsip tatalaksana gout artritis akut.",
+        "D": "BENAR. Kolkisin 1 mg diberikan untuk meredakan inflamasi pada serangan gout akut, sedangkan hidroklorotiazid harus dihentikan atau diganti karena memicu hiperurisemia.",
+        "E": "SALAH. Kombinasi dengan allopurinol tidak boleh dimulai saat serangan akut sedang berlangsung sebelum nyeri dan inflamasi mereda."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Kulit  Kelamin",
+      "pertanyaan": "Seorang pria 25 tahun datang ke poli dengan keluhan nyeri sekitar mulut dan hidung sejak 1 minggu lalu. Pasien juga merasakan panas dan gatal pada area tersebut. Tanda vital didapatkan TD 130/80, HR 70, RR 20, T 36.5 Pada pemeriksaan fisik ditemukan UKK erupsi eritema tersusun atas papulopustul di area oral dan nasal. Apakah tatalaksana pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hidrokortison krim 2.5%",
+        "B": "Betametason diproprionat 0.05%",
+        "C": "Asam retinoat 0.1%",
+        "D": "Klindamisin krim 1%",
+        "E": "Terbinafin krim 1%"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Dermatitis Perioral\nDefinisi\n• Erupsi eritematosa persisten yang terdiri dari papul kecil dan papulo-pustule yang\nberlokasi di sekitar mulut\n• Pada pemakaian kortikosteroid topikal, fluoride dalam pasta gigi, kosmetik\nManifestasi Klinis\n• Gatal dan rasa panas disekitar mulut dan perinasal\n• Ditemukan erupsi eritematosa yang terdiri dari\npapul, papulopustul atau papulovesikel biasanya\ntidak lebih dari 2 mm\n3A\n\nDermatitis Perioral\nTatalaksana\n• Topikal :\n1. Klindamisin krim 1% 1-2x sehari\n2. Eritromisin krim 2-3% 1-2x sehari\n3. Asam azelaic krim 20% atau gel 15% 2x sehari\n4. Adapalene gel 0.1% 1x sehari\n• Sistemik\n1.Tetrasiklin 250-500 mg, 2x sehari selama 3 minggu.\n2. Doksisiklin 100 mg/ hari selama 3 minggu\n3. Minosiklin 100 mg/ hari selama 4 minggu\n4. Eritromisin 250 mg, 2x sehari selama 4-6 minggu\n5. Azitromisin 500 mg/ hari 3 hari berturut-turut per minggu selama 4 minggu\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. kortikosteroid topikal potensi rendah, biasanya pada napkin eczema dan dermatitis atopik bayi",
+        "B": "SALAH. kortikosteroid topikal potensi tinggi, biasanya pada psoriasis, dermatitis",
+        "C": "SALAH. tatalaksana untuk acne vulgaris",
+        "D": "BENAR. Klindamisin krim 1% merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tatalaksana untuk tinea korporis Jawaban Lainnya"
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang ke IGD RS dengan keluhan nyeri kepala kepala hebat pada sisi kanan kepala. Nyeri kepala sudah dirasakan berulang kali sejak 5 hari yang lalu. Nyeri kepala dirasakan tidak berdenyut, terletak di sekitar dan belakang mata. Selain keluhan nyeri kepala, tampak mata kanan pasien berair, keluar air dari hidung, dan berkeringat di wajah kanan. Kejadian ini berlangsung sekitar 15 menit dan berulang 3-4 kali. Pada pemeriksaan tanda vital didapatkan tekanan darah 140/90 mmHg, HR 98x/menit, RR 17x/menit, dan suhu 38 C. Tidak ditemukan adanya defisit neurologis. Apa tata laksana awal yang tepat diberikan untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oksigen 100% 10 L/menit",
+        "B": "Antihipertensi intravena",
+        "C": "Verapamil 120 mg",
+        "D": "Lidokain intranasal 4% 1 ml",
+        "E": "Ergotamin 1 mg IV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Oksigen 100% 10 L/menit). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Oksigen 100% 10 L/menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Antihipertensi intravena kurang tepat karena Salah satu tata laksana pada kasus nyerikepala sekunder.",
+        "C": "SALAH. Verapamil 120 mg kurang tepat karena Tata laksana utama untuk mencegah(preventif) cluster headache.",
+        "D": "SALAH. Lidokain intranasal 4% 1 ml kurang tepat karena Salah satu tata laksana akut cluster headache, tetapi bukan tata laksana awal.",
+        "E": "SALAH. Ergotamin 1 mg IV kurang tepat karena Salah satu tata laksana akut cluster headache, tetapi bukan tata laksana awal."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak laki laki berusia 8 tahun, datang ke IGD dengan keluhan nyeri telan sejak 4 hari yang lalu disertai demam yang tidak mereda dengan parasetamol. Semenjak itu pasien menjadi lemas karena tidak bisa makan dan minum. Sebelumnya teman sekelas pasien ada 5 orang yang memiliki gejala serupa sehingga sekolah diliburkan. Pada pemeriksaan tanda-tanda vital BB 25 kg, Nadi 110 x/menit, RR 24 x/menit, dan Suhu 38,5oC. Pada pemeriksaan fisik di dapatkan bullneck dan plak putih yang berdarah jika diangkat di tonsil kanan dan kiri. Apa tatalaksana yang dapat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ADS 40.000 IU",
+        "B": "ADS 20.000 IU",
+        "C": "Penisilin G prokain 300.000 unit",
+        "D": "ADS 100.000 IU",
+        "E": "Benzatin penisilin 600.000 unit WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak dengan nyeri telan, demam, penularan klaster di sekolah, pseudomembran tonsil yang mudah berdarah saat diangkat, serta pembengkakan leher masif (bullneck) mengarah pada diagnosis difteri tonsil berat. Eksotoksin Corynebacterium diphtheriae menyebabkan nekrosis epitel lokal pembentuk pseudomembran serta absorpsi sistemik yang berisiko memicu miokarditis dan neuropati. Karena toksin yang sudah terikat jaringan tidak dapat dinetralkan, tatalaksana utama yang harus segera diberikan adalah Anti Diphtheria Serum (ADS) dosis tinggi 100.000 IU sesuai derajat berat dengan bullneck, disertai antibiotik penisilin prokain atau eritromisin dan isolasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis ADS 40.000 IU diberikan pada difteri tonsil, faring, atau laring tanpa penyulit dan tanpa bullneck pada fase awal penyakit.",
+        "B": "SALAH. Dosis ADS 20.000 IU hanya diperuntukkan bagi kasus difteri nasal ringan yang belum meluas atau tanpa gejala sistemik berat.",
+        "C": "SALAH. Penisilin G prokain 300.000 unit tidak mencukupi dosis terapi difteri anak berat badan 25 kg dan bukan prioritas pertama sebelum netralisasi toksin dengan ADS.",
+        "D": "BENAR. Dosis ADS 100.000 IU merupakan tatalaksana prioritas pada kasus difteri berat dengan penyulit bullneck atau onset gejala yang sudah berlangsung lebih dari 48 jam.",
+        "E": "SALAH. Benzatin penisilin 600.000 unit dipakai untuk eradikasi faringitis streptokokus atau profilaksis demam reumatik, bukan sebagai terapi utama penetral toksin difteri."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang perempuan usia 34 tahun datang ke klinik umum dengan keluhan masih keluar ingus bewarna bening kental setelah 5 hari yang lalu berobat dari puskesmas. Pasien juga mengeluhkan nyeri pada wajah yaitu bagian pipi kiri. Keluhan disertai kepala terasa berat. Pasien memiliki riwayat sakit gigi pada rahang atas sebelah kiri. Pemeriksaan tanda vital TD 100/70 mmHg, nadi 90x/menit, RR 20x/menit, T 37,1oC, didapatkan nyeri tekan pada pipi kiri, rhinoskopi cavum nasi sinistra mukosa hiperemis (+), konka edema (+), sekret mukopurulen (+). Pemeriksaan faring tampak post nasal drip. Pada gigi molar II kiri atas ditemukan karies. Apa tatalaksana yang dapat diberikan pada pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "KIE cuci hidung dan pemberian antihistamin",
+        "B": "Pemberian steroid topikal, observasi selama 48 jam",
+        "C": "Pemberian antibiotik spektrum luas",
+        "D": "KIE cuci hidung dan istirahat cukup",
+        "E": "Pemberian dekongestan topikal, observasi 48 jam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Pemberian steroid topikal, observasi selama 48 jam). Ringkasan klinis: RHINOSINUSITIS 3A Definisi Inflamasi pada selaput mukosa hidung dan sinus paranasal. Umumnya disertai atau dipicu oleh rinitis sehingga sering disebut rhinosinusitis Etiologi ;  Berbagai macam rhinitis ;  Polip hidung ;  Kelainan anatomi seperti deviasi septum atau hipertrofi konka, sumbatan kompleks osti-meatal (KOM), infeksi tonsil, infeksi gigi, Pada anak, hipertrofi adenoid ;  lingkungan berpolusi, udara dingin dan kering serta kebiasaan merokok.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. KIE cuci hidung dan pemberian antihistamin kurang tepat karena Tatalaksana pada rhinitis alergi.",
+        "B": "BENAR. Pemberian steroid topikal, observasi selama 48 jam merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Pemberian antibiotik spektrum luas kurang tepat karena Diberikan pada gejala berat, yaitu bila terdapat nyeri hebat dan demam tinggi atau bila setelah observasi 48 jam tidak terjadi perbaikan.",
+        "D": "SALAH. KIE cuci hidung dan istirahat cukup kurang tepat karena Tidak tepat, disarankan pemberian steroid topikal pada gejala sedang atau menetap lebih dari 5 hari.",
+        "E": "SALAH. Pemberian dekongestan topikal, observasi 48 jam kurang tepat karena Tidak tepat, tidak disarankan pemberian dekongestan pada rinosinusitis akut."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Perempuan berusia 28 tahun datang ke IGD dengan keluhan nyeri kepala sejak 3 hari yang lalu. Nyeri kepala dirasakan semakin memberat terutama pada sisi kepala kanan di area sekitar mata, nyeri berlangsung selama 30-45 menit dengan frekuensi serangan 2-3x dalam sehari. Selain nyeri kepala, pasien juga mengeluhkan adanya mata merah dan hidung berair. Riwayat trauma dan anggota keluarga dengan keluhan serupa disangkal. Pemeriksaan tanda vital didapatkan kesadaran compos mentis, tekanan darah 140/90 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Tidak didapatkan adanya defisiti neurologis. Apakah tata laksana awal yang tepat pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Natrium Diklofenak 50 mg",
+        "B": "Verapamil 120 mg",
+        "C": "Inhalasi oksigen 100% 10 L/menit",
+        "D": "Antihipertensi intravena",
+        "E": "Parasetamol 1000 mg"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Inhalasi oksigen 100% 10 L/menit). Ringkasan klinis: CLUSTER HEADACHE 3A A. Sekurang-kurangnya terdapat 5 serangan yang memenuhi kriteria b-d. B. Nyeri hebat pada daerah orbita, supraorbita dan/atau temporal yang berlangsung antara 15-180 menit jika tidak ditangani. C. Nyeri kepala disertai setidaknya satu gejala berikut: ;  Injeksi konjungtiva dan/atau lakrimasi pada mata ipsilateral ;  Kongesti nasal dan/atau rhinorrhea ipsilateral ;  Edema palpebra ipsilateral ;  Berkeringat pada daerah dahi dan wajah ipsilateral ;  Miosis dan/atau ptosis ipsilateral ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Natrium Diklofenak 50 mg kurang tepat karena Lebih banyak digunakan sebagai terapi abortif pada TTH dan migraine.",
+        "B": "SALAH. Verapamil 120 mg kurang tepat karena Terapi profilaksis pada kasus cluster headache.",
+        "C": "BENAR. Inhalasi oksigen 100% 10 L/menit merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Antihipertensi intravena kurang tepat karena Pada kasus ini tidak diperlukan antihipertensi intravena.",
+        "E": "SALAH. Parasetamol 1000 mg kurang tepat karena Lebih banyak digunakan sebagai terapi abortif pada TTH dan migraine."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Laki-laki usia 34 tahun datang ke IGD Puskesmas dengan keluhan mata kanan terasa nyeri, berair, dan ada sensasi benda asing sejak sekitar 3 jam yang lalu. Pasien mengaku keluhan dirasakan setelah pasien bekerja dengan mesin penggiling logam tanpa kacamata pelindung. Visus OD 6/9. Slit-lamp: terdapat benda logam kecil menempel pada epitel kornea. Tatalaksana yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi dan tetes antibiotik topikal",
+        "B": "Anestesi lokal lalu angkat menggunakan jarum",
+        "C": "Rujuk ke dokter mata",
+        "D": "Ekstraksi langsung dengan kapas lidi",
+        "E": "Beri antibiotik tetes lalu bebat mata 33"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Definisi\n• Benda yang dalam keadaan normal tidak dijumpai pada mata. Dapat bersifat serius\nterutama benda asing yang bersifat asam atau basa.\nManifestasi Klinis\n• Nyeri\n• Mata merah dan berair\n• Sensasi benda asing\n• Fotofobia\nCorpus Alienum 4A\n\nCorpus Alienum\nCorpus Alienum KonjungtivaCorpus Alienum Konjungtiva Corpus Alienum KorneaCorpus Alienum Kornea\nKlasifikasi Berdasarkan Letak Corpus Alienum\n4A\n\nCorpus Alienum\nBerikan anestesi topikal dahulu\n(pantocain 2%) Kapas lidi Jarum 23/25 G\nTATALAKSANA hanya corpus alienum konjungtiva (SKDI 4A),\nbila corpus alienum kornea, dirujuk (SKDI 2)\nTatalaksana\n• Anestesi topical → pantokain 2% 1-2 tetes\n• Angkat benda asing menggunakan kapas lidi atau jarum 23G\n• Arah pengambilan dari tengah ke tepi\n• Antibiotik topical (salep atau tetes) → kloramfenikol 1 tetes / 2 jam selama 2 hari\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tidak tepat",
+        "B": "SALAH. Corpus alienum konjungtiva",
+        "C": "BENAR. Rujuk ke dokter mata merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Tidak tepat",
+        "E": "SALAH. Tidak tepat 38"
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Oftalmologi nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang remaja perempuan berusia 16 tahun ke poliklinik dengan keluhan kedua mata merah dan tampak terus mengucek kedua matanya karena gatal. Pasien memiliki kebiasaan mengenakan lensa kontak. Mata merah terjadi berulang sejak kecil. Saat kecil pasien sering mengalami gatal – gatal di daerah pipi. Pemeriksaan fisik didapatkan TTV TD 110/70 HR 92 RR 20 T 36,5. Status oftalmologis ODS visus 6/6 dan segmen anterior saat dilakukan eversi palpebra didapatkan gambaran giant papil. Apa tatalaksana yang dapat diberikan pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Natrium kromoglikat",
+        "B": "Timolol tetes mata",
+        "C": "Artificial tears",
+        "D": "Pantocain tetes mata",
+        "E": "Chloramphenicol tetes mata nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Konjungtivitis Alergi\nKonjungtivitis\nAlergi Giant Papillary Conjunctivitis Konjuntivitis Fliktenularis\nDefinisi Respon alergi local terhadap permukaan kasar / deposit pada mata Reaksi hipersensitivitas tipe IV\nEtiologi\nFaktor Resiko\nLensa kontak\nProstesis\nJahitan nylon\nProtein bakteri TB, stafilokokal, atau bakteri lain\nManifestasi\nKlinis Hipertrofi papila Nodul keputihan / kekuningan + dikelilingi area hiperemis pada konjungtiva bulbar dekat limbus\nTatalaksana\n- Hilangkan benda yang menjadi pemicu\n- Stabilizer sel mast (tetes mata sodium kromoglikat\n2%)\n- Antihistamin\n- Kortikosteroid\nSteroid topical (betamethasone atau\ndexamethasone)\nAntibiotik topikal\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien mengalami konjungtivitis alergi (giant papillary conjunctivitis akibat penggunaan lensa kontak dengan riwayat atopi), sehingga terapi yang tepat adalah stabilisator sel mast seperti natrium kromoglikat topikal.",
+        "B": "SALAH. Timolol merupakan obat tetes beta-bloker untuk menurunkan tekanan intraokular pada glaukoma, bukan untuk konjungtivitis alergi.",
+        "C": "SALAH. Artificial tears hanya berfungsi sebagai pelumas dan pengencer alergen sementara tanpa menekan respons inflamasi alergi sel mast.",
+        "D": "SALAH. Pantocain adalah anestetik topikal yang hanya digunakan untuk prosedur diagnostik atau tindakan singkat karena toksik terhadap epitel kornea bila dipakai rutin.",
+        "E": "SALAH. Chloramphenicol adalah antibiotik topikal untuk infeksi bakteri, sedangkan keluhan pasien merupakan reaksi alergi non-infeksi."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 29 tahun datang ke poli dalam dengan keluhan diare yang lama, sudah sejak beberapa bulan yang lalu dan tidak membaik dengan pengobatan. Pasien juga mengeluhkan demam sumer-sumer hilang timbul sejak beberapa minggu yang lalu disertai dengan penurunan berat badan. Pasien merupakan pekerja kontrak yang merantau jauh dari keluarga. Pada pemeriksaan fisik didapatkan TD 120/70, HR 90, RR 19, Suhu 37.1, pemeriksaan fisik lain dalam batas normal. Pasien dilakukan pemeriksaan lanjutan dan didapatkan hasil HIV test reactive. Pengobatan apa yang dapat diberikan untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Zidovudine, Efavirenz, Nevirapine",
+        "B": "Emtricitabine, Nevirapine, Acyclovir",
+        "C": "Tenofovir, Acyclovir, Efavirenz",
+        "D": "Lamivudine, Tenofovir, Efavirenz",
+        "E": "Nevirapine, Efavirenz, Tenofovir"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien dengan diare kronik, demam berkepanjangan, penurunan berat badan, dan hasil tes HIV reaktif harus segera memulai terapi antiretroviral (ARV) kombinasi setelah menyingkirkan atau menatalaksana infeksi oportunistik akut. Regimen ARV lini pertama standar di Indonesia menggunakan kombinasi 2 Nucleoside Reverse Transcriptase Inhibitors (NRTI) yaitu tenofovir (TDF) dan lamivudine (3TC), ditambah 1 Non-Nucleoside Reverse Transcriptase Inhibitor (NNRTI) yaitu efavirenz (EFV), atau regimen berbasis dolutegravir bila tersedia. Pemberian ARV menekan replikasi virus HIV secara berkelanjutan dan memulihkan jumlah sel CD4.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kombinasi ini hanya memiliki satu obat NRTI (zidovudine) dan menggabungkan dua obat golongan NNRTI (efavirenz dan nevirapine) yang tidak direkomendasikan karena meningkatkan toksisitas tanpa menambah efektivitas.",
+        "B": "SALAH. Acyclovir bukan obat antiretroviral HIV sehingga regimen ini tidak memenuhi syarat tiga obat ARV aktif.",
+        "C": "SALAH. Acyclovir merupakan obat antivirus untuk infeksi virus herpes dan bukan bagian dari kombinasi terapi antiretroviral untuk HIV.",
+        "D": "BENAR. Regimen antiretroviral (ARV) lini pertama pilihan untuk pasien HIV dewasa terdiri atas dua NRTI (tenofovir dan lamivudine) yang dikombinasikan dengan satu NNRTI (efavirenz).",
+        "E": "SALAH. Kombinasi ini hanya mengandung satu NRTI (tenofovir) dan secara keliru menggabungkan dua NNRTI sekaligus (nevirapine dan efavirenz)."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun bekerja sebagai buruh bangunan datang ke puskesmas dengan keluhan bercak-bercak keputihan dan kecokelatan di dada, punggung, perut, hingga kedua lengan atas sejak 3 bulan. Keluhan terasa agak gatal terutama saat berkeringat dan pasien kesulitan mengoleskan obat topikal secara merata ke seluruh punggung. Tanda vital dalam batas normal; status dermatologis menunjukkan makula hipopigmentasi dan hiperpigmentasi konfluens dengan skuama halus. Pemeriksaan lampu Wood berpendar kuning keemasan dan pemeriksaan KOH 20% memperlihatkan hifa pendek bersepta dengan kelompok blastospora. Apakah regimen terapi sistemik yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metronidazol 2 x 500 mg per hari selama 7 hari",
+        "B": "Griseofulvin 1 x 500 mg per hari selama 14 hari",
+        "C": "Terbinafin 1 x 250 mg per hari selama 14 hari",
+        "D": "Nistatin 4 x 500.000 IU per hari selama 7 hari",
+        "E": "Ketokonazol 1 x 200 mg per hari selama 10 hari"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pityriasis versikolor disebabkan oleh pertumbuhan berlebih jamur oportunistik Malassezia sp. pada lingkungan lembap dan kondisi hiperhidrosis. Pemeriksaan fisik menampilkan makula multipel hipopigmentasi hingga hiperpigmentasi dengan skuama halus (fingernail sign positif), fluoresensi kuning keemasan pada lampu Wood, serta gambaran spaghetti and meatballs pada KOH 20%. Terapi lini pertama umumnya topikal (sampo ketokonazol 2% atau selenium sulfida 2,5%), tetapi pada lesi luas atau membandel diindikasikan antijamur sistemik golongan azol.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Metronidazol merupakan agen antibakteri dan antiprotozoa sehingga tidak efektif untuk infeksi jamur superfisial.",
+        "B": "SALAH. Griseofulvin hanya efektif untuk infeksi dermatofita (tinea) dan tidak memiliki aktivitas terhadap Malassezia sp.",
+        "C": "SALAH. Terbinafin oral efektif untuk dermatofitosis, tetapi tidak efektif secara klinis terhadap pityriasis versikolor karena ekskresinya ke stratum korneum melalui sebum kurang memadai untuk Malassezia sp.",
+        "D": "SALAH. Nistatin oral tidak diabsorpsi secara sistemik dari saluran cerna dan hanya digunakan untuk kandidiasis mukosa oral atau intestinal.",
+        "E": "BENAR. Pada pityriasis versikolor dengan lesi sangat luas yang sulit dijangkau pengobatan topikal, terapi sistemik pilihan mencakup ketokonazol oral 1 x 200 mg per hari selama 10 hari (atau itrakonazol/flukonazol sesuai dosis anjuran)."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 2 Seorang laki-laki berusia 30 tahun datang ke poli jiwa diantar oleh istrinya. Pasien sering murung, mengurung diri di kamar, dan jarang keluar rumah sejak 1 bulan terakhir. Pasien merasa sedih hampir setiap hari, tidur hingga 20 jam per hari, serta hanya makan 1 kali karena tidak nafsu. Keluhan ini muncul setelah ia mengalami masalah keuangan di kantor. Diketahui 2 tahun lalu pasien pernah merasa sangat gembira, berbelanja barang-barang yang tidak dibutuhkan, memberi barang ke tetangga, serta merasa penuh energi tanpa lelah. Empat bulan lalu pasien juga sempat menunjukkan gejala serupa meski lebih ringan. Apa tatalaksana yang paling tepat untuk pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fluoxetine 20 mg/hari",
+        "B": "Amitriptyline 25 mg/hari",
+        "C": "Sertraline 20 mg/hari + Haloperidol 5 mg/12 jam",
+        "D": "Sertraline 20 mg/hari + Lithium 4x200 mg/hari",
+        "E": "Clozapine 250 mg/12 jam"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Gejala depresif berat berupa suasana perasaan murung, anoreksia, dan hipersomnia selama 1 bulan pada pasien yang memiliki riwayat episode mania 2 tahun lalu memastikan diagnosis gangguan bipolar tipe I episode kini depresi. Terapi pada fase depresi bipolar harus selalu menyertakan mood stabilizer untuk mencegah kekambuhan atau induksi mania akibat antidepresan. Kombinasi lithium sebagai penstabil mood dengan antidepresan SSRI seperti sertraline merupakan pilihan yang paling rasional di antara opsi tersedia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Monoterapi antidepresan pada pasien dengan riwayat episode mania berisiko tinggi memicu pergeseran ke fase mania (manic switch).",
+        "B": "SALAH. Amitriptyline sebagai antidepresan trisiklik tunggal memiliki risiko tinggi memicu manic switch dan efek samping antikolinergik pada gangguan bipolar.",
+        "C": "SALAH. Haloperidol merupakan antipsikotik tipikal yang efektif untuk mania akut atau agitasi psikotik, tetapi tidak efektif mengatasi fase depresi bipolar dan berisiko memperburuk gejala depresif.",
+        "D": "BENAR. Pasien mengalami gangguan bipolar I episode kini depresi sehingga memerlukan penstabil mood seperti lithium yang dikombinasikan dengan antidepresan SSRI dosis rendah seperti sertraline.",
+        "E": "SALAH. Clozapine diindikasikan pada skizofrenia resisten terapi, bukan pilihan lini pertama untuk gangguan bipolar episode depresi."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "THT",
+      "pertanyaan": "Seorang perempuan usia 25 tahun datang ke Poli THT dengan keluhan hidung tersumbat dialami sejak 2 minggu ini. Pasien mengatakan hidung tersumbat bergantian kiri dan kanan tergantung posisi. Keluar sekret di hidung (-), bersin- bersin (-), demam (-), batuk (-). TD 110/70, HR 88, RR 18, T 36.8. Pemeriksaan rinoskopi anterior didapatkan edema mukosa hidung dengan konka berwarna merah tua dengan permukaan berbenjol-benjol. Tatalaksana yang tepat pada kasus diatas adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dekongestan oral",
+        "B": "Antihistamin oral",
+        "C": "Antibiotik oral",
+        "D": "Antivirus oral",
+        "E": "Kortikosteroid oral"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Rinitis Vasomotor\nDefinisi\n•Keadaan idiopatik yang didiagnosis tanpa adanya infeksi, alergi, gangguan hormonal ataupun riwayat pajanan\nobat\nEtiologi\n•Idiopatik. Sering dipicu oleh rangsangan yang tidak spesifik seperti ASAP, DEBU, STESS/PIKIRAN, KELELAHAN\nDiagnosis\n•Anamnesis: HIDUNG TERSUMBAT BERGANTIAN (KANAN DAN KIRI GONTA GANTI) tergantung posisi pasien\n•Rinoskopi anterior: edema mukosa hidung, konka gelap atau merah tua dengan permukaan licin; konka hipertrofi\ndisertai secret\n•Pemeriksaan penunjang: eosinophilia ringan/normal, tes alergi (-)\nTatalaksana\n•Menghindari stimulus/rangsangan\n•Simptomatis: dekongestan oral, steroid topical, antikolinergik topical\n•Operasi (elektrokauter, bedah-beku)\n•Neurektomi nervus vidianus\n734\n4\nA",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Dekongestan oral merupakan jawaban yang paling tepat.",
+        "B": "SALAH. antihistamin topikal",
+        "C": "SALAH. tidak diperlukan",
+        "D": "SALAH. tidak diperlukan",
+        "E": "SALAH. kortikosteroid topikal 735"
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki – laki berusia 59 tahun dating ke poli rumah sakit dengan keluhan utama kedua kakinya yang dirasa bengkak, nyeri dan panas sejak 2 minggu yang lalu. Pasien sebelumnya baru saja pulang dari umroh. Pasien tidak memiliki Riwayat penyakit apapun. Dari pemeriksaan fisik didapatkan kedua kaki pasien bengkak, dengan garis berkelok – kelok. Selain itu pada kaki juga sudah didapatkan luka yang dalam dengan tepi tidak rata dan dasar kemerahan. Pasien tidak merasakan nyeri. Pemeriksaan tanda vital didapatkan TD 120/80mmHg, HR 101x/menit, RR 20x/menit, T 36,5. Apakah terapi yang tepat diberikan kepada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Balut dan bidai",
+        "B": "Ibuprofen 400 mg tablet",
+        "C": "Konservatif + stocking kompresi",
+        "D": "Stocking kompresi + Wound dressing + steroid topikal",
+        "E": "Antikoagulan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ibuprofen 400 mg tablet). Ringkasan klinis: K L A S I F I K A S I INTRAVASKULAR 3A PVK DESKRIPSI GEJALA KLASIFIKASI (CEAP) Dikenal juga insufisiensi vena kronis → picu Trias Virchow (hiperkoagulasi, endotel rusak, stasis) Etiologi : peningkatan tek. intravena (berdiri, tek.intrabdmn, tumor, hamil, obesitas) Asimptomatik, dapat memicu dermatitis stasis, dan edema hingga ulser Gejala : nyeri, panas, gatal, memburuk berdiri lama PF : Tap test, tes batuk, tes perthes, test Trendelenburg PP : Duplex, venografi, rheografi, pletismograf C0 Tidak ada C1 Spider nevi,.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Balut dan bidai kurang tepat karena HPS Olive shape, pada anak 2-7 bulan.",
+        "B": "BENAR. Ibuprofen 400 mg tablet merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Konservatif + stocking kompresi kurang tepat karena Dispepsia fungsional Tidak ada kelainan bermakna.",
+        "D": "SALAH. Stocking kompresi + Wound dressing + steroid topikal kurang tepat karena Gastritis akut Tidak disertai red flag signs.",
+        "E": "SALAH. Antikoagulan kurang tepat karena GERD Heartburn (+)."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan 21 tahun diantar ke Klinik Pratama karena mengeluh nyeri pada kedua jari tangan sejak 5 bulan terakhir. Nyeri hilang timbul, namun biasanya muncul saat pasien bangun tidur dan disertai kaku dengan durasi lebih dari setengah jam. Pasien terkadang juga merasa sendi jarinya bengkak dan kemerahan. Keluhan ruam kulit dan sariawan disangkal pasien. Riwayat demam juga disangkal. Pemeriksaan tanda vital TD 122/76, HR 86, RR 20, SpO2 99%, dan T 36,7. Pada pemeriksaan fisik, dijumpai adanya nodul seperti di gambar di bawah. Hasil pemeriksaan laju endapan darah ditemukan peningkatan. Manakah tatalaksana spesifik kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Urikosurik",
+        "B": "NSAID",
+        "C": "DMARD",
+        "D": "Antibiotik",
+        "E": "SERMS"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami rheumatoid arthritis (RA) yang ditandai oleh nyeri dan bengkak sendi kecil tangan simetris selama >6 minggu, morning stiffness >30 menit, nodul subkutan reumatoid, serta peningkatan penanda inflamasi (LED). Patofisiologi RA melibatkan sinovitis autoimun kronis yang berisiko menyebabkan erosi tulang dan deformitas sendi permanen. Tatalaksana spesifik utama adalah pemberian Disease-Modifying Antirheumatic Drugs (DMARD) sedini mungkin, dengan metotreksat sebagai lini pertama untuk memodulasi respons imun dan mencegah kerusakan struktural sendi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Urikosurik (seperti probenesid) digunakan untuk meningkatkan ekskresi asam urat pada hiperurisemia atau gout kronis, bukan untuk rheumatoid arthritis.",
+        "B": "SALAH. NSAID hanya berperan sebagai terapi simtomatik untuk meredakan nyeri dan inflamasi, bukan tatalaksana spesifik pengubah perjalanan penyakit.",
+        "C": "BENAR. Poliartritis simetris kronis pada jari tangan dengan kaku pagi hari >30 menit, nodul reumatoid, dan peningkatan LED menunjukkan rheumatoid arthritis yang membutuhkan terapi spesifik DMARD (lini pertama metotreksat) untuk menekan progresivitas kerusakan sendi.",
+        "D": "SALAH. Antibiotik diindikasikan pada artritis septik akibat infeksi bakteri, sedangkan kasus ini merupakan inflamasi autoimun kronis tanpa tanda infeksi.",
+        "E": "SALAH. SERMs (selective estrogen receptor modulators) digunakan untuk osteoporosis pascamenopause atau kanker payudara, bukan untuk penyakit sendi autoimun."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang pria berusia 36 tahun datang ke Puskesmas dengan keluhan pendengaran telinga kanan menurun sejak seminggu yang lalu. Keluhan nyeri, gatal, dan keluar cairan dari telinga disangkal. Diketahui pasien gemar berenang. Pemeriksaan fisik didapatkan TTV TD 130/80, HR 90, RR 20, T 36,8. Pemeriksaan otoskopi AD dijumpai massa warna hitam kecoklatan dengan konsistensi keras dan membran timpani sulit dinilai; AS dalam batas normal. Pemeriksaan garpu tala AD didapatkan Rinne ( -), Weber lateralisasi ke telinga kanan, Schwabach memanjang Apa tatalaksana pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetes karbogliserin",
+        "B": "Ekstraksi dengan kapas lilit",
+        "C": "Ekstraksi dengan hook",
+        "D": "Ekstraksi dengan cotton bud",
+        "E": "Irigasi air hangat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami tuli konduktif telinga kanan (Rinne negatif, Weber lateralisasi ke telinga sakit, Schwabach memanjang) akibat serumen prop (serumen obsturans) yang mengembang setelah berenang dan menyumbat liang telinga dengan konsistensi keras. Karena massa masih keras dan membran timpani belum dapat dinilai, upaya ekstraksi mekanik atau irigasi langsung berisiko melukai liang telinga atau merusak membran timpani. Oleh karena itu, langkah tatalaksana yang tepat adalah pemberian serumenolitik (seperti tetes telinga karbogliserin 10% selama 3–5 hari) untuk melunakkan massa sebelum dilakukan ekstraksi atau irigasi dengan aman.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Massa hitam kecokelatan konsistensi keras yang menyumbat penuh liang telinga kanan dengan tuli konduktif menunjukkan serumen prop keras, sehingga tatalaksana awalnya adalah melunakkan serumen menggunakan tetes karbogliserin selama beberapa hari sebelum diekstraksi atau diirigasi.",
+        "B": "SALAH. Kapas lilit hanya digunakan untuk membersihkan sekret cair atau debris lunak di liang telinga, bukan untuk mengangkat serumen obsturans yang keras.",
+        "C": "SALAH. Ekstraksi langsung dengan hook atau sendok serumen dikontraindikasikan bila massa masih keras dan menyumbat penuh karena berisiko mencederai dinding CAE atau membran timpani.",
+        "D": "SALAH. Penggunaan cotton bud dapat mendorong serumen lebih dalam ke arah membran timpani dan berisiko menimbulkan laserasi atau perforasi.",
+        "E": "SALAH. Irigasi air hangat tidak boleh langsung dilakukan pada serumen yang keras dan memadat serta sebelum keutuhan membran timpani dapat dipastikan."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Laki-laki berusia 56 tahun dibawa ke IGD dengan keluhan kulit badan lepuh sejak 1 hari yang lalu. Terdapat bercak merah dan lenting di seluruh tubuh. Pemeriksaan tanda vital didapatkan tekanan darah 100/75 mmHg, HR 110x/menit, RR 23x/menit dan suhu 37 C. Pada pemeriksaan fisik terdapat konjungtivitis (+), bulla eritem, multipel, tersebar, nikolsky sign (+), sebagian pecah membentuk krusta dengan eritema di sekelilingnya. Pada bibir didapatkan krusta hitam. Pemeriksaan laboratorium didapatkan Hb 8.20 mg/dL, serum kreatinin 5.7 mg/dL, ureum 220 mg/dL. Apakah terapi utama pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian terapi cairan dan steroid intravena",
+        "B": "Pemberian terapi cairan dan antibiotik oral",
+        "C": "Pemberian antihistamin dan steroid intravena",
+        "D": "Pemberian antibiotik dan steroid intravena",
+        "E": "Pemberian terapi cairan dan antibiotik intravena"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Pemberian terapi cairan dan antibiotik intravena). Ringkasan klinis: STAPHYLOCOCCUS SCALDED SKIN SYNDROME (SSSS) 3B ;  SSSS merupakan penyakit infeksi mengancam nyawa, ditandai dengan terbentuknya bula pada permukaan kulit yang disebabkan oleh toksin eksfoliatif oleh bakteri Staphylococcus aureus. ;  Ciri khas : epidermolisis ;  Sinonim : Ritter ; dermatitis eksfoliativa neonatorum Ilmu Penyakit Kulit dan Kelamin FK UI, PPKPERDOSKI 2017 DEFINISI 3B Ilmu Penyakit Kulit dan Kelamin FK UI, PPKPERDOSKI 2017 ETIOPATOGENESIS Sumber infeksi adalah mata, hidung, tenggorok dan telinga.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian terapi cairan dan steroid intravena kurang tepat karena Penggunaan steroid dalam tata laksana masih kontroversial.",
+        "B": "SALAH. Pemberian terapi cairan dan antibiotik oral kurang tepat karena Antibiotik diberikan secara intravena.",
+        "C": "SALAH. Pemberian antihistamin dan steroid intravena kurang tepat karena Penggunaan steroid dalam tata laksana masih kontroversial.",
+        "D": "SALAH. Pemberian antibiotik dan steroid intravena kurang tepat karena Penggunaan steroid dalam tata laksana masih kontroversial.",
+        "E": "BENAR. Pemberian terapi cairan dan antibiotik intravena merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Suatu program skrining sifilis massal menggunakan uji cepat treponemal tunggal (sensitivitas 99%, spesifisitas 98%) diterapkan pada 10.000 calon donor darah sukarela yang memiliki prevalensi sifilis sejati sebesar 1%. Seorang dokter diminta mengevaluasi keandalan hasil positif dari uji cepat tunggal tersebut sebelum memutuskan pemberian terapi. Pernyataan interpretasi biostatistik manakah yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Positive Predictive Value (PPV) skrining mencapai 98%, sehingga hasil positif tunggal sudah cukup untuk langsung memulai benzathine penicillin G pada seluruh peserta positif",
+        "B": "Positive Predictive Value (PPV) skrining hanya sekitar 33,3%, sehingga mayoritas hasil positif tunggal pada populasi ini merupakan positif palsu dan wajib dilanjutkan tes konfirmasi treponemal/nontreponemal lain",
+        "C": "Sebanyak 99% dari seluruh peserta dengan hasil tes positif dipastikan menderita sifilis aktif atau laten yang menular secara seksual",
+        "D": "Negative Predictive Value (NPV) turun drastis menjadi di bawah 50% akibat rendahnya prevalensi sifilis di populasi skrining tersebut",
+        "E": "Spesifisitas tes meningkat otomatis saat prevalensi rendah, sehingga algoritma skrining dua tahap tidak lagi diperlukan pada kelompok donor darah"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penerapan prinsip biostatistik dalam skrining IMS menekankan bahwa Positive Predictive Value (PPV) sangat bergantung pada prevalensi penyakit di populasi sasaran (teorema Bayes), bukan hanya sensitivitas dan spesifisitas tes. Pada populasi berprevalensi rendah seperti donor darah atau ibu hamil risiko rendah (misalnya 1%, atau 100 kasus di antara 10.000 orang), tes tunggal berkinerja tinggi sekalipun (sensitivitas 99%, spesifisitas 98%) akan menghasilkan 99 positif sejati tetapi 198 positif palsu (2% dari 9.900 individu sehat), sehingga PPV hanya 33,3%. Oleh sebab itu, skrining sifilis selalu menggunakan algoritma konfirmasi dua langkah (baik urutan tradisional RPR lalu TPHA, maupun reverse sequence EIA/CLIA lalu RPR dan TPPA) guna mencegah overdiagnosis dan terapi yang tidak perlu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 98% atau 99% mencerminkan spesifisitas dan sensitivitas tes yang bersifat intrinsik terhadap alat uji, bukan Positive Predictive Value (PPV) yang sangat dipengaruhi oleh prevalensi penyakit dalam populasi.",
+        "B": "BENAR. Pada populasi dengan prevalensi sangat rendah (1%, di antara 10.000 orang terdapat 100 sakit dan 9.900 sehat), tes dengan spesifisitas 98% menghasilkan 198 positif palsu (2% x 9.900) dan hanya 99 positif sejati (99% x 100), sehingga Positive Predictive Value (PPV) hanya 99/297 (33,3%) dan sebagian besar hasil positif tunggal pada skrining tersebut merupakan positif palsu yang wajib dikonfirmasi ulang.",
+        "C": "SALAH. Nilai 99/100 adalah sensitivitas tes, bukan probabilitas seorang subjek yang dites positif benar-benar menderita sifilis.",
+        "D": "SALAH. Justru Negative Predictive Value (NPV) pada populasi berprevalensi rendah sangat tinggi (>99,9%), sedangkan PPV turun drastis hingga sekitar sepertiganya sehingga konfirmasi sekuensial mutlak diperlukan.",
+        "E": "SALAH. Tes nontreponemal dan treponemal tetap membutuhkan konfirmasi satu sama lain pada populasi berisiko rendah karena fenomena positif palsu biologis maupun teknis akan mendominasi saat prevalensi penyakit rendah."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "THT dan Mata",
+      "pertanyaan": "Seorang laki – laki usia 30 tahun datang dengan keluhan mata kiri merah sejak 5 hari yang lalu. Keluhan juga disertai rasa nyeri, silau, dan mata berair. Pada pemeriksaan fisik ditemukan lesi vesikel pada area wajah yang disarafi oleh N.V1. Pemeriksaan oftalmologi didapatkan visus OD 6/6 OS 6/21, blefarospasme (+), fotofobia (+), injeksi siliar (+), edema kornea (+), pemeriksaan fluorescent didapatkan lesi pseudodendritik. Apakah terapi yang paling tepat bagi pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acyclovir 5 x 400 selama 7 hari",
+        "B": "Acyclovir 5 x 800 selama 5 hari",
+        "C": "Acyclovir 5 x 800 selama 7 – 10 hari",
+        "D": "Salep mata Acyclovir 5%",
+        "E": "Gel mata ganciclovir 1%"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Herpes zoster oftalmikus (HZO) terjadi akibat reaktivasi virus varicella-zoster (VZV) pada cabang oftalmikus nervus trigeminus (N. V1), yang ditandai vesikel kulit unilateral sesuai dermatom N. V1 disertai keterlibatan mata berupa nyeri, fotofobia, injeksi siliar, edema kornea, dan lesi pseudodendritik pada uji fluoresens. Pada infeksi VZV, lesi pseudodendritik tidak memiliki terminal bulb sebagaimana lesi dendritik pada keratitis herpes simpleks. Tatalaksana lini pertama yang harus segera diberikan (ideal dalam 72 jam sejak munculnya ruam) adalah antivirus sistemik dosis tinggi, yaitu asiklovir oral 5 x 800 mg/hari selama 7–10 hari (atau valasiklovir 3 x 1.000 mg/hari selama 7 hari) disertai perawatan suportif okular.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dosis asiklovir 5 x 400 mg selama 7 hari merupakan dosis rendah untuk infeksi virus herpes simpleks (HSV), sehingga tidak memadai untuk virus varicella-zoster.",
+        "B": "SALAH. Pemberian asiklovir 5 x 800 mg selama 5 hari memiliki durasi terapi yang terlalu singkat untuk eradikasi infeksi herpes zoster oftalmikus.",
+        "C": "BENAR. Lesi vesikel sesuai dermatom N. V1 disertai lesi kornea pseudodendritik khas untuk herpes zoster oftalmikus yang diterapi utama dengan asiklovir oral 5 x 800 mg selama 7–10 hari.",
+        "D": "SALAH. Sediaan salep mata asiklovir umumnya berkonsentrasi 3% dan ditujukan untuk keratitis herpes simpleks, bukan terapi utama herpes zoster oftalmikus.",
+        "E": "SALAH. Gel mata gansiklovir (sediaan standar 0,15%) digunakan sebagai terapi topikal keratitis HSV atau infeksi sitomegalovirus, bukan pilihan lini pertama herpes zoster oftalmikus."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Perempuan berusia 45 tahun datang ke klinik dokter dengan keluhan pusing berputar sejak 3 hari yang lalu. Pusing muncul ketika pasien bangun dari tidur dan ketika menggerakan kepala. Setiap kali pusing muncul pasien mengalami mual dan muntah. Keluhan telinga berdenging dan penurunan pendengaran disangkal. Pasien diketahui memiliki riwayat hipertensi sejak 2 tahun yang lalu. Pemeriksaan tanda vital didapatkan tekanan darah 136/90 mmHg, HR 80x/menit, RR 20x/menit, dan suhu 36 C. Pada pemeriksaan neurologis didapatkan nystagmus (+) dan hasil test Romberg (+). Tata laksana farmakologi pada kasus ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ibuprofen 3x400 mg",
+        "B": "Dimenhidrinat 3x12 mg",
+        "C": "Difenhidramin HCl 4x100 mg",
+        "D": "Betahistin HCl 3x6 mg",
+        "E": "Betahistin Mesylate 3x12 mg"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Betahistin Mesylate 3x12 mg). Ringkasan klinis: BPPV Bhattacharyya, N., et al., 2017. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). Otolaryngology–Head and Neck Surgery. 156(3S). Pp: S1–S47 4 ;  Etiologi → otokonia pada canalis semisircularis ;  Pusing berputar yang dipicu oleh perubahan posisi ;  Diagnosis o Dix-Hallpike manuever (BPPV kanal posterior) o Supine roll test (BPPV kanal lateral) ;  Terapi o Epley manuever o Brant-Daroff exercises MEDIKAMENTOSA 4 Antihistamin (dimenhidrinat, difenhidramin, meksilin, siklisin) ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Ibuprofen 3x400 mg kurang tepat karena Tata laksana nyeri nosiseptif.",
+        "B": "SALAH. Dimenhidrinat 3x12 mg kurang tepat karena Dosis yang tepat adalah 3x50 mg.",
+        "C": "SALAH. Difenhidramin HCl 4x100 mg kurang tepat karena Dosis yang tepat adalah 3x25 mg.",
+        "D": "SALAH. Betahistin HCl 3x6 mg kurang tepat karena Dosis yang tepat adalah 3x8-24 mg.",
+        "E": "BENAR. Betahistin Mesylate 3x12 mg merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak laki-laki usia 7 tahun dibawa ke Puskesmas oleh ibunya dengan keluhan nyeri pada telinga kanan sejak 5 hari yang lalu. Pasien juga mengeluh adanya penurunan pendengaran pada telinga kanan. Awal mula sebelum timbul keluhan, pasien berenang dengan temannya dan telinga kanan kemasukan air kemudian dikorek-korek dengan cotton bud. Tanda vital dalam batas normal. Pemeriksaan fisik didapatkan nyeri tekan tragus, nyeri tarik aurikula, liang telinga luar bengkak dengan batas yang tidak jelas sehingga membran timpani sulit dievaluasi. Apa terapi yang dapat diberikan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Anti jamur dan antihistamin",
+        "B": "Ear toilet, antibiotik, analgetik",
+        "C": "Ear toilet dan steroid",
+        "D": "Ear toilet, antibiotik, anti jamur",
+        "E": "Antibiotik dan antihistamin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Ear toilet, antibiotik, analgetik). Ringkasan klinis: K L A S I F I K A S I OTITIS EKSTERNA 4A Buku ajar Ilmu Kesehatan Telinga, Hidung, Tenggorok Kepala & Leher FK UI 2012 Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Tingkat Pertama IDI 2017. Diagnosis in Otorhinolaryngology. T. Metin Önerci 2009 Definisi Peradangan pada canalis akustikus eksterna dan atau daun telinga yang disebabkan infeksi bakteri, jamur, dan virus. Etiologi ;  Perubahan ph liang telinga ;  Udara hangat dan lembab ;  Trauma ringan saat mengorek telinga ;  Imunokompromis ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Anti jamur dan antihistamin kurang tepat karena Tidak tepat, anti jamur pada terapi otomikosis.",
+        "B": "BENAR. Ear toilet, antibiotik, analgetik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Ear toilet dan steroid kurang tepat karena Tidak tepat, perlu diberikan antibiotik.",
+        "D": "SALAH. Ear toilet, antibiotik, anti jamur kurang tepat karena Tidak tepat, anti jamur pada terapi otomikosis.",
+        "E": "SALAH. Antibiotik dan antihistamin kurang tepat karena Tidak tepat, perlu diberikan simtomatik keluhan nyeri."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang pria berusia 26 tahun dibawa ke IGD setelah ditabrak truk 1 jam yang lalu. Saat sampai di IGD, pasien tidak sadar dan terdengar suara mendengkur pada pasien. Selama di perjalanan ke IGD pasien tidak pernah mengalami perbaikan kesadaran. Pada pemeri ksaan tanda vital TD 90/70, RR 10, HR 70, suhu afebris, tampak ekimosis kacamata. Kemudian dilakukan manuver jaw thrust dan suara snoring menghilang, saat jaw thrust dilepaskan terdengar snoring kembali. Apakah tindakan selanjutnya yang dapat dilakukan untuk mempertahankan airway pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kriokotirodotomi",
+        "B": "Lanjutkan manuver jaw thrust",
+        "C": "Pemasangan nasofaringeal airway",
+        "D": "Pemasangan orofaringeal airway",
+        "E": "Manuver head tilt"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Suara mendengkur (snoring) pada pasien trauma tidak sadar menandakan sumbatan jalan napas parsial akibat jatuhnya pangkal lidah ke dinding posterior faring. Karena obstruksi teratasi saat dilakukan jaw thrust namun kembali muncul ketika manuver dilepaskan, pasien memerlukan pemasangan alat bantu jalan napas (airway adjunct) seperti nasofaringeal airway (NPA) untuk mempertahankan patensi faring tanpa merangsang refleks muntah. Setelah jalan napas terjaga paten dan oksigenasi berjalan baik, evaluasi lanjut tetap diperlukan mengingat adanya laju napas lambat (RR 10x/menit) serta tanda trauma kepala berat untuk persiapan jalan napas definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Krikotirodotomi merupakan prosedur jalan napas bedah invasif yang hanya dilakukan apabila upaya pengamanan jalan napas non-invasif gagal atau terjadi obstruksi laring berat.",
+        "B": "SALAH. Mempertahankan manuver jaw thrust secara manual hanya bersifat sementara dan membatasi tenaga penolong sehingga perlu segera digantikan oleh alat bantu jalan napas.",
+        "C": "BENAR. Pemasangan nasofaringeal airway (NPA) digunakan sebagai alat bantu jalan napas untuk menjaga patensi saluran napas atas agar pangkal lidah tidak jatuh ke belakang dan menghilangkan suara snoring pada pasien dengan penurunan kesadaran.",
+        "D": "SALAH. Orofaringeal airway (OPA) hanya aman digunakan apabila dipastikan refleks muntah pasien telah menghilang, karena pemasangan pada pasien yang masih memiliki refleks muntah berisiko memicu muntah dan aspirasi.",
+        "E": "SALAH. Manuver head tilt dikontraindikasikan pada pasien trauma berat karena ekstensi leher berisiko mencederai medula spinalis apabila terdapat fraktur servikal."
+      },
+      "nomor": 60
+    }
+  ]
+}

@@ -1804,6 +1804,23 @@ function renderExamQuestion(idx) {
   document.getElementById("mobile-nav-counter").textContent = `${q.nomor}/${total}`;
   document.getElementById("exam-q-category").textContent = q.bidang || "Umum";
 
+  // Show "Learn" (Ask Gemini) button ONLY in Mode Belajar
+  const learnGeminiBtn = document.getElementById("btn-exam-learn-gemini");
+  if (learnGeminiBtn) {
+    if (appState.examMode === "study") {
+      learnGeminiBtn.classList.remove("hidden");
+      learnGeminiBtn.classList.add("inline-flex");
+    } else {
+      learnGeminiBtn.classList.add("hidden");
+      learnGeminiBtn.classList.remove("inline-flex");
+      closeGeminiLearnSidebar();
+    }
+  }
+  // Auto-update Gemini sidebar prompt if already open
+  if (typeof refreshGeminiLearnPromptIfOpen === "function") {
+    refreshGeminiLearnPromptIfOpen();
+  }
+
   const qTextEl = document.getElementById("exam-q-text");
   qTextEl.textContent = q.pertanyaan;
   qTextEl.style.fontSize = `${appState.fontSizePx}px`;
@@ -2750,6 +2767,344 @@ document.getElementById("btn-retry-wrong")?.addEventListener("click", () => {
   startExam(focusedPack);
 });
 document.getElementById("btn-print-review")?.addEventListener("click", () => window.print());
+
+// =============================================================================
+// 12B. LEARN WITH GEMINI SIDEBAR (MODE BELAJAR — ZERO API)
+// =============================================================================
+let geminiLearnStyle = "socratic";
+let geminiPopupRef = null;
+
+function buildGeminiLearnPrompt(style = geminiLearnStyle) {
+  const pack = appState.activePack;
+  const q = pack?.soal?.[appState.currentQuestionIdx];
+  if (!q) return "";
+
+  const selectedKey = appState.answers[q.nomor] || "";
+  const optsText = ["A", "B", "C", "D", "E"]
+    .map((k) => `${k}. ${q.opsi?.[k] || "-"}`)
+    .join("\n");
+
+  const styleInstructions = {
+    socratic:
+      "Bimbing saya memahami soal ini secara bertahap seperti tutor kedokteran pribadi:\n" +
+      "1. Identifikasi kata kunci (red flags / patognomonik) dari skenario kasus.\n" +
+      "2. Jelaskan alur penalaran klinis menuju diagnosis atau tatalaksana utama.\n" +
+      "3. Jelaskan mengapa opsi jawaban yang benar paling tepat dan mengapa 4 opsi lainnya salah.\n" +
+      "4. Berikan 1 poin clinical pearl singkat agar saya tidak terjebak di soal serupa.",
+    deep:
+      "Kupas tuntas soal ini secara mendalam (level UKMPPD/UKNPDPD):\n" +
+      "1. Patofisiologi & mekanisme utama di balik keluhan pasien.\n" +
+      "2. Diagnosis banding (DDx) terpenting dan cara membedakannya secara klinis.\n" +
+      "3. Eliminasi detail opsi A sampai E satu per satu.\n" +
+      "4. Pemeriksaan penunjang baku emas (gold standard) & tatalaksana lini pertama.",
+    bridge:
+      "Ajarkan soal ini dengan cara yang mudah diingat:\n" +
+      "1. Rangkum inti kasus dalam 2 kalimat.\n" +
+      "2. Buat jembatan keledai / mnemonik praktis untuk membedakan jawaban benar vs pengecoh.\n" +
+      "3. Buat tabel perbandingan singkat antar opsi A–E yang sering tertukar di ujian.",
+    clinical:
+      "Fokus pada guideline klinis & tatalaksana terbaru (PPK/SKDI/IDAI/PERKI/POGI sesuai bidang):\n" +
+      "1. Pastikan diagnosis kerja dan derajat keparahannya.\n" +
+      "2. Sebutkan tatalaksana lini 1, lini 2, dosis/indikasi penting, dan kriteria rujukan.\n" +
+      "3. Jelaskan jebakan umum peserta ujian pada kasus ini."
+  };
+
+  let answerContext = "";
+  if (selectedKey) {
+    const isRight = selectedKey === q.kunci_jawaban;
+    answerContext = `\nJawaban saya saat ini: ${selectedKey} (${q.opsi?.[selectedKey] || ""}) — Status: ${isRight ? "Benar" : `Belum tepat (Kunci paket: ${q.kunci_jawaban})`}.`;
+  } else {
+    answerContext = "\nSaya belum memilih jawaban — bantu saya memahami alur berpikirnya dulu sebelum menyimpulkan kunci.";
+  }
+
+  return (
+    `Halo Gemini, tolong ajari saya memahami soal kedokteran (${q.bidang || "UKMPPD/UKNPDPD"}) berikut ini.\n\n` +
+    `=== SOAL #${q.nomor} (${pack?.pack_info?.judul || "Latihan CBT"}) ===\n` +
+    `${q.pertanyaan}\n\n` +
+    `Pilihan Jawaban:\n${optsText}\n` +
+    `${answerContext}\n\n` +
+    `=== FORMAT PEMBELAJARAN ===\n` +
+    `${styleInstructions[style] || styleInstructions.socratic}`
+  );
+}
+
+async function copyGeminiPromptToClipboard(text) {
+  const statusEl = document.getElementById("gemini-copy-status");
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      const ta = document.getElementById("gemini-prompt-preview");
+      if (ta) {
+        ta.select();
+        document.execCommand("copy");
+      }
+    }
+    if (statusEl) {
+      statusEl.classList.remove("hidden");
+      statusEl.innerHTML =
+        `<span class="font-bold text-emerald-600 dark:text-emerald-400 mt-0.5">&#10003;</span>` +
+        `<div><div class="font-bold">Prompt pembelajaran tersalin ke clipboard!</div>` +
+        `<p class="text-[11px] text-emerald-700/90 dark:text-emerald-300/90 mt-0.5">Di jendela Gemini, cukup tekan <kbd class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 font-mono text-[10px]">Ctrl+V</kbd> lalu <kbd class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 font-mono text-[10px]">Enter</kbd>.</p></div>`;
+    }
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
+function openGeminiSideWindow() {
+  // Reuse existing popup if still open (never spawn duplicate windows)
+  if (geminiPopupRef && !geminiPopupRef.closed) {
+    geminiPopupRef.focus();
+    return;
+  }
+  const w = Math.min(480, Math.max(380, Math.floor(window.screen.availWidth * 0.34)));
+  const h = window.screen.availHeight || 820;
+  const left = Math.max(0, (window.screen.availWidth || 1280) - w);
+  const top = 0;
+  const features = `popup=yes,width=${w},height=${h},left=${left},top=${top},resizable=yes,scrollbars=yes`;
+  geminiPopupRef = window.open("https://gemini.google.com/app", "UKMPPD_Gemini_Tutor", features);
+  if (geminiPopupRef) geminiPopupRef.focus();
+}
+
+function syncGeminiExtensionBanner() {
+  const card = document.getElementById("gemini-ext-setup-card");
+  if (!card) return;
+  if (isGeminiExtensionActive()) {
+    card.classList.add("hidden");
+  } else {
+    card.classList.remove("hidden");
+  }
+}
+
+window.addEventListener("message", (ev) => {
+  if (ev.data?.type === "UKMPPD_GEMINI_EXT_READY") {
+    syncGeminiExtensionBanner();
+  }
+});
+
+function refreshGeminiLearnPromptIfOpen() {
+  const sb = document.getElementById("gemini-learn-sidebar");
+  if (!sb || sb.classList.contains("hidden")) return;
+  syncGeminiExtensionBanner();
+  const q = appState.activePack?.soal?.[appState.currentQuestionIdx];
+  const refEl = document.getElementById("gemini-q-ref");
+  if (refEl && q) refEl.textContent = `Soal #${q.nomor} • ${q.bidang || "Umum"}`;
+  const ta = document.getElementById("gemini-prompt-preview");
+  if (ta) ta.value = buildGeminiLearnPrompt(geminiLearnStyle);
+}
+
+async function openGeminiLearnSidebar() {
+  const sb = document.getElementById("gemini-learn-sidebar");
+  if (!sb) return;
+  sb.classList.remove("hidden");
+  refreshGeminiLearnPromptIfOpen();
+  const ta = document.getElementById("gemini-prompt-preview");
+  if (ta && ta.value) {
+    await copyGeminiPromptToClipboard(ta.value);
+  }
+}
+
+function closeGeminiLearnSidebar() {
+  const sb = document.getElementById("gemini-learn-sidebar");
+  if (sb) sb.classList.add("hidden");
+}
+
+function updateGeminiStylePills(activeStyle) {
+  geminiLearnStyle = activeStyle;
+  document.querySelectorAll(".gemini-style-btn").forEach((btn) => {
+    const isAct = btn.dataset.style === activeStyle;
+    btn.className = isAct
+      ? "gemini-style-btn rounded-xl border border-indigo-500 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-200 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer"
+      : "gemini-style-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold px-2.5 py-2 text-left transition cursor-pointer";
+  });
+  const ta = document.getElementById("gemini-prompt-preview");
+  if (ta) {
+    ta.value = buildGeminiLearnPrompt(activeStyle);
+    copyGeminiPromptToClipboard(ta.value);
+  }
+}
+
+function isGeminiExtensionActive() {
+  return document.documentElement.dataset.ukmppdGeminiExt === "ready";
+}
+
+function sendPromptViaExtensionOrPopup(promptText, autoSend = true) {
+  if (isGeminiExtensionActive()) {
+    window.postMessage({ type: "UKMPPD_LEARN_SEND", prompt: promptText, autoSend }, "*");
+    const statusEl = document.getElementById("gemini-copy-status");
+    if (statusEl) {
+      statusEl.classList.remove("hidden");
+      statusEl.innerHTML =
+        `<span class="font-bold text-indigo-600 dark:text-indigo-400 mt-0.5">&#10022;</span>` +
+        `<div><div class="font-bold">Terkirim otomatis via Ekstensi Gemini!</div>` +
+        `<p class="text-[11px] text-emerald-700/90 dark:text-emerald-300/90 mt-0.5">Jendela Gemini dibuka di samping soal &amp; prompt sedang ditempelkan otomatis.</p></div>`;
+    }
+    return true;
+  }
+  openGeminiSideWindow();
+  return false;
+}
+
+document.getElementById("btn-exam-learn-gemini")?.addEventListener("click", () => {
+  const sb = document.getElementById("gemini-learn-sidebar");
+  if (sb && !sb.classList.contains("hidden")) {
+    closeGeminiLearnSidebar();
+    return;
+  }
+  if (sb) sb.classList.remove("hidden");
+  refreshGeminiLearnPromptIfOpen();
+  const ta = document.getElementById("gemini-prompt-preview");
+  const promptText = ta ? ta.value : buildGeminiLearnPrompt(geminiLearnStyle);
+
+  // Send via Chrome Extension if installed, otherwise open side-window synchronously
+  const usedExt = sendPromptViaExtensionOrPopup(promptText, true);
+  if (promptText && !usedExt) copyGeminiPromptToClipboard(promptText);
+});
+document.getElementById("btn-close-gemini-sidebar")?.addEventListener("click", closeGeminiLearnSidebar);
+document.querySelectorAll(".gemini-style-btn").forEach((btn) => {
+  btn.addEventListener("click", () => updateGeminiStylePills(btn.dataset.style || "socratic"));
+});
+document.getElementById("btn-gemini-open-side")?.addEventListener("click", () => {
+  const ta = document.getElementById("gemini-prompt-preview");
+  const promptText = ta ? ta.value : buildGeminiLearnPrompt(geminiLearnStyle);
+  const usedExt = sendPromptViaExtensionOrPopup(promptText, true);
+  if (promptText && !usedExt) copyGeminiPromptToClipboard(promptText);
+});
+document.getElementById("btn-gemini-copy-only")?.addEventListener("click", () => {
+  const ta = document.getElementById("gemini-prompt-preview");
+  if (ta && ta.value) copyGeminiPromptToClipboard(ta.value);
+});
+document.getElementById("btn-gemini-open-tab")?.addEventListener("click", () => {
+  const ta = document.getElementById("gemini-prompt-preview");
+  window.open("https://gemini.google.com/app", "_blank", "noopener");
+  if (ta && ta.value) copyGeminiPromptToClipboard(ta.value);
+});
+
+// =============================================================================
+// 12C. PANDUAN / TUTORIAL & MANAJEMEN PROGRES BELAJAR
+// =============================================================================
+function renderProgressModal() {
+  const totalPacks = appState.packs.length;
+  const completed = [];
+
+  appState.packs.forEach((p, idx) => {
+    const id = p.pack_info?.id || `pack-${idx}`;
+    const raw = safeStorage.getItem(`ukmppd_result_${id}`);
+    if (raw) {
+      try {
+        const parsed = JSON.parse(raw);
+        if (!isNaN(Number(parsed.score))) {
+          completed.push({
+            id,
+            judul: p.pack_info?.judul || id,
+            sumber: getPackSumber(p),
+            jumlah: p.soal?.length || 0,
+            score: Number(parsed.score),
+            correct: parsed.correct ?? "-",
+            total: parsed.total ?? (p.soal?.length || 0),
+            date: parsed.date || ""
+          });
+        }
+      } catch (e) {}
+    }
+  });
+
+  const passedCount = completed.filter((c) => c.score >= 66).length;
+  const avgScore = completed.length > 0
+    ? (completed.reduce((s, c) => s + c.score, 0) / completed.length).toFixed(1) + "%"
+    : "-";
+  const covPct = totalPacks > 0 ? ((completed.length / totalPacks) * 100).toFixed(1) : "0";
+
+  const elComp = document.getElementById("prog-completed-count");
+  const elPass = document.getElementById("prog-passed-count");
+  const elAvg = document.getElementById("prog-avg-score");
+  const elPct = document.getElementById("prog-coverage-pct");
+  const elBar = document.getElementById("prog-coverage-bar");
+  const listEl = document.getElementById("prog-list-container");
+
+  if (elComp) elComp.textContent = `${completed.length} / ${totalPacks}`;
+  if (elPass) elPass.textContent = String(passedCount);
+  if (elAvg) elAvg.textContent = avgScore;
+  if (elPct) elPct.textContent = `${covPct}%`;
+  if (elBar) elBar.style.width = `${Math.min(100, Number(covPct))}%`;
+
+  if (!listEl) return;
+  if (completed.length === 0) {
+    listEl.innerHTML =
+      `<div class="rounded-2xl border border-dashed border-slate-200 dark:border-slate-700 p-6 text-center text-xs text-slate-400">` +
+      `Belum ada riwayat paket yang diselesaikan. Mulai kerjakan paket di Dashboard untuk melihat progres Anda di sini.` +
+      `</div>`;
+    return;
+  }
+
+  completed.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  listEl.innerHTML = completed.map((c) => {
+    const passCls = c.score >= 66
+      ? "bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300"
+      : "bg-rose-100 dark:bg-rose-900/50 text-rose-800 dark:text-rose-300";
+    return (
+      `<div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-3 flex items-center justify-between gap-3">` +
+      `  <div class="min-w-0 flex-1">` +
+      `    <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">${c.judul}</div>` +
+      `    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${c.sumber} &bull; Benar ${c.correct}/${c.total}${c.date ? " &bull; " + c.date : ""}</div>` +
+      `  </div>` +
+      `  <div class="flex items-center gap-2 shrink-0">` +
+      `    <span class="text-xs font-extrabold px-2.5 py-1 rounded-full tabular-nums ${passCls}">${c.score.toFixed(1)}%</span>` +
+      `    <button type="button" data-del-prog="${c.id}" class="btn-del-single-prog rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-300 hover:bg-rose-50 dark:hover:bg-rose-950/50 text-slate-500 hover:text-rose-600 p-1.5 transition cursor-pointer" title="Hapus progres paket ini">` +
+      `      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>` +
+      `    </button>` +
+      `  </div>` +
+      `</div>`
+    );
+  }).join("");
+
+  listEl.querySelectorAll(".btn-del-single-prog").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const pid = btn.getAttribute("data-del-prog");
+      if (!pid) return;
+      if (!confirm("Hapus skor/progres untuk paket ini?")) return;
+      safeStorage.removeItem(`ukmppd_result_${pid}`);
+      updateDashboardStats();
+      renderDashboard();
+      renderProgressModal();
+    });
+  });
+}
+
+document.getElementById("btn-open-tutorial")?.addEventListener("click", () => {
+  document.getElementById("modal-tutorial")?.classList.remove("hidden");
+});
+
+document.getElementById("btn-open-progress")?.addEventListener("click", () => {
+  renderProgressModal();
+  document.getElementById("modal-progress")?.classList.remove("hidden");
+});
+
+document.getElementById("btn-clear-all-progress")?.addEventListener("click", () => {
+  if (!confirm("Hapus SEMUA riwayat skor paket dan sesi ujian yang tersimpan? Tindakan ini tidak dapat dibatalkan.")) return;
+  appState.packs.forEach((p, idx) => {
+    const id = p.pack_info?.id || `pack-${idx}`;
+    safeStorage.removeItem(`ukmppd_result_${id}`);
+  });
+  // Also clear any leftover ukmppd_result_* keys and active session
+  try {
+    const keysToRemove = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (k && (k.startsWith("ukmppd_result_") || k === SESSION_STORAGE_KEY)) {
+        keysToRemove.push(k);
+      }
+    }
+    keysToRemove.forEach((k) => window.localStorage.removeItem(k));
+  } catch (e) {}
+  safeStorage.removeItem(SESSION_STORAGE_KEY);
+  updateDashboardStats();
+  renderDashboard();
+  checkSavedSessionBanner();
+  renderProgressModal();
+});
 
 // =============================================================================
 // 13. INISIALISASI

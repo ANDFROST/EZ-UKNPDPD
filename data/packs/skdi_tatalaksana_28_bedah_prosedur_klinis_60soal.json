@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-28-bedah-prosedur-klinis",
+    "judul": "SKDI Tatalaksana Paket 28: Tatalaksana Bedah, Ortopedi & Prosedur Klinis (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Tatalaksana Bedah, Ortopedi & Prosedur Klinis) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun dibawa karena timbulnya benjolan lunak berfluktuasi seperti spons berukuran 5x6 cm yang nyeri di kulit kepala parietal kanan sejak 3 minggu terakhir. Permukaan lesi tampak eritematosa dan berkrusta dengan pustul multipel, rambut di atasnya mudah tercabut tanpa rasa nyeri, serta teraba pembesaran kelenjar getah bening servikal posterior. Di fasilitas sebelumnya, pasien diberi sefaleksin oral untuk dugaan abses bakteri dan direncanakan insisi-drainase, namun lesi tidak membaik. Pada trikoskopi terlihat comma hairs, corkscrew hairs, dan Morse code-like hairs; pemeriksaan KOH 20% rambut yang dicabut memperlihatkan spora ektotriks dan endotriks. Apakah tindakan dan pilihan terapi yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lakukan insisi dan drainase segera untuk mengevakuasi pus, lalu oleskan krim ketokonazol 2% dua kali sehari selama 4 minggu",
+        "B": "Hindari insisi dan drainase; berikan antijamur sistemik (griseofulvin atau terbinafin) selama 6–8 minggu serta pertimbangkan kortikosteroid oral jangka pendek untuk menekan inflamasi dan mencegah alopesia sikatrisial",
+        "C": "Berikan injeksi triamsinolon asetonid intralesi 10 mg/mL setiap bulan tanpa antijamur sistemik karena kerion merupakan reaksi imunologis steril pasca-infeksi",
+        "D": "Berikan terapi antibiotik klindamisin oral karena temuan comma hairs dan pembesaran kelenjar getah bening menandakan impetiginisasi sekunder berat oleh Staphylococcus aureus",
+        "E": "Mulai terapi minosiklin oral dan dapson sambil menunggu hasil kultur jamur selesai setelah 6 minggu sebelum memberikan obat antijamur sistemik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kerion Celsi merupakan manifestasi inflamasi supuratif berat dari tinea kapitis akibat reaksi hipersensitivitas tipe lambat terhadap dermatofita (sering kali *Microsporum canis* atau *Trichophyton tonsurans/mentagrophytes*). Secara klinis sering menyerupai abses bakterial karena berupa massa lunak berfluktuasi dengan pustul dan limfadenopati servikal posterior, namun petunjuk penting berupa rambut yang mudah tercabut tanpa nyeri dan gambaran trikoskopi spesifik (*comma hairs*, *corkscrew hairs*, dan *Morse code-like hairs*). Insisi dan drainase bedah merupakan kesalahan tata laksana karena tidak efektif dan justru meningkatkan risiko alopesia sikatrisial permanen. Penanganan utama adalah antijamur sistemik (griseofulvin atau terbinafin) selama 6–8 minggu berdasarkan temuan KOH positif, dengan penambahan kortikosteroid oral jangka pendek pada fase awal yang sangat meradang untuk menyelamatkan folikel rambut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melakukan insisi-drainase pada kerion akan memperluas kerusakan folikular dan jaringan parut permanen, sedangkan antijamur topikal tunggal tidak mampu menembus batang rambut dan folikel yang dalam.",
+        "B": "BENAR. Kerion Celsi pada tinea kapitis merupakan respons hipersensitivitas berat terhadap dermatofita; insisi-drainase wajib dihindari karena bukan abses bakteri, sementara antijamur sistemik (griseofulvin atau terbinafin) dan pertimbangan steroid oral singkat diperlukan untuk mencegah alopesia sikatrisial permanen.",
+        "C": "SALAH. Meski kerion melibatkan reaksi imun tipe lambat yang hebat, agen pemicunya adalah infeksi jamur dermatofita aktif sehingga kortikosteroid intralesi tanpa antijamur sistemik akan memperparah penyebaran infeksi jamur.",
+        "D": "SALAH. Temuan comma hairs, corkscrew hairs, dan Morse code-like hairs merupakan tanda trikoskopi spesifik infeksi dermatofita (tinea kapitis), bukan infeksi bakteri Staphylococcus aureus.",
+        "E": "SALAH. Terapi antijamur sistemik harus segera dimulai saat ditemukan hifa/spora pada KOH tanpa menunggu kultur 6 minggu, sementara minosiklin dan dapson tidak mengobati dermatofitosis."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita berusia 34 tahun dengan melasma tipe campuran berat (skor mMASI 18,4) tidak menunjukkan perbaikan bermakna setelah menggunakan krim kombinasi tripel (hidrokuinon 4%, tretinoin 0,05%, fluocinolone acetonide 0,01%) selama 16 minggu dan dua kali chemical peeling asam glikolat. Dokter mempertimbangkan terapi asam traneksamat oral 250 mg dua kali sehari selama 12 minggu. Pada penelusuran riwayat medis, pasien mengonsumsi pil kontrasepsi kombinasi estrogen-progestin, pernah mengalami trombosis vena dalam (DVT) pasca-operasi ortopedi 3 tahun lalu, dan kakak kandungnya diketahui membawa mutasi Faktor V Leiden. Manakah keputusan klinis beserta mekanisme kerja obat yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam traneksamat oral dapat diberikan jika dikombinasikan dengan aspirin 80 mg/hari; mekanisme kerjanya di melasma adalah melisiskan granul melanin secara langsung di dalam melanofag dermis",
+        "B": "Asam traneksamat oral tetap aman diberikan pada dosis dermatologis 250 mg dua kali sehari karena bekerja menghambat enzim tirosinase secara langsung tanpa memengaruhi sistem koagulasi",
+        "C": "Asam traneksamat oral dikontraindikasikan pada pasien ini karena risiko tromboemboli dari riwayat DVT, trombofilia keluarga, dan estrogen eksogen; mekanismenya menghambat aktivasi plasminogen menjadi plasmin di keratinosit sehingga menekan prostaglandin, alpha-MSH, dan VEGF",
+        "D": "Asam traneksamat oral hanya efektif untuk melasma epidermal murni melalui efek antioksidan jalur glutation dan tidak memberikan perbaikan pada komponen vaskular dermis",
+        "E": "Asam traneksamat oral harus diganti dengan hidrokuinon oral atau isotretinoin oral yang memiliki efektivitas sama baiknya pada melasma refrakter tanpa risiko trombotik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Asam traneksamat oral dosis rendah (umumnya 250 mg dua kali sehari selama 8–12 minggu) merupakan terapi lini kedua atau adjuvan yang efektif untuk melasma sedang hingga berat yang refrakter terhadap krim tripel (formula Kligman) dan pengelupasan kimiawi. Mekanisme kerjanya pada melasma berfokus pada penghambatan ikatan plasminogen ke keratinosit sehingga mencegah aktivasi plasmin yang memicu pelepasan asam arakidonat, prostaglandin, *basic fibroblast growth factor*, alpha-MSH, dan *vascular endothelial growth factor* (VEGF)—dengan demikian menekan melanogenesis sekaligus mengurangi vaskularisasi dermis. Meskipun dosisnya lebih kecil dibandingkan indikasi antifibrinolitik, penapisan ketat terhadap faktor risiko tromboemboli wajib dilakukan sebelum peresepan. Riwayat trombosis vena dalam (DVT), kecurigaan trombofilia herediter, serta pemakaian kontrasepsi oral mengandung estrogen merupakan kontraindikasi tegas penggunaan asam traneksamat sistemik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menambahkan asetosal tidak meniadakan risiko tromboemboli pada pasien berisiko tinggi dan justru meningkatkan risiko perdarahan, sedangkan asam traneksamat tidak mendegradasi melanofag dermis.",
+        "B": "SALAH. Meskipun dosis dermatologis lebih rendah dari dosis hemostatik, riwayat DVT, trombofilia genetik (Faktor V Leiden), dan konsumsi estrogen tetap menjadi kontraindikasi penting, serta obat ini tidak menghambat tirosinase secara langsung.",
+        "C": "BENAR. Asam traneksamat oral bekerja pada melasma dengan memblokade konversi plasminogen menjadi plasmin pada keratinosit sehingga menurunkan prostaglandin, alpha-MSH, dan VEGF; namun adanya riwayat DVT, trombofilia keluarga, dan pemakaian estrogen eksogen merupakan kontraindikasi penggunaannya.",
+        "D": "SALAH. Asam traneksamat justru sangat berguna pada melasma dengan komponen vaskular tinggi karena efek supresinya terhadap VEGF dan angiogenesis, bukan sekadar antioksidan glutation.",
+        "E": "SALAH. Hidrokuinon tidak boleh diberikan secara oral karena toksisitas sistemik berat, dan isotretinoin oral tidak merupakan terapi standar pengganti untuk melasma."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 36 tahun dirawat di unit luka bakar ICU pada hari kedua akibat nekrolisis epidermal toksik (TEN) dengan pelepasan epidermis seluas 45% LPB. Tanda vital saat ini: tekanan darah 105/65 mmHg, nadi 116 kali/menit, suhu 38,2°C, serta diuresis terukur 0,6 mL/kgBB/jam melalui kateter urin. Hasil usap kulit pada area erosi di punggung menunjukkan kolonisasi Staphylococcus epidermidis, kultur darah masih menunggu hasil, dan kadar prokalsitonin 0,3 ng/mL. Prinsip tatalaksana suportif yang paling tepat pada kondisi pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meningkatkan laju infus kristaloid sesuai formula penuh Parkland luka bakar termal (4 mL/kgBB/%LPB) untuk mencegah hipoperfusi ginjal tersembunyi",
+        "B": "Memulai antibiotik profilaksis spektrum luas (seperti meropenem plus vankomisin) segera berdasarkan hasil kolonisasi Staphylococcus epidermidis pada usap kulit",
+        "C": "Menggunakan kompres alkohol 70% dan salep povidon-iodin secara rutin di atas seluruh permukaan erosi untuk mensterilkan kulit dari kolonisasi bakteri",
+        "D": "Melakukan debridement bedah radikal terhadap seluruh kulit eritematosa termasuk area yang belum terkelupas untuk menghilangkan sumber mediator inflamasi",
+        "E": "Mempertahankan target resusitasi cairan dengan diuresis 0,5-1 mL/kgBB/jam (lebih konservatif daripada formula Parkland luka bakar) serta menunda antibiotik sistemik hingga ada bukti infeksi invasif atau sepsis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Perawatan suportif di unit luka bakar atau ruang rawat intensif merupakan pilar utama penatalaksanaan SJS/TEN untuk menurunkan angka kematian. Berbeda dengan luka bakar termal, cedera pada SJS/TEN terbatas pada epidermis tanpa koagulasi pembuluh darah dermis dalam sehingga kebutuhan cairan jauh lebih rendah—sekitar dua pertiga hingga setengah dari formula Parkland—dan dititrasi berdasarkan target diuresis 0,5-1 mL/kgBB/jam untuk mencegah edema paru. Pemberian antibiotik sistemik profilaksis tanpa bukti sepsis aktif (misalnya sekadar temuan kolonisasi usap kulit dengan prokalsitonin normal) dikontraindikasikan karena mendorong seleksi patogen multiresisten dan superinfeksi jamur. Selain itu, atap epidermis yang masih utuh dibiarkan sebagai balutan biologis alami di lingkungan bersuhu hangat (28-32°C) menggunakan balutan non-adheren.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kebutuhan cairan pada SJS/TEN lebih rendah (~2 mL/kgBB/%LPB terkelupas dalam 24 jam pertama) dibandingkan formula Parkland penuh luka bakar termal (4 mL/kgBB/%LPB) karena tidak ada kerusakan termal jaringan dalam maupun edema kapiler sistemik seluas luka bakar; resusitasi agresif berisiko memicu edema paru akut.",
+        "B": "SALAH. Antibiotik sistemik profilaksis pada pasien SJS/TEN tanpa bukti sepsis terbukti tidak menurunkan mortalitas, bahkan memicu kolonisasi mikroorganisme resisten (seperti Candida atau Pseudomonas) dan berisiko memperburuk reaksi obat; kolonisasi S. epidermidis dari usap kulit bukan indikasi antibiotik sistemik.",
+        "C": "SALAH. Kompres alkohol dan povidon-iodin konsentrat bersifat sitotoksik terhadap keratinosit yang sedang beregenerasi, memperberat nyeri, dan merusak sawar kulit; penggunaan dressing non-adheren lembut dalam ruangan hangat (28-32°C) lebih dianjurkan.",
+        "D": "SALAH. Debridement bedah agresif dengan pengangkatan seluruh epidermis yang masih menempel tidak dianjurkan; epidermis yang telah terlepas namun utuh berfungsi sebagai balutan biologis alami (biological dressing) yang mengurangi nyeri, kehilangan cairan, dan infeksi.",
+        "E": "BENAR. Prinsip resusitasi cairan SJS/TEN menargetkan output urine 0,5-1 mL/kgBB/jam dengan volume awal lebih konservatif daripada luka bakar termal untuk mencegah overload cairan, sementara antibiotik sistemik ditunda hingga terdapat bukti klinis atau mikrobiologis infeksi invasif/sepsis (dengan prokalsitonin rendah dan tanda vital stabil, cukup perawatan luka aseptik non-adheren)."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 74 tahun datang dengan keluhan nyeri terbakar menetap dan rasa nyeri hebat bila kulit tersentuh pakaian ringan (alodinia) di sepanjang dada kiri setinggi T7 selama 4 bulan terakhir. Lima bulan lalu pasien mengalami herpes zoster pada lokasi yang sama dan lesinya kini telah menyisakan makula hipopigmentasi sikatrisial. Pasien memiliki riwayat hiperplasia prostat jinak (BPH) dengan dua kali episode retensi urin akut, glaukoma sudut tertutup yang belum dioperasi, serta gambaran EKG menunjukkan blok AV derajat 2 tipe Mobitz II. Hasil pemeriksaan eGFR adalah 68 mL/menit/1,73 m². Manakah pilihan terapi lini pertama yang paling aman dan tepat untuk mengatasi keluhan nyeri pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amitriptilin 25 mg malam hari sebagai analgesik lini pertama untuk menghambat reuptake serotonin-norepinefrin sekaligus kanal natrium.",
+        "B": "Doksepin oral dosis terbagi karena potensi antikolinergiknya membantu meredakan sensasi gatal dan rasa terbakar di dermatom.",
+        "C": "Pregabalin oral dosis awal rendah yang dititrasi bertahap, dapat dikombinasikan dengan plester lidokain 5% topikal pada area alodinia.",
+        "D": "Oksikodon lepas lambat sebagai monoterapi lini pertama untuk mengendalikan nyeri neuropatik berat sekaligus mempercepat remielinisasi saraf.",
+        "E": "Karbamazepin dosis tinggi tanpa memerlukan pemantauan elektrokardiogram karena tidak memengaruhi jalur konduksi nodus atrioventrikular."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Neuralgia pasca herpes (NPH) didefinisikan sebagai nyeri neuropatik persisten yang berlangsung lebih dari 90 hari setelah awitan ruam herpes zoster, akibat cedera aksonal perifer, deafferentasi, dan sensitisasi sentral di kornu dorsalis medula spinalis. Terapi sistemik lini pertama untuk NPH meliputi gabapentinoid (gabapentin atau pregabalin) dan antidepresan trisiklik (amitriptilin/nortriptilin), serta terapi topikal berupa plester lidokain 5% atau capsaicin. Pada pasien lanjut usia dengan komorbiditas blok konduksi AV derajat 2, glaukoma sudut tertutup, dan BPH disertai riwayat retensi urin, antidepresan trisiklik merupakan kontraindikasi karena efek antikolinergik dan perlambatan konduksi jantung. Oleh karena itu, pregabalin (atau gabapentin dengan pemantauan fungsi ginjal) bersama plester lidokain 5% adalah pilihan yang paling efektif dan aman.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antidepresan trisiklik seperti amitriptilin memiliki efek antikolinergik kuat dan sifat mirip kuinidin pada konduksi jantung sehingga dikontraindikasikan pada blok AV derajat dua, glaukoma sudut tertutup, dan retensi urin akibat BPH.",
+        "B": "SALAH. Doksepin merupakan antidepresan trisiklik dengan efek antikolinergik dan antihistamin sentral yang sangat kuat sehingga tetap berisiko tinggi memicu krisis glaukoma akut dan retensi urin berulang.",
+        "C": "BENAR. Pregabalin bekerja memodulasi subunit alfa-2-delta kanal kalsium presinaptik tanpa efek antikolinergik ataupun toksisitas konduksi jantung yang signifikan, dan dapat dikombinasikan secara aman dengan plester lidokain 5% topikal pada NPH.",
+        "D": "SALAH. Opioid kuat seperti oksikodon merupakan terapi lini kedua/ketiga pada nyeri neuropatik karena risiko ketergantungan, sedasi, dan konstipasi berat pada lansia, serta tidak berfungsi mempercepat mielinisasi saraf.",
+        "E": "SALAH. Karbamazepin bukan lini pertama NPH (lebih utama pada neuralgia trigeminal) dan justru diketahui dapat memperberat blok konduksi atrioventrikular, selain berisiko menyebabkan hiponatremia pada geriatri."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 29 tahun datang dengan puluhan nodul berpigmen berkilau seperti mutiara dan beberapa ulkus rodens di wajah serta punggung yang mulai muncul sejak usia 17 tahun. Salah satu lesi di regio parietal kiri berdiameter 4,5 cm telah menginvasi tabula eksterna tulang tengkorak sehingga dinilai tidak dapat direseksi tuntas tanpa risiko defisit neurologis berat. Pemeriksaan fisik tambahan memperlihatkan cekungan multipel berukuran 1–2 mm pada telapak tangan dan kaki, makrosefali, serta riwayat dua kali operasi kista rahang pada masa remaja. Pilihan terapi sistemik paling rasional berdasarkan mekanisme molekuler penyakit pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian antibodi monoklonal anti-EGFR cetuximab intravena mingguan",
+        "B": "Aplikasi krim imikuimod 5% oklusif selama 12 minggu berturut-turut",
+        "C": "Kombinasi inhibitor BRAF dan MEK oral (dabrafenib dan trametinib)",
+        "D": "Terapi target oral penghambat jalur Smoothened (SMO) vismodegib",
+        "E": "Radioterapi eksternal fraksinasi pada seluruh area wajah dan kulit kepala"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sindrom Gorlin-Goltz (nevoid basal cell carcinoma syndrome) merupakan kelainan autosomal dominan akibat mutasi inaktivasi gen PTCH1 pada kromosom 9q22.3, yang menyebabkan hilangnya inhibisi terhadap protein Smoothened (SMO) dan aktivasi terus-menerus jalur sinyal Sonic Hedgehog. Secara klinis, sindrom ini ditandai oleh munculnya multipel karsinoma sel basal sejak usia muda, cekungan palmar-plantar (palmar/plantar pits), keratokista odontogenik rahang, kalsifikasi falks serebri, serta makrosefali. Pada pasien dengan KSB lanjut lokal yang tidak memungkinkan reseksi bedah tanpa morbiditas berat atau terjadi invasi tulang, terapi target penghambat SMO oral seperti vismodegib atau sonidegib menjadi pilihan utama. Radioterapi harus dihindari pada sindrom ini karena paparan radiasi pengion memicu karsinogenesis KSB masif pada area terpapar dalam beberapa tahun kemudian.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cetuximab adalah antibodi monoklonal anti-EGFR yang digunakan pada karsinoma sel skuamosa atau kolorektal, bukan pada karsinoma sel basal yang digerakkan oleh jalur Hedgehog.",
+        "B": "SALAH. Imikuimod topikal bekerja melalui aktivasi Toll-like receptor 7 untuk menginduksi respons imun lokal pada KSB superfisial kecil, tetapi tidak memadai untuk KSB lanjut lokal yang menginvasi tulang.",
+        "C": "SALAH. Dabrafenib menghambat kinase BRAF mutan V600E yang berperan pada jalur MAPK pada melanoma maligna, sehingga tidak efektif terhadap patogenesis karsinoma sel basal.",
+        "D": "BENAR. Vismodegib menghambat reseptor transmembran Smoothened (SMO) pada jalur sinyal Sonic Hedgehog yang teraktivasi secara konstitutif akibat mutasi inaktivasi gen supresor tumor PTCH1 pada sindrom Gorlin-Goltz.",
+        "E": "SALAH. Terapi radiasi justru dikontraindikasikan mutlak pada pasien sindrom Gorlin-Goltz karena memicu munculnya ratusan KSB baru akibat hipersensitivitas genetik terhadap radiasi pengion."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 52 tahun menjalani operasi esofagektomi transtorakal dan diseksi kelenjar getah bening mediastinum untuk karsinoma esofagus. Pada hari ke-4 pasca-operasi, setelah nutrisi enteral melalui jejunostomi mulai dinaikkan, cairan keluaran selang WSD kiri berubah menjadi keruh seperti susu dengan jumlah mencapai 1.450 mL dalam 24 jam. Analisis cairan pleura menunjukkan kadar trigliserida 260 mg/dL, kolesterol 64 mg/dL, dominasi limfosit 88%, dan uji kilimikron positif. Pasien telah dipuasakan, diberikan nutrisi parenteral total, serta terapi octreotide selama 5 hari, namun produksi WSD tetap bertahan di kisaran 1.300 mL/hari. Diagnosis dan langkah eskalasi tata laksana definitif yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan pleurodesis kimiawi menggunakan talkum melalui selang WSD tanpa menghentikan produksi cairan lebih dulu",
+        "B": "Segera mencabut selang WSD dan membiarkan cairan pleura mengalami resorpsi spontan oleh pleura parietalis",
+        "C": "Menaikkan asupan diet tinggi lemak trigliserida rantai panjang (LCT) agar protein plasma yang hilang melalui cairan pleura segera tergantikan",
+        "D": "Memberikan antibiotik spektrum luas antianaerob dan streptokinase intrapleura karena cairan keruh menandakan empiema tahap lanjut",
+        "E": "Menegakkan diagnosis kilotoraks dan melakukan ligasi duktus torasikus melalui VATS atau torakotomi (atau embolisasi duktus torasikus) karena keluaran tetap >1.000 mL/hari pasca-terapi konservatif"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kilotoraks merupakan komplikasi pasca-bedah toraks atau esofagus akibat cedera duktus torasikus, yang ditandai oleh keluarnya cairan putih susu ketika nutrisi enteral dimulai serta dikonfirmasi oleh kadar trigliserida cairan pleura >110 mg/dL dan keberadaan kilimikron. Tata laksana awal bersifat konservatif meliputi puasa atau diet trigliserida rantai sedang (MCT) / nutrisi parenteral total (TPN) serta analog somatostatin (octreotide) untuk menurunkan aliran limfe. Namun, apabila produksi cairan tetap masif (>1.000 mL/hari selama lebih dari 5 hari atau tidak merespons terapi konservatif), pasien berisiko mengalami malnutrisi berat dan imunodefisiensi akibat kehilangan limfosit sehingga ligasi duktus torasikus secara bedah atau embolisasi perkutan wajib segera dilakukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pleurodesis talkum pada rongga pleura yang masih memproduksi cairan chyle >1,4 liter/hari umumnya gagal karena cairan terus membilas permukaan pleura sebelum adhesi terbentuk.",
+        "B": "SALAH. Mencabut selang WSD saat produksi cairan masih 1.400 mL/hari akan memicu akumulasi cairan masif di hemitoraks kiri yang berujung pada kolaps paru dan tension chylothorax.",
+        "C": "SALAH. Pemberian diet tinggi trigliserida rantai panjang justru akan meningkatkan aliran limfe melalui duktus torasikus dan melipatgandakan kebocoran cairan chyle ke rongga pleura.",
+        "D": "SALAH. Pemberian antibiotik antianaerob serta fibrinolitik intrapleura ditujukan untuk empiema terlokulasi, bukan kebocoran cairan limfe steril (kilotoraks) yang memiliki efek bakteriostatik alami.",
+        "E": "BENAR. Cairan pleura keruh seperti susu dengan trigliserida >110 mg/dL dan kilimikron positif mengonfirmasi kilotoraks akibat cedera duktus torasikus; apabila keluaran tetap tinggi (>1.000 mL/hari) setelah kegagalan terapi konservatif (puasa/nutrisi parenteral total dan octreotide), intervensi definitif berupa ligasi duktus torasikus (atau embolisasi limfatik) wajib dilakukan."
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 42 tahun berada di ruang pemulihan 4 jam setelah menjalani tiroidektomi total atas indikasi karsinoma tiroid papiler. Perawat melaporkan pasien tiba-tiba tampak sangat gelisah, suara menjadi serak berat, terdengar stridor inspiratorik yang semakin keras, dan saturasi O2 turun dari 99% menjadi 84% meskipun sudah dipasang sungkup non-rebreathing 15 L/menit. Pada pemeriksaan leher tampak pembengkakan anterior yang sangat tegang dan kebiruan di sekitar insisi kerah Kocher dengan drain vakum tersumbat bekuan darah. Apakah tindakan penyelamatan pertama yang paling tepat dilakukan saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera melakukan intubasi endotrakeal di tempat tidur tanpa membuka luka operasi terlebih dahulu",
+        "B": "Memberikan inhalasi epinefrin rasemik dan deksametason 10 mg IV sambil meningkatkan aliran O2",
+        "C": "Segera membuka jahitan luka operasi di tempat tidur pasien untuk mengevakuasi hematoma sebelum manajemen jalan napas lanjutan",
+        "D": "Memasang balut tekan melingkar yang lebih kencang pada leher untuk menghentikan rembesan darah",
+        "E": "Melakukan pemeriksaan USG leher segera di sisi tempat tidur untuk mengukur volume perdarahan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hematoma leher akut pascatiroidektomi merupakan komplikasi yang mengancam jiwa karena ruang fasia leher profunda bersifat sempit dan kaku, sehingga akumulasi darah cepat menekan trakea serta menghambat aliran balik vena laring (menimbulkan edema laring sekunder). Adanya pembengkakan leher tegang, stridor inspiratorik, dan penurunan saturasi oksigen menandakan obstruksi jalan napas iminen yang tidak akan membaik dengan obat-obatan. Tindakan penyelamatan pertama di tempat tidur pasien (SCOOP/bedside decompression) adalah membuka segera seluruh jahitan kulit, jaringan subkutan, dan lapisan fasia otot strap menggunakan set bedah minor steril (atau alat steril darurat) untuk mengevakuasi bekuan darah dan membebaskan kompresi trakea. Setelah dekompresi dilakukan dan oksigenasi membaik, pasien diamankan jalan napasnya dan dibawa ke kamar operasi untuk hemostasis definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mencoba intubasi endotrakeal sebelum dekompresi hematoma leher sering berujung kegagalan fatal akibat distorsi anatomi laring dan edema supraglotis berat oleh tekanan balik vena.",
+        "B": "SALAH. Pemberian epinefrin nebulisasi dan kortikosteroid tidak dapat menghilangkan kompresi mekanik eksternal dari perdarahan aktif di ruang servikal profunda.",
+        "C": "BENAR. Hematoma leher progresif pascatiroidektomi yang menyebabkan stridor dan desaturasi akut harus segera ditangani dengan membuka jahitan luka operasi (lapisan kulit hingga platisma dan otot strap) di tempat tidur pasien untuk evakuasi bekuan darah sebelum/sambil mengamankan jalan napas definitif.",
+        "D": "SALAH. Penambahan balut tekan elastis di atas luka leher yang mengalami perdarahan justru meningkatkan tekanan kompartemen servikal dan semakin menjepit trakea.",
+        "E": "SALAH. Mengirim pasien untuk pemeriksaan radiologi atau USG leher menunda penyelamatan jalan napas dan memicu henti napas hipoksik."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 33 tahun korban tabrakan lalu lintas mengalami fraktur cincin pelvis tipe open book. Tidak dijumpai darah pada meatus uretra eksternum dan uretrogram retrograd menunjukkan uretra utuh; setelah kateter Foley terpasang, keluar urin berwarna merah pekat (gross hematuria). Pemeriksaan sistografi retrograd memperlihatkan ekstravasasi kontras yang menyebar ke rongga abdomen membentuk garis batas di antara lengkung-lengkung usus halus dan sulkus parakolik. Tata laksana definitif paling tepat untuk kondisi buli-buli pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Drainase buli konservatif menggunakan kateter Foley ukuran besar selama 14 hari diikuti sistografi ulang sebelum pelepasan kateter",
+        "B": "Pemasangan sistostomi suprapubik perkutan saja tanpa pembedahan abdomen agar luka di dinding buli dapat menutup secara sekunder",
+        "C": "Pemasangan nefrostomi perkutan bilateral sementara untuk menghentikan aliran urin menuju buli-buli selama masa penyembuhan jaringan",
+        "D": "Laparotomi eksplorasi segera untuk melakukan penjahitan primer defek buli-buli secara berlapis disertai pemasangan drainase kateter yang adekuat",
+        "E": "Observasi di ruang intensif dan pemberian antibiotik profilaksis sambil merencanakan perbaikan laparoskopik elektif setelah fraktur pelvis menyatu"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Ruptur buli-buli intraperitoneal terjadi akibat peningkatan tekanan intravesika mendadak saat kubah buli dalam keadaan penuh terkena benturan tumpul abdomen bawah atau trauma pelvis, yang ditandai ekstravasasi kontras mengisi sela-sela lengkung usus dan sulkus parakolik pada sistografi retrograd. Berlainan dengan ruptur ekstraperitoneal tanpa komplikasi yang cukup diobati dengan drainase kateter Foley selama 10-14 hari, ruptur intraperitoneal tidak akan menutup spontan dan berisiko tinggi menimbulkan peritonitis urinaria, uremia, serta sepsis. Karena itu, tata laksana standarnya adalah eksplorasi bedah (laparotomi) untuk melakukan debridemen dan penjahitan defek buli dua lapis serta evaluasi organ intraabdomen lainnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Drainase kateter Foley selama 10-14 hari merupakan terapi standar untuk ruptur buli ekstraperitoneal tanpa komplikasi, bukan untuk ruptur intraperitoneal yang terus membocorkan urin ke rongga peritoneum.",
+        "B": "SALAH. Diversi urin suprapubik saja tidak menutup defek lebar pada kubah buli dan tidak mencegah terjadinya peritonitis kimiawi maupun bakterial akibat akumulasi urin di kavum peritoneum.",
+        "C": "SALAH. Nefrostomi perkutan bilateral bersifat terlalu invasif sebagai terapi primer dan tidak langsung menyelesaikan kebocoran terbuka pada dinding buli ke rongga peritoneum.",
+        "D": "BENAR. Gambaran kontras yang mengisi ruang parakolik dan mengelilingi lengkung usus merupakan tanda patognomonik ruptur buli-buli intraperitoneal. Berbeda dari tipe ekstraperitoneal, ruptur intraperitoneal mewajibkan laparotomi eksplorasi dan penjahitan defek buli secara berlapis untuk mencegah peritonitis urinaria serta sepsis.",
+        "E": "SALAH. Laparoskopi tidak tepat pada pasien trauma multipel dengan fraktur pelvis tipe open book yang memerlukan stabilisasi pelvis dan laparotomi eksplorasi untuk mengevaluasi cedera penyerta."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 69 tahun baru saja berhasil melewati uji coba berkemih tanpa kateter (TWOC) setelah episode retensi urin akut akibat BPH. Pasien saat ini mendapat tamsulosin, namun masih mengeluhkan LUTS berat (skor IPSS 23, Qmax 7 mL/detik) dan hasil USG transrektal menunjukkan volume prostat 62 mL dengan kadar PSA 2,4 ng/mL, tanpa batu buli maupun hidronefrosis. Pasien menolak pembedahan untuk saat ini dan menginginkan terapi obat yang terbukti secara klinis mengurangi ukuran prostat serta menekan risiko retensi urin berulang. Penambahan terapi manakah beserta mekanismenya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penambahan tadalafil harian karena mampu mengecilkan volume prostat sebesar 30% dalam 4 minggu",
+        "B": "Penambahan solifenasin (antimuskarinik) karena efektif menurunkan resistensi leher kandung kemih",
+        "C": "Penambahan inhibitor 5-alfa reduktase yang menghambat pembentukan DHT sehingga menurunkan risiko retensi urin berulang dalam 6 bulan",
+        "D": "Penambahan hidroklorotiazid pagi hari untuk mengurangi volume residu urin pascamiksi secara cepat",
+        "E": "Penambahan suplemen testosteron transdermal untuk memperkuat tonus otot detrusor saat berkemih"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pembesaran prostat jinak (BPH) dipicu terutama oleh dihidrotestosteron (DHT) intraprostatik yang dibentuk dari testosteron oleh enzim 5-alfa reduktase tipe 2 di sel stroma. Pasien dengan gejala saluran kemih bawah (LUTS) sedang-berat, pembesaran volume prostat (> 30–40 mL), atau riwayat retensi urin akut memperoleh manfaat klinis terbaik melalui terapi kombinasi antagonis alfa-1 adrenergik (tamsulosin/silodosin) dan inhibitor 5-alfa reduktase (finasterid/dutasterid). Antagonis alfa-1 memberikan perbaikan aliran urin secara cepat dalam hitungan hari melalui relaksasi otot polos prostat dan leher buli tanpa mengubah volume kelenjar. Sebaliknya, inhibitor 5-alfa reduktase bekerja lambat (onset optimal 6 bulan) dengan menginduksi apoptosis epitel sehingga volume prostat menyusut sekitar 20–25% dan risiko jangka panjang retensi urin akut maupun operasi berkurang signifikan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terapi penghambat fosfodiesterase-5 (tadalafil) memperbaiki gejala LUTS melalui relaksasi otot polos tanpa mengurangi ukuran prostat maupun menurunkan risiko progresi ke arah retensi urin akut.",
+        "B": "SALAH. Pemberian antimuskarinik (solifenasin) pada pasien BPH dengan riwayat retensi urin akut dan gejala obstruktif berat berisiko tinggi memicu retensi urin berulang akibat melemahkan kontraksi detrusor.",
+        "C": "BENAR. Pada pasien BPH dengan pembesaran prostat bermakna (> 30–40 mL), penambahan inhibitor 5-alfa reduktase (finasterid/dutasterid) menghambat konversi testosteron menjadi DHT, mengecilkan volume prostat ~20–25% dalam 6 bulan, serta menurunkan risiko retensi urin berulang dan kebutuhan bedah.",
+        "D": "SALAH. Diuretik tiazid tidak memengaruhi tonus maupun ukuran prostat dan justru memperparah frekuensi berkemih serta nokturia pada pasien LUTS.",
+        "E": "SALAH. Terapi penggantian testosteron akan meningkatkan suplai androgen intraprostatik yang berpotensi mempercepat hiperplasia stroma-epitel dan memperburuk obstruksi saluran kemih bawah."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 47 tahun mengalami benturan keras di sisi kiri dada akibat kecelakaan mobil. Pada pemeriksaan fisik, dinding dada kiri bergerak ke dalam saat inspirasi dan menonjol keluar saat ekspirasi, disertai nyeri hebat setiap kali bernapas dan ronkhi basah kasar di lapangan paru kiri. Tekanan darah 122/78 mmHg, frekuensi nadi 106 kali/menit, frekuensi napas 34 kali/menit, dan SpO2 85% dengan sungkup non-rebreathing 15 L/menit. Analisis gas darah menunjukkan pH 7,30, PaO2 53 mmHg, dan PaCO2 49 mmHg. Foto toraks 4 jam kemudian menunjukkan konsolidasi alveolar difus yang semakin meluas di lobus kiri di bawah area fraktur iga 4–7 ganda. Apakah prinsip tata laksana paling tepat yang harus diterapkan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menerapkan resusitasi cairan secara sangat hati-hati (menghindari kelebihan cairan), memberikan analgesia multimodal adekuat termasuk blok regional/epidural, dan menyiapkan ventilasi tekanan positif protektif paru",
+        "B": "Memasang plester lebar melingkari hemitoraks kiri dan meletakkan kantong pasir di atas segmen flail untuk menghentikan gerakan paradoksal dinding dada",
+        "C": "Memberikan bolus kristaloid 2 liter untuk meningkatkan aliran darah kapiler paru di segmen yang mengalami memar guna memperbaiki pertukaran gas",
+        "D": "Segera membawa pasien ke kamar operasi pada jam pertama untuk fiksasi interna seluruh tulang iga yang patah tanpa evaluasi ventilasi lebih lanjut",
+        "E": "Memberikan morfin intravena dosis besar sebagai terapi tunggal sambil mempertahankan pasien bernapas spontan dengan nasal kanul 4 L/menit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Flail chest terjadi akibat fraktur dua atau lebih tulang iga yang berurutan pada minimal dua titik masing-masing sehingga menciptakan segmen dinding dada yang mengambang dengan gerakan paradoksal. Meskipun instabilitas mekanik dinding dada menyulitkan ventilasi dan memicu nyeri hebat yang menahan usaha batuk, penyebab utama hipoksemia refrakter justru berasal dari kontusio parenkim paru di bawah segmen yang hancur. Jaringan paru yang mengalami kontusio sangat rentan terhadap peningkatan permeabilitas kapiler, sehingga kelebihan cairan kristaloid justru mempercepat terjadinya edema paru; kunci tata laksana mencakup pemberian analgesia adekuat, pembatasan cairan berlebih, serta dukungan ventilasi mekanik apabila oksigenasi gagal dipertahankan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hipoksemia berat pada flail chest terutama disebabkan oleh kontusio paru di bawah segmen fraktur; manajemen utamanya meliputi restriksi cairan secara cermat, kontrol nyeri agresif (seperti blok epidural torakal), serta dukungan ventilasi mekanik protektif paru bila gagal napas berlanjut.",
+        "B": "SALAH. Menekan dinding dada dengan plester lebar atau kantong pasir (sandbagging) membatasi ekskursi pernapasan dada yang masih sehat, menurunkan volume tidal, memicu atelektasis masif, dan memperberat hipoksemia.",
+        "C": "SALAH. Resusitasi kristaloid agresif akan meningkatkan tekanan hidrostatik kapiler paru di area kontusio yang mengalami kebocoran kapiler, memperluas edema paru interstisial dan memperparah gagal napas hipoksemik.",
+        "D": "SALAH. Fiksasi bedah iga (rib plating) emergensi di menit-menit awal bukanlah langkah resusitasi prioritas sebelum stabilisasi pertukaran gas dan manajemen kontusio paru ditegakkan.",
+        "E": "SALAH. Penambahan morfin intravena dosis tinggi tanpa dukungan ventilasi berisiko menekan pusat napas pada pasien yang sudah mengalami hiperkapnia awal (PaCO2 49 mmHg) dan mempercepat henti napas."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 45 tahun (BB 70 kg) dengan luka bakar api derajat III seluas 55% TBSA pada batang tubuh dan ekstremitas (tanpa luka bakar abdomen sirkumferensial) menjalani resusitasi selama 20 jam pertama. Karena hipotensi dan oliguria persisten, pasien telah menerima total 22.000 mL Ringer Laktat (>310 mL/kgBB). Saat ini abdomen tampak sangat tegang dan distensi, produksi urin turun menjadi 8 mL/jam, peak inspiratory pressure ventilator melonjak hingga 44 cmH2O, dan MAP turun ke 64 mmHg. Pengukuran tekanan vesika urinaria menunjukkan tekanan intraabdomen (IAP) sebesar 26 mmHg. Apakah penatalaksanaan definitif paling tepat untuk menyelamatkan pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eskarotomi ulang dinding dada anterior karena kecurigaan restriksi eskar sekunder dan lanjutkan kristaloid 500 mL/jam",
+        "B": "Pemberian bolus kristaloid 2.000 mL cepat untuk meningkatkan MAP di atas 80 mmHg dan membuka perfusi ginjal",
+        "C": "Dekompresi abdomen segera (laparotomi dekompresi atau kateter drainase perkutan bila asites masif) serta penghentian eskalasi kristaloid dengan beralih ke resusitasi koloid (albumin)",
+        "D": "Peningkatan PEEP ventilator menjadi 18 cmH2O disertai pemasangan NGT dekompresi tanpa intervensi bedah abdomen",
+        "E": "Pemberian diuretik furosemid infus kontinu dosis tinggi tanpa dekompresi abdomen untuk mengeluarkan kelebihan cairan interstisial"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Resusitasi kristaloid berlebihan melebihi batas aman (Ivy index >250 mL/kgBB dalam 24 jam pertama, atau fenomena fluid creep) pada luka bakar luas menyebabkan peningkatan tekanan hidrostatik dan penurunan tekanan onkotik plasma yang memicu edema viseral masif dan asites. Kondisi ini menimbulkan sindrom kompartemen abdomen (ACS) sekunder yang ditandai tekanan intraabdomen (IAP) >20 mmHg, penurunan abdominal perfusion pressure (MAP - IAP <50 mmHg), peningkatan peak airway pressure, dan oliguria refrakter. Penanganan definitif meliputi penghentian eskalasi kristaloid (pertimbangkan penyelamatan koloid/albumin dan blokade neuromuskular sementara) serta dekompresi abdomen segera (parasentesis/drainase kateter perkutan pada cairan bebas atau laparotomi dekompresi) guna memulihkan perfusi organ vital.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eskarotomi dinding toraks atau abdomen hanya mengatasi restriksi mekanis eksternal dari eskar kaku kulit; pada pasien ini penyebab utama adalah edema viseral dan asites masif intraabdomen akibat fluid creep (over-resusitasi kristaloid >250 mL/kgBB).",
+        "B": "SALAH. Penambahan bolus kristaloid pada sindrom kompartemen abdomen (ACS) justru memperburuk edema usus dan meningkatkan tekanan intraabdomen (IAP) lebih tinggi lagi, memperparah iskemia organ dan gagal napas.",
+        "C": "BENAR. Pemberian kristaloid melebihi indeks Ivy (>250 mL/kgBB dalam 24 jam) menyebabkan kebocoran kapiler masif ke ruang ketiga dan edema usus yang memicu sindrom kompartemen abdomen sekunder (IAP >20 mmHg disertai disfungsi organ baru: oliguria, gagal napas dengan PIP tinggi, dan penurunan perfusion pressure abdomen <50–60 mmHg). Tindakan definitif adalah dekompresi abdomen (laparotomi dekompresi atau drainase asites perkutan jika dominan cairan bebas) disertai penghentian eskalasi kristaloid/konversi ke koloid (albumin).",
+        "D": "SALAH. Menambah PEEP pada kondisi IAP 26 mmHg akan semakin menekan aliran balik vena cava inferior yang sudah terjepit tekanan abdomen tinggi, sehingga curah jantung dan tekanan darah akan kolaps.",
+        "E": "SALAH. Pemberian furosemid tidak efektif menembus tekanan perfusi ginjal yang kolaps secara mekanis akibat kompresi vena renalis pada ACS (APP = 64 - 26 = 38 mmHg), dan malah memperburuk hipovolemia intravaskular."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 32 tahun, G2P1A0 dengan usia kehamilan 21 minggu, telah menjalani mastektomi radikal modifikasi kanan 2 minggu lalu atas indikasi karsinoma duktal invasif payudara kanan. Hasil patologi pascaoperasi menunjukkan ukuran tumor 3,8 cm, derajat histologis III, invasi limfovaskular positif, 3 dari 14 KGB aksila mengandung metastasis (pT2N1aM0), dengan profil imunohistokimia ER positif (85%), PR positif (70%), HER2 negatif, dan Ki-67 45%. Hasil USG obstetri hari ini menunjukkan janin tunggal hidup sesuai usia gestasi tanpa kelainan kongenital. Apakah langkah terapi adjuvan lanjutan yang paling tepat diberikan saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menganjurkan terminasi kehamilan segera agar pasien dapat menerima terapi adjuvan penuh berupa kemoradiasi dan tamoksifen tanpa hambatan gestasi",
+        "B": "Memulai terapi endokrin tunggal tamoksifen 20 mg/hari sejak sekarang dan menunda seluruh kemoterapi hingga setelah persalinan cukup bulan",
+        "C": "Memulai kemoterapi sistemik adjuvan berbasis antrasiklin-siklofosfamid (AC/FAC) pada trimester kedua ini, sedangkan radioterapi dan tamoksifen ditunda hingga pascapersalinan",
+        "D": "Melakukan radioterapi dinding dada dan aksila kanan dengan perisai timbal abdomen pada usia kehamilan 22 minggu sebelum kemoterapi sistemik",
+        "E": "Memberikan kombinasi trastuzumab dan tamoksifen secara langsung selama trimester kedua dan ketiga karena tidak bersifat mielosupresif terhadap janin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penatalaksanaan kanker payudara selama kehamilan (pregnancy-associated breast cancer) bertujuan menyamai standar terapi pasien tidak hamil sambil meminimalkan toksisitas janin berdasarkan usia gestasi. Pembedahan (MRM maupun breast-conserving surgery) aman dilakukan di seluruh trimester, namun radioterapi dinding dada maupun terapi hormonal (tamoksifen) serta terapi target anti-HER2 (trastuzumab) merupakan kontraindikasi absolut selama kehamilan. Kemoterapi berbasis antrasiklin-siklofosfamid (seperti regimen AC atau FAC) dikontraindikasikan pada trimester pertama karena risiko abortus dan malformasi organogenesis, tetapi aman dimulai sejak trimester kedua hingga usia gestasi sekitar 34–35 minggu untuk mencegah persalinan saat periode nadir mielosupresi. Radioterapi dan tamoksifen baru dimulai setelah pasien melahirkan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terminasi kehamilan tidak terbukti memperbaiki kesintasan kanker payudara pada trimester kedua dan bukan indikasi medis wajib bila terapi sistemik standar dapat diberikan secara aman.",
+        "B": "SALAH. Tamoksifen dikontraindikasikan selama kehamilan karena bersifat teratogenik dan berisiko menyebabkan malformasi kraniofasial serta genitalia janin, sehingga harus ditunda hingga pascapersalinan.",
+        "C": "BENAR. Pada kehamilan trimester kedua, kemoterapi sistemik adjuvan berbasis antrasiklin dan siklofosfamid (regimen AC/FAC) relatif aman diberikan terhadap janin, sedangkan radioterapi dan terapi endokrin harus ditunda hingga setelah melahirkan.",
+        "D": "SALAH. Radioterapi dinding dada selama kehamilan dikontraindikasikan karena risiko paparan radiasi terhadap janin meningkat seiring pertumbuhan uterus ke atas, meskipun menggunakan pelindung timbal.",
+        "E": "SALAH. Trastuzumab dikontraindikasikan sepanjang kehamilan karena menyebabkan oligohidramnion dan anhidramnion berat serta hipoplasia paru janin akibat blokade reseptor HER2 di ginjal janin; selain itu, status HER2 pasien ini negatif."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pekerja konstruksi berusia 39 tahun tertimpa runtuhan dinding bata pada area pinggulnya 45 menit lalu. Di IGD, tekanan darah pasien 70/42 mmHg, nadi 140 kali/menit, dan tampak pucat. Pada pemeriksaan fisik ditemukan panggul asimetris dan tidak stabil pada satu kali palpasi lembut, hematoma luas di skrotum dan perineum, serta darah segar menetes di meatus uretra eksternum. Pemindaian eFAST pada rongga perikardium, pleura, maupun ruang Morison dan splenorenal menunjukkan hasil negatif untuk cairan bebas, sedangkan foto polos pelvis portabel memperlihatkan diastasis simfisis pubis selebar 5 cm. Apakah intervensi awal dan lanjutan yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera memasang kateter Foley transuretra untuk memantau produksi urin per jam sebelum memasang fiksasi pelvis eksternal",
+        "B": "Melakukan palpasi kompressi-distraksi panggul secara berulang oleh dua dokter untuk memastikan jenis fraktur open-book sebelum foto pelvis dikerjakan",
+        "C": "Memasang pelvic binder tepat di atas krista iliaka setinggi umbilikus agar menekan arteri iliaka komunis secara langsung dari anterior",
+        "D": "Memasang pelvic binder tepat melingkari trokanter mayor femur bilateral, mengaktifkan transfusi masif serta asam traneksamat <3 jam, dan menyiapkan angioembolisasi atau preperitoneal pelvic packing",
+        "E": "Segera melakukan laparotomi eksplorasi garis tengah di ruang operasi meskipun hasil eFAST negatif karena semua syok tumpul abdomen berasal dari limpa atau hati"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Fraktur cincin pelvis mekanisme open-book meningkatkan volume rongga panggul secara eksponensial sehingga mampu menampung beberapa liter darah dari robekan pleksus vena presakral dan cabang arteri iliaka interna. Ketika hasil eFAST abdomen negatif pada pasien syok berat dengan deformitas pelvis, tindakan pertama yang krusial adalah mereduksi volume panggul menggunakan pelvic circumferential compression device (pelvic binder) yang diletakkan tepat pada level trokanter mayor femur, bukan krista iliaka. Sebaliknya, kateterisasi uretra harus ditunda hingga retrograde urethrogram (RUG) menyingkirkan cedera uretra apabila ditemukan darah di meatus atau hematoma perineum/skrotum, dan laparotomi tanpa indikasi intra-abdomen dihindari agar tidak merusak efek tamponade hematoma retroperitoneal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memasang kateter uretra Foley secara langsung pada pasien dengan perdarahan meatus uretra dan hematoma skrotum dikontraindikasikan karena dapat memperluas ruptur parsial uretra menjadi transeksi komplet.",
+        "B": "SALAH. Melakukan tes goyang (springing test) berulang pada panggul yang sudah jelas tidak stabil akan memecah bekuan darah awal di retroperitoneum dan memperparah perdarahan masif yang mematikan.",
+        "C": "SALAH. Memasang pelvic binder terlalu tinggi di krista iliaka tidak mampu menutup diastasis simfisis pubis maupun menstabilkan cincin pelvis posterior sehingga perdarahan retroperitoneal terus berlangsung.",
+        "D": "BENAR. Hasil eFAST abdomen negatif pada pasien syok dengan fraktur cincin pelvis terbuka mengarahkan sumber perdarahan ke pleksus vena dan arteri retroperitoneal pelvis; pengikat pelvis harus dipasang tepat setinggi trokanter mayor (bukan krista iliaka) disertai protokol transfusi masif, asam traneksamat, dan rencana angioembolisasi/preperitoneal packing.",
+        "E": "SALAH. Membuka rongga peritoneum dengan laparotomi eksplorasi saat eFAST negatif pada fraktur pelvis justru menghilangkan efek tamponade alami peritoneum terhadap hematoma retroperitoneal dan sering berujung pada eksanguinasi fatal."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 51 tahun berada di ruang pemulihan 3 jam setelah menjalani tiroidektomi total akibat struma multinodosa toksik. Tiba-tiba pasien tampak sangat gelisah, memegangi lehernya, napas berbunyi stridor inspiratorik keras disertai retraksi suprasternal berat, dan balutan luka operasi tampak basah oleh darah segar dengan pembengkakan leher yang sangat tegang. Dalam 2 menit, saturasi oksigen turun dari 98% menjadi 82% meskipun telah diberikan oksigen 15 L/menit melalui sungkup non-rebreathing. Apakah tindakan paling pertama yang harus segera dilakukan untuk menyelamatkan nyawa pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Membuka segera jahitan kulit, platisma, dan fasia otot strap di tempat tidur pasien (bedside) untuk mengevakuasi hematoma serta membebaskan tekanan trakea sebelum intubasi dan re-eksplorasi di kamar operasi",
+        "B": "Memberikan nebulisasi epinefrin rasemik, deksametason intravena, dan melanjutkan oksigenasi sungkup non-rebreathing sambil observasi ketat 15 menit",
+        "C": "Melakukan laringoskopi langsung dan intubasi endotrakeal cito tanpa membuka jahitan luka leher agar jalan napas segera terproteksi",
+        "D": "Melakukan pemeriksaan CT angiografi leher darurat untuk melokalisasi pembuluh darah yang pecah sebelum melakukan intervensi bedah",
+        "E": "Mengangkut pasien segera ke kamar operasi tanpa membuka luka di ruang pemulihan guna menjaga sterilitas lapangan bedah saat eksplorasi hemostasis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Hematoma servikal akut merupakan komplikasi paling mematikan dalam 24 jam pertama pasca-tiroidektomi (tersering dalam 4–6 jam pertama). Darah yang terperangkap di kompartemen tertutup di bawah otot strap dan fasia servikalis profunda dengan cepat meningkatkan tekanan kompartemen, menekan aliran balik vena dan limfatik dari laring sehingga timbul edema supraglotik hebat yang bermanifestasi sebagai kegelisahan, leher tegang, stridor, dan desaturasi mendadak. Prinsip penyelamatan nyawa segera (\"SCOOP\" protocol) adalah membuka jahitan penutup kulit, platisma, dan lapisan otot strap langsung di tempat tidur pasien (bedside decompression) untuk mengeluarkan bekuan darah secepatnya. Dekompresi ini memulihkan patensi jalan napas dan mempermudah intubasi endotrakeal bila masih diperlukan sebelum pasien dibawa kembali ke kamar operasi untuk hemostasis definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hematoma leher akut pasca-tiroidektomi yang menyebabkan stridor dan hipoksia adalah kegawatdaruratan bedah absolut; tindakan penyelamatan nyawa paling pertama adalah membuka segera jahitan kulit dan otot strap di tempat tidur (bedside) untuk mengevakuasi bekuan darah dan membebaskan kompresi trakea sebelum intubasi dan eksplorasi ulang di kamar operasi.",
+        "B": "SALAH. Pemasangan sungkup non-rebreathing atau nebulisasi epinefrin tidak mampu mengatasi obstruksi mekanis ekstrinsik akibat darah terperangkap di ruang leher tertutup yang menekan trakea dan menghambat drainase vena laring.",
+        "C": "SALAH. Melakukan intubasi endotrakeal langsung sebelum mendekompresi hematoma sangat berisiko gagal total karena laring mengalami edema supraglotik berat dan deviasi anatomis akibat tekanan hematoma yang tinggi.",
+        "D": "SALAH. Melakukan pemeriksaan CT scan leher atau laringoskopi fleksibel lengkap pada kondisi gawat jalan napas merupakan pemborosan waktu yang mengancam nyawa.",
+        "E": "SALAH. Menunggu transfer ke kamar operasi terlebih dahulu pada pasien dengan hematoma tegang dan desaturasi cepat akan memicu henti napas hipoksik akibat kompresi trakea dan edema laring yang kian memburuk dalam hitungan menit."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang bayi laki-laki berusia 11 bulan diantar ibunya ke puskesmas dengan keluhan air kencing merembes setiap berkemih. Pasien tidak pernah jatuh maupun terbentur pada area kelamin, pasien belum khitan. Pemeriksaan tanda vital dalam batas normal, pemeriksaan status lokalis didapatkan meatus ureter eksterna berada di ventral batang penis. Apakah tatalaksana yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dorsumsisi",
+        "B": "Memberi edukasi bahwa keadaan pasien akan membaik seiring berjalannya waktu",
+        "C": "Rujuk untuk tatalaksana emergensi",
+        "D": "Observasi",
+        "E": "Rujuk RS untuk dilakukan tatalaksana lebih lanjut hingga uretroplasti"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hipospadia\nKelainan konginetal uretra berupa OUE terletak di sebelah\nventral penis\nAkibat gangguan penutupan urethral groove oleh urethral fold\nKlinis :\n• Ektopik meatus uretra\n• Dorsal hood\n• Chordee\nTatalaksana : operasi (sebaiknya <18 bulan)\n• Meluruskan penis\n• Membuat saluran uretra\n• Mereposisikan OUE\n• Sirkumsisi/rekonstruksi dari preputium\n525\nEDO HIV\n2\n\nKelainan Genital Pria\nKelainan Genital Pria\nLetak Ostium Uretra\nExterna\nHipospadia Epispadia\nLetak OUE berada\ndorsal corpus\nKelainan Preputium\n• Anterior : Glandular,\nSubcoronal\n• Media : Distal penile,\nmidshaft, proximal\npenile\n• Posterior : Penoscrotal,\nscrotal, perineal\nLetak OUE berada\npada ventral corpus\n• Glandular\n• Penile\n• Phenopubic\nGejala\nPreputium\nmenggembung, urin\nmenetes\nTerbentuk cincin\nkonstriksi, edema glans\npenis\nFimosis Parafimosis\nMED+EASY\nEDo HIV\nPreputium tidak dapat\ndiretraksi ke belakang\nPreputium tidak dapat\ndiposisikan kembali\nSirkumsisi elektif\nBalanopostitis : atasi infeksi\ndahulu\nReposisi manual dengan\npemijatan glans\nDorsum insisi pada jeratan",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "SALAH. tidak tepat",
+        "C": "SALAH. tidak emergensi. Emergensi; parafimosis",
+        "D": "SALAH. tidak tepat",
+        "E": "BENAR. Rujuk RS untuk dilakukan tatalaksana lebih lanjut hingga uretroplasti merupakan jawaban yang paling tepat."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 44 tahun telah menjalani tiroidektomi total disertai diseksi KGB kompartemen sentral (level VI) dan lateral kanan (level II–IV) dengan hasil reseksi bersih secara makroskopis (R0). Laporan patologi anatomi mengonfirmasi karsinoma tiroid papiler varian klasik berukuran 4,4 cm di lobus kanan dengan ekstensi ekstratiroidal minimal serta metastasis pada 5 dari 18 KGB yang diangkat dengan diameter fokus metastasis terbesar 2,1 cm tanpa keterlibatan organ jauh (pT3aN1bM0). Apakah tata laksana adjuvan dan strategi hormonal pascaoperasi yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kemoterapi sistemik adjuvan berbasis doksorubisin dan sisplatin sebanyak 6 siklus tanpa pemberian terapi iodium radioaktif",
+        "B": "Observasi aktif tanpa ablasi I-131 dengan pemberian levotiroksin dosis substitusi fisiologis untuk mempertahankan TSH dalam rentang normal (0,5–2,5 mIU/L)",
+        "C": "Ablasi/terapi iodium radioaktif (I-131) dengan persiapan stimulasi TSH diikuti terapi supresi levotiroksin menargetkan TSH <0,1 mIU/L dan pemantauan tiroglobulin serum berkala",
+        "D": "Radioterapi eksternal (EBRT) leher sebagai pengganti terapi I-131 disertai pemantauan kalsitonin serum setiap 3 bulan",
+        "E": "Menghindari pemberian levotiroksin permanen agar kadar TSH endogen tetap tinggi untuk mencegah atrofi jaringan sisa tiroid"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Karsinoma tiroid papiler (PTC) termasuk karsinoma tiroid berdiferensiasi baik yang umumnya mengekspresikan simporter natrium-iodida sehingga sensitif terhadap terapi iodium radioaktif (RAI / I-131). Pasien dengan tumor primer >4 cm (pT3a), ekstensi ekstratiroidal, serta metastasis KGB leher lateral multipel (N1b) masuk dalam stratifikasi risiko kekambuhan tinggi menurut panduan ATA, sehingga pasca-tiroidektomi total dan diseksi leher harus dilanjutkan dengan ablasi/terapi I-131 setelah stimulasi TSH (menggunakan rhTSH atau penghentian sementara levotiroksin) dan diet rendah iodium. Selanjutnya, diberikan terapi supresi levotiroksin dengan target TSH <0,1 mIU/L untuk menekan rangsangan proliferasi sel tumor residual, sementara tiroglobulin dan antibodi antitiroglobulin serum dipakai sebagai penanda surveilans jangka panjang.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kemoterapi sitotoksik sistemik berbasis doksorubisin memiliki respons yang sangat buruk pada karsinoma tiroid berdiferensiasi baik (papiler/folikuler) dan hanya dipertimbangkan pada karsinoma anaplastik atau penyakit refrakter iodium radioaktif progresif tanpa opsi terapi target.",
+        "B": "SALAH. Pemantauan tanpa ablasi I-131 maupun terapi supresi hanya dipertimbangkan pada mikrokarsinoma papiler risiko sangat rendah (<1 cm, N0, tanpa invasi ekstratiroidal), tidak pada stadium pT3aN1b.",
+        "C": "BENAR. Karsinoma tiroid papiler berukuran >4 cm dengan ekstensi ekstratiroidal dan metastasis KGB multipel (N1b) termasuk kelompok risiko tinggi kekambuhan, sehingga diindikasikan ablasi iodium radioaktif (I-131) pasca-tiroidektomi total disertai terapi supresi levotiroksin dengan target TSH <0,1 mIU/L.",
+        "D": "SALAH. Radioterapi eksternal (EBRT) bukan terapi adjuvan rutin pada karsinoma papiler pasca-reseksi R0 yang masih mengambil iodium; EBRT hanya dipertimbangkan bila terdapat residu tumor makroskopis non-resektabel yang refrakter terhadap RAI.",
+        "E": "SALAH. Menghentikan levotiroksin jangka panjang akan menyebabkan hipotiroidisme berat dan peningkatan kronis TSH yang justru menstimulasi pertumbuhan sel kanker tiroid berdiferensiasi sisa."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun menjalani biopsi eksisi dengan margin sempit 2 mm pada nodul kehitaman berdarah di betis kiri. Hasil pemeriksaan histopatologi mengonfirmasi melanoma maligna subtipe nodular dengan ketebalan Breslow 2,4 mm, disertai ulserasi mikroskopis dan indeks mitosis 6/mm², sementara tepi reseksi tampak bebas tumor. Pada pemeriksaan fisik tidak teraba pembesaran kelenjar getah bening inguinalis maupun poplitea, dan hasil rontgen toraks dalam batas normal. Rencana tata laksana bedah lanjutan yang paling sesuai untuk pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Eksisi lokal ulang dengan margin klinis 0,5 cm tanpa tindakan pada kelenjar getah bening regional",
+        "B": "Eksisi lokal luas dengan margin 3 cm disertai diseksi kelenjar getah bening inguinal radikal elektif",
+        "C": "Pemberian imunoterapi tunggal pembrolizumab intravena sebelum dilakukan reseksi jaringan parut biopsi",
+        "D": "Eksisi lokal luas dengan margin klinis 2 cm disertai biopsi kelenjar getah bening sentinel (SLNB)",
+        "E": "Eksisi lokal ulang dengan margin klinis 1 cm diikuti pemeriksaan ultrasonografi KGB berkala tiap 6 bulan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Penentuan batas eksisi lokal luas dan evaluasi kelenjar getah bening regional pada melanoma maligna kutaneus bergantung langsung pada ketebalan Breslow dan status ulserasi dari spesimen biopsi eksisi awal. Untuk melanoma primer dengan ketebalan Breslow >2,0 mm (kategori T3 atau T4), panduan klinis standar merekomendasikan eksisi lokal luas dengan margin klinis 2 cm hingga fasia otot. Selain itu, karena ketebalan tumor melebihi 1,0 mm (terlebih disertai ulserasi yang menandakan T3b), risiko mikrometastasis regional cukup bermakna sehingga biopsi kelenjar getah bening sentinel (SLNB) wajib dilakukan bersamaan dengan eksisi luas untuk penentuan stadium patologis yang akurat. Diseksi kelenjar getah bening elektif langsung tanpa SLNB tidak lagi dianjurkan karena tidak memperbaiki angka kesintasan keseluruhan dan berisiko tinggi menimbulkan limfedema kronis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Margin eksisi 0,5 cm hanya diperuntukkan bagi melanoma in situ, sedangkan ketebalan Breslow 2,4 mm membutuhkan batas eksisi lebih lebar dan evaluasi kelenjar getah bening sentinel.",
+        "B": "SALAH. Limfadenektomi elektif profilaksis tanpa pemetaan kelenjar sentinel terbukti tidak meningkatkan kesintasan dan hanya menambah morbiditas berupa limfedema berat.",
+        "C": "SALAH. Imunoterapi anti-PD-1 atau terapi target diberikan sebagai terapi adjuvan atau sistemik pasca-penentuan stadium bedah lengkap, bukan sebagai pengganti eksisi primer pada tumor yang dapat direseksi.",
+        "D": "BENAR. Untuk melanoma dengan ketebalan Breslow >2,0 mm (stadium T3b dengan ulserasi), tata laksana standar adalah eksisi lokal luas bermargin 2 cm disertai biopsi kelenjar getah bening sentinel (SLNB).",
+        "E": "SALAH. Pengukuran batas eksisi 1 cm diperuntukkan bagi melanoma dengan ketebalan Breslow ≤1,0 mm atau 1,01–2,0 mm di area anatomi terbatas, dan tetap tidak meniadakan indikasi SLNB pada ketebalan 2,4 mm berulserasi."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 50 tahun dirawat hari ke-8 akibat luka bakar derajat III seluas 40% TBSA yang masih dirawat dengan balutan konservatif. Tiba-tiba pasien mengalami penurunan suhu tubuh menjadi 35,8 °C, laju nadi 132 kali/menit, hiperglikemia yang memerlukan dosis insulin tiga kali lipat, intoleransi nutrisi enteral, dan trombosit turun dari 245.000 menjadi 68.000/µL. Pada permukaan eskar muncul bercak-bercak nekrotik kehitaman batas tegas (ecthyma gangrenosum) dengan eksudat kehijauan berbau khas manis. Biopsi kuantitatif jaringan luka menunjukkan >10^5 CFU/g dengan invasi bakteri ke jaringan perivaskular. Apakah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan perawatan balutan konservatif dan menunggu hasil kultur darah selama 48 jam sebelum intervensi bedah",
+        "B": "Memberikan monoterapi vancomycin IV dosis muatan karena kecurigaan sepsis luka bakar akibat MRSA sambil mempertahankan eskar tetap utuh",
+        "C": "Mengganti balutan topikal menjadi silver sulfadiazin tanpa eksisi bedah karena kondisi hemodinamik pasien belum stabil untuk operasi",
+        "D": "Melakukan eksisi tangensial/fasial segera terhadap eskar yang terinfeksi disertai pemberian antibiotik antipseudomonal IV spektrum luas (mis. meropenem atau piperacillin-tazobactam)",
+        "E": "Pemberian terapi kortikosteroid dosis tinggi IV untuk menekan respons hipermetabolik dan menghentikan seluruh antibiotik topikal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien luka bakar luas secara fisiologis mengalami respons SIRS berkepanjangan, sehingga kriteria sepsis luka bakar (menurut ABA) lebih menitikberatkan pada trombositopenia akut (<100.000/µL), hiperglikemia yang membutuhkan peningkatan dosis insulin, intoleransi nutrisi enteral, serta instabilitas suhu tubuh (<36,5 °C atau >39 °C). Temuan lesi hitam nekrotik (ecthyma gangrenosum), eksudat kehijauan berbau manis, dan hasil biopsi kuantitatif >10^5 CFU/g jaringan dengan invasi pembuluh darah menandakan infeksi luka bakar invasif oleh Pseudomonas aeruginosa. Karena eskar avaskular tidak dapat ditembus antibiotik sistemik, penatalaksanaan mutlak memerlukan eksisi bedah darurat untuk membuang fokus infeksi disertai terapi antipseudomonal intravena.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Diagnosis awal sepsis luka bakar tidak cukup hanya dengan takikardia atau demam karena pasien luka bakar luas hampir selalu mengalami SIRS kronis hipermetabolik; penundaan eksisi eskar selama 48 jam sambil menunggu kultur darah berisiko menyebabkan syok septik fatal.",
+        "B": "SALAH. Vancomycin hanya mencakup bakteri Gram-positif seperti MRSA, sedangkan temuan klinis eksudat kehijauan, bau manis khas, dan lesi nekrotik gelap (ecthyma gangrenosum) serta invasi perivaskular sangat khas untuk Pseudomonas aeruginosa (Gram-negatif).",
+        "C": "SALAH. Mengganti balutan topikal tanpa mengangkat sumber inokulum bakteri yang telah menginvasi jaringan viabel di bawah eskar (sepsis luka bakar invasif) tidak dapat mengendalikan bakteremia maupun destruksi jaringan progresif.",
+        "D": "BENAR. Perubahan mendadak berupa trombositopenia (<100.000/µL), hiperglikemia refrakter, intoleransi minum enteral, dan lesi ecthyma gangrenosum memenuhi kriteria sepsis luka bakar menurut American Burn Association (ABA), sedangkan biopsi >10^5 CFU/g dengan invasi perivaskular memastikan infeksi luka bakar invasif oleh Pseudomonas aeruginosa. Tatalaksana wajib adalah kombinasi eksisi bedah segera (debridemen eskar terinfeksi) bersama antibiotik antipseudomonal sistemik spektrum luas (seperti meropenem/cefepime/piperacillin-tazobactam plus aminoglikosida).",
+        "E": "SALAH. Pemberian steroid dosis stres maupun menghentikan antibiotik topikal justru menekan imunitas lokal dan sistemik tanpa menghilangkan fokus infeksi pada eskar nekrotik."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun datang ke poliklinik setelah 5 hari sebelumnya mengalami kebutaan sementara pada mata kiri seperti tertutup tirai hitam selama 15 menit disertai kelemahan lengan dan tungkai kanan yang pulih sempurna dalam 30 menit. Pasien tidak memiliki riwayat operasi maupun radiasi di daerah leher, dan hasil evaluasi jantung menunjukkan fungsi ventrikel baik dengan irama sinus normal. Pemeriksaan USG dupleks dan CT angiografi leher menunjukkan stenosis sebesar 80% pada pangkal arteri karotis interna kiri berdasarkan kriteria NASCET dengan arteri karotis interna kanan paten. Tata laksana definitif terbaik untuk mencegah terjadinya stroke mayor pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunda tindakan revaskularisasi hingga 8 minggu setelah kejadian TIA agar sawar darah otak stabil sebelum pemberian aspirin dan statin",
+        "B": "Melakukan Carotid Endarterectomy (CEA) dalam waktu kurang dari 14 hari sejak awitan gejala disertai terapi antiplatelet dan statin intensitas tinggi",
+        "C": "Memberikan antikoagulasi tunggal dengan warfarin selama 6 bulan tanpa merencanakan intervensi bedah atau endovaskular",
+        "D": "Memilih pemasangan Carotid Artery Stenting (CAS) sebagai lini pertama karena lebih superior dibandingkan CEA pada seluruh pasien berusia di atas 65 tahun",
+        "E": "Melanjutkan terapi antiplatelet ganda saja tanpa revaskularisasi karotis karena derajat stenosis di bawah ambang batas intervensi 90%"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami *transient ischemic attack* (TIA) berupa amaurosis fugaks mata kiri dan hemiparesis kanan sementara yang berkorelasi langsung dengan stenosis berat (80% kriteria NASCET) pada arteri karotis interna kiri. Risiko terjadinya stroke iskemik mayor paling tinggi dalam 2 minggu pertama setelah gejala awal, sehingga revaskularisasi dini dalam kurun 14 hari memberikan reduksi risiko absolut paling besar. Pada kandidat bedah yang layak tanpa riwayat radiasi leher atau diseksi anatomi tinggi, *Carotid Endarterectomy* (CEA) tetap lebih unggul dibandingkan *Carotid Artery Stenting* (CAS) dalam menekan angka stroke periprosedural, khususnya pada pasien berusia lanjut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menunda endarterektomi karotis lebih dari 4–12 minggu menghilangkan periode manfaat tertinggi pencegahan stroke berulang, karena risiko stroke iskemik ulang paling tinggi terjadi dalam 2 minggu pertama pasca-TIA.",
+        "B": "BENAR. Pada pasien stenosis arteri karotis interna simtomatik (70–99% kriteria NASCET) tanpa kontraindikasi bedah (tidak ada leher pasca-radiasi, paralisis pita suara kontralateral, atau risiko jantung berat), Carotid Endarterectomy (CEA) yang dikerjakan dini dalam 14 hari sejak awitan gejala bersama terapi medikamentosa optimal merupakan standar emas untuk menurunkan risiko stroke mayor berulang secara bermakna.",
+        "C": "SALAH. Pemberian antikoagulan penuh warfarin bukanlah terapi pilihan pada stenosis karotis aterosklerotik simtomatik dan tidak lebih efektif dibandingkan antiplatelet plus revaskularisasi.",
+        "D": "SALAH. Carotid Artery Stenting (CAS) pada pasien usia lanjut umumnya memiliki angka kejadian stroke periprosedural yang lebih tinggi dibandingkan CEA dan diutamakan bagi pasien dengan risiko bedah tinggi atau anatomi leher sulit (pasca-radiasi/operasi leher sebelumnya).",
+        "E": "SALAH. Terapi medikamentosa tunggal tanpa revaskularisasi hanya direkomendasikan pada stenosis <50% atau oklusi total kronis arteri karotis interna, bukan pada stenosis simtomatik 80%."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 42 tahun mengalami fraktur ramus pubis kiri akibat tertimpa material bangunan dan datang dengan keluhan hematuria makroskopik. Uretrografi retrograd menunjukkan uretra intak. Selanjutnya dilakukan CT sistografi yang memperlihatkan ekstravasasi kontras berbentuk nyala api (flame-shaped) terbatas di ruang Retzius perivesika, tanpa melibatkan leher buli, rektum, maupun tusukan fragmen tulang ke dalam lumen buli. Kondisi hemodinamik pasien stabil dan tidak ada cedera intraabdomen lain. Bagaimana tata laksana urologi yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Laparotomi eksplorasi cito untuk penjahitan primer dinding buli anterior",
+        "B": "Pemasangan kateter Foley dengan protokol penjepitan (bladder training) tiap 2 jam sejak hari pertama",
+        "C": "Pemberian antikolinergik dan pelepasan kateter uretra setelah 48 jam apabila urin sudah jernih",
+        "D": "Fiksasi interna fraktur ramus pubis secara darurat sekaligus repair dinding buli terbuka",
+        "E": "Drainase kontinu dengan kateter uretra berdiameter besar selama 10–14 hari diikuti sistografi kontrol"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Ruptur buli ekstraperitoneal terjadi pada sekitar 80–90% kasus cedera tumpul buli dan berkaitan erat dengan fraktur cincin pelvis. Pada CT sistografi, cedera ini menunjukkan gambaran ekstravasasi kontras berbentuk nyala api (flame-shaped) atau bergaris yang terlokalisasi di ruang perivesika (ruang Retzius) tanpa memasuki rongga peritoneum. Selama tidak terdapat indikasi bedah—seperti fragmen tulang yang menonjol ke lumen buli, keterlibatan leher buli, cedera rektum/vagina penyerta, atau pasien tidak menjalani laparotomi untuk cedera lain—tata laksana bakunya adalah drainase kontinu menggunakan kateter uretra ukuran besar (18–20 Fr). Kateter dipertahankan selama 10–14 hari agar defek menutup sempurna, dan pelepasan hanya boleh dilakukan setelah sistografi kontrol membuktikan tidak ada lagi kebocoran.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Laparotomi eksplorasi segera tidak diindikasikan pada ruptur buli ekstraperitoneal sederhana tanpa cedera organ intraabdomen, keterlibatan leher buli, atau tusukan fragmen tulang pelvis.",
+        "B": "SALAH. Penjepitan (klem) kateter setiap 2 jam akan meningkatkan tekanan intravesika secara siklik, menghambat penyembuhan defek dinding buli, dan memperbanyak ekstravasasi urin ke ruang Retzius.",
+        "C": "SALAH. Kateterisasi tidak boleh dilepas dalam 48 jam sebelum penyembuhan dinding buli terkonfirmasi melalui sistografi karena robekan akan terbuka kembali.",
+        "D": "SALAH. Operasi reduksi terbuka fraktur ramus pubis semata-mata untuk menjahit robekan ekstraperitoneal yang tidak kompleks tidak diperlukan dan justru berisiko melepaskan tamponade hematom pelvis.",
+        "E": "BENAR. Ruptur buli ekstraperitoneal murni tanpa komplikasi dapat sembuh secara spontan dengan drainase kontinu menggunakan kateter Foley berdiameter besar selama 10–14 hari, kemudian dikonfirmasi dengan sistografi sebelum kateter dilepas."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang remaja laki-laki berusia 15 tahun dibawa ke IGD dengan keluhan nyeri perut kanan bawah mendadak yang disertai mual dan dua kali muntah sejak 3 jam lalu. Pada pemeriksaan fisik, pasien tampak gelisah, suhu 36,9°C, dan nyeri tekan perut kanan bawah minimal tanpa defans muskular. Pemeriksaan genitalia menunjukkan hemiskrotum kanan sedikit bengkak dan kemerahan, testis kanan terletak lebih tinggi dengan aksis horizontal, refleks kremaster kanan menghilang, dan nyeri tidak berkurang saat skrotum diangkat ke arah kranial. Manakah langkah penatalaksanaan selanjutnya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan antibiotik spektrum luas intravena disertai elevasi skrotum dan kompres dingin",
+        "B": "Melakukan USG Doppler skrotum cito terlebih dahulu untuk memastikan tidak adanya aliran darah intratestikular",
+        "C": "Mempersiapkan apendektomi emergensi karena keluhan awal berupa nyeri perut kanan bawah dan muntah",
+        "D": "Melakukan detorsi manual arah medial ke lateral lalu memulangkan pasien bila nyeri mereda",
+        "E": "Melakukan eksplorasi skrotum emergensi tanpa menunda pencitraan untuk detorsi dan orkidopeksi bilateral"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Torsio testis pada remaja sering kali menimbulkan keluhan awal berupa nyeri abdomen bawah disertai mual dan muntah akibat persarafan otonom bersama melalui pleksus seliakus, sehingga kerap menyerupai apendisitis akut. Kehadiran letak testis yang tinggi dan melintang (bell-clapper deformity), hilangnya refleks kremaster, serta tanda Prehn negatif memberikan probabilitas klinis sangat tinggi dengan skor TWIST >= 5. Pada kelompok risiko tinggi yang masih berada dalam periode emas (< 6 jam dari awitan), eksplorasi bedah segera tidak boleh ditunda oleh pemeriksaan USG Doppler. Eksplorasi bertujuan mengembalikan perfusi secepatnya serta melakukan fiksasi (orkidopeksi) pada kedua testis karena kelainan anatomis tunika vaginalis umumnya bersifat bilateral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Terapi antibiotik empiris dan elevasi skrotum merupakan tata laksana untuk epididimo-orkitis akut, sedangkan pada pasien ini tanda klinis (refleks kremaster negatif, elevasi skrotum tidak mengurangi nyeri, testis horizontal) sangat mengarah ke torsio testis.",
+        "B": "SALAH. Penundaan tindakan untuk menunggu pemeriksaan USG Doppler pada pasien dengan probabilitas klinis sangat tinggi (skor TWIST >= 5) tidak dianjurkan karena dapat memperpanjang waktu iskemia dan menurunkan angka salvabilitas testis.",
+        "C": "SALAH. Apendektomi laparoskopik tidak diindikasikan karena nyeri perut bawah pada remaja sering merupakan nyeri alih (referred pain) akibat iritasi pleksus otonom dari torsio funikulus spermatikus.",
+        "D": "SALAH. Detorsi manual dapat dicoba sementara di IGD sebagai jembatan terapi sambil mempersiapkan ruang operasi, namun tidak menggantikan kewajiban eksplorasi skrotum dan orkidopeksi bilateral untuk mencegah rekurensi akibat deformitas bell-clapper.",
+        "E": "BENAR. Skor TWIST pasien bernilai tinggi (pembengkakan skrotum, konsistensi keras, hilangnya refleks kremaster, letak testis tinggi, dan mual muntah) dalam periode emas (< 6 jam), sehingga eksplorasi skrotum cito disertai detorsi dan orkidopeksi bilateral merupakan langkah yang paling tepat tanpa menunggu pencitraan tambahan."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 20 tahun menjalani eksplorasi skrotum emergensi karena torsio testis kanan yang telah berlangsung selama 22 jam. Saat tunika vaginalis dibuka, ditemukan funikulus spermatikus terpuntir 720 derajat dengan testis berwarna ungu kehitaman. Setelah dilakukan detorsi dan testis dibungkus kasa NaCl 0,9% hangat selama 15 menit, warna jaringan tetap hitam; insisi kecil pada tunika albuginea tidak mengeluarkan darah segar sama sekali. Tindakan operatif definitif apa yang harus dikerjakan ahli bedah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetap melakukan orkidopeksi dekstra dengan harapan pemulihan parsial parenkim serta fiksasi sinistra",
+        "B": "Melakukan orkiektomi dekstra disertai orkidopeksi profilaksis pada testis sinistra",
+        "C": "Melakukan orkiektomi dekstra saja tanpa memanipulasi hemiskrotum sinistra yang asimtomatik",
+        "D": "Menutup luka skrotum setelah detorsi dan merencanakan evaluasi USG Doppler ulang 24 jam kemudian",
+        "E": "Melakukan orkiektomi dekstra disertai pemasangan prostesis silikon testis segera dalam satu tahap"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Angka salvabilitas testis pada torsio funikulus spermatikus menurun drastis setelah melewati 12 hingga 24 jam akibat infark hemoragik dan nekrosis koagulatif parenkim. Penilaian viabilitas intraoperatif dilakukan setelah detorsi lengkap, pembungkusan testis menggunakan kasa NaCl 0,9% hangat selama 10–15 menit, serta uji perdarahan melalui insisi kecil pada tunika albuginea. Apabila tidak tampak kembalinya perfusi arteri maupun perbaikan warna jaringan, testis yang nekrotik harus diangkat (orkiektomi) guna menghindari pembentukan antibodi antisperma yang dapat mengganggu fertilitas di sisi sehat serta mencegah fokus infeksi sekunder. Karena kelainan insersi tinggi tunika vaginalis (bell-clapper deformity) bersifat bilateral pada mayoritas kasus, orkidopeksi pada testis kontralateral wajib dikerjakan pada operasi yang sama.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mempertahankan dan memfiksasi testis yang sudah nekrotik berisiko tinggi memicu infeksi skrotum berat, nyeri kronis, dan kerusakan sawar darah-testis yang merusak spermatogenesis testis kontralateral.",
+        "B": "BENAR. Testis yang tetap hitam tanpa perbaikan warna atau perdarahan aktif setelah detorsi, penghangatan, dan insisi tunika albuginea dinyatakan non-viabel, sehingga harus dilakukan orkiektomi untuk mencegah pembentukan antibodi antisperma serta orkidopeksi kontralateral untuk mencegah torsio berulang.",
+        "C": "SALAH. Melakukan orkiektomi unilateral tanpa fiksasi sisi kontralateral membiarkan testis kiri yang sehat tetap berisiko tinggi mengalami torsio akibat kelainan anatomi bell-clapper yang hampir selalu bilateral.",
+        "D": "SALAH. Penutupan skrotum dengan rencana evaluasi ulang tidak masuk akal pada testis nekrotik dan justru menunda eradikasi jaringan mati serta proteksi testis kontralateral.",
+        "E": "SALAH. Insersi prostesis testis secara bersamaan saat eksplorasi kasus torsio terinfeksi atau nekrosis akut meningkatkan risiko infeksi prostesis dan umumnya ditunda secara elektif."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki 30 tahun dibawa ke IGD karena tidak sadarkan diri setelah mengalami kecelakaan 1 jam yang lalu. Saat kejadian pasien pingsan, kemudian sadar kembali dan saat ini kembali tidak sadarkan diri. GCS 10. Pemeriksaan tanda vital : TD 170/110 mmHg, N 55x/menit, P 28x/menit irregular, S 37 C. Pemeriksaan neurologis didapatkan pupil anisokor 3 mm/1 mm. Pemeriksaan penunjang CT scan dengan kesimpulan terdapar gambaran lenticular shaped. Dokter memutuskan untuk melakukan operasi pada pasien. Apakah yang menjadi pertimbangan untuk dilakukan terapi operatif ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amnesia retrograde > 30 menit",
+        "B": "Usia pasien 70 tahun",
+        "C": "Midline shift 2 mm",
+        "D": "Tanda herniasi otak",
+        "E": "Ketebalan 18 mm"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Tanda herniasi otak). Ringkasan klinis: K L A S I F I K A S I ETIOLOGI KLINIS CT SCAN Pecahnya arteri meningea media Lucid Interval : ;  Ada periode dimana pasien trauma → pingsan → sadar → pingsan lagi / penurunan kesadaran ;  EDH akut <48 jam,subakut 2- 13 hari, kronis >13 hari Tampak lesi hiperdens berbentuk binkonveks atau lentikuler EPIDURAL HAEMATOMA 3B Sumber : ATLS. 2017. Advanced Trauma Life Support 9th Edition. American College of Surgeons Caceres JA, Goldstein JN. Intracranial hemorrhage. Emerg Med Clin North Am. 2012;30(3):771–794.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Amnesia retrograde > 30 menit kurang tepat karena Indikasi CT Scan kepala.",
+        "B": "SALAH. Usia pasien 70 tahun kurang tepat karena Indikasi CT Scan kepala (usia > 65 tahun).",
+        "C": "SALAH. Midline shift 2 mm kurang tepat karena Indikasi operasi jika midline shift > 5 mm.",
+        "D": "BENAR. Tanda herniasi otak merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Ketebalan 18 mm kurang tepat karena Volume 15 cc Indikasi operasi jika volume massa > 25 cc."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang atlet gulat berusia 21 tahun datang dengan furunkel berulang dan abses multipel yang nyeri di paha serta lengan sejak 2 minggu terakhir. Setelah dilakukan insisi dan drainase, hasil kultur pus menunjukkan pertumbuhan Staphylococcus aureus resisten metisilin (MRSA). Pada uji difusi cakram Kirby-Bauer, penempatan cakram eritromisin berdekatan dengan cakram klindamisin menghasilkan pendataran zona hambat klindamisin membentuk huruf \"D\" di sisi yang menghadap cakram eritromisin. Bagaimana interpretasi hasil laboratorium tersebut dalam menentukan terapi antibiotik oral pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terjadi sinergisme farmakodinamik antara makrolid dan linkosamid sehingga kombinasi eritromisin-klindamisin menjadi pilihan utama.",
+        "B": "Klindamisin tetap efektif penuh secara in vivo sebagai monoterapi karena resistensi eritromisin dimediasi oleh pompa efluks gen msrA.",
+        "C": "Hasil menunjukkan kontaminasi spesimen oleh Staphylococcus epidermidis sehingga uji kepekaan harus diulang dari kultur darah.",
+        "D": "Terdapat resistensi klindamisin terinduksi akibat ekspresi gen erm sehingga klindamisin harus dihindari dan diganti dengan kotrimoksazol atau doksisiklin.",
+        "E": "Bakteri memproduksi beta-laktamase spektrum luas yang menginaktivasi linkosamid sehingga hanya sefalosporin generasi kelima yang dapat diberikan."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pada isolat Staphylococcus aureus (termasuk MRSA) yang tampak resisten terhadap eritromisin namun masih sensitif terhadap klindamisin pada uji cakram standar, wajib dilakukan uji zona D (D-test). Pendataran zona hambat klindamisin di sisi yang menghadap cakram eritromisin menandakan adanya resistensi klindamisin terinduksi (fenotipe iMLSB) akibat ekspresi gen erm yang memetilasi subunit ribosom 23S. Penggunaan klindamisin secara klinis pada pasien dengan D-test positif berisiko memicu seleksi mutan resisten konstitutif selama pengobatan sehingga menyebabkan kegagalan terapi. Oleh karena itu, klindamisin harus dihindari dan diganti dengan agen oral aktif lain untuk MRSA komunitas seperti trimetoprim-sulfametoksazol (kotrimoksazol) atau doksisiklin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Zona mendatar berbentuk huruf D menandakan antagonisme/induksi resistensi terhadap klindamisin oleh eritromisin, bukan sinergisme farmakodinamik.",
+        "B": "SALAH. Pompa efluks gen msrA hanya memberikan resistensi terhadap makrolid tanpa menginduksi resistensi klindamisin (D-test negatif), berbeda dengan temuan zona D positif pada kasus ini.",
+        "C": "SALAH. Fenomena D-test adalah uji standar untuk mendeteksi resistensi terinduksi pada S. aureus, bukan tanda kontaminasi spesimen oleh S. epidermidis.",
+        "D": "BENAR. D-test positif mengindikasikan resistensi klindamisin terinduksi melalui metilasi rRNA 23S yang disandi gen erm sehingga klindamisin berisiko tinggi gagal secara klinis dan harus diganti dengan kotrimoksazol atau doksisiklin.",
+        "E": "SALAH. Enzim beta-laktamase menghidrolisis cincin beta-laktam pada penisilin/sefalosporin dan tidak menginaktivasi klindamisin yang merupakan golongan linkosamid."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Tn. B usia 40 tahun datang ke IGD RS dengan keluhan nyeri hebat pada mata kiri. Keluhan disertai mata merah, penurunan tajam penglihatan, serta fotofobia. Pasien baru saja pulang dari RS yang sama setelah operasi katarak 3 hari yang lalu. Keluhan dirasakan semakin hari semakin memberat. Riwayat trauma disangkal. Dalam pemeriksaan fisik didapatkan TD 130/70 mmHg, HR 81 x/menit, RR 20 x/menit, suhu afebris. Pada pemeriksaan oftalmologi didapatkan VOS NLP (+), palpebra edema (+), hiperemis (+), kemosis (+), edema kornea (+), hipopion (+), gerak bola mata masih dalam batas normal, nyeri (-). Pemeriksaan visus sulit dilakukan. Apa diagnosis dan tatalaksana yang tepat untuk pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Endoftalmitis dan Antibiotik-Kortikosteroid Intravitreal",
+        "B": "Endoftalmitis dan Antibiotik-Kortikosteroid Topikal",
+        "C": "Endoftalmitis dan Antibiotik-Kortikosteroid Sistemik",
+        "D": "Panoftalmitis dan Antibiotik-Kortikosteroid Intravitreal",
+        "E": "Panoftalmitis dan Antibiotik-Kortikosteroid Sistemik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pascaoperasi katarak 3 hari lalu mengalami nyeri hebat, kemosis, edema kornea, hipopion, dan penurunan visus hingga tidak ada persepsi cahaya, sementara gerak bola mata masih bebas tanpa nyeri gerak, yang menegakkan diagnosis endoftalmitis akut pascaoperasi. Berbeda dengan panoftalmitis yang melibatkan kapsula Tenon dan jaringan orbita sehingga membatasi gerak bola mata, infeksi pada endoftalmitis masih terbatas pada rongga intraokular. Tatalaksana darurat berupa pemberian antibiotik dan kortikosteroid intravitreal (seperti vankomisin dan seftazidim disertai deksametason) serta pertimbangan vitrektomi pars plana segera.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Nyeri hebat, hipopion, kemosis, dan penurunan visus drastis pascaoperasi katarak dengan gerak bola mata masih normal menunjukkan endoftalmitis akut yang membutuhkan injeksi antibiotik dan kortikosteroid intravitreal segera.",
+        "B": "SALAH. Tetes mata topikal tidak mampu menembus segmen posterior mata secara adekuat untuk mengeradikasi bakteri penyebab endoftalmitis pascaoperasi.",
+        "C": "SALAH. Antibiotik dan kortikosteroid sistemik saja memiliki penetrasi intraokular yang buruk untuk mengatasi infeksi akut di dalam kavum vitreus.",
+        "D": "SALAH. Panoftalmitis melibatkan seluruh lapisan bola mata hingga jaringan orbita sehingga ditandai oleh keterbatasan dan nyeri saat menggerakkan bola mata serta proptosis.",
+        "E": "SALAH. Diagnosis tidak mengarah ke panoftalmitis karena pergerakan bola mata masih baik tanpa nyeri gerak, dan terapi definitif utamanya memerlukan jalur intravitreal."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 34 tahun dibawa ke IGD setelah jatuh dari perancah bangunan setinggi 6 meter dengan wajah menghantam beton. Pemeriksaan menunjukkan mobilitas abnormal pada seluruh sepertiga tengah wajah (Le Fort III), ekimosis periorbital bilateral, perdarahan masif dari rongga mulut dan hidung, serta cairan bening bercampur darah menetes dari telinga kiri. Dua kali upaya intubasi endotrakeal oleh dokter terlatih gagal akibat perdarahan hebat yang menutupi lapang pandang dan distorsi anatomi. Ventilasi dengan bag-valve-mask dua tangan gagal mengembangkan dada, sedangkan SpO2 terus turun dari 82% menjadi 71%. Langkah penatalaksanaan jalan napas selanjutnya yang paling tepat adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memasang nasopharyngeal airway bilateral untuk memintas sumbatan lidah dan darah di orofaring",
+        "B": "Melakukan krikotiroidotomi bedah segera melalui membran krikotiroid dengan kanula trakea ukuran 6,0 mm",
+        "C": "Melakukan krikotiroidotomi jarum ukuran 14G sebagai jalan napas definitif jangka panjang pada pasien ini",
+        "D": "Mengulang pemberian rokuronium dan mencoba intubasi laringoskopi direk untuk ketiga kalinya oleh operator yang sama",
+        "E": "Memasang perangkat supraglotis (i-gel/LMA) sambil melanjutkan ventilasi tekanan positif berkecepatan tinggi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Fraktur maksilofasial kompleks seperti Le Fort III yang disertai perdarahan hebat orofaring sering kali mengakibatkan kegagalan ventilasi kantung-katup-sungkup dan kegagalan visualisasi glotis saat laringoskopi. Ketika tanda fraktur basis kranii juga ditemukan berupa ekimosis periorbital dan otorea cairan serebrospinal, penggunaan jalan napas nasofaringeal harus dihindari agar pipa tidak masuk ke intrakranial melalui defek lamina kribrosa. Dalam situasi cannot intubate, cannot oxygenate pada pasien dewasa, pedoman ATLS menginstruksikan konversi segera menuju krikotiroidotomi bedah sebelum terjadi henti jantung hipoksik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nasopharyngeal airway dikontraindikasikan secara absolut pada fraktur basis kranii (raccoon eyes, otorea jernih) karena berisiko menembus lamina kribrosa dan masuk ke ruang intrakranial.",
+        "B": "BENAR. Pada pasien dewasa dengan skenario cannot intubate, cannot oxygenate akibat fraktur maksilofasial berat (Le Fort III) dan kecurigaan fraktur basis kranii, krikotiroidotomi bedah merupakan prosedur jalan napas penyelamat (rescue airway) yang paling cepat dan definitif.",
+        "C": "SALAH. Krikotiroidotomi jarum hanya bersifat sementara selama 30–45 menit, rentan menyebabkan hiperkapnia berat (asidosis respiratorik), dan tidak direkomendasikan sebagai pilihan utama pada pasien dewasa apabila akses bedah tersedia.",
+        "D": "SALAH. Pemberian dosis ulang pelumpuh otot untuk percobaan laringoskopi ketiga memperpanjang periode apnea hipoksik dan meningkatkan mortalitas pada skenario cannot intubate, cannot oxygenate (CICO).",
+        "E": "SALAH. Memasang sungkup Laryngeal Mask Airway pada pasien dengan perdarahan orofaring masif dan trismus tidak menjamin proteksi aspirasi serta gagal membuka sumbatan akibat deformitas tulang wajah berat."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 64 tahun yang dirawat karena stroke iskemik mengalami pembengkakan dan nyeri hebat pada ujung penis sejak 10 jam setelah pemasangan kateter uretra. Pada pemeriksaan fisik, preputium tampak tertarik di belakang sulkus korona, membentuk cincin konstriksi ketat; glans penis tampak sangat edematosa, tegang, dan mulai berwarna kebiruan gelap. Dokter telah melakukan blok saraf dorsalis penis, mengompres glans dengan kasa hipertonik manitol, serta mencoba reduksi manual selama 10 menit namun preputium tetap tidak dapat dikembalikan. Apakah tindakan segera yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menjadwalkan sirkumsisi lengkap segera di kamar operasi saat jaringan masih edematosa",
+        "B": "Mengulangi kompres es disertai salep kortikosteroid poten dan observasi selama 6 jam",
+        "C": "Melakukan insisi dorsal (dorsal slit) emergensi pada cincin konstriksi di bawah anestesi blok lokal",
+        "D": "Melakukan aspirasi darah dari glans penis menggunakan jarum berukuran 18G untuk dekompresi",
+        "E": "Mencabut kateter Foley segera agar edema preputium dapat berkurang secara spontan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Parafimosis merupakan kegawatdaruratan urologi akibat terperangkapnya preputium yang tertarik ke proksimal di belakang sulkus korona, membentuk cincin konstriksi yang menyumbat drainase vena dan limfatik glans penis. Kongesti vena progresif menyebabkan pembengkakan berat, peningkatan tekanan kompartemen distal, dan berakhir pada iskemia arteri serta nekrosis glans bila tidak segera direduksi. Bila upaya awal meliputi analgesik blok saraf dorsalis penis, agen osmotik (seperti gula pasir atau manitol), dan kompresi manual tetap gagal, tindakan yang paling aman dan cepat adalah dorsal slit pada cincin konstriksi. Sirkumsisi formal sebaiknya ditunda hingga edema dan proses inflamasi akut mereda sepenuhnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Sirkumsisi lengkap secara langsung saat preputium masih mengalami edema berat, iskemia, atau nekrosis berisiko menimbulkan komplikasi penyembuhan luka dan kehilangan jaringan kulit penis berlebih.",
+        "B": "SALAH. Kompres dingin dan salep steroid topikal tidak cukup untuk membebaskan cincin konstriksi fibrotik yang sudah mengancam viabilitas glans setelah terapi osmotik dan reduksi manual gagal.",
+        "C": "BENAR. Ketika reduksi manual gagal dilakukan meskipun telah diberikan anestesi blok dorsalis penis dan terapi osmotik, pembebasan cincin konstriksi secara bedah melalui insisi dorsal (dorsal slit) wajib dilakukan segera untuk mengembalikan aliran vena dan mencegah nekrosis glans.",
+        "D": "SALAH. Pungsi atau aspirasi glans merupakan prosedur untuk kondisi tertentu pada priapismus (shunt distal), bukan untuk membebaskan cincin jeratan pada parafimosis.",
+        "E": "SALAH. Pelepasan kateter memang perlu dievaluasi bila memungkinkan, namun hal itu tidak membebaskan jeratan cincin preputium dan justru dapat menambah trauma mukosa uretra saat edema hebat."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 40 tahun dirawat di unit luka bakar pada hari ke-3 akibat luka bakar derajat II dalam dan III seluas 45% TBSA, termasuk pada kedua daun telinga. Untuk menembus eskar tebal dan mencegah kondritis aurikula, tim memilih antimikroba topikal spesifik yang dioleskan dua kali sehari pada seluruh area luka bakar. Pada hari ke-4, pasien menjadi takipnea (RR 32 kali/menit) dengan foto toraks bersih, sementara AGD dan elektrolit menunjukkan pH 7,24, PaCO2 24 mmHg, HCO3- 10 mEq/L, Na+ 138 mEq/L, K+ 4,1 mEq/L, Cl- 114 mEq/L, dan laktat 1,4 mmol/L. Agen topikal apakah yang paling mungkin menyebabkan kelainan ini serta bagaimana penanganannya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Leukopenia dan asidosis akibat penggunaan silver sulfadiazin; ganti ke larutan silver nitrate 0,5%",
+        "B": "Inhibisi enzim karbonat anhidrase akibat penggunaan mafenide acetate; hentikan dan ganti agen topikal ke silver sulfadiazin atau salep antimikroba lain",
+        "C": "Methemoglobinemia dan hipokloremia akibat penggunaan silver nitrate 0,5%; berikan metilen biru IV segera",
+        "D": "Toksisitas yodium sistemik akibat kompres povidone-iodine; lakukan hemodialisis darurat",
+        "E": "Nefrotoksisitas tubulus distal akibat penggunaan basitrasin topikal luas; berikan infus natrium bikarbonat kontinu tanpa mengganti balutan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pemilihan antimikroba topikal pada luka bakar luas memiliki profil penetrasi eskar dan toksisitas sistemik yang berbeda. Mafenide acetate unggul dalam menembus eskar tebal maupun jaringan avaskular seperti kartilago daun telinga untuk mencegah kondritis supuratif, tetapi metabolit dan senyawa induknya menghambat enzim karbonat anhidrase di tubulus ginjal. Efek ini mengakibatkan pembuangan bikarbonat lewat urin dan timbulnya asidosis metabolik hiperkloremik dengan celah anion normal (AG = 138 - [114 + 10] = 14 mEq/L) yang dikompensasi dengan takipnea berat, sehingga memerlukan penghentian dan penggantian agen topikal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Silver sulfadiazin memang sering menyebabkan leukopenia/neutropenia transien, namun tidak menghambat karbonat anhidrase maupun menyebabkan asidosis metabolik hiperkloremik non-anion gap.",
+        "B": "BENAR. Mafenide acetate (Sulfamylon) memiliki penetrasi eskar terbaik (sangat baik untuk mencegah kondritis telinga pada luka bakar), tetapi merupakan inhibitor kuat enzim karbonat anhidrase. Penyerapan sistemik obat ini menghambat reabsorpsi bikarbonat di tubulus proksimal ginjal, sehingga menyebabkan asidosis metabolik hiperkloremik non-anion gap (NAGMA) yang memicu hiperventilasi kompensatorik; penghentian atau penggantian agen topikal adalah langkah kausalnya.",
+        "C": "SALAH. Silver nitrate 0,5% adalah larutan hipotonik yang menarik elektrolit keluar luka sehingga menyebabkan hiponatremia, hipokalemia, hipokloremia, serta risiko methemoglobinemia, bukan asidosis hiperkloremik.",
+        "D": "SALAH. Povidone-iodine topikal luas dalam jangka waktu lama berisiko memicu disfungsi tiroid atau toksisitas yodium dan asidosis laktat anion gap tinggi pada pasien gagal ginjal, bukan asidosis hiperkloremik murni akibat inhibisi karbonat anhidrase.",
+        "E": "SALAH. Basitrasin salep merupakan antibiotik polipeptida topikal yang umum digunakan pada luka bakar wajah superfisial tanpa risiko inhibisi karbonat anhidrase atau gangguan asam-basa sistemik."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang bayi laki-laki berusia 10 bulan dengan berat badan 10 kg dibawa segera ke IGD setelah tersiram air mendidih beberapa menit sebelumnya. Pada pemeriksaan ditemukan luka bakar derajat II dalam meliputi seluruh kepala dan leher serta seluruh trunkus anterior (menggunakan proporsi pediatrik: kepala-leher 18%, trunkus anterior 18%). Pasien tidak mengalami trauma inhalasi dan belum mendapatkan cairan infus sebelumnya. Bagaimanakah regimen terapi cairan selama 8 jam pertama dan target diuresis yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ringer Laktat 67,5 mL/jam saja selama 8 jam pertama dengan target diuresis 0,5 mL/kgBB/jam",
+        "B": "Ringer Laktat 90 mL/jam saja selama 8 jam pertama tanpa cairan berdekstrosa dengan target diuresis 0,5 mL/kgBB/jam",
+        "C": "Ringer Laktat 90 mL/jam selama 8 jam pertama tanpa cairan rumatan tambahan dengan target diuresis 1,0 mL/kgBB/jam",
+        "D": "Dekstrosa 10% dalam air 132 mL/jam sebagai cairan resusitasi tunggal dengan target diuresis 2,0 mL/kgBB/jam",
+        "E": "Ringer Laktat 90 mL/jam ditambah cairan rumatan D5 0,45% NaCl 42 mL/jam selama 8 jam pertama dengan target diuresis 1,0 mL/kgBB/jam"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Proporsi luas permukaan tubuh bayi dan anak kecil berbeda dari dewasa menurut grafik Lund-Browder karena ukuran kepala relatif jauh lebih besar (sekitar 18% pada bayi <1 tahun) dan ekstremitas bawah lebih kecil. Dengan total 36% TBSA (kepala-leher 18% + trunkus anterior 18%), resusitasi Parkland menghasilkan kebutuhan 1.440 mL Ringer Laktat dalam 24 jam, yakni 720 mL (90 mL/jam) pada 8 jam pertama. Selain cairan resusitasi isotonik, anak dengan berat badan <20–30 kg wajib mendapatkan cairan rumatan mengandung dekstrosa (D5 0,45% NaCl sesuai rumus Holliday-Segar 100 mL/kg/24 jam ≈ 42 mL/jam) guna mencegah hipoglikemia akibat rendahnya cadangan glikogen hepar, serta dievaluasi dengan target diuresis pediatrik 1 mL/kgBB/jam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada bayi berusia <2 tahun (BB 10 kg), estimasi luas kepala-leher menurut modifikasi Lund-Browder adalah sekitar 18–19% (bukan 9% seperti dewasa), dan target diuresis anak adalah 1 mL/kgBB/jam, bukan 0,5 mL/kgBB/jam.",
+        "B": "SALAH. Menghilangkan cairan rumatan berdekstrosa pada bayi <20 kg dengan luka bakar luas menempatkan pasien pada risiko tinggi hipoglikemia berat akibat cadangan glikogen hepar yang sangat terbatas, sementara target diuresis 0,5 mL/kgBB/jam terlalu rendah untuk pediatrik.",
+        "C": "SALAH. Jumlah 720 mL/8 jam (90 mL/jam) sudah tepat untuk resusitasi Parkland, tetapi anak usia 10 bulan membutuhkan cairan rumatan tambahan berbasis glukosa (seperti D5 0,45% NaCl sesuai rumus Holliday-Segar) serta target diuresis minimal 1 mL/kgBB/jam.",
+        "D": "SALAH. Pemberian dekstrosa 10% secara tunggal sebagai cairan resusitasi dengan laju 130 mL/jam akan menyebabkan hiperglikemia osmotik, diuresis osmotik yang menipu evaluasi perfusi ginjal, dan hiponatremia berat.",
+        "E": "BENAR. Pada bayi usia 10 bulan (BB 10 kg), kepala-leher bernilai 18% dan trunkus anterior 18% (total 36% TBSA). Kebutuhan Parkland = 4 × 10 × 36 = 1.440 mL RL/24 jam (720 mL pada 8 jam pertama = 90 mL/jam), ditambah cairan rumatan Holliday-Segar untuk 10 kg pertama (100 mL/kg/hari = 1.000 mL/24 jam ≈ 42 mL/jam cairan D5 0,45% NaCl) untuk mencegah hipoglikemia, dengan target diuresis pediatrik 1 mL/kgBB/jam (10 mL/jam)."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 131 Seorang pasien dirawat dengan peritonitis akibat apendisitis perforasi. Setelah dilakukan operasi, pasien masih menunjukan tanda-tanda peritonitis. Dokter bedah memutuskan pasien untuk dilakukan operasi kembali untuk mengetahui sumber penyebab peritonitis post laparatomi. Saat dilakukan laparatomi eksplorasi, dokter menemukan kasa yang tertinggal dari operasi sebelumnya. Dokter mencurigai hal tersebut yang menyebabkan peritonitis berulang pada pasien. Apa jenis kesalahan yang dilakukan oleh dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Misfeasance",
+        "B": "Malfeasance",
+        "C": "Professional misconduct",
+        "D": "Nonfeasance",
+        "E": "Lack of skill"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tertinggalnya kasa operasi (gossypiboma) di dalam rongga abdomen pasca-laparotomi yang memicu peritonitis berulang merupakan bentuk kelalaian medis dalam pelaksanaan prosedur. Tindakan operasi yang awalnya memang diindikasikan namun dikerjakan tidak sesuai standar kehati-hatian (seperti kelalaian penghitungan kasa sebelum penutupan abdomen) diklasifikasikan sebagai misfeasance. Pencegahan dilakukan dengan menerapkan daftar tilik keselamatan bedah (surgical safety checklist) dan penghitungan instrumen serta kasa secara ketat oleh tim operasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Misfeasance terjadi ketika dokter melakukan tindakan medis yang memang diindikasikan (laparotomi), tetapi dilaksanakan secara tidak cermat atau lalai sehingga meninggalkan kasa di rongga perut.",
+        "B": "SALAH. Malfeasance adalah tindakan medis ilegal atau terlarang yang sejak awal tidak dibenarkan secara hukum maupun etika profesi.",
+        "C": "SALAH. Professional misconduct merupakan pelanggaran etika atau standar profesi secara disengaja, seperti manipulasi data atau pelecehan terhadap pasien.",
+        "D": "SALAH. Nonfeasance merupakan kelalaian karena dokter tidak melakukan tindakan medis yang seharusnya wajib dikerjakan sesuai standar prosedur.",
+        "E": "SALAH. Lack of skill mengacu pada kegagalan penanganan akibat dokter tidak memiliki kompetensi atau keterampilan teknis yang dipersyaratkan."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 26 tahun dibawa ke IGD dengan keluhan nyeri tungkai bawah kanan yang terasa semakin hebat dan tidak tertahankan sejak 3 jam setelah pemasangan gips sirkular akibat fraktur tertutup tibia dekstra. Nyeri tidak mereda walaupun telah diberikan morfin intravena. Pada pemeriksaan fisik didapatkan tungkai teraba tegang dan keras, nyeri hebat saat dilakukan peregangan pasif jari-jari kaki kanan ke arah ekstensi, serta parestesia pada sela jari I–II pedis dekstra, sedangkan pulsasi arteri dorsalis pedis masih teraba. Tindakan definitif segera yang paling tepat dilakukan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pelepasan gips segera diikuti fasiotomi dekompresi",
+        "B": "Kompres dingin lokal dan observasi neurovaskular tiap 6 jam",
+        "C": "Penggantian gips sirkular dengan pembebatan elastis yang lebih kencang",
+        "D": "Pemeriksaan angiografi ekstremitas bawah cito sebelum tindakan",
+        "E": "Pemberian analgetik opioid dosis ulangan disertai elevasi ekstremitas tinggi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sindrom kompartemen akut terjadi akibat peningkatan tekanan di dalam ruang fasia tertutup yang melebihi tekanan perfusi kapiler sehingga memicu iskemia otot dan saraf. Tanda klinis terpentingnya adalah nyeri hebat yang tidak proporsional dan tidak membaik dengan opioid, nyeri saat peregangan pasif jari, kompartemen teraba tegang, serta parestesia, meskipun pulsasi arteri distal masih dapat teraba pada fase awal. Penanganan daruratnya meliputi pembukaan segera gips atau balutan sirkular diikuti fasiotomi dekompresi sebelum terjadi nekrosis jaringan permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pelepasan segera seluruh balutan atau gips yang menekan diikuti fasiotomi dekompresi darurat merupakan tata laksana definitif untuk menyelamatkan jaringan pada sindrom kompartemen akut.",
+        "B": "SALAH. Menunda tindakan hingga 6–12 jam berisiko menimbulkan nekrosis otot ireversibel dan kontraktur Volkmann.",
+        "C": "SALAH. Mempertahankan atau memperketat balutan sirkular akan memperparah iskemia kompartemen tungkai bawah.",
+        "D": "SALAH. Sindrom kompartemen akut ditegakkan secara klinis; pemeriksaan angiografi hanya membuang waktu emas (golden period) penyelamatan otot dan saraf.",
+        "E": "SALAH. Penambahan analgesik tanpa dekompresi tidak menurunkan tekanan intrakompartemen, sedangkan elevasi tinggi justru menurunkan tekanan perfusi kapiler lebih lanjut."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki 32 tahun datang ke IGD rumah sakit dengan keluhan mata kanan nyeri dan penglihatan menurun setelah terkena pukulan saat berolahraga 5 hari sebelumnya. Pasien juga mengeluhkan mata tampak merah. Pada pemeriksaan didapatkan visus mata kanan menurun, dan pemeriksaan segmen anterior menunjukkan darah di hampir seluruh bilik mata depan dengan peningkatan tekanan intraokular. Dokter mempertimbangkan evakuasi bedah karena perdarahan cukup luas dan tidak menunjukkan perbaikan dengan terapi konservatif. Apa kemungkinan hasil pemeriksaan fisik yang didapatkan ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "TIO 18 mmHg dengan perdarahan mengisi <1/3 COA",
+        "B": "Terdapat corneal blood staining disertai peningkatan TIO",
+        "C": "TIO 22 mmHg dengan perdarahan mengisi 1/3–1/2 COA",
+        "D": "Terdapat perdarahan subkonjungtiva dengan TIO dalam batas normal",
+        "E": "Terdapat edema kornea dengan perdarahan berupa microhyphema"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Terdapat corneal blood staining disertai peningkatan TIO). Ringkasan klinis: HIFEMA 3A ;  Dapat terjadi akibat trauma tumpul atau tajam, setelah operasiintraokular, spontan, leukemia, hemofilia, konsumsi obat- obatan ;  Perdarahan pada anteriorchamber/bilik mata depan Tanda ;  Slitlamp → untuk mendeteksi mikrohifema / hifema minimal yang tidak bisa dilihat dengan mata telanjang ;  TIO → komplikasi hifema Gejala ;  Pandangan kabur, visus menurun ;  Nyeri mata ;  Sensitif terhadap cahaya, fotofobia HIFEMA 3A Komplikasi ;  Glaukoma ;  Corneal blood staining ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. TIO 18 mmHg dengan perdarahan mengisi <1/3 COA kurang tepat karena TIO masih normal dan hifema tidak luas.",
+        "B": "BENAR. Terdapat corneal blood staining disertai peningkatan TIO merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. TIO 22 mmHg dengan perdarahan mengisi 1/3–1/2 COA kurang tepat karena TIO masih normal dan hifema tidak luas.",
+        "D": "SALAH. Terdapat perdarahan subkonjungtiva dengan TIO dalam batas normal kurang tepat karena Bukan indikasi terapi pembedahan.",
+        "E": "SALAH. Terdapat edema kornea dengan perdarahan berupa microhyphema kurang tepat karena Bukan indikasi terapi pembedahan."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 28 tahun datang ke IGD setelah mengalami kecelakaan motor 1 jam SMRS dan mengalami fraktur tertutup pada tulang tibia kanannya. Pasien mengeluhkan nyeri hebat yang tidak hilang meski telah diberikan analgesik . Pada pemeriksaan fisik, ditemukan bengkak yang signifikan pada tungkai bawah kanan , kulit pucat, dan tidak teraba denyut nadi dorsalis pedis . Pasien juga melaporkan adanya s ensasi kebas pada kaki kanan dan kesulitan menggerakkan jari-jarinya. Suhu kaki kanan pasien terasa lebih dingin dibandingkan kaki kiri. Tatalaksana apa yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fasciotomy",
+        "B": "Imobilisasi dengan gips",
+        "C": "Elevasi tungkai",
+        "D": "Analgesik kuat",
+        "E": "Antibiotik profilaksis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DIAGNOSIS: Sindroma Kompartemen\n\nSindroma Kompartemen\nSKDI\n3B\n● Peningkatan tekanan intrakompartemen → \ngangguan sirkulasi ke distal \n● Etio : fraktur tertutup di cruris/ antebrachii, luka bakar\nDefinisi\n● Pain\n● Pallor \n● Pulseless\n● Paresthesia\n● Paralisis \n● Poikiloterm\nManifestasi Klinis : 6P \n● Rujuk \n○ Fraktur : Fasciotomi < 6 jam \n○ Luka bakar : eskaratomi \nTata laksana",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Fasciotomy merupakan jawaban yang tepat.",
+        "B": "SALAH. Tatalaksana bila tidak ada peningkatan tekanan",
+        "C": "SALAH. Edema diakibatkan oleh peningkatan tekanan",
+        "D": "SALAH. Simptomatik saja",
+        "E": "SALAH. Atasi peningkatan tekanan terlebih dahulu"
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang pria merupakan karyawan yang mengoperasikan mesin pabrik tenun kain, selama 2 tahun bekerja tidak pernah menggunakan pelindung telinga. Beberapa hari ini pasien berobat ke klinik perusahaan karena mengalami penurunan pendengaran, terutama pada telinga kanan. Jika dilakukan pemeriksaan audiometri, hasil apa yang kemungkinan didapatkan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Maneuver Epley b) Betahistin",
+        "B": "Karhart notching pada 2000 Hz dengan gangguan hantaran udara",
+        "C": "Canalith Repositioning Procedure (CRP) d) Dix-Hallpike",
+        "D": "Karhart notching pada 4000 Hz dengan adanya air-bone gap gangguan hantaran udara",
+        "E": "Brandt-Daroff"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pekerja pabrik tenun yang terpapar bising mesin selama 2 tahun tanpa alat pelindung telinga dan mengalami penurunan pendengaran paling sesuai dengan tuli akibat bising (Noise-Induced Hearing Loss/NIHL). Paparan bising kronis merusak sel rambut luar koklea terutama di bagian basal yang paling rentan terhadap frekuensi tinggi, sehingga pemeriksaan audiometri nada murni khas menunjukkan tuli sensorineural dengan takik (acoustic notch) pada frekuensi 4000 Hz tanpa adanya air-bone gap. Tatalaksana utama bersifat pencegahan progresivitas melalui penggunaan pelindung telinga (earplug/earmuff), rotasi kerja, dan rehabilitasi alat bantu dengar bila perlu. Catatan redaksi: opsi D adalah jawaban yang paling mendekati karena merujuk pada frekuensi 4000 Hz meski terdapat kesalahan istilah pada penulisan opsi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manuver Epley dan betahistin merupakan terapi untuk BPPV dan gangguan vestibuler, bukan hasil pemeriksaan audiometri pada tuli akibat bising.",
+        "B": "SALAH. Takik (notch) pada frekuensi 2000 Hz (Carhart's notch) merupakan temuan khas pada otosklerosis dengan tuli konduktif, bukan tuli akibat bising industri (NIHL).",
+        "C": "SALAH. Canalith Repositioning Procedure (CRP) dan tes Dix-Hallpike adalah prosedur diagnostik dan terapi BPPV, bukan temuan audiometri.",
+        "D": "BENAR. Dipilih sebagai kunci terdekat karena mencantumkan penurunan tajam pada frekuensi 4000 Hz yang khas untuk tuli akibat bising (NIHL), meskipun secara istilah medis terdapat kekeliruan redaksi pada soal (NIHL berupa tuli sensorineural tanpa air-bone gap, bukan Carhart's notch ataupun gangguan hantaran udara).",
+        "E": "SALAH. Latihan Brandt-Daroff merupakan terapi rehabilitasi vestibuler untuk BPPV, bukan hasil audiometri."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pasien dirawat dengan peritonitis akibat apendisitis perforasi. Setelah dilakukan operasi, pasien masih menunjukan tanda-tanda peritonitis. Dokter bedah memutuskan pasien untuk dilakukan operasi kembali untuk mengetahui sumber penyebab peritonitis post laparatomi. Saat dilakukan laparatomi eksplorasi, dokter menemukan kasa yang tertinggal dari operasi sebelumnya. Dokter mencurigai hal tersebut yang menyebabkan peritonitis berulang pada pasien. Apa jenis kesalahan yang dilakukan oleh dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Misfeasance",
+        "B": "Malfeasance → kurang tepat, Dokter jelas melakukan tindakan yang salah/ melanggar hukum",
+        "C": "Professional misconduct → kurang tepat, kesalahan ini dilakukan dengan sengaja dokter menyalahi profesi",
+        "D": "Nonfeasance → kurang tepat, dokter seharusnya melakukan tindakan yang tepat tetapi tidak melakukannya",
+        "E": "Lack of skill → kurang tepat, kesalahan akibat kurang kemampuan SKDI 4 Submateri: Medical error"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kasus tertinggalnya benda asing berupa kasa di rongga peritoneum setelah operasi apendisitis perforasi tergolong ke dalam misfeasance. Pada kondisi ini, prosedur laparotomi memang merupakan indikasi yang tepat, tetapi pelaksanaannya mengandung kecerobohan yang membahayakan keselamatan pasien. Tatalaksana klinis segera adalah laparotomi eksplorasi untuk evakuasi kasa, pencucian rongga abdomen, dan pemberian antibiotik spektrum luas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Misfeasance adalah pelaksanaan tindakan medis yang sah dan sesuai indikasi namun dilakukan secara ceroboh atau di bawah standar kehati-hatian, seperti tertinggalnya kasa pascaoperasi.",
+        "B": "SALAH. Malfeasance berarti melakukan perbuatan melanggar hukum atau tindakan yang sama sekali tidak diindikasikan secara medis.",
+        "C": "SALAH. Professional misconduct merujuk pada pelanggaran etik atau disiplin profesi yang dilakukan secara sadar oleh tenaga medis.",
+        "D": "SALAH. Nonfeasance merupakan kegagalan atau pengabaian dokter untuk mengerjakan tindakan yang seharusnya dilakukan.",
+        "E": "SALAH. Lack of skill menunjukkan ketidakmampuan teknis atau kurangnya keahlian dokter dalam menjalankan prosedur."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki, berusia 27 tahun, dibawa temannya ke IGD dengan keluhan nyeri hebat lengan dan dadanya setelah mengalami luka bakar satu jam yang lalu. Pasien bertugas sebagai chef salah satu restoran. Saat kejadian pasien sedang memasak kemudian api menyambar dan mengenai tubuh pasien. Tanda vital didapatkan TD 100/60mmHg, HR 105kali/mnt, RR 20 kali/mnt, suhu 36.7oC. Pada pemeriksaan didapatkan BB 50kg, luka bakar tampak hiperemis, disertai bula pada seluruh lengan kanan dan dada. Derajat luka bakar dan tatalaksana yang tepat sesuai formula Baxter pada pasien adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Derajat 2a dan RL 3.600cc dalam 12 jam pertama",
+        "B": "Derajat 2b dan RL 2.700cc dalam 24 jam pertama",
+        "C": "Derajat 2b dan RL 3.600cc dalam 24 jam pertama",
+        "D": "Derajat 2a dan RL 1.800cc dalam 8 jam pertama",
+        "E": "Derajat 3 dan RL 1.800cc dalam 16 jam pertama"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Luka bakar dengan eritema, bula, dan nyeri hebat diklasifikasikan sebagai luka bakar derajat IIa (superficial partial-thickness), dengan luas luka bakar menggunakan Rule of Nines sebesar 18% (seluruh lengan kanan 9% dan dada 9%). Berdasarkan formula Baxter/Parkland (4 mL x BB x %TBSA), total kebutuhan cairan resusitasi dalam 24 jam pertama adalah 4 x 50 x 18 = 3.600 cc Ringer Laktat. Pemberian dilakukan dengan memberikan 50% total volume (1.800 cc) pada 8 jam pertama terhitung sejak waktu kejadian luka bakar dan 50% sisanya dalam 16 jam berikutnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada formula Baxter, separuh total kebutuhan cairan (1.800 cc) diberikan dalam 8 jam pertama sejak kejadian luka bakar, bukan 3.600 cc dalam 12 jam pertama.",
+        "B": "SALAH. Luka bakar hiperemis dengan bula merupakan derajat IIa, dan total cairan untuk luas luka bakar 18% pada BB 50 kg adalah 3.600 cc dalam 24 jam, bukan 2.700 cc.",
+        "C": "SALAH. Luka bakar derajat IIb tampak pucat atau keputihan dengan nyeri berkurang akibat kerusakan pleksus saraf dermis dalam, berbeda dengan gambaran hiperemis pada pasien ini.",
+        "D": "BENAR. Luka bakar hiperemis disertai bula dan nyeri hebat merupakan derajat IIa dengan luas 18% (lengan kanan 9% + dada 9%), sehingga kebutuhan cairan Baxter = 4 x 50 x 18 = 3.600 cc/24 jam, dan setengahnya (1.800 cc) diberikan dalam 8 jam pertama.",
+        "E": "SALAH. Luka bakar derajat 3 tampak putih/hangus (eskar) tanpa bula dan tidak nyeri, serta separuh cairan diberikan dalam 8 jam pertama bukan 16 jam pertama."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 35 tahun datang ke IGD setelah mengalami kecelakaan motor dan kaki kanan tertimpa motor. Pasien mengeluhkan nyeri hebat pada kaki bawah kanan hingga tidak dapat digerakkan. Pada PF ditemukan deformitas (+) pada cruris dextra , edema (+), nyeri tekan (+), arteri dorsalis pedis teraba kuat angkat. Rontgen menunjukkan fraktur tertutup komplit pada 1/3 medial os tibia dextra. Dokter kemudian melakukan imobilisasi dengan balut bidai. Satu jam kemudian, pasien mengeluhkan nyeri bertambah hebat, disertai baal (+) di ujung-ujung jari kaki, cruris tampak pucat (+). Pulsasi arteri dorsalis pedis melemah (+). Apa tatalaksana yang paling tepat untuk kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lepas bidai dan pro fasciotomy segera",
+        "B": "Lakukan traksi untuk stabilisasi tulang",
+        "C": "Rujuk untuk ORIF segera",
+        "D": "Lepas bidai lalu koreksi ulang pemasangan bidai",
+        "E": "Berikan analgetic lalu evaluasi setelah 30 menit"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "SindromaKompartemen\n563\nPeningkatan tekanan intra kompartemen (>30 mmHg) suatu ruang anatomi tertutup yang\ndibatasi oleh dinding yang relatif kaku sehingga mengganggu sirkulasi ke distal dari\nkompartemen tersebut.\nDefinisi\n3B\n\nSindromaKompartemen\nManifestasi Klinis\n• Pain\n• Pallor\n• Pulseless\nTatalaksana\n• Menurunkan tekanan intrakompartemen\n• Non bedah (buka cast/gips)\n• Bedah : fasciotomi/eskarotomi\n• Paresthesia\n• Paralysis\n• Poikilothermia\n6P\n3B\n56\n4",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Lepas bidai dan pro fasciotomy segera merupakan jawaban yang paling tepat.",
+        "B": "SALAH. tidak tepat",
+        "C": "SALAH. bukan tatalaksana utama pada kasus sindrom kompartemen",
+        "D": "SALAH. kurang tepat",
+        "E": "SALAH. bukan tatalaksana yang paling utama, hanya untuk meringankan keluhan"
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 65 tahun datang dengan keluhan nyeri pada pinggang yang menjalar hingga ke kaki kanan, nyeri dirasakan sejak 3 tahun terakhir dan semakin memberat sejak 3 bulan teakhir. Pasien saat muda bekerja sebagai kuli angkut di pasar dan baru berhenti bekerja sekitar 3 tahun sejak nyeri pada pinggang muncul. Pasien selama ini hanya meminum obat Pereda nyeri untuk mengurangi nyeri namun sekarang sudah tidak mempan. Bagaimana pemeriksaan fisik yang dapat ditemukan pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pull test (+)",
+        "B": "Tes Laseque (+)",
+        "C": "Tes Naffziger (+)",
+        "D": "Tes Spurling (+)",
+        "E": "Tes Wartenberg (+)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Nyeri punggung bawah yang menjalar hingga ke kaki (iskialgia) pada pasien lansia dengan riwayat pekerjaan mengangkat beban berat menunjukkan radikulopati lumbal akibat herniasi nukleus pulposus (HNP) atau penyakit degeneratif tulang belakang. Penekanan pada radiks saraf L4–S1 menimbulkan nyeri radikuler yang terprovokasi saat saraf iskiadikus diregangkan. Pemeriksaan fisik khas untuk menegakkan kondisi ini adalah tes Laseque positif, diikuti tatalaksana awal berupa modifikasi aktivitas, fisioterapi, serta analgesik atau relaksan otot sebelum mempertimbangkan MRI dan tindakan bedah bila ada defisit neurologis progresif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pull test digunakan untuk menilai instabilitas postural pada pasien penyakit Parkinson.",
+        "B": "BENAR. Tes Laseque (Straight Leg Raising test) merupakan pemeriksaan fisik klasik yang positif apabila elevasi tungkai lurus 30–70 derajat memicu nyeri menjalar akibat iritasi radiks saraf lumbosakral pada HNP lumbal.",
+        "C": "SALAH. Tes Naffziger dilakukan dengan menekan vena jugularis untuk meningkatkan tekanan intratekal sehingga memicu nyeri radikuler, tetapi bukan uji fisik utama paling klasik dibanding Laseque pada iskialgia.",
+        "D": "SALAH. Tes Spurling merupakan pemeriksaan provokasi untuk mendeteksi radikulopati servikalis di leher, bukan radikulopati lumbal.",
+        "E": "SALAH. Tanda Wartenberg berkaitan dengan kelemahan adduksi jari kelingking akibat lesi nervus ulnaris atau gangguan traktus piramidalis."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 14 An. J, 16 tahun, datang dibawa oleh warga sekitar ke IGD RS setelah KLL. Pasien tidak sadarkan diri. Setelah diperiksa, ternyata pasien mengalami syok hipovolemik akibat perdarahan dari fraktur terbuka yang dialami. Pasien harus segera dioperasi CITO namun kedua orang pasien tidak bisa dihubungi. Pihak yang memberikan persetujuan tindakan untuk pasien adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tidak perlu persetujuan karena tindakan life saving",
+        "B": "Pasien sendiri",
+        "C": "Adik kandung pasien",
+        "D": "Menunggu orang tua korban datang dan memberi persetujuan",
+        "E": "Polisi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien berusia di bawah umur, tidak sadarkan diri, dan berada dalam kondisi syok hipovolemik akibat perdarahan fraktur terbuka yang memerlukan operasi cito. Sesuai ketentuan persetujuan tindakan kedokteran pada keadaan gawat darurat untuk menyelamatkan jiwa atau mencegah kecacatan, dokter berhak melakukan tindakan life-saving tanpa menunggu informed consent dari orang tua atau wali yang tidak dapat dihubungi. Penjelasan mengenai tindakan medis tersebut kemudian disampaikan kepada keluarga terdekat setelah mereka tiba atau setelah pasien sadar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Dalam kegawatdaruratan medis yang mengancam nyawa (life-saving), tindakan operasi cito tetap dilakukan segera tanpa menunggu persetujuan tertulis dari wali agar keselamatan pasien terjaga.",
+        "B": "SALAH. Pasien dalam kondisi tidak sadarkan diri dan masih berusia 16 tahun sehingga tidak cakap memberikan persetujuan tindakan medis.",
+        "C": "SALAH. Adik kandung pasien berusia di bawah umur sehingga tidak memiliki kapasitas hukum untuk bertindak sebagai wali pemberi persetujuan tindakan bedah.",
+        "D": "SALAH. Menunggu kehadiran orang tua akan menunda operasi cito dan membahayakan nyawa pasien yang sedang mengalami syok hipovolemik berat.",
+        "E": "SALAH. Polisi tidak memiliki kewenangan hukum sebagai wali atau keluarga terdekat untuk memberikan persetujuan tindakan kedokteran atas nama pasien."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria usia 25 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas motor melawan mobil. Pasien tidak menggunakan helm, dan ditemukan dalam kondisi kebingungan. Pada pemeriksaan GCS E3M5V4, TD 110/70, HR 87, RR 20, T 36. Pada pemeriksaan didapatkan edema periorbital bilateral serta keluaran cairan berdarah dari hidung. Dokter curiga terdapat fraktur basis cranii dan ingin memastikan apakah cairan berdarah dari hidung mengandung cairan serebrospinal. Apa pemeriksaan sederhana yang dapat membantu membedakan sekresi darah biasa dari darah yang bercampur CSF?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan protein cairan hidung",
+        "B": "Pemeriskaan glukosa cairan hidung",
+        "C": "Pemeriksaan tekanan intrakranial",
+        "D": "Pemeriksaan kultur cairan hidung",
+        "E": "Pemeriksaan halo sign pada kertas / kain kasa"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Basilar skull fracture, merupakan bagian dari cedera kepala yang melibatkan\npaling sedikit 1 tulang pada basis cranium\n• Terdiri dari os temporal, oksipital, sfenoid, ethmoid dan orbital part pada os frontal\n606\nBasis Cranii\nLOKASI (FOSSA) TANDA & GEJALA\nANTERIOR • Raccoon eyes\n• Halo sign\n• Gangguan penghidu\n• Defek pergerakan bola mata\nMEDIA • Gangguan pendengaran\n• Gangguan keseimbangan\n• Battle sign\nPOSTERIOR • Cervical spine injury\n• Gejala kurang khas\n3B\n\n607\nHalo Sign\nRhinorrhea\nOtorrhea\nRaccoon’s eyes\nBattle’s sign\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan kadar protein cairan hidung bukan uji bedside sederhana untuk memastikan kebocoran cairan serebrospinal, melainkan pemeriksaan laboratorium cairan tubuh yang lebih spesifik seperti beta-2 transferrin.",
+        "B": "SALAH. Pemeriksaan glukosa cairan hidung memiliki spesifisitas rendah karena darah dan sekret mukosa hidung sendiri dapat mengandung glukosa sehingga mudah memberikan hasil positif palsu.",
+        "C": "SALAH. Pengukuran tekanan intrakranial bersifat invasif untuk memantau tekanan di dalam rongga kranium dan tidak dapat membedakan apakah sekret hidung mengandung cairan serebrospinal.",
+        "D": "SALAH. Kultur cairan hidung bertujuan mengidentifikasi mikroorganisme penyebab infeksi dan tidak berguna untuk mendeteksi kebocoran cairan serebrospinal.",
+        "E": "BENAR. Pasien dengan riwayat trauma kepala, raccoon eyes (edema periorbital bilateral), dan rinorea berdarah dicurigai mengalami fraktur basis cranii anterior; halo sign (double-ring sign) pada kain kasa atau kertas saring adalah uji sederhana untuk mendeteksi CSF yang ditandai cincin jernih mengelilingi bercak darah di tengah."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang pria berusia 30 tahun dibawa ke IGD RS setelah mengalami kecelakaan lalu lintas 2 jam yang lalu. Menurut warga, pasien akan menyebrang dan ditabrak oleh mobil yang lewat kemudian kepala pasien mengenai trotoar jalan. Saat ini pasien mengalami penurunan kesadaran. Tampak darah keluar dari hidung dan telinga pasien. Pada pemeriksaan TD 110/70 mmHg, Nadi 110 x/menit, RR 23 x/menit, dan Suhu 37oC. Pada pemeriksaan didapatkan maloklusi pada tulang wajah. Dilakukan pemeriksaan CT Scan didapatkan fraktur mandibula. Apakah tatalaksana awal pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Barton bandage WWW.UKDICORNER.COMANALISA TRY OUT AIPKI - 1",
+        "B": "Pemasangan mitella",
+        "C": "Reduksi manual",
+        "D": "Observasi",
+        "E": "ORIF"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pasca-trauma kepala dan wajah mengalami penurunan kesadaran, perdarahan dari hidung dan telinga (kecurigaan fraktur basis kranii), maloklusi, serta fraktur mandibula pada CT scan. Setelah memastikan stabilisasi jalan napas (airway), pernapasan, dan sirkulasi, tatalaksana awal fraktur mandibula bertujuan untuk imobilisasi sementara guna mengurangi pergerakan fragmen dan nyeri. Pemasangan Barton bandage merupakan metode balut penyangga standar untuk imobilisasi awal mandibula sebelum dilakukan terapi definitif seperti ORIF.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tatalaksana awal imobilisasi sementara untuk menyangga fraktur mandibula sebelum tindakan definitif ORIF adalah pemasangan Barton bandage.",
+        "B": "SALAH. Pemasangan mitella (arm sling) digunakan untuk imobilisasi cedera ekstremitas atas atau klavikula, bukan fraktur tulang wajah/mandibula.",
+        "C": "SALAH. Reduksi manual tanpa fiksasi yang tepat pada kasus fraktur mandibula disertai penurunan kesadaran berisiko mengganggu jalan napas dan tidak menstabilkan fragmen secara aman.",
+        "D": "SALAH. Observasi saja tanpa imobilisasi awal membiarkan fragmen fraktur bergerak, meningkatkan nyeri, serta memperbesar risiko perdarahan dan obstruksi jalan napas.",
+        "E": "SALAH. ORIF (Open Reduction Internal Fixation) adalah tata laksana bedah definitif untuk fiksasi fragmen fraktur mandibula setelah kondisi pasien stabil, bukan imobilisasi awal."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun diantara ke IGD karena kelemahan anggota gerak saat menonton tv. Keluhan sudah berlangsung selama 30 menit. Pasien memiliki riwayat kolesterol tinggi yang tidak terkontrol sejak 3 tahun yang lalu. Pasien sempat menjalani operasi kepala 1 bulan lalu akibat kecelakaan lalu lintas. Pada pemeriksaan fisik didapatkan kesadaran compos mentis, tekanan darah 150/95 mmHg, HR 105x/menit, RR 20x/menit, dan suhu 37 C. Pada pemeriksaan neurologis didapatkan kekuatan motorik kanan 2/2 dan kiri 5/5. Tata laksana yang tepat saat ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Citicolin 2x250 mg IV",
+        "B": "Nicardipin 2-10 mcg/kgBB/menit IV",
+        "C": "Terapi trombolitik dengan r-tPA",
+        "D": "Konsul bedah saraf CITO",
+        "E": "Antiplatelet aspirin 320 mg/hari dan clopidogrel 75 mg/hari"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Terapi trombolitik dengan r-tPA). Ringkasan klinis: STROKE ISKEMIK Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B Trombus Emboli Oklusi pembuluh darah kecil otak PEMERIKSAAN PENUNJANG Anindhita, T & Wiratman, W., 2017. Buku Ajar Neurologi. Jakarta: Departemen Neurologi FKUI 3B ;  CTA/MRA→ susp LVO ;  CT Scan non kontras→Gold Standar ;  MRI DWI-FL:AIR→ wake up stroke <4.5 jam ;  Perfusion Image→ wake up stroke >4.5 jam ;  EKG ;  Pemeriksaan laboratorium ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Citicolin 2x250 mg IV kurang tepat karena Tumor hepar Kurang tepat. Pembesaran pada regio perut kanan atas. Tumor marker AFP (+).",
+        "B": "SALAH. Nicardipin 2-10 mcg/kgBB/menit IV kurang tepat karena Tumor kolorektal Kurang tepat. Pemeriksaan kontras dapat memberikan gambaran apple core appearance.",
+        "C": "BENAR. Terapi trombolitik dengan r-tPA merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Konsul bedah saraf CITO kurang tepat karena Sindrom dispepsia Kurang tepat. Dapat bersifat organk maupun fisiologis.",
+        "E": "SALAH. Antiplatelet aspirin 320 mg/hari dan clopidogrel 75 mg/hari kurang tepat karena Gastroesofageal reflux disease Kurang tepat. Ada keluhan heart burn dan regurgitasi."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang wanita datang ke poliklinik umum setelah mengalami kecelakaan lalu lintas 6 jam yang lalu. Pasien merasakan sulit untuk menggerakkan lengan kanan atasnya dan terasa nyeri hebat. Dokter mencurigai pasien mengalami fraktur humerus. Dokter kemudian merujuk pasien ke dokter bedah di rumah sakit swasta. Ternyata, dokter tersebut telah bekerja sama dengan dokter di rumah sakit tersebut agar banyak merujuk kasus bedah ke rumah sakit tersebut. Bagaimana tindakan yang dilakukan dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Salah karena melanggar etika kedokteran",
+        "B": "Benar karena sudah sesuai SOP",
+        "C": "Salah karena kasus tersebut tidak perlu dirujuk",
+        "D": "Salah karena melanggar disiplin kedokteran",
+        "E": "Benar karena rujukan sudah sesuai indikasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sistem rujukan medis harus dilaksanakan sepenuhnya atas dasar kebutuhan klinis pasien, ketersediaan fasilitas, dan hak pasien dalam memilih sarana kesehatan, bukan atas dasar kesepakatan komersial antar-sejawat. Berdasarkan Kode Etik Kedokteran Indonesia (KODEKI), dokter dilarang menjalin kerja sama yang menghilangkan kebebasan dan kemandirian profesi maupun menerima imbalan dari hasil merujuk pasien (fee splitting). Meskipun pasien fraktur humerus secara medis memang layak dirujuk ke spesialis bedah/ortopedi, motif kerja sama transaksional tersebut merupakan pelanggaran etika kedokteran.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Menjalin kerja sama rujukan dengan imbalan atau tujuan mengarahkan pasien demi keuntungan pihak tertentu (fee splitting/konflik kepentingan) melanggar kemandirian profesi dan Kode Etik Kedokteran Indonesia (KODEKI).",
+        "B": "SALAH. Tidak ada standar operasional prosedur (SOP) yang membenarkan dokter menjalin perjanjian rujukan untuk keuntungan pribadi atau kuota pasien rumah sakit tertentu.",
+        "C": "SALAH. Kecurigaan fraktur humerus akibat kecelakaan lalu lintas memang merupakan indikasi medis yang sah untuk dirujuk ke dokter spesialis bedah/ortopedi.",
+        "D": "SALAH. Pelanggaran disiplin kedokteran terutama menyangkut ketidakcakapan atau pelayanan di bawah standar profesi medis, sedangkan praktik kolusi atau komisi rujukan secara spesifik merupakan pelanggaran etika kedokteran.",
+        "E": "SALAH. Meskipun kasus fraktur humerus memang memerlukan rujukan spesialis, adanya kesepakatan kolusif atau imbalan dalam memilih tempat rujukan menjadikan tindakan tersebut melanggar etika profesi."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "K u l i t K e l a m i n- 2",
+      "pertanyaan": "Referensi : UKMPPD Batch Februari 2024 Seorang pria 39 tahun datang ke poliklinik RS dengan keluhan bekas luka tidak menghilang sejak luka saat kecelakaan 3 bulan lalu. Tanda vital didapatkan TD 110/70, HR 75, RR 24, T 36.5 Pada pemeriksaan fisik ditemukan UKK patch hiperpigmentasi berbatas tegas di area perut dan tungkai pasien. Pasien sudah 2 bulan menggunakan krim hidrokuinon namun keluhan masih ada. Apakah tatalaksana tambahan yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam hialuronat",
+        "B": "Niacinamide",
+        "C": "Hidrokortison",
+        "D": "Asam retinoat",
+        "E": "Asam salisilat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Hiperpigmentasi Paska Inflamasi\n105\nDefinisi\n• Keadaan hiperpigmentasi sebagai respon\nterhadap inflamasi yang telah berlalu\nEtiologi\n• Endogen: akne vulgaris, dermatitis atopik, dermatitis\nkontak, psoriasis\n• Eksogen: luka bakar, radiasi, pemakaian kosmetik\n3A\n\nHiperpigmentasi Paska Inflamasi\n106\nTatalaksana\n3A\nPenggunaan Terapi\nLini pertama\nHidrokuinon 4%\nSunscreen (tabir surya)\nNiacinamide\nLini kedua (alergi atau riwayat penggunaan\njangka lama hidrokuinon)\nAgen lain:\nRetinoid\nAzelaic acid\nKojic acid\nN-acetyl glucosamine\nAscorbic acid\nTerapi tambahan setelah 8-12 minggu Hidrokuinon 4% + retinoid / agen lain + sunscreen",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. agen pelembab, bukan untuk agen pencerah kulit",
+        "B": "SALAH. agen pelembab yang tidak dikombinasikan dengan hidrokuinon karena sama-sama bahan aktif pemutih yang dapat menyebabkan iritasi",
+        "C": "SALAH. agen steroid, bukan lini pertama untuk pencerah kulit",
+        "D": "BENAR. Asam retinoat merupakan jawaban yang paling tepat.",
+        "E": "SALAH. agen pembersih komedo dan jerawat Jawaban Lainnya"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan usia 63 tahun datang ke dokter dengan keluhan nyeri hebat pada panggul kanannya setelah menggendong cucunya yang berusia 2 tahun. Sebelumnya pasien sering merasa nyeri pada bagian panggul. Pada pemeriksaan didapatkan TD: 145/85 mmHg, HR: 79x/mnt, RR: 20x/mnt T: 36.9°C, didapatkan krepitasi pada sendi panggul sinistra. Pada foto polos didapatkan fraktur os coxae sinistra. Pada pemeriksaan DXA didapatkan T-score -3. Pasien diberikan obat berupa bifosfonat oleh dokter. Apakah fungsi dari obat tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meregenerasi tulang yang patah",
+        "B": "Menambah kadar kalsium di tulang",
+        "C": "Meningkatkan penyerapan kalsium",
+        "D": "Menekan aktivitas osteoblast dan merangsang osteoklas",
+        "E": "Menekan aktivitas osteoklas dan merangsang osteoblast"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Wanita usia lanjut yang mengalami fraktur os coxae akibat trauma energi rendah dengan hasil pemeriksaan DXA T-score -3 (<= -2,5) didiagnosis osteoporosis berat. Bifosfonat merupakan lini pertama terapi antiresorptif yang berikatan dengan hidroksiapatit tulang dan menghambat enzim farnesil pirofosfat sintase pada osteoklas sehingga menekan resorpsi tulang dan mendukung dominasi aktivitas osteoblas. Selain pemberian bifosfonat (seperti alendronat), pasien memerlukan suplementasi kalsium dan vitamin D serta evaluasi ortopedi untuk penanganan fraktur panggul.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bifosfonat tidak berfungsi meregenerasi jaringan tulang yang mengalami fraktur secara langsung, melainkan memperlambat kehilangan massa tulang.",
+        "B": "SALAH. Bifosfonat tidak secara langsung menambah kadar kalsium ke dalam matriks tulang, melainkan mencegah pelepasan kalsium akibat resorpsi tulang.",
+        "C": "SALAH. Peningkatan absorpsi kalsium di saluran cerna merupakan fungsi utama vitamin D aktif (kalsitriol), bukan mekanisme kerja bifosfonat.",
+        "D": "SALAH. Penekanan osteoblas disertai perangsangan osteoklas justru akan memperparah resorpsi dan kerapuhan tulang pada osteoporosis.",
+        "E": "BENAR. Bifosfonat bekerja terutama dengan menghambat aktivitas serta menginduksi apoptosis osteoklas untuk menekan resorpsi tulang sehingga keseimbangan remodeling bergeser ke arah pembentukan tulang oleh osteoblas."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang wanita berusia 50 tahun datang dengan keluhan adanya selaput berwarna putih di mata kanan yang semakin membesar sejak 6 bulan terakhir. Keluhan disertai dengan mata merah, gatal, dan sering berair. Pasien bekerja sebagai petani dan sering terpapar sinar matahari langsung. Pada pemeriksaan oftalmologi, visus OD 6/9, segmen anterior mata kanan terdapat jaringan fibrovaskular yang meluas dari konjungtiva ke kornea hingga menutupi sebagian pupil. Apakah diagnosis dan tatalaksana awal yang tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pterigium grade 1; artificial tears",
+        "B": "Pterigium grade 3; eksisi",
+        "C": "Pterigium grade 2; eksisi",
+        "D": "Pterigium grade 2; artificial tears",
+        "E": "Pterigium grade 1; eksisi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Pterigium grade 3; eksisi). Ringkasan klinis: C. Pterigium grade 3; eksisi Seorang wanita berusia 50 tahun datang dengan keluhan adanya selaput berwarna putih di mata kanan yang semakin membesar sejak 6 bulan terakhir. Keluhan disertai dengan mata merah, gatal, dan sering berair. Pasien bekerja sebagai petani dan sering terpapar sinar matahari langsung. Pada pemeriksaan oftalmologi, visus OD 6/9, segmen anterior mata kanan terdapat jaringan fibrovaskular yang meluas dari konjungtiva ke kornea hingga menutupi sebagian pupil.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pterigium grade 1; artificial tears kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "B": "BENAR. Pterigium grade 3; eksisi merupakan jawaban yang paling tepat sesuai skenario dan prinsip klinis pada kasus ini.",
+        "C": "SALAH. Pterigium grade 2; eksisi kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "D": "SALAH. Pterigium grade 2; artificial tears kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini.",
+        "E": "SALAH. Pterigium grade 1; eksisi kurang tepat dan tidak sesuai dengan gambaran klinis utama pada kasus ini."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang wanita usia 42 tahun diantar ke IGD setelah mengalami kecelakaan lalu lintas 30 menit yang lalu. Pasien mengeluhkan rasa nyeri pada tungkai kiri. Pemeriksaan tanda vital : TD 110/80 mmHg, N 105x/menit, P 22x/menit, S 37,3 C. Pemeriksaan fisik didapatkan fraktur terbuka pada tibia sinistra, dengan panjang luka 11 cm, kontaminasi berat (+), kerusakan jaringan (+), bone coverage baik, neovaskularisasi distal baik. Apakah tatalaksana farmakologi yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gentamycin + Azitromisin",
+        "B": "Ciprofloxacin + Cotrimoxazole",
+        "C": "Cefazolin + Gentamycin",
+        "D": "Clindamycin + Ciprofloxacin",
+        "E": "Amoxicilin + Ampicilin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Cefazolin + Gentamycin). Ringkasan klinis: K L A S I F I K A S I OPEN FRACTURE ;  = ada hubungan antara fragmen fr. dengan dunia luar ;  Klasifikasi Gustilo Anderson FRAKTUR 3B Sumber : Apley’s System of Orthopaedics and Fractures. 9th edition. 2010. London : Hodder Arnold. McRae’s Orthopaedic Trauma and Emergency Fracture Mangement. 3rd edition. 2016. Elsevier. RATNA3770 Sumber : Apley’s System of Orthopaedics and Fractures. 9th edition. 2010. London : Hodder Arnold. McRae’s Orthopaedic Trauma and Emergency Fracture Mangement. 3rd edition. 2016. Elsevier.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Gentamycin + Azitromisin kurang tepat karena Tidak tepat. Dianjurkan sefalosporin (generasi 1 ) + aminoglikosida IV < 3 jam.",
+        "B": "SALAH. Ciprofloxacin + Cotrimoxazole kurang tepat karena Tidak tepat. Dianjurkan sefalosporin (generasi 1 ) + aminoglikosida IV < 3 jam.",
+        "C": "BENAR. Cefazolin + Gentamycin merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Clindamycin + Ciprofloxacin kurang tepat karena Tidak tepat. Dianjurkan sefalosporin (generasi 1 ) + aminoglikosida IV < 3 jam Pasien mengalami fraktur terbuka. Menurut klasifikasi Gustillo-Anderson, derajat luka pasien adalah derajat IIIA. Maka anitibiotik profilaksis meliputi sefalosporin + aminoglikosida IV (onset < 3 jam) RATNA3770.",
+        "E": "SALAH. Amoxicilin + Ampicilin kurang tepat karena Tidak tepat. Dianjurkan sefalosporin (generasi 1 ) + aminoglikosida IV < 3 jam."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria berusia 30 tahun dibawa warga setempat ke IGD karena mengalami kecelakaan lalu lintas. Pasien mengeluhkan nyeri pada tungkai bawah kanannya. Pada pemeriksaan didapatkan deformitas dan ROM terbatas karena nyeri, pulsasi dorsalis pedis teraba. Pada X-Ray didapatkan fraktur pada 1/3 media fibula et tibia dextra. Dokter kemudian membidai kaki pasien dan 2 jam kemudian pasien mengatakan nyeri semakin hebat dan tidak membaik dengan analgetic. Pasien merasakan baal pada ujung jari kaki. Pada pemeriksaan pulsasi dorsalis pedis melemah. Apakah Tindakan awal yang harus dilakukan pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fasciotomi segera",
+        "B": "Melepaskan bidai",
+        "C": "Traksi stabiliasasi",
+        "D": "Escarotomi segera",
+        "E": "Persiapan ORIF"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sindroma Kompartemen\n559\nPeningkatan tekanan intra kompartemen (>30 mmHg) suatu ruang anatomi tertutup yang\ndibatasi oleh dinding yang relatif kaku sehingga mengganggu sirkulasi ke distal dari\nkompartemen tersebut.\nDefinisi\n3B\n\nSindroma Kompartemen\nManifestasi Klinis\n• Pain\n• Pallor\n• Pulseless\nTatalaksana\n• Menurunkan tekanan intrakompartemen\n• Non bedah (buka cast/gips)\n• Bedah : fasciotomi/eskarotomi\n• Paresthesia\n• Paralysis\n• Poikilothermia\n6P\n3B\n56\n0",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. lepaskan bidai terlebih dahulu",
+        "B": "BENAR. Melepaskan bidai merupakan jawaban yang paling tepat.",
+        "C": "SALAH. kurang tepat",
+        "D": "SALAH. pada kasus luka bakar",
+        "E": "SALAH. tatalaksana definitive pada fraktur 561"
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang pria berusia 25 tahun dibawa ke IGD RS setelah mengalami kecelakaan lalu lintas 1 jam yang lalu. Menurut warga, pasien akan menyebrang dan ditabrak oleh motor yang lewat kemudian kepala pasien mengenai trotoar jalan. Saat ini pasien mengalami penurunan kesadaran. Tampak darah keluar dari hidung dan telinga pasien. Pada pemeriksaan TD 110/70 mmHg, HR 120x/menit, RR 23x/menit, T 37 C. Pada pemeriksaan didapatkan maloklusi pada tulang wajah, tampak hematom pada mata dan hidung. Dilakukan pemeriksaan CT Scan didapatkan fraktur pada arkus zygomaticus. Apakah tatalaksana awal pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "ORIF",
+        "B": "Pemasangan mitella",
+        "C": "Barton bandage",
+        "D": "Observasi",
+        "E": "Reduksi manual"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Le-fort Fracture\nLe fort 1 : floating jaw\nLe fort 2 : floating maxilla\nLe fort 3 : floating face\nBARTON FIXATION\ndipakai pada fraktur\nmandibular\nLe Fort I\n• Garis fraktur\ntransversal,\nantara akar\ngigi dan\nbawah nasal\nfloor→ floating\npalate\nLe Fort II\n• Garis fraktur\nmelalui\ninfraorbital rim\ndan os nasal →\npyramidal\nfracture→\nfloating maxilla\nLe Fort III\nGaris fraktur\nmelalui\nzygomatic arch,\ndinding lateral\norbita, dan regio\nnasofrontal →\nfloating face\n3B\n535",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, bukan tatalaksana awal",
+        "B": "SALAH. tidak tepat",
+        "C": "BENAR. Barton bandage merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. tidak tepat, tidak dilakukan pada fraktur le fort"
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun dibawa ke IGD setelah kepala dan wajahnya menghantam balok kayu 1 jam yang lalu. Saat sampai di IGD pasien tidak sadar. Pada pemeriksaan didapatkan fraktur depresi pada tulang tengkorak. Pada wajahnya tampak edema dan ekimosis. Terdengar suara gurgling dan muntahan pada wajah dan baju pasien. Apakah tahap selanjutnya yang penting setelah memberikan suplemen oksigen dan jaw thrust?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan CT Scan",
+        "B": "Suction orofaring",
+        "C": "Pemasangan gastric tube",
+        "D": "Pemeriksaan X -Ray cervical spine",
+        "E": "Ventilasi pasien dengan bag mask"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada pasien trauma kepala-wajah yang tidak sadar dengan suara napas gurgling dan tampak muntahan di wajah, obstruksi jalan napas atas disebabkan oleh akumulasi cairan, darah, atau muntahan di orofaring. Dalam prinsip survei primer ATLS (Airway dengan kontrol servikal), setelah membuka jalan napas menggunakan jaw thrust tanpa menggerakkan leher, tindakan krusial berikutnya adalah membersihkan cairan dari rongga mulut dan faring melalui suction orofaring menggunakan kateter kaku (Yankauer). Langkah ini wajib diselesaikan sebelum memberikan ventilasi tambahan atau melakukan pemeriksaan penunjang lanjutan agar tidak terjadi aspirasi paru.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan CT Scan kepala tidak boleh dilakukan sebelum survei primer ABCDE selesai dan jalan napas dipastikan bersih serta aman dari sumbatan cairan.",
+        "B": "BENAR. Suara gurgling dan adanya muntahan menandakan sumbatan jalan napas parsial oleh cairan atau sekret sehingga langkah segera berikutnya setelah jaw thrust adalah melakukan suction orofaring.",
+        "C": "SALAH. Pemasangan selang lambung (terutama melalui rute nasogastrik) bukan prioritas utama sebelum pembersihan jalan napas dan berisiko memperparah trauma bila terdapat fraktur basis kranii atau fasial berat.",
+        "D": "SALAH. Pemeriksaan foto servikal merupakan bagian dari pemeriksaan penunjang yang dilakukan setelah pembebasan dan pengamanan jalan napas pada survei primer.",
+        "E": "SALAH. Pemberian ventilasi tekanan positif menggunakan bag-valve-mask sebelum dilakukan suction akan mendorong muntahan atau darah masuk ke saluran napas bawah dan memicu aspirasi masif."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang pria usia 45 tahun datang ke IGD RS dengan keluhan penglihatannya terganggu. Sebelumnya pasien dipukul temannya dan periksa ke puskemas, pasien tidak mau dirujuk ke RS sehingga hanya diberikan obat tetes. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan lokalis mata kanan didapatkan visus 1/60, mixed injeksi, tampak darah mengisi ¾ dari COA dengan corneal blood staining, segmen posterior sulit dinilai, dan TIO OD 37 mmHg. Apa tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian asam tranexamat selama 7 hari",
+        "B": "Pemberian timolol topikal selama 5 hari",
+        "C": "Pemberian steroid topikal selama 7 hari",
+        "D": "Dilakukan prosedur operatif segera",
+        "E": "Pemberian antibiotik topikal selama 5 hari"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (Dilakukan prosedur operatif segera). Ringkasan klinis: HIFEMA 3A ;  Dapat terjadi akibat trauma tumpul atau tajam, setelah operasiintraokular, spontan, leukemia, hemofilia, konsumsi obat- obatan ;  Perdarahan pada anteriorchamber/bilik mata depan Tanda ;  Slitlamp → untuk mendeteksi mikrohifema / hifema minimal yang tidak bisa dilihat dengan mata telanjang ;  TIO → komplikasi hifema Gejala ;  Pandangan kabur, visus menurun ;  Nyeri mata ;  Sensitif terhadap cahaya, fotofobia HIFEMA 3A Komplikasi ;  Glaukoma ;  Corneal blood staining ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian asam tranexamat selama 7 hari kurang tepat karena Pemberian asam tranexamat selama 3 hari Terapi awal untuk menghentikanperdarahan.",
+        "B": "SALAH. Pemberian timolol topikal selama 5 hari kurang tepat karena Terapi awal medikamentosa untuk menurunkan TIO akibat komplikasi hifema.",
+        "C": "SALAH. Pemberian steroid topikal selama 7 hari kurang tepat karena Pemberian steroid topikalselama 3 hari Terapi awal pada hifema untukmenurunkan inflamasi.",
+        "D": "BENAR. Dilakukan prosedur operatif segera merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Pemberian antibiotik topikal selama 5 hari kurang tepat karena Pemberian antibiotik topikalselama 5 hari Kurang tepat."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang pria 65 tahun datang ke puskesmas dengan keluhan mata merah dan nyeri setelah operasi katarak 1 minggu lalu. Pasien mempunyai riwayat DM dan post operasi tidak pernah kontrol. Pemeriksaan tanda vital TD 155/90 mmHg, nadi 98x/menit, RR 20x/menit, suhu 38,7oC. Status lokalis mata kanan tampak palpebra edema dengan injeksi konjungtiva, sekret kekuningan, dengan kornea keruh. Gerakan bola mata (+). Apa terapi awal yang dapat diberikan pada pasien tersebut ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bebat tekan langsung rujuk",
+        "B": "Phacoemulsification",
+        "C": "Oral analgesik dan antibiotik",
+        "D": "Oral B blocker dan analgesik",
+        "E": "Articial tears"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jawaban yang tepat adalah C (Oral analgesik dan antibiotik). Ringkasan klinis: K L A S I F I K A S I 3B Endoftalmitis ENDOFTALMITIS American Academy of Ophtalmologist. https://eyewiki.org/Endophthalmitis Bowling B., 2016, Kanski’s Clinical Ophthalmology: A Systemic Approach, Eight Edition. Sydney: Elsevier, 2016. ;  Adalah inflamasi purulen pada intraokular (vitreous dan aquos humor), biasanya disebabkan karena infeksi ;  Tipe: o Eksogen: acute post-operative, chronic post-operative, trauma, post intravitreal injection, corneal ulcer o Endogen: korioretinis +/- vitritis endogen ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bebat tekan langsung rujuk kurang tepat karena Tidak tepat.",
+        "B": "SALAH. Phacoemulsification kurang tepat karena Salah satu metode operasi katarak.",
+        "C": "BENAR. Oral analgesik dan antibiotik merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "D": "SALAH. Oral B blocker dan analgesik kurang tepat karena Tidak tepat.",
+        "E": "SALAH. Articial tears kurang tepat karena Tidak tepat."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "© FDI2020 Seorang anak perempuan berusia 5 tahun datang dengan keluhan benjolan pada kelopak mata kiri bawah sejak 2 minggu yang lalu. Keluhan tidak disertai dengan nyeri, kemerahan, maupun bintik putih ditengah. Pada pemeriksaan didapatkan benjolan di palpebra inferior ukuran diammeter ±7mm, konsistensi keras, dan tidak nyeri. Apakah tatalaksana yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Insisi + kuretase",
+        "B": "Kuretase",
+        "C": "Eksisi",
+        "D": "Kompres hangat",
+        "E": "Eksisi + kuretase"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Jawaban yang tepat adalah A (Insisi + kuretase). Ringkasan klinis: E. Eksisi Keyword: ;  keluhan benjolan pada kelopak mata kiri bawah sejak 2 minggu yang lalu ;  Keluhan tidak disertai dengan nyeri, kemerahan, maupun bintik putih ditengah ;  Benjolan di palpebra inferior ukuran diammeter ±7mm, konsistensi keras, dan tidak nyeri Tatalaksana yang tepat adalah ... Kelainan pada Kelenjar Kelopak Mata Interna (kelenjar meibom) Sumber: Prof Sidarta Ilyas, Ilmu Penyakit Mata Edisi ke-5, hal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Insisi + kuretase merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "B": "SALAH. Kuretase tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "C": "SALAH. Eksisi kurang tepat karena Insisi.",
+        "D": "SALAH. Kompres hangat tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini.",
+        "E": "SALAH. Eksisi + kuretase tidak sesuai dengan gambaran klinis maupun indikasi pada kasus ini."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang wanita, 25 tahun dibawa ke IGD RS oleh pacarnya dengan keluhan perdarahan dari jalan lahir disertai nyeri perut hebat sejak 3 jam lalu Pasien dalam kondisi hamil anak pertama. Kondisi pasien tidak sadar dengan GCS 8,. Pada pemeriksaan tanda vital diperoleh tensi 80/60mmHg dan nadi teraba lemah,. Dokter mendiagnosis pasien mengalami KET. Pasien membutuhkan operasi segera, namun pacar pasien tidak bisa menghubungi keluarga pasien. Maka tindakan yang paling tepat dilakukan oleh dokter dalam kondisi seperti itu adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lapor ke polisi",
+        "B": "Mencoba menghubungi keluarga pasien terus",
+        "C": "Meminta informed consent dari pacar pasien",
+        "D": "Meminta informed consent dari pihak kepolisian",
+        "E": "Melakukan operasi tanpa informed consent"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Melakukan operasi tanpa informed consent). Ringkasan klinis: TUJUAN ;  Memberikan perlindungan kepada pasien terhadap tindakan dokter ;  Memberi perlindungan hukum kepada dokter terhadap suatu kegagalan dan bersifat negatif, karena prosedur medik modern bukan tanpa resiko, dan pada setiap tindakan medik ada melekat suatu risiko ;  Khusus setiap tindakan yang mengandung risiko tinggi (bedah/invasif), harus diberikan persetujuan tertulis oleh pasien atau yang berhak mewakili (sesuai UU No.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lapor ke polisi kurang tepat karena Tidak tepat, karena bukan kasus pemerkosaan.",
+        "B": "SALAH. Mencoba menghubungi keluarga pasien terus kurang tepat karena Tidak tepat, karena tidak bisa dihubungi dan kondisi pasien gawat darurat.",
+        "C": "SALAH. Meminta informed consent dari pacar pasien kurang tepat karena Tidak tepat, pacar pasien tidak masuk kriteria pemberi informed consent.",
+        "D": "SALAH. Meminta informed consent dari pihak kepolisian kurang tepat karena Tidak tepat, pasien dalam kasus tidak ditemani kepolisian sama sekali.",
+        "E": "BENAR. Melakukan operasi tanpa informed consent merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang anak laki-laki usia 13 tahun diantar orangtuanya ke IGD RS dengan keluhan mata kanannya merah dan nyeri setelah terkena bola 3 hari yang lalu. Pasien mempunyai riwayat sickle cell anemia. Pemeriksaan fisik HR 88 x/menit, RR 20 x/menit, dan T 36,6˚C. Pada pemeriksaan oftalmologis OD: VOD 6/15, palpebra edema, terdapat darah mengisi ½ COA, refleks pupil normal, sinekia (-), segmen posterior sulit dinilai, dan TIO OD 30 mmHg. Apa tatalaksana yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetes mata betaxolol 0,25%",
+        "B": "Dilakukan terapi pembedahan",
+        "C": "Tetes mata timolol maleate 0.5%",
+        "D": "Asetazolamid 250 mg per oral",
+        "E": "Diberikan manitol intravena"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Dilakukan terapi pembedahan). Ringkasan klinis: HIFEMA 3A ;  Dapat terjadi akibat trauma tumpul atau tajam, setelah operasiintraokular, spontan, leukemia, hemofilia, konsumsi obat- obatan ;  Perdarahan pada anteriorchamber/bilik mata depan Tanda ;  Slitlamp → untuk mendeteksi mikrohifema / hifema minimal yang tidak bisa dilihat dengan mata telanjang ;  TIO → komplikasi hifema Gejala ;  Pandangan kabur, visus menurun ;  Nyeri mata ;  Sensitif terhadap cahaya, fotofobia HIFEMA 3A Komplikasi ;  Glaukoma ;  Corneal blood staining ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tetes mata betaxolol 0,25% kurang tepat karena Diberikan tanpa ada indikasi terapipembedahan.",
+        "B": "BENAR. Dilakukan terapi pembedahan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Tetes mata timolol maleate 0.5% kurang tepat karena Diberikan tanpa ada indikasi terapipembedahan.",
+        "D": "SALAH. Asetazolamid 250 mg per oral kurang tepat karena Diberikan tanpa ada indikasi terapipembedahan.",
+        "E": "SALAH. Diberikan manitol intravena kurang tepat karena Diberikan tanpa ada indikasi terapipembedahan."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 13 tahun dibawa ke IGD RS dengan keluhan mata kanannya merah dan nyeri setelah terkena bola. Pemeriksaan vital sign : HR 88 x/menit, RR 20 x/menit, dan T 36,6˚C. Pada pemeriksaan oftalmologis ocular dextra VOD 6/20, palpebra edema, mix injeksi, kornea edema, terdapat darah mengisi lebih dari ½ COA, refleks pupil normal, sinekia (-), segmen posterior sulit dinilai. TIO OD 22 mmHg. Apa tatalaksana medikamentosa yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Tetes mata chloramphenicol 0.5%",
+        "B": "Tetes mata timolol maleate 0.25%-0.5%",
+        "C": "Tetes mata sodium cromolyn 4%",
+        "D": "Tetes mata cendo lyteers",
+        "E": "Tetes mata sodium hyaluronate 0.1%"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Tetes mata timolol maleate 0.25%-0.5%). Ringkasan klinis: HIFEMA 3A ;  Dapat terjadi akibat trauma tumpul atau tajam, setelah operasi intraokular, spontan, leukemia, hemofilia, konsumsi obat-obatan ;  Perdarahan pada anterior chamber/bilik mata depan Tanda ;  Slit Lamp → untuk mendeteksi mikrohifema / hifema minimal yang tidak bisa dilihat dengan mata telanjang ;  TIO → komplikasi hifema Gejala ;  Pandangan kabur, visus menurun ;  Nyeri mata ;  Sensitif terhadap cahaya, fotofobia HIFEMA 3A Komplikasi ;  Glaukoma ;  Corneal blood staining ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tetes mata chloramphenicol 0.5% kurang tepat karena Merupakan antibiotic topical, dapat digunakan untuk pengobatan konjungtivitis et causa bakteri.",
+        "B": "BENAR. Tetes mata timolol maleate 0.25%-0.5% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Tetes mata sodium cromolyn 4% kurang tepat karena Terapi pada konjungtivitis alergi sebagai antihistamin.",
+        "D": "SALAH. Tetes mata cendo lyteers kurang tepat karena Terapi pada dry eye syndrome (air mata buatan).",
+        "E": "SALAH. Tetes mata sodium hyaluronate 0.1% kurang tepat karena Terapi pada dry eye syndrome (menjaga kestabilan lapisan air mata)."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Ilmu Bedah",
+      "pertanyaan": "Seorang pria berusia 45 tahun diantar ke IGD RS setelah kecelakaan saat mengendarai motor 30 menit yang lalu. Pasien tampak tidak sadar dengan GCS E2M3V2. Pemeriksaan tanda vital menunjukkan BP 85/55 mmHg, HR 56x/menit, RR 25x/menit, T 36,5°C, dan SpO₂ 94%. Pada pemeriksaan fisik didapatkan pupil anisokor dan hematom pada daerah temporal dextra. Tidak ditemukan perdarahan aktif dari luar. Apakah tatalaksana farmakologi yang dapat diberikan segera kepada pasien ini ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Elevasi kepala minimal 30 derajat",
+        "B": "IV dexamethasone",
+        "C": "IV mannitol 0,25-1 gr/kgBB",
+        "D": "IV NaCl 3%",
+        "E": "Operatif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Jawaban yang tepat adalah D (IV NaCl 3%). Ringkasan klinis: DEFINISI PATOF. CEDERA KEPALA PRIMER Kerusakan yang disebabkan oleh trauma mekanis (trauma langsung) terhadap tulang kepala dan jaringan otak, bisa dalam bentuk ;  Fraktur tulang tengkorak → ft. depressed, fr. Basis cranii ;  Concusio/comosio (geger otak) → deficit fungsional otak sesaat tanpa ada kerusakan jaringan otak, CT scan normal ;  Contusio → memar otak, bisa hemorhagik (bercak-bercak hyperdense → salt & pepper app.) atau non hemorhagik (hanya gambaran edematous) → dapat berlanjut menjadi hematoma ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Elevasi kepala minimal 30 derajat kurang tepat karena Bukan tatalaksana farmakologis.",
+        "B": "SALAH. IV dexamethasone kurang tepat karena Tidak tepat.",
+        "C": "SALAH. IV mannitol 0,25-1 gr/kgBB kurang tepat karena Hipotensi → KI pemberian mannitol.",
+        "D": "BENAR. IV NaCl 3% merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "E": "SALAH. Operatif kurang tepat karena Bukan tatalaksana farmakologis."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang ke IGD puskesmas dengan mata kanan merah setelah terkena pukul temannya 1 jam yang lalu. Keluhan disertai rasa nyeri dan pandangan kabur. Pemeriksaan tanda vital : TD 100/70 mmHg, HR 90x/menit, RR 20x/menit, dan T 36,5˚C. Pemeriksaan mata kanan visus 6/60, palpebra edema, perdarahan subkonjungtiva, terdapat darah mengisi hampir ½ dari COA, refleks pupil normal, lensa tampak jernih dan TIO 20 mmHg. Apa tatalaksana awal pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Parasintesis bilik mata depan",
+        "B": "Tetes mata ofloxacin",
+        "C": "Trabeculectomy",
+        "D": "Irigasi dengan normal saline",
+        "E": "Kepala posisi semifowler"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Kepala posisi semifowler). Ringkasan klinis: HIFEMA 3A ;  Dapat terjadi akibat trauma tumpul atau tajam, setelah operasiintraokular, spontan, leukemia, hemofilia, konsumsi obat- obatan ;  Perdarahan pada anteriorchamber/bilik mata depan Tanda ;  Slitlamp → untuk mendeteksi mikrohifema / hifema minimal yang tidak bisa dilihat dengan mata telanjang ;  TIO → komplikasi hifema Gejala ;  Pandangan kabur, visus menurun ;  Nyeri mata ;  Sensitif terhadap cahaya, fotofobia HIFEMA 3A Komplikasi ;  Glaukoma ;  Corneal blood staining ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Parasintesis bilik mata depan kurang tepat karena Tatalaksana faskes rujukan bila hifema luas atau total yang persisten.",
+        "B": "SALAH. Tetes mata ofloxacin kurang tepat karena Antibiotik topikal diberikan pada kasus infeksi.",
+        "C": "SALAH. Trabeculectomy kurang tepat karena Dapat menjadi tatalaksana komplikasiglaucoma dari hifema di fasilitas rujukan.",
+        "D": "SALAH. Irigasi dengan normal saline kurang tepat karena Tatalaksana awal dari trauma kimia mata.",
+        "E": "BENAR. Kepala posisi semifowler merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang laki-laki 30 tahun datang ke puskesmas mengeluhkan nyeri pada benjolan di kelopak mata kanan sejak 1 minggu lalu. Pasien sudah berobat 2 kali, sudah diberikan salep antibiotik, namun keluhan tetap. Pemeriksaan tanda vital TD 130/80 mmHg, nadi 78x.menit, RR 20x/menit, T 37oC. Pemeriksaan ocular dextra visus 6/6, didapatkan massa hiperemis di kelopak luar dekat bulu mata diameter 2,5 cm, nyeri tekan (+) sekret (-). Apa tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Antibiotik sistemik",
+        "B": "Steroid topikal dosis tinggi",
+        "C": "Rujuk untuk injeksi antibiotik intralesi",
+        "D": "Rujuk untuk insisi vertikal",
+        "E": "Rujuk untuk insisi horizontal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Rujuk untuk insisi horizontal). Ringkasan klinis: KELAINAN PADA KELENJAR KELOPAK MATA 4A dan 3A Lokasi Seringkali ditemukan pada atau dekat folikel bulu mata Penyebab ;  Infeksi akut pada satu atau lebih kelenjar pada kelopak mata, biasanya disebabkan oleh bakteri Staphylococcus. ;  Berdasarkan kelenjar yang terlibat, hordeolum dibagi menjadi 2: o Hordeolum interna: kelenjar Meibom o Hordeolum eksterna: kelenjar Zeis atau Moll Bowling B., 2016, Kanski’s Clinical Ophthalmology: A Systemic Approach, Eight Edition. Sydney: Elsevier, 2016.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik sistemik kurang tepat karena Kurang tepat, bila tidak ada perbaikandilakukan insisi drainase.",
+        "B": "SALAH. Steroid topikal dosis tinggi kurang tepat karena Kurang tepat, bila tidak ada perbaikandilakukan insisi drainase.",
+        "C": "SALAH. Rujuk untuk injeksi antibiotik intralesi kurang tepat karena Tidak disarankan.",
+        "D": "SALAH. Rujuk untuk insisi vertikal kurang tepat karena Tatalaksana pada hordeolum interna.",
+        "E": "BENAR. Rujuk untuk insisi horizontal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Oftalmologi",
+      "pertanyaan": "Seorang pria 35 tahun datang ke poli mata dengan keluhan nyeri pada mata kanan. Pasien post operasi katarak 5 hari yang lalu namun tidak kontrol dan tidak minum obat yang diberikan dokter. Pemeriksaan tanda vital TD 135/90 mmHg, nadi 88x/menit, RR 20x/menit, suhu 37,7oC. Pada mata kanan tampak palpebra edema dengan injeksi konjungtiva dan discharge purulen (+), hipopion (+) dengan marcus gunn pupil. Gerakan mata (+) ke segala arah. Terapi yang tepat pada pasien ini adalah…",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Irigasi dengan NaCl 0,9%",
+        "B": "Phacoemulsification",
+        "C": "Injeksi NSAID intravitreal",
+        "D": "Asetazolamid sistemik",
+        "E": "Injeksi vancomysin topikal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Injeksi vancomysin topikal). Ringkasan klinis: 3B Endoftalmitis ENDOFTALMITIS American Academy of Ophtalmologist. https://eyewiki.org/Endophthalmitis Bowling B., 2016, Kanski’s Clinical Ophthalmology: A Systemic Approach, Eight Edition. Sydney: Elsevier, 2016. ;  Adalah inflamasi purulen pada intraokular (vitreous dan aquos humor), biasanya disebabkan karena infeksi ;  Tipe: o Eksogen: acute post-operative, chronic post-operative, trauma, post intravitreal injection, corneal ulcer o Endogen: korioretinis +/- vitritis endogen ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Irigasi dengan NaCl 0,9% kurang tepat karena Dilakukan pada trauma zat kimia.",
+        "B": "SALAH. Phacoemulsification kurang tepat karena Salah satu metode operasi katarak.",
+        "C": "SALAH. Injeksi NSAID intravitreal kurang tepat karena NSAID dapat diberikan untuk mengurangi nyeri secara per oral.",
+        "D": "SALAH. Asetazolamid sistemik kurang tepat karena Terapi glaukoma sudut tertutup.",
+        "E": "BENAR. Injeksi vancomysin topikal merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 60
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "UKMPPD Learn with Gemini",
+  "version": "1.0.0",
+  "description": "Ekstensi pendamping UKMPPD/UKNPDPD App: tombol Learn otomatis membuka Gemini di samping soal dan menempelkan (auto-paste) format belajar langsung ke kolom chat Gemini tanpa API.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "file:///*"
+      ],
+      "js": ["app_bridge.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": ["gemini_injector.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

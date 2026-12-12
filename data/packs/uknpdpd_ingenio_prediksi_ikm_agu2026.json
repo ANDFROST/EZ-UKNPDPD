@@ -1,0 +1,472 @@
+{
+  "pack_info": {
+    "id": "uknpdpd-ingenio-prediksi-ikm-agu2026",
+    "judul": "Prediksi UKNPDPD Day 5: IKM & Biostatistik — Ingenio (Agu 2026)",
+    "sumber": "Ingenio",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket 20 soal Prediksi UKNPDPD Day 5: IKM & Biostatistik — Ingenio (Agu 2026) lengkap dengan kunci jawaban klinis terverifikasi, pembahasan padat, dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter di Kota X hendak membuat suatu riset terkait faktor -faktor yang berkaitan dengan kematian pada pasien yang rutin menjalankan hemodialisis. Dalam rentang 2 tahun terakhir, prevalensi kasus adalah < 2,5%. Desain studi apa yang dapat digunakan untuk menilai faktor-faktor risiko?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cross-Sectional",
+        "B": "Kasus Kontrol",
+        "C": "Uji Klinis",
+        "D": "Cohort Prospektif",
+        "E": "Cohort Retrospektif"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Untuk penyakit atau luaran yang jarang (prevalensi <2,5%), desain studi yang paling efisien untuk menelusuri faktor risiko adalah studi kasus kontrol (case-control).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Cross-Sectional kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "BENAR. Kasus Kontrol merupakan pilihan yang paling tepat. Untuk penyakit atau luaran yang jarang (prevalensi <2,5%), desain studi yang paling efisien untuk menelusuri faktor risiko adalah studi kasus kontrol (case-control).",
+        "C": "SALAH. Uji Klinis kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Cohort Prospektif kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Cohort Retrospektif kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Wabah DBD pada musim penghujan mengharuskan para ahli menelusuri faktor risiko utama untuk menurunkan angka kematian. Berdasarkan hasil riset, didapatkan bahwa kurangnya aktivitas fogging merupakan faktor utama terhadap keluaran PR 2.9. Metode penelitian apa yang digunakan oleh para ahli tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kasus Kontrol",
+        "B": "Uji Klinis",
+        "C": "Cross sectional",
+        "D": "Kohort Retrospektif",
+        "E": "Kohort Prospektif"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Ukuran asosiasi Prevalence Ratio (PR) merupakan luaran statistik khas dari desain penelitian potong lintang (cross-sectional).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Kasus Kontrol kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Uji Klinis kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Cross sectional merupakan pilihan yang paling tepat. Ukuran asosiasi Prevalence Ratio (PR) merupakan luaran statistik khas dari desain penelitian potong lintang (cross-sectional).",
+        "D": "SALAH. Kohort Retrospektif kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Kohort Prospektif kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Belakangan ini sedang meningkat angka kejadian anemia pada remaja putri di Desa Cijeruk, Sukabumi. Dalam rangka menanggulangi generasi stunting, pemerintah berupaya untuk mengetahui tingkat pengetahuan warga terkait dampak anemia pada kesehatan reproduksi. Desain penelitian apa yang paling tepat digunakan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Potong Lintang",
+        "B": "Deskriptif",
+        "C": "Kohort",
+        "D": "Analitik",
+        "E": "Kasus Kontrol"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Tujuan penelitian hanya menggambarkan/mengetahui tingkat pengetahuan warga tanpa membandingkan kelompok atau menguji hipotesis asosiasi, sehingga paling tepat menggunakan desain deskriptif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Potong Lintang kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "BENAR. Deskriptif merupakan pilihan yang paling tepat. Tujuan penelitian hanya menggambarkan/mengetahui tingkat pengetahuan warga tanpa membandingkan kelompok atau menguji hipotesis asosiasi, sehingga paling tepat menggunakan desain deskriptif.",
+        "C": "SALAH. Kohort kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Analitik kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Kasus Kontrol kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Stunting masih menjadi masalah di Indonesia. Salah satunya adalah Kabupaten Y. Dinas Kesehatan setempat hendak menelusuri faktor risiko utama yang menyebabkan prevalensi stunting masih menjadi masalah utama. Secara keseluruhan terdapat 110 desa, namun diputuskan dipilih secara acak 30 desa sebagai sampel agar cukup mewakili, serta hemat biaya. Selain itu, karakteristiknya sama. Metode pengambilan sampel apa yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Simple random sampling",
+        "B": "Cluster sampling",
+        "C": "Stratified sampling",
+        "D": "Accidental sampling",
+        "E": "Non-probability sampling"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pemilihan acak 30 desa dari total 110 desa homogen sebagai unit pengambilan sampel (bukan individu langsung) merupakan metode cluster sampling.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Simple random sampling kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "BENAR. Cluster sampling merupakan pilihan yang paling tepat. Pemilihan acak 30 desa dari total 110 desa homogen sebagai unit pengambilan sampel (bukan individu langsung) merupakan metode cluster sampling.",
+        "C": "SALAH. Stratified sampling kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Accidental sampling kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Non-probability sampling kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang ingin meneliti tentang hubungan la ma penggunaan ventilator dengan tindakan traekostomi. Dibagi menjadi <96 jam dan >96 jam. Tindakan trakeostomi dibagi menjadi ya dan tidak. Apakah uji statistik yang sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Independent T-Test",
+        "B": "Man Whitney",
+        "C": "Chi Square",
+        "D": "Anova",
+        "E": "Kruskal Wallis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hubungan antara dua variabel kategorik tidak berpasangan (lama ventilator <96 jam vs >96 jam dengan trakeostomi ya vs tidak) diuji dengan Chi-Square.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Independent T-Test kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Man Whitney kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Chi Square merupakan pilihan yang paling tepat. Hubungan antara dua variabel kategorik tidak berpasangan (lama ventilator <96 jam vs >96 jam dengan trakeostomi ya vs tidak) diuji dengan Chi-Square.",
+        "D": "SALAH. Anova kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Kruskal Wallis kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Pada hasil penelitian mengenai hubungan serbuk bunga terhadap kejadian rhinitis alergi didapatkan Nilai P : 0,08; OR : 0,2; CI 95% (0,8 – 2,6). Manakah pernyataan yang sesuai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rhinitis alergi dapat dicegah dengan serbuk bunga sebesar 5x",
+        "B": "Penelitian ini signifikan secara statistik",
+        "C": "Tidak bermaknanya penelitiani ini karena tidak terdapat 1,0 dalam rentang CI",
+        "D": "Penelitian ini menggunakan metode analitik cross sectional",
+        "E": "Serbuk bunga menyebabkan terjadinya rhinitis alergi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Nilai OR = 0,2 menunjukkan efek protektif (1 / 0,2 = 5 kali lebih rendah risikonya), meskipun secara statistik p = 0,08 dan rentang CI 95% (0,8–2,6) melintasi angka 1 sehingga tidak bermakna statistik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Rhinitis alergi dapat dicegah dengan serbuk bunga sebesar 5x merupakan pilihan yang paling tepat. Nilai OR = 0,2 menunjukkan efek protektif (1 / 0,2 = 5 kali lebih rendah risikonya), meskipun secara statistik p = 0,08 dan rentang CI 95% (0,8–2,6) melintasi angka 1 sehingga tidak bermakna statistik.",
+        "B": "SALAH. Penelitian ini signifikan secara statistik kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "SALAH. Tidak bermaknanya penelitiani ini karena tidak terdapat 1,0 dalam rentang CI kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Penelitian ini menggunakan metode analitik cross sectional kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Serbuk bunga menyebabkan terjadinya rhinitis alergi kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Peneliti ingin melihat factor yang paling berpengaruh pada kejadian BPH di Usia >65 tahun. Faktor yang dinilai berupa frekuensi berkemih, jumlah liter air yang diminum perhari, dan berat badan. Apakah uji statistik yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pearson",
+        "B": "Koefisien Kontingensi Lambda",
+        "C": "Spearman",
+        "D": "Logistik",
+        "E": "Linier"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Untuk menilai faktor paling berpengaruh (multivariat) terhadap kejadian BPH (variabel dependen kategorik dikotom: BPH ya/tidak), uji yang tepat adalah regresi logistik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pearson kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Koefisien Kontingensi Lambda kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "SALAH. Spearman kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "BENAR. Logistik merupakan pilihan yang paling tepat. Untuk menilai faktor paling berpengaruh (multivariat) terhadap kejadian BPH (variabel dependen kategorik dikotom: BPH ya/tidak), uji yang tepat adalah regresi logistik.",
+        "E": "SALAH. Linier kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang mahasiswa ingin meneliti tentang pemberian ceftriaxone, cefoperazone, dan ceftrazidim terhadap perubahan gambaran thorax. Peneliti menilai sebelum dan susah pemberian antibiotik. Apakah uji statistik yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Repeated Anova",
+        "B": "Friedman",
+        "C": "Chocrane",
+        "D": "Wilcoxon",
+        "E": "Mc Nemar"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Membandingkan perubahan variabel kategorik (gambaran thorax) berpasangan pada lebih dari 2 perlakuan/kelompok (ceftriaxone, cefoperazone, ceftazidime) menggunakan uji Cochran Q.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Repeated Anova kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Friedman kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Chocrane merupakan pilihan yang paling tepat. Membandingkan perubahan variabel kategorik (gambaran thorax) berpasangan pada lebih dari 2 perlakuan/kelompok (ceftriaxone, cefoperazone, ceftazidime) menggunakan uji Cochran Q.",
+        "D": "SALAH. Wilcoxon kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Mc Nemar kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Penelitian mengenai besar pengaruh pemberian suplemen gym dengan peningkatan massa otot pada atlet dinilai sebelum ajang SEA Games. Terdapat 4 jenis suplemen yang diberikan, lalu diukur massa otot menggunakan alat khusus. Apakah uji statistik yang tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Repeated Anova",
+        "B": "Friedman",
+        "C": "Spearman",
+        "D": "Koefisien Kontingensi Lambda",
+        "E": "Pearson"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Membandingkan pengukuran numerik berulang (massa otot) pada >2 kelompok/perlakuan berpasangan (4 jenis suplemen) menggunakan uji Repeated ANOVA (bila distribusi normal).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Repeated Anova merupakan pilihan yang paling tepat. Membandingkan pengukuran numerik berulang (massa otot) pada >2 kelompok/perlakuan berpasangan (4 jenis suplemen) menggunakan uji Repeated ANOVA (bila distribusi normal).",
+        "B": "SALAH. Friedman kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "SALAH. Spearman kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Koefisien Kontingensi Lambda kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Pearson kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Kasus DBD per 1 Juni 2026 sebanyak 10 kasus tanpa adanya kasus kematian. Selang 10 hari kemudian dilaporkan kasus bertambah menjadi 25 orang dan tidak ada kasus kematian. Diketahui 100 warga telah vaksinasi Qdenga dari total 1.000 warga. Berapakah SAR kasus DBD?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "10 / 900",
+        "B": "15 / 900",
+        "C": "10 / 890",
+        "D": "15 / 890",
+        "E": "25 / 890"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Secondary Attack Rate (SAR) = kasus baru tambahan / populasi rentan awal = (25 - 10) / (1.000 - 100 vaksinasi - 10 kasus primer) = 15 / 890.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. 10 / 900 kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. 15 / 900 kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "SALAH. 10 / 890 kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "BENAR. 15 / 890 merupakan pilihan yang paling tepat. Secondary Attack Rate (SAR) = kasus baru tambahan / populasi rentan awal = (25 - 10) / (1.000 - 100 vaksinasi - 10 kasus primer) = 15 / 890.",
+        "E": "SALAH. 25 / 890 kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Tercatat angka kematian ibu pada tahun 2026 sebesar 2.000. Manakah pernyataan berikut yang benar?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "AKI dihitung dari 100 kelahiran hidup",
+        "B": "AKI dihitung dari 1.000 kelahiran mati",
+        "C": "Jumlah Ibu mati sebanyak 20 orang",
+        "D": "Ibu yang mati akibat kecelakaan harus dihitung sebagai AKI",
+        "E": "Bencana alam yang menyebabkan Ibu mati harus dicatat sebagai AKI"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Angka Kematian Ibu (AKI) dihitung per 100.000 kelahiran hidup (kematian terkait kehamilan/persalinan/nifas, bukan kecelakaan/bencana); bila AKI 2.000 per 100.000 pada populasi 1.000 kelahiran hidup setara 20 kematian ibu.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. AKI dihitung dari 100 kelahiran hidup kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. AKI dihitung dari 1.000 kelahiran mati kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Jumlah Ibu mati sebanyak 20 orang merupakan pilihan yang paling tepat. Angka Kematian Ibu (AKI) dihitung per 100.000 kelahiran hidup (kematian terkait kehamilan/persalinan/nifas, bukan kecelakaan/bencana); bila AKI 2.000 per 100.000 pada populasi 1.000 kelahiran hidup setara 20 kematian ibu.",
+        "D": "SALAH. Ibu yang mati akibat kecelakaan harus dihitung sebagai AKI kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Bencana alam yang menyebabkan Ibu mati harus dicatat sebagai AKI kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter di Puskesmas menerima laporan Program Tuberkulosis. Pada tahun 2025 terdapat 180 kasus TB baru di wilayah kerja dengan jumlah penduduk 120.000 jiwa. Dari survei sebelumnya diketahui terdapat 420 penduduk yang sedang menderita TB pada pertengahan tahun tersebut. Kepala Puskesma s meminta dokter menjelaskan indikator epidemiologi yang paling tepat untuk menggambarkan risiko munculnya kasus baru TB pada masyarakat selama tahun tersebut. Indikator epidemiologi yang paling tepat digunakan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Attack rate",
+        "B": "Case fatality rate",
+        "C": "Incidence rate",
+        "D": "Point prevalence",
+        "E": "Crude death rate"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Incidence rate (angka insidensi) mengukur laju/risiko munculnya kasus baru penyakit (180 kasus baru) pada populasi berisiko (120.000 jiwa) dalam periode waktu tertentu (1 tahun).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Attack rate kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Case fatality rate kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Incidence rate merupakan pilihan yang paling tepat. Incidence rate (angka insidensi) mengukur laju/risiko munculnya kasus baru penyakit (180 kasus baru) pada populasi berisiko (120.000 jiwa) dalam periode waktu tertentu (1 tahun).",
+        "D": "SALAH. Point prevalence kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Crude death rate kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang laki-laki berusia 42 tahun bekerja sebagai operator mesin di sebuah pabrik. Saat bekerja, tangan kanannya terjepit mesin sehingga mengalami cedera berat dan memerlukan perawatan di rumah sakit . Perusahaan telah mendaftarkan seluruh pekerjanya dalam program jaminan sosial ketenagakerjaan. Apa program yang paling tepat digunakan untuk menjamin biaya pelayanan kesehatan akibat kejadian tersebut ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Jaminan Hari Tua",
+        "B": "Jaminan Kematian",
+        "C": "Jaminan Kecelakaan Kerja",
+        "D": "Jaminan Pensiun",
+        "E": "Jaminan Kehilangan Pekerjaan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Cedera kerja saat mengoperasikan mesin pabrik ditanggung oleh program Jaminan Kecelakaan Kerja (JKK) BPJS Ketenagakerjaan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Jaminan Hari Tua kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Jaminan Kematian kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Jaminan Kecelakaan Kerja merupakan pilihan yang paling tepat. Cedera kerja saat mengoperasikan mesin pabrik ditanggung oleh program Jaminan Kecelakaan Kerja (JKK) BPJS Ketenagakerjaan.",
+        "D": "SALAH. Jaminan Pensiun kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Jaminan Kehilangan Pekerjaan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang laki -laki berusia 48 tahun bekerja sebagai arsitek, dia merupakan peserta Badan Penyelenggara Jaminan Sosial Kesehatan. Ia menunggak pembayaran iuran selama beberapa bulan sehingga status kepese rtaannya menjadi tidak aktif. Setelah melunasi seluruh tunggakan, lima hari kemudian ia dirawat di rumah sakit karena demam berdarah. Bagaimanakah ketentuan pembiayaan pelayanan rawat inap pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Seluruh biaya rawat inap langsung dijamin tanpa ketentuan tambahan karena tunggakan telah dilunasi.",
+        "B": "Pasien dikenakan denda pelayanan rawat inap sesuai ketentuan yang berlaku karena menjalani rawat inap dalam masa yang ditetapkan setelah status kepesertaan aktif kembali.",
+        "C": "Pasien harus membayar seluruh biaya rawat inap secara mandiri.",
+        "D": "Pasien baru dapat menggunakan jaminan kesehatan setelah tiga puluh hari sejak pelunasan tunggakan.",
+        "E": "Pasien hanya dapat memperoleh pelayanan di fasilitas kesehatan tingkat pertama."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sesuai ketentuan BPJS Kesehatan, peserta yang baru melunasi tunggakan lalu menjalani rawat inap dalam kurun waktu 45 hari sejak status aktif kembali dikenakan denda pelayanan rawat inap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Seluruh biaya rawat inap langsung dijamin tanpa ketentuan tambahan karena tunggakan telah dilunasi. kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "BENAR. Pasien dikenakan denda pelayanan rawat inap sesuai ketentuan yang berlaku karena menjalani rawat inap dalam masa yang ditetapkan setelah status kepesertaan aktif kembali. merupakan pilihan yang paling tepat. Sesuai ketentuan BPJS Kesehatan, peserta yang baru melunasi tunggakan lalu menjalani rawat inap dalam kurun waktu 45 hari sejak status aktif kembali dikenakan denda pelayanan rawat inap.",
+        "C": "SALAH. Pasien harus membayar seluruh biaya rawat inap secara mandiri. kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Pasien baru dapat menggunakan jaminan kesehatan setelah tiga puluh hari sejak pelunasan tunggakan. kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Pasien hanya dapat memperoleh pelayanan di fasilitas kesehatan tingkat pertama. kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang laki -laki berusia 45 tahun datang k e fasilitas kesehatan tingkat pertama karena batuk dan pilek selama 3 hari. Dokter melakukan anamnesis, pemeriksaan fisik, memberikan edukasi, obat simptomatik, dan pasien diperbolehkan pulang. Fasilitas kesehatan tempat dokter bekerja menerima pembayaran tetap setiap bulan dari Badan Penyelenggara Jaminan Sosial Kesehatan berdasarkan jumlah peserta yang terdaftar, tanpa memperhitungkan jumlah kunjungan pasien. Apakah metode pembayaran yang diterapkan pada fasilitas kesehatan tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fee for service",
+        "B": "Indonesian Case Base Groups",
+        "C": "Kapitasi",
+        "D": "Global budget",
+        "E": "Pay for performance"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pembayaran tetap per bulan oleh BPJS Kesehatan kepada FKTP berdasarkan jumlah peserta terdaftar tanpa melihat frekuensi kunjungan disebut sistem kapitasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fee for service kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Indonesian Case Base Groups kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Kapitasi merupakan pilihan yang paling tepat. Pembayaran tetap per bulan oleh BPJS Kesehatan kepada FKTP berdasarkan jumlah peserta terdaftar tanpa melihat frekuensi kunjungan disebut sistem kapitasi.",
+        "D": "SALAH. Global budget kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Pay for performance kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang dokter Puskesmas melakukan evaluasi cakupan imunisasi di wilayah kerjanya. Diketahui terdapat satu desa yang selama 3 tahun berturut -turut tidak mencapai target Universal Child Immunization (UCI). Selain itu, wilayah tersebut memiliki angka kematian bayi yang tinggi, banyak kasus penyakit yang dapat dicegah dengan imunisasi (PD3I), serta mengalami keterbatasan tenaqa, sarana, dan pendanaan sehingga berisiko terjadi Kejadian Luar Biasa (KLB). Kepala Puskesmas berencana melaksanakan program imunisasi tambahan untuk mengatasi kondisi tersebut. Program yang paling tepat dilakukan Adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bulan Imunisasi Anak Sekolah (BIAS)",
+        "B": "Backlog Fighting",
+        "C": "Crash Program",
+        "D": "Outbreak Response Immunization (ORI)",
+        "E": "Pekan Imunisasi Nasional (PIN)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Crash Program adalah imunisasi tambahan untuk wilayah berisiko tinggi KLB yang tidak mencapai target UCI selama 3 tahun berturut-turut dengan angka kematian bayi tinggi dan keterbatasan sumber daya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bulan Imunisasi Anak Sekolah (BIAS) kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Backlog Fighting kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Crash Program merupakan pilihan yang paling tepat. Crash Program adalah imunisasi tambahan untuk wilayah berisiko tinggi KLB yang tidak mencapai target UCI selama 3 tahun berturut-turut dengan angka kematian bayi tinggi dan keterbatasan sumber daya.",
+        "D": "SALAH. Outbreak Response Immunization (ORI) kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Pekan Imunisasi Nasional (PIN) kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Seorang kepala tata usaha di sebuah Puskesmas melakukan kegiatan penyusunan Rencana Usulan Kegiatan (RUK), mengoordinasikan pencatatan dan pelaporan seluruh program, memantau capaian ind ikator pelayanan, serta mengevaluasi pelaksanaan kegiatan bersama penanggung jawab program setiap akhir triwulan. Hasil evaluasi tersebut digunakan sebagai dasar penyusunan rencana kegiatan pada periode berikutnya. Subsistem Puskesmas yang paling tepat men ggambarkan kegiatan pada kasus di atas Adalah",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Upaya kesehatan",
+        "B": "Manajemen kesehatan",
+        "C": "Obat dan perbekalan kesehatan",
+        "D": "Pemberdayaan masyarakat",
+        "E": "Pembiayaan kesehatan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penyusunan RUK, pencatatan-pelaporan, pemantauan indikator, dan evaluasi triwulanan termasuk dalam subsistem manajemen kesehatan Puskesmas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Upaya kesehatan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "BENAR. Manajemen kesehatan merupakan pilihan yang paling tepat. Penyusunan RUK, pencatatan-pelaporan, pemantauan indikator, dan evaluasi triwulanan termasuk dalam subsistem manajemen kesehatan Puskesmas.",
+        "C": "SALAH. Obat dan perbekalan kesehatan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "SALAH. Pemberdayaan masyarakat kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Pembiayaan kesehatan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Puskesmas Banjar mengadakan program penjaringan Orang dengan Gangguan Jiwa (ODGJ) yang seringkali meresahkan warga di sekitar kecamatan. Dalam menjalankan program, puskesmas bekerja sama dengan Satpol PP Kabupaten Buleleng. Apakah asa penyelenggaraan puskesmas yang dilakukan berdasarkan ilustrasi di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asas Pertanggungjawaban Wilayah",
+        "B": "Asas Pemberdayaan Masyarakat",
+        "C": "Asas Keterpaduan Lintas Program",
+        "D": "Asas Keterpaduan Lintas Sektoral",
+        "E": "Asas Rujukan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Kerja sama Puskesmas dengan instansi di luar sektor kesehatan (Satpol PP Kabupaten) mencerminkan asas keterpaduan lintas sektoral.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Asas Pertanggungjawaban Wilayah kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Asas Pemberdayaan Masyarakat kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "SALAH. Asas Keterpaduan Lintas Program kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "D": "BENAR. Asas Keterpaduan Lintas Sektoral merupakan pilihan yang paling tepat. Kerja sama Puskesmas dengan instansi di luar sektor kesehatan (Satpol PP Kabupaten) mencerminkan asas keterpaduan lintas sektoral.",
+        "E": "SALAH. Asas Rujukan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Laki-laki berusia 62 tahun dengan diabetes melitus tipe 2 telah selesai menjalani evaluasi di dokter spesialis penyakit dalam dan memperoleh surat rujuk balik. Kondisi pasien stabil, terapi sudah disesuaikan, dan dokter spesialis meminta kontrol rutin di puskesmas. Apakah tindakan dokter puskesmas yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan seluruh terapi dari dokter spesialis",
+        "B": "Merujuk kembali pada setiap kunjungan",
+        "C": "Melanjutkan monitoring sesuai rekomendasi rujuk balik",
+        "D": "Mengulang seluruh pemeriksaan laboratorium",
+        "E": "Mengganti terapi tanpa evaluasi klinis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada pasien Program Rujuk Balik (PRB) yang stabil dengan surat rujuk balik dokter spesialis, dokter Puskesmas melanjutkan pemantauan dan terapi sesuai rekomendasi rujuk balik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan seluruh terapi dari dokter spesialis kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Merujuk kembali pada setiap kunjungan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Melanjutkan monitoring sesuai rekomendasi rujuk balik merupakan pilihan yang paling tepat. Pada pasien Program Rujuk Balik (PRB) yang stabil dengan surat rujuk balik dokter spesialis, dokter Puskesmas melanjutkan pemantauan dan terapi sesuai rekomendasi rujuk balik.",
+        "D": "SALAH. Mengulang seluruh pemeriksaan laboratorium kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Mengganti terapi tanpa evaluasi klinis kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "IKM & Biostatistik",
+      "pertanyaan": "Perempuan 38 tahun datang ke puskesmas dengan keluhan benjolan pada payudara kiri sejak 2 bulan. Benjolan tidak nyeri d an dirasakan semakin membesar. Tidak terdapat demam atau riwayat trauma. Pemeriksaan menunjukkan massa berukuran sekitar 3 cm pada kuadran lateral payudara kiri, teraba padat dengan batas kurang tegas. Tidak ditemukan tanda infeksi kulit. Puskesmas tidak m emiliki fasilitas mamografi maupun ultrasonografi payudara. Kondisi umum pasien baik, TD 122/78 mmHg, N 80 kali/menit, RR 18 kali/menit, suhu 36,7°C. Apakah keputusan sistem rujukan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan observasi selama tiga bulan",
+        "B": "Memberikan analgesik dan kontrol rutin",
+        "C": "Merujuk untuk evaluasi diagnostik lebih lanjut",
+        "D": "Memulangkan pasien dengan edukasi umum",
+        "E": "Menjadwalkan pemeriksaan ulang di puskesmas"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Massa payudara padat ukuran 3 cm dengan batas kurang tegas pada perempuan 38 tahun tanpa fasilitas USG/mamografi di Puskesmas harus dirujuk untuk evaluasi diagnostik lebih lanjut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melakukan observasi selama tiga bulan kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "B": "SALAH. Memberikan analgesik dan kontrol rutin kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "C": "BENAR. Merujuk untuk evaluasi diagnostik lebih lanjut merupakan pilihan yang paling tepat. Massa payudara padat ukuran 3 cm dengan batas kurang tegas pada perempuan 38 tahun tanpa fasilitas USG/mamografi di Puskesmas harus dirujuk untuk evaluasi diagnostik lebih lanjut.",
+        "D": "SALAH. Memulangkan pasien dengan edukasi umum kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini.",
+        "E": "SALAH. Menjadwalkan pemeriksaan ulang di puskesmas kurang tepat dan tidak sesuai dengan prioritas klinis maupun konsep utama pada kasus ini."
+      }
+    }
+  ]
+}

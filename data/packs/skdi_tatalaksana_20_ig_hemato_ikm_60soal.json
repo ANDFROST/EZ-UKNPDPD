@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-20-ig-hemato-ikm",
+    "judul": "SKDI Tatalaksana Paket 20: Kegawatdaruratan, Hematologi & IKM-Medikolegal (Seri 2 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket lanjutan Seri 2 fokus Tatalaksana berbasis SKDI (Kegawatdaruratan, Hematologi & IKM-Medikolegal) tingkat kesulitan sedang–tinggi (UKNPDPD–AKTAPRO), berisi 60 soal baru (0 tumpang tindih dengan Seri 1) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 35 tahun diantar oleh ambulance ke IGD RS setelah mengalami kecelakaan 1 jam yang lalu. Pasien mengaku mengantuk setelah lembur dari kantor selama 2 hari dan tidak sadar menabrak pembatas jalan. Pasien harus melakukan operasi untuk patah tulang yang dialaminya. Pasien memiliki BPJS Kesehatan dan ketenagakerjaan. Siapakah yang bertanggungjawab pembiayaan perawatan dalam kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Out of pocket",
+        "B": "Jasa Raharja",
+        "C": "BPJS Ketenagakerjaan",
+        "D": "Jasa Raharja dan BPJS Kesehatan",
+        "E": "BPJS Kesehatan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Jasa Raharja\nKLL yang termasuk dalam tanggungan Jasa RaharjaKLL yang termasuk dalam tanggungan Jasa Raharja\n• Tertabrak kendaraan umum atau pribadi\n• Tabrakan dua/lebih kendaraan bermotor, kecuali penumpang atau\npengemudi kendaraan yang menyebabkan kecelakaan\n• Korban tabrak lari\n• Korban angkutan umum darat, laut, atau udara termasuk pada scenario\nkecelakaan tunggal\n4A\n\nJasa Raharja\nKLL yang tidak termasuk dalam tanggungan Jasa RaharjaKLL yang tidak termasuk dalam tanggungan Jasa Raharja\n• Kendaraan yang menyebabkan kecelakaan\n• Kendaraan maupun pejalan kaki yang menerobos palang pintu rel KA yang\nsedang difungsikan\n• Kecelakaan yang disebabkan perlombaan kecepatan dan bencana alam\n(gempa bumi, letusan gunung berapi)\n• Kecelakaan tunggal\n• Kecelakaan karena bunuh diri, percobaan bunuh diri, mabuk atau tidak\nsadar\n4A\n\nJasa Raharja\n780\nBPJS KETENAGAKERJAAN\nKecelakan yang terjadi pada pergi\ndan pulang dari tempat kerja\nKecelakaan yang terjadi akibat\npekerjaanya\nKecelakaan tunggal\nJASA RAHARJA\nKecelakaan dalam angkutan umum\natau akibat angkutan umum\nKecelakaan bukan akibat ulah sendiri\nKasus tabrak lari\nTabrakan beruntun/> 2 kendaraan\nSelain itu maka ditanggung oleh BPJS kesehatan\nVS",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, pasien anggota BPJS yang aktif",
+        "B": "SALAH. kecelakaan tunggal tidak ditanggung oleh jasa raharja",
+        "C": "BENAR. BPJS Ketenagakerjaan merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak menanggung kecelakaan tunggal",
+        "E": "SALAH. tidak tepat, karena pasien masih dalam perjalanan pulang"
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 65 tahun penderita kanker paru stadium IV dengan metastasis tulang dan efusi pleura masif berulang dirawat di unit perawatan paliatif. Pasien telah menandatangani arahan medis Do Not Resuscitate (DNR) saat masih kompeten dan menolak pemasangan ventilator. Pada malam hari, pasien mengalami nyeri hebat skala 9/10 disertai sesak napas berat (frekuensi napas 36 kali/menit, SpO2 84% meski dengan oksigen aliran tinggi) yang tidak membaik dengan posisi maupun oksigenasi. Dokter berencana memberikan morfin sulfat intravena dosis rendah secara titrasi untuk meredakan penderitaan pasien, meskipun memahami adanya risiko depresi napas pada kondisi terminal tersebut. Prinsip etika kedokteran manakah yang paling tepat mendasari keabsahan pemberian terapi ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prinsip non-maleficence absolut yang mewajibkan penundaan opioid hingga tanda depresi napas hilang sepenuhnya",
+        "B": "Prinsip paternalisme medis murni untuk memaksakan kenyamanan tanpa mempertimbangkan efek samping obat",
+        "C": "Prinsip eutanasia pasif aktif-volunter karena adanya status Do Not Resuscitate (DNR) tertulis",
+        "D": "Doktrin therapeutic privilege yang memungkinkan pengabaian risiko farmakologis pada fase terminal",
+        "E": "Doktrin Efek Ganda (Doctrine of Double Effect) dalam tata laksana paliatif yang proporsional"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Doktrin Efek Ganda (Doctrine of Double Effect) merupakan prinsip bioetika kunci dalam tata laksana paliatif yang menjembatani ketegangan antara beneficence (meredakan nyeri dan sesak napas refrakter) dan non-maleficence (risiko depresi napas akibat opioid). Suatu tindakan medis yang memiliki dua konsekuensi—satu baik yang diniatkan dan satu buruk yang sekadar dapat diperkirakan—dianggap etis apabila: tindakan itu sendiri netral atau baik secara moral, dokter hanya meniatkan efek baik (paliatif), efek buruk bukan merupakan sarana untuk mencapai efek baik (kematian bukan tujuan untuk menghilangkan nyeri), serta terdapat alasan klinis yang sangat proporsional. Oleh sebab itu, titrasi morfin berpedoman klinis untuk mengatasi dispnea dan nyeri terminal pada pasien berstatus DNR sah secara etika maupun medikolegal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menolak memberikan morfin sama sekali karena takut menekan pusat napas pada pasien terminal yang sesak berat melanggar prinsip beneficence dalam meredakan penderitaan berat.",
+        "B": "SALAH. Melakukan intubasi dan ventilasi mekanik paksa pada pasien terminal dengan status DNR yang sah melanggar otonomi pasien dan berpotensi memperpanjang penderitaan tanpa manfaat klinis.",
+        "C": "SALAH. Mengganti morfin dengan antipsikotik haloperidol tanpa analgesia opiat tidak mengatasi sensasi nyeri tulang metastasis maupun refleks sesak berat secara adekuat.",
+        "D": "SALAH. Membebankan tanggung jawab keputusan dosis obat keras kepada keluarga atau menunda hingga terjadi henti napas melanggar standar kompetensi dan tanggung jawab medis dalam manajemen paliatif.",
+        "E": "BENAR. Pemberian morfin titrasi untuk mengatasi sesak dan nyeri hebat pada pasien terminal dibenarkan oleh Doktrin Efek Ganda (Doctrine of Double Effect), karena efek positif yang dimaksud adalah meredakan penderitaan, sedangkan risiko depresi napas hanyalah efek samping tak diinginkan yang proporsional."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Sebuah tim peneliti melakukan uji klinis acak tersamar ganda fase III untuk menguji obat antihipertensi baru di wilayah puskesmas pedesaan dengan tingkat pendidikan mayoritas warga lulusan SD. Untuk mempercepat kuota sampel, tim peneliti memberikan imbalan uang tunai setara dua bulan upah minimum setempat bagi setiap warga yang mau menandatangani atau membubuhkan cap jempol pada formulir persetujuan yang ditulis penuh istilah farmakologi bahasa Inggris, serta sengaja tidak menjelaskan bahwa separuh peserta hanya akan menerima pil plasebo dan diminta menghentikan obat antihipertensi sebelumnya selama 8 minggu. Kepala desa setempat sudah menandatangani surat izin penelitian wilayah. Bagaimana evaluasi etik penelitian yang paling tepat terhadap kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Prosedur perekrutan sudah sah secara etika penelitian karena kepala desa telah memberi izin wilayah dan setiap subjek membubuhkan cap jempol sukarela",
+        "B": "Imbalan setara dua bulan upah minimum merupakan penerapan prinsip distributive justice yang tepat untuk membantu perekonomian warga pedesaan miskin",
+        "C": "Penelitian melanggar prinsip autonomy (cacat pemahaman informasi dan undue inducement finansial) serta prinsip justice akibat eksploitasi populasi rentan berliterasi rendah",
+        "D": "Penyamaran informasi kelompok plasebo diperbolehkan dalam uji klinis tersamar ganda agar peserta tidak mengalami efek nocebo selama 8 minggu pemantauan",
+        "E": "Penggunaan formulir berbahasa Inggris dengan istilah teknis penuh dapat dibenarkan selama peneliti telah membacakan judul penelitian di balai desa"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Berdasarkan Laporan Belmont dan Deklarasi Helsinki, setiap penelitian biomedis yang melibatkan subjek manusia harus memenuhi tiga prinsip dasar: penghormatan terhadap individu (respect for persons/autonomy), kemanfaatan (beneficence), dan keadilan (justice). Pelaksanaan informed consent dalam uji klinis bukan sekadar pemenuhan tanda tangan atau cap jempol, melainkan menuntut penyampaian informasi yang jujur menggunakan bahasa yang dipahami oleh latar belakang literasi subjek—termasuk kemungkinan mendapatkan plasebo dan risiko efek samping—serta kebebasan dari paksaan atau bujukan finansial yang tidak wajar (undue inducement). Merekrut kelompok ekonomi rentan dengan imbalan tunai besar sambil menyamarkan desain plasebo merupakan pelanggaran berat komite etik penelitian (KEPK) dan prinsip keadilan distributif penelitian.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Persetujuan yang ditandatangani dengan cap jempol setelah penjelasan istilah medis rumit tanpa memastikan pemahaman subjek tentang kelompok plasebo dan risiko obat melanggar prinsip comprehension dalam informed consent.",
+        "B": "SALAH. Pemberian kompensasi uang tunai yang sangat besar bagi masyarakat miskin dalam penelitian berisiko bukan merupakan penerapan justice, melainkan bentuk koersi ekonomi halus yang mengaburkan penilaian risiko subjek.",
+        "C": "BENAR. Desain perekrutan tersebut melanggar prinsip autonomy akibat ketidakjelasan informasi serta bujukan finansial berlebihan (undue inducement), sekaligus melanggar prinsip justice karena mengeksploitasi populasi rentan berliterasi rendah.",
+        "D": "SALAH. Persetujuan dari kepala desa tidak pernah dapat menggantikan persetujuan individu (individual informed consent) dari tiap subjek dewasa yang kompeten dalam uji klinis intervensi obat.",
+        "E": "SALAH. Uji klinis fase III tetap wajib mematuhi standar penuh Deklarasi Helsinki dan Cara Uji Klinik yang Baik (CUKB/GCP) tanpa pengecualian meskipun dilaksanakan di fasilitas kesehatan primer daerah terpencil."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Dinas Kesehatan membandingkan dua uji skrining non-invasif baru (Uji X dan Uji Y) untuk deteksi dini atresia bilier pada bayi kolestasis usia di bawah 60 hari di layanan primer. Kedua uji menunjukkan AUC total yang identik, yaitu Uji X = 0,84 (IK 95%: 0,79–0,89) dan Uji Y = 0,84 (IK 95%: 0,78–0,90; p = 0,92). Namun, inspeksi kurva ROC memperlihatkan kedua kurva berpotongan: Uji X lebih tinggi pada rentang sumbu horizontal (1 - Spesifisitas) 0,30–0,60, sedangkan Uji Y lebih curam pada rentang 0,00–0,10. Bila prioritas program adalah memastikan tidak ada bayi atresia bilier yang terlambat dirujuk untuk operasi Kasai, bagaimana kesimpulan pemilihan uji yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kedua uji memiliki performa klinis setara di semua tingkat layanan karena perbedaan AUC tidak bermakna secara statistik (p = 0,92)",
+        "B": "Uji Y lebih tepat dipilih sebagai alat skrining awal di puskesmas karena kurvanya paling curam mendekati sumbu vertikal pada rentang 0,00–0,10",
+        "C": "Uji X lebih tepat dipilih sebagai alat skrining awal karena memiliki partial AUC yang lebih unggul di wilayah sensitivitas tinggi untuk mencegah kasus terlewat",
+        "D": "Kedua uji tidak layak digunakan untuk atresia bilier karena perpotongan kurva ROC menandakan adanya pelanggaran asumsi monotonisitas uji diagnostik",
+        "E": "Uji Y lebih unggul secara universal karena batas atas interval kepercayaan 95%-nya (0,90) melampaui batas atas Uji X (0,89)"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Nilai Area Under the Curve (AUC) merangkum kemampuan diskriminasi keseluruhan suatu uji di seluruh spektrum titik potong, sehingga dua uji diagnostik dapat memiliki AUC total identik namun profil klinis yang sangat berlainan apabila kurva ROC keduanya saling berpotongan. Pada kasus atresia bilier, keterlambatan diagnosis melewati usia 60 hari menurunkan keberhasilan operasi portoenterostomi Kasai secara drastis dan memicu gagal hati permanen, sehingga tujuan utama uji penapisan di layanan primer adalah meminimalkan negatif palsu (sensitivitas tinggi). Uji X menunjukkan posisi kurva yang lebih tinggi di wilayah laju positif palsu 0,30–0,60 (area sensitivitas tinggi), yang mencerminkan partial AUC lebih superior untuk fungsi penapisan (rule-out). Sebaliknya, Uji Y yang unggul di rentang laju positif palsu 0,00–0,10 lebih tepat diposisikan sebagai uji konfirmasi (rule-in) pada tingkat rujukan lanjutan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai p = 0,92 menunjukkan tidak ada perbedaan bermakna pada AUC total, tetapi tidak berarti kedua uji identik di seluruh rentang nilai klinis; kurva yang berpotongan menandakan keunggulan spesifik wilayah (partial AUC) yang berbeda.",
+        "B": "SALAH. Uji Y unggul pada rentang 1 - Spesifisitas sangat rendah (0,00-0,10), yang berarti lebih cocok untuk konfirmasi spesifik (rule-in) daripada penapisan awal (rule-out).",
+        "C": "BENAR. Untuk skrining awal di FKTP agar bayi atresia bilier segera dirujuk sebelum usia 60 hari (mencegah sirosis dan kegagalan prosedur Kasai), sensitivitas tinggi jauh lebih krusial; Uji X unggul di area sensitivitas tinggi (partial AUC wilayah laju positif palsu sedang) dibandingkan Uji Y.",
+        "D": "SALAH. Pengambilan kesimpulan hanya berdasarkan rata-rata AUC global mengabaikan bentuk kurva yang berpotongan dan konteks klinis konsekuensi negatif palsu pada atresia bilier.",
+        "E": "SALAH. Interval kepercayaan AUC yang tumpang tindih hanya berlaku untuk AUC keseluruhan; memilih uji terbaik harus menyesuaikan wilayah kerja kurva ROC dengan tujuan skrining atau konfirmasi."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Tim dokter forensik dan INAFIS memeriksa tempat kejadian perkara (TKP) kasus dugaan pembunuhan di sebuah gudang bahan pangan. Penyemprotan reagen luminol pada lantai yang tampak bersih memicu pendaran kemiluminesensi biru terang yang jelas. Namun, pemeriksaan lanjutan pada usapan area berpendar tersebut memberikan hasil negatif pada uji kristal Takayama dan uji presipitin anti-human, disertai temuan residu cairan pemutih natrium hipoklorit dan bekas bahan organik sayuran di lokasi. Bagaimana interpretasi forensik dan prinsip uji diagnostik yang paling tepat untuk dituangkan dalam laporan ahli?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pendaran luminol positif memastikan pernah ada darah manusia di lantai tersebut meski struktur kristalnya telah terdenaturasi pemutih",
+        "B": "Luminol merupakan uji skrining presumtif ber-sensitivitas tinggi dan spesifisitas rendah yang mengalami positif palsu akibat natrium hipoklorit serta peroksidase sayuran, sehingga hasil negatif uji Takayama dan presipitin tidak mendukung kesimpulan adanya darah manusia",
+        "C": "Uji Takayama dan presipitin memiliki sensitivitas terlalu rendah terhadap enzim sayuran sehingga hasil luminol lebih kuat secara hukum sebagai bukti utama",
+        "D": "Hasil luminol dapat disimpulkan sebagai bukti pasti darah apabila dikombinasikan dengan tes Fenolftalein (Kastle-Meyer) positif tanpa perlu uji konfirmasi spesies",
+        "E": "Reaksi negatif pada uji presipitin terjadi karena natrium hipoklorit secara selektif menghambat oksidasi peroksidase tumbuhan pada luminol"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dalam identifikasi barang bukti biologis di tempat kejadian perkara (TKP), pemeriksaan bercak darah mengikuti alur berjenjang dari uji presumtif (skrining) ke uji konfirmatif dan penentuan spesies. Reagen luminol mendeteksi katalisis aktivitas mirip peroksidase (peroxidase-like activity) oleh zat besi pada gugus heme dengan sensitivitas sangat tinggi hingga mampu memvisualisasikan bekas darah yang telah dibersihkan, namun spesifisitasnya rendah karena zat oksidator kuat seperti pemutih (natrium hipoklorit), garam logam, dan enzim peroksidase tumbuhan juga memicu pendaran biru serupa. Uji Takayama bekerja melalui pembentukan kristal piridin hemokromogen yang spesifik membuktikan keberadaan hemoglobin, sedangkan uji presipitin memastikan asal spesies manusia secara imunologis. Berdasarkan prinsip pembuktian forensik dan hukum acara pidana, hasil presumtif luminol positif tanpa dukungan uji konfirmatif tidak sah disimpulkan sebagai darah manusia di dalam Visum et Repertum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Luminol tidak pernah dapat memastikan keberadaan darah maupun asal spesies manusia karena reaksi kemiluminesensi terjadi akibat aktivitas mirip peroksidase yang juga dimiliki oksidator non-biologis dan peroksidase tumbuhan.",
+        "B": "BENAR. Luminol adalah uji skrining presumtif ber-sensitivitas tinggi dan spesifisitas rendah yang dapat bereaksi positif palsu terhadap natrium hipoklorit dan peroksidase sayuran, sehingga hasil negatif pada uji konfirmasi Takayama dan presipitin menggugurkan kesimpulan adanya darah manusia.",
+        "C": "SALAH. Uji Takayama memiliki spesifisitas tinggi untuk mendeteksi gugus heme secara konfirmatif; hasil negatif bersama presipitin negatif justru menunjukkan kemungkinan besar tidak ada darah manusia, bukan sensitivitas yang lebih rendah dibanding peroksidase.",
+        "D": "SALAH. Pengenceran ekstrem memang dapat mengganggu uji presipitin atau kristal, tetapi keberadaan pemutih natrium hipoklorit dan sisa peroksidase sayuran secara langsung menjelaskan positif palsu luminol sehingga kesimpulan darah manusia tanpa konfirmasi tetap dilarang.",
+        "E": "SALAH. Uji presipitin anti-human tidak mendeteksi oksigen aktif atau hipoklorit; uji ini berprinsip reaksi antigen-antibodi spesifik protein serum manusia."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 50 tahun kontrol ke poli saraf RS dengan keluhan nyeri kepala tidak mereda sejak 2 minggu ini. Sebelumnya pasien telah mengkonsumsi obat dari dokter tetapi tidak ada perbaikan. Dokter ingin melakukan pemeriksaan penunjang untuk memastikan diagnosis dan tatalaksana yang sesuai. Setelah dilakukan pemeriksaan dan tatalaksana pasien membayar sendiri tagihan, pasien bukanlah peserta BPJS. Apakah mekanisme pembayaran pelayanan kesehatan pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Fee for service",
+        "B": "INA CBGs",
+        "C": "Reimbursment",
+        "D": "Kapitasi",
+        "E": "Non-INA CBGs"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Terminologi Sistem Pembayaran\nOut of pocket\n• Pembayaran langsung untuk pelayanan kesehatan. Ini adalah sistem yang digunakan\nuntuk masyarakat umum atau swasta yang tidak menggunakan BPJS. Sehingga setelah\npelayanan masyarakat langsung membayar tarif kepada fasilitas kesehatan tersebut.\nSetiap individu akan menanggung sendiri jika mereka jatuh sakit.\nKapitasi\n• Bentuk sistem pembiayaan perbulan dari BPJS kepada fasilitas kesehatan tingkat\npertama berdasarkan jumlah peserta yang terdaftar tanpa memperhitungkan jenis\ndan jumlah pelayanan kesehatan yang diberikan.\n805\n4A\n\nTerminologi Sistem Pembayaran\nINA CBGs\n• Bentuk sistem pembayaran ‘prospektif’ dimana total tarif pelayanan kesehatan telah\nditetapkan sebelum pelayanan kesehatan diberikan.\nRisk pooling\n• Bentuk pengumpulan biaya pengobatan (premi asuransi) oleh seluruh peserta asuransi\nkepada badan yang mengelola (BPJS) dan nanti disalurkan oleh BPJS kepada fasilitas\nkesehatan yang berhak menerima.\nReimbursement\n• Sistem penggantian biaya kesehatan oleh pihak perusahaan berdasarkan layanan\nkesehatan yang dikeluarkan terhadap pasien.\n806\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Fee for service merupakan jawaban yang paling tepat.",
+        "B": "SALAH. Pembayaran per diagnose di RS",
+        "C": "SALAH. penggantian biaya kesehatan pihak perusahaan terhadap pasien",
+        "D": "SALAH. untuk klaim per bulan untuk FKTP dari BPJS",
+        "E": "SALAH. rawat jalan RS 807"
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 48 tahun datang dengan keluhan gusi sering berdarah saat menyikat gigi dan tampak membengkak sejak 1 bulan terakhir, disertai lemah badan dan demam hilang timbul. Pemeriksaan fisik menemukan hipertrofi gingiva generalisata, konjungtiva pucat, dan beberapa ekimosis pada tungkai bawah tanpa organomegali bermakna. Hasil laboratorium menunjukkan Hb 7,6 g/dL, leukosit 56.000/uL, dan trombosit 32.000/uL. Evaluasi apusan sumsum tulang memperlihatkan 45% mieloblas berukuran besar dengan sitoplasma bergranula, nukleoli menonjol, serta adanya struktur batang merah keunguan (Auer rod) di dalam sitoplasma dan pewarnaan mieloperoksidase positif. Regimen kemoterapi induksi standar lini pertama yang tepat diberikan pada pasien bugar ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Siklofosfamid, doksorubisin, vinkristin, dan prednison",
+        "B": "Sitarabin tujuh hari dan daunorubisin tiga hari",
+        "C": "Doksorubisin, bleomisin, vinblastin, dan dakarbazin",
+        "D": "Fludarabin, siklofosfamid, dan rituksimab intravena",
+        "E": "Bortezomib, lenalidomid, dan deksametason oral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keberadaan Auer rod (struktur batang azurofilik dari fusi granula primer) dan pewarnaan mieloperoksidase positif pada ≥20% sel blas sumsum tulang memastikan diagnosis leukemia mieloid akut (AML). Manifestasi hipertrofi gingiva sangat sering ditemukan pada subtipe AML dengan komponen monositik (M4/M5) akibat infiltrasi sel leukemia ke jaringan lunak. Pada pasien usia produktif atau bugar secara klinis (fit) dengan AML non-promielositik, kemoterapi induksi intensif standar tetap menggunakan regimen \"7+3\" yang terdiri dari sitarabin infus kontinyu 7 hari dan antrasiklin (daunorubisin atau idarubisin) 3 hari. Setelah tercapai remisi komplit, terapi dilanjutkan dengan konsolidasi sitarabin dosis tinggi atau transplantasi sel punca alogenik sesuai stratifikasi risiko sitogenetik-molekuler.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen CHOP merupakan terapi standar untuk limfoma non-Hodgkin agresif seperti DLBCL, bukan untuk leukemia mieloid akut.",
+        "B": "BENAR. Regimen standar induksi leukemia mieloid akut non-APL pada pasien bugar adalah protokol 7+3 berupa infus kontinyu sitarabin selama 7 hari dan antrasiklin (daunorubisin/idarubisin) selama 3 hari.",
+        "C": "SALAH. Regimen ABVD adalah pilihan lini pertama untuk Limfoma Hodgkin klasik, tidak digunakan pada terapi induksi AML.",
+        "D": "SALAH. Kombinasi FCR (fludarabin, siklofosfamid, rituksimab) merupakan regimen untuk leukemia limfositik kronik (CLL), bukan AML.",
+        "E": "SALAH. Kombinasi bortezomib, lenalidomid, dan deksametason (VRd) adalah regimen induksi standar untuk mieloma multipel."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun datang dengan keluhan benjolan pada sisi kanan leher yang muncul sejak 3 bulan lalu, disertai demam hilang timbul setiap beberapa hari, keringat malam, dan penurunan berat badan 12% dalam 6 bulan. Pasien juga mengeluhkan rasa nyeri tumpul pada benjolan leher tersebut setiap kali mengonsumsi minuman beralkohol. Pemeriksaan fisik menunjukkan limfadenopati servikal kanan berdiameter 4 cm yang kenyal dan tidak nyeri tekan saat palpasi. Biopsi eksisi kelenjar getah bening memperlihatkan arsitektur terbagi pita kolagen dengan sel besar berinti dua simetris menyerupai mata burung hantu yang mengekspresikan CD15 dan CD30 positif. Regimen kemoterapi standar lini pertama yang diindikasikan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Siklofosfamid, vinkristin, dan prednison",
+        "B": "Rituksimab, bendamustin, dan sitarabin",
+        "C": "Doksorubisin, bleomisin, vinblastin, dakarbazin",
+        "D": "Metotreksat, vinblastin, doksorubisin, sisplatin",
+        "E": "Bortezomib, melfalan, dan deksametason"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Limfoma Hodgkin klasik memiliki distribusi bimodal dengan puncak pertama pada dewasa muda, ditandai gejala B (demam Pel-Ebstein, keringat malam, penurunan berat badan >10%) serta fenomena khas nyeri KGB setelah konsumsi alkohol. Subtipe sklerosis nodular adalah varian tersering pada wanita muda yang secara histopatologis menampilkan pita sklerotik kolagen membagi nodus serta sel lakunar dan sel Reed-Sternberg klasik (binukleat dengan nukleoli eosinofilik besar menyerupai mata burung hantu). Profil imunohistokimia sel Reed-Sternberg klasik mengekspresikan CD15+, CD30+, PAX5 lemah, dan umumnya CD20 negatif. Terapi lini pertama yang menjadi standar internasional adalah regimen ABVD (doksorubisin, bleomisin, vinblastin, dakarbazin), dengan pemantauan toksisitas paru akibat bleomisin serta kardiotoksisitas antrasiklin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen CVP (siklofosfamid, vinkristin, prednison) umumnya digunakan untuk limfoma non-Hodgkin indolen seperti limfoma folikular, bukan Limfoma Hodgkin.",
+        "B": "SALAH. Rituksimab menargetkan CD20 yang pada Limfoma Hodgkin klasik umumnya negatif (kecuali varian noduler predominan limfosit), sehingga bukan kombinasi standar lini pertama.",
+        "C": "BENAR. Regimen ABVD (doksorubisin/adriamycin, bleomisin, vinblastin, dakarbazin) merupakan standar kemoterapi lini pertama pada Limfoma Hodgkin klasik.",
+        "D": "SALAH. Regimen MVAC (metotreksat, vinblastin, doksorubisin, sisplatin) adalah protokol kemoterapi untuk karsinoma urotelial kandung kemih.",
+        "E": "SALAH. Kombinasi bortezomib, melfalan, dan deksametason merupakan terapi untuk mieloma multipel pada pasien lansia non-kandidat transplantasi."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Komite Medik sebuah RSUD tipe C menelaah brosur kit tes cepat serologi IgM baru untuk diagnosis demam tifoid sebelum memutuskan pengadaan alat. Studi validasi internal vendor melibatkan 100 pasien suspek demam tifoid dengan kultur darah sebagai baku emas: hanya 10 pasien yang positif kultur (9 di antaranya positif tes cepat; sensitivitas titik 90%, IK 95%: 55,5%–99,7%), sedangkan 90 pasien negatif kultur (81 di antaranya negatif tes cepat; spesifisitas titik 90%, IK 95%: 81,9%–95,3%). Berdasarkan kaidah telaah kritis studi diagnostik (STARD) dan manajemen bukti klinis rumah sakit, apakah kelemahan paling kritis dari bukti validasi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Alat tersebut sudah layak dibeli karena estimasi titik sensitivitas dan spesifisitasnya sama-sama mencapai standar minimal 90%",
+        "B": "Jumlah subjek sakit yang terlalu sedikit (n = 10) menghasilkan interval kepercayaan 95% sensitivitas yang sangat lebar (55,5%–99,7%), sehingga presisi estimasi sensitivitas tidak memadai untuk diadopsi sebagai protokol klinis",
+        "C": "Nilai sensitivitas 90% tidak sah digunakan karena studi tersebut menggunakan pasien suspek di klinik, bukan populasi sehat tanpa gejala",
+        "D": "Studi tersebut mengalami lead-time bias berat sehingga batas atas interval kepercayaan sensitivitas hampir mencapai 100%",
+        "E": "Presisi estimasi spesifisitas jauh lebih buruk daripada sensitivitas karena jumlah subjek sehat mendominasi sampel penelitian"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dalam telaah kritis studi validasi uji diagnostik berdasarkan pedoman STARD, melaporkan estimasi titik sensitivitas dan spesifisitas saja tanpa interval kepercayaan (95% CI) sering menyesatkan pengambil keputusan rumah sakit. Meskipun estimasi titik sensitivitas kit serologi tifoid tersebut mencapai 90%, nilai itu dihitung dari pembilang dan penyebut yang sangat kecil (9 dari 10 pasien positif kultur), sehingga menghasilkan rentang IK 95% yang sangat lebar mulai dari 55,5% hingga 99,7%. Rentang presisi yang buruk tersebut menunjukkan bahwa pada populasi pasien rumah sakit sesungguhnya, sensitivitas riil kit bisa serendah 55,5% dan menyebabkan hampir separuh pasien demam tifoid gagal terdiagnosis. Oleh sebab itu, manajemen RSUD dan komite medik perlu menuntut studi validasi lanjutan dengan jumlah kasus positif yang memadai sebelum menyetujui pengadaan alat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai batas bawah IK 95% sensitivitas hanya 55,5% berarti akurasi sesungguhnya di populasi bisa saja sangat buruk (hampir setara menebak acak), sehingga estimasi titik 90% belum cukup andal untuk protokol rumah sakit.",
+        "B": "BENAR. Ukuran sampel kelompok sakit yang sangat kecil (n = 10) menyebabkan interval kepercayaan 95% sensitivitas sangat lebar (55,5%–99,7%), sehingga ketidakpastian statistik terlalu besar untuk menyimpulkan alat tersebut layak diadopsi secara klinis.",
+        "C": "SALAH. Nilai 90% berasal dari 9 pasien positif dari 10 pasien kultur positif; angka ini tetap menjadi estimasi titik sensitivitas yang sah secara hitung, bukan ukuran efektivitas yang dipengaruhi prevalensi.",
+        "D": "SALAH. Pengukuran sampel pada 100 pasien suspek di klinik bukan disebabkan oleh lead-time bias, melainkan ketidakcukupan jumlah kejadian sakit (event rate) untuk mengestimasi sensitivitas secara presisi.",
+        "E": "SALAH. Kesamaan nilai estimasi titik (90% dan 90%) tidak membuktikan kualitas bukti setara karena interval kepercayaan spesifisitas jauh lebih sempit (81,9%–95,3% pada n=90) dibanding sensitivitas (55,5%–99,7% pada n=10)."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang kepala bidang Pencegahan dan Pengendalian Penyakit Dinas Kesehatan mengevaluasi penerapan uji cepat antibodi HIV generasi keempat (sensitivitas 99%, spesifisitas 98%) pada dua kelompok layanan yang berbeda: program skrining wajib pranikah di populasi umum dengan prevalensi HIV 0,2%, serta klinik layanan VCT/IMS rujukan dengan prevalensi 20%. Berdasarkan konstruksi tabel 2x2 dan teorema Bayes, berapakah nilai duga positif (PPV) pada populasi pranikah beserta implikasi kebijakan pemeriksaannya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "PPV sebesar 50,0% pada populasi pranikah karena keseimbangan antara sensitivitas 99% dan spesifisitas 98% meniadakan dampak perbedaan prevalensi antarpopulasi",
+        "B": "PPV mencapai 92,5% pada populasi pranikah karena sensitivitas dan spesifisitas uji tinggi, sehingga satu kali hasil reaktif sudah sah secara medikolegal untuk terapi ARV",
+        "C": "PPV sebesar 90,2% pada populasi pranikah dan menurun menjadi 9,0% di klinik VCT/IMS akibat meningkatnya beban negatif palsu pada kelompok berisiko tinggi",
+        "D": "PPV hanya sebesar 9,0% (dibandingkan 92,5% di klinik VCT/IMS), sehingga hasil reaktif pada skrining pranikah wajib dikonfirmasi secara serial sebelum penyampaian diagnosis definitif",
+        "E": "PPV sebesar 98,0% identik dengan spesifisitas uji pada kedua populasi, sehingga tidak diperlukan alur pemeriksaan konfirmasi tambahan di puskesmas"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Nilai duga positif (positive predictive value/PPV) mengukur proporsi individu berpenyakit sejati di antara seluruh subjek yang memperoleh hasil uji positif, sehingga nilainya sangat dipengaruhi oleh prevalensi atau probabilitas pra-uji di populasi target. Pada populasi pranikah (prevalensi 0,2% atau 200 per 100.000 orang), uji cepat dengan sensitivitas 99% dan spesifisitas 98% menghasilkan 198 positif sejati (TP) namun juga 1.996 positif palsu (FP), sehingga PPV hanya 198 / 2.194 = 9,0%. Ketika uji yang sama diterapkan di klinik VCT/IMS dengan prevalensi 20% (200 per 1.000 orang), jumlah TP tetap proporsional (198) sedangkan FP menyusut menjadi 16 orang, mendorong PPV naik tajam menjadi 198 / 214 = 92,5%. Secara medikolegal dan kesehatan masyarakat, rendahnya PPV di populasi berisiko rendah mewajibkan penerapan strategi pemeriksaan konfirmasi berantai sebelum menyampaikan status reaktif definitif agar terhindar dari trauma psikososial dan tuntutan malpraktik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 1,0% maupun 50,0% keliru secara matematis; PPV dihitung dari proporsi TP terhadap seluruh hasil positif (TP + FP), bukan dari rasio prevalensi langsung.",
+        "B": "SALAH. Nilai 92,5% merupakan PPV pada populasi klinik VCT/IMS (prevalensi 20%), bukan pada populasi pranikah; selain itu, perubahan prevalensi tidak mengubah sensitivitas dan spesifisitas intrinsik uji.",
+        "C": "SALAH. Angka 90,2% tidak sesuai dengan perhitungan Bayes maupun tabel 2x2 pada prevalensi 0,2%, karena pada prevalensi sangat rendah jumlah positif palsu (1.996) jauh melampaui positif sejati (198).",
+        "D": "BENAR. Pada populasi pranikah dengan prevalensi 0,2%, dari 100.000 orang terdapat 200 kasus positif sejati (TP = 198) dan 99.800 sehat (FP = 1.996), sehingga PPV = 198 / (198 + 1.996) = 9,0%, sedangkan pada prevalensi 20% PPV melonjak menjadi 92,5%; kondisi PPV rendah ini menuntut konfirmasi serial sebelum penetapan diagnosis medikolegal.",
+        "E": "SALAH. Meskipun spesifisitas mencapai 98%, nilai duga positif sangat bergantung pada probabilitas pra-uji (prevalensi), sehingga penyampaian diagnosis reaktif tanpa konfirmasi pada populasi berisiko rendah melanggar prinsip etik dan standar nasional pemeriksaan HIV."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun dirawat di ruang gawat darurat karena epistaksis profus, perdarahan gusi spontan, dan hematom luas pada ekstremitas sejak 2 hari lalu. Pemeriksaan laboratorium menunjukkan Hb 8,1 g/dL, leukosit 14.200/uL, trombosit 16.000/uL, PT 22 detik, aPTT 54 detik, kadar fibrinogen 75 mg/dL, dan D-dimer >5.000 ng/mL. Apusan darah tepi menampilkan dominasi promielosit atipikal dengan inti berlobus ganda (bilobed) dan sitoplasma penuh granul azurofilik serta berkas batang Auer multipel (faggot cells). Terapi spesifik yang harus segera dimulai sebelum konfirmasi sitogenetik t(15;17) keluar guna menekan mortalitas dini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam all-trans retinoat oral",
+        "B": "Siklofosfamid intravena dosis tunggal",
+        "C": "Imatinib mesilat dosis harian",
+        "D": "Hidroksiurea dosis tinggi oral",
+        "E": "Rituksimab intravena dosis mingguan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Leukemia promielositik akut (APL atau AML-M3) ditandai oleh translokasi resiprokal t(15;17)(q24;q21) yang menghasilkan gen fusi PML-RARA dan menghentikan maturasi mieloid pada tahap promielosit. Morfologi khasnya berupa promielosit hipergranular berinti bilobed dengan berkas Auer rod multipel (faggot cells) yang granula sitoplasmanya mengandung zat prokoagulan serta aktivator fibrinolisis. Kondisi ini memicu koagulasi intravaskular diseminata (DIC) dan hiperfibrinolisis berat yang menjadi penyebab utama mortalitas dini akibat perdarahan fatal. Oleh karena itu, pemberian terapi diferensiasi dengan asam all-trans retinoat (ATRA) wajib dimulai segera saat kecurigaan morfologis ditemukan tanpa menunggu hasil sitogenetika atau FISH, dikombinasikan dengan arsenik trioksida (ATO) maupun transfusi suportif kriopresipitat dan trombosit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pemberian segera asam all-trans retinoat (ATRA) begitu kecurigaan klinis-morfologis APL muncul terbukti drastis menurunkan kematian dini akibat perdarahan intrakranial dan DIC.",
+        "B": "SALAH. Siklofosfamid tidak termasuk terapi lini pertama APL dan justru dapat memperburuk lisis sel serta pelepasan faktor prokoagulan penyebab DIC.",
+        "C": "SALAH. Imatinib mesilat adalah penghambat tirosin kinase spesifik untuk protein fusi BCR-ABL1 pada CML, bukan untuk translokasi PML-RARA pada APL.",
+        "D": "SALAH. Hidroksiurea hanya digunakan sebagai sitoreduksi sementara pada hiperleukositosis dan tidak memperbaiki koagulopati ataupun menginduksi diferensiasi sel APL.",
+        "E": "SALAH. Rituksimab adalah antibodi monoklonal anti-CD20 untuk keganasan limfoid sel B, sehingga tidak memiliki target pada promielosit leukemia."
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 56 tahun datang ke IGD dalam kondisi koma (GCS 5) akibat perdarahan intraserebral luas di regio ganglia basalis dengan pergeseran garis tengah 9 mm dan anisokoria. Dokter spesialis bedah saraf mengindikasikan kraniotomi evakuasi hematom cito untuk mencegah herniasi fatal. Pasien tinggal bersama istrinya yang dinikahi secara sah menurut hukum dan hadir di IGD dalam kondisi sadar serta cakap hukum. Istri pasien menyetujui operasi setelah mendapat penjelasan lengkap, namun dua adik kandung pasien beserta paman pasien datang menolak keras pembedahan dan menuntut pasien dibawa pulang paksa untuk terapi alternatif. Bagaimana langkah medikolegal yang paling tepat dilakukan oleh tim medis?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengambil keputusan berdasarkan suara terbanyak antara istri sah, dua adik kandung, dan paman pasien yang hadir di rumah sakit",
+        "B": "Menghormati penolakan kedua adik kandung pasien karena ikatan darah sedarah lebih kuat dibandingkan ikatan perkawinan dalam keputusan medis",
+        "C": "Menunda tindakan operasi hingga seluruh kerabat yang hadir di IGD mencapai kesepakatan bulat melalui musyawarah keluarga besar",
+        "D": "Menghentikan seluruh tindakan resusitasi dan meminta penetapan pengadilan negeri terlebih dahulu sebelum memutuskan operasi kraniotomi",
+        "E": "Melanjutkan persiapan kraniotomi cito berdasarkan persetujuan tertulis dari istri sah pasien sebagai wali utama dalam hierarki keluarga terdekat"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Ketika pasien dewasa berada dalam kondisi koma atau tidak memiliki kapasitas pengambilan keputusan dan tidak memiliki arahan medis sebelumnya (advance directive), persetujuan tindakan kedokteran diwakilkan oleh keluarga terdekat (surrogate decision maker). Dalam Permenkes No. 290 Tahun 2008 tentang Persetujuan Tindakan Kedokteran, urutan hierarki keluarga terdekat menempatkan suami atau istri yang sah pada posisi teratas sebelum ayah/ibu kandung, anak kandung dewasa, atau saudara kandung. Selain mengacu pada hierarki hukum tersebut, keputusan wali juga dinilai berdasarkan standar kepentingan terbaik pasien (best interest standard), sehingga persetujuan istri sah untuk operasi penyelamatan nyawa harus didahulukan dibandingkan penolakan adik kandung maupun kerabat lain.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Paman pasien bukan merupakan keluarga inti dalam hierarki wali sah menurut Permenkes No. 290/2008 selama masih terdapat istri sah yang hadir dan cakap bertindak hukum.",
+        "B": "SALAH. Adik kandung berada pada urutan hierarki di bawah pasangan sah dan orang tua/anak kandung dewasa, sehingga penolakannya tidak dapat mengesampingkan keputusan istri sah.",
+        "C": "SALAH. Menunda kraniotomi dekompresif pada kondisi herniasi otak aktif hingga terjadi kesepakatan seluruh keluarga besar akan berakibat kematian pasien dan melanggar prinsip non-maleficence.",
+        "D": "SALAH. Menjalankan prosedur yang bertentangan dengan keputusan wali sah pertama sambil menunggu penetapan pengadilan untuk kasus kegawatdaruratan stroke hemoragik tidak praktis dan berisiko fatal bagi nyawa pasien.",
+        "E": "BENAR. Berdasarkan urutan hierarki keluarga terdekat dalam regulasi persetujuan tindakan kedokteran pada pasien tidak kompeten, istri sah yang cakap hukum menempati kedudukan prioritas utama untuk memberikan persetujuan tindakan pembedahan emergensi demi keselamatan pasien."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 53 tahun datang dengan keluhan nyeri ulu hati kronik, mual, dan rasa cepat kenyang selama 6 bulan terakhir. Pemeriksaan esofagogastroduodenoskopi memperlihatkan penebalan lipatan mukosa dan erosi multipel pada antrum lambung tanpa penyebaran ke kelenjar getah bening jauh pada CT scan (stadium IE). Hasil biopsi jaringan lambung menunjukkan infiltrasi limfosit zona marginal yang membentuk lesi limfoepitelial positif terhadap CD20 dan negatif terhadap CD5 maupun CD10, disertai hasil tes urease cepat dan pewarnaan mukosa positif untuk Helicobacter pylori. Tatalaksana lini pertama yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gastrektomi parsial segera diikuti kemoterapi sistemik R-CHOP",
+        "B": "Radioterapi eksternal dosis penuh pada seluruh kavum abdomen",
+        "C": "Pemberian kemoterapi fludarabin dan siklofosfamid selama enam siklus",
+        "D": "Terapi eradikasi Helicobacter pylori dengan regimen antibiotik kombinasi",
+        "E": "Transplantasi sel punca autologus setelah induksi dengan bendamustin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Limfoma zona marginal ekstranodal jaringan limfoid terkait mukosa (MALT lymphoma) lambung merupakan limfoma non-Hodgkin indolen yang patogenesisnya erat berkaitan dengan stimulasi antigenik kronik oleh Helicobacter pylori. Infeksi persisten menginduksi agregasi limfosit B reaktif di mukosa lambung yang selanjutnya mengalami transformasi klonal dengan lesi limfoepitelial khas CD20+, CD5-, dan CD10-. Pada stadium dini terlokalisasi (Lugano stadium I/II1) tanpa translokasi t(11;18) yang menandakan resistensi, terapi eradikasi H. pylori (PPI plus kombinasi antibiotik) sudah cukup menghentikan stimulasi sel T penolong sehingga memicu remisi jangka panjang pada mayoritas pasien. Endoskopi ulang disertai biopsi serial dilakukan beberapa bulan pasca terapi untuk memastikan konfirmasi kesembuhan histologis maupun eradikasi bakteri.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pembedahan gastrektomi maupun kemoterapi sistemik agresif R-CHOP tidak diperlukan sebagai lini pertama pada MALToma lambung stadium dini IE dengan infeksi H. pylori positif.",
+        "B": "SALAH. Radioterapi seluruh kavum abdomen memiliki toksisitas sangat tinggi dan hanya radioterapi terlokalisasi lambung yang dipertimbangkan bila gagal eradikasi atau H. pylori negatif.",
+        "C": "SALAH. Kemoterapi fludarabin dan siklofosfamid bukan standar lini pertama untuk MALToma gaster stadium IE yang masih bergantung pada stimulus antigen bakteri.",
+        "D": "BENAR. Eradikasi Helicobacter pylori dengan kombinasi penghambat pompa proton dan antibiotik menghasilkan regresi serta remisi histologis jangka panjang pada 75–80% kasus MALToma lambung stadium dini.",
+        "E": "SALAH. Transplantasi sel punca autologus dicadangkan untuk limfoma relaps atau refrakter derajat tinggi, sangat berlebihan untuk MALToma lambung terlokalisasi."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 44 tahun mengeluh perut bagian kiri atas terasa penuh, cepat kenyang saat makan, serta mudah lelah sejak 4 bulan terakhir. Pada pemeriksaan fisik ditemukan konjungtiva agak pucat dan splenomegali masif teraba hingga Schuffner V. Hasil darah lengkap memperlihatkan Hb 10,1 g/dL, leukosit 192.000/uL (mielosit 18%, metamielosit 14%, batang 16%, segmen 38%, basofil 6%, eosinofil 5%, blas 3%), dan trombosit 640.000/uL. Pemeriksaan sitogenetika sumsum tulang mengonfirmasi keberadaan kromosom Philadelphia t(9;22)(q34;q11) dengan transkrip fusi BCR-ABL1 positif. Terapi lini pertama yang paling tepat diberikan pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Penghambat tirosin kinase seperti imatinib",
+        "B": "Kemoterapi intensif regimen tujuh tambah tiga",
+        "C": "Flebotomi berkala dengan aspirin dosis rendah",
+        "D": "Interferon alfa subkutan jangka panjang",
+        "E": "Transplantasi sel punca alogenik segera"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Leukemia mieloid kronik (CML) merupakan neoplasma mieloproliferatif yang ditandai oleh splenomegali masif, leukositosis dengan spektrum maturasi lengkap (\"leukemic bulge\" mielosit dan neutrofil), basofilia, serta skor Leukocyte Alkaline Phosphatase (LAP) rendah. Kelainan molekuler patognomoniknya adalah kromosom Philadelphia akibat translokasi t(9;22)(q34;q11) yang membentuk gen fusi BCR-ABL1 pengkode tirosin kinase aktif secara konstitutif. Pada CML fase kronik, penghambat tirosin kinase (TKI) seperti imatinib atau TKI generasi kedua (dasatinib, nilotinib) merupakan terapi lini pertama yang mampu menghasilkan respons hematologis, sitogenetik, dan molekuler yang sangat baik. Keberhasilan terapi selanjutnya dipantau secara berkala melalui kuantifikasi transkrip BCR-ABL1 menggunakan RT-qPCR sesuai tonggak waktu ELN.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Penghambat tirosin kinase (TKI) seperti imatinib, nilotinib, atau dasatinib menargetkan aktivitas tirosin kinase konstitutif dari onkoprotein BCR-ABL1 dan menjadi standar lini pertama CML fase kronik.",
+        "B": "SALAH. Kemoterapi intensif regimen 7+3 diindikasikan untuk leukemia mieloid akut, bukan CML fase kronik yang memiliki target molekuler spesifik BCR-ABL1.",
+        "C": "SALAH. Flebotomi berkala dan aspirin dosis rendah merupakan tata laksana standar untuk polisitemia vera, bukan CML.",
+        "D": "SALAH. Interferon alfa pernah menjadi terapi sebelum era terapi target, tetapi kini telah digantikan sepenuhnya oleh penghambat tirosin kinase yang jauh lebih efektif.",
+        "E": "SALAH. Transplantasi sel punca alogenik saat ini bukan terapi lini pertama pada CML fase kronik dan dicadangkan bagi pasien yang gagal atau intoleran terhadap beberapa lini penghambat tirosin kinase maupun mengalami fase lanjut."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Saat terjadi lonjakan wabah infeksi saluran napas berat di suatu rumah sakit rujukan, ruang ICU hanya memiliki satu unit ventilator mekanik yang tersisa. Pada saat bersamaan terdapat dua pasien yang dirujuk ke IGD: pasien pertama adalah seorang pejabat daerah berusia 74 tahun dengan karsinoma pankreas stadium IV metastasis multipel, syok septik refrakter, skor SOFA 16, dan permintaan VIP dari kerabatnya; pasien kedua adalah seorang buruh bangunan berusia 31 tahun tanpa komorbiditas yang mengalami ARDS berat akibat pneumonia bakterial dengan PaO2/FiO2 95 mmHg, skor SOFA 6, dan peluang pulih tinggi bila segera terintubasi. Bagaimana keputusan etis yang paling sesuai untuk mengalokasikan ventilator tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengalokasikan ventilator kepada pasien pertama karena kedudukannya sebagai pejabat publik dan adanya jaminan biaya perawatan kelas VIP",
+        "B": "Mengalokasikan ventilator kepada pasien kedua berdasarkan parameter klinis objektif dan peluang kesintasan yang jauh lebih tinggi sambil tetap memberi terapi paliatif optimal pada pasien pertama",
+        "C": "Mengalokasikan ventilator kepada pasien pertama berdasarkan urutan waktu kedatangan lebih awal di IGD sesuai prinsip first-come, first-served",
+        "D": "Melakukan pengundian acak (lottery) di hadapan keluarga kedua pasien agar terhindar dari tuduhan diskriminasi oleh pihak keluarga pejabat",
+        "E": "Menghubungkan kedua pasien secara bersamaan ke satu unit ventilator menggunakan konektor Y (split ventilation) agar keduanya mendapat dukungan mekanik"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dalam etika kesehatan masyarakat (IKM) dan manajemen bencana atau wabah, keterbatasan alat penunjang hidup menuntut penerapan prinsip distributive justice yang adil dan transparan. Prinsip alokasi sumber daya langka mengutamakan penyelamatan nyawa terbanyak dengan probabilitas kesintasan dan pemulihan terbaik menggunakan parameter klinis objektif seperti skor SOFA atau kebutuhan ventilasi mendesak, serta menolak intervensi status sosial, jabatan, atau kemampuan finansial. Pasien kedua yang masih memiliki peluang pemulihan tinggi setelah gagal napas akut lebih diprioritaskan dibandingkan pasien dengan syok refrakter terminal berprognosis sangat buruk, sementara pasien pertama tetap berhak mendapatkan terapi paliatif dan dukungan non-ventilator maksimal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memberikan ventilator kepada pasien pertama semata-mata karena faktor usia dan status sosial/pejabat melanggar prinsip distributive justice dan netralitas profesi kedokteran.",
+        "B": "BENAR. Pengalokasian ventilator pada kondisi kelangkaan sumber daya harus berlandaskan kriteria klinis objektif dan potensi keberhasilan penyelamatan nyawa (utilitarian-egalitarian triage) sesuai prinsip justice dan beneficence, tanpa diskriminasi status sosial.",
+        "C": "SALAH. Mendahulukan pasien pertama berdasarkan prinsip first-come, first-served tanpa mempertimbangkan keparahan klinis serta probabilitas keselamatan nyawa tidak sesuai dengan etika triase alokasi sumber daya langka.",
+        "D": "SALAH. Metode undian acak (lottery) baru dipertimbangkan apabila kedua pasien memiliki prognosis, urgensi klinis, dan peluang hidup yang setara, sedangkan pada kasus ini kondisi klinis keduanya berbeda bermakna.",
+        "E": "SALAH. Membagi penggunaan satu ventilator mekanik untuk dua pasien dengan patofisiologi paru dan kebutuhan tekanan jalan napas yang berbeda berisiko menyebabkan barotrauma serta hipoventilasi fatal pada keduanya, melanggar prinsip non-maleficence."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Suatu uji klinis acak desain menyilang (2x2 crossover RCT) pada 80 pasien migrain kronis mengevaluasi efikasi obat profilaksis baru (Obat Z) dibandingkan plasebo. Pasien diacak menerima Obat Z selama 4 minggu lalu langsung berganti ke plasebo selama 4 minggu tanpa jeda bebas obat, atau urutan sebaliknya. Data menunjukkan bahwa pada kelompok urutan \"Obat Z diikuti Plasebo\", proporsi bebas serangan pada periode plasebo masih mencapai 65%, jauh melampaui periode plasebo pada kelompok urutan \"Plasebo diikuti Obat Z\" yang hanya 25%. Pemeriksaan farmakokinetik menunjukkan metabolit aktif Obat Z memiliki waktu paruh eliminasi (t1/2) selama 7 hari. Masalah metodologis apakah yang terjadi dan bagaimana cara menganalisis data tersebut secara sahih?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Period effect; dapat diatasi dengan menambahkan jeda washout selama tepat 1 kali waktu paruh (7 hari) pada uji lanjutan tanpa mengubah analisis saat ini.",
+        "B": "Order effect biasa; analisis tetap sahih menggunakan uji McNemar gabungan kedua periode karena setiap pasien tetap menerima kedua intervensi.",
+        "C": "Carryover effect akibat tidak adanya masa washout minimal 35 hari; analisis wajib dibatasi pada data periode pertama saja dengan konsekuensi penurunan statistical power.",
+        "D": "Placebo-drift effect; peneliti cukup mengganti plasebo periode kedua dengan plasebo aktif agar persepsi nyeri subjek tetap sebanding.",
+        "E": "Regression to the mean; dapat dikoreksi menggunakan analisis kovarians (ANCOVA) pada seluruh data periode pertama dan kedua secara bersamaan."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada uji klinis acak menyilang (crossover RCT), validitas pembandingan dalam-subjek bergantung mutlak pada terpenuhinya masa jeda bebas obat (washout period) antara periode pertama dan kedua, umumnya minimal lima kali waktu paruh eliminasi (5 x 7 = 35 hari). Ketiadaan masa washout membuat efek farmakologis Obat Z menetap selama periode plasebo (65% vs 25%), yang dikenal sebagai carryover effect dan mengacaukan efek sebenarnya dari periode kedua. Apabila fenomena ini terlanjur terjadi, satu-satunya analisis yang bebas dari bias carryover adalah membatasi evaluasi pada periode pertama saja layaknya desain paralel biasa, meski berakibat pengurangan ukuran sampel efektif menjadi separuhnya (penurunan statistical power).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada waktu paruh 7 hari, diperlukan minimal 5 kali waktu paruh (35 hari) agar >96% obat tereliminasi sempurna; jeda 7 hari masih menyisakan sekitar 50% kadar metabolit aktif yang memicu efek sisa berat.",
+        "B": "SALAH. Menggabungkan seluruh periode ketika terjadi carryover effect justru merusak perbandingan plasebo pada periode kedua dan menghasilkan estimasi perbedaan efek yang salah arah atau bias ke arah null.",
+        "C": "BENAR. Sisa metabolit aktif Obat Z (t1/2 = 7 hari) terbawa ke periode plasebo akibat ketiadaan masa washout minimal 5 x t1/2 (35 hari), menimbulkan carryover effect; langkah korektif yang sahih adalah menganalisis hanya periode pertama layaknya uji paralel dengan konsekuensi penurunan statistical power.",
+        "D": "SALAH. Penambahan plasebo aktif tidak menyingkirkan keberadaan metabolit Obat Z secara farmakokinetik dari reseptor target selama periode kedua.",
+        "E": "SALAH. Penyesuaian dengan ANCOVA tidak mampu memisahkan sepenuhnya efek sisa farmakologis dari periode sebelumnya bila desain tidak menyertakan jeda washout memadai dan efek urutan (sequence) terbukti berbeda ekstrem (65% vs 25%)."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun dibawa oleh warga ke IGD rumah sakit dalam kondisi tidak sadarkan diri setelah menjadi korban tabrak lari 30 menit yang lalu, tanpa kartu identitas maupun keluarga yang mendampingi. Pada pemeriksaan fisik didapatkan GCS E2V2M4, tekanan darah 70/40 mmHg, frekuensi nadi 136 kali/menit teraba lemah, frekuensi napas 28 kali/menit, suhu 36,0°C, konjungtiva anemis, akral dingin, serta jejas dan nyeri tekan difus di abdomen dengan hasil pemeriksaan FAST menunjukkan cairan bebas masif di rongga peritoneum. Pemeriksaan hemoglobin awal tercatat 5,4 g/dL. Dokter jaga bersama tim bedah memutuskan untuk segera melakukan resusitasi cairan, transfusi darah, dan laparotomi eksplorasi darurat guna menyelamatkan nyawa pasien tanpa menunggu persetujuan tertulis keluarga. Bagaimanakah status etik dan medikolegal tindakan dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanggar prinsip otonomi karena setiap tindakan invasif wajib memperoleh persetujuan tertulis pasien",
+        "B": "Tidak sah secara hukum karena rumah sakit wajib meminta penetapan pengadilan atau izin kepolisian terlebih dahulu",
+        "C": "Melanggar kaidah non-maleficence karena tindakan operasi dilakukan saat kondisi hemodinamik pasien belum stabil",
+        "D": "Sah secara hukum dan sesuai prinsip beneficence berdasarkan pengecualian keadaan gawat darurat",
+        "E": "Hanya dibenarkan apabila dokter telah menghubungi dinas sosial setempat untuk bertindak sebagai wali sah"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sesuai Permenkes No. 290/Menkes/Per/III/2008 tentang Persetujuan Tindakan Kedokteran, pada keadaan gawat darurat untuk menyelamatkan jiwa pasien atau mencegah kecacatan berat ketika pasien tidak kompeten dan tidak ada keluarga pendamping, persetujuan tindakan medis tidak diperlukan terlebih dahulu (presumed consent). Setelah kondisi pasien teratasi dan keluarga atau pasien sudah sadar, dokter tetap wajib memberikan penjelasan mengenai tindakan penyelamatan nyawa yang telah dilakukan. Secara bioetik, kondisi ini mengutamakan prinsip beneficence guna mencegah kematian yang segera mengancam.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Hak otonomi dalam bentuk persetujuan tertulis dapat dikesampingkan sementara pada kondisi gawat darurat ketika pasien tidak sadar dan tidak ada wali yang dapat dihubungi.",
+        "B": "SALAH. Peraturan perundang-undangan kesehatan di Indonesia tidak mensyaratkan izin pengadilan ataupun surat persetujuan polisi untuk tindakan penyelamatan nyawa darurat.",
+        "C": "SALAH. Pada perdarahan intraabdomen masif yang menyebabkan syok hemoragik refrakter, kontrol sumber perdarahan melalui pembedahan darurat justru merupakan upaya mencegah bahaya kematian (beneficence), bukan maleficence.",
+        "D": "BENAR. Tindakan bedah darurat tanpa persetujuan awal dibenarkan oleh hukum (Permenkes No. 290/2008 Pasal 4) pada situasi gawat darurat yang mengancam nyawa dan mencerminkan prinsip etik beneficence.",
+        "E": "SALAH. Menunggu koordinasi atau penunjukan wali dari dinas sosial pada pasien syok berat akan menunda penanganan krusial dan membahayakan keselamatan jiwa pasien."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi : UKMPPD Batch Agustus 2025 Laki-laki usia 55 tahun kontrol ke dokter dengan keluhan lemas dan pucat sejak 2 minggu ini. Pasien memiliki riwayat diabetes mellitus sejak 5 tahun, namun tidak rutin minum obat. Dari pemeriksaan fisik tampak konjunctiva anemis, TTV dalam batas normal. Dari pemeriksaan lab didapatkan GDS 297, Hb 8,2, ureum 121, creatinine 3.2. Bagaimanakah gambaran apusan darah tepi pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipokrom normositer",
+        "B": "Hipokrom makrositer",
+        "C": "Hipokrom mikrositer",
+        "D": "Normokrom makrositer",
+        "E": "Normokrom normositer"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "276\nAnemia\nNormositik\nNormokromik\n↑Retikulosit\n(>1,5%)\n↓/ N Retikulosit\nAnemia\nHemolitik\nAnemia e.c\nPerdarahan\nAnemia on\nCKD\nAnemia\nAplastik\nImun\nNon imun\nAIHA,\nInkompabilitas\nABO-Rh\nG6PD, Malaria\nWBC, Trombosit\nN\n↓\nJaundice\n-\nCoombs Test\n+\n-\n+\n\nAnemia on CKD\n• Anemia yang terjadi pada pasien dengan kondisi gagal ginjal\n• Disebabkan karena defisiensi eritropoeitin yang biasa diproduksi ginjal\nDefinisi\nManifestasi Klinis\n• Lemah, letih, lesu (5L)\n• Konjungtiva anemis\n• Manifestasi gagal ginjal\n• MDT: Normositik normokromik\n• Fungsi ginjal: Ur↑ Cr↑\n• USG: Ginjal mengecil\n• Kadar eritropoeitin menurun\nPemeriksaan Penunjang\n3A\n\nAnemia on CKD\nTatalaksana\n• Atasi penyakit ginjal\n• Suplementasi eritropoeitin\n• Transfusi darah\nPatofisiologi\n• Secara fisiologis, ginjal menghasilkan hormone eritropoietin (EPO)\nketika ginjal mendeteksi rendahnya O2 yang dialirkan ke ginjal EPO\nakan menstimulasi eritropoiesis pada sumsum tulang.\n• Ketika terjadi kerusakan ginjal, seperti pada penyakit CKD, maka\nsekresi hormon EPO akan terganggu.\n3A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "SALAH. tidak tepat 279",
+        "C": "SALAH. Thalassemia",
+        "D": "SALAH. defisiensi vitamin B",
+        "E": "BENAR. Normokrom normositer merupakan jawaban yang paling tepat."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien laki-laki berusia 22 tahun dengan diagnosis leukemia limfoblastik akut (leukosit awal 145.000/uL) baru menjalani hari kedua kemoterapi induksi. Saat ini pasien mengeluh mual, muntah, kram otot, serta produksi urin menurun menjadi 150 mL dalam 12 jam terakhir. Pemeriksaan laboratorium darurat menunjukkan kadar kalium 6,4 mEq/L, fosfat 7,8 mg/dL, kalsium total 6,9 mg/dL, asam urat 14,5 mg/dL, dan kreatinin meningkat dari 0,9 menjadi 2,6 mg/dL. Selain hidrasi intravena agresif dan koreksi hiperkalemia, terapi farmakologis paling efektif untuk menurunkan kadar asam urat yang sudah sangat tinggi secara cepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Natrium bikarbonat intravena untuk alkalinisasi urin",
+        "B": "Furosemid intravena bolus berulang tiap jam",
+        "C": "Allopurinol oral dosis terbagi setiap hari",
+        "D": "Rasburikase intravena sebagai enzim urat oksidase",
+        "E": "Kalsium glukonas intravena untuk koreksi hipokalsemia"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sindrom lisis tumor (TLS) merupakan kegawatdaruratan onkologi akibat pecahnya sel tumor berproliferasi tinggi secara masif setelah inisiasi kemoterapi, melepaskan kalium, fosfat, dan asam nukleat ke sirkulasi sistemik. Sesuai kriteria Cairo-Bishop, pasien mengalami TLS klinis yang ditandai hiperurisemia, hiperkalemia, hiperfosfatemia, hipokalsemia sekunder akibat presipitasi kalsium fosfat, serta cedera ginjal akut. Ketika kadar asam urat sudah sangat meningkat atau telah terjadi nefropati obstruktif kristal urat, rasburikase menjadi pilihan utama karena mengkatalisis konversi langsung asam urat menjadi alantoin yang sepuluh kali lebih larut air. Sebaliknya, allopurinol hanya berperan sebagai profilaksis atau pada risiko rendah-sedang karena tidak membersihkan asam urat yang sudah beredar.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Alkalinisasi urin dengan natrium bikarbonat tidak lagi direkomendasikan secara rutin pada sindrom lisis tumor karena meningkatkan risiko presipitasi kristal kalsium fosfat di tubulus ginjal.",
+        "B": "SALAH. Furosemid tidak menurunkan beban asam urat secara langsung dan justru dapat memperburuk deplesi volume intravaskular apabila diberikan tanpa status hidrasi adekuat.",
+        "C": "SALAH. Allopurinol menghambat xantin oksidase sehingga hanya mencegah pembentukan asam urat baru, tetapi tidak dapat menurunkan kadar asam urat yang sudah telanjur tinggi dan berisiko menumpuknya xantin.",
+        "D": "BENAR. Rasburikase merupakan urat oksidase rekombinan yang langsung memecah asam urat yang sudah terbentuk menjadi alantoin yang sangat larut dalam urin.",
+        "E": "SALAH. Kalsium glukonas pada sindrom lisis tumor tanpa gejala tetani/aritmia justru harus dihindari untuk hipokalsemia asimtomatik karena dapat memicu kalsifikasi metastatik dengan fosfat tinggi."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Kepala Puskesmas X mengevaluasi capaian Kapitasi Berbasis Kinerja (KBK) triwulan terakhir pada 15.000 peserta terdaftar. Hasilnya menunjukkan Angka Kontak sebesar 165 permil, Rasio Rujukan Non-Spesialistik (RRNS) mencapai 5,4%, dan Rasio Peserta Prolanis Terkendali (RPPT) sebesar 5,8%. Audit rekam medis mengungkap bahwa tingginya RRNS terjadi karena dokter merujuk pasien hipertensi esensial dan diabetes melitus tipe 2 tanpa komplikasi ke RS Tipe C akibat kekosongan stok obat antihipertensi dan antidiabetik oral di Puskesmas selama dua bulan. Bagaimanakah analisis dampak finansial dan prioritas intervensi manajerial yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lonjakan RRNS akibat kekosongan obat memangkas signifikan realisasi kapitasi karena RRNS memegang bobot 50%; intervensi diprioritaskan pada perbaikan rantai pasok obat esensial dan optimalisasi layanan 144 diagnosis di FKTP.",
+        "B": "Puskesmas otomatis kehilangan seluruh pembayaran kapitasi bulan berikutnya (0%) sampai RRNS turun di bawah 2%, sehingga intervensi utama berupa penutupan sementara layanan rujukan ke RS Tipe C.",
+        "C": "Penurunan skor KBK terutama disebabkan oleh Angka Kontak yang belum memadai, sehingga dokter harus memfokuskan intervensi pada pencatatan kunjungan sehat di Posbindu agar bobot 40% terpenuhi.",
+        "D": "Kenaikan RRNS tidak memengaruhi total nilai kapitasi yang diterima Puskesmas, tetapi secara otomatis memotong porsi jasa pelayanan tenaga kesehatan di bawah batas minimal 60% menjadi 40%.",
+        "E": "BPJS Kesehatan akan mencabut skema kapitasi Puskesmas pada triwulan berikutnya dan menggantinya dengan sistem klaim non-kapitasi untuk seluruh kunjungan rawat jalan tingkat pertama."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dalam penilaian Kapitasi Berbasis Kinerja (KBK) di FKTP sesuai peraturan BPJS Kesehatan, terdapat tiga indikator utama: Angka Kontak (bobot 40%, target >=150 permil), Rasio Rujukan Non-Spesialistik atau RRNS (bobot 50%, target <=2%), dan Rasio Peserta Prolanis Terkendali atau RPPT (bobot 10%, target >=5%). Karena RRNS memiliki bobot terbesar dalam perhitungan indeks capaian, merujuk pasien dengan diagnosis kompetensi dokter layanan primer (seperti hipertensi esensial dan diabetes melitus tipe 2 tanpa komplikasi) akibat kendala logistik obat langsung menurunkan skor akhir dan memotong persentase pembayaran kapitasi. Oleh karena itu, langkah manajerial paling efektif adalah menjamin ketersediaan obat program maupun obat esensial FKTP serta memaksimalkan tatalaksana komprehensif di Puskesmas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. RRNS memiliki bobot terbesar (50%) dalam formula KBK, sehingga rujukan kasus non-spesialistik akibat kekosongan obat di FKTP menjadi pemicu utama penurunan skor akhir dan pemotongan realisasi kapitasi; perbaikan rantai pasok obat esensial serta optimalisasi jejaring lab akan menurunkan RRNS di bawah 2%.",
+        "B": "SALAH. Tidak tercapainya salah satu indikator KBK tidak menghentikan pembayaran kapitasi menjadi 0%, melainkan menurunkan persentase realisasi pembayaran secara bertingkat dari tarif norma kapitasi.",
+        "C": "SALAH. Angka Kontak sebesar 165 permil telah melampaui target minimal (>=150 permil dengan bobot 40%), sehingga masalah utama bukan terletak pada pelaporan kunjungan sehat maupun telekonsultasi.",
+        "D": "SALAH. Penyesuaian KBK memengaruhi total pagu kapitasi yang diterima Puskesmas dari BPJS Kesehatan, bukan mengubah rasio pembagian jasa pelayanan terhadap operasional di bawah batas minimal aturan pengelolaan dana kapitasi.",
+        "E": "SALAH. Kegagalan memenuhi target indikator KBK tidak mengalihkan pembiayaan rawat jalan tingkat pertama di Puskesmas dari sistem kapitasi menjadi klaim non-kapitasi (fee-for-service)."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki berusia 11 tahun dibawa ke IGD dalam keadaan letargi (GCS 11), napas Kussmaul, tekanan darah 80/50 mmHg, nadi 142 kali/menit, dengan glukosa darah sewaktu 540 mg/dL, ketonemia positif kuat, dan pH arteri 6,95 akibat ketoasidosis diabetikum berat awitan baru. Saat dokter menjelaskan rencana resusitasi cairan intravena, pemberian insulin drip, serta pemantauan di PICU, kedua orang tua pasien menolak seluruh terapi medis modern dan meminta pulang paksa karena meyakini kondisi anaknya disebabkan guna-guna yang hanya bisa disembuhkan dengan ramuan herbal. Apa tindakan etik dan medikolegal yang paling tepat dilakukan dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mengizinkan orang tua membawa pulang paksa anak setelah mereka menandatangani surat pernyataan penolakan tindakan bermeterai di atas kertas resmi rumah sakit",
+        "B": "Melanjutkan resusitasi cairan dan insulin intravena untuk menyelamatkan nyawa berdasarkan prinsip best interest of the child sambil melibatkan komite etik dan pimpinan rumah sakit",
+        "C": "Menghentikan seluruh terapi hingga memperoleh penetapan pencabutan sementara kuasa asuh orang tua dari pengadilan negeri setempat",
+        "D": "Meminta pasien anak berusia 11 tahun tersebut menentukan pilihannya sendiri secara lisan karena secara klinis anak masih dapat merespons suara",
+        "E": "Menyepakati kompromi medis dengan hanya memberikan cairan infus kristaloid tanpa insulin agar orang tua tetap bersedia dirawat di ruang observasi IGD"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dalam etika pediatri dan hukum perlindungan anak, orang tua memang menjadi wali sah untuk memberikan atau menolak tindakan medis bagi anak yang belum dewasa. Namun, kewenangan orang tua tersebut dibatasi oleh prinsip kepentingan terbaik anak (best interest of the child) serta kewajiban negara dan profesi medis untuk melindungi hak hidup anak (beneficence dan non-maleficence). Ketika orang tua menolak terapi standar yang terbukti esensial dan mendesak untuk menyelamatkan nyawa anak dari ancaman kematian yang nyata, dokter tidak boleh menuruti penolakan yang fatal tersebut; tim medis tetap memberikan resusitasi dan terapi penyelamatan nyawa secara proporsional seraya mendokumentasikan secara lengkap serta berkoordinasi dengan komite etik rumah sakit atau otoritas perlindungan anak.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengabulkan permintaan orang tua untuk membawa pulang anak dalam keadaan syok dan ketoasidosis diabetikum berat melanggar kewajiban melindungi keselamatan hidup anak (non-maleficence dan best interest of the child).",
+        "B": "BENAR. Otonomi orang tua dalam menolak pengobatan tidak bersifat mutlak bila membahayakan nyawa anak; dokter wajib memprioritaskan kepentingan terbaik anak dengan melanjutkan terapi penyelamatan nyawa sambil melibatkan komite etik dan pimpinan rumah sakit.",
+        "C": "SALAH. Menunggu putusan pengadilan terlebih dahulu sebelum memasang infus atau memberikan insulin pada pasien anak dengan pH 6,95 dan syok akan menyebabkan henti jantung akibat asidosis berat.",
+        "D": "SALAH. Mengalihkan tanggung jawab persetujuan sepenuhnya kepada anak berusia 11 tahun yang sedang mengalami penurunan kesadaran (GCS 11) tidak sah secara hukum maupun klinis karena pasien tidak kompeten.",
+        "E": "SALAH. Mengurangi atau menghentikan insulin intravena atas permintaan orang tua untuk berkompromi tetap menyebabkan asidosis dan hiperkalemia memburuk secara fatal sehingga melanggar standar profesi medis."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Saat melakukan kunjungan rumah (perkesmas) pada pasien suspek TB paru dengan malnutrisi berat (IMT 15,6 kg/m2) yang belum memiliki jaminan kesehatan, tim Puskesmas menilai kondisi sosial ekonomi keluarga berdasarkan instrumen kriteria pada gambar terlampir. Diketahui rumah pasien seluas 24 m2 dihuni 5 orang anggota keluarga (4,8 m2/orang), berlantai tanah, berdinding bambu, dan kepala keluarga bekerja sebagai buruh tani harian lepas. Saat pemeriksaan berlangsung, pasien mengalami batuk darah masif dengan TD 90/60 mmHg sehingga harus dirujuk rawat inap segera. Bagaimanakah langkah fasilitasi jaminan pembiayaan kesehatan yang paling tepat dan berkelanjutan?",
+      "gambar_soal": "data/images/tn_ph_mat_p12.jpg",
+      "opsi": {
+        "A": "Mengarahkan keluarga mendaftar sebagai peserta PBPU mandiri kelas 3 secara daring dan meminta keluarga menanggung biaya perawatan rumah sakit selama masa tunggu 14 hari.",
+        "B": "Menunda rujukan rawat inap selama beberapa hari hingga SK penetapan kepesertaan PBI JKN dari Kementerian Sosial terbit secara resmi.",
+        "C": "Menggunakan sisa dana kapitasi Puskesmas bulan berjalan untuk membayar langsung tagihan rawat inap pasien di RS Tipe C agar tidak terhambat administrasi.",
+        "D": "Segera merujuk pasien untuk stabilisasi darurat sambil berkoordinasi dengan Dinas Sosial setempat untuk aktivasi kepesertaan PBPU Pemda (UHC) sekaligus pengusulan masuk DTKS sebagai peserta PBI permanen.",
+        "E": "Mengalokasikan anggaran Bantuan Operasional Kesehatan (BOK) Puskesmas untuk membiayai seluruh biaya tindakan endoskopi dan perawatan ICU di rumah sakit rujukan."
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Merujuk pada kriteria rumah tangga miskin dalam gambar terlampir—antara lain luas lantai tempat tinggal kurang dari 8 m2 per orang dan jenis lantai terbuat dari tanah atau bambu—keluarga pasien secara objektif memenuhi persyaratan sebagai Penerima Bantuan Iuran (PBI) JKN. Karena pasien berada dalam kondisi gawat darurat hemoptisis masif yang membutuhkan rujukan rawat inap segera, fasilitas kesehatan harus mengutamakan stabilisasi dan rujukan sambil berkoordinasi lintas sektor dengan Dinas Sosial daerah. Aktivasi melalui skema PBPU Pemda/Jamkesda terintegrasi (UHC) memungkinkan penjaminan aktif seketika tanpa masa tunggu 14 hari, sembari keluarga diusulkan ke dalam Data Terpadu Kesejahteraan Sosial (DTKS) agar terjamin secara berkelanjutan sebagai PBI pusat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengarahkan keluarga miskin yang memenuhi kriteria PBI untuk mendaftar sebagai peserta PBPU mandiri kelas 3 akan membebani ekonomi rumah tangga dengan kewajiban iuran rutin dan berisiko menunggak serta mengalami masa tunggu aktivasi 14 hari.",
+        "B": "SALAH. Menunda rujukan rawat inap hemoptisis masif hingga proses pengusulan PBI pusat selesai akan mengancam keselamatan jiwa pasien dan melanggar kewajiban penyelamatan kegawatdaruratan.",
+        "C": "SALAH. Dana kapitasi Puskesmas hanya diperuntukkan bagi pembiayaan layanan kesehatan tingkat pertama di Puskesmas dan tidak boleh digunakan untuk membayar tagihan rawat inap rujukan di RS.",
+        "D": "BENAR. Sesuai kriteria rumah tangga tidak mampu pada gambar (luas lantai <8 m2/orang dan lantai tanah), keluarga tersebut berhak diusulkan sebagai peserta PBI melalui Dinas Sosial ke DTKS Kemensos, sembari diaktivasi segera via skema PBPU Pemda (UHC) agar perawatan darurat hemoptisis terlindungi tanpa masa tunggu.",
+        "E": "SALAH. Dana Bantuan Operasional Kesehatan (BOK) digunakan untuk kegiatan UKM promotif-preventif di komunitas, bukan untuk menanggung biaya perawatan rawat inap perseorangan di FKRTL."
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 51 tahun baru terdiagnosis leukemia mieloid akut datang ke IGD dengan keluhan sesak napas mendadak, gelisah, sakit kepala hebat, dan penglihatan ganda sejak 6 jam lalu. Pada pemeriksaan fisik didapatkan takipnea 32 kali/menit, SpO2 85% dengan udara ruangan, ronki basah halus bilateral, dan perdarahan retina pada funduskopi. Hasil laboratorium menunjukkan Hb 6,8 g/dL, leukosit 265.000/uL dengan 85% mieloblas, dan trombosit 38.000/uL. Sebelum memulai kemoterapi induksi definitif, tindakan kegawatdaruratan paling krusial untuk mengatasi sindrom hiperviskositas seluler ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi packed red cells segera hingga Hb mencapai 10 g/dL",
+        "B": "Leukafaresis emergensi disertai hidrasi dan pemberian hidroksiurea",
+        "C": "Pemberian diuretik kuat dan heparin dosis penuh secara intravena",
+        "D": "Pemberian kortikosteroid dosis rendah dan antibiotik spektrum sempit",
+        "E": "Transfusi trombosit profilaksis masif diikuti tindakan intubasi dini"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Leukostasis adalah komplikasi kegawatdaruratan pada hiperleukositosis (leukosit >100.000/uL), paling sering dijumpai pada leukemia mieloid akut (AML) karena ukuran mieloblas jauh lebih besar dan kurang deformable dibandingkan limfoblas. Sumbatan mekanis sel blas di mikrosirkulasi paru dan sistem saraf pusat bersama pelepasan sitokin inflamasi memicu hipoksemia refrakter, infiltrat difus paru, gangguan penglihatan, hingga perdarahan intrakranial. Tata laksana emergensi berfokus pada penurunan beban leukosit secepat mungkin melalui leukafaresis dan hidroksiurea sambil memulai hidrasi intravena serta profilaksis sindrom lisis tumor. Transfusi eritrosit (PRC) sedapat mungkin ditunda atau dibatasi hingga jumlah leukosit turun karena penambahan massa eritrosit akan memperparah hiperviskositas darah secara fatal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi packed red cells (PRC) secara agresif pada kondisi hiperleukositosis meningkatkan viskositas darah total secara tajam dan dapat memicu perburukan leukostasis maupun infark organ fatal.",
+        "B": "BENAR. Leukostasis merupakan kegawatdaruratan onkologi yang harus segera ditangani dengan sitoreduksi cepat menggunakan leukafaresis emergensi, hidrasi adekuat, dan hidroksiurea sebelum kemoterapi induksi.",
+        "C": "SALAH. Pemberian heparin dosis penuh sangat berbahaya pada pasien AML trombositopenik (trombosit 38.000/uL) karena dapat memicu perdarahan intrakranial masif.",
+        "D": "SALAH. Kortikosteroid dosis rendah tidak efektif menurunkan beban mieloblas dengan cepat pada leukostasis AML, dan antibiotik spektrum sempit tidak mengatasi obstruksi mikrovaskular sel blas.",
+        "E": "SALAH. Transfusi trombosit masif bukan prioritas utama pemulihan perfusi mikrovaskular dan intubasi tanpa sitoreduksi sel blas tidak memperbaiki sumbatan kapiler paru akibat leukostasis."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pasien berusia 63 tahun dibawa ke poliklinik dengan keluhan lemas dan pucat sejak 2 minggu ini. Pasien memiliki riwayat diabetes mellitus sejak 3 tahun yang lalu namun tidak rutin minum obat. Dari pemeriksaan fisik tampak konjuctiva anemis, TTV dalam batas normal. Dari pemeriksaab lab didapatkan GDS 212, Hb 9,1, ureum 75, creatinine 3.5. Apa yang ditemukan pada apusan darah pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Hipokrom normositer",
+        "B": "Makrokrom mikrositer",
+        "C": "Normokrom normositer",
+        "D": "Normokrom makrositer",
+        "E": "Hipokrom makrositer"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anemia Hipokrom Mikrositer\nAnemia Hipokrom\nMikrositer\nAnemia Hipokrom\nMikrositer\nSerum Besi\nAnemia Pada\nPenyakit Kronis\nAnemia Pada\nPenyakit Kronis\nAnemia\nSideroblastik\nAnemia\nSideroblastik\n• TIBC ↑↑\n• Ferritin ↓↓\nMenurun\nNormal\n• TIBC ↓↓\n• Ferritin\nnormal/↑\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang negatif\nBesi Sumsum\ntulang positif\nBesi Sumsum\ntulang positif\nFeritin normal\nElektroforesis\nHb\nElektroforesis\nHb\nRing sideroblast\ndalam sumsum\ntulang\nRing sideroblast\ndalam sumsum\ntulang\nAnemia Defisiensi\nBesi\nAnemia Defisiensi\nBesi\nThalassemia\nHbA2,HbF\n“Fe Tal Cidera Kronis”\nPemeriksaan paling sensitif\nuntuk ADB: Serum feritin\n\nAnemia Penyakit Kronis\n279\n• 5L\n• Lesu\n• Lelah\n• Letih\n• Lemah\n• Lalai\n• Terdapat riwayat penyakit kronis\n• Normositik normokrom\n• Mikrositik hipokrom → kasus yang sangat kronis\nSerum\nbesi Ferritin TIBC SaturasiTransferin\nADB\nSideroblastik\nThalassemia\nPenyakit\nkronis\n/N\nGejala\nPemeriksaan Penunjang\n4A\n\nAnemia Penyakit Kronis\n280\n• Sesuai etiologi\n• Transfusi jika HB <7\nPatofisiologi Tatalaksana\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat",
+        "B": "SALAH. tidak tepat",
+        "C": "BENAR. Normokrom normositer merupakan jawaban yang paling tepat.",
+        "D": "SALAH. anemia defisiensi B12",
+        "E": "SALAH. tidak tepat"
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Pada akhir tahun anggaran, Kepala Puskesmas Sukaresmi memimpin pertemuan yang dihadiri penanggung jawab UKM, UKP, camat, para kepala desa, kader, dan tokoh masyarakat. Forum tersebut membahas evaluasi Penilaian Kinerja Puskesmas (PKP) yang menunjukkan cakupan SPM pelayanan hipertensi baru mencapai 38% (target 100%) dan K4 ibu hamil 68%, lalu dilanjutkan penetapan prioritas masalah menggunakan metode USG guna menyusun draf Rencana Usulan Kegiatan (RUK) tahun mendatang dengan pembagian peran antar-instansi kecamatan. Dalam siklus Manajemen Puskesmas (Permenkes No. 44 Tahun 2016), forum dan keterkaitan tahapan apakah yang sedang berlangsung?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lokakarya Mini Bulanan Internal (bagian tahap P2) guna menyusun jadwal piket pelayanan poli umum dan jadwal kunjungan posyandu bulan berikutnya.",
+        "B": "Penyusunan Rencana Pelaksanaan Kegiatan (RPK) bulanan setelah seluruh pagu anggaran DIPA/DPA tahun berjalan dicairkan oleh Dinas Kesehatan.",
+        "C": "Penyelenggaraan Musyawarah Masyarakat Desa (MMD) tingkat RT/RW guna mengganti sistem pembiayaan kapitasi menjadi iuran swadaya desa.",
+        "D": "Pelaksanaan Audit Medik Internal (bagian tahap P3) untuk menilai kepatuhan dokter terhadap standar prosedur operasional penulisan resep rasional.",
+        "E": "Lokakarya Mini Tribulanan Lintas Sektor (bagian tahap P2) yang mengintegrasikan hasil Penilaian Kinerja Puskesmas (tahap P3) sebagai dasar penyusunan Rencana Usulan Kegiatan (tahap P1) tahun berikutnya."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Siklus Manajemen Puskesmas menurut Permenkes No. 44 Tahun 2016 terdiri atas tiga pilar berkesinambungan: P1 (Perencanaan: penyusunan RUK dan RPK), P2 (Penggerakan dan Pelaksanaan: Lokakarya Mini Bulanan internal dan Lokakarya Mini Tribulanan Lintas Sektor), serta P3 (Pengawasan, Pengendalian, dan Penilaian Kinerja: PKP dan audit internal). Pertemuan yang dipimpin Kepala Puskesmas bersama camat, kepala desa, kader, dan tokoh masyarakat untuk meninjau capaian SPM pada Penilaian Kinerja Puskesmas (P3) sekaligus menyepakati dukungan lintas sektor bagi Rencana Usulan Kegiatan (P1) tahun mendatang merupakan fungsi strategis Lokakarya Mini Tribulanan Lintas Sektor. Sinergi lintas siklus ini memastikan prioritas masalah kesehatan wilayah tertangani berbasis data capaian nyata.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Lokakarya Mini Bulanan merupakan forum internal antar-penanggung jawab program di dalam Puskesmas saja, sedangkan pertemuan pada skenario ini melibatkan camat, kepala desa, kader, dan tokoh masyarakat (lintas sektor).",
+        "B": "SALAH. Rencana Pelaksanaan Kegiatan (RPK) merupakan tahap penjabaran operasional rencana tahunan setelah anggaran disahkan, sedangkan di sini pertemuan fokus mengevaluasi capaian PKP tahun berjalan dan merumuskan usulan RUK tahun berikutnya bersama lintas sektor.",
+        "C": "SALAH. Musyawarah Masyarakat Desa (MMD) merupakan forum warga di tingkat desa setelah Survei Mawas Diri (SMD) untuk merumuskan masalah desa setempat, bukan forum tingkat kecamatan yang dipimpin Kepala Puskesmas guna menyusun RUK dan mengevaluasi PKP Puskesmas.",
+        "D": "SALAH. Audit medik internal hanya berfokus pada keselamatan pasien dan mutu klinis layanan UKP di ruang pemeriksaan, bukan forum perencanaan program masyarakat lintas sektor.",
+        "E": "BENAR. Pertemuan koordinasi lintas sektor bersama camat, kepala desa, dan tokoh masyarakat merupakan wujud Lokakarya Mini Tribulanan Lintas Sektor dalam tahap P2 (Penggerakan dan Pelaksanaan), yang memanfaatkan umpan balik capaian PKP dari tahap P3 untuk merumuskan input perencanaan RUK (tahap P1) tahun berikutnya."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 30 tahun datang ke puskesmas dengan keluhan gatal pada sela-sela kaki sejak 3 hari yang lalu. Keluhan pasien memberat saat malam hari dan pasien tinggal dengan kedua anak dan suaminya. Dokter mendiagnosis dengan skabies dan memberikan obat untuk pasien, suami, dan kedua anak pasien. Dokter memberikan edukasi agar pakaian dan sprei rumah dicuci serta dijemur. Apakah prinsip 5 star doctor yang diterapkan oleh dokter tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Comunity leader",
+        "B": "Care provider Modifikasi: AIPKI batch Mei 2024",
+        "C": "Manager",
+        "D": "Communicator",
+        "E": "Decision maker"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "5 Star Doctor\n789\nCare Provider\n• Penanganan menyeluruh meliputi masalah fisik, mental, dan sosial; preventif, kuratif,\ndan rehabilitatif. Memberikan pelayanan dengan standar terbaik (highest quality)\nDecision Maker\n• Mempertimbangkan cost-effectiveness dan benefit vs risk; memutuskan penggunaan\nteknologi penunjang secara efektif\nCommunicator\n• Promosi individu, keluarga, komunitas menuju gaya hidup yang sehat.\nMemberdayakan masyarakat menjai partner dalam promosi kesehatan\n\n5 Star Doctor\n790\nCommunity Leader\n• Memperhatikan kebutuhan dan masalah seluruh komunitas\n• Memahami faktor penentu kesehatan dalam lingkungan fisik dan sosial\n• Menaruh minat positif pada kegiatan kesehatan masyarakat yang akan bermanfaat\nbagi banyak orang.\nManager\n• Bekerjasama secara harmonis dengan individu, organisasi, dan bidang non-medis\nuntuk kebutuhan pasien dan komunitas, melakukan perencaan dan manajemen\npelayanan kesehatan, serta memanfaatkan data kesehatan secara tepat",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. memperhatikan kebutuhan dan memimpin komunitas",
+        "B": "BENAR. Care provider Modifikasi: AIPKI batch Mei 2024 merupakan jawaban yang paling tepat.",
+        "C": "SALAH. bekerjasama dengan individu, organisasi, dan bidang non-medis",
+        "D": "SALAH. promosi individu, keluarga, dan komunitas",
+        "E": "SALAH. memutuskan berkaitan cost-effectiveness dan benefit vs risk"
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Dalam kajian perencanaan program imunisasi untuk mencegah KLB campak di suatu wilayah urban padat penduduk, tim epidemiologi mengestimasi bilangan reproduksi dasar (R0) virus campak di wilayah tersebut sebesar 16. Vaksin MR yang tersedia memiliki efikasi klinis (vaccine efficacy) sebesar 95% setelah pemberian dua dosis. Agar transmisi endemik berhenti dan kekebalan kelompok (herd immunity) tercapai, berapakah nilai Herd Immunity Threshold (HIT) serta cakupan vaksinasi minimal yang harus dicapai pada populasi target?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "HIT sebesar 89,0% dan cakupan vaksinasi minimal sebesar 93,7%",
+        "B": "HIT sebesar 93,75% dan cakupan vaksinasi minimal sebesar 98,7%",
+        "C": "HIT sebesar 93,75% dan cakupan vaksinasi minimal sebesar 95,0%",
+        "D": "HIT sebesar 95,0% dan cakupan vaksinasi minimal sebesar 98,7%",
+        "E": "HIT sebesar 85,0% dan cakupan vaksinasi minimal sebesar 89,5%"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Ambang kekebalan kelompok atau Herd Immunity Threshold (HIT) adalah proporsi minimal individu yang harus memiliki imunitas protektif di populasi agar angka reproduksi efektif ($R_e$) turun di bawah 1 sehingga rantai transmisi terputus, yang dirumuskan sebagai $HIT = 1 - 1/R_0$. Pada campak dengan $R_0 = 16$, dibutuhkan sedikitnya $1 - 1/16 = 93,75\\%$ populasi yang benar-benar imun. Karena vaksin tidak memberikan perlindungan sempurna pada 100% penerima, cakupan vaksinasi minimal ($V_c$) harus dikoreksi dengan efikasi vaksin ($E$) menggunakan rumus $V_c = HIT / E = 93,75\\% / 0,95 \\approx 98,7\\%$. Perhitungan ini menjelaskan secara epidemiologis mengapa penyakit dengan $R_0$ sangat tinggi seperti campak tetap mudah memicu KLB meskipun cakupan imunisasi sudah mencapai 90–94%, serta mengapa dosis kedua (kampanye MR/catch-up) mutlak diperlukan untuk menutup celah kegagalan vaksin primer.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 89,0% bukan hasil dari rumus 1 - 1/16; angka tersebut baru sesuai bila nilai bilangan reproduksi dasar (R0) bernilai sekitar 9.",
+        "B": "BENAR. Herd Immunity Threshold (HIT) dihitung dengan rumus 1 - 1/R0 = 1 - 1/16 = 15/16 = 93,75%; dengan mempertimbangkan efikasi vaksin 95%, cakupan vaksinasi minimal (Vc) adalah HIT/Efikasi = 93,75% / 0,95 = 98,68% (dibulatkan 98,7%).",
+        "C": "SALAH. Menyamakan cakupan vaksinasi minimal dengan efikasi vaksin (95,0%) keliru karena meskipun 95% populasi divaksinasi, hanya 95% x 95% = 90,25% yang kebal, masih di bawah HIT 93,75%.",
+        "D": "SALAH. Nilai HIT tidak sama dengan efikasi vaksin (95,0%), melainkan ditentukan murni oleh nilai R0 penyakit tersebut di populasi.",
+        "E": "SALAH. Nilai HIT 85,0% hanya berlaku untuk penyakit dengan R0 sekitar 6,7, jauh lebih rendah daripada daya tular campak di area padat (R0 = 16)."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak perempuan berusia 12 tahun dibawa berobat karena kulit tampak kuning hilang timbul sejak kecil dan sering nyeri perut kanan atas akibat batu empedu pigmen. Ayah kandung pasien memiliki riwayat operasi pengangkatan limpa saat usia dewasa muda. Pemeriksaan fisik menunjukkan konjungtiva anemis, sklera ikterik, serta splenomegali Schuffner II; hasil laboratorium menunjukkan Hb 9,5 g/dL, MCV 84 fL, MCHC 38,5 g/dL, retikulosit 8%, DAT negatif, dan banyak mikrosferosit di darah tepi. Pemeriksaan konfirmasi lini pertama yang paling sensitif dan spesifik adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan kadar haptoglobin bebas",
+        "B": "Uji antiglobulin direk polivalen",
+        "C": "Uji ikatan eosin-5-maleimide (EMA)",
+        "D": "Pengukuran kadar enzim piruvat kinase",
+        "E": "Elektroforesis hemoglobin kuantitatif"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Sferositosis herediter umumnya diturunkan secara autosomal dominan akibat mutasi pada protein sitoskeleton dan transmembran eritrosit (ankirin, spektrin, band 3, atau protein 4.2) yang menyebabkan hilangnya luas permukaan membran dan dehidrasi sel. Ciri laboratorium yang sangat khas adalah peningkatan MCHC di atas 36 g/dL disertai adanya sferosit pada apusan darah tepi, riwayat keluarga serupa, splenomegali, serta komplikasi batu empedu pigmen di usia muda. Untuk membedakannya dari AIHA hangat yang juga memunculkan sferosit, hasil Direct Antiglobulin Test (DAT) pada sferositosis herediter selalu negatif. Uji ikatan eosin-5-maleimide (EMA binding test) berbasis sitometri aliran kini menjadi uji konfirmasi lini pertama pilihan karena lebih cepat, lebih sensitif, dan lebih spesifik dibandingkan uji fragilitas osmotik klasik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Haptoglobin hanya menandakan adanya proses hemolisis secara umum, tidak spesifik menentukan kelainan membran sferositosis herediter.",
+        "B": "SALAH. Uji antiglobulin direk (DAT) penting untuk menyingkirkan AIHA, namun pada pasien ini hasil DAT sudah negatif.",
+        "C": "BENAR. Uji ikatan eosin-5-maleimide (EMA) sitometri aliran mendeteksi defisiensi protein transmembran (band 3, RhAG) dengan sensitivitas dan spesifisitas sangat tinggi untuk sferositosis herediter.",
+        "D": "SALAH. Pengukuran piruvat kinase dilakukan bila dicurigai enzimopati jalur glikolisis dengan gambaran echinocytes dan tanpa sferosit maupun peningkatan MCHC.",
+        "E": "SALAH. Elektroforesis hemoglobin digunakan untuk mendiagnosis talasemia atau hemoglobinopati, bukan kelainan protein sitoskeleton membran."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Sebuah uji klinis non-inferioritas (non-inferiority RCT) membandingkan efektivitas antibiotik oral singkat 5 hari terhadap regimen standar intravena 14 hari pada pasien selulitis berat tanpa sepsis. Panel etik dan peneliti menetapkan secara a priori margin non-inferioritas (delta) selisih kegagalan terapi maksimal +4,0%. Hasil analisis intention-to-treat (ITT) menunjukkan selisih kegagalan +1,0% (IK 95%: -1,8% hingga +3,8%). Namun pada analisis per-protocol (PP) terhadap pasien yang benar-benar patuh, selisih kegagalan mencapai +3,5% (IK 95%: +0,5% hingga +6,5%). Bagaimana kesimpulan metodologis paling tepat mengenai status non-inferioritas regimen oral 5 hari tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Klaim non-inferioritas sahih diterima karena analisis intention-to-treat merupakan baku emas mutlak sehingga batas atas +3,8% sudah memenuhi syarat di bawah +4,0%.",
+        "B": "Klaim non-inferioritas belum terbukti karena batas atas IK 95% analisis per-protocol (+6,5%) melewati margin +4,0%, sebab ketidakpatuhan pada ITT bersifat antikonservatif.",
+        "C": "Terapi oral 5 hari terbukti lebih unggul (superior) daripada terapi intravena 14 hari karena interval kepercayaan pada analisis per-protocol tidak melewati angka nol.",
+        "D": "Analisis per-protocol wajib diabaikan dalam uji non-inferioritas karena tingginya putus obat di lengan 5 hari hanya mencerminkan variasi praktik klinis biasa.",
+        "E": "Klaim non-inferioritas tetap dapat disahkan dengan menggeser margin delta menjadi +7,0% agar sesuai dengan variasi kegagalan terapi di rumah sakit rujukan."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Prinsip analisis uji klinis non-inferioritas (non-inferiority RCT) berbeda secara mendasar dari uji keunggulan (superiority RCT). Jika ketidakpatuhan obat atau perpindahan lengan (crossover) terjadi pada uji non-inferioritas, efek kedua kelompok pada analisis intention-to-treat (ITT) menjadi saling mendekat dan mengaburkan kegagalan obat baru, sehingga ITT bersifat antikonservatif (mudah menghasilkan kesimpulan setara yang palsu). Oleh sebab itu, bukti non-inferioritas hanya dapat diterima bila kedua analisis—baik ITT maupun per-protocol (PP)—menunjukkan batas atas interval kepercayaan 95% lebih kecil dari margin pra-spesifikasi (+4,0%), yang dalam studi ini gagal dipenuhi oleh analisis PP (+6,5%).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Syarat batas atas IK 95% kurang dari +4,0% memang terpenuhi pada ITT (+3,8%), namun kegagalan pada analisis PP (+6,5%) membuat klaim non-inferioritas tidak sahih secara regulasi uji klinis.",
+        "B": "BENAR. Pada uji non-inferioritas, ketidakpatuhan atau crossover pada analisis intention-to-treat (ITT) cenderung mengaburkan perbedaan antar-regimen dan membuat kedua kelompok terlihat serupa (antikonservatif); karena itu klaim non-inferioritas menuntut batas atas IK 95% baik pada ITT maupun per-protocol (PP) berada di bawah margin +4,0%, yang pada kasus ini gagal di analisis PP (+6,5% > +4,0%).",
+        "C": "SALAH. Batas bawah IK 95% yang melintasi angka nol (0%) merupakan syarat untuk membuktikan keunggulan (superiority), bukan tujuan uji non-inferioritas yang berfokus pada batas atas IK 95% terhadap margin delta (+4,0%).",
+        "D": "SALAH. Pada uji keunggulan (superiority), ITT bersifat konservatif, namun pada uji non-inferioritas situasinya berbalik: ITT justru berisiko memberikan hasil positif palsu (klaim setara palsu) jika banyak pasien tidak patuh.",
+        "E": "SALAH. Menurunkan angka margin secara retrospektif atau menaikkan batas toleransi menjadi +7,0% setelah data terlihat (post-hoc) merupakan pelanggaran etika penelitian dan metodologi uji klinis yang berat."
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Modifikasi: AIPKI Batch Februari 2025 Seorang laki laki berusia 17 tahun datang ke puskesmas dengan keluhan demam sejak 4 hari yang lalu. Keluhan disertai dengan nyeri kepala, nyeri perut, dan muncul bercak-bercak merah di tangan dan kaki. Dokter melakukan pemeriksaan NS-1 dengue positif, tetapi dokter tidak dapat melakukan pemeriksaan darah lengkap di Puskesmas dan pasien dirujuk ke RS tipe D untuk melakukan pemeriksaan darah lengkap serial dan perawatan. Apakah jenis rujukan pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan interval",
+        "B": "Rujukan split",
+        "C": "Rujukan horizontal",
+        "D": "Rujukan cross",
+        "E": "Rujukan vertikal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Berdasarkan\nTingkatan\nHorizontal: ke rumah sakit setipe\nVertikal: ke rumah sakit beda tipe\nBerdasarkan\nTarget\nRujukan Medis / Individu\nRujukan Kasus\nRujukan Bahan (spesimen)\nRujukan Ilmu Pengetahuan\nRujukan Untuk kesehatan Masyarakat\nRujukan Sarana\nRujukan Tenaga\nRujukan operasional\n811\nSistem Rujukan 4A\n\n812\nSistem Rujukan\n• Wewenang ke SATU dokter konsultan rujukan untuk jangka waktu tertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nInterval\n• Wewenang ke BEBERAPA dokter konsultan rujukan untuk jangka waktu\ntertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nSplit\n• Wewenang dan tanggung jawab diserahkan ke dokter lain KHUSUS untuk\nsatu masalah tertentu\n• Contoh : Dokter gigi merujuk ke penyakit dalam namun tetap melakukan\nperawatan gigi\nCollateral\n• Wewenang Penanganan penderita sepenuhnya kepada dokter lain\n• ALIH RAWAT\nCross\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pada pasien yang memerlukan operasi kanker, kemoterapi",
+        "B": "SALAH. rujukan multi spesialis",
+        "C": "SALAH. rumah sakit setipe",
+        "D": "SALAH. rujukan alih rawat",
+        "E": "BENAR. Rujukan vertikal merupakan jawaban yang paling tepat."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki – laki usia 22 tahun datang ke Puskesmas dengan keluhan demam sejak 6 hari yang lalu. Demam terutama dirasakan saat sore hingga malam hari. Pasien juga mengeluh nyeri perut, pusing, mual, muntah dan sulit BAB. Pasien terakhir BAB 4 hari yang lalu. Pada pemeriksaan fisik didapatkan TD: 100/60 mmHg, nadi: 66x/mnt, RR: 16x/mnt, T: 38,3oC, BB: 60 kg, pada tengah hingga pangkal lidah tertutup selaput berwarna putih, abdomen: nyeri tekan umbilicus (+), area traube redup. Hasil lab didapatkan Hb: 12,2 g/dL, leukosit: 5.000 u/L dengan peningkatan jumlah limfosit, trombosit: 250.000 u/L, widal titer O 1:320. Apakah terapi yang paling tepat bagi pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ciprofloxacin 2 x 500 mg selama 7 hari",
+        "B": "Kloramfenikol 4 x 250 mg selama 14 hari",
+        "C": "Kloramfenikol 3 x 500 mg selama 7 hari",
+        "D": "Cefixime 2 x 200 mg selama 14 hari",
+        "E": "Amoxicillin 3 x 500 mg selama 7 hari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien datang dengan demam 6 hari pola naik bertahap terutama sore-malam hari, gangguan gastrointestinal (nyeri perut, mual, konstipasi), bradikardia relatif, *coated tongue*, pembesaran limpa (area Traube redup), limfositosis relatif, serta titer Widal O 1:320 yang menegakkan diagnosis demam tifoid akibat *Salmonella enterica* serotipe Typhi. Pada pasien dewasa tanpa kehamilan atau alergi kuinolon, fluorokuinolon seperti siprofloksasin 2 x 500 mg selama 7 hari memberikan angka kesembuhan tinggi, penetrasi intraseluler baik, dan risiko karier kronis rendah. Penanganan suportif tambahan mencakup tirah baring, hidrasi adekuat, diet lunak rendah serat sementara, serta antipiretik bila demam tinggi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ciprofloxacin 2 x 500 mg selama 7 hari merupakan terapi lini pertama golongan fluorokuinolon yang efektif dan direkomendasikan untuk demam tifoid dewasa tanpa komplikasi.",
+        "B": "SALAH. Dosis kloramfenikol standar untuk demam tifoid dewasa adalah 4 x 500 mg/hari selama 10-14 hari, bukan 4 x 250 mg.",
+        "C": "SALAH. Pemberian kloramfenikol 3 x 500 mg selama 7 hari tidak memenuhi dosis maupun durasi standar (seharusnya 4 x 500 mg selama 10-14 hari) sehingga berisiko relaps.",
+        "D": "SALAH. Cefixime umumnya menjadi pilihan alternatif/lini kedua (terutama pada anak, ibu hamil, atau kasus resisten kuinolon) dan tidak dipilih di atas fluorokuinolon pada pria dewasa tanpa kontraindikasi.",
+        "E": "SALAH. Amoksisilin merupakan terapi lini kedua dengan tingkat resistensi yang lebih tinggi dan durasi standar pada demam tifoid umumnya 14 hari, bukan 7 hari."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 34 tahun dibawa ke IGD karena demam, kebingungan mendadak, dan petekie di kedua tungkai sejak 2 hari lalu. Laboratorium menunjukkan Hb 7,4 g/dL, retikulosit 6,8%, LDH 1.450 U/L, bilirubin indirek 3,2 mg/dL, kreatinin 1,9 mg/dL, trombosit 14.000/µL, serta banyak skistosit pada apusan darah tepi. Hasil koagulasi menunjukkan PT 12,2 detik, aPTT 29 detik, dan fibrinogen 320 mg/dL. Penegakan diagnosis dan terapi darurat yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "DIC berat dengan transfusi plasma beku segar segera",
+        "B": "Sindrom Evans dengan pemberian kortikosteroid tunggal",
+        "C": "Purpura trombositopenik trombotik dengan pertukaran plasma",
+        "D": "Hemofilia didapat dengan infus faktor VIII rekombinan",
+        "E": "Krisis aplastik dengan transfusi trombosit profilaksis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kombinasi anemia hemolitik mikroangiopati (skistosit positif, LDH sangat tinggi, retikulositosis, bilirubin indirek naik), trombositopenia berat, demam, gejala neurologis akut, dan gangguan ginjal ringan merupakan gambaran klasik purpura trombositopenik trombotik (TTP). Kunci laboratorium paling penting untuk membedakan TTP dari DIC adalah hasil PT, aPTT, dan kadar fibrinogen yang tetap normal karena mekanisme TTP melibatkan agregasi trombosit oleh multimer vWF ultra-besar akibat defisiensi protease ADAMTS13, bukan aktivasi kaskade koagulasi konsumtif. Pertukaran plasma terapeutik (therapeutic plasma exchange) harus segera dimulai sebagai terapi penyelamat nyawa untuk membuang autoantibodi anti-ADAMTS13 sekaligus mensuplai enzim ADAMTS13 fungsional. Transfusi trombosit harus dihindari kecuali terjadi perdarahan mengancam jiwa karena berisiko memperburuk trombosis mikrovaskular.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada DIC, konsumsi faktor koagulasi memicu pemanjangan PT, aPTT, dan penurunan fibrinogen, sedangkan pada pasien ini seluruhnya normal.",
+        "B": "SALAH. Sindrom Evans adalah kombinasi anemia hemolitik autoimun dan ITP tanpa skistosit serta tidak menyebabkan gejala neurologis maupun gangguan ginjal khas TTP.",
+        "C": "BENAR. Anemia hemolitik mikroangiopati, trombositopenia berat, gangguan neurologis, demam, dan fungsi koagulasi normal khas untuk TTP yang harus segera diterapi pertukaran plasma.",
+        "D": "SALAH. Hemofilia didapat memicu pemanjangan aPTT terisolasi dengan perdarahan jaringan lunak dan tidak menyebabkan hemolisis mikroangiopati atau trombositopenia.",
+        "E": "SALAH. Krisis aplastik ditandai retikulositopenia dan tidak memicu hemolisis mekanik maupun pembentukan skistosit di apusan darah tepi."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 34 tahun dibawa ke IGD karena mendadak bingung, sulit diajak berkomunikasi, dan mengeluh lemah sisi kanan tubuh yang muncul hilang-timbul sejak pagi. Pasien juga mengalami demam 38,4 °C sejak 2 hari lalu. Pemeriksaan fisik memperlihatkan sklera subikterik dan petekie di kedua tungkai. Laboratorium menunjukkan Hb 7,3 g/dL, retikulosit 9,2%, trombosit 13.000/µL, kreatinin 1,8 mg/dL, bilirubin total 3,6 mg/dL (indirek 3,0 mg/dL), LDH 1.540 U/L, PT 11,8 detik, aPTT 30,2 detik, dan uji Coombs direk negatif. Apusan darah tepi memperlihatkan banyak fragmentosit (schistosit). Apakah tatalaksana darurat paling tepat yang harus segera dimulai?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Monoterapi kortikosteroid oral tanpa tindakan afesis",
+        "B": "Transfusi konsentrat trombosit masif untuk menaikkan trombosit",
+        "C": "Antikoagulasi dengan heparin intravena secara kontinu",
+        "D": "Pertukaran plasma terapeutik segera menggunakan fresh frozen plasma",
+        "E": "Hemodialisis cito sebagai terapi tunggal pembersih toksin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "*Thrombotic thrombocytopenic purpura* (TTP) merupakan kegawatdaruratan hematologi yang ditandai oleh anemia hemolitik mikroangiopati (MAHA) dan trombositopenia berat, yang secara klasik dapat disertai demam, defisit neurologis fluktuatif, dan gangguan ginjal ringan hingga sedang. Uji Coombs direk negatif membedakannya dari sindrom Evans atau anemia hemolitik autoimun, sedangkan keberadaan banyak schistosit dan lonjakan tajam LDH mencerminkan fragmentasi mekanis eritrosit oleh mikrotrombus kaya trombosit. Pertukaran plasma terapeutik (PEX) harus dimulai segera setelah diagnosis dicurigai untuk membuang autoantibodi penghambat sekaligus menyuplai enzim ADAMTS13 eksogen dari *fresh frozen plasma*.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Monoterapi prednison tanpa pertukaran plasma tidak memadai untuk menurunkan mortalitas akut TTP yang mencapai >90% bila tidak segera ditangani dengan plasmaferesis.",
+        "B": "SALAH. Transfusi konsentrat trombosit pada TTP dapat memperburuk pembentukan mikrotrombus kaya faktor von Willebrand di pembuluh darah kecil otak dan jantung sehingga meningkatkan mortalitas.",
+        "C": "SALAH. Antikoagulan seperti heparin tidak mengatasi penumpukan multimer ultra-besar faktor von Willebrand akibat defisiensi ADAMTS13 dan justru meningkatkan risiko perdarahan berat pada trombositopenia 13.000/µL.",
+        "D": "BENAR. Pasien menunjukkan gambaran klasik thrombotic thrombocytopenic purpura (TTP) berupa anemia hemolitik mikroangiopati (schistosit, LDH sangat tinggi, Coombs negatif), trombositopenia berat, demam, gejala neurologis, dan gangguan ginjal; pertukaran plasma (PEX) segera merupakan terapi penyelamat nyawa utama.",
+        "E": "SALAH. Hemodialisis hanya menangani komplikasi uremia sekunder dan tidak membuang autoantibodi anti-ADAMTS13 maupun menyuplai enzim ADAMTS13 fungsional ke sirkulasi."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun penyandang penyakit sel sabit (HbSS) dirawat karena krisis vaso-oklusif dengan Hb 7,9 g/dL dan menerima 2 unit PRC yang kompatibel secara fenotipe. Enam hari kemudian pasien mengeluh nyeri tulang hebat, demam, dan urin kecokelatan. Hasil laboratorium menunjukkan Hb turun drastis menjadi 4,8 g/dL, hitung retikulosit absolut merosot dari 215.000 menjadi 22.000/µL, LDH 1.920 U/L, uji Coombs direk negatif, dan tidak ditemukan aloantibodi baru. Apakah langkah tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera memberikan transfusi ulang dua unit PRC terleukoreduksi untuk mengoreksi anemia berat",
+        "B": "Melakukan transfusi tukar eritrosit parsial guna menurunkan proporsi sel sabit sirkulasi",
+        "C": "Menunda transfusi lanjutan serta memberi imunoglobulin intravena dan metilprednisolon dosis tinggi",
+        "D": "Memulai terapi kelasi besi intravena agresif untuk mencegah toksisitas hemoglobin bebas",
+        "E": "Menjadwalkan splenektomi darurat guna menghentikan sekuestrasi eritrosit oleh makrofag limpa"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Penurunan hemoglobin hingga lebih rendah daripada kadar pratransfusi disertai retikulositopenia paradoksal dan hemolisis masif 6 hari pascatransfusi pada pasien penyakit sel sabit sangat khas untuk sindrom hiperhemolisis. Kondisi ini melibatkan destruksi baik eritrosit donor maupun eritrosit autolog resipien melalui mekanisme bystander hemolysis dan aktivasi komplemen serta makrofag, sering kali dengan hasil uji Coombs direk negatif dan tanpa aloantibodi baru yang terdeteksi. Penambahan transfusi PRC baru umumnya akan memperburuk hemolisis dan dapat berujung fatal. Oleh karena itu, tata laksana utama adalah menghindari transfusi lanjutan bila kondisi hemodinamik masih dapat ditoleransi, serta segera memberikan imunoglobulin intravena (IVIG) dan kortikosteroid dosis tinggi (atau eculizumab pada kasus refrakter) ditambah eritropoietin.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menambah PRC justru memicu hemolisis berantai yang lebih masif baik pada eritrosit donor maupun eritrosit autolog pasien.",
+        "B": "SALAH. Transfusi tukar berisiko memicu eksaserbasi hiperhemolisis fatal bila proses destruksi imun dan aktivasi komplemen belum ditekan.",
+        "C": "BENAR. Menghentikan transfusi tambahan jika tidak mengancam nyawa langsung serta memberikan IVIG dan kortikosteroid dosis tinggi menghentikan sindrom hiperhemolisis.",
+        "D": "SALAH. Kelasi besi ditujukan untuk kelebihan besi kronik, bukan krisis hemolisis akut pascatransfusi.",
+        "E": "SALAH. Splenektomi darurat bukan merupakan tata laksana lini pertama dan berisiko bedah sangat tinggi pada anemia hemolitik akut berat."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dibawa ke IGD karena lutut kanan membengkak, terasa hangat, dan sangat nyeri setelah terjatuh ringan saat bermain 6 jam lalu. Pasien memiliki riwayat perdarahan memanjang pascasirkumsisi, dan paman dari pihak ibu diketahui sering mengalami pembengkakan sendi berulang. Pada pemeriksaan fisik didapatkan tanda vital stabil serta sendi genu dekstra tampak bengkak, teraba hangat, nyeri tekan, dan gerak sendi terbatas. Hasil laboratorium menunjukkan Hb 11,2 g/dL, trombosit 285.000/µL, waktu perdarahan 2 menit, PT 12 detik (kontrol 12 detik), aPTT 68 detik (kontrol 30 detik), serta hasil uji aktivitas faktor VIII sebesar 2% dengan faktor IX normal. Tatalaksana spesifik yang paling tepat diberikan pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi konsentrat trombosit",
+        "B": "Pemberian konsentrat faktor VIII intravena",
+        "C": "Injeksi vitamin K1 intravena",
+        "D": "Pemberian asam traneksamat oral tunggal",
+        "E": "Transfusi whole blood segar"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Hemartrosis berulang setelah trauma ringan pada anak laki-laki dengan riwayat perdarahan pascasirkumsisi dan riwayat keluarga paman dari pihak ibu mengarah kuat pada kelainan koagulasi resesif terkait kromosom X (hemofilia). Pemeriksaan skrining hemostasis menunjukkan trombosit, waktu perdarahan, dan PT normal dengan pemanjangan terisolasi pada aPTT (jalur intrinsik), yang terkonfirmasi melalui kadar faktor VIII sebesar 2% sebagai hemofilia A. Tatalaksana utama hemartrosis akut pada hemofilia A adalah pemberian konsentrat faktor VIII intravena sesegera mungkin untuk mencegah kerusakan sendi permanen.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi konsentrat trombosit diindikasikan pada perdarahan akibat trombositopenia berat atau disfungsi trombosit, sedangkan jumlah trombosit pasien ini normal (285.000/µL).",
+        "B": "BENAR. Pasien menderita hemofilia A berat (aktivitas faktor VIII sebesar 2%) dengan manifestasi hemartrosis akut, sehingga terapi definitif spesifiknya adalah penggantian faktor pembekuan menggunakan konsentrat faktor VIII intravena (atau kriopresipitat bila konsentrat tidak tersedia).",
+        "C": "SALAH. Injeksi vitamin K1 diindikasikan pada defisiensi faktor pembekuan dependen vitamin K (faktor II, VII, IX, X) yang umumnya memanjangkan PT dan aPTT sekaligus.",
+        "D": "SALAH. Asam traneksamat hanya berfungsi sebagai terapi adjuvan antifibrinolitik untuk perdarahan mukosa dan tidak cukup untuk menggantikan defisiensi faktor VIII pada hemartrosis.",
+        "E": "SALAH. Transfusi whole blood segar tidak efisien untuk mencapai target kadar faktor VIII terapeutik dan berisiko menimbulkan kelebihan cairan serta reaksi transfusi."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 58 tahun (G4P4) menjalani artroplasti panggul dengan transfusi 2 unit PRC. Sembilan hari pascatransfusi, pasien mengalami epistaksis spontan, bula hemoragik pada mukosa oral, dan ekimosis luas. Hitung trombosit merosot dari 238.000/µL menjadi 4.000/µL, sedangkan kadar Hb 9,6 g/dL, PT/aPTT normal, tidak ada skistosit pada apusan darah tepi, dan pemeriksaan serologi mendeteksi antibodi anti-HPA-1a. Apakah terapi lini pertama yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi konsentrat trombosit acak dosis ganda tiap dua belas jam hingga trombosit naik",
+        "B": "Tindakan splenektomi segera guna menghilangkan organ utama destruksi trombosit oleh antibodi",
+        "C": "Terapi tunggal deksametason oral dosis tinggi selama empat hari tanpa intervensi lain",
+        "D": "Pemberian imunoglobulin intravena dosis tinggi segera sebagai terapi definitif lini pertama",
+        "E": "Pemberian eltrombopag dosis maksimal guna menstimulasi megakariopoiesis sumsum tulang secara cepat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami Post-Transfusion Purpura (PTP), reaksi langka namun berpotensi fatal yang muncul 5 hingga 12 hari setelah transfusi komponen mengandung trombosit atau sisa membran trombosit (termasuk PRC), terutama pada wanita multipara yang negatif antigen HPA-1a. Terjadi pembentukan antibodi anti-HPA-1a yang secara paradoksal menghancurkan tidak hanya trombosit donor yang positif HPA-1a, tetapi juga trombosit autolog pasien yang negatif HPA-1a sehingga timbul trombositopenia sangat berat (<10.000/µL) dan perdarahan basah. Transfusi trombosit donor acak umumnya tidak efektif dan bahkan dapat memicu demam atau menggigil akibat reaksi antigen-antibodi. Terapi pilihan utama adalah pemberian imunoglobulin intravena (IVIG) dosis tinggi (misalnya 1 g/kgBB/hari selama 2 hari) yang mampu memulihkan trombosit dalam 48–72 jam, dengan pertukaran plasma sebagai alternatif bila refrakter.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi trombosit acak pada purpura pascatransfusi justru memicu penghancuran lebih lanjut dan dapat memperberat reaksi tanpa menaikkan hitung trombosit.",
+        "B": "SALAH. Splenektomi bukan terapi awal dan dikontraindikasikan karena risiko perdarahan fatal pada trombositopenia <10.000/µL.",
+        "C": "SALAH. Kortikosteroid tunggal memiliki respons yang jauh lebih lambat dan angka keberhasilan lebih rendah dibandingkan IVIG pada purpura pascatransfusi.",
+        "D": "BENAR. Imunoglobulin intravena (IVIG) dosis tinggi merupakan terapi lini pertama purpura pascatransfusi karena cepat memblokade reseptor Fc makrofag.",
+        "E": "SALAH. Agonis reseptor trombopoietin bekerja lambat dalam 5–10 hari sehingga tidak memadai untuk perdarahan mukokutan aktif akibat destruksi imun akut."
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia 63 tahun datang ke RS untuk kontrol DM tipe 2 yang telah diderita sejak 1 bulan yang lalu. Dokter memberikan edukasi tentang pentingnya peran gizi dalam kontrol gula darah. Dokter menjelaskan kebutuhan harian pasien mulai dari karbohidrat, protein, dan lemak, menu yang disarankan, dan menghindari makanan berlemak tinggi supaya pasien terhindar dari komplikasi penyakitnya. Tahapan edukasi apakah yang telah dilakukan oleh dokter?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Secondary prevention",
+        "B": "Primary prevention",
+        "C": "Primordial prevention",
+        "D": "Tertiary prevention",
+        "E": "Quaternary prevention Modifikasi: AIPKI batchMei 2024"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Prevention\nPRIMORDIAL\nPREVENTION\nPRIMORDIAL\nPREVENTION\n• Pencegahan terhadap BERKEMBANGNYA FAKTOR RISIKO dalam masyarakat\n• Mengajak masyarakat untuk menjauhi kebiasaan-kebiasaan buruk dan mengadopsi\nkebiasaan-kebiasaan yang lebih bermanfaat bagi kesehatan\n• INTERVENSI : EDUKASI KESEHATAN, IMPLEMENTASI PERATURAN OLEH PEMERINTAH\nPRIMARY\nPREVENTION\nPRIMARY\nPREVENTION\n• Pencegahan SEBELUM timbul penyakit namun terdapat faktor risiko\n• Mengurangi insiden dan prevalens\n• INTERVENSI : PROMOSI KESEHATAN & SPECIFIC PROTECTION\nSECONDARY\nPREVENTION\nSECONDARY\nPREVENTION\n• Penyakit SUDAH TERJADI\n• NAMUN Pasien belum tahu adanya penyakit\n• INTERVENSI : EARLY DIAGNOSIS & PROMPT TREATMENT\nTERTIARY\nPREVENTION\nTERTIARY\nPREVENTION\n• Penyakit (+) dengan gejala\n• Tujuan :\n• menurunkan progresivitas penyakit serta komplikasi\n• meningkatkan kualitas hidup\n• INTERVENSI : DISABILITY LIMITATION & REHABILITATION\n782\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Secondary prevention merupakan jawaban yang paling tepat.",
+        "B": "SALAH. pasien telah mengetahui sakitnya",
+        "C": "SALAH. pasien telah mengetahui sakitnya",
+        "D": "SALAH. mengarah ke disability limitation dan rehabilitation, sedangkan tujuan dokter pada kasus adalah untuk menegakkan “prompt treatment”",
+        "E": "SALAH. tidak ada 783"
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria 55 tahun datang ke puskesmas dengan keluhan luka di kaki kanan sejak 1 bulan lalu. Pasien memiliki riwayat kencing manis sejak 1 tahun lalu. Dokter melakukan pemeriksaan medis, melayani konsultasi pasien, memberikan obat peroral, merawat luka, dan melakukan rehabilitasi medis pada pasien. Manakah tindakan yang tidak ditanggung oleh BPJS di faskes primer?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rehabilitasi nurin19001@mail.unpad.ac.id",
+        "B": "Pengobatan",
+        "C": "Rawat luka",
+        "D": "Konsultasi",
+        "E": "Pemeriksaan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pelayanan Tingkat 1 / Dasar\n• Pelayanan promotif dan preventif\n• Pemeriksaan/pengobatan dan konsultasi medis\n• Tindakan medis non spesialistik, operatif dan non-operatif\n• Pelayanan obat dan alat bahan habis pakai\n• Transfusi darah sesuai kebutuhan medis\n• Pemeriksaan penunjang diagnistik laboratorium tingkat pertama\n• Rawat inap tingkat pertama sesuai dengan indikasi medis\n4A\nnurin19001@mail.unpad.ac.id\n\nPelayanan Tingkat Lanjutan\n• Administrasi pelayanan\n• Pemeriksaan, pengobatan, dan konsultasi spesialistik oleh dokter spesialis dan\nsubspesialis\n• Tindakan medis spesialistik baik bedah maupun non bedah sesuai dengan\nindikasi medis\n• Pelayanan obat dan bahan medis habis pakai\n• Pelayanan penunjang diagnostik lanjutan sesuai dengan indikasi medis\n• Rehabilitasi medis\n• Pelayanan darah\n• Pelayanan kedokteran forensik klinik\n• Pelayanan jenazah pada pasien yang meninggal di faskes\n• Perawatan inap non intensif\n• Perawatan inap di ruang intensif\n4A\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pelayanan rehabilitasi medis dikategorikan sebagai pelayanan kesehatan rujukan tingkat lanjutan (FKRTL) di rumah sakit sehingga tidak ditanggung pada fasilitas kesehatan tingkat pertama.",
+        "B": "SALAH. Pelayanan pengobatan dan pemberian obat esensial sesuai indikasi medis termasuk dalam manfaat layanan di faskes primer.",
+        "C": "SALAH. Perawatan luka merupakan tindakan medis non-spesialistik yang menjadi kompetensi dan ditanggung di FKTP.",
+        "D": "SALAH. Konsultasi medis oleh dokter layanan primer termasuk cakupan pelayanan kesehatan tingkat pertama yang dijamin BPJS.",
+        "E": "SALAH. Pemeriksaan medis dasar merupakan layanan tingkat pertama yang ditanggung oleh BPJS Kesehatan di FKTP."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang ibu hamil usia 30 tahun, G2P1A0 datang ke UGD diantar suaminya dengan keluhan nyeri perut dan kontraksi hebat, setelah dilakukan pemeriksaan lengkap oleh bidan, didapatkan sudah mengalami pembukaan 7. Setelah dikonsultasikan ke dokter spesialis, dokter langsung meminta untuk dilakukan operasi SC tanpa indikasi medis terhadap pasien tersebut. Di tengah operasi, terjadi perdarahan masif yang tak tertangani sehingga nyawa pasien tidak terselamatkan. Kelalaian medis apa yang terjadi pada kasus ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Sentinel",
+        "B": "Nearmiss",
+        "C": "Nonfeasance",
+        "D": "Malfeasance (Modifikasi Soal UKMPPD Mei 2023)",
+        "E": "Misfeasance"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "1. Duty\nAdanya suatu kewajiban dokter terhadap pasien\n2.      Dereliction of duty\nPenyimpangan kewajiban (duty), meliputi kelalaian (negligence)/\ntidak kompeten (lack of skill)\n3.      Direct causation\nMenyebabkan kerugian secara langsung (direct)\n4.      Damage (to the patient)\nKerugian berupa kecacatan/ kematian\nMalpraktik\n4D,  Pembuktian Malpraktik\n\nA.Medical Error\nActive Error\nKelalaian pada operator garis depan\nSebab\nKematian\nLatent Error\n● Diluar kendali operator garis depan\n● Contoh : kerja mesin yang tidak tepat, pemeliharaan yang burukBerdasarkan\nKontribusi\nSebab\nKematian\nMalfeasance\n●\ntanpa\n● Contoh : Histerektomi tanpa indikasi\nActive Error\nMisfeasance\n●\nsesuai indikasi, tapi salah\n● Contoh : Salah prosedur, kassa tertinggal di tubuh pasien\nNonfeasance\n●\nmelakukan\n● Contoh : Tidak memberikan resusitasi cairan pada pasien syok",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. insiden keselamatan pasien, sudah terpapar, timbul efek yang ireversible",
+        "B": "SALAH. insiden keselamatan pasien, Hampir terpapar ke pasien",
+        "C": "SALAH. TIDAK melakukan kewajiban",
+        "D": "BENAR. Malfeasance (Modifikasi Soal UKMPPD Mei 2023) merupakan jawaban yang paling tepat.",
+        "E": "SALAH. Melakukan, sesuai indikasi, tapi salah"
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun datang ke puskesmas dengan keluhan batuk berdahak bercampur dahak sejak 1 bulan yang lalu. Pasien semakin kurus dan lemas. Beberapa kali pasien merasakan sesak. Pasien dilakukan pemeriksaan penunjang radiologis dan didapatkan terdapat massa pada paru pasien. Dokter menjelaskan beberapa kemungkinan untuk kasus pasien dan dilakukan perujukan. Pasien menyangkal pernyatan dokter dan menyatakan bahwa keadaan ini hanya dikarenakan kelelahan. Apakah fase yang sedang dialami pasien menurut Kübler-Ross Stage of Griefs?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Acceptance",
+        "B": "Bargaining",
+        "C": "Depression",
+        "D": "Anger",
+        "E": "Denial"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kübler-Ross Stage of Griefs\n817\nShock and denial (penyangkalan)Shock and denial (penyangkalan)\n• Menyangkal diagnosis penyakitnya\n• Merasa syok\n• Tidak percaya bahwa ada sesuatu yang salah dengan dirinya\nAnger (marah)Anger (marah)\n• Mudah kesal, frustasi dan marah\n• Menyalahkan orang lain\nBargaining\n• Melakukan tawar menawar dengan dokter, orang lain, bahkan tuhan\n• Pasien percaya jika menjadi orang yang lebih baik, maka penyakitnya dapat sembuh\n\nKübler-Ross Stage of Griefs\n818\nDepression (depresi)Depression (depresi)\n• Muncul tanda tanda depresi → menarik diri, retardasi psikomotor, gangguan\ntidur, putus asa\nAcceptance (penerimaan)Acceptance (penerimaan)\n• Pasien menyadari bahwa penyakitnya tidak bisa dihindari dan menerima\nkeadaannya\n• Perasaan yang muncul dapat neutral atau euforia",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. pasien menerima keadaan",
+        "B": "SALAH. masih melakukan tawar menawar; jika menjadi lebih baik dapat sembuh",
+        "C": "SALAH. timbul tanda depresi 819",
+        "D": "SALAH. menyalahkan orang lain",
+        "E": "BENAR. Denial merupakan jawaban yang paling tepat."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan usia 28 tahun datang ke Puskesmas untuk memeriksakan kehamilannya yang pertama. Keluhan yang dirasakan pasien saat ini yaitu mudah lemas dan mual muntah terutama di pagi hari. Pasien juga mengeluhkan berat badannya turun. Pasien mengatakan muncul plak putih pada lidahnya. Keluhan diare, batuk lama, gatal berulang disangkal. Pada pemeriksaan fisik didapatkan tanda – tanda vital dbn, plak putih pada lidah saat dilepas berdarah, abdomen: ballottement (+), DJJ: 143x/mnt. Pada pemeriksaan triple eliminasi didapatkan HIV reaktif, sifilis non reaktif, hep B non reaktif, hasil TCM negatif. Setelah dilakukan konseling, pasien mengaku bahwa memiliki riwayat berhubungan multipartner. Kapankah waktu yang tepat untuk memulai terapi ARV pada kasus tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Mulai terapi sedini mungkin",
+        "B": "Mulai terapi ≤ 14 minggu pada stadium 2, 3, 4",
+        "C": "Pada stadium klinis 3 apabila CD4 < 350 sel/mm3",
+        "D": "Mulai terapi ≥ 14 minggu pada stadium 1",
+        "E": "Pada stadium klinis 1 dan 2 apabila CD4 < 250 sel/mm3"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien merupakan ibu hamil yang terdiagnosis HIV reaktif dengan kandidiasis oral (plak putih lidah yang mudah berdarah bila dilepas, sesuai stadium klinis 3 WHO) serta hasil TCM negatif. Berdasarkan pedoman terkini Kementerian Kesehatan RI dan WHO, seluruh ibu hamil dengan HIV wajib segera memulai terapi antiretroviral (ARV) seumur hidup sedini mungkin tanpa menunggu usia kehamilan tertentu maupun ambang batas CD4. Inisiasi ARV dini bertujuan menekan viral load ibu secepatnya guna mencegah penularan vertikal ke janin selama kehamilan, persalinan, dan menyusui.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sesuai pedoman nasional penanggulangan HIV pada ibu hamil (prinsip test and treat), terapi antiretroviral (ARV) harus segera dimulai sedini mungkin tanpa memandang usia kehamilan, stadium klinis, maupun jumlah CD4.",
+        "B": "SALAH. Pembatasan dimulainya ARV pada usia kehamilan ≤14 minggu untuk stadium klinis 2, 3, dan 4 tidak sesuai dengan pedoman terapi HIV terkini pada kehamilan.",
+        "C": "SALAH. Inisiasi ARV pada ibu hamil tidak lagi menunggu kadar CD4 <350 sel/mm³ meskipun pasien berada pada stadium klinis 3.",
+        "D": "SALAH. Penundaan terapi ARV hingga usia kehamilan ≥14 minggu tidak lagi direkomendasikan karena meningkatkan risiko transmisi vertikal HIV dari ibu ke janin.",
+        "E": "SALAH. Batasan kadar CD4 <250 sel/mm³ sudah tidak digunakan sebagai syarat memulai terapi ARV pada pasien HIV, termasuk ibu hamil."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Sebuah uji klinis acak skala besar melaporkan bahwa terapi statin intensitas tinggi menurunkan kejadian kardiovaskular mayor (MACE) dalam 5 tahun dengan Relative Risk Reduction (RRR) konstan sebesar 25% (RR = 0,75) di seluruh subkelompok pasien. Dokter layanan primer mengevaluasi dua pasien sebelum meresepkan terapi jangka panjang: Pasien X (riwayat infark miokard dan diabetes melitus) memiliki risiko dasar MACE 5 tahun sebesar 20%, sedangkan Pasien Y (dislipidemia ringan tanpa komorbid) memiliki risiko dasar sebesar 4%. Berapakah nilai ARR dan NNT untuk masing-masing pasien serta prinsip epidemiologi klinis yang mendasari prioritas terapi tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kedua pasien memiliki ARR = 2,5% dan NNT = 40 karena efektivitas obat relatif konstan pada berbagai kelompok klinis.",
+        "B": "Kedua pasien memiliki ARR sama sebesar 25% dan NNT = 4 sehingga indikasi pemberian statin identik tanpa melihat komorbid.",
+        "C": "Pasien X memiliki ARR = 5% (NNT = 20) dan Pasien Y memiliki ARR = 1% (NNT = 100), karena manfaat absolut berbanding lurus dengan risiko dasar pasien.",
+        "D": "Pasien X memiliki ARR = 20% (NNT = 5) dan Pasien Y memiliki ARR = 4% (NNT = 25), mencerminkan risiko dasar masing-masing.",
+        "E": "Pasien X memiliki ARR = 15% (NNT = 7) dan Pasien Y memiliki ARR = 3% (NNT = 33), sehingga keduanya mendapat manfaat sangat besar."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Suatu intervensi medis sering kali memiliki Relative Risk Reduction (RRR) yang seragam lintas kelompok risiko, namun Absolute Risk Reduction (ARR = PEER x RRR) dan Number Needed to Treat (NNT = 1/ARR) akan sangat bervariasi mengikuti tingkat risiko dasar pasien (Patient Expected Event Rate / PEER). Pada Pasien X (PEER = 20%), statin menurunkan risiko 5 tahun sebesar 20% x 25% = 5% (dari 20% menjadi 15%), menghasilkan NNT = 1/0,05 = 20. Pada Pasien Y (PEER = 4%), statin hanya menurunkan risiko sebesar 4% x 25% = 1% (dari 4% menjadi 3%), menghasilkan NNT = 1/0,01 = 100, sehingga prioritas klinis dan efisiensi biaya terapi jauh lebih kuat pada pasien berisiko dasar tinggi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai ARR = 2,5% dan NNT = 40 keliru memperhitungkan RRR seolah-olah hanya berlaku pada risiko dasar 10%, dan tidak mencerminkan perbedaan antar kedua pasien (20% dan 4%).",
+        "B": "SALAH. RRR memang seragam (25%), namun hal itu tidak menghasilkan ARR yang sama; terapi tidak dapat disamaratakan karena beban biaya, efek samping, dan NNT pasien Y lima kali lebih besar.",
+        "C": "BENAR. Dengan RRR 25% (RR = 0,75), penurunan risiko absolut Pasien X (PEER 20%) adalah ARR = 20% x 0,25 = 5% (NNT = 20), sedangkan pada Pasien Y (PEER 4%) adalah ARR = 4% x 0,25 = 1% (NNT = 100), membuktikan bahwa manfaat absolut bergantung pada risiko dasar pasien.",
+        "D": "SALAH. Angka NNT = 5 dan NNT = 25 berasal dari pembagian terbalik terhadap risiko dasar awal tanpa mengalikan dengan RRR sebesar 25%.",
+        "E": "SALAH. Nilai ARR pada Pasien X adalah 20% x 25% = 5% (bukan 15%) dan pada Pasien Y adalah 4% x 25% = 1% (bukan 3%); angka 15% dan 3% merupakan risiko absolut residual setelah terapi, bukan selisih penurunannya."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki berusia 9 tahun dengan riwayat Hemofilia A berat (aktivitas Faktor VIII <1%) dibawa ke IGD karena hemartrosis lutut kanan yang nyeri hebat setelah terjatuh ringan. Empat jam sebelumnya pasien telah mendapat infus konsentrat Faktor VIII 50 IU/kgBB di klinik pratama, namun nyeri dan pembengkakan terus bertambah. Pemeriksaan laboratorium menunjukkan PT 11,5 detik, aPTT 88 detik (kontrol 30 detik), mixing study tetap memanjang setelah inkubasi 2 jam pada suhu 37°C, dan uji Bethesda menunjukkan titer inhibitor sebesar 18 BU/mL. Pilihan terapi hemostatik yang paling tepat diberikan segera adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infus konsentrat Faktor VIII dosis tinggi",
+        "B": "Transfusi kriopresipitat sebanyak 10 unit",
+        "C": "Transfusi plasma beku segar 15 mL/kgBB",
+        "D": "Pemberian desmopresin asetat intravena",
+        "E": "Pemberian rekombinan Faktor VIIa teraktivasi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien Hemofilia A berat yang gagal merespons terapi konsentrat Faktor VIII (FVIII) dengan mixing study tidak terkoreksi pascainkubasi 37°C menunjukkan adanya alloantibodi inhibitor FVIII yang bergantung waktu dan suhu. Uji Bethesda sebesar 18 BU/mL mengklasifikasikan kondisi ini sebagai inhibitor titer tinggi (≥5 BU/mL) yang meniadakan efektivitas substitusi FVIII eksogen. Tata laksana perdarahan akut pada kelompok ini memerlukan agen pemintas (bypassing agent), yaitu rekombinan Faktor VIIa teraktivasi (rFVIIa) atau activated prothrombin complex concentrate (aPCC). Agen tersebut mengaktifkan Faktor X secara langsung pada permukaan trombosit aktif sehingga pembentukan bekuan fibrin tetap berlangsung.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Konsentrat Faktor VIII dosis tinggi hanya efektif menetralkan inhibitor titer rendah di bawah 5 BU/mL dan akan langsung dinetralkan pada inhibitor titer tinggi.",
+        "B": "SALAH. Kriopresipitat mengandung Faktor VIII dalam kadar tidak terstandar dan tetap tidak mampu melewati hambatan antibodi inhibitor berpotensi tinggi.",
+        "C": "SALAH. Plasma beku segar mengandung kadar Faktor VIII yang sangat rendah per mililiter sehingga berisiko memicu kelebihan volume tanpa menghentikan perdarahan.",
+        "D": "SALAH. Desmopresin hanya merangsang pelepasan cadangan Faktor VIII endogen yang tidak bermakna pada Hemofilia A berat dan tetap akan dinetralkan oleh inhibitor.",
+        "E": "BENAR. Rekombinan Faktor VIIa teraktivasi (rFVIIa) bekerja sebagai bypassing agent untuk memicu pembentukan trombin langsung pada jalur ekstrinsik tanpa memerlukan Faktor VIII."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 60 tahun datang ke IGD RS dengan keluhan luka pada kaki kanan yang tak kunjung sembuh sejak 2 bulan yang lalu. Luka awalnya kecil lalu meluas dan dalam. Pasien memiliki riwayat Diabetes Melitus dan Hipertensi yang tidak rutin minum obat. Dokter mendiagnosis dengan ulkus diabetekum wargner 4 dan melimpahkan perawatan kepada dokter spesialis penyakit dalam dan spesialis bedah. Apakah jenis rujukan pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan horizontal",
+        "B": "Rujukan vertikal",
+        "C": "Rujukan interval",
+        "D": "Rujukan split",
+        "E": "Rujukan cross"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berdasarkan\nTingkatan\nHorizontal: ke rumah sakit setipe\nVertikal: ke rumah sakit beda tipe\nBerdasarkan\nTarget\nRujukan Medis / Individu\nRujukan Kasus\nRujukan Bahan (spesimen)\nRujukan Ilmu Pengetahuan\nRujukan Untuk kesehatan Masyarakat\nRujukan Sarana\nRujukan Tenaga\nRujukan operasional\n791\nSistem Rujukan 4A\n\n792\nSistem Rujukan\n• Wewenang ke SATU dokter konsultan rujukan untuk jangka waktu tertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nInterval\n• Wewenang ke BEBERAPA dokter konsultan rujukan untuk jangka waktu\ntertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nSplit\n• Wewenang dan tanggung jawab diserahkan ke dokter lain KHUSUS untuk\nsatu masalah tertentu\n• Contoh : Dokter gigi merujuk ke penyakit dalam namun tetap melakukan\nperawatan gigi\nCollateral\n• Wewenang Penanganan penderita sepenuhnya kepada dokter lain\n• ALIH RAWAT\nCross\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. ke RS dengan tipe sama atau sesame puskesmas",
+        "B": "SALAH. ke RS dengan tipe diatasnya atau puskesmas ke RS",
+        "C": "SALAH. melimpahkan ke dokter lain tanpa ikut campur untuk jangka waktu tertentu",
+        "D": "BENAR. Rujukan split merupakan jawaban yang paling tepat.",
+        "E": "SALAH. melimpahkan ke dokter lain: alih rawat 793"
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 58 tahun datang ke poliklinik dengan keluhan lemas sejak 3 bulan terakhir disertai kesemutan dan rasa baal pada kedua telapak kaki. Pasien memiliki riwayat menjalani operasi gastrektomi total 4 tahun lalu akibat ulkus gaster refrakter. Pada pemeriksaan fisik didapatkan TD 120/75 mmHg, nadi 86 kali/menit, frekuensi napas 18 kali/menit, suhu 36,6°C, konjungtiva anemis, lidah tampak merah licin dengan atrofi papil, serta penurunan sensasi vibrasi dan propriosepsi pada kedua ekstremitas bawah. Hasil laboratorium menunjukkan Hb 7,8 g/dL, MCV 114 fL, leukosit 3.600/µL, trombosit 115.000/µL, dan apusan darah tepi memperlihatkan makrosit oval serta neutrofil hipersegmentasi. Terapi yang paling tepat diberikan pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Asam folat 1 x 5 mg per oral",
+        "B": "Sianokobalamin 1.000 mcg intramuskular",
+        "C": "Sulfas ferosus 3 x 200 mg per oral",
+        "D": "Piridoksin 1 x 100 mg per oral",
+        "E": "Eritropoietin alfa subkutan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anemia makrositik (MCV >100 fL) dengan neutrofil hipersegmentasi, glositis atrofi, dan gejala neurologis (parestesia serta gangguan vibrasi dan propriosepsi akibat degenerasi kolumna dorsalis medula spinalis) merupakan tanda khas anemia megaloblastik defisiensi vitamin B12. Riwayat gastrektomi total menghilangkan produksi faktor intrinsik yang diperlukan untuk absorpsi kobalamin di ileum terminal. Oleh karena gangguan absorpsi enteral tersebut dan adanya manifestasi neurologis, terapi pilihan adalah sianokobalamin parenteral (1.000 mcg intramuskular).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian asam folat tunggal dapat memperbaiki gambaran hematologi anemia megaloblastik, namun tidak mencegah bahkan berisiko memperburuk defisit neurologis jika penyebab dasarnya adalah defisiensi vitamin B12.",
+        "B": "BENAR. Pasien mengalami anemia megaloblastik defisiensi vitamin B12 akibat hilangnya sel parietal gaster penghasil faktor intrinsik pascagastrektomi total, sehingga terapi definitifnya adalah suplementasi sianokobalamin parenteral (intramuskular).",
+        "C": "SALAH. Sulfas ferosus diindikasikan untuk anemia defisiensi besi (mikrositik hipokrom), sedangkan pasien ini mengalami anemia makrositik (MCV 114 fL).",
+        "D": "SALAH. Piridoksin (vitamin B6) digunakan untuk anemia sideroblastik atau pencegahan neuropati akibat isoniazid, bukan defisiensi B12 pascagastrektomi.",
+        "E": "SALAH. Eritropoietin alfa diindikasikan pada anemia akibat penyakit ginjal kronik atau kemoterapi, bukan anemia defisiensi nutrisi dengan pansitopenia megaloblastik."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 54 tahun tiba-tiba mengalami sesak napas berat dan sinkop setelah menempuh penerbangan udara selama 14 jam disertai riwayat imobilisasi tungkai akibat gips pergelangan kaki selama 3 minggu. Di IGD, tekanan darah tercatat 75/45 mmHg, nadi 132 kali/menit, laju napas 32 kali/menit, SpO2 83% dengan masker oksigen non-rebreathing, disertai distensi vena jugularis. Ekokardiografi bedside menunjukkan dilatasi berat ventrikel kanan dan pergerakan septum paradoksikal, serta peningkatan troponin I. Pilihan terapi reperfusi utama yang paling tepat diberikan segera adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian aspirin 320 mg kunyah dan klopidogrel",
+        "B": "Pemberian warfarin oral dosis muat 10 mg segera",
+        "C": "Pemasangan filter vena kava inferior elektif",
+        "D": "Observasi di ruang rawat dengan enoksaparin profilaksis",
+        "E": "Trombolisis sistemik dengan alteplase intravena"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami emboli paru (PE) risiko tinggi atau masif yang ditandai instabilitas hemodinamik (hipotensi 75/45 mmHg, takikardia, hipoksemia berat) disertai bukti disfungsi ventrikel kanan pada ekokardiografi dan peningkatan troponin. Kondisi ini mengancam nyawa akibat syok obstruktif dari peningkatan mendadak resistensi vaskular paru yang memicu gagal jantung kanan akut. Sesuai pedoman klinis, terapi reperfusi primer berupa trombolisis sistemik (seperti alteplase intravena) harus segera diberikan bila tidak terdapat kontraindikasi absolut, bersamaan dengan pemberian unfractionated heparin. Antikoagulan saja atau terapi suportif tanpa lisis bekuan tidak mampu menurunkan beban akhir ventrikel kanan secara cepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Antiplatelet seperti aspirin dan klopidogrel digunakan pada sindrom koroner akut dan tidak efektif melisiskan trombus masif arteri pulmonalis.",
+        "B": "SALAH. Warfarin memiliki awitan kerja lambat beberapa hari serta berisiko memperburuk trombosis sementara tanpa bridging heparin atau reperfusi.",
+        "C": "SALAH. Filter vena kava inferior hanya mencegah migrasi emboli baru pada pasien yang kontraindikasi absolut antikoagulan dan tidak mengatasi syok obstruktif akut.",
+        "D": "SALAH. Enoksaparin dosis profilaksis tidak cukup kuat untuk mengobati trombus aktif apalagi mengatasi kegagalan hemodinamik pada emboli paru masif.",
+        "E": "BENAR. Emboli paru risiko tinggi yang disertai syok obstruktif dan disfungsi ventrikel kanan memerlukan reperfusi segera dengan trombolisis sistemik alteplase."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 26 tahun, G1P0A0 peserta JKN aktif, menjalani pemeriksaan kehamilan rutin di Puskesmas PONED hingga bersalin normal pervaginam ditolong oleh bidan dan dokter jaga, diikuti pelayanan kunjungan nifas/neonatus serta pemasangan KB implan pascasalin. Pada bulan yang sama, Puskesmas tersebut juga melayani rawat jalan ISPA, konseling gizi balita, dan penerbitan rujukan ke RS. Manakah kelompok layanan yang dapat diajukan oleh Puskesmas sebagai klaim non-kapitasi di luar pembayaran kapitasi bulanan sesuai Permenkes No. 3 Tahun 2023?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pengobatan rawat jalan ISPA akut, pemberian parasetamol, serta konsultasi gizi seimbang pada kunjungan poli umum.",
+        "B": "Penanganan konjungtivitis bakterial di poli umum serta konseling ASI eksklusif selama pemeriksaan balita sehat.",
+        "C": "Pelayanan ANC terpadu, pertolongan persalinan normal pervaginam, kunjungan nifas/neonatus, dan pemasangan implan KB pascasalin.",
+        "D": "Pembersihan karang gigi rutin, pencabutan gigi sulung tanpa penyulit, serta penerbitan surat keterangan sehat melamar kerja.",
+        "E": "Penerbitan surat rujukan berjenjang ke RS Tipe C dan pengantaran pulang pasien pasca-kontrol menggunakan ambulans Puskesmas."
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pembayaran BPJS Kesehatan kepada FKTP terdiri atas dua skema, yakni pembayaran pra-upaya berbasis kapitasi untuk layanan rawat jalan dasar dan pembayaran berdasarkan jenis pelayanan tertentu melalui klaim non-kapitasi. Sesuai Permenkes No. 3 Tahun 2023 tentang Standar Tarif Pelayanan Kesehatan dalam Program JKN, pelayanan yang dapat diajukan melalui klaim non-kapitasi oleh FKTP meliputi pelayanan ANC, persalinan normal atau pervaginam dengan penyulit dasar di Puskesmas PONED, pelayanan nifas dan neonatus, pelayanan KB (pemasangan/pencabutan IUD atau implan serta suntik KB), rawat inap tingkat pertama, ambulans rujukan antar-faskes, serta skrining kesehatan tertentu. Layanan kuratif poli umum sehari-hari sudah sepenuhnya dibayar melalui dana kapitasi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan rawat jalan penyakit ringan seperti ISPA dan dispepsia serta konsultasi gizi rutin di poli umum termasuk dalam cakupan paket kapitasi bulanan FKTP, bukan klaim non-kapitasi.",
+        "B": "SALAH. Penatalaksanaan konjungtivitis bakterial maupun edukasi pola makan ringan tanpa tindakan kebidanan atau rawat inap sudah tercakup di dalam pembayaran kapitasi.",
+        "C": "BENAR. Berdasarkan Permenkes tentang Standar Tarif JKN, pelayanan kebidanan dan neonatal (ANC terpadu, persalinan normal/pervaginam, pelayanan nifas/neonatus) serta pemasangan KB pascasalin (implan/IUD) diajukan FKTP sebagai klaim non-kapitasi di luar paket kapitasi bulanan.",
+        "D": "SALAH. Layanan dasar poli gigi tanpa indikasi protesa maupun pemeriksaan fisik surat keterangan sehat bukanlah komponen klaim non-kapitasi; selain itu surat keterangan sehat non-indikasi medis tidak dijamin JKN.",
+        "E": "SALAH. Pembuatan rujukan ke FKRTL tidak diklaimkan sebagai jasa non-kapitasi, sedangkan penggunaan ambulans hanya dapat diklaimkan untuk merujuk pasien antar-fasilitas kesehatan sesuai indikasi medis, bukan mengantar pulang pasien sehat."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 61 tahun datang dengan benjolan di regio submandibula dan aksila yang membesar progresif selama 2 bulan disertai demam subfebris dan keringat malam. Biopsi eksisi kelenjar getah bening menunjukkan hilangnya arsitektur folikel normal akibat proliferasi difus sel-sel limfoid berukuran besar dengan nukleoli prominen dan rasio mitosis tinggi. Pemeriksaan imunohistokimia menunjukkan sel tumor positif kuat terhadap CD20, CD79a, dan BCL6, sedangkan CD3 dan CD30 negatif. Kombinasi imunokemoterapi standar lini pertama yang paling tepat untuk pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Regimen ABVD tanpa radioterapi adjuvan",
+        "B": "Regimen R-CHOP selama enam siklus",
+        "C": "Regimen FCR selama enam siklus penuh",
+        "D": "Terapi target imatinib mesilat harian",
+        "E": "Monoterapi rituksimab dosis mingguan"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diffuse Large B-Cell Lymphoma (DLBCL) adalah subtipe limfoma non-Hodgkin agresif tersering pada orang dewasa, ditandai pertumbuhan massa nodal atau ekstranodal yang cepat. Diagnosis ditegakkan melalui biopsi eksisi yang menunjukkan proliferasi difus sel limfoid besar menghancurkan arsitektur kelenjar getah bening, dengan ekspresi petanda pan-sel B seperti CD20, CD19, dan CD79a. Penambahan antibodi monoklonal anti-CD20 (rituksimab) ke dalam protokol CHOP (R-CHOP) meningkatkan angka kesembuhan secara bermakna dan tetap menjadi standar terapi lini pertama untuk sebagian besar stadium. Stratifikasi prognosis klinis ditentukan dengan International Prognostic Index (IPI) serta evaluasi respons akhir terapi menggunakan PET/CT.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Regimen ABVD merupakan standar kemoterapi untuk Limfoma Hodgkin klasik, sedangkan pasien ini menderita limfoma non-Hodgkin sel B besar difus (DLBCL).",
+        "B": "BENAR. Imunokemoterapi R-CHOP (rituksimab, siklofosfamid, doksorubisin, vinkristin, prednison) merupakan terapi kuratif standar lini pertama untuk DLBCL CD20 positif.",
+        "C": "SALAH. Regimen FCR ditujukan untuk leukemia limfositik kronik (CLL), bukan untuk terapi kuratif limfoma agresif sel B besar difus.",
+        "D": "SALAH. Imatinib adalah penghambat tirosin kinase untuk BCR-ABL1 pada CML atau c-KIT pada GIST, tidak memiliki efikasi terhadap DLBCL.",
+        "E": "SALAH. Monoterapi rituksimab tidak memadai untuk mengatasi limfoma agresif seperti DLBCL dan hanya dipakai pada beberapa kasus limfoma indolen berbeban rendah."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 65 tahun baru terdiagnosis polisitemia vera dengan bukti mutasi JAK2 V617F positif dan riwayat trombosis vena dalam pada tungkai kanan setahun lalu. Saat ini pasien mengeluh pusing dan kemerahan disertai nyeri terbakar pada jari-jari kaki. Hasil pemeriksaan menunjukkan tekanan darah 145/85 mmHg, Hb 18,9 g/dL, hematokrit 56%, leukosit 14.500/uL, dan trombosit 620.000/uL. Strategi tatalaksana utama yang paling tepat untuk menurunkan risiko kejadian tromboemboli berulang pada pasien kelompok risiko tinggi ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi berkala tanpa flebotomi, asam mefenamat, dan eritropoietin rekombinan",
+        "B": "Transfusi tukar parsial segera, klopidogrel tunggal, dan suplementasi zat besi",
+        "C": "Flebotomi hanya bila hematokrit di atas 60%, warfarin, dan kemoterapi sitarabin",
+        "D": "Flebotomi target hematokrit di bawah 45%, aspirin dosis rendah, dan hidroksiurea",
+        "E": "Aspirin dosis tinggi, transfusi trombosit profilaksis, dan kortikosteroid oral"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Risiko utama morbiditas dan mortalitas pada polisitemia vera adalah komplikasi trombosis arteri maupun vena, termasuk stroke, infark miokard, dan trombosis vena dalam. Stratifikasi risiko membagi pasien ke dalam kelompok risiko tinggi apabila berusia >60 tahun dan/atau memiliki riwayat kejadian trombosis sebelumnya. Uji klinis acak CYTO-PV membuktikan bahwa mempertahankan hematokrit <45% melalui flebotomi berkala menurunkan angka kejadian trombosis kardiovaskular secara signifikan dibandingkan target 45–50%. Selain flebotomi dan aspirin dosis rendah (81–100 mg/hari) untuk meredakan gejala mikrovaskular seperti eritromelalgia, pasien risiko tinggi memerlukan terapi sitoreduksi dengan hidroksiurea (atau peginterferon alfa / ruksolitinib pada kasus intoleran).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengabaikan flebotomi dan memberikan eritropoietin rekombinan akan memperparah hiperviskositas serta risiko trombosis berulang yang mengancam nyawa.",
+        "B": "SALAH. Suplementasi zat besi secara rutin justru memicu eritropoiesis dan menaikkan kembali hematokrit pada polisitemia vera, sementara klopidogrel bukan pilihan awal bila aspirin tidak kontraindikasi.",
+        "C": "SALAH. Menunggu hematokrit >60% terlalu berisiko terhadap trombosis fatal (target yang terbukti menurunkan kematian kardiovaskular adalah <45%), dan sitarabin bukan terapi standar PV kronik.",
+        "D": "BENAR. Pasien PV risiko tinggi (usia >60 tahun atau riwayat trombosis) wajib mendapat kombinasi flebotomi dengan target hematokrit <45%, aspirin dosis rendah, dan terapi sitoreduktif lini pertama berupa hidroksiurea.",
+        "E": "SALAH. Transfusi trombosit justru kontraindikasi pada kondisi trombositosis PV, dan aspirin dosis tinggi meningkatkan risiko perdarahan gastrointestinal tanpa manfaat antitrombotik tambahan."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke IGD RS dengan keluhan demam hingga menggigil sejak 3 hari yang lalu. Keluhan disertai dengan nyeri perut dan muncul bintik-bintik sekujur tubuh. Dokter melakukan pemeriksaan penunjang NS- 1 didapatkan positif. Pemeriksaan darah lengkap dapat sudah dilakukan. Tetapi, untuk ketersediaan bed di RS saat ini tidak ada. Dokter merujuk pasien ke RS tipe D untuk rawat inap. Apa jenis rujukan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rujukan tenaga",
+        "B": "Rujukan vertikal",
+        "C": "Rujukan bahan",
+        "D": "Rujukan sarana",
+        "E": "Rujukan horizontal"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Berdasarkan\nTingkatan\nHorizontal: ke rumah sakit setipe\nVertikal: ke rumah sakit beda tipe\nBerdasarkan\nTarget\nRujukan Medis / Individu\nRujukan Kasus\nRujukan Bahan (spesimen)\nRujukan Ilmu Pengetahuan\nRujukan Untuk kesehatan Masyarakat\nRujukan Sarana\nRujukan Tenaga\nRujukan operasional\n798\n4A\n\n799\n• Wewenang ke SATU dokter konsultan rujukan untuk jangka waktu tertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nInterval\n• Wewenang ke BEBERAPA dokter konsultan rujukan untuk jangka waktu\ntertentu\n• TANPA IKUT CAMPUR dokter primer pada jangka waktu tersebut\nSplit\n• Wewenang dan tanggung jawab diserahkan ke dokter lain KHUSUS untuk\nsatu masalah tertentu\n• Contoh : Dokter gigi merujuk ke penyakit dalam namun tetap melakukan\nperawatan gigi\nCollateral\n• Wewenang Penanganan penderita sepenuhnya kepada dokter lain\n• ALIH RAWAT\nCross\n4A",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rujukan tenaga adalah pengiriman tenaga kesehatan ahli ke fasilitas lain untuk membantu pelayanan medis, bukan merujuk pasien.",
+        "B": "SALAH. Rujukan vertikal dilakukan antar fasilitas pelayanan kesehatan yang berbeda tingkatan, misalnya dari fasilitas primer ke rumah sakit atau ke rumah sakit dengan tipe lebih tinggi.",
+        "C": "SALAH. Rujukan bahan (spesimen) hanya mengirimkan sampel pemeriksaan laboratorium tanpa memindahkan pasien.",
+        "D": "SALAH. Rujukan sarana merupakan bagian dari rujukan kesehatan masyarakat berupa peminjaman atau pengiriman alat/logistik medis, bukan pemindahan pasien rawat inap.",
+        "E": "BENAR. Pengiriman pasien dari rumah sakit ke rumah sakit lain dengan tingkatan atau tipe yang setara karena keterbatasan tempat tidur sementara merupakan bentuk rujukan horizontal."
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang remaja perempuan berusia 17 tahun datang dengan keluhan lemah, mual, dan penurunan volume urine drastis sejak 3 hari terakhir tanpa adanya riwayat diare atau nyeri perut sebelumnya. Pemeriksaan laboratorium menunjukkan Hb 7,2 g/dL, trombosit 29.000/µL, kreatinin 4,9 mg/dL, LDH 1.290 U/L, serta banyak schistosit pada apusan darah tepi. Pemeriksaan lanjutan menyingkirkan infeksi bakteri penghasil toksin Shiga melalui PCR feses negatif dan menunjukkan aktivitas ADAMTS13 sebesar 76%. Terapi spesifik apakah yang paling tepat diberikan untuk menghentikan progresivitas kerusakan organ pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian antibiotik karbapenem intravena secara empiris",
+        "B": "Tindakan splenektomi untuk menghentikan destruksi eritrosit",
+        "C": "Pemberian antiplatelet aspirin guna menjaga patensi pembuluh ginjal",
+        "D": "Pemberian antibodi monoklonal anti-C5 yaitu eculizumab intravena",
+        "E": "Pemberian kelator besi oral untuk mencegah gagal ginjal kronik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "*Atypical hemolytic uremic syndrome* (aHUS) merupakan bentuk mikroangiopati trombotik yang disebabkan oleh disregulasi kronik jalur alternatif sistem komplemen, baik akibat mutasi hilangnya fungsi regulator (seperti Faktor H, Faktor I, atau CD46) maupun mutasi pengaktifan komponen C3/Faktor B. Tidak seperti STEC-HUS atau TTP, aHUS tidak didahului diare toksin Shiga dan menunjukkan aktivitas ADAMTS13 >10%, tetapi berujung pada kerusakan ginjal progresif yang berat. Penghambat komplemen C5 seperti eculizumab (atau ravulizumab) menghentikan pembentukan kompleks serangan membran C5b-9 di permukaan endotel sehingga secara dramatis menyelamatkan fungsi ginjal dan memperbaiki kelainan hematologis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian antibiotik spektrum luas tidak relevan karena sindrom uremik hemolitik atipikal (aHUS) dipicu oleh disregulasi jalur alternatif komplemen intrinsik, bukan infeksi langsung toksin Shiga.",
+        "B": "SALAH. Splenektomi tidak memengaruhi kaskade aktivasi komplemen maupun deposisi kompleks serangan membran (C5b-9) pada sel endotel ginjal yang menjadi mekanisme utama aHUS.",
+        "C": "SALAH. Aspirin tidak mampu mencegah aktivasi komplemen yang memicu jejas endotel mikrovaskular dan berisiko memperparah perdarahan pada keadaan trombositopenia berat.",
+        "D": "BENAR. Eculizumab merupakan antibodi monoklonal penghambat pembelahan protein komplemen C5 menjadi C5a dan C5b-9, yang merupakan terapi target definitif untuk menghentikan trombosis mikrovaskular pada sindrom uremik hemolitik atipikal (aHUS).",
+        "E": "SALAH. Deferasiroks merupakan kelator besi untuk kelebihan muatan besi kronik akibat transfusi berulang, bukan terapi penyakit mikroangiopati trombotik."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "© FDI2020 Seorang pria usia 52 tahun datang ke dokter dengan keluhan sering sakit kepala. Selain itu, pasien juga sering merasa mudah lelah, badan nyeri, gatal-gatal dan tangan serta kaki terasa panas. Untuk riwayat penyakit sebelumnya, pasien mengatakan hanya memiliki riwayat sakit lambung dan tekanan darah tinggi tetapi tidak berobat teratur. Di pemeriksaan fisik didapatkan tensi 160/100, nadi 87x/menit, RR 22x/menit, suhu 36,8oC, hepatosplenomegali (+). Dari pemeriksaan penunjang didapatkan Hb 19 g/dl, MCV 94 fl, MCHC 35 g/dl, Hct 51%, eritrosit 8 juta/ml, leukosit 16.000/ʯl, trombosit 600.000/ʯl. Hasil histopatologi sumsum tulang tampak megakariosit abormal dan sedikit fibrosis. Terapi awal pada penyakit yang diderita pasien tersebut adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi PRC",
+        "B": "Pemberian hydroxiurea",
+        "C": "Apharesis",
+        "D": "Pemberian cairan kristaloid",
+        "E": "Flebotomi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Jawaban yang tepat adalah E (Flebotomi). Ringkasan klinis: D. Flebotomi Keyword: ;  Keluhan: sering sakit kepala, mudah lelah, badan nyeri, gatal- gatal dan tangan serta kaki terasa panas. ;  Riwayat sakit lambung dan tekanan darah tinggi. ;  PF: tensi 160/100, hepatosplenomegali (+). ;  Pemeriksaan penunjang: Hb 19 g/dl, Hct 51%, eritrosit 8 juta/ml, leukosit 16.000/ʯl, trombosit 600.000/ʯl. Hasil histopatologi sumsum tulang tampak megakariosit abormal dan sedikit fibrosis. Terapi awal pada penyakit yang diderita pasien tersebut adalah...",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Transfusi PRC kurang tepat karena untuk mengatasi anemia berat.",
+        "B": "SALAH. Pemberian hydroxiurea kurang tepat karena kemoterapi sitostatik, bukan terapi awal.",
+        "C": "SALAH. Apharesis kurang tepat karena hanya mengambil 1 komponen darah.",
+        "D": "SALAH. Pemberian cairan kristaloid kurang tepat karena mengisi cairan intravaskular pada keadaan hipovolemia.",
+        "E": "BENAR. Flebotomi merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Evaluasi kepesertaan segmen Pekerja Bukan Penerima Upah (PBPU) atau peserta mandiri di sebuah kota menunjukkan bahwa 65% pendaftar baru kelas 1 langsung memanfaatkan layanan hemodialisis rutin atau kemoterapi pada bulan pertama setelah masa tunggu aktivasi selesai, dan 40% di antaranya berhenti membayar iuran hingga statusnya nonaktif setelah selesai menjalani operasi elektif besar. Fenomena ekonomi kesehatan apakah yang paling tepat menggambarkan pola perilaku peserta tersebut beserta instrumen pengendalian regulasinya dalam sistem JKN?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Adverse selection disertai drop-out iuran pasca-klaim; dikendalikan melalui kewajiban kepesertaan universal (UHC), masa tunggu 14 hari PBPU baru, mekanisme autodebit, serta denda pelayanan rawat inap bagi penunggak.",
+        "B": "Supplier-induced demand; dikendalikan dengan menurunkan tarif INA-CBGs hemodialisis dan membatasi kuota tindakan kemoterapi di FKRTL.",
+        "C": "Upcoding kepesertaan; dikendalikan dengan melarang pasien penyakit katastropik mendaftar pada segmen PBPU kelas 1 dan memindahkan seluruhnya ke layanan berbayar mandiri.",
+        "D": "Cream skimming; dikendalikan melalui penolakan klaim penyakit kronis pada tahun pertama kepesertaan dan penerapan pre-existing condition exclusion selama 2 tahun.",
+        "E": "Catastrophic expenditure; dikendalikan dengan menghapuskan manfaat hemodialisis serta kemoterapi dari paket manfaat JKN untuk segmen peserta mandiri."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dalam ekonomi kesehatan, fenomena ketika individu yang telah sakit atau berisiko sakit berat jauh lebih banyak mendaftar asuransi dibandingkan individu sehat disebut adverse selection. Kondisi ini mengancam keberlangsungan prinsip gotong royong dan kestabilan dana jaminan sosial apabila peserta kemudian berhenti membayar iuran setelah memanfaatkan layanan mahal. Untuk mengendalikannya tanpa melanggar prinsip asuransi sosial (yang melarang penolakan kondisi pra-ada), regulasi JKN menerapkan kewajiban kepesertaan semesta (Universal Health Coverage), masa tunggu aktivasi 14 hari bagi PBPU baru, sistem autodebit, serta denda layanan 5% bagi penunggak yang mengaktifkan kembali kartu lalu menjalani rawat inap dalam 45 hari (Perpres No. 64 Tahun 2020).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Kecenderungan individu berisiko tinggi atau sudah sakit kronis (seperti gagal ginjal dan kanker) untuk mendaftar secara selektif menjelang kebutuhan biaya tinggi disebut adverse selection, yang dikendalikan dalam sistem JKN melalui kewajiban kepesertaan menyeluruh (UHC), masa tunggu aktivasi 14 hari bagi PBPU, autodebit, serta denda layanan rawat inap bagi penunggak yang kembali aktif.",
+        "B": "SALAH. Supplier-induced demand merujuk pada perilaku penyedia layanan (dokter/RS) yang mendorong tindakan atau pemeriksaan berlebihan melebihi kebutuhan klinis demi keuntungan finansial, bukan perilaku peserta saat mendaftar atau berhenti membayar iuran.",
+        "C": "SALAH. Upcoding merupakan kecurangan penagihan oleh fasilitas kesehatan atau koder dengan menaikkan kode diagnosis agar memperoleh tarif INA-CBGs lebih tinggi, bukan pola pendaftaran peserta mandiri.",
+        "D": "SALAH. Cream skimming adalah praktik penyelenggara asuransi komersial yang sengaja memilih calon peserta sehat saja dan menolak kelompok berisiko sakit tinggi, kebalikan dari fenomena peserta sakit yang berbondong-bondong mendaftar.",
+        "E": "SALAH. Catastrophic expenditure menggambarkan dampak pengeluaran kesehatan yang menguras pendapatan rumah tangga hingga jatuh miskin akibat tidak adanya proteksi finansial, bukan fenomena penyalahgunaan waktu pendaftaran asuransi."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang bayi laki-laki berusia 6 minggu dibawa ke IGD karena tampak pucat, muntah proyektil, dan mengalami kejang fokal sejak 3 jam lalu. Bayi lahir spontan di rumah tanpa mendapat suntikan profilaksis setelah lahir dan hanya mengonsumsi ASI eksklusif tanpa riwayat diare kronik. Pemeriksaan fisis menunjukkan ubun-ubun besar membonjol, kesadaran menurun, dan lebam di paha. Hasil lab memperlihatkan Hb 6,5 g/dL, trombosit 310.000/µL, PT >90 detik, dan aPTT >120 detik. Langkah tata laksana darurat yang paling tepat dilakukan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian vitamin K1 oral dan transfusi sel darah merah",
+        "B": "Pemberian transfusi trombosit dan fenobarbital intravena",
+        "C": "Pemberian vitamin K1 intravena dan plasma beku segar",
+        "D": "Pemberian vitamin K1 intramuskular dan infus kristaloid",
+        "E": "Pemberian asam traneksamat intravena dan observasi ketat"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi ASI eksklusif berusia 2–12 minggu yang tidak mendapatkan profilaksis vitamin K saat lahir berisiko tinggi mengalami Vitamin K Deficiency Bleeding (VKDB) awitan lambat, yang kerap bermanifestasi sebagai perdarahan intrakranial mendadak. Diagnosis ditegakkan dari gambaran klinis peningkatan tekanan intrakranial, anemia berat, trombosit normal, serta pemanjangan hebat PT dan aPTT. Pada kondisi gawat darurat ini, faktor koagulasi harus dikoreksi seketika menggunakan plasma beku segar (FFP) atau kompleks protrombin sambil memberikan vitamin K1 secara intravena perlahan (bukan intramuskular agar tidak memicu hematoma). Vitamin K1 membutuhkan waktu 4–6 jam untuk mengembalikan sintesis faktor di hati sehingga FFP krusial sebagai jembatan hemostatik awal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Vitamin K1 oral memiliki absorpsi yang lambat dan tidak dapat diandalkan untuk menghentikan perdarahan intrakranial akut yang mengancam nyawa.",
+        "B": "SALAH. Jumlah trombosit bayi normal (310.000/µL) sehingga transfusi trombosit tidak diperlukan untuk mengoreksi koagulopati faktor larut.",
+        "C": "BENAR. Vitamin K1 intravena segera memulai sintesis faktor II, VII, IX, X baru sementara FFP menyuplai faktor koagulasi aktif secara instan untuk menghentikan perdarahan otak.",
+        "D": "SALAH. Pemberian injeksi intramuskular dikontraindikasikan pada koagulopati berat karena berisiko tinggi menimbulkan hematoma otot masif, dan tanpa FFP pemulihan faktor terlalu lambat.",
+        "E": "SALAH. Asam traneksamat tidak menggantikan faktor koagulasi yang hilang dan observasi saja akan mempercepat herniasi otak akibat perdarahan intrakranial yang terus berlangsung."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang pria berusia 38 tahun dirawat di ruang intensif karena demam, gusi berdarah spontan, dan hematuria masif sejak 12 jam terakhir. Pemeriksaan apusan darah tepi memperlihatkan banyak sel blas hipergranular dengan berkas Auer multipel (faggot cells) dan skistosit positif. Laboratorium menunjukkan leukosit 2.400/µL, trombosit 18.000/µL, PT 24 detik, aPTT 58 detik, D-dimer 14.500 ng/mL, dan fibrinogen 65 mg/dL. Selain pemberian ATRA segera untuk mengatasi penyakit dasar, dukungan komponen darah prioritas untuk mengoreksi koagulopati berat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Kriopresipitat dan konsentrat trombosit",
+        "B": "Whole blood segar yang disimpan suhu ruang",
+        "C": "Konsentrat kompleks protrombin empat faktor",
+        "D": "Packed red cells leukodepleted dan tercuci",
+        "E": "Albumin manusia 20% secara intravena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Temuan faggot cells pada apusan darah tepi disertai pansitopenia dan koagulopati konsumtif berat (trombosit <20.000/µL, PT/aPTT memanjang, D-dimer sangat tinggi, fibrinogen <100 mg/dL) merupakan kegawatdaruratan DIC pada leukemia promielositik akut (APL). Sel blas APL mengekspresikan faktor jaringan dan anexin II dalam jumlah tinggi yang memicu aktivasi koagulasi serta hiperfibrinolisis masif. Selain pemberian segera all-trans retinoic acid (ATRA) untuk menginduksi diferensiasi sel blas, resusitasi komponen darah harus agresif guna mencegah perdarahan intrakranial fatal. Kriopresipitat diberikan untuk mempertahankan fibrinogen >100–150 mg/dL dan konsentrat trombosit untuk menjaga target trombosit >30.000–50.000/µL.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Hipofibrinogenemia berat (<100 mg/dL) disertai trombositopenia berat dengan perdarahan aktif pada DIC memerlukan koreksi segera menggunakan kriopresipitat dan trombosit.",
+        "B": "SALAH. Whole blood segar menyediakan faktor koagulasi dan trombosit dalam kadar sangat encer sehingga tidak memadai untuk mengoreksi hipofibrinogenemia berat.",
+        "C": "SALAH. Kompleks protrombin memicu pembentukan trombin berlebih yang berisiko memperburuk trombosis mikrovaskular dan konsumsi faktor pada DIC aktif.",
+        "D": "SALAH. Packed red cells hanya mengoreksi anemia dan kapasitas angkut oksigen, tetapi tidak mengandung fibrinogen maupun trombosit untuk menghentikan perdarahan.",
+        "E": "SALAH. Albumin tidak mengandung protein koagulasi sama sekali dan hanya berfungsi mempertahankan tekanan onkotik intravaskular."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang anak laki-laki berusia 4 tahun dibawa orang tuanya ke IGD karena tampak sangat pucat, bengkak di kelopak mata, dan tidak buang air kecil sejak 14 jam terakhir. Enam hari sebelumnya pasien mengalami diare berdarah disertai nyeri perut hebat tanpa demam tinggi. Pemeriksaan fisik menunjukkan pasien tampak lemah, tekanan darah 120/80 mmHg, konjungtiva anemis, dan edema periorbital. Hasil laboratorium memperlihatkan Hb 6,8 g/dL, trombosit 24.000/µL, ureum 135 mg/dL, kreatinin 3,6 mg/dL, urinalisis hematuria (+3) dan proteinuria (+2), serta banyak schistosit pada apusan darah tepi. Apakah prinsip tatalaksana yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terapi suportif cairan, transfusi atas indikasi, dan dialisis bila perlu",
+        "B": "Pemberian obat antimotilitas saluran cerna untuk menghentikan diare",
+        "C": "Pemberian antikoagulan heparin berat molekul rendah secara subkutan",
+        "D": "Pemberian antibiotik sefalosporin generasi ketiga intravena secepatnya",
+        "E": "Pemberian imunosupresan siklofosfamid dosis rendah secara intravena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "*Typical hemolytic uremic syndrome* (STEC-HUS) umumnya menyerang anak usia balita 5–10 hari setelah episode diare berdarah akibat infeksi *Escherichia coli* penghasil toksin Shiga (serotipe O157:H7). Toksin Shiga masuk ke sirkulasi dan berikatan dengan reseptor globotriaosilseramida (Gb3) pada endotel kapiler glomerulus, memicu pembengkakan endotel, trombosis mikrovaskular ginjal, oliguria/anuria, anemia hemolitik mikroangiopati, dan trombositopenia. Tatalaksana utamanya bersifat suportif secara ketat; penggunaan antibiotik maupun agen antimotilitas harus dihindari karena memicu pelepasan dan penyerapan toksin Shiga yang lebih masif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Sindrom uremik hemolitik tipikal (STEC-HUS) pascadiare berdarah pada anak ditatalaksana dengan terapi suportif optimal berupa koreksi cairan hati-hati, pengendalian tekanan darah, transfusi bila perlu, serta dialisis bila terjadi gangguan ginjal berat.",
+        "B": "SALAH. Obat antimotilitas usus memperlambat eliminasi bakteri penghasil toksin Shiga dari lumen saluran cerna, sehingga memperpanjang absorpsi toksin dan meningkatkan insidensi gagal ginjal berat.",
+        "C": "SALAH. Antikoagulan tidak mampu membalikkan jejas endotel langsung akibat toksin Shiga dan hanya menambah bahaya perdarahan pada pasien dengan trombositopenia 24.000/µL.",
+        "D": "SALAH. Pemberian antibiotik sistemik pada STEC-HUS justru meningkatkan risiko lisis bakteri sehingga melepaskan lebih banyak toksin Shiga ke sirkulasi dan memperburuk kerusakan endotel glomerulus.",
+        "E": "SALAH. Kemoterapi sitotoksik maupun agen alkilator tidak memiliki peran pada HUS infeksius dan akan memperburuk kondisi klinis maupun supresi sumsum tulang anak."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 58 tahun peserta JKN dengan diabetes melitus tipe 2 dan hipertensi esensial telah menjalani kontrol rutin di Poli Penyakit Dalam RS Tipe C selama 7 bulan. Pada evaluasi terkini, pasien tidak memiliki keluhan, TD 126/78 mmHg, HbA1c 6,4%, eGFR 84 mL/menit/1,73 m2, dan funduskopi normal dengan obat rutin metformin, glimepirid, serta amlodipin yang seluruhnya masuk dalam daftar Formularium Nasional PRB. Dokter spesialis berencana mengembalikan pasien ke Puskesmas, namun pasien menolak karena khawatir kualitas obat di Puskesmas lebih rendah. Apakah keputusan tata kelola klinis-administratif yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melanjutkan kontrol bulanan di Poli Penyakit Dalam RS Tipe C atas dasar permintaan pasien guna menjaga kepuasan peserta tanpa menerbitkan surat rujuk balik.",
+        "B": "Mengganti resep rutin menjadi obat paten di luar Formularium Nasional agar pasien dapat terus dilayani di rumah sakit dengan biaya tambahan mandiri.",
+        "C": "Mengarahkan pasien untuk mendaftar di poli eksekutif rumah sakit dengan membayar selisih tarif konsultasi spesialis setiap bulan.",
+        "D": "Menghentikan seluruh terapi metformin, glimepirid, dan amlodipin karena HbA1c dan tekanan darah sudah mencapai target normal sehingga pasien dinyatakan sembuh.",
+        "E": "Memberikan edukasi tentang kesetaraan mutu obat Formularium Nasional, menerbitkan Surat Rujuk Balik (PRB) ke Puskesmas untuk peresepan obat 30 hari per bulan di apotek PRB, serta menjadwalkan evaluasi spesialis tiap 3 bulan."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Program Rujuk Balik (PRB) merupakan instrumen kesinambungan layanan JKN bagi pasien penyakit kronis tertentu—seperti diabetes melitus dan hipertensi—yang kondisi klinisnya sudah stabil berdasarkan asesmen dokter spesialis di FKRTL. Ketika target glikemik dan tekanan darah tercapai tanpa perburukan komplikasi organ target, dokter spesialis menerbitkan Surat Rujuk Balik (SRB) agar pengelolaan rutin dikembalikan ke FKTP asal. Peserta tetap menerima obat kronis sesuai Formularium Nasional untuk kebutuhan 30 hari setiap bulan melalui Apotek/Depo PRB yang bekerja sama dengan BPJS Kesehatan, disertai jadwal evaluasi ulang ke FKRTL setiap 3 bulan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menolak merujuk balik pasien penyakit kronis yang sudah stabil semata-mata karena preferensi subjektif melanggar prinsip kendali mutu dan kendali biaya serta memperpanjang antrean pasien spesialistik yang benar-benar membutuhkan di FKRTL.",
+        "B": "SALAH. Mengganti terapi pasien menjadi obat di luar Formularium Nasional agar berbayar mandiri bertentangan dengan hak manfaat peserta JKN dan etika profesi apabila obat PRB terstandar tersedia dan efektif.",
+        "C": "SALAH. Mengarahkan peserta PBI/JKN reguler berpindah ke layanan poli eksekutif berbayar tidak menyelesaikan kepatuhan tata kelola rujukan berjenjang dan tidak sesuai kebutuhan klinis pasien.",
+        "D": "SALAH. Menghentikan seluruh obat antihipertensi dan antidiabetik ketika target tercapai berisiko memicu kekambuhan hiperglikemia dan krisis hipertensi; penyakit kronis memerlukan terapi rumatan jangka panjang.",
+        "E": "BENAR. Pasien dengan DM tipe 2 dan hipertensi yang stabil tanpa komplikasi progresif memenuhi kriteria Program Rujuk Balik (PRB), sehingga dokter spesialis menerbitkan Surat Rujuk Balik ke FKTP untuk pengambilan obat 30 hari per bulan di apotek PRB serta kontrol evaluasi ke RS setiap 3 bulan bila diperlukan."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang perempuan berusia 28 tahun datang ke instalasi gawat darurat karena mimisan sulit berhenti dan gusi berdarah sejak 1 hari terakhir. Pasien juga mengeluh muncul lepuh berisi darah di mukosa pipi bagian dalam. Tidak ada riwayat penggunaan obat antikoagulan ataupun demam. Pemeriksaan fisik menunjukkan tekanan darah 115/75 mmHg, nadi 94 kali/menit, bula hemoragik pada mukosa bukal, serta petekie multipel di ekstremitas. Hasil laboratorium menunjukkan Hb 10,6 g/dL, leukosit 6.400/µL, trombosit 7.000/µL, PT 11,4 detik, aPTT 29,8 detik, LDH 195 U/L, dan tidak ditemukan schistosit pada apusan darah tepi. Apakah tatalaksana awal yang paling tepat diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi rawat jalan dengan pemantauan darah berkala",
+        "B": "Pemberian eltrombopag oral dengan eskalasi dosis harian",
+        "C": "Monoterapi rituximab intravena mingguan selama empat pekan",
+        "D": "Kombinasi imunoglobulin intravena dan kortikosteroid dosis tinggi",
+        "E": "Tindakan pertukaran plasma segera dengan fresh frozen plasma"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien dewasa dengan ITP yang datang membawa perdarahan mukosa aktif (wet purpura), terlebih disertai bula hemoragik di rongga mulut dan hitung trombosit <10.000/µL, berada pada ancaman perdarahan serius termasuk perdarahan intrakranial. Situasi ini menuntut peninggian hitung trombosit secepat mungkin melalui pemberian imunoglobulin intravena (IVIG) 1 g/kg/hari selama 1–2 hari yang bekerja menghambat klirens trombosit berlapis antibodi di sistem retikuloendotelial. Kortikosteroid sistemik dosis tinggi diberikan bersamaan untuk efek imunosupresif berkelanjutan sekaligus memperkuat integritas vaskular kapiler.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi tanpa terapi berbahaya karena pasien sudah mengalami wet purpura (epistaksis, gusi berdarah, bula hemoragik) dengan trombosit di bawah 10.000/µL yang menandakan risiko tinggi perdarahan intrakranial.",
+        "B": "SALAH. Agonis reseptor trombopoietin seperti eltrombopag memerlukan waktu sekitar 1–2 minggu untuk merangsang megakariositopoiesis di sumsum tulang, sehingga hanya digunakan pada fase persisten atau kronik.",
+        "C": "SALAH. Rituximab memiliki awitan kerja yang lambat (membutuhkan 2–6 minggu untuk meningkatkan jumlah trombosit), sehingga tidak memadai untuk menangani perdarahan mukosa aktif yang membutuhkan respons segera.",
+        "D": "BENAR. Kombinasi IVIG dan kortikosteroid dosis tinggi merupakan terapi darurat lini pertama untuk ITP dengan perdarahan mukosa aktif berat. IVIG memblokade reseptor Fc makrofag limpa secara cepat dalam 24–48 jam, sedangkan kortikosteroid menekan produksi autoantibodi dan menstabilkan endotel.",
+        "E": "SALAH. Plasmaferesis tidak diindikasikan pada ITP karena tidak ada bukti anemia hemolitik mikroangiopati atau defisiensi ADAMTS13; metode ini merupakan terapi standar untuk TTP."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun peserta JKN datang ke Puskesmas A dengan keluhan batuk berdahak lebih dari 3 minggu, keringat malam, dan penurunan berat badan 5 kg. Pemeriksaan mikroskopis sputum BTA di Puskesmas A menunjukkan hasil negatif dua kali, sementara mesin Tes Cepat Molekuler (TCM) dan unit radiologi dasar tidak tersedia di Puskesmas A. Diketahui Puskesmas B yang berada dalam satu kabupaten yang sama memiliki unit radiologi dasar dan mesin TCM aktif dalam jejaring Dinas Kesehatan. Bagaimanakah tata kelola rujukan yang paling efisien dan sesuai ketentuan sistem JKN?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan rujukan horizontal ke Puskesmas B dalam jejaring kabupaten untuk pemeriksaan foto toraks dasar dan mengirimkan spesimen dahak untuk pemeriksaan Tes Cepat Molekuler (TCM).",
+        "B": "Meminta pasien melakukan foto toraks berbayar di klinik radiologi swasta di luar jejaring JKN dan langsung memulai terapi OAT bila terdapat infiltrat apeks.",
+        "C": "Menunda pemeriksaan lanjutan dan memberikan terapi antibiotik spektrum luas non-OAT berulang selama 1 bulan untuk melihat respons klinis.",
+        "D": "Menerbitkan rujukan vertikal ke IGD RS Tipe C agar pasien dapat memperoleh pemeriksaan foto toraks darurat pada hari yang sama.",
+        "E": "Merujuk langsung pasien ke Poli Paru RS Tipe B melalui aplikasi P-Care dengan alasan ketiadaan alat foto toraks dan mesin TCM di Puskesmas A."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sistem rujukan dalam program JKN mengenal rujukan vertikal (antar tingkat faskes berbeda) dan rujukan horizontal (antar fasilitas kesehatan pada tingkatan yang sama). Apabila suatu Puskesmas mengalami kendala ketiadaan atau kerusakan sarana penunjang diagnostik dasar seperti foto toraks maupun Tes Cepat Molekuler (TCM) TB, pemanfaatan rujukan horizontal ke Puskesmas jejaring yang memiliki fasilitas tersebut—atau pengiriman spesimen melalui jejaring laboratorium Dinas Kesehatan—merupakan mekanisme yang paling tepat. Langkah ini menjamin penegakan diagnosis TB sesuai standar nasional tanpa membebani peserta biaya mandiri maupun menaikkan Rasio Rujukan Non-Spesialistik (RRNS) di FKRTL.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Mekanisme rujukan horizontal antar-FKTP (atau rujukan spesimen dahak untuk TCM serta layanan radiologi ke Puskesmas B dalam jejaring Dinas Kesehatan) menjaga kepatuhan alur JKN, mempertahankan efisiensi biaya, dan mencegah lonjakan RRNS Puskesmas.",
+        "B": "SALAH. Menegakkan diagnosis TB paru terkonfirmasi bakteriologis dan memulai OAT hanya berdasarkan foto toraks dari klinik berbayar mandiri membebani pasien secara finansial dan melewatkan pemeriksaan TCM yang wajib di program TB nasional.",
+        "C": "SALAH. Menahan pasien tanpa pemeriksaan penunjang lebih lanjut dan mengobati secara empiris sebagai bronkitis kronis berisiko menunda diagnosis TB paru BTA-negatif dan memperluas penularan di komunitas.",
+        "D": "SALAH. Merujuk ke RS Tipe C dengan kode rujukan diagnosis non-spesialistik tetap dihitung sebagai rujukan non-spesialistik yang memperburuk capaian indikator KBK Puskesmas.",
+        "E": "SALAH. Merujuk pasien langsung ke RS Tipe B hanya untuk foto toraks dan pemeriksaan sputum TCM sebelum penegakan diagnosis akan melanggar alur berjenjang dan mendongkrak Rasio Rujukan Non-Spesialistik (RRNS) Puskesmas."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Kegawatdaruratan, Hematologi & IKM-Medikolegal",
+      "pertanyaan": "Seorang wanita berusia 31 tahun dirujuk akibat riwayat tiga kali keguguran berturut-turut pada usia kehamilan 12 hingga 16 minggu dan riwayat trombosis vena dalam tungkai kanan 6 bulan lalu. Pemeriksaan laboratorium menunjukkan aPTT 52 detik yang tidak terkoreksi pada mixing study serta hasil positif kuat untuk lupus antikoagulan, antibodi antikardiolipin IgG, dan antibodi anti-beta-2 glikoprotein I. Terapi antikoagulan jangka panjang yang paling tepat untuk mencegah trombosis berulang di luar masa kehamilan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Rivaroksaban oral 20 mg satu kali sehari",
+        "B": "Apiksaban oral 5 mg dua kali sehari",
+        "C": "Aspirin dosis tunggal 80 mg setiap pagi",
+        "D": "Dabigatran 150 mg dua kali setiap hari",
+        "E": "Warfarin dengan target INR 2,0 hingga 3,0"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Riwayat tiga kali abortus berturut-turut dan trombosis vena dalam yang disertai positif persisten antibodi antifosfolipid (lupus antikoagulan, antikardiolipin, dan anti-beta-2 glikoprotein I) memenuhi kriteria diagnosis sindrom antifosfolipid (APS) dengan profil risiko tinggi triple-positive. Lupus antikoagulan secara in vitro memperpanjang aPTT bergantung fosfolipid dan tidak terkoreksi pada mixing study, namun secara in vivo bersifat sangat protrombotik. Uji klinis acak menunjukkan bahwa penggunaan antikoagulan oral direk (DOAC) pada pasien APS triple-positive meningkatkan insiden trombosis rekuren, terutama stroke dan infark miokard. Oleh sebab itu, warfarin dengan target INR 2,0–3,0 tetap menjadi terapi jangka panjang pilihan utama.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Rivaroksaban terbukti memiliki angka kekambuhan trombosis arteri dan vena yang lebih tinggi dibandingkan warfarin pada APS risiko tinggi triple-positive.",
+        "B": "SALAH. Apiksaban sebagai inhibitor Faktor Xa direk tidak direkomendasikan pada APS risiko tinggi dengan antibodi triple-positive karena risiko kegagalan terapi.",
+        "C": "SALAH. Monoterapi aspirin tidak memadai sebagai profilaksis sekunder setelah terjadinya trombosis vena dalam terkonfirmasi pada sindrom antifosfolipid.",
+        "D": "SALAH. Dabigatran belum terbukti setara dan turut dihindari pada pasien sindrom antifosfolipid dengan riwayat trombosis dan antibodi positif ganda atau tripel.",
+        "E": "BENAR. Warfarin dengan target INR 2,0–3,0 merupakan antikoagulan standar jangka panjang yang paling efektif mencegah trombosis berulang pada APS triple-positive."
+      },
+      "nomor": 60
+    }
+  ]
+}

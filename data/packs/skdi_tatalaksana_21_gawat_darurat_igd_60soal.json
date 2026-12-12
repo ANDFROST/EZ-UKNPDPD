@@ -1,0 +1,1392 @@
+{
+  "pack_info": {
+    "id": "skdi-tatalaksana-21-gawat-darurat-igd",
+    "judul": "SKDI Tatalaksana Paket 21: Kegawatdaruratan IGD & Stabilisasi Awal (Seri 3 • 60 Soal)",
+    "sumber": "SKDI Tatalaksana",
+    "tipe": "AKTAPRO",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket tematik variatif Seri 3 (Kegawatdaruratan IGD & Stabilisasi Awal) berbasis SKDI tingkat kesulitan UKNPDPD–AKTAPRO, berisi 60 soal baru (0 tumpang tindih dengan Seri 1 & 2) lengkap dengan pembahasan klinis dan alasan opsi A–E."
+  },
+  "soal": [
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 32 tahun dibawa ke IGD pasca-kecelakaan sepeda motor dengan benturan keras pada dada kanan. Pasien tampak sesak berat dan gelisah dengan tekanan darah 78/48 mmHg, frekuensi nadi 130 kali/menit, frekuensi napas 32 kali/menit, vena jugularis tampak datar, suara napas hemitoraks kanan menghilang, dan perkusi dada kanan terdengar redup. Setelah pemasangan akses intravena dan resusitasi awal, dilakukan insersi selang WSD (*tube thoracostomy*) kanan yang langsung mengalirkan darah segar sebanyak 1.650 mL. Dalam 2 jam pemantauan berikutnya, produksi darah melalui WSD tetap mengalir deras sebanyak 300 mL/jam dan tekanan darah tetap 82/52 mmHg meskipun telah mendapat 2 liter kristaloid hangat serta 2 unit transfusi PRC. Langkah penatalaksanaan definitif selanjutnya yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan penjepitan (clamping) selang WSD selama 1 jam untuk memberikan efek tamponade intratoraks guna menghentikan perdarahan",
+        "B": "Menyuntikkan alteplase intrapleura melalui selang WSD untuk mencegah pembekuan darah yang menyumbat drainase",
+        "C": "Melanjutkan observasi dan resusitasi cairan dengan target penambahan 4 unit PRC lagi selama 6 jam ke depan sebelum mempertimbangkan operasi",
+        "D": "Memasang selang WSD kedua pada sela iga ke-2 garis midklavikula sisi kanan tanpa rencana eksplorasi bedah",
+        "E": "Melakukan torakotomi darurat segera untuk mengeksplorasi dan menghentikan sumber perdarahan intratoraks secara operatif"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada trauma toraks tumpul maupun tajam, temuan syok hipovolemik disertai suara napas menghilang, perkusi redup (*dullness*), dan vena leher kolaps menandakan hematotoraks masif. Kriteria klasik untuk melakukan torakotomi eksplorasi darurat meliputi keluarnya darah segera sebanyak ≥1.500 mL saat pemasangan *tube thoracostomy*, laju perdarahan berkelanjutan >200 mL/jam selama 2–4 jam berturut-turut, atau kebutuhan transfusi darah berulang untuk menjaga stabilitas hemodinamik. Tindakan menjepit selang WSD maupun hanya menunggu dengan transfusi darah tidak menghentikan robekan arteri interkostalis, arteri mamaria interna, atau hilus paru yang menjadi sumber perdarahan aktif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menjepit (klem) selang WSD pada pasien hematotoraks masif yang terus mengeluarkan darah hanya akan mempercepat akumulasi darah di rongga pleura, memperparah kolaps paru, dan menekan mediastinum tanpa menghentikan sumber perdarahan arteri atau vena toraks.",
+        "B": "SALAH. Menyuntikkan agen trombolitik intrapleura dikontraindikasikan secara absolut pada perdarahan toraks aktif yang sedang berlangsung karena akan melisiskan bekuan hemostatik dan memperburuk perdarahan fatal.",
+        "C": "SALAH. Melanjutkan observasi dengan infus kristaloid dan transfusi saja ketika laju perdarahan mencapai 300 mL/jam pasca-evakuasi awal 1.650 mL akan menyebabkan pasien jatuh ke dalam syok hemoragik ireversibel dan henti jantung.",
+        "D": "SALAH. Pemasangan selang WSD kedua pada sisi yang sama hanya membantu drainase sementara jika selang pertama tersumbat, namun tidak menghentikan perdarahan aktif pembuluh darah besar atau arteri interkostalis yang robek.",
+        "E": "BENAR. Pengeluaran darah awal >1.500 mL saat pemasangan WSD atau perdarahan berkelanjutan >200 mL/jam selama 2–4 jam disertai ketidakstabilan hemodinamik merupakan indikasi mutlak torakotomi darurat untuk mengendalikan sumber perdarahan intratoraks secara langsung."
+      },
+      "nomor": 1
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 64 tahun dibawa ke IGD setelah sepeda motornya tertabrak truk pada sisi kiri tubuh. Pasien memiliki riwayat gagal jantung kronik (fraksi ejeksi 35%) serta hipertensi, dengan terapi rutin bisoprolol 5 mg dan aspirin 80 mg per hari. Saat tiba, pasien tampak gelisah, tekanan darah 82/54 mmHg, nadi 86 kali/menit reguler, laju napas 28 kali/menit, akral dingin, dan pengisian kapiler 4 detik. Pemeriksaan eFAST menunjukkan cairan bebas di kantung Morison dan ruang splenorenal. Analisis laboratorium memperlihatkan Hb 9,4 g/dL, laktat 5,2 mmol/L, pH 7,26, dan base deficit -9 mEq/L. Interpretasi fisiologis dan langkah resusitasi awal yang paling tepat pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Riwayat gagal jantung menandakan komponen syok kardiogenik dominan; tunda pemberian cairan intravena dan mulai infus dobutamin dosis titrasi sebelum tindakan lain",
+        "B": "Laju nadi normal menandakan perdarahan masih terkompensasi pada syok kelas II; berikan tantangan cairan Ringer Laktat 2 liter secara cepat lalu observasi respon klinisnya",
+        "C": "Efek kronotropik negatif bisoprolol menutupi takikardia kompensatorik pada syok hemoragik berat; segera aktifkan resusitasi produk darah seimbang dan siapkan kontrol perdarahan bedah",
+        "D": "Hipoperfusi terjadi akibat penurunan curah jantung kronik yang diperberat nyeri; berikan infus norepinefrin segera untuk menaikkan MAP sambil menunggu pemeriksaan CT abdomen",
+        "E": "Blokade reseptor beta memicu syok distributif sekunder; berikan glukagon intravena sebagai antidotum bisoprolol dan tunda transfusi sampai hemoglobin turun di bawah 7 g/dL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien trauma geriatri yang rutin mengonsumsi penyekat beta sering menampilkan laju nadi semu-normal saat mengalami syok hemoragik kelas III atau IV karena respons simpatis pada nodus sinoatrial terhambat. Pada kondisi ini, keparahan syok harus dibaca melalui penanda hipoperfusi seluler seperti laktat 5,2 mmol/L dan base deficit -9 mEq/L, bukan semata-mata takikardia. Resusitasi mengutamakan penggantian volume dengan produk darah seimbang (rasio 1:1:1 untuk PRC, FFP, dan trombosit) sembari menyiapkan kontrol perdarahan definitif, karena pemberian kristaloid berlebih memperburuk koagulopati sekaligus berisiko memicu dekompensasi pada fraksi ejeksi 35%.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada syok hemoragik akut akibat cedera abdomen dengan FAST positif, hipotensi bukan disebabkan oleh gagal pompa kardiogenik primer. Pemberian dobutamin sebelum mengisi volume intravaskular yang hilang justru memperburuk hipotensi karena efek vasodilatasi beta-2 dan meningkatkan kebutuhan oksigen miokard.",
+        "B": "SALAH. Laju nadi 86 kali/menit bukan tanda syok kelas I/II pada pasien pengguna bisoprolol, karena obat tersebut menutupi takikardia akibat kehilangan darah masif. Pemberian bolus Ringer Laktat 2 liter juga berpotensi memicu kelebihan beban cairan pada gagal jantung dengan fraksi ejeksi rendah.",
+        "C": "BENAR. Penyekat beta-1 menekan refleks kronotropik nodus sinoatrial sehingga takikardia kompensatorik tersembunyi meski pasien sudah mengalami hipoperfusi berat (base deficit -9 mEq/L, laktat 5,2 mmol/L). Aktivasi transfusi masif seimbang (PRC, FFP, trombosit) dan kontrol sumber perdarahan mendesak dilakukan, sementara bolus kristaloid agresif berisiko memicu edema paru pada fraksi ejeksi 35% dan memperberat koagulopati.",
+        "D": "SALAH. Noradrenalin sebagai terapi tunggal tanpa resusitasi volume darah akan memperparah vasokonstriksi splanknik dan iskemia jaringan pada perdarahan aktif. Penilaian syok tetap mengandalkan parameter perfusi seperti laktat dan base deficit, bukan tekanan darah atau nadi semata.",
+        "E": "SALAH. Penghentian efek bisoprolol dengan glukagon tidak menyelesaikan hipovolemia akut dan tidak diindikasikan pada perdarahan trauma. Menganggap normokardia sebagai tanda stabil hanya menunda resusitasi darah serta tindakan bedah definitif."
+      },
+      "nomor": 2
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun dibawa ke IGD pascakecelakaan lalu lintas dengan GCS 6 (E1V2M3), pupil kanan berdiameter 6 mm non-reaktif terhadap cahaya sedangkan pupil kiri 3 mm reaktif, serta hemiparesis kiri. Tanda vital menunjukkan TD 82/50 mmHg akibat fraktur pelvis dan trauma tumpul lainnya, nadi 122 kali/menit, SpO2 97% setelah intubasi endotrakeal. CT scan kepala emergensi memperlihatkan hematoma epidural regio temporoparietal kanan dengan volume 58 mL dan pergeseran garis tengah sebesar 12 mm. Sambil mempersiapkan kamar operasi untuk kraniotomi dekompresi dan melanjutkan resusitasi normotensi, apakah terapi medikamentosa penurun tekanan intrakranial yang paling tepat diberikan saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan bolus manitol 20% dosis 1 g/kgBB IV cepat tanpa menunggu pemulihan tekanan darah",
+        "B": "Memberikan infus bolus salin hipertonik (NaCl 3%) sambil melanjutkan resusitasi mempertahankan normotensi untuk kraniotomi emergensi",
+        "C": "Memberikan injeksi deksametason 10 mg IV diikuti 4 mg setiap 6 jam untuk mengurangi edema serebri",
+        "D": "Melakukan hiperventilasi mekanik agresif hingga target PaCO2 20–24 mmHg secara kontinu",
+        "E": "Memberikan furosemid 40 mg IV dikombinasikan dengan pembatasan cairan ketat (restriksi 500 mL/hari)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami cedera otak traumatik berat dengan sindrom herniasi unkal akibat hematoma epidural temporoparietal kanan masif (volume >30 mL dan pergeseran garis tengah >5 mm) yang merupakan indikasi mutlak kraniotomi evakuasi emergensi. Kondisi diperberat oleh hipotensi sistemik (82/50 mmHg) yang secara langsung menurunkan tekanan perfusi serebral (CPP = MAP − ICP) dan mempercepat iskemia otak sekunder. Saat menunggu masuk kamar operasi, terapi hiperosmolar terpilih pada pasien herniasi dengan status hemodinamik hipotensif adalah cairan salin hipertonik (NaCl 3% atau 23,4%), bukan manitol. Salin hipertonik tidak menimbulkan efek diuresis osmotik yang menguras volume intravaskular seperti manitol, melainkan justru berperan sebagai ekspander volume plasma sekaligus menurunkan tekanan intrakranial dengan cepat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manitol merupakan diuretik osmotik yang memicu kehilangan volume intravaskular masif melalui diuresis sehingga dapat memperburuk hipotensi dan menurunkan tekanan perfusi serebral (CPP) secara berbahaya.",
+        "B": "BENAR. Pada pasien herniasi otak akibat hematoma epidural yang disertai hipotensi sistemik, cairan salin hipertonik (NaCl 3% atau 23,4%) efektif menurunkan tekanan intrakranial sekaligus mempertahankan atau meningkatkan volume intravaskular dan CPP menjelang kraniotomi emergensi.",
+        "C": "SALAH. Pemberian deksametason dosis tinggi terbukti meningkatkan angka mortalitas pada cedera otak traumatik (studi CRASH) dan tidak efektif untuk menurunkan edema sitotoksik maupun tekanan intrakranial akibat hematoma trauma.",
+        "D": "SALAH. Hiperventilasi agresif berkepanjangan (PaCO2 <25 mmHg) menyebabkan vasokonstriksi serebral berat yang memicu iskemia otak sekunder dan memperburuk luaran neurologis.",
+        "E": "SALAH. Pemberian furosemid tunggal memperparah hipovolemia tanpa gradien osmotik yang seefektif agen hiperosmolar dalam mengekstraksi air dari parenkim otak."
+      },
+      "nomor": 3
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas dengan cedera hiperekstensi leher dan didiagnosis fraktur-dislokasi C5–C6. Pada pemeriksaan fisik didapatkan kesadaran kompos mentis, tekanan darah 78/46 mmHg, frekuensi nadi 46 kali/menit, suhu 36,1°C, akral tungkai teraba hangat, paralisis flaksid dari lengan hingga tungkai, serta refleks bulbokavernosus menghilang. Pasien telah menerima infus kristaloid 2.000 mL secara perlahan, namun tekanan darah bertahan di 80/48 mmHg dan mulai terdengar ronki basah halus di kedua basal paru tanpa bukti perdarahan internal pada pemeriksaan eFAST. Langkah farmakologis yang paling tepat dilakukan selanjutnya adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulai infus kontinu norepinefrin dengan titrasi target MAP 85–90 mmHg",
+        "B": "Memberikan infus kontinu fenilefrin sebagai agen vasokonstriktor murni",
+        "C": "Melanjutkan bolus kristaloid cepat hingga 30 mL/kgBB sebelum vasopresor",
+        "D": "Memberikan bolus metilprednisolon 30 mg/kgBB intravena dalam 15 menit",
+        "E": "Melakukan transfusi packed red cells segera untuk menaikkan tekanan darah"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trauma medula spinalis servikal (terutama di atas segmen T6) memutus jalur simpatis desenden sehingga memicu syok neurogenik yang ditandai hipotensi dengan akral hangat dan bradikardia akibat dominasi vagal. Kondisi ini sering terjadi bersamaan dengan syok spinal, yaitu hilangnya sementara refleks somatik di bawah level lesi (termasuk refleks bulbokavernosus) yang membedakan penilaian prognosis awal. Setelah resusitasi cairan berhati-hati untuk mengisi ruang intravaskular yang melebar, vasopresor dengan aktivitas alfa- dan beta-adrenergik seperti norepinefrin harus segera dimulai apabila MAP tetap rendah atau muncul tanda kongesti paru. Target MAP dipertahankan pada rentang 85–90 mmHg selama 7 hari pertama untuk meminimalkan iskemia sekunder pada penumbra medula spinalis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada syok neurogenik akibat lesi servikal di atas T6, hilangnya tonus simpatis menyebabkan vasodilatasi perifer dan bradikardia persisten; setelah koreksi hipovolemia relatif awal tidak cukup dan mulai muncul tanda kelebihan cairan paru, norepinefrin merupakan vasopresor lini pertama untuk memulihkan resistensi vaskular sistemik serta menjaga MAP 85–90 mmHg demi perfusi medula spinalis.",
+        "B": "SALAH. Fenilefrin hanya bekerja pada reseptor alfa-adrenergik tanpa efek beta-1, sehingga vasokonstriksi perifer yang ditimbulkannya justru memicu bradikardia refleks yang semakin memperburuk curah jantung pasien.",
+        "C": "SALAH. Bolus cairan kristaloid agresif tambahan dikontraindikasikan karena sudah tampak ronki basah halus akibat gangguan kapasitansi vaskular dan gagal napas neurogenik yang berisiko memicu edema paru akut.",
+        "D": "SALAH. Metilprednisolon dosis tinggi bukanlah terapi resusitasi hemodinamik pada syok neurogenik serta penggunaannya secara rutin pada trauma medula spinalis akut tidak lagi direkomendasikan karena risiko komplikasi infeksi dan perdarahan saluran cerna.",
+        "E": "SALAH. Transfusi PRC masif tanpa indikasi perdarahan aktif atau penurunan hemoglobin bermakna tidak akan memperbaiki hilangnya tonus vasomotor simpatis pada syok neurogenik."
+      },
+      "nomor": 4
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun dirujuk ke IGD 90 menit setelah mengalami kecelakaan lalu lintas dengan fraktur pelvis terbuka dan trauma tumpul abdomen. Sebelum dirujuk, pasien telah menerima 3 liter Ringer Laktat. Saat tiba, tekanan darah 70/40 mmHg, nadi 138 kali/menit, suhu aksila 34,8°C, pH 7,14, laktat 7,8 mmol/L, kalsium terionisasi 0,84 mmol/L, dan INR 1,9. Mengacu pada bukti klinis uji CRASH-2 (NNT ≈ 67 untuk menurunkan mortalitas perdarahan bila antifibrinolitik diberikan dalam 3 jam pertama), strategi resusitasi hemostatik yang paling tepat diterapkan saat ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menghentikan kristaloid berlebih, mengaktifkan transfusi 1:1:1 (PRC:FFP:TC), memberi bolus asam traneksamat 1 g IV dilanjutkan infus 1 g dalam 8 jam, kalsium glukonat IV, dan penghangatan aktif",
+        "B": "Memberikan PRC dan FFP dengan rasio 2:1 sambil mempertahankan infus NaCl 0,9% 500 mL/jam, tanpa suplementasi elektrolit tambahan sebelum operasi selesai",
+        "C": "Memberikan transfusi PRC golongan O negatif tunggal sebanyak 4 unit terlebih dahulu dan menunda pemberian asam traneksamat hingga pasien tiba di ruang operasi",
+        "D": "Menambah 2 liter Ringer Laktat dingin, memberikan natrium bikarbonat intravena untuk koreksi pH, serta menunda transfusi plasma hingga hasil fibrinogen keluar",
+        "E": "Mengganti cairan dengan koloid hidroksietil pati (HES) 1 liter untuk menaikkan tekanan onkotik plasma serta menyuntikkan vitamin K intravena dosis tinggi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien syok hemoragik berat pascatrauma yang telah mendapat 3 liter kristaloid berisiko tinggi jatuh ke dalam lethal diamond: hipotermia, asidosis metabolik, koagulopati, dan hipokalsemia yang diperberat oleh pengikat sitrat dalam produk darah. Uji acak CRASH-2 membuktikan bahwa pemberian asam traneksamat dalam 3 jam pertama pascatrauma menurunkan mortalitas akibat perdarahan secara bermakna (dengan NNT sekitar 67 pada populasi umum trauma berisiko perdarahan). Strategi modern berfokus pada penghentian kristaloid berlebih, transfusi produk darah seimbang 1:1:1, koreksi kalsium terionisasi untuk mempertahankan tonus vaskular dan pembentukan bekuan, serta pencegahan hipotermia aktif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pasien mengalami lethal diamond (hipotermia 34,8°C, asidosis pH 7,14, koagulopati INR 1,9, serta hipokalsemia 0,84 mmol/L) dan masih berada dalam jendela <3 jam uji CRASH-2 (90 menit). Penghentian kristaloid berlebih, transfusi rasio 1:1:1, asam traneksamat 1 g bolus diikuti infus 1 g dalam 8 jam, koreksi kalsium IV, dan penghangatan aktif merupakan strategi resusitasi hemostatik yang menyelamatkan nyawa.",
+        "B": "SALAH. Protokol resusitasi 2:1 dengan dominasi PRC tanpa cukup FFP dan trombosit memperparah koagulopati dilusional, dan mengabaikan hipokalsemia berat yang mengganggu kontraksi miokard serta kaskade pembekuan.",
+        "C": "SALAH. Monoterapi PRC tanpa plasma dan trombosit memperburuk koagulopati terinduksi trauma, sedangkan dosis tunggal TXA yang ditunda melewati jendela kritis justru mengurangi efektivitasnya.",
+        "D": "SALAH. Pemberian kristaloid lanjutan mengencerkan trombosit dan faktor koagulasi yang tersisa, sedangkan natrium bikarbonat tidak memperbaiki penyebab dasar asidosis laktat yaitu hipoperfusi jaringan.",
+        "E": "SALAH. Kalsium dan koagulasi tidak bisa diatasi hanya dengan koloid sintetik seperti HES yang justru mengganggu fungsi trombosit dan meningkatkan risiko cedera ginjal akut pada pasien syok."
+      },
+      "nomor": 5
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang perempuan berusia 40 tahun dibawa ke IGD setelah mengalami kecelakaan motor satu jam yang lalu. Pasien merasakan nyeri dada dan sesak napas. Pasien sadar penuh. Pemeriksaan tanda vital BP 120/70, HR 95x, RR 24, suhu afebris. Pemeriksaan fisik didaparkan adanya luka terbuka setinggi ICS 4 hemithorax sinistra. Terdapat suara yang dapat terdengar dari luka tersebut, sucking chest wound (+). Perkusi hipersonor dan suara napas menurun pada hemothorax sinistra. Apakah tatalaksana awal yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Thoracotomy",
+        "B": "WSD",
+        "C": "Plester 3 sisi",
+        "D": "Hecting situasional",
+        "E": "Needle decompression"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trauma Toraks\nDefinisi\n• Pada kavum toraks terdapat organ-organ vital seperti jantung, paru-paru, pembuluh\ndarah besar; sehingga trauma pada regio toraks depan sangat membahayakan jiwa\nTrauma Toraks\nObstruksi Jalan\nNapas\nObstruksi Jalan\nNapas\nHematoraks\nMasif\nHematoraks\nMasif Flail Chest Pneumotoraks Tamponade Jantung\nPerkusi : RedupBunyi napas tambahan Pernapasan paradoksal Perkusi : Hipersonor Trias Beck\n\nDiagnosis Banding\nAkumulasi Udara di Cavum Pleura\nTraumatik\nSimple Open Tension\nNon Traumatik\nPrimer Sekunder\nTanda vital dbn Sucking Chest Wound Deviasi Trakea & Hipotensi Asthenic Body Habitus Komplikasi Penyakit Paru\nTerapi\nAwal\nNeedle\nDecom\nPlester 3\nsisi\nNeedle\nDecom\nTerapi\nDefinitif WSD",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. definitive, sama dengan WSD",
+        "B": "SALAH. terapi definitive",
+        "C": "BENAR. Plester 3 sisi merupakan jawaban yang paling tepat.",
+        "D": "SALAH. tidak tepat",
+        "E": "SALAH. pilihan untuk kasus simple pneumothorax"
+      },
+      "nomor": 6
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 38 tahun selamat dari tabrakan mobil berkecepatan tinggi dari arah depan dan mengeluhkan nyeri dada tajam yang menjalar hingga ke punggung interskapula. Pemeriksaan menunjukkan perbedaan tekanan darah mencolok antara lengan kanan (168/94 mmHg) dan lengan kiri (114/68 mmHg), dengan nadi 112 kali/menit dan SpO2 94%. Foto toraks AP di ruang resusitasi memperlihatkan pelebaran mediastinum berdiameter 9,5 cm, hilangnya kontur tombol aorta (aortic knob), apical cap di puncak pleura kiri, pergeseran trakea ke arah kanan, dan depresi bronkus utama kiri ke bawah. Apakah langkah penanganan farmakologis dan diagnostik yang paling tepat saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan natrium nitroprusid intravena sebagai agen tunggal terlebih dahulu agar tekanan darah turun cepat di bawah 100 mmHg sebelum mencari etiologi",
+        "B": "Memasang pipa nasogastrik ukuran besar segera tanpa sedasi untuk mendekompresi lambung sebelum pemeriksaan radiologi lanjutan dilakukan",
+        "C": "Melakukan kateterisasi aortografi konvensional di laboratorium kateterisasi tanpa melakukan pemindaian CT terlebih dahulu",
+        "D": "Melakukan torakotomi posterolateral kiri secara langsung di IGD sebelum hasil radiologi lanjutan diperoleh karena tanda foto toraks sudah pasti ruptur total",
+        "E": "Memulai kontrol impuls dengan penyekat beta intravena (seperti esmolol atau labetalol) untuk menurunkan stres dinding aorta, diikuti CT angiografi (CTA) toraks segera untuk rencana TEVAR"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Trauma aorta torakalis tumpul umumnya terjadi di area isthmus aorta (distal arteri subklavia kiri dekat ligamentum arteriosum) akibat gaya geser deselerasi cepat. Pada foto toraks portabel, temuan seperti pelebaran mediastinum >8 cm, hilangnya kontur arkus aorta, adanya apical cap kiri, deviasi trakea ke kanan, serta penekanan bronkus utama kiri mewajibkan evaluasi lanjutan dengan CT angiografi (CTA) toraks selama hemodinamik pasien stabil. Sebelum dan selama pemeriksaan menuju perbaikan endovaskular (TEVAR), pengendalian impuls (anti-impulse therapy) dengan penyekat beta kerja singkat wajib diberikan terlebih dahulu untuk menurunkan frekuensi nadi (<80 kali/menit) dan dP/dt dinding aorta sebelum menambahkan vasodilator bila diperlukan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menurunkan tekanan darah menggunakan vasodilator natrium nitroprusid tanpa penyekat beta terlebih dahulu akan memicu refleks takikardia dan meningkatkan laju lonjakan tekanan ventrikel (dP/dt) yang memperbesar risiko ruptur aorta komplet.",
+        "B": "SALAH. Pemasangan NGT secara paksa tanpa kehati-hatian pada pasien dengan dugaan cedera aorta dapat memicu refleks muntah hebat yang menaikkan tekanan intratoraks dan tekanan darah secara mendadak hingga memecahkan pseudoaneurisma aorta.",
+        "C": "SALAH. Mengirim pasien langsung untuk aortografi konvensional invasif telah digantikan oleh CT angiografi (CTA) toraks yang jauh lebih cepat, non-invasif, dan akurat sebagai modalitas skrining definitif.",
+        "D": "SALAH. Melakukan torakotomi emergensi tanpa pencitraan lokal anatomi cedera aorta hanya diindikasikan bila pasien mengalami ruptur bebas dengan syok masif, sedangkan pasien ini masih stabil dengan hipertensi.",
+        "E": "BENAR. Foto toraks menunjukkan tanda klasik trauma aorta tumpul (mediastinum melebar >8 cm, hilangnya aortic knob, apical cap, deviasi trakea/esofagus ke kanan, depresi bronkus kiri); pada pasien stabil, langkah terbaik adalah kontrol impuls dengan penyekat beta kerja singkat (esmolol/labetalol) untuk menekan dP/dt dan menargetkan SBP 100–120 mmHg, diikuti CTA toraks untuk konfirmasi dan persiapan TEVAR."
+      },
+      "nomor": 7
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pengendara motor berusia 29 tahun mengalami deselerasi hebat setelah menabrak pembatas jalan. Di IGD, pasien sesak berat dengan emfisema subkutis progresif mulai dari dada hingga leher dan wajah. Karena kecurigaan pneumotoraks kanan masif, dokter memasang chest tube 28 Fr di sela iga ke-5 kanan yang dihubungkan ke sistem WSD dengan suction -20 cmH2O. Setelah terpasang, tampak gelembung udara keluar secara kontinu dan sangat deras sepanjang fase inspirasi maupun ekspirasi, sementara pasien tetap hipoksik (SpO2 83%). Foto toraks evaluasi mengonfirmasi posisi selang berada tepat di rongga pleura kanan, namun paru kanan tetap kolaps total di area hilus disertai pneumomediastinum luas. Apa langkah tata laksana berikutnya yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan klem sementara pada selang torakostomi kanan untuk mencegah hilangnya volume tidal ventilator melalui selang dada",
+        "B": "Menaikkan tekanan isap (suction) pada botol WSD dari -20 cmH2O menjadi -60 cmH2O agar paru kanan dipaksa mengembang kembali",
+        "C": "Memberikan pelumpuh otot dan menaikkan PEEP menjadi 15 cmH2O untuk menutup kebocoran udara di tingkat alveolar",
+        "D": "Melakukan dekompresi jarum ulang di sela iga ke-2 kanan karena kemungkinan chest tube ukuran 28 Fr masih terlalu kecil",
+        "E": "Melakukan bronkoskopi fleksibel emergensi untuk memastikan diagnosis ruptur trakeobronkial dan mempersiapkan perbaikan bedah (serta intubasi selektif paru kiri)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Cedera pohon trakeobronkial merupakan ancaman nyawa langka pada trauma tumpul dada berenergi tinggi yang paling sering terjadi dalam jarak 2,5 cm dari karina. Tanda klinis utamanya adalah kegagalan paru mengembang kembali disertai gelembung udara yang keluar terus-menerus dalam volume besar pada botol WSD meskipun selang dada berukuran besar telah terpasang di posisi yang benar. Pada foto toraks sering terlihat pneumomediastinum dan gambaran fallen lung sign di mana paru yang terlepas dari hilus jatuh ke bagian posterior/inferior rongga pleura; bronkoskopi segera wajib dikerjakan guna menegakkan lokasi robekan dan merencanakan torakotomi perbaikan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Memasang klem pada selang dada saat terdapat kebocoran udara aktif dan masif akan memicu tension pneumothorax fatal dalam hitungan detik.",
+        "B": "SALAH. Menaikkan tekanan isap dinding hingga -60 cmH2O tidak akan menutup defek bronkus mayor dan justru dapat menyedot paru atau memperbesar kebocoran udara melalui fistula bronkopleura.",
+        "C": "SALAH. Pemberian pelumpuh otot dan kenaikan PEEP tidak akan memperbaiki ekspansi paru selama saluran napas utama terputus dan justru semakin mengarahkan volume tidal keluar melalui robekan trakeobronkial.",
+        "D": "SALAH. Dekompresi jarum ulang tidak berguna bila selang torakostomi 28 Fr sudah terpasang paten dan terus mengalirkan gelembung udara masif tanpa sumbatan bekuan darah.",
+        "E": "BENAR. Kebocoran udara persisten dan masif setelah pemasangan chest tube yang tepat disertai kegagalan re-ekspansi paru (fallen lung sign) dan emfisema mediastinum sangat khas untuk ruptur trakeobronkial, yang memerlukan konfirmasi bronkoskopi segera dan perbaikan bedah."
+      },
+      "nomor": 8
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 40 tahun korban kecelakaan kerja tertimpa balok kayu pada dada kanan dibawa ke IGD dalam kondisi syok. Tekanan darah 85/55 mmHg, nadi 126 kali/menit, dan frekuensi napas 30 kali/menit. Pemeriksaan fisik menunjukkan vena leher kolaps, suara napas hemitoraks dekstra menghilang, serta perkusi redup dari basal hingga apeks paru kanan. Setelah resusitasi cairan kristaloid dan pemasangan chest tube (WSD) pada hemitoraks kanan, keluar darah sebanyak 1.650 mL seketika dan terus mengalir 250 mL/jam selama 3 jam berturut-turut. Tata laksana definitif selanjutnya yang paling tepat pada pasien ini adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Observasi lanjutan produksi WSD selama 6 jam berikutnya",
+        "B": "Penjepitan (klem) selang WSD sementara untuk menghentikan perdarahan",
+        "C": "Pemberian asam traneksamat intravena dan transfusi darah saja",
+        "D": "Pemasangan selang WSD tambahan pada sela iga kontralateral",
+        "E": "Torakotomi emergensi untuk eksplorasi dan kontrol sumber perdarahan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami hemotoraks masif yang ditandai syok hipovolemik, vena leher kolaps, perkusi redup, dan hilangnya suara napas pada sisi trauma akibat laserasi pembuluh darah rongga dada. Indikasi torakotomi emergensi terpenuhi apabila produksi darah awal saat pemasangan WSD melebihi 1.500 mL pada trauma tumpul (atau >1.000 mL pada trauma tajam), maupun bila perdarahan berlanjut >200 mL/jam dalam 3 jam berturut-turut. Pada kondisi ini, eksplorasi bedah segera diperlukan untuk menghentikan sumber perdarahan secara definitif bersamaan dengan resusitasi cairan dan darah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Volume keluarnya darah sudah melampaui ambang indikasi pembedahan darurat sehingga observasi lanjutan justru meningkatkan risiko syok hemoragik ireversibel.",
+        "B": "SALAH. Menjepit selang WSD pada perdarahan aktif tidak menghentikan sumber perdarahan dan berisiko memicu tamponade mediastinum maupun hemotoraks terlokalisasi.",
+        "C": "SALAH. Terapi hemostatik dan transfusi darah bersifat suportif, tetapi kontrol mekanis terhadap robekan pembuluh darah besar di rongga toraks tetap memerlukan operasi.",
+        "D": "SALAH. Masalah pasien berada pada perdarahan intratorakal kanan sehingga pemasangan WSD di sisi kiri tidak mengatasi sumber perdarahan.",
+        "E": "BENAR. Torakotomi emergensi diindikasikan pada hemotoraks masif dengan keluaran awal WSD >1.500 mL akibat trauma tumpul atau >200 mL/jam selama 3 jam berturut-turut."
+      },
+      "nomor": 9
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 40 tahun dengan indeks massa tubuh 38 kg/m2 mengalami trauma tumpul dada kanan akibat tertimpa balok kayu. Saat tiba di IGD, pasien tampak sianotik berat, sangat sesak, tekanan darah 68/40 mmHg, nadi 142 kali/menit, napas 36 kali/menit, dan SpO2 76%. Pemeriksaan menunjukkan distensi vena jugularis bilateral, deviasi trakea ke kiri, hipersonor pada hemitoraks kanan, serta hilangnya suara napas kanan. Tim ambulans pra-rumah sakit melaporkan telah melakukan dekompresi jarum menggunakan kateter 14G panjang 5 cm di sela iga ke-2 linea midklavikularis kanan 10 menit lalu, namun kondisi pasien justru terus memburuk. Langkah paling tepat yang harus segera dilakukan adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Meminta CT scan toraks cito untuk memastikan posisi ujung kateter dan mencari sumber perdarahan intratoraks lain",
+        "B": "Melakukan finger thoracostomy segera pada sela iga ke-4 atau ke-5 linea aksilaris anterior/media kanan diikuti pemasangan chest tube",
+        "C": "Mengulang dekompresi jarum menggunakan kateter intravena standar sepanjang 5 cm di sisi medial dari tusukan sebelumnya pada ICS 2",
+        "D": "Memulai titrasi infus norepinefrin dosis tinggi untuk mempertahankan mean arterial pressure di atas 65 mmHg sebelum intervensi dada ulang",
+        "E": "Melakukan perikardiosentesis subxiphoid cito karena hipotensi persisten menandakan adanya tamponade jantung tersembunyi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kegagalan dekompresi jarum di sela iga ke-2 linea midklavikularis sangat sering terjadi pada pasien obesitas atau berotot tebal karena ketebalan jaringan subkutan dan otot pektoralis melebihi panjang kateter standar 5 cm. Pada orang dewasa, ATLS edisi ke-10 dan ke-11 merekomendasikan sela iga ke-4 atau ke-5 tepat di anterior linea aksilaris media sebagai lokasi alternatif dekompresi dada karena dinding dada di area tersebut jauh lebih tipis. Apabila dekompresi jarum tetap gagal atau pasien dalam kondisi syok berat, finger thoracostomy tumpul yang langsung dilanjutkan dengan pemasangan selang dada menjamin keluarnya udara bertekanan dari rongga pleura secara tuntas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Mengirim pasien ke ruang CT scan dalam kondisi syok obstruktif berat (tekanan darah 68/40 mmHg) akan memicu henti jantung selama transfer dan menyalahi prinsip primary survey.",
+        "B": "BENAR. Pada pasien obesitas atau dinding dada tebal yang gagal membaik setelah dekompresi jarum di ICS 2 linea midklavikularis, ATLS merekomendasikan finger thoracostomy pada ICS 4–5 linea aksilaris anterior/media sebagai akses dekompresi yang lebih tipis dan pasti menembus rongga pleura.",
+        "C": "SALAH. Mengulang penusukan dengan kateter pendek 5 cm di lokasi yang sama pada pasien dengan BMI 38 kg/m2 memiliki tingkat kegagalan sangat tinggi karena ketebalan dinding dada anterior sering melebihi 5–7 cm.",
+        "D": "SALAH. Pemberian vasopresor noradrenalin tidak dapat memperbaiki curah jantung apabila kompresi vena kava akibat tekanan intratoraks positif yang terperangkap belum dilepaskan.",
+        "E": "SALAH. Perikardiosentesis tidak mengatasi syok obstruktif akibat tension pneumothorax dan berisiko mencederai miokardium apabila tidak terdapat efusi perikardium yang bermakna."
+      },
+      "nomor": 10
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang perempuan berusia 35 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas 30 menit yang lalu. Dada pasien membentur setir mobil. Saat ini pasien lemas tetapi sadar penuh dan mengeluh sesak dan batuk-batuk. Pemeriksaan tanda vital didapatkan TD 90/60, HR 90, RR 30, suhu afebris, JVP 5+4, terdapat hematom pada tengah dada, auskultasi muffled heart sound. Apakah tatalaksana yang tepat pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Needle thoracosintesis",
+        "B": "Resusitasi",
+        "C": "Needle pericardiocentesis",
+        "D": "Pemasangan WDS",
+        "E": "Torakotomi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trauma Toraks\nDefinisi\n• Pada kavum toraks terdapat organ-organ vital seperti jantung, paru-paru, pembuluh\ndarah besar; sehingga trauma pada regio toraks depan sangat membahayakan jiwa\nTrauma Toraks\nObstruksi Jalan\nNapas\nObstruksi Jalan\nNapas\nHematoraks\nMasif\nHematoraks\nMasif Flail Chest Pneumotoraks Tamponade Jantung\nPerkusi : RedupBunyi napas tambahan Pernapasan paradoksal Perkusi : Hipersonor Trias Beck\n\nCardiac Tamponade\nEtiologi Etiologi\n• Akumulasi cairan/darah di rongga perikardium\nManifestasi Klinis\n• Trias Beck:\n• Hipotensi\n• JVP ↑\n•Suara jantung menjauh\n• Pulsus paradoksus\n• Dispnea, batuk, lemah\nTalaksana Talaksana\n• needle pericardiocentesis\n3B\n\nDiagnosis Banding\nTrauma Thorax\nHemothorax Flail Chest Cardiac Tamponade\nPerkusi : Redup\nRadiooapak\nPergerakan\ndada\nparadoksal\nTrias Beck\nFraktur 3 iga\nberurutan\n(segmental)\nWater bottle\nsign\nResusitasi\nWSD\nTorakotomi\n(masif)\nResusitasi,\nanalgetik Perikardiosintesis",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tatalaksana awal pneumothorax",
+        "B": "SALAH. bukan definitif",
+        "C": "BENAR. Needle pericardiocentesis merupakan jawaban yang paling tepat.",
+        "D": "SALAH. definitif pneumothorax",
+        "E": "SALAH. untuk masalah airway"
+      },
+      "nomor": 11
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 67 tahun dirujuk ke IGD dengan diagnosis perforasi ulkus gaster akibat nyeri perut hebat yang telah berlangsung selama 30 jam. Pasien diketahui menderita penyakit ginjal kronis stadium 4 (eGFR 22 mL/menit/1,73 m²) dan gagal jantung kronis. Saat tiba, pasien tampak somnolen dengan tekanan darah 82/50 mmHg, frekuensi nadi 128 kali/menit, suhu 38,6°C, dan peritonitis difus. Foto toraks tegak menunjukkan udara bebas subdiafragma kanan yang masif. Anda menghitung stratifikasi risiko perioperatif menggunakan skor Boey untuk edukasi keluarga dan persiapan operasi. Berapakah skor Boey pasien ini dan bagaimana interpretasi klinisnya?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skor Boey 2 dengan estimasi mortalitas sekitar 20% dan kontraindikasi mutlak terhadap antibiotik beta-laktam",
+        "B": "Skor Boey 0 dengan estimasi mortalitas <5% sehingga pasien aman menunggu jadwal operasi elektif keesokan harinya",
+        "C": "Skor Boey 1 dengan estimasi mortalitas sekitar 10% sehingga cukup ditangani secara konservatif dengan metode Taylor",
+        "D": "Skor Boey 3 dengan estimasi mortalitas pascaoperasi sangat tinggi (>40%) serta memerlukan optimasi hemodinamik cepat sebelum operasi cito",
+        "E": "Skor Boey 4 dengan estimasi mortalitas 100% sehingga pembedahan dikontraindikasikan dan cukup diberikan terapi paliatif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Skor Boey merupakan sistem stratifikasi risiko klasik yang sederhana dan tervalidasi untuk memprediksi mortalitas serta morbiditas pada pasien perforasi ulkus peptikum. Skor ini terdiri atas 3 parameter masing-masing bernilai 1 poin: (1) syok preoperatif (tekanan darah sistolik <90 mmHg), (2) keterlambatan presentasi atau durasi gejala >24 jam sebelum intervensi, dan (3) adanya komorbid medis berat (seperti gagal ginjal kronis stadium lanjut, gagal jantung berat, atau sirosis dekompensata). Pasien dengan skor Boey 3 memiliki risiko mortalitas melebihi 40% hingga 80-100% pada beberapa kohort bila resusitasi tidak agresif. Meskipun risikonya tinggi, pembedahan pengendalian sumber infeksi setelah stabilisasi awal tetap menjadi pilar penyelamatan nyawa, dengan penyesuaian dosis antibiotik sesuai fungsi ginjal dan menghindari kontras nefrotoksik bila diagnosis sudah jelas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Skor Boey = 2 hanya mencakup dua faktor risiko, sedangkan pada pasien ini seluruh komponen skor Boey positif.",
+        "B": "SALAH. Skor Boey = 0 hanya berlaku bila tidak ada satu pun dari tiga parameter risiko yang terpenuhi, yang berkorelasi dengan mortalitas sekitar 0-1,5%.",
+        "C": "SALAH. Skor Boey = 1 berarti hanya terdapat satu faktor risiko, padahal pasien ini mengalami syok, keterlambatan >24 jam, dan komorbid CKD stadium 4.",
+        "D": "BENAR. Ketiga faktor risiko dalam skor Boey (syok preoperatif, durasi perforasi >24 jam, dan penyakit komorbid berat) terpenuhi sehingga skor Boey = 3 dengan prediksi mortalitas pascaoperasi yang sangat tinggi.",
+        "E": "SALAH. Skor Boey memiliki rentang nilai maksimal 3 poin (bukan 4) karena hanya menilai tiga variabel klinis preoperatif."
+      },
+      "nomor": 12
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pengendara sepeda motor berusia 26 tahun dibawa ke IGD setelah terlempar sejauh 10 meter. Pemeriksaan primer menunjukkan jalan napas terintubasi, suara napas simetris, tekanan darah 74/46 mmHg, nadi 132 kali/menit, GCS E1V1M4 (6), serta pupil kiri berdilatasi 6 mm dan tidak reaktif terhadap cahaya. Pemindaian eFAST menunjukkan cairan bebas masif di kantung Morison dan ruang splenorenal tanpa kelainan di rongga pleura maupun perikardium. Tim bedah mempertimbangkan pemberian resusitasi cairan terbatas (permissive hypotension) sembari mempersiapkan kamar operasi. Bagaimana strategi target hemodinamik dan tindakan yang paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menerapkan strategi permissive hypotension dengan target tekanan darah sistolik 75–85 mmHg hingga pembedahan selesai untuk mencegah lepasnya bekuan darah di limpa",
+        "B": "Menghindari permissive hypotension, memberikan transfusi darah berimbang 1:1:1 untuk menargetkan SBP >=100–110 mmHg demi menjaga tekanan perfusi serebral (CPP), serta segera melakukan damage control laparotomy",
+        "C": "Menunggu stabilisasi konservatif di ICU dan merencanakan angioembolisasi arteri lienalis elektif tanpa tindakan laparotomi emergensi",
+        "D": "Memberikan antihipertensi nikardipin intravena untuk mencegah lonjakan tekanan intrakranial akibat herniasi unkus yang sedang berlangsung",
+        "E": "Memberikan resusitasi kristaloid Ringer laktat sebanyak 3 liter secepat mungkin tanpa produk darah agar tekanan darah sistolik naik ke 140 mmHg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Strategi permissive hypotension (target tekanan darah sistolik 80–90 mmHg) bermanfaat meminimalkan perdarahan sebelum kontrol bedah pada trauma tembus atau tumpul tanpa keterlibatan sistem saraf pusat. Namun, apabila pasien mengalami cedera otak traumatik berat (GCS <=8 disertai anisokoria tanda herniasi) secara bersamaan, hipotensi sekecil apa pun akan menurunkan Cerebral Perfusion Pressure (CPP = MAP − ICP) dan melipatgandakan mortalitas akibat iskemia serebral sekunder. Oleh sebab itu, pedoman Brain Trauma Foundation dan ATLS mewajibkan resusitasi produk darah berimbang untuk mempertahankan SBP >=100–110 mmHg sembari segera mengeksekusi damage control laparotomy.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menahan tekanan darah sistolik tetap di kisaran 75–85 mmHg (permissive hypotension) dikontraindikasikan pada cedera otak traumatik berat karena menurunkan tekanan perfusi serebral secara kritis dan memicu iskemia otak sekunder.",
+        "B": "BENAR. Kombinasi syok hemoragik intra-abdomen (laserasi limpa) dan cedera otak traumatik berat merupakan kontraindikasi strategi permissive hypotension; resusitasi darah berimbang 1:1:1 harus ditujukan mencapai SBP >=100–110 mmHg demi menjaga Cerebral Perfusion Pressure sambil segera melakukan damage control laparotomy.",
+        "C": "SALAH. Menunda laparotomi untuk melakukan angioembolisasi pada pasien dengan syok berat (TD 74/46 mmHg) dan eFAST positif masif menyalahi prinsip damage control surgery karena pasien tidak stabil secara hemodinamik.",
+        "D": "SALAH. Pemberian vasodilator nikardipin untuk menurunkan tekanan intrakranial pada pasien yang sedang mengalami syok hemoragik berat akan menyebabkan kolaps perfusi otak dan henti jantung.",
+        "E": "SALAH. Bolus kristaloid isotonik masif 3 liter justru mengencerkan faktor pembekuan, memperberat koagulopati dilusional, meningkatkan edema serebral, dan memicu rebleeding pada laserasi limpa."
+      },
+      "nomor": 13
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang petani laki-laki berusia 42 tahun datang ke IGD 2 jam setelah kaki kirinya tergiling mesin traktor di area persawahan yang berlumpur. Pemeriksaan fisik didapatkan luka laserasi sepanjang 12 cm di paha kiri dengan fragmen tulang femur yang tampak keluar, terkontaminasi lumpur sawah dan sisa rumput, namun setelah evaluasi tepi luka masih terdapat cukup otot dan kulit untuk menutup tulang tanpa memerlukan flap. Pulsasi arteri poplitea dan dorsalis pedis teraba kuat dengan saturasi jari kaki 99%. Pasien mengaku hanya pernah mendapatkan satu kali suntikan vaksin saat kecil dan tidak pernah mendapat booster lagi. Klasifikasi fraktur terbuka dan regimen profilaksis medis yang paling tepat diberikan segera adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Gustilo-Anderson tipe IIIA; berikan kombinasi sefazolin, gentamisin, dan penisilin G dosis tinggi intravena serta vaksin Td dan TIG.",
+        "B": "Gustilo-Anderson tipe IIIA; berikan seftriakson intravena tunggal dan vaksinasi tetanus toksoid (Td) bersama imunoglobulin tetanus (TIG).",
+        "C": "Gustilo-Anderson tipe II; berikan sefazolin intravena tunggal serta vaksinasi tetanus toksoid (Td) tanpa imunoglobulin.",
+        "D": "Gustilo-Anderson tipe IIIB; berikan vankomisin dan meropenem intravena serta tunda profilaksis tetanus hingga pasca-debridemen.",
+        "E": "Gustilo-Anderson tipe IIIB; berikan siprofloksasin intravena dan lakukan penutupan luka primer segera di ruang operasi setelah irigasi."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Fraktur terbuka dengan luka > 10 cm dan energi trauma tinggi namun jaringan lunak masih cukup untuk menutup tulang pasca-debridemen diklasifikasikan sebagai Gustilo-Anderson tipe IIIA, termasuk kasus dengan kontaminasi berat lingkungan pertanian. Regimen profilaksis antibiotik standar untuk tipe III mencakup perlindungan Gram-positif (sefazolin) dan Gram-negatif (aminoglikosida seperti gentamisin). Karena luka terkontaminasi tanah sawah atau kotoran hewan membawa risiko tinggi infeksi anaerob pembentuk spora (Clostridium spp.), penambahan penisilin G dosis tinggi (atau metronidazol) wajib diberikan. Pada luka rentan tetanus (kotor, jaringan nekrotik) dengan riwayat vaksinasi kurang dari 3 dosis atau tidak diketahui, pasien harus menerima imunisasi aktif (Td/Tdap) sekaligus imunisasi pasif (TIG).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Luka terbuka > 10 cm pada kontaminasi tanah pertanian dengan cakupan jaringan lunak yang masih adekuat tergolong Gustilo-Anderson tipe IIIA, yang memerlukan kombinasi sefazolin, aminoglikosida (gentamisin), serta penisilin G dosis tinggi untuk bakteri anaerob Clostridium, disertai vaksin Td dan TIG karena status imunisasi tidak lengkap.",
+        "B": "SALAH. Seftriakson saja tanpa tambahan antibiotik antianaerob (seperti penisilin G atau metronidazol) tidak memberikan perlindungan terhadap Clostridium perfringens yang berisiko tinggi menimbulkan gas gangren pada kontaminasi tanah pertanian.",
+        "C": "SALAH. Sefazolin tunggal hanya mencakup bakteri Gram-positif dan tidak adekuat untuk fraktur terbuka derajat III dengan kontaminasi tanah sawah; selain itu, luka kotor dengan riwayat vaksinasi tidak lengkap tetap memerlukan imunoglobulin tetanus (TIG).",
+        "D": "SALAH. Vankomisin dan meropenem bukan merupakan regimen lini pertama profilaksis fraktur terbuka komunitas dan penggunaannya secara empiris tanpa indikasi resistensi spesifik tidak sesuai prinsip penatagunaan antimikroba; selain itu, cakupan jaringan lunak pada kasus ini masih adekuat sehingga bukan tipe IIIB.",
+        "E": "SALAH. Siprofloksasin tidak menjadi pilihan profilaksis standar pada fraktur terbuka berat dan penutupan luka primer secara langsung pada luka terkontaminasi tanah sawah sangat berbahaya karena memerangkap bakteri anaerob yang memicu infeksi nekrotikans."
+      },
+      "nomor": 14
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun dibawa ke IGD setelah jatuh dari ketinggian 6 meter dengan leher terbentur terlebih dahulu. Pasien sadar penuh namun mengeluhkan baal dan tidak dapat menggerakkan kedua tungkai serta kelemahan ekstremitas atas setinggi miotom C7–T1. Pada pemeriksaan awal didapatkan TD 74/42 mmHg, nadi 52 kali/menit, RR 20 kali/menit, suhu 36,2°C, ekstremitas teraba hangat dengan pengisian kapiler <2 detik, serta pemeriksaan eFAST toraks dan abdomen negatif. Setelah pemasangan kolar servikal kaku dan pemberian kristaloid hangat 1.500 mL secara cepat, TD tetap 78/44 mmHg dengan nadi 50 kali/menit dan mulai terdengar ronkhi halus di kedua basal paru. Apakah langkah tata laksana farmakologis lanjutan yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan infus fenilefrin dosis bertahap sebagai vasokonstriktor selektif perifer",
+        "B": "Memulai infus norepinefrin titrasi sambil menjaga normotermia dan imobilisasi servikal",
+        "C": "Melanjutkan resusitasi cairan kristaloid hangat hingga 4.000 mL sambil memantau CVP",
+        "D": "Memberikan metilprednisolon bolus 30 mg/kgBB IV diikuti infus kontinu 24 jam",
+        "E": "Memberikan injeksi atropin sulfat 1 mg IV berulang hingga tekanan darah sistolik >90 mmHg"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Cedera medula spinalis setinggi C6 memutus jalur simpatis desenden ke pembuluh darah perifer dan jantung (T1–T4), meninggalkan dominasi parasimpatis melalui nervus vagus. Kondisi ini menghasilkan syok neurogenik yang ditandai hipotensi dengan bradikardia paradoksikal, akral hangat, dan hasil eFAST negatif yang menyingkirkan perdarahan rongga abdomen. Setelah pengisian volume intravaskular awal yang adekuat namun MAP tetap di bawah target perfusi medula spinalis (85–90 mmHg pada fase akut), vasopresor pilihan utama adalah norepinefrin karena efek agonis alfa-1 dan beta-1 mampu mengembalikan resistensi vaskular sistemik sekaligus mendukung kronotropi jantung. Loading cairan berlebih tanpa vasopresor justru membahayakan karena risiko edema paru kardiogenik maupun nonkardiogenik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Fenilefrin hanya merupakan agonis alfa-1 murni sehingga dapat memicu refleks vagal tambahan dan memperburuk bradikardia pada cedera medula spinalis servikal.",
+        "B": "BENAR. Pada syok neurogenik refrakter cairan akibat cedera medula spinalis servikal atas/tengah, diperlukan vasopresor dengan aktivitas alfa- dan beta-adrenergik seperti norepinefrin untuk memulihkan tonus vasomotor sekaligus mengatasi bradikardia karena hilangnya inervasi simpatis jantung.",
+        "C": "SALAH. Penambahan bolus kristaloid agresif lebih lanjut berisiko memicu edema paru dan tidak memperbaiki vasodilatasi neurogenik akibat hilangnya tonus simpatis.",
+        "D": "SALAH. Metilprednisolon dosis tinggi tidak lagi direkomendasikan sebagai terapi rutin cedera medula spinalis akut dan bukan merupakan terapi syok neurogenik karena meningkatkan risiko komplikasi infeksi serta perdarahan saluran cerna.",
+        "E": "SALAH. Atropin hanya mengatasi bradikardia sementara dan tidak memulihkan resistensi vaskular sistemik yang menurun drastis akibat blokade jalur simpatis desenden."
+      },
+      "nomor": 15
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. F usia 35 tahun dibawa ke IGD degan keadaan kesadaran menurun dan tampak sesak. Pasien baru saja mengalami kecelakaan lalu lintas. Pemeriksaan tanda vital didapatkan TD 90/70 mmHg, HR 112 x/menit, RR 30 x/menit, suhu 36,7 C. pada pemeriksaan fisik terdengar suara napas pasien mengorok, tampak jejas di dada kanan, perkusi hipersonor di ICS V sampai batas hepar, dada asimetris, vocal fremitus menurun, trakea terdorong ke sisi sehat. Apakah tatalaksana awal yang tepat pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Plester 3 sisi",
+        "B": "ABC",
+        "C": "Pasang WSD",
+        "D": "Perikardiosintesis",
+        "E": "Dekompresi jarum"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien trauma mengalami tiga ancaman nyawa sekaligus yaitu obstruksi jalan napas parsial (kesadaran menurun disertai suara mengorok/snoring), tension pneumothorax kanan (hipersonor, asimetris, fremitus menurun, deviasi trakea ke sisi sehat), dan syok (TD 90/70 mmHg, takikardia). Sesuai prinsip survei primer ATLS, evaluasi dan resusitasi awal harus dilakukan berurutan menurut prioritas Airway, Breathing, dan Circulation (ABC). Jalan napas dibebaskan terlebih dahulu dengan jaw thrust/oropharyngeal airway, diikuti dekompresi jarum pada sela iga II garis midklavikula kanan untuk tension pneumothorax, lalu resusitasi cairan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Plester tiga sisi merupakan penanganan sementara untuk open pneumothorax (sucking chest wound), bukan untuk tension pneumothorax atau pasien dengan obstruksi jalan napas.",
+        "B": "BENAR. Pasien mengalami gangguan simultan pada Airway (suara napas mengorok akibat obstruksi lidah), Breathing (tension pneumothorax), dan Circulation (hipotensi dan takikardia) sehingga tatalaksana awal wajib mengikuti urutan prioritas ABC.",
+        "C": "SALAH. Pemasangan WSD adalah terapi definitif setelah dekompresi jarum pada tension pneumothorax dan tidak boleh mendahului pembebasan jalan napas pada pasien yang mengorok.",
+        "D": "SALAH. Perikardiosintesis diindikasikan pada tamponade jantung yang ditandai trias Beck dengan suara napas vesikuler simetris dan perkusi sonor.",
+        "E": "SALAH. Dekompresi jarum merupakan terapi spesifik untuk komponen Breathing (tension pneumothorax), tetapi pada pasien dengan suara mengorok, pembebasan Airway harus diprioritaskan terlebih dahulu sesuai prinsip ABC."
+      },
+      "nomor": 16
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang teknisi listrik berusia 28 tahun (BB 70 kg) tersengat aliran listrik tegangan tinggi 15.000 Volt dan terjatuh. Di IGD terdapat luka masuk (entry wound) hangus pada telapak tangan kanan dan luka keluar pada kaki kiri dengan total luas luka bakar kulit hanya 10% TBSA. Dua jam kemudian, kateter urin menunjukkan urin berwarna cokelat gelap seperti teh dengan output 20 mL/jam. Pemeriksaan dipstik urin menunjukkan darah (+3), tetapi mikroskopis urin menunjukkan 0–1 eritrosit/LPB, disertai kadar serum CK 48.000 U/L. Lengan bawah kanan teraba sangat tegang, nyeri hebat saat ekstensi pasif jari, dan pasien mengeluhkan kesemutan pada telapak tangan kanan. Apakah strategi resusitasi dan intervensi bedah paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Resusitasi kristaloid sesuai luas luka kulit dengan target diuresis 0,5 mL/kgBB/jam disertai eskarotomi bedside lengan bawah kanan",
+        "B": "Resusitasi koloid albumin 5% sejak jam pertama dengan target diuresis 0,5 mL/kgBB/jam disertai amputasi primer setinggi siku kanan",
+        "C": "Pemberian furosemid IV untuk memaksa diuresis 2 mL/kgBB/jam disertai CT angiografi ekstremitas atas kanan sebelum tindakan bedah",
+        "D": "Pemberian manitol dan natrium bikarbonat IV tanpa peningkatan laju kristaloid disertai elevasi lengan kanan dan observasi tekanan kompartemen serial",
+        "E": "Resusitasi kristaloid agresif dengan target diuresis 1–1,5 mL/kgBB/jam disertai fasiotomi segera lengan bawah kanan dan pemantauan EKG kontinu"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Luka bakar listrik tegangan tinggi (>1.000 Volt) menyebabkan cedera termal dalam sepanjang jalur konduksi (otot, saraf, pembuluh darah) yang tidak sebanding dengan luas luka kulit di permukaan (fenomena puncak gunung es). Nekrosis otot masif melepaskan mioglobin (mioglobinuria) dan kalium, menimbulkan gambaran dipstik urin positif darah tanpa eritrosit pada sedimen mikroskopis serta peningkatan kadar kreatin kinase (CK) yang ekstrem. Untuk mencegah nekrosis tubular akut akibat presipitasi mioglobin di tubulus ginjal, target diuresis dinaikkan menjadi 1–1,5 mL/kgBB/jam (sekitar 75–100 mL/jam pada dewasa) dengan resusitasi kristaloid agresif, disertai fasiotomi segera untuk mengatasi sindrom kompartemen otot dalam serta pemantauan EKG kontinu terhadap risiko aritmia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Eskarotomi hanya menginsisi dermis-subkutis untuk luka bakar melingkar kutaneus dan tidak mampu mendekompresi kompartemen fasia otot dalam yang mengalami edema berat pada trauma listrik tegangan tinggi, sedangkan target diuresis 0,5 mL/kgBB/jam tidak cukup untuk mencegah nekrosis tubular akut akibat mioglobinuria.",
+        "B": "SALAH. Amputasi primer bukan merupakan langkah awal sebelum dekompresi dan evaluasi viabilitas otot secara langsung di kamar operasi, kecuali ditemukan nekrosis total ireversibel yang mengancam nyawa saat eksplorasi bedah.",
+        "C": "SALAH. Menunggu hasil CT angiografi atau observasi serial membuang waktu emas penyelamatan ekstremitas pada sindrom kompartemen yang telah bermanifestasi klinis (nyeri regangan pasif dan parestesia), dan pemberian diuretik loop tanpa resusitasi volume yang adekuat justru memperburuk presipitasi mioglobin di tubulus ginjal.",
+        "D": "SALAH. Meskipun manitol dan natrium bikarbonat kadang dipertimbangkan sebagai adjuvan pada rabdomiolisis refrakter, menunda dekompresi bedah kompartemen hanya dengan elevasi ekstremitas tidak akan menurunkan tekanan intrakompartemen dan justru menurunkan tekanan perfusi kapiler lebih lanjut.",
+        "E": "BENAR. Trauma listrik tegangan tinggi menimbulkan kerusakan jaringan dalam yang jauh lebih luas daripada luka kulit (sehingga rumus Parkland standar meremehkan kebutuhan cairan), memicu rabdomiolisis masif dengan risiko gagal ginjal akut dan sindrom kompartemen otot dalam. Tatalaksana darurat mencakup resusitasi agresif dengan target diuresis 1–1,5 mL/kgBB/jam hingga urin jernih serta fasiotomi kompartemen lengan bawah segera."
+      },
+      "nomor": 17
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 58 tahun datang ke IGD dengan keluhan nyeri ulu hati mendadak seperti ditusuk sejak 5 jam yang lalu dan kini menyebar ke seluruh lapang perut. Pasien memiliki riwayat konsumsi ibuprofen rutin selama 6 bulan akibat osteoartritis lutut. Pemeriksaan fisik menunjukkan suhu 38,3°C, tekanan darah 88/54 mmHg, frekuensi nadi 124 kali/menit, napas 26 kali/menit, perut tampak datar, bising usus menghilang, dan terdapat defans muskuler menyeluruh (board-like rigidity). Foto polos abdomen posisi telentang yang dilakukan di ruang resusitasi memperlihatkan visualisasi serosa dan mukosa dinding usus halus secara bersamaan (Rigler sign positif). Apakah langkah tata laksana paling tepat yang harus segera dilakukan pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian antasida oral dan sukralfat lalu pemulangan pasien bila nyeri berkurang",
+        "B": "Esofagogastroduodenoskopi (EGD) emergensi untuk memastikan lokasi serta ukuran ulkus",
+        "C": "Pemberian metilprednisolon intravena dosis tinggi untuk menekan reaksi inflamasi peritoneum",
+        "D": "Kolesistektomi laparoskopik cito disertai eksplorasi duktus koledokus",
+        "E": "Resusitasi cairan, PPI dan antibiotik spektrum luas IV, dekompresi NGT, diikuti pembedahan perbaikan perforasi (Graham patch)"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Rigler's sign (double-wall sign) pada radiografi abdomen posisi telentang menandakan adanya udara bebas di kedua sisi dinding usus akibat pneumoperitoneum, yang paling sering disebabkan oleh perforasi ulkus peptikum. Perforasi gaster atau duodenum menyebabkan iritasi kimiawi hebat oleh asam lambung diikuti kontaminasi bakterial dan syok septik. Tata laksana awal meliputi resusitasi cairan agresif, dekompresi lambung dengan pipa nasogastrik, pemberian penghambat pompa proton (PPI) intravena, serta antibiotik empiris yang mencakup kuman gram negatif dan anaerob. Intervensi bedah segera berupa penutupan defek menggunakan omental patch (teknik Graham) melalui laparoskopi atau laparotomi harus dilakukan tanpa penundaan untuk menurunkan mortalitas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian antasida dan dipulangkan sangat keliru karena gambaran Rigler sign menandakan perforasi organ berongga yang merupakan kegawatdaruratan bedah mutlak.",
+        "B": "SALAH. Endoskopi saluran cerna atas dikontraindikasikan pada kecurigaan perforasi gaster atau duodenum karena insuflasi udara akan memperberat pneumoperitoneum dan sepsis.",
+        "C": "SALAH. Pemberian kortikosteroid intravena dapat menekan respons imun, memperlambat penyembuhan luka, dan memperburuk risiko peritonitis akibat perforasi ulkus.",
+        "D": "SALAH. Kolesistektomi laparoskopik tidak relevan karena sumber patologi adalah perforasi viskus berongga (ulkus peptikum), bukan penyakit kandung empedu.",
+        "E": "BENAR. Resusitasi kristaloid, PPI intravena, antibiotik spektrum luas, dekompresi NGT, dan laparotomi emergensi untuk penutupan perforasi (Graham patch) merupakan tata laksana standar perforasi gaster."
+      },
+      "nomor": 18
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 60 tahun dengan riwayat hipertensi tidak terkontrol datang ke IGD karena nyeri dada tajam seperti dirobek yang menjalar menembus ke punggung di antara kedua skapula sejak 1 jam lalu. Pada pemeriksaan fisis didapatkan tekanan darah lengan kanan 192/104 mmHg, lengan kiri 158/86 mmHg, frekuensi nadi 106 kali/menit reguler, kesadaran penuh, serta produksi urin baik. CT angiografi torakoabdominal menunjukkan flap intima yang berawal tepat di sebelah distal arteri subklavia kiri meluas hingga bifurkasio iliaka, dengan kedua ginjal, mesenterika, dan kedua tungkai terperfusi baik tanpa efusi pleura maupun nyeri menetap pasca-analgesia awal. Langkah penatalaksanaan farmakologis awal paling tepat yang harus diprioritaskan adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemberian penyekat beta intravena (esmolol atau labetalol) terlebih dahulu untuk mencapai target denyut jantung <60 kali/menit sebelum menambahkan vasodilator bila tekanan darah sistolik masih tinggi",
+        "B": "Tindakan segera Thoracic Endovascular Aortic Repair (TEVAR) pada fase hiperakut meskipun tanpa bukti malperfusi organ maupun ancaman ruptur",
+        "C": "Torakotomi terbuka darurat untuk penggantian aorta asendens menggunakan graf prostetik sebelum stabilisasi hemodinamik",
+        "D": "Pemberian infus nicardipine intravena sebagai obat tunggal terlebih dahulu untuk menurunkan tekanan darah secara cepat sebelum mengevaluasi denyut nadi",
+        "E": "Pemberian antikoagulan unfractionated heparin intravena untuk mencegah trombosis pada lumen palsu aorta torakalis desendens"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diseksi aorta Stanford tipe B melibatkan aorta desendens distal dari pangkal arteri subklavia kiri tanpa mengenai aorta asendens, dan pada kasus tanpa komplikasi (tanpa malperfusi viseral/tungkai, nyeri refrakter, hipertensi tak terkendali, atau ruptur) terapi utamanya adalah medikamentosa intensif (*anti-impulse therapy*). Pemberian penyekat beta intravena kerja singkat (esmolol atau labetalol) wajib didahulukan sebelum vasodilator arteri agar laju perubahan tekanan sistolik (*dP/dt*) serta frekuensi jantung (<60 kali/menit) turun terlebih dahulu. Apabila vasodilator seperti nicardipine atau natrium nitroprusid diberikan lebih dulu, penurunan resistensi vaskular sistemik akan memicu takikardia refleks yang memperparah robekan intima.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada diseksi aorta Stanford tipe B tanpa komplikasi, prinsip terapi lini pertama adalah pengendalian impuls (anti-impulse therapy) dengan memberikan penyekat beta intravena (esmolol atau labetalol) terlebih dahulu untuk menurunkan frekuensi nadi <60 kali/menit dan menekan gaya geser dinding aorta (dP/dt), baru kemudian ditambahkan vasodilator (seperti nicardipine) bila tekanan darah sistolik masih di atas target 100–120 mmHg.",
+        "B": "SALAH. Tindakan TEVAR darurat tidak menjadi pilihan awal pada diseksi aorta Stanford tipe B tanpa komplikasi (tidak ada malperfusi organ, nyeri refrakter, ekspansi cepat, atau tanda ruptur) karena terapi medikamentosa agresif memberi luaran awal setara atau lebih aman.",
+        "C": "SALAH. Torakotomi terbuka dan penggantian aorta asendens merupakan indikasi mutlak untuk diseksi aorta Stanford tipe A, bukan tipe B yang tidak melibatkan aorta asendens.",
+        "D": "SALAH. Pemberian vasodilator nicardipine intravena secara tunggal terlebih dahulu sebelum penyekat beta akan memicu takikardia refleks yang justru meningkatkan laju perubahan tekanan (dP/dt) dan memperluas diseksi aorta.",
+        "E": "SALAH. Pemberian antikoagulan heparin atau antitrombotik pada fase akut diseksi aorta sangat berbahaya karena menghambat trombosis lumen palsu dan memicu ruptur aorta fatal."
+      },
+      "nomor": 19
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 44 tahun mengalami syok hemoragik akibat trauma tumpul abdomen berat dan sedang menjalani protokol resusitasi masif. Hasil pemeriksaan Thromboelastography (TEG) menunjukkan: R-time 14 menit (normal 5-10 menit), alpha-angle 36° (normal 53-72°), Maximum Amplitude (MA) 40 mm (normal 50-70 mm), dan persentase lisis pada menit ke-30 (LY30) sebesar 8% (normal <3%). Kombinasi terapi hemostatik terarah (goal-directed therapy) yang paling tepat untuk mengoreksi keempat abnormalitas tersebut adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Konsentrat kompleks protrombin saja untuk memendekkan R-time, diikuti pemberian heparin dosis rendah untuk mencegah koagulasi intravaskular diseminata",
+        "B": "Kombinasi FFP (untuk R-time memanjang), kriopresipitat (untuk alpha-angle menurun), trombosit/TC (untuk MA menurun), dan asam traneksamat (untuk LY30 >3%)",
+        "C": "Transfusi PRC tunggal sebanyak 4 unit untuk meningkatkan kekentalan darah sehingga MA naik secara pasif, sambil menunda antifibrinolitik agar tidak memicu trombosis",
+        "D": "Pemberian desmopresin (DDAVP) intravena dosis tunggal bersama kristaloid hangat untuk meningkatkan adhesi trombosit dan memperbaiki seluruh parameter TEG sekaligus",
+        "E": "Pemberian protamin sulfat dan vitamin K intravena untuk menetralkan antikoagulan endogen serta memperbaiki proses pembentukan fibrin pada fase awal"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Resusitasi hemostatik berbasis pemeriksaan viskoelastik seperti Thromboelastography (TEG) memungkinkan koreksi koagulopati terinduksi trauma secara presisi. Setiap parameter TEG mewakili tahap hemostasis spesifik: R-time yang memanjang menandakan keterlambatan inisiasi kaskade enzimatik akibat kekurangan faktor koagulasi (diatasi dengan FFP); sudut alfa yang menyempit mencerminkan laju pembentukan fibrin yang lambat akibat rendahnya fibrinogen (diatasi dengan kriopresipitat atau konsentrat fibrinogen); Maximum Amplitude (MA) yang menurun menunjukkan kekuatan bekuan lemah akibat defisiensi/disfungsi trombosit (diatasi dengan transfusi trombosit); dan LY30 di atas 3% mengonfirmasi hiperfibrinolisis yang membutuhkan penghambat fibrinolisis berupa asam traneksamat.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Konsentrat kompleks protrombin atau FFP saja tidak mengoreksi defisiensi trombosit (MA rendah) dan hiperfibrinolisis (LY30 tinggi), sementara heparin justru memperparah perdarahan.",
+        "B": "BENAR. Pada interpretasi TEG: R-time memanjang menunjukkan defisiensi faktor koagulasi (terapi: FFP); alpha-angle menurun menandakan kekurangan fibrinogen (terapi: kriopresipitat); MA rendah mencerminkan disfungsi/defisiensi trombosit (terapi: TC); dan LY30 8% membuktikan hiperfibrinolisis aktif (terapi: asam traneksamat).",
+        "C": "SALAH. Pemberian PRC tanpa komponen pembekuan tidak memperbaiki defisiensi faktor, fibrinogen, maupun trombosit, dan menunda penanganan hiperfibrinolisis pada LY30 8% membiarkan bekuan lisis kembali.",
+        "D": "SALAH. Desmopresin hanya berperan pada disfungsi trombosit terkait uremia atau penyakit von Willebrand ringan, bukan untuk menggantikan defisiensi faktor pembekuan dan hiperfibrinolisis masif pada trauma berat.",
+        "E": "SALAH. Protamin hanya menetralkan heparin, sedangkan vitamin K memerlukan berjam-jam untuk sintesis faktor di hepar sehingga tidak berguna pada koagulopati trauma akut yang berlangsung cepat."
+      },
+      "nomor": 20
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun dibawa ke IGD setelah mengalami kecelakaan sepeda motor berkecepatan tinggi dengan benturan di area panggul. Pada survei primer didapatkan TD 95/60 mmHg setelah pemasangan pelvic binder dan resusitasi awal, nadi 112 kali/menit, fraktur cincin pelvis tipe open-book pada foto polos, serta jejas memar berbentuk kupu-kupu di perineum. Pasien mengeluh ingin berkemih namun tidak mampu mengeluarkan urin, buli teraba penuh di suprapubik, tampak darah segar di meatus uretra eksterna, dan pada pemeriksaan colok dubur prostat teraba tinggi melayang. Apakah langkah diagnostik dan tata laksana urologis awal yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memasang kateter Foley 16 Fr berpelumas secara perlahan untuk memantau produksi urin per jam",
+        "B": "Melakukan pemeriksaan retrograde urethrography (RUG) dan diversi urin melalui sistostomi suprapubik",
+        "C": "Melakukan pemeriksaan pielografi intravena (IVP) segera sambil memantau kandung kemih secara klinis",
+        "D": "Melakukan sistoskopi fleksibel di IGD dilanjutkan eksplorasi reparasi primer uretra segera",
+        "E": "Memasang kateter Foley silikon ukuran 12 Fr terpandu kawat pemandu tanpa pencitraan uretra"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Trias klasik berupa darah di meatus uretra eksterna, retensi/ketidakmampuan berkemih dengan distensi kandung kemih, serta prostat melayang (high-riding prostate) dan hematoma perineal pada pasien fraktur cincin pelvis menunjukkan cedera uretra posterior (membranosa) hingga terbukti bukan. Pada kondisi ini, pemasangan kateter transuretra secara buta dilarang keras karena berisiko memperburuk laserasi parsial menjadi avulsi komplit serta menyebarkan kontaminasi bakteri ke hematoma panggul. Evaluasi diagnostik standar baku emas adalah retrograde urethrography (RUG) untuk menilai derajat ekstravasasi kontras dan kontinuitas uretra. Untuk diversi urin yang aman sambil menunggu stabilisasi fraktur pelvis maupun rekonstruksi uretra tertunda, dilakukan pemasangan kateter sistostomi suprapubik (baik terbuka maupun terpandu USG).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan kateter Foley transuretra secara langsung dikontraindikasikan pada kecurigaan cedera uretra karena dapat mengubah ruptur parsial menjadi ruptur komplit serta memicu infeksi hematom pelvis.",
+        "B": "BENAR. Adanya darah di meatus uretra, hematoma perineal berbentuk kupu-kupu, dan high-riding prostate pada fraktur pelvis mengharuskan pemeriksaan retrograde urethrography (RUG) sebelum manipulasi uretra serta diversi urin dengan sistostomi suprapubik.",
+        "C": "SALAH. Pielografi intravena (IVP) mengevaluasi traktus urinarius bagian atas dan tidak memberikan visualisasi akurat untuk mendiagnosis integritas uretra anterior maupun posterior.",
+        "D": "SALAH. Sistoskopi fleksibel di IGD pada fase trauma akut pelvis yang belum dievaluasi dapat memperparah cedera uretra posterior, dan eksplorasi uretra primer akut meningkatkan risiko inkontinensia serta disfungsi ereksi.",
+        "E": "SALAH. Pemasangan kateter Foley ukuran kecil maupun penyedotan suprapubik dengan jarum saja tidak adekuat dan tetap berisiko mencederai uretra yang mengalami disrupsi."
+      },
+      "nomor": 21
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 30 tahun dibawa keluarganya ke IGD setelah mengalami kebakaran di rumahnya. Pasien mengalami luka bakar pada wajah dan leher serta mengeluhkan kesulitan bernapas dan suara serak. Ditemukan adanya jelaga di mulut dan hidung. Pasien juga mengalami luka bakar pada dada, punggung, dan kedua lengan . Pemeriksaan tanda vital menunjukkan TD 110/70, HR 120, RR 30, dan suhu 37,8°C. Apa tatalaksana awal yang sesuai pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Infus RL",
+        "B": "Pemasangan ETT Trauma inhalasi",
+        "C": "Resusitasi jantung paru",
+        "D": "Dressing luka",
+        "E": "Escharotomy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DIAGNOSIS: Luka Bakar (Trauma Inhalasi)\n\nTrauma Inhalasi \nSKDI\n3B\n1. Intubasi segera (edema jalan napas \nprogresif\n2. Oksigen 100% (menangani keracunan \nCO dan gas lainnya)\n3. Bronkodilator (salbutamol, albuterol)\nCarboxyhemogl\nobin (%)\nGejala\n0-15 Tidak ada (terdapat pada \nperokok)\n15-20 Nyeri kepala, bingung\n20-40 Mual, lelah, disorientasi, \nmudah terganggu\n40-60 Halusinasi, ataksia, sinkop, \nkejang, koma\n>60 Kematian\nAnamnesis\nKejadian di ruang \ntertutup\nDurasi paparan \ncukup lama\nPenurunan \nkesadaran\nPemeriksaan \nFisik:\nLuka bakar pada \nwajah\nRambut hidung / \nwajah terbakar\nSputum berjelaga\nSesak nafas \n(cuping hidung, \nretraksi)\nSuara stridor → \nobstruksi jalan \nnapas\nKulit tampak \nmerah (cherry red)\nPemeriksaan \nPenunjang:\nBronchoscopy \n(Gold standard)\nArterial blood \ngas and \ncarboxyhemogl\nobin level. \nTatalaksana",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Prioritaskan airway terlebih dahulu",
+        "B": "BENAR. Pemasangan ETT Trauma inhalasi merupakan jawaban yang tepat.",
+        "C": "SALAH. Prioritaskan airway terlebih dahulu",
+        "D": "SALAH. Prioritaskan airway terlebih dahulu",
+        "E": "SALAH. Prioritaskan airway terlebih dahulu"
+      },
+      "nomor": 22
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 39 tahun jatuh dari ketinggian 6 meter dan tiba di IGD dengan paraplegia flaksid setinggi dermatom T4. Tekanan darah 76/44 mmHg, nadi 52 kali/menit, dan kulit ekstremitas teraba hangat serta kemerahan. Setelah pemberian kristaloid hangat 1 liter, tekanan darah hanya naik ke 82/48 mmHg dengan nadi tetap 54 kali/menit. Pemeriksaan eFAST menemukan cairan bebas di ruang splenorenal dan kadar hemoglobin turun dari 12,8 g/dL menjadi 9,6 g/dL dalam 2 jam. Interpretasi klinis dan prioritas tata laksana yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Terjadi syok campuran (neurogenik dan hemoragik); prioritaskan resusitasi produk darah serta pengendalian sumber perdarahan intraabdomen sebelum memulai vasopresor",
+        "B": "Ini adalah syok neurogenik murni akibat hilangnya tonus simpatis T4; hentikan resusitasi cairan dan segera berikan norepinefrin serta atropin intravena",
+        "C": "Hipotensi disebabkan vasodilatasi perifer tanpa hipovolemia bermakna; langsung berikan fenilefrin bolus sambil menjadwalkan MRI torakal cito",
+        "D": "Pasien mengalami syok spinal akut yang tidak berkaitan dengan perdarahan; berikan metilprednisolon dosis tinggi untuk memulihkan tonus vasomotor medula spinalis",
+        "E": "Kulit hangat dan bradikardia membuktikan tidak ada perdarahan aktif sehingga cairan bebas minimal di ruang splenorenal dapat diabaikan tanpa pemantauan lanjutan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Cedera medula spinalis di atas tingkat T6 memutus jalur saraf simpatis desendens sehingga terjadi syok neurogenik yang ditandai hipotensi, bradikardia akibat dominasi vagal tanpa hambatan, serta ekstremitas yang tetap hangat. Pada pasien politrauma, keberadaan syok neurogenik sangat berbahaya karena dapat mengaburkan tanda klasik syok hemoragik (yakni takikardia dan akral dingin) sebagaimana tampak pada penurunan Hb dan temuan eFAST positif di ruang splenorenal. Oleh sebab itu, klinisi wajib tetap mengeksklusi dan mengendalikan perdarahan aktif serta mengisi volume intravaskular terlebih dahulu dengan produk darah sebelum memulai vasopresor (seperti norepinefrin) untuk mengatasi sisa komponen vasodilatasi neurogeniknya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Cedera medula spinalis di atas T6 menyebabkan syok neurogenik (bradikardia 52 kali/menit dan kulit hangat akibat hilangnya tonus simpatis) yang menyamarkan respons vasokonstriksi dan takikardia akibat syok hemoragik dari cedera limpa. Prioritas utama tetap pengendalian sumber perdarahan dan resusitasi darah terlebih dahulu sebelum menggunakan vasopresor.",
+        "B": "SALAH. Memulai norepinefrin dan atropin saat masih terdapat perdarahan intraabdomen aktif dan Hb turun ke 9,6 g/dL hanya mengorbankan perfusi organ akibat hipovolemia yang belum teratasi.",
+        "C": "SALAH. Fenilefrin memang menaikkan resistensi vaskular perifer, tetapi tanpa mengatasi perdarahan aktif intraabdomen (FAST positif), hipotensi akibat hilangnya volume intravaskular akan tetap berlanjut.",
+        "D": "SALAH. Pemberian metilprednisolon dosis tinggi pada cedera medula spinalis akut kini tidak lagi direkomendasikan secara rutin karena meningkatkan risiko perdarahan saluran cerna dan sepsis, serta bukan obat syok.",
+        "E": "SALAH. Penilaian klinis pasien dengan bradikardia dan kulit hangat tidak menyingkirkan syok hemoragik apabila terdapat cedera medula spinalis servikal atau torakal atas (di atas T6)."
+      },
+      "nomor": 23
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 52 tahun dengan riwayat sirosis hati hepatis B (Child-Pugh kelas B) dibawa ke IGD dalam keadaan syok (TD 76/44 mmHg, nadi 130 kali/menit, suhu 39,4 °C) dan nyeri tungkai kanan yang sangat hebat. Delapan belas jam sebelumnya, pasien tergores kulit kerang tajam (teritip) di betis kanannya saat berjalan di perairan muara air payau yang hangat. Pada pemeriksaan betis kanan tampak bengkak tegang, eritema keunguan yang meluas cepat ke arah paha, serta munculnya bula hemoragik besar berwarna ungu kehitaman. Pewarnaan Gram aspirat cairan bula menunjukkan bakteri batang Gram-negatif berbentuk koma/bengkok. Apakah terapi antibiotik serta intervensi bedah darurat yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Amoksisilin-klavulanat oral dosis tinggi dengan perawatan luka rawat jalan dan aspirasi bula steril",
+        "B": "Pembersihan luka dan penjahitan primer tepi luka disertai monoterapi siprofloksasin oral selama 10 hari",
+        "C": "Pemberian Serum Anti Bisa Ular (SABU) polivalen IV karena kecurigaan bisa hewan laut disertai observasi ICU tanpa debridemen",
+        "D": "Kombinasi doksisiklin IV dan seftazidim IV segera disertai debridemen bedah darurat jaringan nekrotik (atau amputasi penyelamat nyawa bila refrakter)",
+        "E": "Menunggu hasil kultur cairan bula selama 48 jam sebelum memulai terapi antibiotik empiris atau tindakan pembedahan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Vibrio vulnificus adalah bakteri batang Gram-negatif halofilik (hidup di air laut/payau hangat) yang menyebabkan infeksi jaringan lunak nekrotikans fulminan dan syok septik terutama pada pasien sirosis hati, hemokromatosis, atau imunokompromais. Tingginya kadar besi bebas serum serta penurunan fungsi makrofag Kupffer pada sirosis memfasilitasi proliferasi bakteri secara masif, menghasilkan lesi khas berupa bula hemoragik keunguan yang cepat meluas dalam 12–24 jam pascapaparan luka minor di laut. Terapi pilihan utama berdasarkan bukti klinis adalah kombinasi antibiotik sinergistik sefalosporin generasi ketiga (seftazidim atau sefotaksim) bersama doksisiklin IV sedini mungkin, dikombinasikan dengan debridemen bedah darurat agresif terhadap jaringan nekrotik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Monoterapi amoksisilin-klavulanat oral maupun sefaleksin tidak memadai untuk melawan bakteremia dan infeksi jaringan lunak invasif oleh Vibrio vulnificus yang mematikan dalam hitungan jam pada pasien sirosis hati.",
+        "B": "SALAH. Penutupan primer luka terkontaminasi air laut pada pasien sirosis adalah kesalahan fatal; sementara siprofloksasin tunggal (atau sefalosporin tunggal) menunjukkan luaran lebih inferior dibandingkan terapi kombinasi generasi ke-3 sefalosporin dengan tetrasiklin pada infeksi Vibrio vulnificus berat.",
+        "C": "SALAH. Tidak ada peran pemberian antivenom ular (SABU) pada infeksi bakteri akuatik akibat tusukan kulit kerang, dan menunda operasi pada nekrosis hemoragik cepat menyebabkan syok refrakter irreversibel.",
+        "D": "BENAR. Luka tusuk terkontaminasi air laut/payau yang berkembang cepat dalam <24 jam menjadi bula hemoragik violaceous, nyeri hebat, dan syok septik pada pasien sirosis hati (kelebihan zat besi bebas/saturasi transferin tinggi dan gangguan klirens retikuloendotelial hepar) dengan gambaran batang Gram-negatif bengkok adalah khas untuk Vibrio vulnificus. Penatalaksanaan darurat adalah kombinasi antibiotik sinergistik doksisiklin + seftazidim (atau sefotaksim) IV segera disertai debridemen bedah emergensi (atau amputasi bila nekrosis meluas refrakter).",
+        "E": "SALAH. Meskipun vankomisin + meropenem memiliki cakupan luas, standar terapi definitif pilihan pertama untuk Vibrio vulnificus (batang Gram-negatif bengkok halofilik) adalah kombinasi seftazidim/sefotaksim dengan doksisiklin IV untuk efek sinergistik cepat, bukan menunggu pemeriksaan kultur 48 jam."
+      },
+      "nomor": 24
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 40 tahun dibawa ke IGD setelah mengalami tabrakan mobil berkecepatan tinggi dengan bagian dada menghantam setir kemudi. Pasien mengeluhkan nyeri dada dalam dan punggung, tekanan darah 94/60 mmHg, frekuensi nadi 116 kali/menit, dan tidak terdapat luka terbuka pada dada. Foto toraks posisi AP portabel menunjukkan pelebaran mediastinum superior lebih dari 8 cm, kaburnya bayangan tombol aorta, deviasi selang nasogastrik ke arah kanan, depresi bronkus utama kiri, serta bayangan apical cap di hemitoraks kiri. Lokasi anatomis cedera yang paling mungkin beserta terapi definitif pilihan setelah konfirmasi CT angiografi dan pengendalian impuls jantung adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Bifurkasio aorta abdominalis; penatalaksanaan berupa laparotomi eksplorasi darurat tanpa memerlukan CT angiografi toraks",
+        "B": "Pangkal aorta asendens tepat di atas katup aorta; penatalaksanaan definitif pilihan adalah pemasangan stent koroner dan katup perkutan segera",
+        "C": "Aorta desendens setinggi hiatus diafragma; penatalaksanaan cukup observasi serial CT toraks tanpa intervensi selama 4 minggu pertama",
+        "D": "Isthmus aorta di sebelah distal arteri subklavia kiri (dekat ligamentum arteriosum); penatalaksanaan definitif pilihan setelah kontrol impuls dan CTA adalah Thoracic Endovascular Aortic Repair (TEVAR)",
+        "E": "Arteri karotis komunis kiri proksimal; penatalaksanaan berupa pemasangan stent arteri subklavia tunggal untuk menjaga perfusi otak"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Cedera aorta torakalis tumpul (*Blunt Thoracic Aortic Injury*/BTAI) klasik terjadi akibat gaya deselerasi mendadak yang meregangkan titik fiksasi aorta di area isthmus aorta, yaitu tepat di distal arteri subklavia kiri pada perlekatan ligamentum arteriosum. Tanda khas pada foto toraks meliputi pelebaran mediastinum (>8 cm), kaburnya kontur arkus aorta, deviasi trakea atau selang nasogastrik ke kanan, depresi bronkus utama kiri (>140°), dan adanya *apical pleural cap*. Setelah stabilisasi awal dan pengendalian *shear stress* dinding aorta dengan penyekat beta (esmolol), CT angiografi mengonfirmasi lokasi robekan dan *Thoracic Endovascular Aortic Repair* (TEVAR) menjadi pilihan utama karena menurunkan mortalitas perioperatif serta risiko paraplegia dibandingkan operasi terbuka.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Bifurkasio aorta abdominalis jauh lebih jarang cedera pada trauma tumpul toraks dibandingkan isthmus torakalis dan tidak menjelaskan pelebaran mediastinum superior serta depresi bronkus kiri pada foto toraks.",
+        "B": "SALAH. Pangkal aorta asendens bukan lokasi tersering cedera aorta tumpul yang bertahan hidup ke IGD (pasien ruptur pangkal aorta biasanya meninggal di tempat kejadian akibat tamponade jantung masif), dan perbaikan endovaskular standar tidak ditujukan untuk zona pangkal katup aorta.",
+        "C": "SALAH. Pengamatan konservatif selama beberapa minggu pada ruptur aorta traumatik akut memiliki angka mortalitas sangat tinggi akibat risiko ruptur bebas sekunder dalam 24–48 jam pertama.",
+        "D": "BENAR. Deselerasi mendadak pada benturan depan berkecepatan tinggi paling sering merobek aorta pada area isthmus aorta (distal pangkal arteri subklavia kiri dekat ligamentum arteriosum); setelah pengendalian denyut jantung dan tekanan darah dengan penyekat beta serta konfirmasi CT angiografi, terapi definitif pilihan saat ini adalah Thoracic Endovascular Aortic Repair (TEVAR).",
+        "E": "SALAH. Pemasangan stent arteri subklavia tunggal tanpa menutupi segmen robekan dinding aorta tidak mencegah ruptur aorta torakalis yang mengancam nyawa."
+      },
+      "nomor": 25
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 72 tahun dibawa ke IGD setelah pingsan mendadak di rumah dengan keluhan nyeri punggung bawah dan perut yang menyayat sejak 2 jam lalu. Pemeriksaan fisis menunjukkan pasien gelisah, pucat, tekanan darah 80/50 mmHg, frekuensi nadi 124 kali/menit, dan teraba massa abdomen mid-sentral yang berdenyut serta nyeri tekan difus. USG FAST di IGD memperlihatkan aneurisma aorta abdominalis (AAA) berdiameter 7,2 cm dengan cairan bebas dan hematoma retroperitoneal luas. Tim bedah vaskular segera menyiapkan kamar operasi untuk kontrol bedah terbuka darurat. Prinsip resusitasi hemodinamik pra-operatif paling tepat sebelum klem aorta proksimal terpasang adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menunda laparotomi dan melakukan pemindaian CT angiografi ulang terlebih dahulu meskipun hemodinamik tetap tidak stabil",
+        "B": "Melakukan resusitasi kristaloid masif secara cepat (3–4 liter) agar tekanan darah sistolik kembali normal di atas 120 mmHg sebelum insisi bedah dimulai",
+        "C": "Menerapkan strategi hipotensi permisif (target TDS 70–90 mmHg) dengan resusitasi rasio seimbang produk darah hingga kontrol klem aorta proksimal tercapai",
+        "D": "Memberikan infus norepinefrin dosis tinggi untuk mempertahankan mean arterial pressure (MAP) di atas 90 mmHg sepanjang fase pre-operatif",
+        "E": "Memberikan heparin profilaksis dan agen antifibrinolitik tunggal tanpa tindakan pembedahan karena hematoma retroperitoneal akan mengalami tamponade spontan"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada pasien aneurisma aorta abdominalis (AAA) yang mengalami ruptur retroperitoneal, trias klasik berupa nyeri abdomen/punggung mendadak, massa pulsatil, dan hipotensi sering menipu karena perdarahan awal tertahan sementara oleh jaringan retroperitoneum. Prinsip krusial sebelum klem aorta proksimal terpasang di kamar operasi adalah *permissive hypotension* (mempertahankan tekanan darah sistolik 70–90 mmHg selama pasien masih berespons atau perfusi serebral terjaga) disertai transfusi masif seimbang (PRC:FFP:trombosit 1:1:1). Pemberian kristaloid agresif atau vasopresor berlebih untuk menormalkan tekanan darah justru akan melonggarkan bekuan darah tamponade dan memicu koagulopati dilusional yang berujung pada eksanguinasi ke rongga peritoneum bebas.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Menghentikan operasi dan mengganti ke prosedur EVAR pada aneurisma yang sudah ruptur dengan ketidakstabilan hemodinamik berat tanpa pemetaan anatomi pra-bedah justru membuang waktu berharga kecuali protokol EVAR emergensi dan CTA siap seketika, dan masalah utama soal ini adalah target tekanan darah resusitasi pra-kontrol aorta.",
+        "B": "SALAH. Resusitasi cairan kristaloid agresif hingga target tekanan darah normal (>120 mmHg) sebelum klem aorta akan meningkatkan tekanan intramural, menghancurkan bekuan hemostatik di retroperitoneum, memicu hipotermia, serta memperparah koagulopati dilusional.",
+        "C": "BENAR. Strategi hipotensi permisif dengan mempertahankan tekanan darah sistolik sekitar 70–90 mmHg (selama perfusi kesadaran cukup) menggunakan resusitasi seimbang produk darah mencegah peningkatan tekanan hidrostatik yang dapat melepaskan bekuan tamponade retroperitoneal dan mencegah koagulopati dilusional sebelum kontrol klem aorta tercapai.",
+        "D": "SALAH. Pemberian vasopresor dosis tinggi sebelum kontrol perdarahan bedah justru menaikkan afterload dan tekanan intraluminal aorta secara mendadak sehingga memicu perdarahan ulang yang mematikan ke rongga peritoneum bebas.",
+        "E": "SALAH. Pemberian agen antifibrinolitik dan aktivator trombin sistemik bukan terapi pengganti kontrol mekanik dan berisiko trombosis mikrovaskular tanpa menghentikan ruptur mekanik aorta."
+      },
+      "nomor": 26
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 26 tahun korban kecelakaan sepeda motor tanpa helm tiba di IGD dengan GCS E1V2M3 (6), pupil anisokor (kanan 5 mm lambat bereaksi terhadap cahaya, kiri 3 mm), jejas memar di abdomen kiri, dan deformitas femur kanan tertutup. Setelah intubasi endotrakeal, SpO2 97%, tekanan darah 88/56 mmHg, dan nadi 124 kali/menit. Terkait strategi target tekanan darah selama resusitasi awal pasien ini, keputusan klinis yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Targetkan SBP 80-85 mmHg untuk mencegah lepasnya bekuan darah di rongga abdomen karena pengendalian perdarahan abdomen selalu lebih prioritas daripada perfusi otak",
+        "B": "Pertahankan MAP 55 mmHg selama pasien sudah terintubasi karena autoregulasi serebral tetap mampu menjaga aliran darah otak secara penuh pada kondisi hiperventilasi ringan",
+        "C": "Kontraindikasikan permissive hypotension dan pertahankan SBP ≥110 mmHg (MAP memadai untuk CPP 60-70 mmHg) karena penurunan perfusi otak memicu iskemia serebri sekunder yang fatal",
+        "D": "Hindari kenaikan SBP di atas 90 mmHg sebab vasokonstriksi serebral fisiologis sudah melindungi parenkim otak meskipun terdapat tanda klinis herniasi unkal",
+        "E": "Terapkan permissive hypotension dengan batas bawah SBP 75 mmHg selama 4 jam pertama, lalu naikkan bertahap setelah perdarahan femur dan abdomen teratasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Strategi permissive hypotension (menjaga tekanan darah sistolik sekitar 80-90 mmHg sebelum kontrol perdarahan definitif) bermanfaat pada trauma torso tajam atau tumpul terisolasi, tetapi dikontraindikasikan secara tegas pada pasien dengan cedera otak traumatik berat atau trauma medula spinalis. Pada cedera kepala berat (GCS 6 dengan tanda herniasi pupil anisokor), tekanan intrakranial meningkat dan autoregulasi serebral terganggu, sehingga otak menjadi sangat bergantung pada tekanan darah sistemik untuk mempertahankan Cerebral Perfusion Pressure (CPP = MAP - ICP). Pedoman Brain Trauma Foundation menganjurkan menjaga SBP ≥110 mmHg pada usia 15-49 tahun (atau ≥100 mmHg pada usia 50-69 tahun) demi mencegah cedera otak sekunder yang meningkatkan mortalitas berlipat ganda.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada pasien cedera otak traumatik berat, menjaga SBP serendah 80 mmHg akan menurunkan Cerebral Perfusion Pressure secara drastis dan memicu iskemia serebri sekunder yang ireversibel.",
+        "B": "SALAH. Autoregulasi serebral pada cedera kepala berat mengalami gangguan sehingga aliran darah otak bergantung langsung secara linear terhadap tekanan perfusi sistemik (MAP - ICP).",
+        "C": "BENAR. Adanya pupil anisokor dan GCS 6 menandakan peningkatan tekanan intrakranial akibat cedera kepala berat sehingga autoregulasi otak terganggu. Oleh sebab itu, permissive hypotension dikontraindikasikan dan SBP harus dipertahankan ≥110 mmHg (usia 15-49 tahun) guna menjaga Cerebral Perfusion Pressure 60-70 mmHg sambil mengendalikan perdarahan.",
+        "D": "SALAH. Vasokonstriksi perifer pada syok memang terjadi, tetapi tekanan darah serendah 88/56 mmHg tidak mencukupi untuk mengatasi peningkatan tekanan intrakranial yang ditandai pupil anisokor.",
+        "E": "SALAH. Batas SBP 75 mmHg hanya dipakai sementara pada cedera torso atau ekstremitas terisolasi tanpa cedera intrakranial; menunda target tekanan adekuat selama 4 jam akan memperluas infark otak."
+      },
+      "nomor": 27
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 70 tahun dibawa ke IGD setelah tertabrak sepeda motor ketika sedang berjalan kaki. Warga yang menolong melaporkan pasien sempat tidak sadarkan diri selama sekitar 10 menit. Dalam perjalanan ke rumah sakit, pasien muntah 3x. Saat tiba di IGD, jalan napas pasien bersih, GCS E4M6V5, teraba benjolan di sisi temporal sinistra kepala, tidak tampak cairan keluar dari hidung dan telinga, tidak tampak racoon eyes, battle’s sign (-), hemiparesis (-). Manakah yang bukan indikasi dilakukannya CT scan pada kasus di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Usia pasien 70 tahun",
+        "B": "Kehilangan kesadaran 10 menit",
+        "C": "Mekanisme cedera berisiko tinggi",
+        "D": "Muntah dua kali",
+        "E": "Benjolan di temporal sinistra"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Traumatic Brain Injury\n555\nDerajat cedera kepala (GCS)\nRingan : >13\nSedang : 9-12\nBerat : <9\n3B\n\n557\nTraumatic Brain Injury\nEDH SDH SAH ICH IVH\nEtiologi Rupture arteri meningea media Rupture bridging vein Rupture Aneurisma Berry Rupture arteri cerebri Perluasan ICH / SAH\nKlinis khas • Lucid interval• Pupil unilateral Sering pada orang tua Thunderclap headache\nCT Scan Bikonveks / lentikuler Crescent / bulan sabit / semilunar Stelata Hipedens di hemisfer cerebri Hiperdens di ventrikel lateral\nCT SCAN\n3B\n\nTraumatic Brain Injury\n558\nIndikasi CT-Scan\n• GCS < 15, 2 jam setelah trauma\n• GCS < 13 setelah trauma\n• Suspek fraktur terbuka / depresi skull\n• Tanda fraktur basis cranii\n• Usia > 65 tahun\n• Muntah > 2 episode\n• EDH : volume >30 cc, tebal > 15 mm, shift > 5mm\n• SDH : tebal >10 mm, shift >5mm\n• Depressed cranial fracture : Fraktur terbuka dengan fragmen depresi melebihi tebal\nskull\nKraniotomi\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. indikasi CT scan usia >65 tahun",
+        "B": "SALAH. indikasi CT scan LOC >5 menit",
+        "C": "SALAH. indikasi CT scan mekanisme cedera berbahaya",
+        "D": "SALAH. indikasi CT scan muntah >2x",
+        "E": "BENAR. Benjolan di temporal sinistra merupakan jawaban yang paling tepat."
+      },
+      "nomor": 28
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang pria berusia 30 tahun dibawa ke IGD setelah mengalami luka tusuk pada dadanya 1 jam yang lalu. Menurut warga yang melihat, pasien ditusuk berulang kali pada daerah dadanya oleh pencuri. Pemeriksaan tanda vital 90/60 mmHg, HR 110, RR 23, suhu afebris. Pada inspeksi tampak asimetris, perkusi redup dan suara napas menurun pada hemithorax dextra. Dilakukan pemasangan WSD inisial produksi 800 cc dan volume 2 jam berturut-turut 300 cc. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Lanjutkan WSD",
+        "B": "Thoracostomy",
+        "C": "Thoracotomy",
+        "D": "Evaluasi CT-scan berkala",
+        "E": "Observasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Hemothorax\nEtiologi\n•Laserasi pemb. darah rongga dada (a. intercostalis/ a.thoracica)\nManifestasi Klinis\n•Dispneu, takipneu, takikardi, disertai tanda syok\nPemeriksaan Fisik Pemeriksaan Fisik\n•Inspeksi : Dada sakit tertinggal/asimetris\n•Palpasi : Fremitus ↓\n•Perkusi : Redup, pada massif sampai costa II\n•Auskultasi : Suara napas menurun\nTatalaksana Tatalaksana\n•ABC → Resusitasi cairan\n•Stabil → WSD\n•Torakotomi, jika:\n•3-5 cc/kgbb/jam dalam 3 jam berturut\n•>5 cc/kg bb dalam 1 jam (>200 cc/jam)\nDapat terjadi\npenekanan pada\njantung\n3B\n\n505\nThoracotomy\n• Volume awal saat thoracostomy >1000 mL\n(trauma tajam) atau >1500 mL (trauma\ntumpul)\n• Volume thoracostomy >200 mL/jam dalam\n3 jam berturut-turut\n• Jejas pada pembuluh darah besar\n• Pericardial tamponade\n• Open pneumothorax\n• Esofageal perforation\n• Emboli udara\nHemothorax\nTATALAKSANA :\n• Primary survey (ABC)\n• Pemasangan WSD pada\nICS 4/5 midaxillary anterior\n• Thoracotomy → indikasi\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada kasus mengalami massif hemothorax",
+        "B": "SALAH. Pada kasus mengalami massif hemothorax",
+        "C": "BENAR. Thoracotomy merupakan jawaban yang paling tepat.",
+        "D": "SALAH. Kurang tepat",
+        "E": "SALAH. Kurang tepat 506"
+      },
+      "nomor": 29
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 26 tahun berobat ke poliklinik urologi karena ereksi penis yang menetap sejak 3 hari lalu setelah jatuh terduduk menimpa palang besi sepeda. Pasien menyatakan penisnya teraba mengembang namun tidak nyeri hebat dan ia masih dapat berkemih lancar. Pada pemeriksaan, korpus kavernosum tumesen sekitar 70% tanpa nyeri tekan. Pemeriksaan AGD darah korpus kavernosum menunjukkan pH 7,41, pO2 94 mmHg, dan pCO2 38 mmHg, sedangkan USG Doppler memperlihatkan aliran turbulen fistula arterio-lakunar pada arteri kavernosa kanan. Tatalaksana apakah yang paling tepat untuk pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Injeksi fenilefrin intrakavernosa dosis tinggi secara berulang setiap 10 menit",
+        "B": "Pembuatan pintasan Al-Ghorab segera untuk mencegah fibrosis korpus kavernosum",
+        "C": "Aspirasi darah kavernosa berulang hingga mencapai detumesensi penuh",
+        "D": "Manajemen konservatif dengan kompres dingin dan observasi, atau embolisasi arteri selektif bila persisten",
+        "E": "Ligasi bedah terbuka arteri pudenda interna bilateral di ruang operasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Priapismus non-iskemik (high-flow) umumnya timbul akibat trauma tumpul perineum (straddle injury) yang merobek cabang arteri kavernosa dan membentuk fistula arterio-lakunar langsung ke jaringan erektil. Karena drainase vena tetap paten dan oksigenasi jaringan terjaga, ereksi biasanya tidak kaku maksimal, tidak disertai nyeri hebat, dan analisis gas darah kavernosa menunjukkan profil darah arteri (pH ~7,40, pO2 > 90 mmHg, pCO2 < 40 mmHg). Kondisi ini bukanlah kegawatdaruratan iskemik yang mengancam viabilitas jaringan erektil dalam jangka pendek; sebagian besar kasus bahkan dapat mengalami resolusi spontan. Oleh karena itu, manajemen awal berupa observasi dengan kompres es perineum diutamakan, dan bila persisten dapat dilakukan embolisasi transkateter superselektif menggunakan bahan absorpsi sementara (seperti gelatin sponge).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Injeksi fenilefrin intrakavernosa tidak memiliki dasar patofisiologis pada priapismus high-flow dan berisiko memperburuk efek samping kardiovaskular sistemik tanpa menutup fistula.",
+        "B": "SALAH. Shunt kavernoglandular diindikasikan bagi priapismus iskemik refrakter, sedangkan pada kasus ini tidak terjadi iskemia maupun sindrom kompartemen kavernosa.",
+        "C": "SALAH. Aspirasi berulang tidak efektif pada priapismus non-iskemik karena darah arteri terus mengalir deras melalui fistula menuju ruang lakunar.",
+        "D": "BENAR. Hasil AGD kavernosa yang setara darah arteri dan temuan fistula arterio-lakunar pada Doppler memastikan priapismus non-iskemik (high-flow), sehingga tatalaksana awal yang dianjurkan adalah observasi/kompres es atau embolisasi arteri selektif bila menetap.",
+        "E": "SALAH. Ligasi bedah arteri pudenda interna secara terbuka berisiko sangat tinggi menyebabkan disfungsi ereksi permanen akibat iskemia iatrogenik, sehingga telah digantikan oleh embolisasi selektif."
+      },
+      "nomor": 30
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang wanita berusia 54 tahun dengan diabetes melitus datang ke IGD dengan demam tinggi 39,4°C, menggigil, kesadaran somnolen, dan nyeri pinggang kanan berat sejak 2 hari lalu. Tanda vital saat tiba menunjukkan TD 82/50 mmHg, nadi 124 x/menit, dan laju napas 26 x/menit. Pemeriksaan laboratorium menunjukkan leukosit 24.500/µL, prokalsitonin 18 ng/mL, dan kreatinin 2,9 mg/dL. CT abdomen non-kontras memperlihatkan batu radioopak 9 mm di ureter proksimal kanan disertai hidronefrosis berat dan perinephric fat stranding. Setelah resusitasi cairan, norepinefrin, dan antibiotik spektrum luas IV dimulai, tindakan urologi apakah yang harus segera dikerjakan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan dekompresi sistem pelvikokalises segera dengan nefrostomi perkutan atau pemasangan DJ stent",
+        "B": "Melakukan ureteroskopi (URS) dan litotripsi laser definitif emergensi di kamar operasi",
+        "C": "Memberikan antibiotik IV, hidrasi, dan tamsulosin oral tanpa tindakan intervensi urinaria",
+        "D": "Melakukan ESWL cito segera setelah dosis pertama antibiotik masuk agar batu hancur lebih cepat",
+        "E": "Melakukan nefrektomi emergensi karena batu sudah menyebabkan hidronefrosis berat dan sepsis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Obstruksi saluran kemih akibat batu ureter yang disertai infeksi akut dan tanda sepsis (infected obstructed kidney) merupakan salah satu kegawatdaruratan paling mematikan di bidang urologi. Peningkatan tekanan intrapelvik menghambat penetrasi antibiotik ke parenkim ginjal dan mendorong translokasi bakteri ke sirkulasi vena serta limfatik (pyelovenous/pyelolymphatic backflow), memicu syok septik progresif. Prinsip penanganan utama selain resusitasi hemodinamik dan antibiotik spektrum luas intravena adalah dekompresi drainase sistem pelvikokalises secepat mungkin menggunakan nefrostomi perkutan atau pemasangan stent ureter (DJ stent). Tindakan definitif penghancuran batu seperti URS atau ESWL harus ditunda hingga sepsis teratasi sepenuhnya dan kultur urin steril.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Ginjal yang tersumbat batu disertai infeksi/sepsis merupakan kegawatdaruratan urologi absolut yang membutuhkan dekompresi sistem kolektivus segera melalui nefrostomi perkutan atau pemasangan DJ stent bersama antibiotik IV, sambil menunda ekstraksi batu definitif.",
+        "B": "SALAH. Ureteroskopi (URS) dan litotripsi laser langsung di tengah urosepsis aktif berisiko tinggi menimbulkan barotrauma akibat tekanan cairan irigasi yang mendorong endotoksin dan bakteri masuk ke aliran darah (pyelovenous backflow).",
+        "C": "SALAH. Terapi ekspulsif dengan tamsulosin dan hidrasi agresif saja tanpa dekompresi sistem pelvikokalises tidak dapat mengatasi obstruksi infeksi (infected obstructed kidney) yang cepat memicu syok septik fatal.",
+        "D": "SALAH. Extracorporeal shock wave lithotripsy (ESWL) dikontraindikasikan mutlak pada keadaan infeksi saluran kemih aktif atau sepsis karena gelombang kejut dapat menyebarkan bakteri ke sirkulasi sistemik dan memperberat syok septik.",
+        "E": "SALAH. Nefrektomi emergensi hanya dipertimbangkan sebagai pilihan terakhir bila ginjal mengalami nekrosis difus (seperti emphysematous pyelonephritis fulminan) yang gagal dengan dekompresi dan antibiotik."
+      },
+      "nomor": 31
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 32 tahun diselamatkan dari kebakaran pabrik yang dipenuhi asap pembakaran busa poliuretan dan plastik dalam ruang tertutup. Saat tiba di IGD, pasien mengalami penurunan kesadaran (GCS 9), tekanan darah 82/50 mmHg, frekuensi napas 30 kali/menit, dan tampak jelaga di orofaring serta sputum kehitaman. Setelah diberikan oksigen 15 L/menit via non-rebreathing mask, pulse oximetry terbaca 99%. Analisis gas darah dan ko-oksimetri menunjukkan pH 7,12, PaCO2 28 mmHg, PaO2 280 mmHg, HCO3- 9 mEq/L, laktat arteri 12,5 mmol/L, dan karboksihemoglobin (COHb) 8%. Berdasarkan patofisiologi yang mendasari kondisi kritis pasien, apakah tatalaksana spesifik paling tepat yang harus segera diberikan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oksigen hiperbarik segera tanpa antidotum farmakologis karena COHb masih berada di bawah ambang toksik berat",
+        "B": "Pemberian natrium nitrit IV dosis tinggi sebagai monoterapi lini pertama untuk menginduksi methemoglobinemia pengikat toksin",
+        "C": "Pemberian N-asetilsistein IV dan bronkodilator inhalasi sambil menunggu pemeriksaan kadar laktat ulang 2 jam kemudian",
+        "D": "Koreksi asidosis dengan natrium bikarbonat IV cepat disertai pemberian metilen biru IV untuk mengembalikan kapasitas angkut oksigen",
+        "E": "Intubasi endotrakeal dengan oksigen 100% dan pemberian hidroksokobalamin IV segera untuk mengikat sianida menjadi sianokobalamin"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pembakaran material sintetis seperti poliuretan, busa furnitur, dan plastik di ruang tertutup melepaskan gas hidrogen sianida (HCN) selain karbon monoksida. Sianida menghambat enzim sitokrom c oksidase (kompleks IV) di mitokondria sehingga sel tidak mampu memanfaatkan oksigen meskipun kadar PaO2 darah arteri sangat tinggi, yang berujung pada kegagalan fosforilasi oksidatif, kolaps kardiovaskular, dan asidosis laktat berat (laktat >10 mmol/L). Hidroksokobalamin (vitamin B12a) merupakan antidotum lini pertama paling aman pada korban inhalasi asap karena langsung mengikat sianida membentuk sianokobalamin yang diekskresikan lewat urin tanpa mengurangi kapasitas pengangkutan oksigen seperti natrium nitrit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Meskipun intubasi dan oksigen 100% penting untuk trauma inhalasi dan kadar COHb 8%, oksigen normobarik maupun hiperbarik saja tidak mampu melepaskan ikatan sianida dari enzim sitokrom oksidase mitokondria yang menjadi penyebab utama asidosis laktat berat pasien ini.",
+        "B": "SALAH. Natrium nitrit menginduksi terbentuknya methemoglobin untuk mengikat sianida; pada pasien inhalasi asap yang sering mengalami keracunan karbon monoksida (COHb 8%) secara bersamaan, pembentukan methemoglobinemia akan memperberat hipoksia jaringan secara fatal sehingga bukan pilihan lini pertama.",
+        "C": "SALAH. N-asetilsistein adalah antidotum keracunan parasetamol dan tidak memiliki efek kelasi atau detoksifikasi langsung terhadap toksisitas sianida akut pada rantai transpor elektron mitokondria.",
+        "D": "SALAH. Pemberian natrium bikarbonat tanpa antidotum spesifik tidak memperbaiki blokade fosforilasi oksidatif intraseluler, sementara metilen biru adalah terapi methemoglobinemia (yang justru berisiko memperburuk kondisi bila tidak ada methemoglobinemia primer).",
+        "E": "BENAR. Kombinasi inhalasi asap pembakaran plastik/busa dalam ruang tertutup, penurunan kesadaran, PaO2 tinggi namun terjadi asidosis metabolik anion gap tinggi berat dengan laktat sangat tinggi (12,5 mmol/L) yang tidak dijelaskan oleh COHb rendah (8%) merupakan tanda klasik keracunan sianida. Sianida menghambat kompleks IV rantai respirasi (sitokrom c oksidase), sehingga terapi antidotum pilihan utama yang aman pada inhalasi asap adalah hidroksokobalamin IV (mengikat sianida menjadi sianokobalamin nontoksik) bersama intubasi dan oksigen 100%."
+      },
+      "nomor": 32
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dengan berat badan 80 kg dibawa ke IGD akibat luka bakar api di tempat kerja yang terjadi tepat 2 jam yang lalu. Selama perjalanan di ambulans, pasien telah mendapatkan infus Ringer Laktat sebanyak 1.200 mL. Pada pemeriksaan fisik didapatkan wajah dan leher tampak kemerahan, nyeri, dan tanpa bula. Seluruh trunkus anterior, seluruh ekstremitas atas kanan, seluruh ekstremitas atas kiri, serta permukaan anterior ekstremitas bawah kanan tampak melepuh dengan dasar pucat hingga tampak putih berlilin dan tidak nyeri saat ditusuk jarum. Berapakah kecepatan infus Ringer Laktat lanjutan yang tepat beserta target diuresis untuk evaluasi resusitasi awal pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "1.200 mL/jam dengan target diuresis 1,0 mL/kgBB/jam",
+        "B": "750 mL/jam dengan target diuresis 0,5 mL/kgBB/jam",
+        "C": "1.120 mL/jam dengan target diuresis 1,0 mL/kgBB/jam",
+        "D": "900 mL/jam dengan target diuresis 0,5 mL/kgBB/jam",
+        "E": "1.000 mL/jam dengan target diuresis 0,5 mL/kgBB/jam"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Perhitungan resusitasi cairan luka bakar dengan rumus Parkland (4 mL × BB [kg] × %TBSA) hanya mengikutsertakan luka bakar derajat II dan III, sedangkan eritema derajat I (wajah dan leher) tidak dihitung. Berdasarkan Rule of Nine dewasa, total luas luka bakar pasien adalah 18% + 9% + 9% + 9% = 45% TBSA, sehingga total kebutuhan 24 jam mencapai 14.400 mL Ringer Laktat dan separuhnya (7.200 mL) harus habis dalam 8 jam pertama sejak saat kejadian luka bakar (bukan sejak tiba di IGD). Karena sudah berlalu 2 jam dengan cairan masuk 1.200 mL, sisa 6.000 mL harus diberikan selama sisa 6 jam (1.000 mL/jam), dengan titrasi laju infus berdasarkan target diuresis dewasa sebesar 0,5 mL/kgBB/jam (sekitar 40 mL/jam).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nilai 1.200 mL/jam mencerminkan kesalahan ganda berupa memasukkan area derajat I (menjadi 50% TBSA, separuh = 8.000 mL) atau mengabaikan cairan pra-rumah sakit sehingga berisiko memicu overload cairan serta edema interstitial berat (fluid creep).",
+        "B": "SALAH. Kesalahan pada opsi ini berasal dari tidak dikurangkannya waktu 2 jam yang telah berlalu sejak kejadian (membagi 6.000 mL dengan 8 jam, bukan 6 jam), sehingga menyebabkan pasien mengalami under-resuscitation pada fase syok luka bakar awal.",
+        "C": "SALAH. Angka 1.120 mL/jam diperoleh akibat memasukkan luka bakar derajat I di wajah dan leher (4,5% atau 5%) ke dalam kalkulasi TBSA menjadi 50%, padahal aturan Parkland secara ketat hanya menghitung luka bakar derajat II dan III.",
+        "D": "SALAH. Opsi ini menggunakan total luas permukaan 45% namun langsung membagi separuh kebutuhan cairan (7.200 mL) dengan 8 jam (900 mL/jam) tanpa memperhitungkan cairan pra-rumah sakit (1.200 mL) maupun waktu keterlambatan 2 jam sejak trauma termal.",
+        "E": "BENAR. Eritema tanpa bula adalah luka bakar derajat I yang dieksklusikan dari perhitungan TBSA Parkland, sehingga luas luka bakar derajat II-III adalah 18% (trunkus anterior) + 9% (lengan kanan) + 9% (lengan kiri) + 9% (permukaan anterior tungkai kanan) = 45%. Kebutuhan total 24 jam = 4 × 80 × 45 = 14.400 mL; separuhnya (7.200 mL) diberikan dalam 8 jam pertama sejak waktu kejadian, dan setelah dikurangi 1.200 mL yang telah masuk selama 2 jam terakhir, sisa 6.000 mL diberikan dalam 6 jam (1.000 mL/jam)."
+      },
+      "nomor": 33
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 35 tahun korban kecelakaan mobil dengan benturan keras pada abdomen mengeluh sesak napas yang semakin memburuk. Tekanan darah 96/62 mmHg, nadi 126 kali/menit, laju napas 32 kali/menit, dan SpO2 89% dengan masker non-rebreathing. Pada pemeriksaan fisik terdengar penurunan suara napas pada hemitoraks kiri disertai suara bising usus di daerah dada kiri. Foto toraks AP pasca-pemasangan selang nasogastrik (NGT) memperlihatkan elevasi kontur diafragma kiri yang kabur, deviasi trakea ke kanan, serta ujung NGT yang melingkar di dalam hemitoraks kiri. Diagnosis dan penatalaksanaan definitif paling tepat untuk pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Ruptur diafragma kiri dengan herniasi gaster intratorakal; tata laksana definitif fase akut berupa laparotomi eksplorasi untuk reduksi dan jahit primer diafragma",
+        "B": "Tamponade perikardial traumatik akibat robekan atrium; tata laksana definitif berupa perikardiosentesis subxifoid dan torakotomi anterolateral",
+        "C": "Ruptur esofagus distal (sindrom Boerhaave traumatik); tata laksana definitif berupa torakotomi kanan dan pemasangan stent esofagus terlapisi",
+        "D": "Hematotoraks masif kiri akibat laserasi pembuluh interkostal; tata laksana definitif berupa pemasangan selang torakostomi (WSD) 32 Fr segera",
+        "E": "Pneumotoraks ventil kiri akibat barotrauma; tata laksana definitif segera berupa dekompresi jarum di sela iga kelima dan pemasangan WSD"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Ruptur diafragma akibat trauma tumpul terjadi ketika benturan keras meningkatkan gradien tekanan pleuroperitoneal secara mendadak, paling sering mengenai sisi kiri karena sisi kanan dilindungi oleh massa hepar. Herniasi lambung atau lengkung usus ke hemitoraks kiri menimbulkan sesak napas progresif, pergeseran mediastinum ke kontralateral, suara bising usus di dada, serta gambaran patognomonik berupa ujung selang nasogastrik yang melingkar di dalam hemitoraks kiri pada foto toraks. Pada fase akut, pendekatan bedah definitif pilihan adalah laparotomi eksplorasi karena memungkinkan ahli bedah mereduksi organ yang mengalami herniasi, memperbaiki defek diafragma, sekaligus mengevaluasi cedera organ intraabdomen penyerta yang sering terjadi.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Peningkatan mendadak tekanan intraabdomen akibat trauma tumpul merobek hemidiafragma kiri (sisi kanan terlindung hepar) sehingga lambung dan usus masuk ke rongga toraks. Ujung NGT yang melingkar di hemitoraks kiri adalah tanda khas herniasi gaster, dan tata laksana definitif fase akut adalah laparotomi eksplorasi untuk reduksi, pemeriksaan organ abdomen lain, dan penjahitan diafragma.",
+        "B": "SALAH. Tamponade jantung ditandai suara jantung menjauh, distensi vena leher, dan hipotensi tanpa suara bising usus di rongga pleura kiri ataupun posisi NGT intratorakal.",
+        "C": "SALAH. Ruptur esofagus menimbulkan pneumomediastinum dan efusi pleura kiri setelah muntah atau trauma tembus, namun tidak menghasilkan herniasi lambung lengkap dengan lengkungan NGT serta bising usus di hemitoraks.",
+        "D": "SALAH. Hematotoraks masif memang menumpulkan suara napas di basal paru dan menggeser trakea, namun pemasangan WSD sebelum menyingkirkan ruptur diafragma pada kasus ini justru sangat berisiko melubangi lambung yang mengalami herniasi.",
+        "E": "SALAH. Pneumotoraks ventil tidak menyebabkan bising usus terdengar di dada dan tidak akan membuat ujung selang nasogastrik melingkar di dalam hemitoraks kiri."
+      },
+      "nomor": 34
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 24 tahun dilarikan ke rumah sakit setelah menjadi korban pemukulan oleh oknum yang tidak dikenal sekitar 1 jam yang lalu. Pasien tampak gelisah dan sesak napas. Periksaan vital sign TD 100/60, HR 98, RR 28, T afebris. Tampak jejas pada dada kiri, inspeksi paru kiri tertinggal, auskultasi hemithorax sinistra melemah, perkusi hemithorax sinistra redup. Hasil X-Ray thorax sebagai berikut Apakah tatalaksana awal yang tepat ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Plester 3 sisi",
+        "B": "Adhesive plaster strapping",
+        "C": "Needle thoracosintesis",
+        "D": "Thoracotomy",
+        "E": "Water sealed drainage Referensi : UKMPPD Batch Mei 2024 Sesi 1"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hematothorax\nEtiologi\n•Laserasi pemb. darah rongga dada (a. intercostalis/ a.thoracica)\nManifestasi Klinis\n•Dispneu, takipneu, takikardi, disertai tanda syok\nPemeriksaan Fisik Pemeriksaan Fisik\n•Inspeksi : Dada sakit tertinggal/asimetris\n•Palpasi : Fremitus ↓\n•Perkusi : Redup, pada massif sampai costa II\n•Auskultasi : Suara napas menurun\nTatalaksana Tatalaksana\n•ABC → Resusitasi cairan\n•Stabil → WSD\n•Torakotomi, jika:\n•3-5 cc/kgbb/jam dalam 3 jam berturut\n•>5 cc/kg bb dalam 1 jam (>200 cc/jam)\nDapat terjadi\npenekanan pada\njantung\n3B\n\n488\nTatalaksana\n• Volume awal saat thoracostomy >1000\nmL (trauma tajam) atau >1500 mL\n(trauma tumpul)\n• Volume thoracostomy >200 mL/jam\ndalam 3 jam berturut-turut\n• Jejas pada pembuluh darah besar\n• Pericardial tamponade\n• Open pneumothorax\n• Esofageal perforation\n• Emboli udara\nHematothorax\n3B\nTATALAKSANA :\n• Primary survey (ABC)\n• Pemasangan WSD\npada ICS 4/5\nmidaxillary anterior\n• Thoracotomy → indikasi",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tatalaksana awal open pneumothorax",
+        "B": "SALAH. Tatalaksana awal flail chest",
+        "C": "SALAH. Tatalaksana awal tension pneumothorax",
+        "D": "SALAH. Tatalaksana definitif",
+        "E": "BENAR. Water sealed drainage Referensi : UKMPPD Batch Mei 2024 Sesi 1 merupakan jawaban yang paling tepat."
+      },
+      "nomor": 35
+    },
+    {
+      "bidang": "BEDAH - 2",
+      "pertanyaan": "Seorang pria 45 tahun dibawa ke IGD setelah mengalami kecelakaan lalu lintas dengan sepeda motor ketika sedang balapan motor 1 jam lalu. Pasien menggunakan helm, sadar penuh selama perjalanan ke IGD, tidak ada mual dan muntah. Pasien mengeluhkan sulit menggerakkan kedua kaki, disertai kesemutan. Pada pemeriksaan jalan napas bersih, GCS E4M6V5. Pemeriksaan neurologis menunjukkan kekuatan motorik ekstremitas bawah 3/3, fungsi sensori dan propriosepsi baik pada tiap dermatome. Apa tatalaksana farmakologis yang paling tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metilprednisolone 30mg/kgBB/IV bolus selama 15 menit lanjut 5,4mg/kgBB/jam selama 23 jam",
+        "B": "Deksametason 4mg IV setiap 6 jam selama 48 jam",
+        "C": "Infus mannitol 1 g/kg",
+        "D": "Tidak direkomendasikan pemberisan steroid",
+        "E": "Metilprednisolone 30mg/kgBB/IV bolus selama 15 menit lanjut 5,4mg/kgBB/jam selama 47 jam."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trauma Medulla Spinalis\nTrauma pada tulang belakang yang menyebabkan lesi pada medulla spinalis sehingga\nmenimbulkan gangguan neurologis\nGRADE TIPE GANGGUAN\nA Komplit Fungsi motorik dan sensorik sampai S4-5 terganggu\nB Inkomplit sensorik Fungsi sensorik baik\nGangguan motorik sampai segmen sakral S4-5\nC Inkomplit motorik Fungsi motorik terganggu dibawah lesi (<3)\nD Inkomplit motorik Fungsi motorik terganggu di bawah level lesi (≥3)\nE Normal Fungsi sensorik dan motorik baik\nIMPAIRMENT SCALE ASIA\nDefinisi\n3B\n\nTrauma Medulla Spinalis\nPrimary Survey ABCDE\nMetilprednisolone :\n• ≤ 3 jam : Metilprednisolone 30 mg/kgBB/IV (15 menit) dilanjutkan infus 5.4 mg/kgBB/jam\nselama 23 jam\n• 3-8 jam : Metilprednisolone 30 mg/kgBB/IV (15 menit) dilanjutkan infus 5.4 mg/kgBB/jam\nselama 47 jam\n• > 8 jam : tidak direkomendasikan\nTRIPLE MANUVER AIRWAY\n3B",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Metilprednisolone 30mg/kgBB/IV bolus selama 15 menit lanjut 5,4mg/kgBB/jam selama 23 jam merupakan jawaban yang paling tepat.",
+        "B": "SALAH. tidak tepat",
+        "C": "SALAH. tatalaksana peningkatan tekanan intrakranial",
+        "D": "SALAH. bila >8 jam",
+        "E": "SALAH. bila onset 3-8 jam 565"
+      },
+      "nomor": 36
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pekerja bangunan berusia 29 tahun dibawa ke IGD setelah terjatuh mengangkang dari tangga dan perineumnya membentur balok kayu 2 jam lalu. Pasien mengeluhkan nyeri perineum dan tidak mampu berkemih meskipun kandung kemih terasa sangat penuh. Pada pemeriksaan fisik ditemukan tetesan darah di meatus uretra eksterna, vesika urinaria teraba hingga pertengahan simfisis-umbilikus, serta hematom berbentuk kupu-kupu di perineum dan skrotum. Pemeriksaan colok dubur menunjukkan posisi prostat normal dan tidak melayang. Langkah diagnostik dan tata laksana awal apa yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan uretrografi retrograd terlebih dahulu diikuti sistostomi suprapubik bila terbukti ruptur",
+        "B": "Langsung memasang kateter Foley 16 Fr secara hati-hati untuk mengosongkan vesika urinaria",
+        "C": "Melakukan CT sistografi dengan mengisi kontras melalui kateter uretra ukuran kecil",
+        "D": "Mencoba kateterisasi menggunakan kateter silikon berlapis lidokain sebelum pencitraan apa pun",
+        "E": "Melakukan eksplorasi perineum segera untuk uretroplasti anastomosis primer pada jam pertama"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trauma tumpul perineum (straddle injury) sering menjepit uretra pars bulbosa di antara benda tumpul dan simfisis pubis sehingga menimbulkan ruptur uretra anterior. Jika fascia Buck robek, ekstravasasi darah dan urin akan menyebar mengikuti batas fascia Colles membentuk hematom berbentuk kupu-kupu (butterfly hematoma) di perineum, skrotum, hingga dinding abdomen anterior. Kehadiran trias klinis berupa darah di meatus uretra eksterna, ketidakmampuan berkemih, serta distensi buli menjadi kontraindikasi pemasangan kateter uretra secara buta sebelum integritas uretra dinilai dengan uretrografi retrograd (RUG). Pada ruptur parsial maupun total, diversi urin awal yang paling aman adalah sistostomi suprapubik guna mencegah perluasan cedera iatrogenik serta infeksi hematom perineum.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Adanya meatal bleeding, retensi urin, dan hematom kupu-kupu perineum pasca straddle injury merupakan tanda klasik ruptur uretra anterior, sehingga harus dilakukan uretrografi retrograd (RUG) terlebih dahulu dan diversi urin via sistostomi suprapubik bila terkonfirmasi ruptur.",
+        "B": "SALAH. Pemasangan kateter Foley tanpa pencitraan uretra sebelumnya dikontraindikasikan mutlak ketika terdapat darah di meatus uretra eksterna karena dapat mengubah ruptur parsial menjadi ruptur total.",
+        "C": "SALAH. CT sistografi digunakan untuk mengevaluasi ruptur buli setelah integritas uretra dipastikan, bukan sebagai modalitas utama penegakan ruptur uretra.",
+        "D": "SALAH. Pemasangan kateter silikon secara langsung berisiko memperluas laserasi mukosa, menimbulkan false passage, dan memicu infeksi pada hematom perineal.",
+        "E": "SALAH. Eksplorasi dan uretroplasti terbuka segera pada fase akut ruptur uretra tumpul jarang direkomendasikan karena tingginya perdarahan dan edema yang menyulitkan identifikasi jaringan sehat."
+      },
+      "nomor": 37
+    },
+    {
+      "bidang": "BEDAH nurin19001@mail.unpad.ac.id",
+      "pertanyaan": "Seorang pria 27 tahun dibawa ke IGD setelah mengalami kecelakaan dengan posisi jatuh terduduk saat berkuda. Onset trauma 1 jam yang lalu. Pemeriksaan fisik menunjukkan keadaan umum tampak sakit sedang, kesadaran compos mentis, tekanan darah 110/70, denyut nadi 80x/menit, frekuensi napas 18x/menit, suhu 36,6C. Pada pemeriksaan neurologis umum, ditemukan paraparesis, kekuatan motorik ekstremitas bawah 2222/2222, anestesia perianal (+), refleks patella (+). Apakah tatalaksana yang sesuai untuk kondisi pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Metilprednisolon 30 mg/kgBB i.v. bolus 15 menit lanjut infus selama 23 jam dosis 5,4 mg/kgBB/ jam",
+        "B": "Metilprednisolon 30 mg/kgBB i.v. bolus 15 menit lanjut infus selama 48 jam dosis 5,4 mg/kgBB/ jam",
+        "C": "Tidak diberikan steroid",
+        "D": "Metilprednisolon 30 mg/kgBB i.v. bolus 15 menit lanjut infus selama 24 jam dosis 5,4 mg/kgBB/ jam",
+        "E": "Metilprednisolon 30 mg/kgBB i.v. bolus 15 menit lanjut infus selama 47jam dosis 5,4 mg/kgBB/ jam nurin19001@mail.unpad.ac.id"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Trauma pada tulang belakang yang menyebabkan lesi pada medulla spinalis sehingga\nmenimbulkan gangguan neurologis\nGRADE TIPE GANGGUAN\nA Komplit Fungsi motorik dan sensorik sampai S4-5 terganggu\nB Inkomplit sensorik Fungsi sensorik baik\nGangguan motorik sampai segmen sakral S4-5\nC Inkomplit motorik Fungsi motorik terganggu dibawah lesi (<3)\nD Inkomplit motorik Fungsi motorik terganggu di bawah level lesi (≥3)\nE Normal Fungsi sensorik dan motorik baik\nIMPAIRMENT SCALE ASIA\nDefinisi\n3B\nnurin19001@mail.unpad.ac.id\n\nPrimary Survey ABCDE\nMetilprednisolone :\n• ≤ 3 jam : Metilprednisolone 30 mg/kgBB/IV (15 menit) dilanjutkan infus 5.4 mg/kgBB/jam\nselama 23 jam\n• 3-8 jam : Metilprednisolone 30 mg/kgBB/IV (15 menit) dilanjutkan infus 5.4 mg/kgBB/jam\nselama 47 jam\n• > 8 jam : tidak direkomendasikan\nTRIPLE MANUVER AIRWAY\n3B\nnurin19001@mail.unpad.ac.id",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Pada cedera medula spinalis akut dengan onset kurang dari 3 jam (1 jam SMRS), rejimen metilprednisolon sesuai protokol NASCIS adalah bolus IV 30 mg/kgBB selama 15 menit dilanjutkan infus kontinu 5,4 mg/kgBB/jam selama 23 jam (total 24 jam).",
+        "B": "SALAH. Durasi infus lanjutan 48 jam terlalu panjang karena total pemberian pada protokol 48 jam adalah bolus diikuti infus 47 jam (khusus onset 3–8 jam).",
+        "C": "SALAH. Pasien datang dengan onset trauma medula spinalis akut <3 jam (1 jam SMRS) sehingga protokol NASCIS masih memungkinkan pemberian steroid dosis tinggi jika tidak ada kontraindikasi.",
+        "D": "SALAH. Durasi infus kontinu metilprednisolon setelah bolus 15 menit pada protokol terapi 24 jam adalah 23 jam, bukan 24 jam penuh.",
+        "E": "SALAH. Regimen bolus diikuti infus selama 47 jam (total 48 jam) digunakan bila terapi baru dimulai pada rentang onset 3–8 jam pascatrauma, sedangkan pasien ini datang pada onset 1 jam."
+      },
+      "nomor": 38
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 42 tahun dievakuasi dari kebakaran gudang tertutup dan tiba di IGD dengan luka bakar derajat II–III seluas 35% luas permukaan tubuh meliputi wajah, leher anterior, dan dada. Pasien mengeluh suara semakin serak disertai batuk berdahak hitam pekat (sputum karbonaseus), bulu hidung tampak hangus, dan mulai terdengar stridor ringan saat inspirasi. Tanda vital: tekanan darah 118/76 mmHg, nadi 116 kali/menit, napas 26 kali/menit, dan SpO2 pada pulse oximeter terbaca 99% dengan oksigen 15 L/menit. Analisis gas darah menunjukkan pH 7,31, PaO2 210 mmHg, laktat 4,1 mmol/L, dan kadar karboksihemoglobin (COHb) 22%. Apa tindakan tata laksana yang paling tepat saat ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memberikan deksametason intravena dosis tinggi dan mengobservasi ulang jalan napas setiap 30 menit selama resusitasi cairan",
+        "B": "Menunda intubasi karena nilai SpO2 99% membuktikan oksigenasi alveolar dan jaringan pasien masih sepenuhnya adekuat",
+        "C": "Memasang terapi non-invasive positive pressure ventilation (CPAP) dan memberikan epinefrin rasemik nebulisasi terlebih dahulu",
+        "D": "Melakukan intubasi endotrakeal dini saat ini juga sebelum edema supraglotik berkembang menjadi obstruksi jalan napas total",
+        "E": "Melakukan trakeostomi terbuka langsung menembus area leher yang terbakar untuk menghindari manipulasi pita suara"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien luka bakar di ruang tertutup dengan jelaga pada sputum, bulu hidung hangus, dan suara serak yang mulai berubah menjadi stridor merupakan tanda klasik cedera inhalasi termal pada jalan napas atas. Pembacaan pulse oximetry sebesar 99% sering kali menipu pada keracunan karbon monoksida (COHb 22%) karena spektrum absorpsi karboksihemoglobin menyerupai oksihemoglobin, sementara oksigenasi jaringan sebenarnya terganggu berat akibat pergeseran kurva disosiasi oksihemoglobin ke kiri. Pengamanan jalan napas melalui intubasi endotrakeal dini wajib dikerjakan sebelum pemberian bolus cairan luka bakar memperberat edema mukosa supraglotis dan menutup rima glotis sepenuhnya.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Observasi dengan kortikosteroid intravena tidak mampu mencegah atau membalikkan edema jalan napas termal yang berkembang pesat; menunda intubasi hingga timbul sianosis akan berujung pada kegagalan intubasi akibat obstruksi total.",
+        "B": "SALAH. Nilai SpO2 99% pada pulse oximetry konvensional tidak menyingkirkan hipoksemia jaringan karena alat tersebut tidak dapat membedakan oksihemoglobin dari karboksihemoglobin yang menyerap panjang gelombang cahaya serupa.",
+        "C": "SALAH. Pemberian epinefrin nebulisasi dan CPAP berisiko menunda pengamanan jalan napas definitif pada luka bakar inhalasi yang secara klasik mengalami perburukan edema supraglotik masif setelah resusitasi cairan dimulai.",
+        "D": "BENAR. Tanda cedera inhalasi termal (jelaga di orofaring, bulu hidung terbakar, suara serak, dan mulai munculnya stridor) merupakan indikasi mutlak intubasi endotrakeal dini sebelum resusitasi cairan luka bakar memicu edema laring yang menutup jalan napas.",
+        "E": "SALAH. Trakeostomi elektif menembus kulit leher yang terbakar tidak dianjurkan sebagai langkah awal apabila jalan napas masih dapat diamankan melalui intubasi endotrakeal dini dengan teknik laringoskopi yang hati-hati."
+      },
+      "nomor": 39
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Anda adalah seorang dokter yang sedang berjaga di IGD RS Medudu. Pada shift jaga anda, anda mendapatkan pasien dengan penurunan kesadaran yang sebelum kehilangan kesadaran mengeluhkan sangat nyeri di bagian perut. Setelah anda stabilkan tanda vitalnya dan anamnesis keluarga serta pemeriksaan fisis singkat, anda mendapatkan tanda perforasi organ berongga namun terdapat pula tanda herniasi otak. Anda mengkonsultasikan pasien tersebut kepada dokter spesialis bedah konsultan digestif dan dokter spesialis penyakit dalam konsultan gastroenterologi-hepatologi. Kedua dokter tersebut langsung menuju IGD dan sepakat untuk merujuk pasien karena pasien butuh dirawat dan tempat perawatan di RS Medudu yang hanya 275 tempat tidur sudah terisi penuh. Pasien tersebut akhirnya dirujuk ke Rumah Sakit Dudulab yang memiliki tempat perawatan sebanyak 425 tempat tidur dan dokter spesialis saraf konsultan penyakit cerebrovaskular. Pasien dirujuk untuk langsung ditangani oleh beberapa dokter dengan spesialisasi yang berbeda. Berdasarkan skenario di atas, RS Medudu paling mungkin tergolong sebagai ?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Health promotion",
+        "B": "Spesific protection",
+        "C": "Prompt treatment",
+        "D": "Early detection",
+        "E": "Rehabilitation"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami perforasi organ berongga dan herniasi otak yang mengancam nyawa. Penanganan utama adalah stabilisasi ABC, tata laksana TIK, dan rujukan RS berfasilitas ICU oleh dua konsultan (split referral), sementara opsi bergeser dari tingkat pencegahan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Health promotion adalah edukasi sebelum sakit, bukan kegawatdaruratan akut.",
+        "B": "SALAH. Specific protection adalah perlindungan khusus fase prepatogenesis.",
+        "C": "BENAR. Opsi bergeser dari tingkat pencegahan; prompt treatment paling dekat dengan stabilisasi akut, sedangkan soal mengarah ke split referral.",
+        "D": "SALAH. Early detection menapis penyakit stadium dini, bukan gawat darurat.",
+        "E": "SALAH. Rehabilitation berfokus pada pemulihan fungsi setelah fase akut."
+      },
+      "nomor": 40
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang perempuan hamil usia gestasi 26 minggu dievakuasi dari kebakaran rumah akibat pemanas ruangan yang bocor. Di IGD tidak ditemukan luka bakar kulit yang luas (hanya eritema ringan 2% di lengan), pasien sadar penuh tetapi mengeluhkan nyeri kepala berdenyut, mual, dan pusing. Pulse oximetry jari terbaca 98% pada udara ruang, frekuensi nadi 108 kali/menit, dan detak jantung janin 168 kali/menit. Pemeriksaan ko-oksimetri darah arteri menunjukkan kadar karboksihemoglobin (COHb) sebesar 22% dengan pH 7,36. Bagaimanakah interpretasi dan tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Memulangkan pasien dengan observasi rawat jalan karena SpO2 98% menandakan tidak ada hipoksemia maternal maupun janin",
+        "B": "Menunda terapi oksigen tambahan karena kadar COHb 22% hanya membutuhkan pemantauan selama ibu masih sadar penuh",
+        "C": "Memberikan oksigen kanul nasal 4 L/menit selama 4 jam karena afinitas CO terhadap hemoglobin janin lebih rendah daripada hemoglobin dewasa",
+        "D": "Memberikan oksigen 100% aliran tinggi segera dan mempersiapkan terapi oksigen hiperbarik karena COHb ≥15–20% pada kehamilan berisiko hipoksia janin berat",
+        "E": "Melakukan seksio sesarea darurat segera sebelum terapi oksigen karena oksigen konsentrasi tinggi bersifat teratogenik pada usia kehamilan 26 minggu"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Karbon monoksida (CO) memiliki afinitas 200–250 kali lebih tinggi daripada oksigen terhadap hemoglobin dewasa, sedangkan hemoglobin janin (HbF) mengikat CO bahkan lebih erat lagi dan melepaskannya jauh lebih lambat dari sirkulasi fetal. Pulse oximetry konvensional memberikan pembacaan tinggi palsu (98%) karena tidak dapat membedakan panjang gelombang oksihemoglobin dengan karboksihemoglobin, sehingga konfirmasi wajib menggunakan analisis gas darah ko-oksimetri. Pada ibu hamil, ambang indikasi terapi oksigen hiperbarik (HBO) jauh lebih rendah dibandingkan populasi umum—yakni kadar COHb ≥15–20%, adanya gejala neurologis ibu, atau tanda gawat janin—karena HBO mempercepat disosiasi CO dari hemoglobin maternal dan fetal hingga waktu paruh sekitar 20–30 menit.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pulse oximetry standar tidak mampu membedakan oksihemoglobin (O2Hb) dari karboksihemoglobin (COHb) karena panjang gelombang serapannya hampir identik, sehingga SpO2 98% tidak menyingkirkan keracunan karbon monoksida yang fatal bagi janin.",
+        "B": "SALAH. Meskipun afinitas CO terhadap hemoglobin ibu sekitar 200–250 kali lipat oksigen, hemoglobin janin (HbF) mengikat CO lebih kuat lagi dan eliminasinya dari darah janin berlangsung jauh lebih lambat, sehingga janin mengalami hipoksia berat meski gejala ibu tampak ringan.",
+        "C": "SALAH. Pemberian oksigen aliran rendah (kanul nasal 4 L/menit) hanya sedikit mempercepat waktu paruh eliminasi COHb (dari ~4–5 jam pada udara ruang), yang terlalu lambat untuk mencegah cedera hipoksik permanen pada janin.",
+        "D": "BENAR. Pada kehamilan, keracunan CO mengancam janin secara disproporsional karena HbF memiliki afinitas lebih tinggi terhadap CO, kurva disosiasi oksihemoglobin bergeser ke kiri, dan klirens CO dari sirkulasi janin sangat lambat. Ibu hamil dengan gejala neurologis (nyeri kepala, pusing, kebingungan) atau kadar COHb ≥15–20% merupakan indikasi kuat pemberian oksigen 100% segera dan rujukan terapi oksigen hiperbarik (HBO) yang menurunkan waktu paruh COHb hingga ~20–30 menit.",
+        "E": "SALAH. Seksio sesarea darurat tanpa stabilisasi oksigenasi ibu terlebih dahulu dan di luar indikasi obstetri akut saat usia gestasi 26 minggu berisiko kematian neonatal ekstrem, sedangkan resusitasi oksigenasi intrauterin melalui ibu adalah prioritas utama."
+      },
+      "nomor": 41
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 27 tahun terjatuh dari atap setinggi 5 meter dalam posisi terduduk. Saat diperiksa, kesadaran kompos mentis dengan kekuatan motorik tungkai kanan 3/5 dan kiri 4/5, penurunan sensasi di bawah dermatom L1, serta retensi urin. CT-scan torakolumbal menunjukkan fraktur kominutif korpus vertebra L1 disertai retropulsi fragmen tulang yang menyumbat 55% lumen kanal spinal (burst fracture). Pemeriksaan MRI memperlihatkan terputusnya kontinuitas ligamentum supraspinosum, ligamentum interspinosum, dan kapsul sendi faset pada level tersebut. Berdasarkan sistem skor TLICS, berapa total skor dan rekomendasi terapi yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Skor TLICS 5; diindikasikan stabilisasi operatif dan dekompresi kanal spinal",
+        "B": "Skor TLICS 6; dapat dipertimbangkan pemasangan ortosis dengan pemantauan ketat",
+        "C": "Skor TLICS 4; dipilih terapi konservatif menggunakan korset TLSO selama 12 minggu",
+        "D": "Skor TLICS 8; direkomendasikan dekompresi bedah dan stabilisasi kolumna vertebralis",
+        "E": "Skor TLICS 7; cukup dilakukan fiksasi posterior perkutan tanpa dekompresi kanal spinal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sistem klasifikasi TLICS (Thoracolumbar Injury Classification and Severity Score) memandu keputusan terapi pada trauma torakolumbal berdasarkan tiga pilar penilaian: morfologi fraktur, integritas kompleks ligamentum posterior (PLC), dan status neurologis pasien. Fraktur burst memberikan 2 poin, ruptur PLC yang terkonfirmasi MRI memberikan 3 poin, dan defisit neurologis inkomplit (termasuk sindrom kauda ekuina atau medula inkomplit) memberikan 3 poin karena memiliki potensi pemulihan tinggi apabila segera didekompresi. Nilai total ≤3 diarahkan ke terapi non-operatif, nilai 4 berada di zona abu-abu yang bergantung pada pertimbangan klinis, sedangkan nilai ≥5 merupakan indikasi kuat pembedahan. Pada kasus dengan total skor 8, stabilisasi instrumentasi bedah disertai dekompresi kanal spinal mutlak diperlukan untuk mencegah perburukan defisit neurologis dan deformitas kifotik lanjut.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Skor 5 bukan nilai yang tepat karena integritas kompleks ligamentum posterior (PLC) yang mengalami ruptur menyumbang 3 poin dan defisit neurologis inkomplit juga menyumbang 3 poin.",
+        "B": "SALAH. Nilai 6 hanya tercapai bila salah satu komponen bernilai lebih rendah (misalnya cedera kompresi biasa atau kerusakan PLC yang masih meragukan), padahal seluruh variabel telah dikonfirmasi jelas.",
+        "C": "SALAH. Dengan skor TLICS di atas 4, penatalaksanaan non-operatif dengan pemasangan ortosis TLSO tidak adekuat karena tulang belakang tidak stabil dan kompresi medula tetap berlangsung.",
+        "D": "BENAR. Skor TLICS dihitung dari penjumlahan morfologi burst fracture (2 poin), ruptur kompleks ligamentum posterior/PLC (3 poin), dan defisit neurologis inkomplit (3 poin) dengan total skor 8, yang secara tegas mengindikasikan dekompresi dan stabilisasi bedah.",
+        "E": "SALAH. Nilai 7 akan muncul apabila morfologi cedera dinilai sebagai fraktur kompresi sederhana (1 poin), sedangkan fraktur kominutif dengan retropulsi fragmen ke kanal spinal adalah fraktur burst (2 poin)."
+      },
+      "nomor": 42
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "No. 149 Seorang laki-laki, 37 tahun, dibawa ke IGD setelah ditemukan terlempar dari motor sejaku 1 meter. Pasien menggunakan helm, dada kiri terbentur aspal, dan ingat seluruh kejadian kecelakaan. Saat ini pasien mengeluh sesak dan dada kiri terasa nyeri. Pemeriksaan fisik didapatkan TD 100/70, N 110x/menit, RR 25x/menit, SpO2 89%, JVP 5 - 2 cmH2O. Status lokalis pada thorax sinistra didapatkan jejas terbuka+, ekspansi lebih tinggi, perkusi hipersonor, auskultasi SDV menurun. Apa diagnosis dan tatalaksana yang tepat pada pasien?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Cardiac tamponade; pericardiocentesis",
+        "B": "Tension pneumothorax; needle decompression",
+        "C": "Hemothorax; WSD",
+        "D": "Flail chest; open thoracotomy",
+        "E": "Open pneumothorax; plester 3 sisi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien trauma tumpul/terbuka toraks dengan luka terbuka di dinding dada kiri, hipersonor, suara napas vesikuler menurun, desaturasi, serta JVP normal mengalami open pneumothorax (sucking chest wound). Defek pada dinding dada memungkinkan udara atmosfer keluar-masuk rongga pleura secara bebas sehingga mengganggu tekanan negatif intratoraks dan menurunkan ekspansi paru efektif. Tatalaksana kegawatdaruratan awal adalah menutup luka dengan kasa steril oklusif berperekat tiga sisi agar berfungsi sebagai katup satu arah, sebelum dilanjutkan pemasangan water seal drainage (WSD) dan penutupan luka definitif.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Tamponade jantung secara klasik ditandai oleh trias Beck berupa hipotensi, peningkatan JVP, dan suara jantung menjauh, bukan hipersonor dan penurunan suara napas unilateral.",
+        "B": "SALAH. Tension pneumothorax umumnya disertai syok obstruktif berat, peningkatan JVP, serta deviasi trakea ke sisi sehat tanpa penekanan pada luka dinding dada terbuka.",
+        "C": "SALAH. Hemotoraks disebabkan oleh akumulasi darah di rongga pleura sehingga pada pemeriksaan perkusi terdengar redup, bukan hipersonor.",
+        "D": "SALAH. Flail chest ditandai oleh fraktur multipel tulang iga yang menimbulkan gerakan pernapasan paradoksal dan krepitasi pada palpasi dinding dada.",
+        "E": "BENAR. Adanya jejas terbuka pada dinding toraks disertai sesak, perkusi hipersonor, penurunan suara dasar vesikuler, dan JVP normal sesuai dengan open pneumothorax yang ditatalaksana awal menggunakan plester 3 sisi."
+      },
+      "nomor": 43
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 37 tahun dibawa ke IGD setelah mengalami KLL 1 jam yang lalu. Pasien mengalami penurunan kesadaran dan tampak sesak. Pemeriksaan tanda vital TD 90/60 mmHg, HR 98x/menit, RR 28x/menit, suhu 36,5’C. Pada pemeriksaan fisik didapatkan pengembangan thoraks asimetris, stem fremitus menurun pada hemithorax dextra dan perkusi hipersonor, tampak distensi dari vena jugularis. Apakah tatalaksana awal yang harus diberikan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pasang IV line",
+        "B": "Pemberian oksigen via nasal canule",
+        "C": "Torakostomi",
+        "D": "Needle decompression",
+        "E": "Pemasangan WSD"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien trauma toraks dengan sesak napas, hipotensi (90/60 mmHg), distensi vena jugularis, asimetri dinding dada, penurunan fremitus, dan perkusi hipersonor pada hemitoraks kanan mengalami kegawatdaruratan tension pneumothorax. Peningkatan tekanan positif intrapleura mendorong mediastinum ke sisi kontralateral, menekan jantung serta vena kava sehingga menimbulkan syok obstruktif yang mengancam nyawa. Tata laksana awal penyelamat nyawa yang harus segera dikerjakan tanpa menunggu foto toraks adalah needle decompression (pada ICS II garis midklavikula atau ICS IV–V garis aksilaris anterior sesuai pedoman ATLS terbaru), kemudian dilanjutkan pemasangan WSD/tube thoracostomy.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemasangan jalur intravena merupakan bagian dari resusitasi sirkulasi, namun dekompresi rongga pleura harus segera dilakukan terlebih dahulu untuk menyelamatkan nyawa pada tension pneumothorax.",
+        "B": "SALAH. Pemberian oksigen via kanul nasal tidak memadai untuk mengatasi kolaps paru masif dan gangguan aliran balik vena akibat peningkatan tekanan intrapleura.",
+        "C": "SALAH. Torakostomi (pemasangan chest tube) merupakan tindakan lanjutan setelah kondisi syok obstruktif segera diatasi dengan dekompresi jarum darurat.",
+        "D": "BENAR. Penurunan kesadaran, sesak berat, hipotensi, pengembangan toraks asimetris, fremitus menurun, perkusi hipersonor hemitoraks kanan, dan distensi vena jugularis merupakan tanda klasik tension pneumothorax yang membutuhkan needle decompression segera.",
+        "E": "SALAH. Pemasangan Water Sealed Drainage (WSD) adalah tata laksana definitif untuk mengevakuasi udara pleura setelah dilakukan dekompresi jarum emergensi di ruang gawat darurat."
+      },
+      "nomor": 44
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 75 tahun datang ke IGD karena tidak bisa berkemih disertai riwayat pancaran urin melemah sejak bertahun-tahun. Kreatinin serum saat masuk adalah 5,1 mg/dL, kalium 5,9 mEq/L, dan USG menunjukkan hidronefrosis bilateral dengan distensi buli berat. Setelah dipasang kateter Foley, keluar urin awal sebanyak 1.900 mL. Dalam 4 jam berikutnya, produksi urin mencapai 380–420 mL/jam secara konstan, tekanan darah turun dari 150/90 menjadi 95/60 mmHg, nadi meningkat menjadi 116 x/menit, dan pasien tampak letargis. Manakah penjelasan patofisiologi serta tata laksana yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Menjepit (klem) kateter Foley setiap 30 menit karena diuresis disebabkan oleh perdarahan vena mukosa buli mendadak",
+        "B": "Memberikan furosemid intravena untuk mempercepat eliminasi sisa ureum yang menyumbat tubulus ginjal",
+        "C": "Mengganti cairan IV sebesar 50–75% dari volume output urin per jam dengan pemantauan elektrolit ketat akibat diuresis osmotik urea dan disfungsi tubulus",
+        "D": "Menghentikan seluruh cairan intravena dan membiarkan diuresis fisiologis mereda secara spontan tanpa penggantian cairan",
+        "E": "Menjadwalkan hemodialisis darurat karena pasien mengalami gagal ginjal akut fase oliguria yang memburuk"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Post-obstructive diuresis (POD) didefinisikan sebagai produksi urin melebihi 200 mL/jam selama minimal 2 jam berturut-turut (atau > 3.000 mL/24 jam) setelah pembebasan obstruksi saluran kemih bilateral atau pada ginjal soliter. Patofisiologinya bersifat multifaktorial, terutama dipicu oleh efek diuresis osmotik akibat akumulasi urea saat obstruksi, kelebihan natrium dan cairan, serta hilangnya gradien osmotik medula dan penurunan ekspresi kanal akuaporin-2 di duktus kolektivus. Meskipun awalnya bersifat fisiologis untuk membuang retensi cairan dan zat terlarut, POD patologis terus berlanjut melampaui euvolemia sehingga menimbulkan deplesi volume berat, hipotensi, hipokalemia, hiponatremia atau hipernatremia, dan kolaps sirkulasi. Penggantian cairan intravena yang dihitung terukur (50–75% dari keluaran urin jam sebelumnya) menggunakan cairan sesuai kadar natrium serum mencegah kelebihan cairan sekaligus menjaga perfusi organ.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Klem kateter secara intermiten setelah poliuria sudah berlangsung tidak menghentikan diuresis osmotik maupun kerusakan tubulus yang mendasarinya, serta berisiko memperpanjang uropati obstruktif; pemantauan cairanlah yang utama.",
+        "B": "SALAH. Pemberian furosemid pada pasien yang sedang mengalami diuresis masif disertai hipotensi dan penurunan kesadaran akan memperparah syok hipovolemik dan gangguan elektrolit berat.",
+        "C": "BENAR. Pasien mengalami post-obstructive diuresis akibat diuresis osmotik urea yang tertimbun serta gangguan kemampuan pemekatan tubulus/natriuresis; terapi utamanya adalah penggantian cairan IV terkontrol sebesar 50–75% dari output urin per jam sambil memantau natrium, kalium, dan status volume.",
+        "D": "SALAH. Pemberian cairan secara bebas tanpa koreksi elektrolit maupun pemantauan output berjam-jam dapat memicu dehidrasi iatrogenik jika tidak seimbang, atau edema paru jika terlalu agresif pada pasien lansia.",
+        "E": "SALAH. Hemodialisis darurat tidak diindikasikan saat ini karena obstruksi baru saja terbebas dan mekanisme diuresis akan membersihkan urea serta kalium secara fisiologis asalkan volume intravaskular terjaga."
+      },
+      "nomor": 45
+    },
+    {
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria berusia 57 tahun datang ke IGD dengan keluhan nyeri ulu hati yang menjalar ke lengan kiri sejak 1 jam yang lalu. Nyeri tidak berkurang dengan istirahat, nyeri disertai keringat dingin. Pasien juga merasa lemas dan sesak. Riw merokok sejak 20 tahun yang lalu. Pemeriksaan fisik tanda vital TD: 80/60 mmHg, HR: 90x/mnt, RR: 25x/mnt, t: 36,4°C, SpO2 97%. Pemeriksaan foto thorax tidak ada kelainan dan dari hasil EKG didapatkan gambaran seperti berikut. Sebelum dirujuk, pasien diberikan terapi awal. Manakah salah satu terapi yang harus diberikan pada pasien sebagai tatalaksana awal?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Nitrogliserin 5 mg",
+        "B": "Nitrat sublingual 5 mg",
+        "C": "Oksigen nasal canul",
+        "D": "Aspirin 320 mg",
+        "E": "Clopidogrel 80 mg"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami sindrom koroner akut disertai hipotensi (TD 80/60 mmHg) akibat syok kardiogenik atau infark ventrikel kanan. Pada kondisi hipotensi dan SpO2 97%, nitrat dikontraindikasikan dan oksigen tidak rutin diberikan. Terapi awal yang aman dan wajib segera diberikan adalah aspirin kunyah 320 mg sembari resusitasi hemodinamik.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nitrogliserin dikontraindikasikan pada hipotensi (TD 80/60 mmHg) dan dosis sublingualnya bukan 5 mg.",
+        "B": "SALAH. Nitrat sublingual dikontraindikasikan pada sindrom koroner akut dengan tekanan darah sistolik di bawah 90 mmHg.",
+        "C": "SALAH. Oksigen tidak rutin diberikan pada sindrom koroner akut bila SpO2 masih 90% atau lebih.",
+        "D": "BENAR. Aspirin loading 160-320 mg kunyah wajib segera diberikan sebagai terapi awal suspek sindrom koroner akut.",
+        "E": "SALAH. Dosis loading clopidogrel pada sindrom koroner akut adalah 300-600 mg, bukan 80 mg."
+      },
+      "nomor": 46
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang petani berusia 40 tahun dibawa ke IGD 4 jam setelah digigit ular berwarna cokelat dengan motif berlian pada pergelangan kaki kirinya di perkebunan. Pasien mengeluhkan nyeri lokal dan pembengkakan progresif hingga mencapai lutut, disertai ekimosis luas, bula hemoragik, dan gusi berdarah spontan. Uji 20-minute Whole Blood Clotting Test (20WBCT) menunjukkan darah tetap cair tidak membeku, kadar fibrinogen 55 mg/dL, dan trombosit 42.000/µL. Pada pemeriksaan ekstremitas, pulsasi arteri dorsalis pedis teraba jelas dengan sinyal Doppler trifasik kuat, SpO2 ibu jari kaki 98%, dan pengukuran tekanan kompartemen tungkai bawah menunjukkan 18 mmHg (tekanan diastolik pasien 90 mmHg). Apakah langkah tatalaksana paling tepat pada pasien ini?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Transfusi Fresh Frozen Plasma (FFP) dan trombosit masif tanpa SABU disertai pemasangan torniket ketat di paha atas untuk menahan penyebaran bisa",
+        "B": "Fasiotomi kompartemen tungkai bawah segera di kamar operasi karena bengkak progresif menuju lutut dan elevasi ekstremitas 60 derajat",
+        "C": "Pemberian Serum Anti Bisa Ular (SABU) polivalen IV segera disertai imobilisasi ringan tungkai bawah tanpa tindakan fasiotomi dini maupun insisi luka",
+        "D": "Insisi silang pada bekas taring untuk mengeluarkan sisa bisa disertai pemberian asam traneksamat IV dosis tinggi sebagai pengganti SABU",
+        "E": "Pemberian heparin dosis profilaksis untuk menghentikan koagulasi intravaskular konsumsi (VICC) sambil mengobservasi 20WBCT ulang 12 jam lagi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gigitan ular berbisa famili Viperidae (seperti ular tanah atau viper hijau) kaya akan metaloproteinase dan enzim prokoagulan mirip trombin yang memicu Venom-Induced Consumption Coagulopathy (VICC), yang secara klinis dikonfirmasi melalui uji pembekuan darah 20 menit (20WBCT tidak membeku), penurunan fibrinogen, serta perdarahan mukosa. Pembengkakan subkutan masif akibat kerusakan endotel sering menyerupai sindrom kompartemen (pseudo-compartment syndrome), padahal tekanan intrakompartemen masih dalam batas aman (18 mmHg dengan perfusi arteri kuat). Oleh karena itu, prioritas mutlak adalah pemberian antivenom (SABU) IV segera untuk menetralkan bisa dan memulihkan koagulopati, serta menghindari fasiotomi prematur, insisi luka, maupun torniket yang hanya memicu perdarahan fatal.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian FFP atau trombosit tanpa menetralkan bisa ular dengan SABU tidak efektif karena faktor koagulasi yang ditransfusikan akan segera dikonsumsi kembali oleh enzim prokoagulan bisa viper (venom-induced consumption coagulopathy), sedangkan pemasangan torniket proksimal dilarang karena memperberat iskemia dan nekrosis lokal.",
+        "B": "SALAH. Melakukan fasiotomi dini ketika tekanan kompartemen tidak meningkat bermakna (18 mmHg, delta-P = 72 mmHg) dan pasien sedang mengalami koagulopati konsumsi berat (fibrinogen 55 mg/dL, 20WBCT gagal membeku) akan memicu perdarahan bedah tak terkendali tanpa indikasi medis yang benar.",
+        "C": "BENAR. Pembengkakan hebat disertai bula hemoragik dan koagulopati (20WBCT gagal membeku, fibrinogen rendah, trombositopenia) pascagigitan ular famili Viperidae terjadi akibat toksin hemotoksik dan enzim prokoagulan (VICC). Pada kondisi ini sering terjadi pseudo-compartment syndrome (tekanan kompartemen normal 18 mmHg, pulsasi Doppler kuat, delta-P adekuat), sehingga tatalaksana utama adalah pemberian Serum Anti Bisa Ular (SABU) polivalen IV segera dan imobilisasi netral; fasiotomi sebelum koreksi koagulopati dengan SABU dikontraindikasikan karena risiko perdarahan masif fatal.",
+        "D": "SALAH. Insisi silang maupun pengisapan luka gigitan ular secara mutlak dikontraindikasikan karena meningkatkan nekrosis jaringan lokal, risiko infeksi anaerob, dan mempercepat absorpsi sistemik tanpa mengeluarkan bisa dalam jumlah bermakna.",
+        "E": "SALAH. Antikoagulan seperti heparin tidak efektif mengatasi koagulopati konsumsi akibat toksin ular (thrombin-like enzymes dalam bisa viper bekerja langsung membelah fibrinogen tanpa jalur koagulasi fisiologis yang dihambat antitrombin-heparin) dan justru memicu perdarahan intrakranial atau gastrointestinal fatal."
+      },
+      "nomor": 47
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 36 tahun dibawa ke IGD akibat luka tembak di hemitoraks kiri. Saat tiba, tekanan darah 74/42 mmHg, nadi 138 kali/menit, napas 30 kali/menit, perkusi hemitoraks kiri pekak, dan suara napas kiri menghilang. Dokter segera memasang dua akses intravena besar, mengaktifkan protokol transfusi masif 1:1:1, dan memasang chest tube kiri yang langsung mengalirkan 1.650 mL darah merah gelap. Dalam dua jam berikutnya di ruang resusitasi, produksi darah dari selang dada masih terus mengalir sebanyak 280 mL setiap jamnya dan tekanan darah tetap sulit dipertahankan (78/48 mmHg) meskipun transfusi darah hangat terus diberikan. Tindakan definitif paling tepat selanjutnya adalah...",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan klem pada chest tube kiri selama 1 jam untuk menciptakan efek tamponade alami di rongga pleura guna menghentikan perdarahan",
+        "B": "Melanjutkan observasi di ruang resusitasi selama 6 jam sambil memberikan asam traneksamat dosis berulang hingga drainase berhenti sendiri",
+        "C": "Menunda tindakan bedah dan membawa pasien untuk pemeriksaan CT angiografi toraks guna memastikan apakah perdarahan berasal dari arteri interkostalis atau aorta",
+        "D": "Melepas chest tube yang terpasang dan menggantinya dengan selang ukuran lebih kecil di sela iga ke-2 agar tekanan pleura tetap terjaga",
+        "E": "Segera mempersiapkan torakotomi anterolateral emergensi di kamar operasi sembari melanjutkan transfusi masif berimbang 1:1:1 dan autotranfusi bila tersedia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Hematotoraks masif didefinisikan menurut ATLS sebagai akumulasi cepat darah sebanyak lebih dari 1.500 mL atau sepertiga volume darah pasien di dalam rongga pleura. Indikasi torakotomi eksplorasi emergensi mencakup keluarnya darah inisial >=1.500 mL sesaat setelah pemasangan selang dada, atau perdarahan berkelanjutan >=200 mL/jam selama 2–4 jam disertai kebutuhan transfusi darah berulang untuk menjaga stabilitas hemodinamik. Selang dada tidak boleh diklem karena darah yang terperangkap tidak akan memberikan efek tamponade yang efektif pada rongga pleura yang luas, melainkan hanya memperparah gangguan ventilasi dan venous return.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Melakukan klem pada selang dada pada hematotoraks masif berbahaya karena darah yang terus keluar akan menekan mediastinum dan tidak mampu menghentikan perdarahan arteri interkostalis atau pembuluh darah besar.",
+        "B": "SALAH. Pemberian asam traneksamat sebagai terapi tunggal dan observasi 6 jam melanggar indikasi pembedahan darurat pada perdarahan toraks masif yang secara hemodinamik tetap tidak stabil.",
+        "C": "SALAH. CT angiografi toraks memerlukan pemindahan pasien dari ruang resusitasi dan hanya dikerjakan bila pasien stabil secara hemodinamik; pasien dengan syok refrakter harus langsung masuk kamar operasi.",
+        "D": "SALAH. Mengganti chest tube ke sisi anterior tanpa indikasi malposisi tidak akan menghentikan sumber perdarahan intratoraks yang berasal dari laserasi pembuluh darah besar atau parenkim paru.",
+        "E": "BENAR. Pengeluaran darah awal melebihi 1.500 mL melalui chest tube disertai perdarahan berlanjut >200 mL/jam selama 2 jam pertama dengan syok refrakter merupakan indikasi mutlak torakotomi eksplorasi emergensi."
+      },
+      "nomor": 48
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 34 tahun korban tabrak lari tiba di IGD dengan jejas memar di kuadran kanan atas abdomen, konjungtiva anemis, dan akral dingin basah. Tekanan darah awal 74/46 mmHg, nadi 134 kali/menit, laju napas 30 kali/menit, dan GCS 13. Setelah pemberian 2 unit PRC dan 500 mL kristaloid hangat, tekanan darah sempat naik sebentar lalu turun kembali ke 70/40 mmHg. Pemeriksaan eFAST menunjukkan cairan bebas masif pada kantung Morison, ruang splenorenal, dan kavum pelvis, tanpa temuan pneumotoraks atau efusi perikardial. Langkah penatalaksanaan paling tepat berikutnya adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera memindahkan pasien ke ruang radiologi untuk CT abdomen dengan kontras guna memetakan derajat cedera organ padat",
+        "B": "Melanjutkan resusitasi dengan tambahan 2 liter kristaloid dan memulai dopamin dosis tinggi sebelum merencanakan tindakan bedah",
+        "C": "Melakukan laparotomi eksplorasi cito di kamar operasi sambil meneruskan protokol transfusi masif secara simultan",
+        "D": "Melakukan Diagnostic Peritoneal Lavage (DPL) di tempat tidur untuk membedakan darah segar dengan perforasi saluran cerna",
+        "E": "Memasang kateter vena sentral lalu menunggu hasil serial hemoglobin dan foto polos abdomen tiga posisi untuk konfirmasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dalam algoritme trauma abdomen tumpul, hasil eFAST positif disertai ketidakstabilan hemodinamik yang menetap setelah resusitasi awal (non-responder) menuntut intervensi bedah segera. Penundaan demi pencitraan lanjutan seperti CT scan pada pasien yang masih terus mengalami perdarahan aktif intraabdomen secara langsung meningkatkan mortalitas. Oleh karena itu, pasien harus langsung dibawa ke kamar operasi untuk laparotomi eksplorasi (atau damage control laparotomy) sembari melanjutkan resusitasi hemostatik berbasis produk darah.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Membawa pasien syok non-responder ke ruang CT scan merupakan kesalahan kritis yang berisiko menyebabkan henti jantung akibat penundaan kontrol perdarahan definitif.",
+        "B": "SALAH. Bolus cairan berlebih pada perdarahan masif yang gagal merespons transfusi awal hanya mengencerkan faktor pembekuan, menurunkan suhu tubuh, dan melepas bekuan darah awal.",
+        "C": "BENAR. Pasien dengan syok hemoragik yang gagal merespons resusitasi awal (non-responder) disertai bukti hemoperitoneum pada eFAST memiliki indikasi mutlak untuk segera menjalani laparotomi eksplorasi guna menghentikan perdarahan secara bedah.",
+        "D": "SALAH. Diagnostic Peritoneal Lavage tidak memberi nilai tambah karena eFAST sudah membuktikan adanya cairan bebas masif di rongga peritoneum pada pasien yang tidak stabil.",
+        "E": "SALAH. Pemeriksaan foto polos abdomen dan toraks tidak mengubah keputusan bedah darurat dan hanya membuang waktu berharga saat perdarahan intraabdomen berlangsung masif."
+      },
+      "nomor": 49
+    },
+    {
+      "bidang": "BEDAH - 1",
+      "pertanyaan": "Seorang laki-laki berusia 20 tahun diantar ambulance ke IGD setelah mengalami kecelakaan 1 jam yang lalu. Pasien datang dengan gelisah dan tidak dapat diajak berbicara. Pemeriksaan fisik ditemukan GCS pasien E2V2M3 dan terdapat hematom pada area cervical dan beberapa lokasi pada wajah. Dokter mendengar suara snoring pada pasien. Apakah tatalaksana awal pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Head tilt Chin Lift",
+        "B": "Pemberian Oksigen",
+        "C": "Pemasangan IV Line",
+        "D": "Jaw Trust",
+        "E": "Suction"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Primary Survey\nAIRWAY & C-SPINE CONTROL\nPenilaian\n•Patensi jalan napas\n•Ada tidaknya\nhambatan pada jalan\nnapas\nTatalaksana\n•Terapi O2\n•Triple manuver airway\n•Definite airway\nBREATHING & VENTILATION\nPenilaian\n•Look\n•Listen\n•Feel\nTatalaksana\n•Terapi O2\n•Dekompresi (jika\nterdapat peningkatan\ntekanan)\n•Bantuan ventilator\nCIRCULATION & BLEEDING CONTROL\nPenilaian\n•Tanda vital\n•Warna dan suhu kulit\n•Hemodinamik\n•Perdarahan (terbuka\natau terselubung)\nTatalaksana\n•Kontrol perdarahan\n•Resusitasi cairan\nDISABILITY\nPenilaian\n•GCS\n•Status neurologis\nTatalaksana\n•Cegah terjadinya\nsecondary injury\nEXPOSURE\nBuka baju pasien,\nlihat ada\ntidaknya luka\natau jejas\nCegah\nhipotermia\n\nGangguan Airway\n• Adanya cairan atau material semisolid di jalan\nnapas → tatalaksana dengan suctionGurgling\n• Faring tertutup sebagian (oleh soft palate atau\nepiglottis) → tatalaksana dengan OPASnoring\n• Suara yang dihasilkan akibat spasme laring\n(sering terjadi pada trauma inhalasi) →\ntatalaksana dengan intubasi\nCrowing\n\nAirway Manoeuvre\nPrecautions : Precautions :\n• Jejas di atas clavicula\n• Trauma maxilofacial\n• Jatuh dari ketinggian >5 m\nHead Tilt Jaw Thrust\nChin Lift",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. tidak tepat, dapat dilakukan pada kasus tidak curiga pada trauma cervical",
+        "B": "SALAH. tidak tepat",
+        "C": "SALAH. tidak tepat, dapat dilakukan ketika airway dan breathing clear atau dilakukan secara bersama",
+        "D": "BENAR. Jaw Trust merupakan jawaban yang paling tepat.",
+        "E": "SALAH. tidak tepat, dapat dilakukan pada pasien dengan suara napas gurgling"
+      },
+      "nomor": 50
+    },
+    {
+      "bidang": "Bedah",
+      "pertanyaan": "Seorang wanita usia 24 tahun datang ke IGD RS tipe B dengan keluhan sesak sesaat setelah KLL dan dada tertusuk pecahan kaca mobil. Pada pemeriksaan tanda vital TD 70/50mmHg, Nadi 122x/m, RR 20x/m, suhu 36,8oC. Pada inspeksi thorax didapatkan adanya pecahan kaca besar yang menancap pada thorax anterior linea midclavicula pada intercostae 3 dengan perdarahan, tampak adanya permbesaran vena pada leher. Pada palpasi tidak ada dinding dada yang tertinggal, pada perkusi tampak redup pada area hemithorax kiri, dan pada auskultasi suara nafas vesicular tidak ada kelainan, namun suara jantung terdengar menjauh. Apakah tatalaksana awal yang tepat untuk pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Berikan oksigen dan lakukan penjahitan luka",
+        "B": "Primary survey, resusitasi cairan dengan kristaloid bolus 500cc dan perikardiosintesis dengan tuntunan USG",
+        "C": "Transfusi darah",
+        "D": "Berikan antinyeri dan rujuk",
+        "E": "Berikan oksigen 12 lpm, resusitasi cairan dan lakukan penjahitan luka"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada kasus Bedah ini, jawaban yang paling tepat adalah B (Primary survey, resusitasi cairan dengan kristaloid bolus 500cc dan perikardiosintesis dengan tuntunan USG). Gambaran klinis dan temuan pemeriksaan pada skenario secara spesifik mendukung pilihan Primary survey, resusitasi cairan dengan kristaloid bolus 500cc dan perikardiosintesis dengan tuntunan USG dibandingkan keempat pilihan distraktor lainnya sesuai standar kompetensi dokter Indonesia.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Berikan oksigen dan lakukan penjahitan luka kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "B": "BENAR. Primary survey, resusitasi cairan dengan kristaloid bolus 500cc dan perikardiosintesis dengan tuntunan USG merupakan jawaban yang paling tepat dan sesuai dengan temuan utama pada skenario kasus ini.",
+        "C": "SALAH. Transfusi darah kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "D": "SALAH. Berikan antinyeri dan rujuk kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini.",
+        "E": "SALAH. Berikan oksigen 12 lpm, resusitasi cairan dan lakukan penjahitan luka kurang tepat dan tidak sesuai dengan gambaran klinis maupun indikasi utama pada kasus ini."
+      },
+      "nomor": 51
+    },
+    {
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Ny. M usia 32 tahun dibawa ke IGD RS dengan keluhan sesak napas tiba- tiba sejak 5 menit SMRS. Keluhan disertai lemas dan gelisah. Diketahui pasien baru saja tersengat serangga saat bekerja di kebun. Pemeriksaan tanda-tanda vital didapatkan TD 80/50, HR 120, RR 30, suhu 36,5, Pada pemeriksaan fisik tampak urtikaria di sekitar bekas sengatan. Apa tatalaksana awal yang tepat pada pasien di atas?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Oksigenasi",
+        "B": "Pemberian epinefrin IM",
+        "C": "Infus RL",
+        "D": "Infus NaCl 0,9%",
+        "E": "Pemberian difenhidramin IV Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club Study Club"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami syok anafilaksis yang ditandai sesak napas akut, hipotensi (TD 80/50 mmHg), takikardia, dan urtikaria sesaat setelah tersengat serangga. Reaksi hipersensitivitas tipe I yang dimediasi IgE memicu degranulasi sel mast masif sehingga terjadi vasodilatasi sistemik, peningkatan permeabilitas vaskular, dan bronkokonstriksi. Tatalaksana awal paling utama yang harus segera diberikan adalah injeksi epinefrin intramuskular pada otot vastus lateralis paha, disertai oksigenasi dan resusitasi cairan kristaloid.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Oksigenasi merupakan terapi suportif penting pada syok anafilaksis, namun tidak dapat menggantikan epinefrin sebagai terapi awal penyelamat nyawa.",
+        "B": "BENAR. Epinefrin intramuskular (0,3-0,5 mg pada paha anterolateral) adalah tatalaksana awal lini pertama pada syok anafilaksis untuk mengatasi hipotensi, bronkospasme, dan pelepasan mediator sel mast.",
+        "C": "SALAH. Infus ringer laktat bersifat suportif untuk memperbaiki perfusi jaringan dan bukan obat utama untuk membalikkan vasokonstriksi dan bronkokonstriksi anafilaksis.",
+        "D": "SALAH. Pemberian cairan kristaloid NaCl 0,9% dilakukan untuk resusitasi volume setelah atau bersamaan dengan injeksi epinefrin, bukan sebagai pilihan pertama tunggal.",
+        "E": "SALAH. Difenhidramin adalah antihistamin H1 sebagai terapi lini kedua untuk meredakan urtikaria dan pruritus, bukan untuk mengatasi syok anafilaksis secara cepat."
+      },
+      "nomor": 52
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 73 tahun dengan riwayat nyeri punggung progresif dan penurunan berat badan 10 kg dalam 4 bulan dibawa ke IGD karena kelemahan kedua tungkai mendadak sejak 10 jam lalu dan tidak bisa berkemih. Pemeriksaan neurologis menemukan paraparesis kekuatan motorik 2/5, hipestesia dari setinggi umbilikus ke bawah, serta refleks patela meningkat. Colok dubur mendeteksi prostat membesar, keras, bernodul, dan terfiksasi pada jaringan sekitar, dengan PSA serum 210 ng/mL. Langkah penanganan emergensi awal apakah yang paling tepat dilakukan?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Segera menyuntikkan agonis GnRH (leuprolid) tunggal agar kadar testosteron langsung turun dalam 24 jam",
+        "B": "Memasang kateter Foley, memberikan analgesik tramadol, dan menjadwalkan foto polos lumbosakral esok hari",
+        "C": "Menjadwalkan biopsi prostat elektif terlebih dahulu untuk konfirmasi patologi sebelum terapi apa pun diberikan",
+        "D": "Memberikan deksametason intravena dosis tinggi segera disertai MRI vertebra torakolumbal cito untuk evaluasi dekompresi",
+        "E": "Memulai kemoterapi docetaxel intravena cito disertai hidrasi alkali di ruang rawat inap"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Metastatic spinal cord compression (MSCC) merupakan kegawatdaruratan onkologi yang sering ditemukan pada adenokarsinoma prostat lanjut akibat metastasis osteoblastik maupun massa jaringan lunak di korpus vertebra. Trias gejala berupa nyeri punggung progresif, kelemahan ekstremitas bawah dengan level sensorik jelas (seperti dermatom T10 setinggi umbilikus), serta disfungsi sfingter (retensi urin) menuntut pemberian kortikosteroid dosis tinggi (deksametason IV) seketika untuk menekan edema vasogenik medula spinalis, diikuti MRI seluruh kolumna vertebra cito. Pemberian agonis GnRH secara langsung sebagai monoterapi dikontraindikasikan pada situasi ini karena merangsang reseptor hipofisis secara paradoks dan menyebabkan lonjakan testosteron (flare phenomenon) yang memperberat kompresi saraf. Dekompresi bedah atau radioterapi cito bersama blokade androgen cepat tanpa flare (seperti antagonis GnRH atau orkidektomi bilateral) harus segera dikoordinasikan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian agonis GnRH tunggal (leuprolid) tanpa antiandrogen pendahulu akan memicu lonjakan testosteron sementara (testosterone flare) dalam 1–2 minggu pertama yang dapat memperbesar tumor tulang belakang dan memperparah defisit neurologis permanen.",
+        "B": "SALAH. Pemasangan kateter saja dan pemeriksaan foto polos vertebra tidak memiliki sensitivitas memadai untuk menilai penekanan medula spinalis dan menunda terapi steroid penyelamat fungsi saraf.",
+        "C": "SALAH. Menunggu hasil biopsi prostat elektif sebelum memberikan steroid dan melakukan pencitraan medula spinalis akan menyebabkan paralisis ireversibel pada sindrom kompresi medula spinalis.",
+        "D": "BENAR. Kelemahan kedua tungkai akut, batas sensorik setinggi umbilikus (T10), dan retensi urin pada pasien suspek kuat Ca prostat lanjut merupakan tanda kompresi medula spinalis metastatik (MSCC), yang menuntut pemberian deksametason IV dosis tinggi segera dan MRI vertebra cito untuk dekompresi.",
+        "E": "SALAH. Kemoterapi docetaxel bukan tata laksana kegawatdaruratan akut pada kompresi medula spinalis karena efek sitoreduktifnya terlalu lambat untuk mencegah nekrosis jaringan saraf."
+      },
+      "nomor": 53
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 46 tahun dirawat di ICU pasca-laparotomi trauma hepar dan kolon dengan penutupan fasia primer. Dalam 12 jam terakhir pasien telah mendapat total 9 liter kristaloid dan 8 unit PRC. Saat ini produksi urin merosot menjadi 10 mL/jam meskipun CVP terbaca 18 mmHg, tekanan puncak inspirasi ventilator melonjak dari 22 menjadi 41 cmH2O, dan tekanan darah turun ke 80/50 mmHg tanpa perbaikan setelah bolus cairan tambahan. Pengukuran tekanan intravesika akhir ekspirasi pada posisi supinasi menunjukkan angka 27 mmHg. Diagnosis dan tindakan definitif segera pada pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan dekompresi abdomen bedah segera dengan membuka kembali penutupan fasia serta menerapkan metode open abdomen (temporary abdominal closure)",
+        "B": "Menambahkan infus furosemid dosis tinggi kontinyu untuk mengatasi oliguria refrakter yang tidak responsif terhadap peninggian CVP",
+        "C": "Memberikan tantangan cairan koloid 1 liter secara cepat untuk meningkatkan preload jantung dan mendorong produksi urin di atas 30 mL/jam",
+        "D": "Menaikkan PEEP ventilator secara bertahap hingga 18 cmH2O guna merekrut alveoli yang kolaps akibat peninggian diafragma bilateral",
+        "E": "Memasang kateter dialisis segera sambil memantau serial kreatinin dan tekanan intravesika tiap 6 jam sebelum memutuskan tindakan bedah"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Abdominal Compartment Syndrome (ACS) didefinisikan sebagai peningkatan tekanan intraabdomen menetap di atas 20 mmHg yang disertai onset baru disfungsi atau kegagalan organ. Pada pasien pasca-resusitasi kristaloid masif dan penutupan fasia primer, edema usus dan akumulasi cairan menyebabkan tekanan intravesika melonjak hingga 27 mmHg, yang menekan vena kava inferior (menurunkan aliran balik vena dan menyebabkan hipotensi meski CVP tampak tinggi secara semu), mendesak diafragma ke atas (menaikkan tekanan puncak jalan napas), serta mengurangi perfusi ginjal (oliguria). Pengobatan definitif satu-satunya pada ACS derajat IV adalah dekompresi laparotomi segera dan penutupan abdomen sementara (open abdomen).",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Tekanan intravesika >20 mmHg (di sini 27 mmHg, derajat IV) yang disertai disfungsi organ baru—yakni gagal ginjal oligurik, peningkatan tekanan puncak jalan napas (41 cmH2O), serta hipotensi refrakter—memenuhi kriteria Abdominal Compartment Syndrome (ACS). Terapi definitifnya adalah dekompresi abdomen bedah segera diikuti temporary abdominal closure.",
+        "B": "SALAH. Furosemid dosis tinggi tidak dapat memulihkan perfusi ginjal ketika arteri dan vena renalis terkompresi mekanis oleh tekanan intraabdomen di atas 25 mmHg; diuresis paksa malah memperburuk hipovolemia efektif.",
+        "C": "SALAH. Bolus cairan tambahan pada kondisi IAP 27 mmHg justru meningkatkan edema dinding usus dan tekanan intraabdomen lebih tinggi lagi tanpa memperbaiki curah jantung yang terhambat akibat kompresi vena kava inferior.",
+        "D": "SALAH. PEEP tinggi memang memperbaiki oksigenasi pada ARDS, tetapi pada ACS peningkatan tekanan intratorakal akibat PEEP tambahan justru menekan aliran balik vena lebih berat dan memperburuk hipotensi.",
+        "E": "SALAH. Menunggu hasil kreatinin atau foto polos tidak diperlukan karena diagnosis ACS ditegakkan dari kombinasi IAP dan kegagalan organ klinis akut; penundaan dekompresi memicu kegagalan multiorgan yang fatal."
+      },
+      "nomor": 54
+    },
+    {
+      "bidang": "Muskuloskeletal dan Endokrin",
+      "pertanyaan": "Seorang anak usia 12 tahun datang ke IGD dengan luka terbuka pada tungkai kanan setelah terjatuh dari motor 1 jam yang lalu. Airway clear, breathing 25x/menit, circulation TD 90/60 mmHg HR 120x/menit pendarahan aktif (+). Pada pemeriksaan status lokalis didapatkan fraktur terbuka tibialis dextra, periosteal stripping luas. Sensari nyeri (+) pulsasi arteri dorsalis pedis (+). Apakah tatalaksana awal yang diberikan pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Imobilisasi",
+        "B": "Antibiotik IV",
+        "C": "Resusitasi cairan",
+        "D": "Antitetanus",
+        "E": "Reduksi terbuka"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Anak dengan fraktur terbuka tibia dekstra dan periosteal stripping luas mengalami perdarahan aktif yang bermanifestasi sebagai syok hipovolemik (hipotensi 90/60 mmHg dan takikardia 120 x/menit). Sesuai prinsip penatalaksanaan trauma gawat darurat (ABCDE ATLS), gangguan pada komponen Circulation harus segera ditangani sebagai prioritas pertama setelah Airway dan Breathing dipastikan aman. Tatalaksana awal adalah pemasangan akses intravena berdiameter besar untuk resusitasi cairan kristaloid (NaCl 0,9% atau Ringer laktat 20 mL/kgBB pada anak) disertai penekanan langsung untuk menghentikan perdarahan aktif sebelum debridement, antibiotik IV, dan stabilisasi fraktur.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Imobilisasi (pembidaian) dilakukan setelah masalah jalan napas, pernapasan, dan stabilisasi sirkulasi (syok) tertangani sesuai prinsip prioritas ATLS.",
+        "B": "SALAH. Antibiotik intravena memang penting pada fraktur terbuka untuk mencegah osteomielitis, tetapi resusitasi sirkulasi pada pasien syok merupakan prioritas lebih awal.",
+        "C": "BENAR. Pasien mengalami fraktur terbuka tibia dengan perdarahan aktif dan tanda syok hemoragik (TD 90/60 mmHg, nadi 120 x/menit), sehingga sesuai prinsip ABCDE ATLS prioritas awal adalah kontrol perdarahan dan resusitasi cairan intravena.",
+        "D": "SALAH. Pemberian profilaksis antitetanus merupakan bagian dari penanganan luka terbuka yang dilakukan setelah kondisi hemodinamik pasien teratasi.",
+        "E": "SALAH. Reduksi terbuka dan fiksasi definitif di kamar operasi hanya boleh dikerjakan setelah resusitasi cairan berhasil menstabilkan kondisi hemodinamik pasien."
+      },
+      "nomor": 55
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 41 tahun datang ke IGD dengan keluhan nyeri punggung bawah mendadak yang menjalar ke kedua tungkai setelah mengangkat galon air 12 jam lalu. Pasien mengeluhkan area bokong, perineum, dan paha bagian dalam terasa kebas saat duduk serta belum dapat berkemih sejak kemarin malam. Pemeriksaan fisik menunjukkan kekuatan dorsofleksi ibu jari kaki kiri 2/5, refleks Achilles kiri menghilang, tonus sfingter ani menurun drastis pada colok dubur, serta residu urin pasca-kateterisasi awal sebanyak 520 mL. Langkah penanganan paling krusial yang menentukan prognosis pemulihan fungsi sfingter pasien ini adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Pemeriksaan MRI lumbosakral emergensi diikuti tindakan dekompresi bedah dalam waktu kurang dari 24–48 jam",
+        "B": "Terapi konservatif berupa tirah baring, NSAID intravena, dan fisioterapi bertahap selama 2 minggu",
+        "C": "Pemasangan kateter urin menetap serta evaluasi ulang status neurologis secara serial setiap 24 jam",
+        "D": "Pemberian metilprednisolon intravena dilanjutkan injeksi steroid epidural dalam 72 jam",
+        "E": "Pemeriksaan elektromiografi tungkai bawah untuk memetakan tingkat kerusakan radiks saraf sebelum operasi elektif"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Sindrom kauda ekuina merupakan kegawatdaruratan bedah ortopedi akibat kompresi radiks saraf lumbosakral di bawah konus medularis, paling sering dipicu oleh herniasi nukleus pulposus (HNP) sentral masif pada segmen L4–L5 atau L5–S1. Manifestasi khas meliputi disfungsi miksi berupa retensi urin dengan volume residu tinggi atau inkontinensia luapan (overflow), baal di area pelana (saddle anesthesia), hipotonia sfingter ani, serta defisit sensorimotorik lower motor neuron (LMN) yang asimetris di kedua tungkai. Penegakan diagnosis cepat melalui MRI lumbosakral emergensi harus segera diikuti tindakan dekompresi bedah (laminektomi dan diskektomi) dalam rentang waktu kurang dari 24 hingga 48 jam sejak awitan gejala. Keterlambatan dekompresi melampaui batas waktu tersebut berkaitan erat dengan gangguan kontrol kandung kemih, saluran cerna, dan disfungsi seksual yang menetap.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "BENAR. Retensi urin dengan residu besar, saddle anesthesia, penurunan tonus sfingter ani, dan defisit radikuler pasca-mengangkat beban berat merupakan sindrom kauda ekuina yang memerlukan konfirmasi MRI emergensi serta dekompresi bedah segera (<24–48 jam) untuk mengoptimalkan pemulihan fungsi miksi dan defekasi.",
+        "B": "SALAH. Observasi dan terapi analgetik-fisioterapi hanya berlaku untuk radikulopati lumbar tanpa tanda bahaya (red flags), dan sangat berbahaya pada sindrom kauda ekuina yang bersifat emergensi bedah.",
+        "C": "SALAH. Pemasangan kateter saja hanya mengatasi retensi urin secara mekanis tanpa membebaskan radiks saraf kauda ekuina dari kompresi iskemik yang ireversibel.",
+        "D": "SALAH. Injeksi steroid epidural tidak menghilangkan efek massa mekanis akibat herniasi diskus sentral masif dan menunda pembedahan akan memperburuk risiko inkontinensia permanen.",
+        "E": "SALAH. Pemeriksaan elektromiografi dan rehabilitasi elektif tidak berguna dalam fase akut kegawatdaruratan kompresi mekanis dan menyebabkan keterlambatan dekompresi melewati jendela emas bedah."
+      },
+      "nomor": 56
+    },
+    {
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Seorang pria usia 46 tahun diantar keluarganya ke IGD RS dengan keluhan penurunan kesadaran sejak 4 jam lalu. Keluhan disertai demam tinggi sejak 3 hari lalu, sesak napas dan batuk. Pemeriksaan fisik didapatkan GCS 13, TD 70/46 mmHg, HR 125x/menit, RR 28x/menit, T 39.0oC, pada paru-paru ditemukan rhonki. T ekanan darah tidak naik meskipun telah diresusitasi cairan. Pemeriksaan laboratorium darah didapatkan Hb 11.5 mg/dL, leukosit 28.000/µL, trombosit 180.000/µL. Apakah tatalaksana pilihan pertama untuk mengatasi hipotensi pada pasien tersebut?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Dopamin",
+        "B": "Resusitasi cairan",
+        "C": "Epinefrin",
+        "D": "Norepinefrin",
+        "E": "Dobutamin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Jawaban yang tepat adalah B (Resusitasi cairan). Ringkasan klinis: Y our Lifelong Learning Partner futuredoctorindonesia.com SEPSIS K L A S I F I K A S I SEPSIS 3B Sepsis ;  Disfungsi organ yang mengancam nyawa, yang disebabkan oleh disregulasi respon tubuh terhadap infeksi. ;  Fokus infeksi + qSOF A ≥ 2 Sumber : ;  The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). ;  Prema Putra, Made. Pendekatan Sepsis dengan Skor SOFA. 2018. CDK-267/ vol. 45 no. 8 th. 2018. Kriteria qSOF A Poin ;  Laju pernapasan ≥ 22x/menit 1 ;",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Dopamin kurang tepat karena Open Fracture Grade IIIA Ukuran luka >10 cm, fraktur kominutif.",
+        "B": "BENAR. Resusitasi cairan merupakan pilihan yang paling sesuai dengan temuan klinis dan penatalaksanaan kasus ini.",
+        "C": "SALAH. Epinefrin kurang tepat karena Open Fracture Grade IIIB Ukuran luka >10 cm, fraktur kominutif, skin coverage (-).",
+        "D": "SALAH. Norepinefrin kurang tepat karena Open Fracture Grade IIIC Ukuran luka >10 cm, fraktur kominutif, skin coverage (-), vascular injury (+).",
+        "E": "SALAH. Dobutamin kurang tepat karena Open Fracture Grade II Ukuran luka > 1 cm, fraktur sederhana."
+      },
+      "nomor": 57
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang laki-laki berusia 22 tahun jatuh dari lantai 2 dan pinggang kanannya menghantam tepi beton. Di IGD tampak hematuria makroskopik serta nyeri ketok sudut kostovertebra kanan. Setelah resusitasi awal, tanda vital stabil dengan tekanan darah 118/74 mmHg dan nadi 92 kali/menit. CT abdomen dengan kontras fase portal dan fase ekskretori (menit ke-10) memperlihatkan laserasi korteks ginjal kanan sedalam 2,5 cm menembus sistem kolektif disertai ekstravasasi kontras urin di ruang perinefrik (AAST derajat IV), sementara seluruh fragmen parenkim masih tampak viabel dan pedikel vaskular utuh. Penatalaksanaan yang paling tepat adalah?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Melakukan nefrektomi total cito melalui insisi transperitoneal untuk mencegah pembentukan urinoma terinfeksi dan perdarahan ulang",
+        "B": "Melakukan eksplorasi bedah segera pada fasia Gerota guna menjahit secara primer robekan kaliks dan korteks ginjal kanan tersebut",
+        "C": "Melakukan angiografi selektif arteri renalis kanan segera diikuti embolisasi koil untuk menutup seluruh area korteks yang mengalami laserasi",
+        "D": "Menjalankan tatalaksana non-operatif dengan tirah baring, pemantauan ketat, serta pemasangan DJ stent ureter bila ekstravasasi menetap atau timbul urinoma simtomatik",
+        "E": "Melepaskan seluruh kateter uretra untuk mengurangi risiko infeksi asendens dan membiarkan pasien berkemih spontan dengan diuretik ringan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Mayoritas cedera ginjal tumpul, termasuk derajat IV dengan laserasi sistem kolektif dan ekstravasasi urin, berhasil ditatalaksana secara non-operatif selama hemodinamik pasien stabil dan pedikel vaskular utama tidak mengalami avulsi. Membuka fasia Gerota secara bedah pada kondisi stabil justru merusak efek tamponade retroperitoneal alami dan meningkatkan angka nefrektomi secara signifikan. Dengan tirah baring, antibiotik profilaksis bila terindikasi, hidrasi, serta diversi urin internal menggunakan double-J (DJ) stent atau drainase perkutan jika timbul urinoma yang menetap atau terinfeksi, sebagian besar kebocoran sistem kolektif dapat menutup spontan.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Nefrektomi total cito tidak diindikasikan pada pasien stabil dengan parenkim yang masih viabel dan pedikel utuh, karena menghilangkan fungsi ginjal sehat secara permanen tanpa alasan mendesak.",
+        "B": "SALAH. Eksplorasi langsung ke ruang retroperitoneal ginjal pada kondisi stabil sering melepaskan tamponade fasia Gerota yang sudah terbentuk dan justru memicu perdarahan masif yang berakhir pada nefrektomi tak terhindarkan.",
+        "C": "SALAH. Embolisasi hanya ditujukan bila ada perdarahan vaskular aktif (contrast blush atau pseudoaneurisma) pada ginjal; kasus ini menampakkan ekstravasasi urin (sistem kolektif) tanpa perdarahan arteri aktif.",
+        "D": "BENAR. Trauma ginjal AAST derajat IV dengan ekstravasasi urin tetapi hemodinamik stabil dan parenkim viabel ditangani secara non-operatif dengan pemantauan ketat serta diversi urin internal (pemasangan DJ stent ureter) bila ekstravasasi berlanjut atau memicu urinoma bergejala.",
+        "E": "SALAH. Pengangkatan kateter Foley justru menghambat aliran bebas urin dari buli-buli dan meningkatkan tekanan intrarenal yang memperparah kebocoran ekstravasasi di ruang perinefrik."
+      },
+      "nomor": 58
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 71 tahun dengan riwayat fibrilasi atrium yang rutin mengonsumsi warfarin dibawa ke IGD setelah terjatuh dari tangga dan dada kanannya membentur sudut meja. Pasien tampak pucat, berkeringat dingin, tekanan darah 72/44 mmHg, frekuensi nadi 118 kali/menit ireguler, frekuensi napas 30 kali/menit, dan SpO2 87%. Pada pemeriksaan fisik didapatkan vena jugularis tampak datar/kolaps, deviasi trakea ringan ke kiri, perkusi hemitoraks kanan terdengar pekak dari basal hingga apeks, serta suara napas sisi kanan menghilang total sedangkan sisi kiri vesikuler normal. Hasil pemeriksaan awal menunjukkan INR 4,2. Apa kesimpulan diagnosis dan langkah tata laksana awal yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Diagnosis paling mungkin adalah hematotoraks masif kanan; segera pasang chest tube lalu berikan furosemid intravena untuk mengurangi kongesti vaskular paru",
+        "B": "Diagnosis paling mungkin adalah tension pneumothorax kanan; segera lakukan dekompresi jarum di ICS 2 linea midklavikularis kanan tanpa memasang infus terlebih dahulu",
+        "C": "Diagnosis paling mungkin adalah hematotoraks masif kanan; segera lakukan resusitasi volume simultan melalui dua jalur besar, pasang chest tube kaliber besar (28–32 Fr), serta berikan 4-factor PCC dan vitamin K intravena",
+        "D": "Diagnosis paling mungkin adalah tamponade jantung; lakukan perikardiosentesis subxiphoid cito sambil menunda pemasangan selang dada hingga hasil INR keluar",
+        "E": "Diagnosis paling mungkin adalah hematotoraks masif kanan; pasang chest tube kecil 14 Fr lalu berikan protamin sulfat intravena untuk membalikkan efek warfarin"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Membedakan hematotoraks masif dari tension pneumothorax sangat krusial selama survei primer karena keduanya dapat menggeser trakea ke arah kontralateral dan menghilangkan suara napas unilateral. Pada hematotoraks masif, perkusi hemitoraks terdengar pekak (dullness) dan vena jugularis tampak datar akibat syok hipovolemik berat, sedangkan tension pneumothorax menghasilkan perkusi hipersonor serta distensi vena leher akibat syok obstruktif murni. Dekompresi rongga pleura pada hematotoraks masif harus dikerjakan menggunakan selang torakostomi berdiameter besar (28–32 Fr) secara beriringan dengan resusitasi volume agar pelepasan tekanan intratoraks tidak menjatuhkan pasien ke dalam henti jantung hipovolemik, sembari membalikkan efek warfarin menggunakan 4-factor PCC dan vitamin K.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Pada hematotoraks masif, pemasangan chest tube tanpa terlebih dahulu membangun akses resusitasi volume dapat memicu syok dekompresi mendadak, sementara menunda resusitasi dengan diuretik justru memperburuk syok hipovolemik.",
+        "B": "SALAH. Dekompresi jarum di ICS 2 tidak efektif mengevakuasi darah beku maupun cair dalam jumlah besar dan tidak memperbaiki hipovolemia berat pada hematotoraks masif.",
+        "C": "BENAR. Gambaran perkusi pekak dengan suara napas menghilang serta vena jugularis yang kolaps (datar) khas untuk hematotoraks masif; tata laksana terbaik adalah resusitasi cairan/darah simultan sebelum atau beriringan dengan pemasangan chest tube kaliber besar (28–32 Fr) serta pembalikan antikoagulan segera.",
+        "D": "SALAH. Temuan vena jugularis datar, suara napas sisi kanan menghilang total, dan perkusi pekak kanan secara tegas menyingkirkan tamponade jantung maupun tension pneumothorax sebagai penyebab primer.",
+        "E": "SALAH. Pemberian protamin sulfat hanya menetralkan unfractionated heparin, sedangkan pasien mengonsumsi warfarin sehingga pembalikan efek antikoagulan yang tepat adalah 4-factor prothrombin complex concentrate (PCC) ditambah vitamin K intravena."
+      },
+      "nomor": 59
+    },
+    {
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang wanita berusia 28 tahun pengemudi mobil dengan sabuk pengaman mengalami tabrakan frontal tepat setelah menunda berkemih selama 3 jam. Ia datang dengan nyeri perut bawah hebat, distensi abdomen ringan, bising usus menurun, dan gross hematuria. Hasil laboratorium menunjukkan kreatinin serum meningkat tajam menjadi 2,6 mg/dL meskipun fungsi ginjal sebelumnya normal. Setelah ruptur uretra disingkirkan, CT sistografi menggunakan 350 mL kontras memperlihatkan ekstravasasi kontras bebas yang mengelilingi lekukan-lekukan usus hingga mencapai sulkus parakolika. Apakah tata laksana definitif yang paling tepat?",
+      "gambar_soal": "",
+      "opsi": {
+        "A": "Manajemen konservatif dengan pemasangan kateter Foley 20 Fr selama 14 hari tanpa pembedahan",
+        "B": "Laparotomi eksplorasi segera disertai debridemen dan penjahitan robekan buli dua lapis",
+        "C": "Pemasangan sistostomi suprapubik perkutaneus dan evaluasi sistografi ulang 7 hari kemudian",
+        "D": "Pemasangan drain peritoneal perkutan dipandu USG tanpa menjahit dinding kandung kemih",
+        "E": "Pemberian antibiotik spektrum luas dan observasi serial selama 48 jam di ruang ICU"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Ruptur buli intraperitoneal klasik terjadi akibat trauma tumpul abdomen bawah—seperti benturan sabuk pengaman—saat kandung kemih terisi penuh sehingga terjadi peningkatan tekanan intravesika mendadak yang merobek kubah (dome) buli sebagai titik terlemah. Kebocoran urin ke dalam rongga peritoneum menyebabkan reabsorpsi kreatinin dan urea melintasi membran peritoneum sehingga menghasilkan peningkatan kreatinin serum palsu (pseudo-renal failure), nyeri difus, dan distensi abdomen. Pada CT sistografi dengan distensi adekuat (minimal 300–350 mL kontras), ruptur intraperitoneal tampak sebagai kontras yang melingkupi lekukan-lekukan usus (outlining bowel loops) dan mengisi sulkus parakolika. Berbeda dengan tipe ekstraperitoneal, ruptur buli intraperitoneal hampir tidak pernah sembuh spontan dan mutlak memerlukan eksplorasi bedah segera serta repair dua lapis.",
+      "gambar_pembahasan": "",
+      "alasan_opsi": {
+        "A": "SALAH. Manajemen konservatif dengan kateter Foley saja dikhususkan bagi ruptur buli ekstraperitoneal tanpa komplikasi, sedangkan ruptur intraperitoneal berisiko tinggi menimbulkan peritonitis urinaria, ileus, dan sepsis jika tidak dijahit.",
+        "B": "BENAR. Ekstravasasi kontras yang membatasi lekukan usus dan mengisi sulkus parakolika merupakan gambaran patognomonik ruptur buli intraperitoneal, yang membutuhkan laparotomi eksplorasi segera dan penjahitan dinding buli dua lapis.",
+        "C": "SALAH. Sistostomi suprapubik tanpa perbaikan robekan dome buli tidak mencegah kebocoran urin berlanjut ke dalam rongga peritoneum.",
+        "D": "SALAH. Pemasangan drain peritoneal saja tanpa menutup defek pada dinding buli tidak menyelesaikan sumber kebocoran dan meningkatkan angka mortalitas akibat sepsis intraabdomen.",
+        "E": "SALAH. Antibiotik spektrum luas dan observasi tanpa pembedahan pada ruptur buli intraperitoneal merupakan kesalahan fatal karena urin yang bocor ke peritoneum dapat memicu sepsis dan peritonitis kimiawi berat."
+      },
+      "nomor": 60
+    }
+  ]
+}
