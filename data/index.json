@@ -1749,6 +1749,105 @@
     "durasi_per_soal_detik": 60
   },
   {
+    "file": "ujian_komprehensif_april_2024.json",
+    "id": "ujian-komprehensif-april-2024",
+    "judul": "UJIAN KOMPREHENSIF APRIL 2024",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 150,
+    "durasi_menit": 150,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_april_2025.json",
+    "id": "ujian-komprehensif-april-2025",
+    "judul": "UJIAN KOMPREHENSIF APRIL 2025",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 100,
+    "durasi_menit": 100,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_januari_2024.json",
+    "id": "ujian-komprehensif-januari-2024",
+    "judul": "UJIAN KOMPREHENSIF JANUARI 2024",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 150,
+    "durasi_menit": 150,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_januari_2025.json",
+    "id": "ujian-komprehensif-januari-2025",
+    "judul": "UJIAN KOMPREHENSIF JANUARI 2025",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 130,
+    "durasi_menit": 130,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_juli_2024.json",
+    "id": "ujian-komprehensif-juli-2024",
+    "judul": "UJIAN KOMPREHENSIF JULI 2024",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD - Ujian Komprehensif Juli 2024 (Nomor 41-60)",
+    "jumlah_soal": 150,
+    "durasi_menit": 150,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_juli_2025.json",
+    "id": "ujian-komprehensif-juli-2025",
+    "judul": "Ujian Komprehensif Juli 2025",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 100,
+    "durasi_menit": 100,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_oktober_2023.json",
+    "id": "ujian-komprehensif-oktober-2023",
+    "judul": "Ujian Komprehensif Oktober 2023",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD - Ujian Komprehensif Oktober 2023 (Batch 1: Soal 1-20 dari 150 soal unik)",
+    "jumlah_soal": 153,
+    "durasi_menit": 153,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_oktober_2024.json",
+    "id": "ujian-komprehensif-oktober-2024",
+    "judul": "Ujian Komprehensif Oktober 2024",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 150,
+    "durasi_menit": 150,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "ujian_komprehensif_oktober_2025.json",
+    "id": "ujian-komprehensif-oktober-2025",
+    "judul": "Ujian Komprehensif Oktober 2025",
+    "sumber": "Umum",
+    "tipe": "CBT",
+    "deskripsi": "Paket latihan soal UKMPPD",
+    "jumlah_soal": 100,
+    "durasi_menit": 100,
+    "durasi_per_soal_detik": 60
+  },
+  {
     "file": "ukdi_ukdicorner_ekunci_nov2025.json",
     "id": "ukdi-ukdicorner-ekunci-nov2025",
     "judul": "Kompilasi E-Kunci Lintas Stase — UKDI Corner (Nov 2025)",
