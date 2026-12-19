@@ -1,4 +1,4 @@
-const CACHE_NAME = "ukmppd-cbt-v2";
+const CACHE_NAME = "ukmppd-cbt-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -7,7 +7,9 @@ const CORE_ASSETS = [
   "./manifest.json",
   "./data/packs_bundle.js",
   "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/icon-512.png",
+  "./icons/logo-light.png",
+  "./icons/logo-dark.png"
 ];
 
 self.addEventListener("install", (event) => {
