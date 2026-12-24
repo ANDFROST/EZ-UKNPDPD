@@ -275,6 +275,17 @@
     "durasi_per_soal_detik": 60
   },
   {
+    "file": "bank_soal_ukmppd_respirologi__100_soal_.json",
+    "id": "ukmppd_respirologi_100_soal",
+    "judul": "Bank Soal UKMPPD Respirologi (100 Soal)",
+    "sumber": "Umum",
+    "tipe": "Stase",
+    "deskripsi": "Paket gabungan lengkap 100 soal UKMPPD bidang Pulmonologi & Respirasi hasil konversi dan audit klinis dari e-Soal Kunci UKMPPD Respirologi.pdf. Seluruh 5 gambar foto toraks asli (nomor 19, 20, 24, 70, dan 98) telah disematkan dalam format Base64. Kunci jawaban seimbang A–E (masing-masing 20 soal / 20%), panjang opsi proporsional, tipografi dan kunci keliru telah diperbaiki.",
+    "jumlah_soal": 100,
+    "durasi_menit": 100,
+    "durasi_per_soal_detik": 60
+  },
+  {
     "file": "boostmed_to_premium_1.json",
     "id": "boostmed-to-premium-1",
     "judul": "Try Out Premium 1 UKMPPD — BoostMED",
@@ -591,6 +602,17 @@
     "deskripsi": "Try Out UKMPPD 2 Medsense Batch IV November 2024 lengkap dengan kunci jawaban, alasan opsi, dan pembahasan resmi.",
     "jumlah_soal": 28,
     "durasi_menit": 28,
+    "durasi_per_soal_detik": 60
+  },
+  {
+    "file": "post_test_pulmonologi_intensif_batch_nov_2026.json",
+    "id": "posttest_pulmonologi_intensif_nov2026",
+    "judul": "Post Test Pulmonologi Intensif Batch Nov 2026",
+    "sumber": "Umum",
+    "tipe": "Stase",
+    "deskripsi": "Paket latihan 30 soal UKMPPD bidang Pulmonologi & Respirasi hasil konversi dan audit klinis dari Post Test Pulmonologi Intensif Batch Nov 2026 (Mediko.id / Wayground), dengan kunci jawaban seimbang A–E (masing-masing 20%), panjang opsi homogen, dan perbaikan tipografi/inkonsistensi naskah sumber.",
+    "jumlah_soal": 30,
+    "durasi_menit": 30,
     "durasi_per_soal_detik": 60
   },
   {
