@@ -798,9 +798,14 @@
       </div>
 
       <div class="px-5 sm:px-6 py-3.5 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex flex-wrap items-center justify-between gap-2">
-        <button type="button" id="btn-export-edited-json" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 cursor-pointer">
-          Unduh .json
-        </button>
+        <div class="flex items-center gap-2">
+          <button type="button" id="btn-export-edited-json" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 cursor-pointer">
+            Unduh .json
+          </button>
+          <button type="button" id="btn-delete-pack" class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-600 dark:text-rose-400 text-xs font-semibold px-3 py-2 cursor-pointer transition-colors">
+            Hapus Paket
+          </button>
+        </div>
         <div class="flex items-center gap-2">
           <button type="button" data-close-modal="modal-edit-pack" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3.5 py-2 cursor-pointer">Batal</button>
           <button type="button" id="btn-save-pack-edits" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan</button>

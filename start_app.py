@@ -143,6 +143,74 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 self.wfile.write(json.dumps({"success": False, "error": str(e)}).encode('utf-8'))
                 return
 
+        # Endpoint hapus pack soal dari disk lokal
+        elif self.path == "/api/delete-pack":
+            try:
+                content_len = int(self.headers.get('Content-Length', 0))
+                post_body = self.rfile.read(content_len)
+                req_data = json.loads(post_body.decode('utf-8'))
+
+                raw_filename = req_data.get("filename") or ""
+                pack_id = req_data.get("id") or ""
+                safe_name = os.path.basename(raw_filename) if raw_filename else ""
+                if safe_name and not safe_name.endswith(".json"):
+                    safe_name += ".json"
+
+                packs_dir = os.path.join(DIRECTORY, "data", "packs")
+                deleted = False
+                deleted_file = ""
+
+                if safe_name:
+                    candidate = os.path.join(packs_dir, safe_name)
+                    if os.path.isfile(candidate):
+                        os.remove(candidate)
+                        deleted = True
+                        deleted_file = safe_name
+
+                if not deleted and pack_id and os.path.isdir(packs_dir):
+                    for fpath in glob.glob(os.path.join(packs_dir, "*.json")):
+                        try:
+                            with open(fpath, "r", encoding="utf-8") as f:
+                                data = json.load(f)
+                            if data.get("pack_info", {}).get("id") == pack_id:
+                                os.remove(fpath)
+                                deleted = True
+                                deleted_file = os.path.basename(fpath)
+                                break
+                        except Exception:
+                            pass
+
+                if deleted:
+                    print(f"[✓] Berhasil menghapus paket soal dari disk: {deleted_file}")
+                    try:
+                        tools_path = os.path.join(DIRECTORY, "tools")
+                        if tools_path not in sys.path:
+                            sys.path.insert(0, tools_path)
+                        import update_packs
+                        update_packs.update_packs()
+                    except Exception as ex:
+                        print(f"[!] Info update_packs: {ex}")
+
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Access-Control-Allow-Origin", "*")
+                self.end_headers()
+                self.wfile.write(json.dumps({
+                    "success": True,
+                    "deleted": deleted,
+                    "storage": "local-server",
+                    "filename": deleted_file,
+                    "message": f"Paket {deleted_file} dihapus dari disk." if deleted else "Berkas paket tidak ditemukan di disk."
+                }).encode('utf-8'))
+                return
+            except Exception as e:
+                print(f"[!] Error /api/delete-pack: {e}")
+                self.send_response(500)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(json.dumps({"success": False, "error": str(e)}).encode('utf-8'))
+                return
+
         # Endpoint upload gambar dari browser langsung ke folder data/images/
         elif self.path == "/api/upload-image":
             try:

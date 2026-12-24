@@ -362,10 +362,97 @@ async function loadQuestionPacks() {
     }
   } catch (e) {}
 
+  try {
+    const hiddenRaw = safeStorage.getItem("ukmppd_hidden_packs");
+    const hiddenIds = hiddenRaw ? JSON.parse(hiddenRaw) : [];
+    if (Array.isArray(hiddenIds) && hiddenIds.length > 0) {
+      const hiddenSet = new Set(hiddenIds);
+      loaded = loaded.filter((p) => !hiddenSet.has(p.pack_info?.id) || serverPackIds.has(p.pack_info?.id));
+    }
+  } catch (e) {}
+
   appState.packs = loaded;
   appState.storageBackend = serverBackend;
   renderDashboard();
   checkSavedSessionBanner();
+}
+
+function getHiddenPackIds() {
+  try {
+    const raw = safeStorage.getItem("ukmppd_hidden_packs");
+    const list = raw ? JSON.parse(raw) : [];
+    return Array.isArray(list) ? list : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function setHiddenPackIds(list) {
+  try {
+    safeStorage.setItem("ukmppd_hidden_packs", JSON.stringify(Array.from(new Set(list))));
+  } catch (e) {}
+}
+
+function removeCustomPackFromStorage(packId) {
+  if (!packId) return;
+  try {
+    const customSaved = safeStorage.getItem("ukmppd_custom_packs");
+    if (!customSaved) return;
+    let list = JSON.parse(customSaved);
+    if (Array.isArray(list)) {
+      list = list.filter((p) => p.pack_info?.id !== packId);
+      safeStorage.setItem("ukmppd_custom_packs", JSON.stringify(list));
+    }
+  } catch (e) {}
+}
+
+async function deletePackFromServerAndStorage(pack) {
+  if (!pack || !pack.pack_info) {
+    return { deletedFromServer: false, error: "INVALID_PACK" };
+  }
+  const targetId = pack.pack_info.id;
+  const filename = pack.pack_info._filename || `${(targetId || pack.pack_info.judul || "pack").toLowerCase().replace(/\.json$/i, "").replace(/[^a-z0-9_-]/g, "_")}.json`;
+  const isBundledPack = Array.isArray(window.BUNDLED_PACKS) && window.BUNDLED_PACKS.some((p) => p.pack_info?.id === targetId);
+
+  appState.packs = appState.packs.filter((p) => p.pack_info?.id !== targetId);
+  removeCustomPackFromStorage(targetId);
+
+  let serverRes = { deletedFromServer: false, storage: null, error: null, message: "" };
+
+  if (IS_HTTP_SERVER) {
+    try {
+      const res = await fetch("/api/delete-pack", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: targetId, filename })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success) {
+        serverRes = {
+          deletedFromServer: Boolean(data.deleted),
+          storage: data.storage || "local-server",
+          error: null,
+          message: data.message || ""
+        };
+      } else {
+        serverRes.error = data.error || `HTTP_${res.status}`;
+        serverRes.message = data.message || "";
+      }
+    } catch (e) {
+      serverRes.error = "NETWORK_ERROR";
+      serverRes.message = e?.message || "";
+    }
+  }
+
+  // Jika paket bawaan (bundled) dihapus pada mode cloud/statis, sembunyikan di localStorage agar tetap hilang setelah refresh
+  if (isBundledPack && !serverRes.deletedFromServer && targetId) {
+    const hidden = getHiddenPackIds();
+    hidden.push(targetId);
+    setHiddenPackIds(hidden);
+    serverRes.hiddenLocally = true;
+  }
+
+  return serverRes;
 }
 
 function saveCustomPackToStorage(newPack) {
@@ -388,6 +475,14 @@ async function savePackToServerAndStorage(pack) {
   else appState.packs.unshift(pack);
 
   saveCustomPackToStorage(pack);
+
+  // Jika paket ini sebelumnya pernah disembunyikan, tampilkan kembali saat disimpan/diimpor ulang
+  if (targetId) {
+    const hidden = getHiddenPackIds();
+    if (hidden.includes(targetId)) {
+      setHiddenPackIds(hidden.filter((id) => id !== targetId));
+    }
+  }
 
   if (!IS_HTTP_SERVER) {
     return { savedToServer: false, error: "OFFLINE_MODE" };
@@ -1037,6 +1132,48 @@ document.getElementById("btn-export-edited-json")?.addEventListener("click", () 
   const filename = (pack.pack_info?.judul || "pack_ukmppd").toLowerCase().replace(/[^a-z0-9_-]/g, "_") + ".json";
   downloadJsonFile(filename, pack);
   showToast(`Berkas "${filename}" diunduh.`, "success");
+});
+
+document.getElementById("btn-delete-pack")?.addEventListener("click", async () => {
+  const pack = appState.editingPack;
+  if (!pack || !pack.pack_info) return;
+
+  const judul = pack.pack_info.judul || "Paket Tanpa Judul";
+  const isCloud = Boolean(pack.pack_info._cloud);
+  const confirmMsg = isCloud
+    ? `Hapus paket "${judul}"?\n\nPaket ini akan dihapus dari WEB (cloud) sehingga tidak muncul lagi di semua perangkat.`
+    : `Hapus paket "${judul}"?\n\nTindakan ini akan menghapus paket dari daftar.`;
+
+  if (!window.confirm(confirmMsg)) return;
+
+  const btn = document.getElementById("btn-delete-pack");
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = "Menghapus...";
+  }
+
+  try {
+    const delResult = await deletePackFromServerAndStorage(pack);
+    appState.editingPack = null;
+    renderDashboard();
+    closeModal("modal-edit-pack");
+
+    if (delResult.deletedFromServer) {
+      const msg = delResult.storage === "vercel-blob"
+        ? `Paket "${judul}" berhasil dihapus dari WEB (cloud).`
+        : `Paket "${judul}" berhasil dihapus dari server.`;
+      showToast(msg, "success");
+    } else if (delResult.hiddenLocally) {
+      showToast(`Paket bawaan "${judul}" disembunyikan dari perangkat ini.`, "info");
+    } else {
+      showToast(`Paket "${judul}" dihapus dari perangkat ini.`, "success");
+    }
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = "Hapus Paket";
+    }
+  }
 });
 
 // Single Question Editor (during Exam / Review)

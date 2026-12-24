@@ -145126,6 +145126,7 @@ window.BUNDLED_PACKS = [
     "pack_info": {
       "id": "posttest_pulmonologi_intensif_nov2026",
       "judul": "Post Test Pulmonologi Intensif Batch Nov 2026",
+      "sumber": "Umum",
       "tipe": "Stase",
       "durasi_per_soal_detik": 60,
       "deskripsi": "Paket latihan 30 soal UKMPPD bidang Pulmonologi & Respirasi hasil konversi dan audit klinis dari Post Test Pulmonologi Intensif Batch Nov 2026 (Mediko.id / Wayground), dengan kunci jawaban seimbang A–E (masing-masing 20%), panjang opsi homogen, dan perbaikan tipografi/inkonsistensi naskah sumber."
