@@ -1,0 +1,13 @@
+{
+  "name": "ukmppd-uknpdpd-cbt-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CBT UKMPPD / UKNPDPD Simulator with Vercel Blob cloud sync for imported JSON question packs",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

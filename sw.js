@@ -1,4 +1,4 @@
-const CACHE_NAME = "ukmppd-cbt-v3";
+const CACHE_NAME = "ukmppd-cbt-v4";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -31,6 +31,12 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
+
+  // Jangan pernah cache endpoint /api/* agar semua perangkat selalu menerima data soal terbaru
+  try {
+    const url = new URL(req.url);
+    if (url.pathname.startsWith("/api/")) return;
+  } catch (e) {}
 
   // Network-first strategy: selalu ambil versi terbaru jika terhubung, fallback cache saat offline
   event.respondWith(

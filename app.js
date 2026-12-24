@@ -310,19 +310,39 @@ document.getElementById("btn-copy-mobile-url")?.addEventListener("click", () => 
 // =============================================================================
 async function loadQuestionPacks() {
   let loaded = [];
+  let serverBackend = null;
+  let serverPackIds = new Set();
+
+  if (window.BUNDLED_PACKS && Array.isArray(window.BUNDLED_PACKS)) {
+    loaded = JSON.parse(JSON.stringify(window.BUNDLED_PACKS));
+  }
 
   if (IS_HTTP_SERVER) {
     try {
-      const res = await fetch("/api/packs", { cache: "no-store" });
+      const res = await fetch(`/api/packs?t=${Date.now()}`, { cache: "no-store" });
       if (res.ok) {
+        serverBackend = res.headers.get("X-Storage-Backend") || "local-server";
         const data = await res.json();
-        if (Array.isArray(data) && data.length > 0) loaded = data;
+        if (Array.isArray(data)) {
+          if (serverBackend === "vercel-blob") {
+            // Merge cloud packs on top of bundled CDN packs so every device sees all imported/edited packs
+            data.forEach((cp) => {
+              const id = cp.pack_info?.id;
+              if (id) serverPackIds.add(id);
+              const idx = loaded.findIndex((p) => p.pack_info?.id === id);
+              if (idx >= 0) loaded[idx] = cp;
+              else loaded.unshift(cp);
+            });
+          } else if (data.length > 0) {
+            // Local Python server (start_app.py) returns the full disk library
+            loaded = data;
+            data.forEach((p) => {
+              if (p.pack_info?.id) serverPackIds.add(p.pack_info.id);
+            });
+          }
+        }
       }
     } catch (err) {}
-  }
-
-  if (loaded.length === 0 && window.BUNDLED_PACKS && Array.isArray(window.BUNDLED_PACKS)) {
-    loaded = JSON.parse(JSON.stringify(window.BUNDLED_PACKS));
   }
 
   try {
@@ -331,15 +351,19 @@ async function loadQuestionPacks() {
       const customPacks = JSON.parse(customSaved);
       if (Array.isArray(customPacks)) {
         customPacks.forEach((cp) => {
-          const idx = loaded.findIndex((p) => p.pack_info?.id === cp.pack_info?.id);
+          const id = cp.pack_info?.id;
+          // Server/cloud version always takes priority over local cache
+          if (id && serverPackIds.has(id)) return;
+          const idx = loaded.findIndex((p) => p.pack_info?.id === id);
           if (idx >= 0) loaded[idx] = cp;
-          else loaded.push(cp);
+          else loaded.unshift(cp);
         });
       }
     }
   } catch (e) {}
 
   appState.packs = loaded;
+  appState.storageBackend = serverBackend;
   renderDashboard();
   checkSavedSessionBanner();
 }
@@ -355,7 +379,9 @@ function saveCustomPackToStorage(newPack) {
 }
 
 async function savePackToServerAndStorage(pack) {
-  if (!pack || !pack.pack_info) return false;
+  if (!pack || !pack.pack_info) {
+    return { savedToServer: false, error: "INVALID_PACK" };
+  }
   const targetId = pack.pack_info.id;
   const existingIdx = appState.packs.findIndex((p) => p.pack_info?.id === targetId);
   if (existingIdx >= 0) appState.packs[existingIdx] = pack;
@@ -363,18 +389,40 @@ async function savePackToServerAndStorage(pack) {
 
   saveCustomPackToStorage(pack);
 
-  if (!IS_HTTP_SERVER) return false;
+  if (!IS_HTTP_SERVER) {
+    return { savedToServer: false, error: "OFFLINE_MODE" };
+  }
 
   try {
-    const filename = pack.pack_info._filename || `${(pack.pack_info.judul || "pack").toLowerCase().replace(/[^a-z0-9_-]/g, "_")}.json`;
+    const safeName = (pack.pack_info._filename || pack.pack_info.id || pack.pack_info.judul || "pack")
+      .toLowerCase()
+      .replace(/\.json$/i, "")
+      .replace(/[^a-z0-9_-]/g, "_");
+    const filename = `${safeName}.json`;
     const res = await fetch("/api/save-pack", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ pack, filename })
     });
-    if (res.ok) return true;
-  } catch (e) {}
-  return false;
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.success) {
+      pack.pack_info._filename = data.filename || filename;
+      pack.pack_info._cloud = data.storage === "vercel-blob";
+      return {
+        savedToServer: true,
+        storage: data.storage || "local-server",
+        filename: data.filename || filename,
+        message: data.message
+      };
+    }
+    return {
+      savedToServer: false,
+      error: data.error || `HTTP_${res.status}`,
+      message: data.message
+    };
+  } catch (e) {
+    return { savedToServer: false, error: "NETWORK_ERROR", message: e?.message };
+  }
 }
 
 async function uploadImageToServer(filename, dataUrl) {
@@ -970,10 +1018,16 @@ document.getElementById("btn-save-pack-edits")?.addEventListener("click", async 
   pack.pack_info.durasi_per_soal_detik = Number(document.getElementById("edit-pack-durasi")?.value) || 60;
   pack.pack_info.deskripsi = document.getElementById("edit-pack-deskripsi")?.value.trim() || "";
 
-  await savePackToServerAndStorage(pack);
+  const saveResult = await savePackToServerAndStorage(pack);
   renderDashboard();
   closeModal("modal-edit-pack");
-  showToast(`Paket "${pack.pack_info.judul}" tersimpan.`, "success");
+  if (saveResult?.savedToServer) {
+    showToast(`Paket "${pack.pack_info.judul}" tersimpan ke WEB (bisa diakses semua perangkat).`, "success");
+  } else if (saveResult?.error === "BLOB_NOT_CONFIGURED") {
+    showToast(`Paket tersimpan lokal saja. Hubungkan Vercel Blob di Dashboard Vercel agar tersimpan ke semua perangkat.`, "info");
+  } else {
+    showToast(`Paket "${pack.pack_info.judul}" tersimpan lokal.`, "success");
+  }
 });
 
 document.getElementById("btn-export-edited-json")?.addEventListener("click", () => {
@@ -1091,11 +1145,15 @@ document.getElementById("sq-btn-save")?.addEventListener("click", async () => {
     packToPersist = appState.sourcePack;
   }
 
-  await savePackToServerAndStorage(packToPersist);
+  const saveResult = await savePackToServerAndStorage(packToPersist);
   if (typeof currentSqOnSaved === "function") currentSqOnSaved(q);
   renderDashboard();
   closeModal("modal-single-question-edit");
-  showToast(`Soal No. ${q.nomor} diperbarui & tersimpan.`, "success");
+  if (saveResult?.savedToServer) {
+    showToast(`Soal No. ${q.nomor} diperbarui & tersimpan ke WEB.`, "success");
+  } else {
+    showToast(`Soal No. ${q.nomor} diperbarui & tersimpan lokal.`, "success");
+  }
 });
 
 // =============================================================================
@@ -1423,14 +1481,18 @@ document.getElementById("btn-execute-merge")?.addEventListener("click", async ()
     soal: combined
   };
 
-  await savePackToServerAndStorage(mergedPack);
+  const saveResult = await savePackToServerAndStorage(mergedPack);
   renderDashboard();
   closeModal("modal-merge-packs");
   downloadJsonFile(title.toLowerCase().replace(/[^a-z0-9_-]/g, "_") + ".json", mergedPack);
-  showToast(`Berhasil menggabungkan ${combined.length} soal!`, "success");
+  if (saveResult?.savedToServer) {
+    showToast(`Berhasil menggabungkan ${combined.length} soal & menyimpan ke WEB!`, "success");
+  } else {
+    showToast(`Berhasil menggabungkan ${combined.length} soal (tersimpan lokal)!`, "success");
+  }
 });
 
-function processJsonPack(content, fileName = "Pack Impor") {
+async function processJsonPack(content, fileName = "Pack Impor") {
   const parsed = typeof content === "string" ? JSON.parse(content) : content;
   if (!Array.isArray(parsed.soal) || parsed.soal.length === 0) {
     throw new Error("Berkas harus memiliki array 'soal' minimal 1 item.");
@@ -1449,19 +1511,27 @@ function processJsonPack(content, fileName = "Pack Impor") {
   parsed.pack_info = {
     id: parsed.pack_info?.id || `custom-${Date.now()}`,
     judul: parsed.pack_info?.judul || fileName.replace(/\.[^/.]+$/, ""),
+    sumber: parsed.pack_info?.sumber || "Umum",
     tipe: parsed.pack_info?.tipe || "Custom",
     durasi_per_soal_detik: parsed.pack_info?.durasi_per_soal_detik || 60,
     deskripsi: parsed.pack_info?.deskripsi || `Diimpor dari ${fileName}.`
   };
 
-  savePackToServerAndStorage(parsed);
   renderDashboard();
-  showToast(`Pack "${parsed.pack_info.judul}" (${parsed.soal.length} soal) berhasil dimuat.`, "success");
+  const saveResult = await savePackToServerAndStorage(parsed);
+  renderDashboard();
+  if (saveResult?.savedToServer) {
+    showToast(`Pack "${parsed.pack_info.judul}" (${parsed.soal.length} soal) tersimpan ke WEB & bisa diakses semua perangkat!`, "success");
+  } else if (saveResult?.error === "BLOB_NOT_CONFIGURED") {
+    showToast(`Pack "${parsed.pack_info.judul}" tersimpan lokal saja. Hubungkan Vercel Blob di Dashboard Vercel agar tersimpan ke semua perangkat.`, "info");
+  } else {
+    showToast(`Pack "${parsed.pack_info.judul}" (${parsed.soal.length} soal) berhasil dimuat secara lokal.`, "success");
+  }
 }
 
 function processExcelOrCsvFile(file) {
   const reader = new FileReader();
-  reader.onload = (e) => {
+  reader.onload = async (e) => {
     try {
       if (typeof XLSX === "undefined") throw new Error("Library XLSX tidak tersedia.");
       const workbook = XLSX.read(new Uint8Array(e.target.result), { type: "array" });
@@ -1492,7 +1562,7 @@ function processExcelOrCsvFile(file) {
         }
       }));
 
-      processJsonPack({
+      await processJsonPack({
         pack_info: {
           id: `excel-${Date.now()}`,
           judul: file.name.replace(/\.[^/.]+$/, "").replace(/_/g, " "),
@@ -1515,8 +1585,8 @@ document.getElementById("file-upload-input")?.addEventListener("change", (event)
   const ext = file.name.split(".").pop().toLowerCase();
   if (ext === "json") {
     const reader = new FileReader();
-    reader.onload = (e) => {
-      try { processJsonPack(e.target.result, file.name); }
+    reader.onload = async (e) => {
+      try { await processJsonPack(e.target.result, file.name); }
       catch (err) { showToast(`JSON tidak valid: ${err.message}`, "error"); }
     };
     reader.readAsText(file);
@@ -1547,8 +1617,8 @@ window.addEventListener("drop", (e) => {
   const ext = file.name.split(".").pop().toLowerCase();
   if (ext === "json") {
     const reader = new FileReader();
-    reader.onload = (ev) => {
-      try { processJsonPack(ev.target.result, file.name); }
+    reader.onload = async (ev) => {
+      try { await processJsonPack(ev.target.result, file.name); }
       catch (err) { showToast(`JSON error: ${err.message}`, "error"); }
     };
     reader.readAsText(file);
