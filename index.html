@@ -118,7 +118,7 @@
               <button type="button" id="btn-open-folders-modal" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center justify-between gap-2 cursor-pointer">
                 <span class="flex items-center gap-2.5">
                   <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/></svg>
-                  Folder Koleksi
+                  Kelola Group
                 </span>
                 <span id="menu-folders-count" class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300 tabular-nums">0</span>
               </button>
@@ -225,18 +225,8 @@
         <!-- Horizontal Scrollable Source Filter Pills (Medsense, Mediko, Ingenio, dll) -->
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5" id="source-pills-container"></div>
 
-        <!-- Horizontal Scrollable Type Filter Pills -->
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="filter-pills-container">
-          <button type="button" data-filter-tipe="ALL" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer transition">Semua</button>
-          <button type="button" data-filter-tipe="UKMPPD" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKMPPD</button>
-          <button type="button" data-filter-tipe="UKNPDPD" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKNPDPD</button>
-          <button type="button" data-filter-tipe="AKTAPRO" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">AKTAPRO</button>
-          <button type="button" data-filter-tipe="UKDI" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKDI</button>
-          <button type="button" data-filter-tipe="CBT" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Try Out CBT</button>
-          <button type="button" data-filter-tipe="Stase" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Stase</button>
-          <button type="button" data-filter-tipe="Batch" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Batch</button>
-          <button type="button" data-filter-tipe="Custom" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Impor / Custom</button>
-        </div>
+        <!-- Unified Group Filter Pills (Tipe Ujian + Custom Group) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="filter-pills-container"></div>
       </div>
 
       <!-- Drag & Drop Zone Hint -->
@@ -255,9 +245,9 @@
             <div class="flex items-center gap-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
               <span>Semua Paket</span>
               <span>/</span>
-              <span class="font-semibold text-slate-700 dark:text-slate-200 truncate">Folder</span>
+              <span class="font-semibold text-slate-700 dark:text-slate-200 truncate">Group</span>
             </div>
-            <h3 id="active-folder-title" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white truncate">Nama Folder</h3>
+            <h3 id="active-folder-title" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white truncate">Nama Group</h3>
             <p id="active-folder-meta" class="text-[11px] text-slate-500 dark:text-slate-400 tabular-nums">0 paket &bull; 0 soal</p>
           </div>
         </div>
@@ -270,7 +260,7 @@
             Ganti Nama
           </button>
           <button type="button" id="btn-active-folder-delete" class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-600 dark:text-rose-400 text-xs font-semibold px-3 py-2 transition cursor-pointer">
-            Hapus Folder
+            Hapus Group
           </button>
         </div>
       </div>
@@ -738,7 +728,7 @@
             <input type="text" id="edit-pack-sumber" placeholder="Medsense, Mediko, Ingenio..." class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500" />
           </div>
           <div>
-            <label for="edit-pack-tipe" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Tipe Ujian</label>
+            <label for="edit-pack-tipe" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Group</label>
             <select id="edit-pack-tipe" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500">
               <option value="CBT">Try Out CBT</option>
               <option value="Stase">Latihan Stase</option>
@@ -1406,11 +1396,11 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-2 flex-wrap">
-              <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Folder Koleksi</h3>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Kelola Group</h3>
               <span id="folders-count-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 tabular-nums">0</span>
               <span id="folders-sync-badge" class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">Lokal</span>
             </div>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Klik folder untuk menampilkan paket soal di dalamnya</p>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Klik group untuk menampilkan paket soal di dalamnya</p>
           </div>
         </div>
         <button type="button" data-close-modal="modal-folders-manager" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-xl leading-none cursor-pointer shrink-0">&times;</button>
@@ -1423,7 +1413,7 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
       <div class="px-5 py-3.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex flex-wrap items-center justify-between gap-2">
         <button type="button" id="btn-create-folder" class="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3.5 py-2 transition cursor-pointer shadow-2xs">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
-          <span>Folder Baru</span>
+          <span>Group Baru</span>
         </button>
         <div class="flex items-center gap-2">
           <button type="button" id="btn-folder-show-all" class="hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 transition cursor-pointer">
@@ -1441,26 +1431,26 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
   <div id="modal-folder-form" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-md w-full shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-        <h3 id="folder-form-title" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Buat Folder Baru</h3>
+        <h3 id="folder-form-title" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Buat Group Baru</h3>
         <button type="button" data-close-modal="modal-folder-form" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-xl leading-none cursor-pointer">&times;</button>
       </div>
       <div class="p-5 space-y-4">
         <div>
-          <label for="folder-name-input" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Nama Folder</label>
+          <label for="folder-name-input" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Nama Group</label>
           <input type="text" id="folder-name-input" maxlength="60" placeholder="Misal: Persiapan Try Out Mei 2026" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/40 focus:border-teal-500 transition" />
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-2">Warna Ikon Folder</label>
+          <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-2">Warna Ikon Group</label>
           <div id="folder-color-picker" class="flex flex-wrap items-center gap-2.5"></div>
         </div>
         <label id="folder-open-picker-wrap" class="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-300 cursor-pointer select-none pt-1">
           <input type="checkbox" id="folder-open-picker-after-create" checked class="rounded text-teal-600 focus:ring-teal-500 cursor-pointer" />
-          <span>Langsung pilih paket soal setelah folder dibuat</span>
+          <span>Langsung pilih paket soal setelah group dibuat</span>
         </label>
       </div>
       <div class="px-5 py-3.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex items-center justify-end gap-2">
         <button type="button" data-close-modal="modal-folder-form" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3.5 py-2 cursor-pointer">Batal</button>
-        <button type="button" id="btn-save-folder-form" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan Folder</button>
+        <button type="button" id="btn-save-folder-form" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan Group</button>
       </div>
     </div>
   </div>
@@ -1470,8 +1460,8 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
     <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
         <div class="min-w-0">
-          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white truncate">Kelola Isi Folder</h3>
-          <p id="folder-picker-subtitle" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Pilih paket soal untuk dimasukkan ke folder</p>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white truncate">Kelola Isi Group</h3>
+          <p id="folder-picker-subtitle" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Pilih paket soal untuk dimasukkan ke group</p>
         </div>
         <button type="button" data-close-modal="modal-folder-add-packs" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-xl leading-none cursor-pointer shrink-0">&times;</button>
       </div>
@@ -1489,7 +1479,7 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
           <div class="flex items-center gap-1.5">
             <button type="button" data-fp-filter="all" class="fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer">Semua</button>
-            <button type="button" data-fp-filter="selected" class="fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 cursor-pointer">Di Folder Ini</button>
+            <button type="button" data-fp-filter="selected" class="fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 cursor-pointer">Di Group Ini</button>
             <button type="button" data-fp-filter="unselected" class="fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 cursor-pointer">Belum Ada</button>
           </div>
           <div class="flex items-center gap-3 font-semibold">
@@ -1505,7 +1495,7 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
         <span id="folder-picker-count" class="text-xs font-bold text-slate-600 dark:text-slate-300 tabular-nums">0 paket dipilih</span>
         <div class="flex items-center gap-2">
           <button type="button" data-close-modal="modal-folder-add-packs" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3.5 py-2 cursor-pointer">Batal</button>
-          <button type="button" id="btn-save-folder-packs" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan Isi Folder</button>
+          <button type="button" id="btn-save-folder-packs" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan Isi Group</button>
         </div>
       </div>
     </div>
@@ -1516,14 +1506,14 @@ Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre
     <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-md w-full max-h-[82vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2">
         <div class="min-w-0">
-          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Simpan ke Folder</h3>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Simpan ke Group</h3>
           <p id="ptf-pack-title" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">-</p>
         </div>
         <button type="button" data-close-modal="modal-pack-to-folder" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-xl leading-none cursor-pointer shrink-0">&times;</button>
       </div>
       <div class="p-4 overflow-y-auto custom-scrollbar flex-1 space-y-2" id="ptf-folder-list"></div>
       <div class="px-4 py-3 border-t border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex items-center gap-2">
-        <input type="text" id="ptf-new-folder-name" maxlength="60" placeholder="Atau ketik nama folder baru..." class="flex-1 px-3 py-2 text-xs rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
+        <input type="text" id="ptf-new-folder-name" maxlength="60" placeholder="Atau ketik nama group baru..." class="flex-1 px-3 py-2 text-xs rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
         <button type="button" id="btn-ptf-create-and-add" class="rounded-xl bg-slate-900 dark:bg-teal-600 hover:bg-slate-800 dark:hover:bg-teal-700 text-white text-xs font-semibold px-3 py-2 cursor-pointer shrink-0">+ Buat &amp; Masukkan</button>
       </div>
       <div class="px-5 py-3 border-t border-slate-100 dark:border-slate-800 flex justify-end">

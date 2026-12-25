@@ -737,6 +737,7 @@ function renderSourcePills() {
 function renderDashboard() {
   updateDashboardStats();
   renderFoldersSection();
+  renderGroupPills();
   renderActiveFolderBanner();
   renderSourcePills();
 
@@ -776,10 +777,10 @@ function renderDashboard() {
     container.innerHTML = activeFolder && (!activeFolder.packIds || activeFolder.packIds.length === 0)
       ? `
       <div class="col-span-full bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center space-y-3">
-        <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Folder "${escapeHtml(activeFolder.name)}" masih kosong.</p>
+        <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Group "${escapeHtml(activeFolder.name)}" masih kosong.</p>
         <p class="text-xs text-slate-500 dark:text-slate-400">Klik tombol di bawah untuk memilih dan memasukkan paket soal yang sudah ada.</p>
         <button type="button" id="btn-empty-folder-add-packs" class="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 transition cursor-pointer shadow-2xs">
-          + Tambah Paket ke Folder
+          + Tambah Paket ke Group
         </button>
       </div>
     `
@@ -859,10 +860,10 @@ function renderDashboard() {
         </button>
         ${
           activeFolder
-            ? `<button type="button" data-remove-from-folder="${packId}" class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-600 dark:text-rose-400 p-2.5 transition cursor-pointer" title="Keluarkan dari folder ${escapeHtml(activeFolder.name)}">
+            ? `<button type="button" data-remove-from-folder="${packId}" class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-600 dark:text-rose-400 p-2.5 transition cursor-pointer" title="Keluarkan dari group ${escapeHtml(activeFolder.name)}">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
               </button>`
-            : `<button type="button" data-assign-folder="${packId}" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2.5 transition cursor-pointer" title="Simpan ke folder">
+            : `<button type="button" data-assign-folder="${packId}" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2.5 transition cursor-pointer" title="Simpan ke group">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/></svg>
               </button>`
         }
@@ -940,10 +941,18 @@ async function syncFoldersFromServer() {
     }
     const remote = await res.json();
     if (Array.isArray(remote)) {
-      appState.folders = remote;
       appState.foldersSyncState = res.headers.get("X-Storage-Backend") === "vercel-blob" ? "cloud" : "server";
-      try { safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(remote)); } catch (e) {}
-      renderDashboard();
+      if (remote.length === 0 && appState.folders.length > 0 && !appState._foldersSyncedOnce) {
+        // Jangan timpa group lokal yang belum sempat tersinkronisasi saat server masih kosong
+        appState._foldersSyncedOnce = true;
+        await saveFoldersToStorageAndServer();
+        renderDashboard();
+      } else {
+        appState._foldersSyncedOnce = true;
+        appState.folders = remote;
+        try { safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(remote)); } catch (e) {}
+        renderDashboard();
+      }
     }
   } catch (e) {
     appState.foldersSyncState = "local";
@@ -1030,6 +1039,83 @@ function getFolderStats(folder) {
   return { packCount, questionCount };
 }
 
+const BUILTIN_GROUPS = [
+  { val: "ALL", label: "Semua" },
+  { val: "UKMPPD", label: "UKMPPD" },
+  { val: "UKNPDPD", label: "UKNPDPD" },
+  { val: "AKTAPRO", label: "AKTAPRO" },
+  { val: "UKDI", label: "UKDI" },
+  { val: "CBT", label: "Try Out CBT" },
+  { val: "Stase", label: "Stase" },
+  { val: "Batch", label: "Batch" },
+  { val: "Custom", label: "Impor / Custom" }
+];
+
+function renderGroupPills() {
+  const container = document.getElementById("filter-pills-container");
+  if (!container) return;
+
+  container.innerHTML = "";
+  const activeFolderId = appState.activeFolderId;
+  const activeTipe = appState.filterTipe || "ALL";
+
+  // Label "Group:" di awal baris filter gabungan
+  const label = document.createElement("span");
+  label.className = "shrink-0 inline-flex items-center gap-1 text-[11px] font-bold text-slate-400 dark:text-slate-500 pr-0.5";
+  label.textContent = "Group:";
+  container.appendChild(label);
+
+  // Built-in exam type pills (sekarang disebut Group)
+  BUILTIN_GROUPS.forEach((g) => {
+    const isAct = !activeFolderId && activeTipe === g.val;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = isAct
+      ? "shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer transition"
+      : "shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition";
+    btn.textContent = g.label;
+    btn.addEventListener("click", () => {
+      appState.activeFolderId = null;
+      appState.filterTipe = g.val;
+      renderDashboard();
+    });
+    container.appendChild(btn);
+  });
+
+  // Custom user-created Group pills digabung langsung di baris yang sama
+  if (Array.isArray(appState.folders) && appState.folders.length > 0) {
+    const divider = document.createElement("span");
+    divider.className = "shrink-0 w-px h-4 bg-slate-200 dark:bg-slate-700 mx-0.5";
+    container.appendChild(divider);
+
+    appState.folders.forEach((folder) => {
+      const meta = getFolderColorMeta(folder.color);
+      const { packCount } = getFolderStats(folder);
+      const isAct = activeFolderId === folder.id;
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = isAct
+        ? `shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold ${meta.swatch} text-white shadow-xs cursor-pointer transition`
+        : "shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600 hover:bg-slate-50 dark:hover:bg-slate-700/70 cursor-pointer transition";
+
+      const dotColor = isAct ? "bg-white/90" : meta.swatch;
+      btn.innerHTML = `<span class="w-2 h-2 rounded-full ${dotColor} shrink-0"></span><span class="max-w-[160px] truncate">${escapeHtml(folder.name)}</span><span class="${isAct ? "text-white/85" : "text-slate-400"} tabular-nums">(${packCount})</span>`;
+
+      btn.addEventListener("click", () => {
+        if (isAct) {
+          appState.activeFolderId = null;
+        } else {
+          appState.activeFolderId = folder.id;
+          appState.filterTipe = "ALL";
+        }
+        renderDashboard();
+      });
+      container.appendChild(btn);
+    });
+  }
+}
+
 function renderFoldersSection() {
   const grid = document.getElementById("folders-grid-container");
   const badge = document.getElementById("folders-count-badge");
@@ -1048,10 +1134,10 @@ function renderFoldersSection() {
     grid.innerHTML = `
       <div class="col-span-full rounded-xl border border-dashed border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/30 px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
         <div class="text-xs text-slate-500 dark:text-slate-400">
-          Belum ada folder. Buat folder untuk mengelompokkan paket soal favoritmu (misal: <strong>Try Out Mei</strong>, <strong>Bedah &amp; Kardio</strong>, <strong>Wajib Diulang</strong>).
+          Belum ada group kustom. Buat group untuk mengelompokkan paket soal favoritmu (misal: <strong>Try Out Mei</strong>, <strong>Bedah &amp; Kardio</strong>, <strong>Wajib Diulang</strong>).
         </div>
         <button type="button" id="btn-empty-create-folder" class="shrink-0 self-start sm:self-auto rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
-          + Buat Folder Pertama
+          + Buat Group Pertama
         </button>
       </div>
     `;
@@ -1523,19 +1609,7 @@ document.addEventListener("visibilitychange", () => {
   }
 });
 
-// Filter pills
-document.querySelectorAll(".filter-pill").forEach((pill) => {
-  pill.addEventListener("click", () => {
-    appState.filterTipe = pill.getAttribute("data-filter-tipe") || "ALL";
-    document.querySelectorAll(".filter-pill").forEach((p) => {
-      const active = p === pill;
-      p.className = active
-        ? "filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer transition"
-        : "filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition";
-    });
-    renderDashboard();
-  });
-});
+// Filter pills (kini dirender dinamis oleh renderGroupPills())
 
 // Exam Mode toggle (Ujian CBT vs Mode Belajar)
 document.querySelectorAll("[data-exam-mode]").forEach((btn) => {

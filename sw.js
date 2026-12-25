@@ -1,4 +1,4 @@
-const CACHE_NAME = "ukmppd-cbt-v8";
+const CACHE_NAME = "ukmppd-cbt-v10";
 const CORE_ASSETS = [
   "./",
   "./index.html",
