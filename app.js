@@ -200,6 +200,7 @@ document.querySelectorAll("[data-close-modal]").forEach((btn) => {
   "modal-single-question-edit",
   "modal-mobile-connect",
   "modal-calculator",
+  "modal-folders-manager",
   "modal-folder-form",
   "modal-folder-add-packs",
   "modal-pack-to-folder"
@@ -923,31 +924,96 @@ function loadFoldersFromLocal() {
 }
 
 async function syncFoldersFromServer() {
-  if (!IS_HTTP_SERVER) return;
+  if (!IS_HTTP_SERVER) {
+    appState.foldersSyncState = "offline";
+    updateFoldersSyncBadge();
+    return;
+  }
   try {
     const res = await fetch(`/api/folders?t=${Date.now()}`, { cache: "no-store" });
-    if (!res.ok) return;
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}));
+      appState.foldersSyncState = errData?.error === "BLOB_NOT_CONFIGURED" ? "local" : "error";
+      console.warn("[Folders Sync] Gagal memuat /api/folders:", res.status, errData?.error || errData?.message || "");
+      updateFoldersSyncBadge();
+      return;
+    }
     const remote = await res.json();
     if (Array.isArray(remote)) {
       appState.folders = remote;
+      appState.foldersSyncState = res.headers.get("X-Storage-Backend") === "vercel-blob" ? "cloud" : "server";
       try { safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(remote)); } catch (e) {}
       renderDashboard();
     }
-  } catch (e) {}
+  } catch (e) {
+    appState.foldersSyncState = "local";
+    console.warn("[Folders Sync] Tidak dapat menghubungi /api/folders:", e?.message || e);
+    updateFoldersSyncBadge();
+  }
+}
+
+function updateFoldersSyncBadge() {
+  const el = document.getElementById("folders-sync-badge");
+  if (!el) return;
+  const st = appState.foldersSyncState;
+  if (st === "cloud") {
+    el.className = "inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60";
+    el.textContent = "Cloud • Semua User";
+    el.title = "Folder tersinkronisasi untuk semua pengguna web";
+  } else if (st === "server") {
+    el.className = "inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border border-teal-200/70 dark:border-teal-800/60";
+    el.textContent = "Server Lokal";
+    el.title = "Folder tersimpan di data/folders.json";
+  } else {
+    el.className = "inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/60";
+    el.textContent = "Lokal";
+    el.title = "Folder tersimpan di perangkat ini saja. Hubungkan Vercel Blob agar tersinkronisasi ke semua user.";
+  }
 }
 
 async function saveFoldersToStorageAndServer() {
   try {
     safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(appState.folders));
   } catch (e) {}
-  if (!IS_HTTP_SERVER) return;
+  if (!IS_HTTP_SERVER) {
+    appState.foldersSyncState = "offline";
+    updateFoldersSyncBadge();
+    return { savedToServer: false, error: "OFFLINE_MODE" };
+  }
   try {
-    await fetch("/api/folders", {
+    const res = await fetch("/api/folders", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ folders: appState.folders })
     });
-  } catch (e) {}
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.success) {
+      appState.foldersSyncState = data.storage === "vercel-blob" ? "cloud" : "server";
+      updateFoldersSyncBadge();
+      return { savedToServer: true, storage: data.storage || "local-server" };
+    }
+    appState.foldersSyncState = "local";
+    updateFoldersSyncBadge();
+    console.warn("[Folders Sync] Gagal menyimpan /api/folders:", res.status, data?.error || data?.message || "");
+    return { savedToServer: false, error: data.error || `HTTP_${res.status}`, message: data.message || "" };
+  } catch (e) {
+    appState.foldersSyncState = "local";
+    updateFoldersSyncBadge();
+    return { savedToServer: false, error: "NETWORK_ERROR", message: e?.message || "" };
+  }
+}
+
+function showFolderSyncToast(baseMessage, syncRes) {
+  if (syncRes?.savedToServer) {
+    const suffix = syncRes.storage === "vercel-blob" ? " (tersimpan untuk semua user)" : " (tersimpan di server)";
+    showToast(`${baseMessage}${suffix}`, "success");
+  } else if (syncRes?.error === "BLOB_NOT_CONFIGURED") {
+    showToast(`${baseMessage} — masih lokal. Hubungkan Vercel Blob & Redeploy agar tampil di semua user.`, "error");
+  } else if (syncRes?.error && syncRes.error !== "OFFLINE_MODE") {
+    showToast(`${baseMessage} — gagal sync cloud (${syncRes.message || syncRes.error}).`, "error");
+  } else {
+    showToast(baseMessage, "success");
+  }
 }
 
 function getFolderStats(folder) {
@@ -971,7 +1037,10 @@ function renderFoldersSection() {
   if (!grid) return;
 
   if (badge) badge.textContent = String(appState.folders.length);
+  const menuCount = document.getElementById("menu-folders-count");
+  if (menuCount) menuCount.textContent = String(appState.folders.length);
   if (showAllBtn) showAllBtn.classList.toggle("hidden", !appState.activeFolderId);
+  updateFoldersSyncBadge();
 
   grid.innerHTML = "";
 
@@ -1026,6 +1095,7 @@ function renderFoldersSection() {
     card.addEventListener("click", (e) => {
       if (e.target.closest("button")) return;
       appState.activeFolderId = isActive ? null : folder.id;
+      closeModal("modal-folders-manager");
       renderDashboard();
     });
     card.querySelector(`[data-f-add="${folder.id}"]`)?.addEventListener("click", (e) => {
@@ -1126,10 +1196,10 @@ async function saveFolderForm() {
       folder.color = appState.folderFormColor || "teal";
       folder.updatedAt = Date.now();
     }
-    await saveFoldersToStorageAndServer();
+    const syncRes = await saveFoldersToStorageAndServer();
     closeModal("modal-folder-form");
     renderDashboard();
-    showToast(`Folder diubah menjadi "${name}".`, "success");
+    showFolderSyncToast(`Folder diubah menjadi "${name}"`, syncRes);
     return;
   }
 
@@ -1143,13 +1213,14 @@ async function saveFolderForm() {
   };
   appState.folders.unshift(newFolder);
   appState.activeFolderId = newFolder.id;
-  await saveFoldersToStorageAndServer();
+  const syncRes = await saveFoldersToStorageAndServer();
   closeModal("modal-folder-form");
   renderDashboard();
-  showToast(`Folder "${name}" berhasil dibuat.`, "success");
+  showFolderSyncToast(`Folder "${name}" berhasil dibuat`, syncRes);
 
   const openPickerAfter = document.getElementById("folder-open-picker-after-create")?.checked;
   if (openPickerAfter) {
+    closeModal("modal-folders-manager");
     openFolderPickerModal(newFolder.id);
   }
 }
@@ -1165,9 +1236,9 @@ async function deleteFolder(folderId) {
 
   appState.folders = appState.folders.filter((f) => f.id !== folderId);
   if (appState.activeFolderId === folderId) appState.activeFolderId = null;
-  await saveFoldersToStorageAndServer();
+  const syncRes = await saveFoldersToStorageAndServer();
   renderDashboard();
-  showToast(`Folder "${folder.name}" dihapus.`, "success");
+  showFolderSyncToast(`Folder "${folder.name}" dihapus`, syncRes);
 }
 
 async function removePackFromFolder(folderId, packId) {
@@ -1175,9 +1246,9 @@ async function removePackFromFolder(folderId, packId) {
   if (!folder) return;
   folder.packIds = (folder.packIds || []).filter((id) => id !== packId);
   folder.updatedAt = Date.now();
-  await saveFoldersToStorageAndServer();
+  const syncRes = await saveFoldersToStorageAndServer();
   renderDashboard();
-  showToast(`Paket dikeluarkan dari folder "${folder.name}".`, "info");
+  showFolderSyncToast(`Paket dikeluarkan dari "${folder.name}"`, syncRes);
 }
 
 function getPackIdByRef(pack) {
@@ -1301,10 +1372,10 @@ async function saveFolderPicker() {
 
   folder.packIds = Array.from(appState.folderPickerSelectedIds);
   folder.updatedAt = Date.now();
-  await saveFoldersToStorageAndServer();
+  const syncRes = await saveFoldersToStorageAndServer();
   closeModal("modal-folder-add-packs");
   renderDashboard();
-  showToast(`Isi folder "${folder.name}" diperbarui (${folder.packIds.length} paket).`, "success");
+  showFolderSyncToast(`Isi folder "${folder.name}" diperbarui (${folder.packIds.length} paket)`, syncRes);
 }
 
 function openPackToFolderModal(packId) {
@@ -1367,9 +1438,15 @@ function renderPackToFolderList() {
 }
 
 // Event bindings untuk Foldering
+document.getElementById("btn-open-folders-modal")?.addEventListener("click", () => {
+  document.getElementById("header-dropdown-menu")?.classList.add("hidden");
+  renderFoldersSection();
+  openModal("modal-folders-manager");
+});
 document.getElementById("btn-create-folder")?.addEventListener("click", () => openFolderFormModal(null));
 document.getElementById("btn-folder-show-all")?.addEventListener("click", () => {
   appState.activeFolderId = null;
+  closeModal("modal-folders-manager");
   renderDashboard();
 });
 document.getElementById("btn-exit-folder")?.addEventListener("click", () => {
@@ -1433,10 +1510,17 @@ document.getElementById("btn-ptf-create-and-add")?.addEventListener("click", asy
   };
   appState.folders.unshift(newFolder);
   if (input) input.value = "";
-  await saveFoldersToStorageAndServer();
+  const syncRes = await saveFoldersToStorageAndServer();
   renderPackToFolderList();
   renderDashboard();
-  showToast(`Folder "${name}" dibuat & paket dimasukkan.`, "success");
+  showFolderSyncToast(`Folder "${name}" dibuat & paket dimasukkan`, syncRes);
+});
+
+// Auto-refresh folders saat pengguna kembali ke tab web
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && IS_HTTP_SERVER && !document.getElementById("view-dashboard")?.classList.contains("hidden")) {
+    syncFoldersFromServer();
+  }
 });
 
 // Filter pills
