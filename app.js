@@ -1737,6 +1737,52 @@ function readBidangSelectValue(selectId, customInputId) {
   });
 });
 
+function populateEditPackGroupSelect(pack) {
+  const select = document.getElementById("edit-pack-tipe");
+  if (!select) return;
+  const info = pack?.pack_info || {};
+  const packId = info.id;
+
+  const builtIn = [
+    { val: "UKMPPD", label: "UKMPPD" },
+    { val: "UKNPDPD", label: "UKNPDPD" },
+    { val: "AKTAPRO", label: "AKTAPRO" },
+    { val: "UKDI", label: "UKDI" },
+    { val: "CBT", label: "Try Out CBT" },
+    { val: "Stase", label: "Latihan Stase" },
+    { val: "Batch", label: "Batch Ujian" },
+    { val: "Custom", label: "Custom / Impor" }
+  ];
+
+  let html = `<optgroup label="Group Bawaan">`;
+  builtIn.forEach((g) => {
+    html += `<option value="${g.val}">${g.label}</option>`;
+  });
+  html += `</optgroup>`;
+
+  if (Array.isArray(appState.folders) && appState.folders.length > 0) {
+    html += `<optgroup label="Group Kustom">`;
+    appState.folders.forEach((f) => {
+      html += `<option value="folder:${escapeHtml(f.id)}">${escapeHtml(f.name)}</option>`;
+    });
+    html += `</optgroup>`;
+  }
+
+  select.innerHTML = html;
+
+  // Jika paket saat ini berada di dalam salah satu group kustom, langsung pilih group tersebut
+  const matchedFolder = packId && Array.isArray(appState.folders)
+    ? appState.folders.find((f) => Array.isArray(f.packIds) && f.packIds.includes(packId))
+    : null;
+
+  if (matchedFolder) {
+    select.value = `folder:${matchedFolder.id}`;
+  } else {
+    const tipeVal = info.tipe || "CBT";
+    select.value = builtIn.some((g) => g.val === tipeVal) ? tipeVal : "CBT";
+  }
+}
+
 function openEditPackModal(pack) {
   appState.editingPack = JSON.parse(JSON.stringify(pack));
   appState.editingQuestionIdx = 0;
@@ -1745,7 +1791,7 @@ function openEditPackModal(pack) {
   document.getElementById("edit-modal-main-title").textContent = `Kelola: ${info.judul || "Paket Soal"}`;
   document.getElementById("edit-pack-judul").value = info.judul || "";
   document.getElementById("edit-pack-sumber").value = getPackSumber(appState.editingPack);
-  document.getElementById("edit-pack-tipe").value = info.tipe || "CBT";
+  populateEditPackGroupSelect(appState.editingPack);
   document.getElementById("edit-pack-durasi").value = info.durasi_per_soal_detik || 60;
   document.getElementById("edit-pack-deskripsi").value = info.deskripsi || "";
   document.getElementById("edit-q-total-count").textContent = String(appState.editingPack.soal?.length || 0);
@@ -1895,9 +1941,37 @@ document.getElementById("btn-save-pack-edits")?.addEventListener("click", async 
   if (!pack.pack_info) pack.pack_info = {};
   pack.pack_info.judul = document.getElementById("edit-pack-judul")?.value.trim() || pack.pack_info.judul;
   pack.pack_info.sumber = document.getElementById("edit-pack-sumber")?.value.trim() || "Umum";
-  pack.pack_info.tipe = document.getElementById("edit-pack-tipe")?.value || "CBT";
+  const selectedGroup = document.getElementById("edit-pack-tipe")?.value || "CBT";
+  const isCustomGroup = selectedGroup.startsWith("folder:");
+  if (!isCustomGroup) {
+    pack.pack_info.tipe = selectedGroup;
+  } else if (!pack.pack_info.tipe) {
+    pack.pack_info.tipe = "CBT";
+  }
+
   pack.pack_info.durasi_per_soal_detik = Number(document.getElementById("edit-pack-durasi")?.value) || 60;
   pack.pack_info.deskripsi = document.getElementById("edit-pack-deskripsi")?.value.trim() || "";
+
+  // Jika memilih group kustom dari dropdown, masukkan paket ke group tersebut
+  if (isCustomGroup && pack.pack_info.id && Array.isArray(appState.folders)) {
+    const targetFolderId = selectedGroup.slice("folder:".length);
+    let foldersChanged = false;
+    appState.folders.forEach((f) => {
+      if (!Array.isArray(f.packIds)) f.packIds = [];
+      if (f.id === targetFolderId) {
+        if (!f.packIds.includes(pack.pack_info.id)) {
+          f.packIds.push(pack.pack_info.id);
+          f.updatedAt = Date.now();
+          foldersChanged = true;
+        }
+      } else if (f.packIds.includes(pack.pack_info.id)) {
+        f.packIds = f.packIds.filter((pid) => pid !== pack.pack_info.id);
+        f.updatedAt = Date.now();
+        foldersChanged = true;
+      }
+    });
+    if (foldersChanged) await saveFoldersToStorageAndServer();
+  }
 
   const saveResult = await savePackToServerAndStorage(pack);
   renderDashboard();
