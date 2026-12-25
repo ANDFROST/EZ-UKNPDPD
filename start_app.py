@@ -11,7 +11,21 @@ import sys
 import glob
 import json
 import base64
+import importlib
+import importlib.util
 import webbrowser
+
+def run_update_packs():
+    """Jalankan tools/update_packs.py untuk menyinkronkan index dan bundle."""
+    script_path = os.path.join(DIRECTORY, "tools", "update_packs.py")
+    if not os.path.isfile(script_path):
+        return
+    spec = importlib.util.spec_from_file_location("update_packs", script_path)
+    if spec and spec.loader:
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        if hasattr(mod, "update_packs"):
+            mod.update_packs()
 
 PORT = 8080
 ACTIVE_PORT = 8080
@@ -44,7 +58,7 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         # API endpoint info jaringan agar HP Android dalam 1 WiFi bisa langsung akses
-        if self.path == "/api/network-info":
+        if self.path == "/api/network-info" or self.path.startswith("/api/network-info?"):
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Access-Control-Allow-Origin", "*")
@@ -59,8 +73,29 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
             self.wfile.write(json.dumps(info).encode("utf-8"))
             return
 
+        # API endpoint folder paket soal (baca dari data/folders.json)
+        if self.path == "/api/folders" or self.path.startswith("/api/folders?"):
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
+            self.send_header("X-Storage-Backend", "local-server")
+            self.end_headers()
+            folders_path = os.path.join(DIRECTORY, "data", "folders.json")
+            data = []
+            if os.path.isfile(folders_path):
+                try:
+                    with open(folders_path, "r", encoding="utf-8") as f:
+                        loaded = json.load(f)
+                        if isinstance(loaded, list):
+                            data = loaded
+                except Exception as e:
+                    print(f"[!] Error membaca folders.json: {e}")
+            self.wfile.write(json.dumps(data, ensure_ascii=False).encode("utf-8"))
+            return
+
         # API endpoint untuk memindai pack soal secara live dari folder data/packs
-        if self.path == "/api/packs" or self.path == "/api/packs/":
+        if self.path == "/api/packs" or self.path == "/api/packs/" or self.path.startswith("/api/packs?"):
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Access-Control-Allow-Origin", "*")
@@ -104,6 +139,8 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 elif not filename.endswith(".json"):
                     filename += ".json"
 
+                # Filter path traversal
+                filename = os.path.basename(filename)
                 packs_dir = os.path.join(DIRECTORY, "data", "packs")
                 os.makedirs(packs_dir, exist_ok=True)
                 target_path = os.path.join(packs_dir, filename)
@@ -116,11 +153,7 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
 
                 # Jalankan sinkronisasi index dan bundle
                 try:
-                    tools_path = os.path.join(DIRECTORY, "tools")
-                    if tools_path not in sys.path:
-                        sys.path.insert(0, tools_path)
-                    import update_packs
-                    update_packs.update_packs()
+                    run_update_packs()
                 except Exception as ex:
                     print(f"[!] Info update_packs: {ex}")
 
@@ -137,6 +170,38 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 return
             except Exception as e:
                 print(f"[!] Error /api/save-pack: {e}")
+                self.send_response(500)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(json.dumps({"success": False, "error": str(e)}).encode('utf-8'))
+                return
+
+        # Endpoint simpan daftar folder paket soal ke data/folders.json
+        elif self.path == "/api/folders":
+            try:
+                content_len = int(self.headers.get('Content-Length', 0))
+                post_body = self.rfile.read(content_len)
+                req_data = json.loads(post_body.decode('utf-8'))
+                folders = req_data if isinstance(req_data, list) else req_data.get("folders", [])
+                if not isinstance(folders, list):
+                    raise ValueError("Payload harus berupa array 'folders'.")
+                data_dir = os.path.join(DIRECTORY, "data")
+                os.makedirs(data_dir, exist_ok=True)
+                folders_path = os.path.join(data_dir, "folders.json")
+                with open(folders_path, "w", encoding="utf-8") as f:
+                    json.dump(folders, f, indent=2, ensure_ascii=False)
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Access-Control-Allow-Origin", "*")
+                self.end_headers()
+                self.wfile.write(json.dumps({
+                    "success": True,
+                    "storage": "local-server",
+                    "count": len(folders)
+                }).encode('utf-8'))
+                return
+            except Exception as e:
+                print(f"[!] Error /api/folders: {e}")
                 self.send_response(500)
                 self.send_header("Content-Type", "application/json; charset=utf-8")
                 self.end_headers()
@@ -183,11 +248,7 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 if deleted:
                     print(f"[✓] Berhasil menghapus paket soal dari disk: {deleted_file}")
                     try:
-                        tools_path = os.path.join(DIRECTORY, "tools")
-                        if tools_path not in sys.path:
-                            sys.path.insert(0, tools_path)
-                        import update_packs
-                        update_packs.update_packs()
+                        run_update_packs()
                     except Exception as ex:
                         print(f"[!] Info update_packs: {ex}")
 
@@ -222,7 +283,7 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 data_url = req_data.get("data_url", "")
 
                 if "," in data_url:
-                    header, b64_data = data_url.split(",", 1)
+                    _, b64_data = data_url.split(",", 1)
                 else:
                     b64_data = data_url
 
@@ -233,7 +294,7 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                 # Kompresi otomatis server-side (< 200 KB, maks 900px, WebP/JPEG 75-80%) jika Pillow tersedia
                 try:
                     from io import BytesIO
-                    from PIL import Image
+                    Image = importlib.import_module("PIL.Image")
                     if len(img_bytes) > 195 * 1024:
                         im = Image.open(BytesIO(img_bytes))
                         if im.mode in ("RGBA", "P", "LA"):
@@ -245,7 +306,8 @@ class UKMPPDRequestHandler(http.server.SimpleHTTPRequestHandler):
                         elif im.mode != "RGB":
                             im = im.convert("RGB")
                         if max(im.width, im.height) > 900:
-                            im.thumbnail((900, 900), Image.LANCZOS)
+                            resample = getattr(getattr(Image, "Resampling", Image), "LANCZOS")
+                            im.thumbnail((900, 900), resample)
                         base_name, _ = os.path.splitext(filename)
                         for q_val in (80, 75, 70, 60):
                             buf = BytesIO()

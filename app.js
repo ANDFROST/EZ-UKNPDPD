@@ -25,8 +25,17 @@ const appState = {
   fontSizePx: 15,
   durationMode: 60,   // detik per soal (default 60 = 1 menit)
   examMode: "cbt",    // "cbt" | "study"
+  // Filter & Foldering
   filterTipe: "ALL",
   filterSumber: "ALL",
+  folders: [],
+  activeFolderId: null,
+  editingFolderId: null,
+  folderFormColor: "teal",
+  folderPickerFolderId: null,
+  folderPickerSelectedIds: new Set(),
+  folderPickerFilter: "all",
+  ptfPackId: null,
 
   // Editor Paket
   editingPack: null,
@@ -190,7 +199,10 @@ document.querySelectorAll("[data-close-modal]").forEach((btn) => {
   "modal-merge-packs",
   "modal-single-question-edit",
   "modal-mobile-connect",
-  "modal-calculator"
+  "modal-calculator",
+  "modal-folder-form",
+  "modal-folder-add-packs",
+  "modal-pack-to-folder"
 ].forEach((id) => {
   const modal = document.getElementById(id);
   if (modal) {
@@ -378,8 +390,10 @@ async function loadQuestionPacks() {
 
   appState.packs = loaded;
   appState.storageBackend = serverBackend;
+  loadFoldersFromLocal();
   renderDashboard();
   checkSavedSessionBanner();
+  syncFoldersFromServer();
 }
 
 function getHiddenPackIds() {
@@ -421,6 +435,19 @@ async function deletePackFromServerAndStorage(pack) {
 
   appState.packs = appState.packs.filter((p) => p.pack_info?.id !== targetId);
   removeCustomPackFromStorage(targetId);
+
+  // Bersihkan ID paket yang dihapus dari seluruh folder
+  if (targetId && Array.isArray(appState.folders)) {
+    let foldersChanged = false;
+    appState.folders.forEach((f) => {
+      if (Array.isArray(f.packIds) && f.packIds.includes(targetId)) {
+        f.packIds = f.packIds.filter((pid) => pid !== targetId);
+        f.updatedAt = Date.now();
+        foldersChanged = true;
+      }
+    });
+    if (foldersChanged) saveFoldersToStorageAndServer();
+  }
 
   let serverRes = { deletedFromServer: false, storage: null, error: null, message: "" };
 
@@ -708,37 +735,62 @@ function renderSourcePills() {
 
 function renderDashboard() {
   updateDashboardStats();
+  renderFoldersSection();
+  renderActiveFolderBanner();
   renderSourcePills();
 
   const filterTipe = appState.filterTipe || "ALL";
   const filterSumber = appState.filterSumber || "ALL";
+  const activeFolder = appState.activeFolderId
+    ? appState.folders.find((f) => f.id === appState.activeFolderId) || null
+    : null;
+  if (appState.activeFolderId && !activeFolder) {
+    appState.activeFolderId = null;
+  }
+  const activeFolderSet = activeFolder ? new Set(activeFolder.packIds || []) : null;
+
   const searchKeyword = (document.getElementById("dashboard-search-input")?.value || "").toLowerCase().trim();
   const container = document.getElementById("pack-cards-container");
   if (!container) return;
 
   container.innerHTML = "";
 
-  const filtered = appState.packs.filter((pack) => {
+  const filtered = appState.packs.filter((pack, idx) => {
     const info = pack.pack_info || {};
+    const packId = info.id || `pack-${idx}`;
     const tipe = info.tipe || "CBT";
     const sumber = getPackSumber(pack);
     const judul = (info.judul || "").toLowerCase();
     const deskripsi = (info.deskripsi || "").toLowerCase();
     const hasTopic = Array.isArray(pack.soal) && pack.soal.some((q) => (q.bidang || "").toLowerCase().includes(searchKeyword));
 
+    const matchesFolder = !activeFolderSet || activeFolderSet.has(packId);
     const matchesTipe = filterTipe === "ALL" || tipe === filterTipe;
     const matchesSumber = filterSumber === "ALL" || sumber === filterSumber;
     const matchesSearch = !searchKeyword || judul.includes(searchKeyword) || deskripsi.includes(searchKeyword) || sumber.toLowerCase().includes(searchKeyword) || hasTopic;
-    return matchesTipe && matchesSumber && matchesSearch;
+    return matchesFolder && matchesTipe && matchesSumber && matchesSearch;
   });
 
   if (filtered.length === 0) {
-    container.innerHTML = `
+    container.innerHTML = activeFolder && (!activeFolder.packIds || activeFolder.packIds.length === 0)
+      ? `
+      <div class="col-span-full bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center space-y-3">
+        <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Folder "${escapeHtml(activeFolder.name)}" masih kosong.</p>
+        <p class="text-xs text-slate-500 dark:text-slate-400">Klik tombol di bawah untuk memilih dan memasukkan paket soal yang sudah ada.</p>
+        <button type="button" id="btn-empty-folder-add-packs" class="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 transition cursor-pointer shadow-2xs">
+          + Tambah Paket ke Folder
+        </button>
+      </div>
+    `
+      : `
       <div class="col-span-full bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
         <p class="text-sm font-bold text-slate-700 dark:text-slate-200">Tidak ada paket soal yang cocok.</p>
         <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Ubah filter pencarian atau klik "+ Impor" untuk menambah paket baru.</p>
       </div>
     `;
+    document.getElementById("btn-empty-folder-add-packs")?.addEventListener("click", () => {
+      openFolderPickerModal(activeFolder.id);
+    });
     return;
   }
 
@@ -800,10 +852,19 @@ function renderDashboard() {
         }
       </div>
 
-      <div class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+      <div class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-1.5">
         <button type="button" data-start-pack="${packId}" class="flex-1 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold py-2.5 transition cursor-pointer shadow-2xs">
           ${appState.examMode === "study" ? "Mulai Belajar" : "Mulai Ujian"} &rarr;
         </button>
+        ${
+          activeFolder
+            ? `<button type="button" data-remove-from-folder="${packId}" class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-rose-600 dark:text-rose-400 p-2.5 transition cursor-pointer" title="Keluarkan dari folder ${escapeHtml(activeFolder.name)}">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+              </button>`
+            : `<button type="button" data-assign-folder="${packId}" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2.5 transition cursor-pointer" title="Simpan ke folder">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/></svg>
+              </button>`
+        }
         <button type="button" data-edit-pack="${packId}" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold px-3 py-2.5 transition cursor-pointer" title="Edit paket & soal">
           Kelola
         </button>
@@ -812,9 +873,571 @@ function renderDashboard() {
 
     card.querySelector(`[data-start-pack="${packId}"]`)?.addEventListener("click", () => startExam(pack));
     card.querySelector(`[data-edit-pack="${packId}"]`)?.addEventListener("click", () => openEditPackModal(pack));
+    card.querySelector(`[data-assign-folder="${packId}"]`)?.addEventListener("click", () => openPackToFolderModal(packId));
+    card.querySelector(`[data-remove-from-folder="${packId}"]`)?.addEventListener("click", () => removePackFromFolder(activeFolder.id, packId));
     container.appendChild(card);
   });
 }
+
+// =============================================================================
+// 7B. SISTEM FOLDERING KOLEKSI PAKET SOAL (SYNC CLOUD / LOKAL)
+// =============================================================================
+const FOLDERS_STORAGE_KEY = "ukmppd_folders_v1";
+
+const FOLDER_COLORS = {
+  teal:    { label: "Teal",    swatch: "bg-teal-500",    iconBg: "bg-teal-50 dark:bg-teal-950/70 text-teal-600 dark:text-teal-400",    activeBorder: "border-teal-500 ring-2 ring-teal-500/25 bg-teal-50/40 dark:bg-teal-950/30" },
+  blue:    { label: "Biru",    swatch: "bg-blue-500",    iconBg: "bg-blue-50 dark:bg-blue-950/70 text-blue-600 dark:text-blue-400",    activeBorder: "border-blue-500 ring-2 ring-blue-500/25 bg-blue-50/40 dark:bg-blue-950/30" },
+  indigo:  { label: "Indigo",  swatch: "bg-indigo-500",  iconBg: "bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400", activeBorder: "border-indigo-500 ring-2 ring-indigo-500/25 bg-indigo-50/40 dark:bg-indigo-950/30" },
+  purple:  { label: "Ungu",    swatch: "bg-purple-500",  iconBg: "bg-purple-50 dark:bg-purple-950/70 text-purple-600 dark:text-purple-400", activeBorder: "border-purple-500 ring-2 ring-purple-500/25 bg-purple-50/40 dark:bg-purple-950/30" },
+  rose:    { label: "Rose",    swatch: "bg-rose-500",    iconBg: "bg-rose-50 dark:bg-rose-950/70 text-rose-600 dark:text-rose-400",    activeBorder: "border-rose-500 ring-2 ring-rose-500/25 bg-rose-50/40 dark:bg-rose-950/30" },
+  amber:   { label: "Amber",   swatch: "bg-amber-500",   iconBg: "bg-amber-50 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400",  activeBorder: "border-amber-500 ring-2 ring-amber-500/25 bg-amber-50/40 dark:bg-amber-950/30" },
+  emerald: { label: "Hijau",   swatch: "bg-emerald-500", iconBg: "bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400", activeBorder: "border-emerald-500 ring-2 ring-emerald-500/25 bg-emerald-50/40 dark:bg-emerald-950/30" },
+  slate:   { label: "Slate",   swatch: "bg-slate-500",   iconBg: "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300",     activeBorder: "border-slate-500 ring-2 ring-slate-500/25 bg-slate-100/60 dark:bg-slate-800/60" }
+};
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function getFolderColorMeta(colorKey) {
+  return FOLDER_COLORS[colorKey] || FOLDER_COLORS.teal;
+}
+
+function loadFoldersFromLocal() {
+  try {
+    const raw = safeStorage.getItem(FOLDERS_STORAGE_KEY);
+    if (!raw) {
+      appState.folders = [];
+      return;
+    }
+    const parsed = JSON.parse(raw);
+    appState.folders = Array.isArray(parsed) ? parsed : [];
+  } catch (e) {
+    appState.folders = [];
+  }
+}
+
+async function syncFoldersFromServer() {
+  if (!IS_HTTP_SERVER) return;
+  try {
+    const res = await fetch(`/api/folders?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) return;
+    const remote = await res.json();
+    if (Array.isArray(remote)) {
+      appState.folders = remote;
+      try { safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(remote)); } catch (e) {}
+      renderDashboard();
+    }
+  } catch (e) {}
+}
+
+async function saveFoldersToStorageAndServer() {
+  try {
+    safeStorage.setItem(FOLDERS_STORAGE_KEY, JSON.stringify(appState.folders));
+  } catch (e) {}
+  if (!IS_HTTP_SERVER) return;
+  try {
+    await fetch("/api/folders", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ folders: appState.folders })
+    });
+  } catch (e) {}
+}
+
+function getFolderStats(folder) {
+  const idSet = new Set(folder?.packIds || []);
+  let packCount = 0;
+  let questionCount = 0;
+  appState.packs.forEach((p, idx) => {
+    const pid = p.pack_info?.id || `pack-${idx}`;
+    if (idSet.has(pid)) {
+      packCount++;
+      questionCount += Array.isArray(p.soal) ? p.soal.length : 0;
+    }
+  });
+  return { packCount, questionCount };
+}
+
+function renderFoldersSection() {
+  const grid = document.getElementById("folders-grid-container");
+  const badge = document.getElementById("folders-count-badge");
+  const showAllBtn = document.getElementById("btn-folder-show-all");
+  if (!grid) return;
+
+  if (badge) badge.textContent = String(appState.folders.length);
+  if (showAllBtn) showAllBtn.classList.toggle("hidden", !appState.activeFolderId);
+
+  grid.innerHTML = "";
+
+  if (appState.folders.length === 0) {
+    grid.innerHTML = `
+      <div class="col-span-full rounded-xl border border-dashed border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/30 px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div class="text-xs text-slate-500 dark:text-slate-400">
+          Belum ada folder. Buat folder untuk mengelompokkan paket soal favoritmu (misal: <strong>Try Out Mei</strong>, <strong>Bedah &amp; Kardio</strong>, <strong>Wajib Diulang</strong>).
+        </div>
+        <button type="button" id="btn-empty-create-folder" class="shrink-0 self-start sm:self-auto rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
+          + Buat Folder Pertama
+        </button>
+      </div>
+    `;
+    document.getElementById("btn-empty-create-folder")?.addEventListener("click", () => openFolderFormModal(null));
+    return;
+  }
+
+  appState.folders.forEach((folder) => {
+    const meta = getFolderColorMeta(folder.color);
+    const { packCount, questionCount } = getFolderStats(folder);
+    const isActive = appState.activeFolderId === folder.id;
+
+    const card = document.createElement("div");
+    card.className = `group relative rounded-xl border p-3 transition cursor-pointer flex items-center gap-3 ${
+      isActive
+        ? meta.activeBorder
+        : "border-slate-200/90 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 hover:bg-white dark:hover:bg-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-xs"
+    }`;
+
+    card.innerHTML = `
+      <div class="w-10 h-10 rounded-xl ${meta.iconBg} flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+      </div>
+      <div class="min-w-0 flex-1">
+        <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">${escapeHtml(folder.name)}</div>
+        <div class="text-[11px] text-slate-500 dark:text-slate-400 tabular-nums">${packCount} paket &bull; ${questionCount} soal</div>
+      </div>
+      <div class="flex items-center gap-0.5 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition shrink-0">
+        <button type="button" data-f-add="${folder.id}" class="p-1.5 rounded-lg hover:bg-teal-100 dark:hover:bg-teal-900/50 text-slate-500 hover:text-teal-700 dark:text-slate-400 dark:hover:text-teal-300 cursor-pointer" title="Tambah paket soal">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <button type="button" data-f-rename="${folder.id}" class="p-1.5 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white cursor-pointer" title="Ganti nama folder">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536M9 11l6-6 3 3-6 6H9v-3z"/></svg>
+        </button>
+        <button type="button" data-f-delete="${folder.id}" class="p-1.5 rounded-lg hover:bg-rose-100 dark:hover:bg-rose-900/50 text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400 cursor-pointer" title="Hapus folder">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6M9 7h6m-7 0V5a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+        </button>
+      </div>
+    `;
+
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("button")) return;
+      appState.activeFolderId = isActive ? null : folder.id;
+      renderDashboard();
+    });
+    card.querySelector(`[data-f-add="${folder.id}"]`)?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openFolderPickerModal(folder.id);
+    });
+    card.querySelector(`[data-f-rename="${folder.id}"]`)?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openFolderFormModal(folder.id);
+    });
+    card.querySelector(`[data-f-delete="${folder.id}"]`)?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      deleteFolder(folder.id);
+    });
+
+    grid.appendChild(card);
+  });
+}
+
+function renderActiveFolderBanner() {
+  const banner = document.getElementById("active-folder-banner");
+  if (!banner) return;
+
+  const folder = appState.activeFolderId
+    ? appState.folders.find((f) => f.id === appState.activeFolderId)
+    : null;
+
+  if (!folder) {
+    banner.classList.add("hidden");
+    return;
+  }
+
+  const meta = getFolderColorMeta(folder.color);
+  const { packCount, questionCount } = getFolderStats(folder);
+
+  const iconBox = document.getElementById("active-folder-icon-box");
+  if (iconBox) {
+    iconBox.className = `w-10 h-10 rounded-xl ${meta.iconBg} flex items-center justify-center shrink-0`;
+    iconBox.innerHTML = `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>`;
+  }
+  const titleEl = document.getElementById("active-folder-title");
+  if (titleEl) titleEl.textContent = folder.name;
+  const metaEl = document.getElementById("active-folder-meta");
+  if (metaEl) metaEl.textContent = `${packCount} paket • ${questionCount} soal`;
+
+  banner.classList.remove("hidden");
+}
+
+function renderFolderColorPicker() {
+  const wrap = document.getElementById("folder-color-picker");
+  if (!wrap) return;
+  wrap.innerHTML = "";
+  Object.entries(FOLDER_COLORS).forEach(([key, meta]) => {
+    const selected = appState.folderFormColor === key;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.title = meta.label;
+    btn.className = `w-7 h-7 rounded-full ${meta.swatch} cursor-pointer transition flex items-center justify-center ${
+      selected ? "ring-2 ring-offset-2 ring-slate-900 dark:ring-white dark:ring-offset-slate-900 scale-110" : "opacity-80 hover:opacity-100 hover:scale-105"
+    }`;
+    btn.innerHTML = selected ? `<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>` : "";
+    btn.addEventListener("click", () => {
+      appState.folderFormColor = key;
+      renderFolderColorPicker();
+    });
+    wrap.appendChild(btn);
+  });
+}
+
+function openFolderFormModal(folderId = null) {
+  appState.editingFolderId = folderId;
+  const folder = folderId ? appState.folders.find((f) => f.id === folderId) : null;
+
+  document.getElementById("folder-form-title").textContent = folder ? "Ganti Nama & Warna Folder" : "Buat Folder Baru";
+  document.getElementById("btn-save-folder-form").textContent = folder ? "Simpan Perubahan" : "Buat Folder";
+  document.getElementById("folder-name-input").value = folder ? folder.name : "";
+  document.getElementById("folder-open-picker-wrap").classList.toggle("hidden", Boolean(folder));
+  appState.folderFormColor = folder?.color || "teal";
+
+  renderFolderColorPicker();
+  openModal("modal-folder-form");
+  setTimeout(() => document.getElementById("folder-name-input")?.focus(), 60);
+}
+
+async function saveFolderForm() {
+  const nameInput = document.getElementById("folder-name-input");
+  const name = (nameInput?.value || "").trim();
+  if (!name) {
+    showToast("Nama folder tidak boleh kosong.", "error");
+    nameInput?.focus();
+    return;
+  }
+
+  if (appState.editingFolderId) {
+    const folder = appState.folders.find((f) => f.id === appState.editingFolderId);
+    if (folder) {
+      folder.name = name;
+      folder.color = appState.folderFormColor || "teal";
+      folder.updatedAt = Date.now();
+    }
+    await saveFoldersToStorageAndServer();
+    closeModal("modal-folder-form");
+    renderDashboard();
+    showToast(`Folder diubah menjadi "${name}".`, "success");
+    return;
+  }
+
+  const newFolder = {
+    id: `folder-${Date.now()}`,
+    name,
+    color: appState.folderFormColor || "teal",
+    packIds: [],
+    createdAt: Date.now(),
+    updatedAt: Date.now()
+  };
+  appState.folders.unshift(newFolder);
+  appState.activeFolderId = newFolder.id;
+  await saveFoldersToStorageAndServer();
+  closeModal("modal-folder-form");
+  renderDashboard();
+  showToast(`Folder "${name}" berhasil dibuat.`, "success");
+
+  const openPickerAfter = document.getElementById("folder-open-picker-after-create")?.checked;
+  if (openPickerAfter) {
+    openFolderPickerModal(newFolder.id);
+  }
+}
+
+async function deleteFolder(folderId) {
+  const folder = appState.folders.find((f) => f.id === folderId);
+  if (!folder) return;
+  const { packCount } = getFolderStats(folder);
+  const ok = window.confirm(
+    `Hapus folder "${folder.name}"?\n\n${packCount} paket soal di dalamnya TIDAK akan ikut terhapus, hanya foldernya saja.`
+  );
+  if (!ok) return;
+
+  appState.folders = appState.folders.filter((f) => f.id !== folderId);
+  if (appState.activeFolderId === folderId) appState.activeFolderId = null;
+  await saveFoldersToStorageAndServer();
+  renderDashboard();
+  showToast(`Folder "${folder.name}" dihapus.`, "success");
+}
+
+async function removePackFromFolder(folderId, packId) {
+  const folder = appState.folders.find((f) => f.id === folderId);
+  if (!folder) return;
+  folder.packIds = (folder.packIds || []).filter((id) => id !== packId);
+  folder.updatedAt = Date.now();
+  await saveFoldersToStorageAndServer();
+  renderDashboard();
+  showToast(`Paket dikeluarkan dari folder "${folder.name}".`, "info");
+}
+
+function getPackIdByRef(pack) {
+  if (pack?.pack_info?.id) return pack.pack_info.id;
+  const idx = appState.packs.indexOf(pack);
+  return `pack-${idx >= 0 ? idx : 0}`;
+}
+
+function getFilteredPickerPacks() {
+  const kw = (document.getElementById("folder-picker-search")?.value || "").toLowerCase().trim();
+  const srcFilter = document.getElementById("folder-picker-source")?.value || "ALL";
+  const tab = appState.folderPickerFilter || "all";
+
+  return appState.packs.filter((p) => {
+    const info = p.pack_info || {};
+    const pid = getPackIdByRef(p);
+    const sumber = getPackSumber(p);
+    const isSelected = appState.folderPickerSelectedIds.has(pid);
+
+    if (tab === "selected" && !isSelected) return false;
+    if (tab === "unselected" && isSelected) return false;
+    if (srcFilter !== "ALL" && sumber !== srcFilter) return false;
+
+    if (!kw) return true;
+    const judul = (info.judul || "").toLowerCase();
+    const desc = (info.deskripsi || "").toLowerCase();
+    const hasTopic = Array.isArray(p.soal) && p.soal.some((q) => (q.bidang || "").toLowerCase().includes(kw));
+    return judul.includes(kw) || desc.includes(kw) || sumber.toLowerCase().includes(kw) || hasTopic;
+  });
+}
+
+function updateFolderPickerCount() {
+  const countEl = document.getElementById("folder-picker-count");
+  if (countEl) countEl.textContent = `${appState.folderPickerSelectedIds.size} paket dipilih`;
+}
+
+function renderFolderPickerList() {
+  const listEl = document.getElementById("folder-picker-list");
+  if (!listEl) return;
+
+  document.querySelectorAll(".fp-filter-btn").forEach((btn) => {
+    const isAct = btn.getAttribute("data-fp-filter") === appState.folderPickerFilter;
+    btn.className = isAct
+      ? "fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer"
+      : "fp-filter-btn px-2.5 py-1 rounded-full font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 cursor-pointer";
+  });
+
+  const packs = getFilteredPickerPacks();
+  listEl.innerHTML = "";
+
+  if (packs.length === 0) {
+    listEl.innerHTML = `<div class="text-center py-8 text-xs text-slate-500 dark:text-slate-400">Tidak ada paket soal yang cocok dengan filter ini.</div>`;
+    updateFolderPickerCount();
+    return;
+  }
+
+  packs.forEach((p) => {
+    const info = p.pack_info || {};
+    const pid = getPackIdByRef(p);
+    const sumber = getPackSumber(p);
+    const jml = Array.isArray(p.soal) ? p.soal.length : 0;
+    const checked = appState.folderPickerSelectedIds.has(pid);
+
+    const row = document.createElement("label");
+    row.className = `flex items-center gap-3 p-3 rounded-xl border cursor-pointer transition select-none ${
+      checked
+        ? "border-teal-500 bg-teal-50/70 dark:bg-teal-950/40"
+        : "border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/60"
+    }`;
+    row.innerHTML = `
+      <input type="checkbox" ${checked ? "checked" : ""} class="rounded text-teal-600 focus:ring-teal-500 cursor-pointer shrink-0 w-4 h-4" />
+      <div class="min-w-0 flex-1">
+        <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">${escapeHtml(info.judul || "Paket Tanpa Judul")}</div>
+        <div class="flex items-center gap-1.5 mt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
+          <span class="font-semibold text-slate-600 dark:text-slate-300">${escapeHtml(sumber)}</span>
+          <span>&bull;</span>
+          <span>${escapeHtml(info.tipe || "CBT")}</span>
+          <span>&bull;</span>
+          <span class="tabular-nums">${jml} soal</span>
+        </div>
+      </div>
+      ${checked ? `<span class="text-[10px] font-bold text-teal-700 dark:text-teal-300 bg-teal-100 dark:bg-teal-900/60 px-2 py-0.5 rounded-full shrink-0">Dipilih</span>` : ""}
+    `;
+    const cb = row.querySelector("input[type='checkbox']");
+    cb?.addEventListener("change", () => {
+      if (cb.checked) appState.folderPickerSelectedIds.add(pid);
+      else appState.folderPickerSelectedIds.delete(pid);
+      renderFolderPickerList();
+    });
+    listEl.appendChild(row);
+  });
+
+  updateFolderPickerCount();
+}
+
+function openFolderPickerModal(folderId) {
+  const folder = appState.folders.find((f) => f.id === folderId);
+  if (!folder) return;
+
+  appState.folderPickerFolderId = folderId;
+  appState.folderPickerSelectedIds = new Set(folder.packIds || []);
+  appState.folderPickerFilter = "all";
+
+  document.getElementById("folder-picker-subtitle").textContent = `Folder: ${folder.name}`;
+  document.getElementById("folder-picker-search").value = "";
+
+  const srcSelect = document.getElementById("folder-picker-source");
+  if (srcSelect) {
+    const sources = [...new Set(appState.packs.map((p) => getPackSumber(p)))].sort();
+    srcSelect.innerHTML = `<option value="ALL">Semua Sumber</option>` + sources.map((s) => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join("");
+    srcSelect.value = "ALL";
+  }
+
+  renderFolderPickerList();
+  openModal("modal-folder-add-packs");
+}
+
+async function saveFolderPicker() {
+  const folder = appState.folders.find((f) => f.id === appState.folderPickerFolderId);
+  if (!folder) return;
+
+  folder.packIds = Array.from(appState.folderPickerSelectedIds);
+  folder.updatedAt = Date.now();
+  await saveFoldersToStorageAndServer();
+  closeModal("modal-folder-add-packs");
+  renderDashboard();
+  showToast(`Isi folder "${folder.name}" diperbarui (${folder.packIds.length} paket).`, "success");
+}
+
+function openPackToFolderModal(packId) {
+  const pack = appState.packs.find((p, idx) => (p.pack_info?.id || `pack-${idx}`) === packId);
+  if (!pack) return;
+  appState.ptfPackId = packId;
+  document.getElementById("ptf-pack-title").textContent = pack.pack_info?.judul || "Paket Soal";
+  document.getElementById("ptf-new-folder-name").value = "";
+  renderPackToFolderList();
+  openModal("modal-pack-to-folder");
+}
+
+function renderPackToFolderList() {
+  const listEl = document.getElementById("ptf-folder-list");
+  if (!listEl) return;
+  const packId = appState.ptfPackId;
+  listEl.innerHTML = "";
+
+  if (appState.folders.length === 0) {
+    listEl.innerHTML = `<div class="text-center py-6 text-xs text-slate-500 dark:text-slate-400">Belum ada folder. Ketik nama folder baru di bawah untuk langsung membuatnya.</div>`;
+    return;
+  }
+
+  appState.folders.forEach((folder) => {
+    const meta = getFolderColorMeta(folder.color);
+    const inFolder = Array.isArray(folder.packIds) && folder.packIds.includes(packId);
+    const { packCount } = getFolderStats(folder);
+
+    const row = document.createElement("label");
+    row.className = `flex items-center gap-3 p-2.5 rounded-xl border cursor-pointer transition select-none ${
+      inFolder
+        ? "border-teal-500 bg-teal-50/70 dark:bg-teal-950/40"
+        : "border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60"
+    }`;
+    row.innerHTML = `
+      <input type="checkbox" ${inFolder ? "checked" : ""} class="rounded text-teal-600 focus:ring-teal-500 cursor-pointer w-4 h-4 shrink-0" />
+      <div class="w-8 h-8 rounded-lg ${meta.iconBg} flex items-center justify-center shrink-0">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+      </div>
+      <div class="min-w-0 flex-1">
+        <div class="text-xs font-bold text-slate-900 dark:text-white truncate">${escapeHtml(folder.name)}</div>
+        <div class="text-[11px] text-slate-500 dark:text-slate-400 tabular-nums">${packCount} paket</div>
+      </div>
+    `;
+    const cb = row.querySelector("input[type='checkbox']");
+    cb?.addEventListener("change", async () => {
+      if (!Array.isArray(folder.packIds)) folder.packIds = [];
+      if (cb.checked) {
+        if (!folder.packIds.includes(packId)) folder.packIds.push(packId);
+      } else {
+        folder.packIds = folder.packIds.filter((id) => id !== packId);
+      }
+      folder.updatedAt = Date.now();
+      await saveFoldersToStorageAndServer();
+      renderPackToFolderList();
+      renderDashboard();
+    });
+    listEl.appendChild(row);
+  });
+}
+
+// Event bindings untuk Foldering
+document.getElementById("btn-create-folder")?.addEventListener("click", () => openFolderFormModal(null));
+document.getElementById("btn-folder-show-all")?.addEventListener("click", () => {
+  appState.activeFolderId = null;
+  renderDashboard();
+});
+document.getElementById("btn-exit-folder")?.addEventListener("click", () => {
+  appState.activeFolderId = null;
+  renderDashboard();
+});
+document.getElementById("btn-active-folder-add-packs")?.addEventListener("click", () => {
+  if (appState.activeFolderId) openFolderPickerModal(appState.activeFolderId);
+});
+document.getElementById("btn-active-folder-rename")?.addEventListener("click", () => {
+  if (appState.activeFolderId) openFolderFormModal(appState.activeFolderId);
+});
+document.getElementById("btn-active-folder-delete")?.addEventListener("click", () => {
+  if (appState.activeFolderId) deleteFolder(appState.activeFolderId);
+});
+document.getElementById("btn-save-folder-form")?.addEventListener("click", saveFolderForm);
+document.getElementById("folder-name-input")?.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    saveFolderForm();
+  }
+});
+
+document.getElementById("folder-picker-search")?.addEventListener("input", renderFolderPickerList);
+document.getElementById("folder-picker-source")?.addEventListener("change", renderFolderPickerList);
+document.querySelectorAll(".fp-filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    appState.folderPickerFilter = btn.getAttribute("data-fp-filter") || "all";
+    renderFolderPickerList();
+  });
+});
+document.getElementById("btn-fp-select-visible")?.addEventListener("click", () => {
+  getFilteredPickerPacks().forEach((p) => {
+    appState.folderPickerSelectedIds.add(getPackIdByRef(p));
+  });
+  renderFolderPickerList();
+});
+document.getElementById("btn-fp-clear-visible")?.addEventListener("click", () => {
+  getFilteredPickerPacks().forEach((p) => {
+    appState.folderPickerSelectedIds.delete(getPackIdByRef(p));
+  });
+  renderFolderPickerList();
+});
+document.getElementById("btn-save-folder-packs")?.addEventListener("click", saveFolderPicker);
+
+document.getElementById("btn-ptf-create-and-add")?.addEventListener("click", async () => {
+  const input = document.getElementById("ptf-new-folder-name");
+  const name = (input?.value || "").trim();
+  if (!name) {
+    showToast("Ketik nama folder baru terlebih dahulu.", "error");
+    input?.focus();
+    return;
+  }
+  const newFolder = {
+    id: `folder-${Date.now()}`,
+    name,
+    color: "teal",
+    packIds: appState.ptfPackId ? [appState.ptfPackId] : [],
+    createdAt: Date.now(),
+    updatedAt: Date.now()
+  };
+  appState.folders.unshift(newFolder);
+  if (input) input.value = "";
+  await saveFoldersToStorageAndServer();
+  renderPackToFolderList();
+  renderDashboard();
+  showToast(`Folder "${name}" dibuat & paket dimasukkan.`, "success");
+});
 
 // Filter pills
 document.querySelectorAll(".filter-pill").forEach((pill) => {
