@@ -1,5 +1,4 @@
-import { put } from "@vercel/blob";
-import { setCorsHeaders, isBlobConfigured, sanitizeFilename, readJsonBody } from "./_utils.js";
+import { setCorsHeaders, getBlobToken, putBlobSmart, sanitizeFilename, readJsonBody } from "./_utils.js";
 
 export default async function handler(req, res) {
   setCorsHeaders(res, "POST, OPTIONS");
@@ -12,11 +11,11 @@ export default async function handler(req, res) {
     return res.status(405).json({ success: false, error: `Method ${req.method} Not Allowed` });
   }
 
-  if (!isBlobConfigured()) {
+  if (!getBlobToken()) {
     return res.status(503).json({
       success: false,
       error: "BLOB_NOT_CONFIGURED",
-      message: "Vercel Blob belum dihubungkan. Tambahkan Blob Store di Dashboard Vercel → Storage."
+      message: "Token Vercel Blob (ez-uknpdpd-blob) belum terhubung ke project. Pastikan sudah Connect Project & Redeploy."
     });
   }
 
@@ -51,19 +50,17 @@ export default async function handler(req, res) {
 
     const jsonString = JSON.stringify(packToSave, null, 2);
 
-    const blob = await put(`packs/${filename}`, jsonString, {
-      access: "public",
-      contentType: "application/json; charset=utf-8",
-      addRandomSuffix: false,
-      allowOverwrite: true
+    const { blob, access } = await putBlobSmart(`packs/${filename}`, jsonString, {
+      contentType: "application/json; charset=utf-8"
     });
 
     return res.status(200).json({
       success: true,
       storage: "vercel-blob",
+      access,
       filename,
       url: blob.url,
-      message: `Paket berhasil disimpan ke cloud (${filename}) dan bisa diakses semua perangkat.`
+      message: `Paket berhasil disimpan ke cloud (${filename}, mode ${access}) dan bisa diakses semua perangkat.`
     });
   } catch (err) {
     console.error("[api/save-pack] Error:", err);

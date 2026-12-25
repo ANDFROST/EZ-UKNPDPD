@@ -1,5 +1,4 @@
-import { put } from "@vercel/blob";
-import { setCorsHeaders, isBlobConfigured, sanitizeFilename, readJsonBody } from "./_utils.js";
+import { setCorsHeaders, getBlobToken, putBlobSmart, sanitizeFilename, readJsonBody } from "./_utils.js";
 
 export default async function handler(req, res) {
   setCorsHeaders(res, "POST, OPTIONS");
@@ -12,11 +11,11 @@ export default async function handler(req, res) {
     return res.status(405).json({ success: false, error: `Method ${req.method} Not Allowed` });
   }
 
-  if (!isBlobConfigured()) {
+  if (!getBlobToken()) {
     return res.status(503).json({
       success: false,
       error: "BLOB_NOT_CONFIGURED",
-      message: "Vercel Blob belum dihubungkan (env BLOB_READ_WRITE_TOKEN tidak ditemukan)."
+      message: "Token Vercel Blob (ez-uknpdpd-blob) belum terhubung ke project."
     });
   }
 
@@ -51,17 +50,16 @@ export default async function handler(req, res) {
 
     const safeFilename = sanitizeFilename(rawFilename, `img_${Date.now()}${defaultExt}`, defaultExt);
 
-    const blob = await put(`images/${safeFilename}`, imgBuffer, {
-      access: "public",
-      contentType: mimeType,
-      addRandomSuffix: false,
-      allowOverwrite: true
+    const { blob, access } = await putBlobSmart(`images/${safeFilename}`, imgBuffer, {
+      contentType: mimeType
     });
 
+    // If store is private, return data_url so <img> renders cleanly without auth header
     return res.status(200).json({
       success: true,
       storage: "vercel-blob",
-      path: blob.url
+      access,
+      path: access === "public" ? blob.url : dataUrl
     });
   } catch (err) {
     console.error("[api/upload-image] Error:", err);

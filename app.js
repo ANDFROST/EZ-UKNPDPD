@@ -341,8 +341,13 @@ async function loadQuestionPacks() {
             });
           }
         }
+      } else {
+        const errData = await res.json().catch(() => ({}));
+        console.warn("[Cloud Sync] /api/packs gagal:", res.status, errData?.error || errData?.message || "");
       }
-    } catch (err) {}
+    } catch (err) {
+      console.warn("[Cloud Sync] Tidak dapat menghubungi /api/packs:", err?.message || err);
+    }
   }
 
   try {
@@ -1119,9 +1124,10 @@ document.getElementById("btn-save-pack-edits")?.addEventListener("click", async 
   if (saveResult?.savedToServer) {
     showToast(`Paket "${pack.pack_info.judul}" tersimpan ke WEB (bisa diakses semua perangkat).`, "success");
   } else if (saveResult?.error === "BLOB_NOT_CONFIGURED") {
-    showToast(`Paket tersimpan lokal saja. Hubungkan Vercel Blob di Dashboard Vercel agar tersimpan ke semua perangkat.`, "info");
+    showToast(saveResult?.message || `Paket tersimpan lokal saja. Hubungkan Vercel Blob di Dashboard Vercel & Redeploy.`, "error");
   } else {
-    showToast(`Paket "${pack.pack_info.judul}" tersimpan lokal.`, "success");
+    const reason = saveResult?.message || saveResult?.error || "tidak diketahui";
+    showToast(`Gagal simpan ke WEB (${reason}). Paket tersimpan lokal saja.`, "error");
   }
 });
 
@@ -1660,9 +1666,10 @@ async function processJsonPack(content, fileName = "Pack Impor") {
   if (saveResult?.savedToServer) {
     showToast(`Pack "${parsed.pack_info.judul}" (${parsed.soal.length} soal) tersimpan ke WEB & bisa diakses semua perangkat!`, "success");
   } else if (saveResult?.error === "BLOB_NOT_CONFIGURED") {
-    showToast(`Pack "${parsed.pack_info.judul}" tersimpan lokal saja. Hubungkan Vercel Blob di Dashboard Vercel agar tersimpan ke semua perangkat.`, "info");
+    showToast(saveResult?.message || `Pack "${parsed.pack_info.judul}" tersimpan lokal saja. Hubungkan Vercel Blob & Redeploy.`, "error");
   } else {
-    showToast(`Pack "${parsed.pack_info.judul}" (${parsed.soal.length} soal) berhasil dimuat secara lokal.`, "success");
+    const reason = saveResult?.message || saveResult?.error || "tidak diketahui";
+    showToast(`Gagal simpan ke WEB (${reason}). Pack "${parsed.pack_info.judul}" dimuat lokal saja.`, "error");
   }
 }
 

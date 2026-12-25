@@ -1,5 +1,5 @@
 import { list } from "@vercel/blob";
-import { setCorsHeaders, isBlobConfigured } from "./_utils.js";
+import { setCorsHeaders, getBlobToken, readBlobJsonSmart } from "./_utils.js";
 
 export default async function handler(req, res) {
   setCorsHeaders(res, "GET, OPTIONS");
@@ -12,10 +12,11 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: `Method ${req.method} Not Allowed` });
   }
 
-  if (!isBlobConfigured()) {
+  const token = getBlobToken();
+  if (!token) {
     return res.status(503).json({
       error: "BLOB_NOT_CONFIGURED",
-      message: "Vercel Blob belum dihubungkan (env BLOB_READ_WRITE_TOKEN tidak ditemukan)."
+      message: "Token Vercel Blob (ez-uknpdpd-blob) belum terhubung ke project. Pastikan sudah Connect Project & Redeploy."
     });
   }
 
@@ -27,7 +28,8 @@ export default async function handler(req, res) {
       const page = await list({
         prefix: "packs/",
         limit: 1000,
-        cursor
+        cursor,
+        token
       });
       allBlobs.push(...page.blobs);
       cursor = page.hasMore ? page.cursor : undefined;
@@ -41,9 +43,7 @@ export default async function handler(req, res) {
     const packs = [];
     const fetchResults = await Promise.allSettled(
       jsonBlobs.map(async (blob) => {
-        const resp = await fetch(`${blob.url}?t=${Date.now()}`, { cache: "no-store" });
-        if (!resp.ok) throw new Error(`Gagal fetch ${blob.pathname}: ${resp.status}`);
-        const data = await resp.json();
+        const data = await readBlobJsonSmart(blob, token);
         if (data && typeof data === "object" && Array.isArray(data.soal)) {
           const filename = blob.pathname.replace(/^packs\//, "");
           data.pack_info = {
@@ -62,6 +62,8 @@ export default async function handler(req, res) {
     for (const r of fetchResults) {
       if (r.status === "fulfilled" && r.value) {
         packs.push(r.value);
+      } else if (r.status === "rejected") {
+        console.warn("[api/packs] Skip blob:", r.reason?.message || r.reason);
       }
     }
 

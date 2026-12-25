@@ -1,3 +1,5 @@
+import { put } from "@vercel/blob";
+
 export function setCorsHeaders(res, methods = "GET, POST, OPTIONS") {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", methods);
@@ -6,8 +8,71 @@ export function setCorsHeaders(res, methods = "GET, POST, OPTIONS") {
   res.setHeader("X-Storage-Backend", "vercel-blob");
 }
 
+export function getBlobToken() {
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    return process.env.BLOB_READ_WRITE_TOKEN;
+  }
+  // Support custom prefix if Vercel Blob store (e.g. ez-uknpdpd-blob) used a prefixed env var
+  for (const [key, val] of Object.entries(process.env)) {
+    if (
+      val &&
+      typeof val === "string" &&
+      (key.toUpperCase().endsWith("_READ_WRITE_TOKEN") || val.startsWith("vercel_blob_rw_"))
+    ) {
+      return val;
+    }
+  }
+  return "";
+}
+
 export function isBlobConfigured() {
-  return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+  return Boolean(getBlobToken());
+}
+
+export async function putBlobSmart(pathname, body, extraOptions = {}) {
+  const token = getBlobToken();
+  if (!token) {
+    throw new Error("BLOB_NOT_CONFIGURED: Token Vercel Blob tidak ditemukan di Environment Variables.");
+  }
+
+  const baseOptions = {
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    ...extraOptions,
+    token
+  };
+
+  try {
+    const blob = await put(pathname, body, { ...baseOptions, access: "public" });
+    return { blob, access: "public" };
+  } catch (err) {
+    const msg = String(err?.message || err || "");
+    if (/private/i.test(msg)) {
+      const blob = await put(pathname, body, { ...baseOptions, access: "private" });
+      return { blob, access: "private" };
+    }
+    throw err;
+  }
+}
+
+export async function readBlobJsonSmart(blob, token) {
+  const url = `${blob.url}${blob.url.includes("?") ? "&" : "?"}t=${Date.now()}`;
+  let resp = await fetch(url, { cache: "no-store" });
+
+  // Private Vercel Blob stores require Bearer token authentication
+  if ((resp.status === 401 || resp.status === 403) && token) {
+    resp = await fetch(url, {
+      cache: "no-store",
+      headers: {
+        Authorization: `Bearer ${token}`
+      }
+    });
+  }
+
+  if (!resp.ok) {
+    throw new Error(`Gagal fetch ${blob.pathname}: HTTP ${resp.status}`);
+  }
+  return await resp.json();
 }
 
 export function sanitizeFilename(rawName, fallback = "pack_ukmppd.json", requiredExt = ".json") {

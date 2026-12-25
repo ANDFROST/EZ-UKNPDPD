@@ -1,5 +1,5 @@
 import { del, list } from "@vercel/blob";
-import { setCorsHeaders, isBlobConfigured, sanitizeFilename, readJsonBody } from "./_utils.js";
+import { setCorsHeaders, getBlobToken, sanitizeFilename, readJsonBody } from "./_utils.js";
 
 export default async function handler(req, res) {
   setCorsHeaders(res, "POST, DELETE, OPTIONS");
@@ -12,11 +12,12 @@ export default async function handler(req, res) {
     return res.status(405).json({ success: false, error: `Method ${req.method} Not Allowed` });
   }
 
-  if (!isBlobConfigured()) {
+  const token = getBlobToken();
+  if (!token) {
     return res.status(503).json({
       success: false,
       error: "BLOB_NOT_CONFIGURED",
-      message: "Vercel Blob belum dihubungkan (env BLOB_READ_WRITE_TOKEN tidak ditemukan)."
+      message: "Token Vercel Blob (ez-uknpdpd-blob) belum terhubung ke project. Pastikan sudah Connect Project & Redeploy."
     });
   }
 
@@ -43,7 +44,8 @@ export default async function handler(req, res) {
       const page = await list({
         prefix: "packs/",
         limit: 1000,
-        cursor
+        cursor,
+        token
       });
       for (const blob of page.blobs) {
         if (targetPath && blob.pathname === targetPath) {
@@ -64,7 +66,7 @@ export default async function handler(req, res) {
       });
     }
 
-    await del(Array.from(new Set(urlsToDelete)));
+    await del(Array.from(new Set(urlsToDelete)), { token });
 
     return res.status(200).json({
       success: true,
